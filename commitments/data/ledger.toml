@@ -2151,7 +2151,7 @@ section = 24
 quote = "Their arrangement with the Crown is never written down."
 more_quotes = [
   "The Crown does not touch their charters, appointments or the Patrimony; the estates never take sides against the Crown and never let a faction capture them.",
-  "Seats pass to successors such as Baekeland, Doheny, Giannini and Montgomery, and after 1915 to Marcus Vance III; there are always five.",
+  "Seats pass to successors such as Baekeland, Doheny, Giannini and Montgomery; there are always five.",
   "In 1924, when Tesla reaches sixty-eight, the power seat passes to Harris J. Ryan, raised in Pacifica and examined at the Polytechnic, the line-builder of the Realm's long transmission.",
   "About 1907, when Logan Turner reaches sixty-eight, the champions' seat passes to Edward L. Doheny, the oilman who has spent a decade in the Senate attacking the trust; he holds it until he reaches sixty-eight in 1924.",
   "When Hearst reaches sixty-eight in April 1931, Julian gives the press seat to Walter Lippmann with the Senate's consent (§35).",
@@ -8059,7 +8059,7 @@ more_quotes = [
   "Canada signs for itself, and Australia and New Zealand sign on the same footing.",
   "China, Caledonia, Mexico, the Gulf Republic and the Confederacy have no programme; they sign both articles and receive the pledge.",
 ]
-open = "Term not stated. The wording beyond the three clauses, the pledge's limiting words and its lapse is PROPOSED, as are the checks, the annexed declaration of custody and the signatures of China, Caledonia, Mexico, the Gulf Republic and the Confederacy. On 1 August 1932 only the two crowns have ratified. Accession by states not at the conference, how France's reservation ends, and who holds the Polytechnic chief's key in the summer of 1932 are OPEN."
+open = "Term not stated. The wording beyond the three clauses, the pledge's limiting words and its lapse is PROPOSED, as are the checks, the annexed declaration of custody and the signatures of China, Caledonia, Mexico, the Gulf Republic and the Confederacy. On 1 August 1932 only the two crowns have ratified. Accession by states not at the conference and how France's reservation ends are OPEN. The Polytechnic chief's key in the summer of 1932 is Martin Lee's (CR-091)."
 
 [[commitment]]
 id = "C-1932-ARTICLE-II"
