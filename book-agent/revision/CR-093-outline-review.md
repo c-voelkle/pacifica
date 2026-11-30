@@ -252,3 +252,7 @@ Andi: "I would say trim it. Can you please proceed to check the remaining source
 - **Now verified:** ~20,000 radio receivers in 1932; Koreans in the Russian Far East in 1910 (54,076); Jiandao's Korean share (about 80%, outline corrected from 76%); tenancy rents; Yun Chi-ho, Yi Sang-jae, Son Byeong-hui, Yeo Un-hyeong, Ju Si-gyeong, Woo Beom-seon, Yi Seung-hun's Osan school, Kim Yeon-su's dates; Gojong's and Itō's deaths.
 - **Corrected:** 1932 population ~21.2 million (table comparison column, was ~21.5).
 - **Still not confirmed:** the 1910–18 land-tax yields (check Gragert's tables); Jiandao's exact 395,847; rice shipped to Japan in 1932 (consistent with about half the crop); Kim Yeon-su's Kyoto graduation year; ~530,000 Japanese residents.
+
+### Gragert checked (30 November 2026, 22:38)
+
+Andi supplied Gragert's book. It has no annual land-tax yields, so the drafted "~6.6M yen (1910) → ~12.1M (1918)" was misattributed. Korean fiscal histories give ~6.25–6.65M (1911) → ~11.2M (1919) / ~11.6M (1920); the CR's Sources and the outline now say so. Gragert confirms the 1.3% rate unchanged to 1943 (pp. 116–117), the survey's 20.4M-yen cost (p. 71) and the 2.4 → 4.3M *jeongbo* rise in registered farmland (ch. 1, n. 16). The model's ×1.85 land-tax rise stays inside the historical range. The colonial 1932 comparison (~12–15M) remains unchecked.
