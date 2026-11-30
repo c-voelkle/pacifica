@@ -243,3 +243,12 @@ Andi asked to check the items left unchecked. Results, all recorded in the CR's 
 - **Now verified:** the 1901 Gyeongbu 6%/15-year guarantee; Hansung's 1904 reorganization and 1909 sale; the Eulchuk flood; the Chōbō strike (10 January 1930, ~2,000–2,270 workers); Kang Ju-ryong; *Arirang* (1 October 1926); JODK's Korean channel (April 1933); the 1899 Nationality Law; Koreans in Japan (40,755 in 1920; 419,009 in 1930) and in the Soviet Far East (~169,000 in 1926); 1930 illiteracy (77.7%); Pak Seung-jik (1896) and Han Sang-ryong.
 - **Still not confirmed:** JODK's ~20,000 subscribers by 1932; the 1910–18 land-tax yields; Jiandao's 395,847 and Primorye's ~51,000 in 1910; rice shipped to Japan in 1932; several minor figures' dates.
 - **Open for the author:** with the corrected baseline, the modelled ~3,800–4,200 km in 1932 is 89–98% of the colonial network, not 72–78%.
+
+### Third pass and the rail trim (30 November 2026, 22:29)
+
+Andi: "I would say trim it. Can you please proceed to check the remaining sources?"
+
+- **Rail model trimmed:** 1932 ~3,100–3,400 km (~2,450–2,700 Korean National Railways + ~650–700 Japanese Hamgyong–Tumen), about 72–79% of the colonial ~4,280 km; 1920 ~1,800 km (outline ~1,700–1,900) against the colonial 2,168 km. The outline's colonial 1910/1920 baselines are corrected to 1,095 and ~2,170 km.
+- **Now verified:** ~20,000 radio receivers in 1932; Koreans in the Russian Far East in 1910 (54,076); Jiandao's Korean share (about 80%, outline corrected from 76%); tenancy rents; Yun Chi-ho, Yi Sang-jae, Son Byeong-hui, Yeo Un-hyeong, Ju Si-gyeong, Woo Beom-seon, Yi Seung-hun's Osan school, Kim Yeon-su's dates; Gojong's and Itō's deaths.
+- **Corrected:** 1932 population ~21.2 million (table comparison column, was ~21.5).
+- **Still not confirmed:** the 1910–18 land-tax yields (check Gragert's tables); Jiandao's exact 395,847; rice shipped to Japan in 1932 (consistent with about half the crop); Kim Yeon-su's Kyoto graduation year; ~530,000 Japanese residents.
