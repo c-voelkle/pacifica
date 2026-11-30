@@ -4,7 +4,7 @@
 
 **Preflight note (run before the review):** `preflight.py --draft` on the outline reports 32 errors and 7 warnings. Most are structural (an outline does not carry the CR template's `## Fact changes`, `## Canon tensions`, `## Decisions`, `## Sources` or the ledger lists); 23 storyline citations have no anchor phrase, and seven new ledger IDs in Part D are not yet listed as new commitments. All must be cleared in `CR-093.md` itself before its own fresh-context review.
 
-**Author disposition:** pending.
+**Author disposition (30 November 2026, 20:34):** "Yes that works for me, please write all the fixes for revision 14" — every Must-fix and Should-fix item is applied in Revision 14, together with the author's first-principles 1932 outcome (see `CR-093-outline-review.md`, Rev 14 disposition). One reviewer note was not adopted as written: `L1757` does name Tokyo, Seoul and Thalassia as joint overseers of the Korean contracts (PROPOSED, CR-085) beside Seoul's and Pacifica's consent (PROPOSED, CR-031), so outline line 292 was kept and given both.
 
 ## Verdict
 
