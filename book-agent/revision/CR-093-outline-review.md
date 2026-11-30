@@ -234,3 +234,12 @@ Corrections applied:
 5. The Japanese-run bank of 1909 was the Bank of Korea, renamed the Bank of Chōsen in 1911. Outline.
 
 Partly verified: Pujon's commissioning (1929, 4 × 32.4 MW) but not "first 65 MW unit, Nov 1929"; a 1930 Busan spinning strike but not its month or size; Sunjong's death day (24 vs 25 April; the CR uses the month only). Preflight after the edits: 0 errors, 18 expected registry warnings.
+
+### Second pass: the unchecked items (30 November 2026, 22:23)
+
+Andi asked to check the items left unchecked. Results, all recorded in the CR's Sources:
+
+- **Corrected:** the colonial rail network in 1932 was ~4,280 km (state ~3,140 + private ~1,140), not ~5,300–5,500; the `MODEL` table's comparison column now reads ~4,300 and the outline's ratio note is fixed. Koreans in Manchuria in 1931: about 700,000, not 800,000–1,000,000 (outline baseline). Hansung Electric's founding date varies by source (18 Jan, 26 Jan or 19 Feb 1898).
+- **Now verified:** the 1901 Gyeongbu 6%/15-year guarantee; Hansung's 1904 reorganization and 1909 sale; the Eulchuk flood; the Chōbō strike (10 January 1930, ~2,000–2,270 workers); Kang Ju-ryong; *Arirang* (1 October 1926); JODK's Korean channel (April 1933); the 1899 Nationality Law; Koreans in Japan (40,755 in 1920; 419,009 in 1930) and in the Soviet Far East (~169,000 in 1926); 1930 illiteracy (77.7%); Pak Seung-jik (1896) and Han Sang-ryong.
+- **Still not confirmed:** JODK's ~20,000 subscribers by 1932; the 1910–18 land-tax yields; Jiandao's 395,847 and Primorye's ~51,000 in 1910; rice shipped to Japan in 1932; several minor figures' dates.
+- **Open for the author:** with the corrected baseline, the modelled ~3,800–4,200 km in 1932 is 89–98% of the colonial network, not 72–78%.
