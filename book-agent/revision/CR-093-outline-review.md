@@ -171,3 +171,7 @@ The author questioned the 1916 Charter as drafted: Julian is no constitutionalis
 ## Revision 11: the fourth crown (author, 30 November 2026, 18:19)
 
 The author asked why Korea never joins Ka Lōkahi as a fourth crown and whether the idea is floated. Canon never raises it. Recommended and approved as "a good path for the novel": Korea stays out in both senses (a crown under Julian; entry beside Japan as a third party to a two-party Concord), and the idea is raised twice and refused by Koreans — by Yi Kang at the 1927 review, and in public in February 1932 when Japan's army press calls Korea the next fourth crown after British Columbia's request. Korea's signature of Article II answers the rumour. Written into P-14, P-16, C6 and C8 as Revision 11.
+
+## Revision 12: Part C decided (author, 30 November 2026, 18:25)
+
+The author approved P-1 to P-16 together with the proposed material in C6 and C7, and decided the eight remaining points as recommended: (1) Miura acquitted; (2) no separate Korean name for the Charter of 1916; (3) Yi Geon heir, approved "with the deliberate counterweight to Julian and Kahekili" — his 1931 marriage to Matsudaira Yoshiko ties Korea's next emperor to Tokyo; (4) Korea signs Article I too; (5) the famine line at 0.55 koku a head (MODEL); (6) Julian's debt to Cho never in words, shown by accepting the line; (7) Seo Jae-pil trained at Cooper Medical College; (8) Cho Man-sik a former trader who entered a mission school in 1904, his price books from his trading years. Written as Revision 12; Part D is next.
