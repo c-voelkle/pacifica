@@ -2,7 +2,7 @@
 
 **Run:** 30 November 2026, late evening, at the author's request, by a separate reviewer given only the outline (commit `8596a21`), `AGENTS.md`, `master_storyline.md`, `ledger.toml`, the character registry and bible, `canon_facts.toml`, and CR-074, CR-081 (outline), CR-083, CR-085, CR-086, CR-088, CR-090, CR-091, CR-092 and the CR-080 outline. The reviewer did not see `CR-093-outline-review.md`, the Rev 13 canon check or the session notes. Spot-checked afterwards and confirmed: L1941's signatory list, the `by = "PAC"` pledge rows of `C-1932-ARTICLE-I`, `C-1932-THALASSIA`'s parties, and CR-074 F4 at line 181.
 
-**Author disposition:** pending.
+**Author disposition (30 November 2026, 21:37):** Must fix 1: no autopsy and no rumour on the page. Must fix 2: no initials, and Yi Kang never learns of Unsan, since he would not act on it. Must fix 3 and 4 approved as suggested; Must fix 5 and every Should fix and literary note approved. The provisioners' case against scheduling Japan's Korean contracts is to be stated, with Julian's reasons for keeping them, sound and drawn from his worldview. All applied in Revision 15.
 
 ## Verdict
 

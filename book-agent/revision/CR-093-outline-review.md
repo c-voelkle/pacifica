@@ -190,3 +190,19 @@ The author approved the first-principles 1932 outcome and asked for every fix of
 - **Part D rebuilt:** 18 registry entries (437), OPEN envoy and captain, 16 cross-links; ledger 13 amendments (Russia's lapsed guarantee, Unsan to 1947, the cable, KR `owes` rows) and 13 new entries (four bond/credit entries, a private stabilization syndicate, the Wanbaoshan award, the rice proviso); tensions T-1 to T-10; fact changes as `add_person` and three forbidden phrasings (checked with `cr_facts.py preview`: canon lint clean); all four protected intents audited; integration map with correct sections and a storyline-anchor table (preflight's citation check: 0 errors).
 
 Preflight on the outline now reports only the structural errors expected of an outline (no `## Fact changes`, `## Canon tensions`, `## Decisions`, `## Sources` or ledger lists) and the new ledger IDs not yet listed; these clear in `CR-093.md`.
+
+---
+
+## Rev 15 disposition (30 November 2026, late evening)
+
+On the fresh-context review of Rev 14 (`CR-093-outline-canon-check-rev14.md`) and the author's word of 21:37:
+
+- **1888 echo removed:** no autopsy and no poison rumour on the page; Gojong's funeral passes quietly because there is no colony for a rumour to feed on. Seo's Cooper degree keeps no tie to Victoria's case tables; Yi Kang and Julian are no longer paired as "two princes outside the line"; the audit is rewritten.
+- **Kahale's cover:** no "D. K."; Yi Kang never learns of Unsan (the author's rule: a scene only if he acts on it, and he would not). The Soberanes clause now follows L1236's gazette; L1555 and L1265 are cited for why the 1922 reading did not make Kahale public.
+- **Case B completed:** L1941 and L1953 join L1959 and L1895; `C-1932-THALASSIA` gains `KR`; the Article I pledge row runs `by = "PAC"`; `more_quotes` updates noted; Korea added to AGENTS.md's CR-086 paragraph; Seoul consults Tokyo before signing Article I.
+- **Rice line:** triggers at or below 0.55 from the 1932 crop; caps Japan's call at the 1931 level; the call runs autumn 1931 to spring 1932 on a short crop (~15.5M koku); Tokyo's legal objection (1894 rights, Treaty of Seoul art. 5) and Seoul's answer (Korean statute, equal for every exporter).
+- **Julian's choice:** the provisioners' three-part case for leaving Japan's Korean contracts off the schedule, and Julian's five provisioner's reasons for keeping them (the proviso limits a power Korea already has; sellers who are never stripped keep selling; scheduling binds Japan in a glut; a known shortfall can be planned for; the Act's credit abroad).
+- **Agency and scenes:** Cho on the page writing the figure's definition (spring 1932); Korean *Siwidae* officers hold the inner door; Min's letters printed in Seoul first; Kahale buys grain from Cho for Unsan's empty store; the Seoul Suzhou refusal in one line.
+- **Corrections:** Korea's Emperor ratifies; a no-missionaries article and a private Saints' mission; A-12 no longer endorses CR-080; Cho's omission named as Julian's own concealment; "paid" removed; the silk districts named; Min's and Itō's approximate deaths guarded by forbidden phrasings; "Dosan" alias dropped; CR-074 F4 (line 181) and J3 (line 268); the fourth-crown reasons reworded; the guard ends 1905; "the Puʻuloa lease"; Empress noted; 1927 ministers overruled; railway bonds' parties; Hansung's franchise added (14 + 14 ledger entries).
+
+Preflight citation check: 0 errors (49 anchored lines); only the outline's expected structural errors remain.
