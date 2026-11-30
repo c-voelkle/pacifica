@@ -2352,3 +2352,121 @@ year = 1932
 label = "Yokosuka Naval District court-martial tries the 15 May naval conspirators under Japanese law"
 patterns = ['''Yokosuka[^.\n\d]{0,45}court-martial[^.\n\d]{0,30}(?:in|of) (?:summer[–-]autumn |summer )?(?P<year>1[89]\d\d)''', '''(?P<year>1[89]\d\d)[^.\n\d]{0,25}Yokosuka[^.\n\d]{0,35}court-martial''']
 source = "CR-090"
+
+[[person]]
+id = "CT-VANCE-SURVEYOR"
+aliases = ["Daniel Vance", "the surveyor Vance"]
+born = 1858
+born_approx = true
+source = "CR-091"
+
+[[person]]
+id = "CT-MARCUS-III"
+aliases = ["Jack Vance", "Captain Jack Vance"]
+born = 1888
+born_approx = true
+died = 1932
+died_month = "May"
+source = "CR-091"
+
+[[person]]
+id = "CT-SOLEDAD-ESCOBAR"
+aliases = ["Soledad Escobar", "Soledad Escobar de Vance", "Soledad Vance"]
+born = 1828
+born_approx = true
+source = "CR-091"
+
+[[person]]
+id = "CT-PAZ-DIZON"
+aliases = ["Paz Dizon", "Paz Dizon de Vance", "Paz Vance"]
+born = 1862
+born_approx = true
+source = "CR-091"
+
+[[person]]
+id = "CT-VERA-SOKOLOVA"
+aliases = ["Vera Sokolova", "Vera Vance"]
+born = 1897
+born_approx = true
+died = 1931
+died_month = "January"
+source = "CR-091"
+
+[[person]]
+id = "CT-MARTIN-LEE"
+aliases = ["Martin Lee", "Lee Ming-tat"]
+born = 1868
+source = "CR-091"
+
+[[person]]
+id = "CT-GRACE-WONG"
+aliases = ["Grace Wong", "Wong Siu-lan", "Grace Lee"]
+born = 1878
+born_approx = true
+source = "CR-091"
+
+[[person]]
+id = "CT-ANATOLY-PEPELYAEV"
+aliases = ["Anatoly Pepelyaev", "Anatoly Pepelyayev", "Pepelyaev", "Pepelyayev"]
+born = 1891
+died = 1921
+source = "CR-091"
+
+[[person]]
+id = "CT-KHAMIT-TOKHTAMYSHEV"
+aliases = ["Khamit Tokhtamyshev", "Khamit Toktamyshov", "Tokhtamyshev"]
+born = 1890
+died = 1921
+source = "CR-091"
+
+[[person]]
+id = "CT-ALIMKHAN-YERMEKOV"
+aliases = ["Alimkhan Yermekov", "Yermekov"]
+born = 1891
+source = "CR-091"
+
+[[person]]
+id = "CT-HYRUM-MADSEN"
+aliases = ["Hyrum Madsen", "Sergeant Madsen"]
+born = 1854
+born_approx = true
+source = "CR-091"
+
+[[person]]
+id = "CT-YEVGENY-VISHNEVSKY"
+aliases = ["Yevgeny Vishnevsky", "Evgeny Vishnevsky", "General Vishnevsky", "Vishnevsky"]
+born = 1876
+source = "CR-091"
+
+[[event]]
+id = "altai-siding-second-suzhou"
+year = 1921
+label = "Altai Siding safe-conduct betrayal (Second Suzhou) on the Barnaul–Semipalatinsk line"
+patterns = ['''Altai [Ss]iding[^.\n\d,()]{0,35}(?:in|of) (?:spring |Spring )?(?P<year>1[89]\d\d)''', '''(?P<year>1[89]\d\d) Altai [Ss]iding''', '''Second Suzhou[^.\n\d,()]{0,35}(?:in|of) (?:spring |Spring )?(?P<year>1[89]\d\d)''']
+source = "CR-091"
+
+[[forbidden]]
+pattern = '''gas massacre[^.\n]{0,45}Altai|Altai[^.\n]{0,45}gas massacre|gasses[^.\n]{0,30}(?:Japanese )?prisoners'''
+message = "CR-091: The 1921 Altai crisis is the Altai Siding safe-conduct betrayal (Second Suzhou), not a gas massacre of prisoners"
+kind = "fact"
+source = "CR-091"
+
+[[person]]
+id = "CT-CURTIS-IAUKEA"
+aliases = ["Curtis Piʻehu Iaukea", "Curtis Iaukea", "Colonel Iaukea", "Iaukea"]
+born = 1855
+died = 1940
+source = "CR-092"
+
+[[event]]
+id = "julian-unsan-year"
+year = 1904
+label = "Julian Thorne serves incognito as Private David Kahale at Unsan"
+patterns = ['''David Kahale[^.\n]{0,110}Unsan[^.\n]{0,15}(?:(?:in|from|of)\s+(?:February |Feb\.? |spring )?|\(\s*(?:February |Feb\.? |spring )?|(?:February|Feb\.?|spring)\s+)(?P<year>1[89]\d\d)''', '''Unsan[^.\n]{0,60}David Kahale[^.\n]{0,15}(?:(?:in|from|of)\s+(?:February |Feb\.? |spring )?|\(\s*(?:February |Feb\.? |spring )?|(?:February|Feb\.?|spring)\s+)(?P<year>1[89]\d\d)''']
+source = "CR-092"
+
+[[forbidden]]
+pattern = '''(?:Carquinez|the Polytechnic|the examined)[^.\n]{0,20}(?:are|is) called ["“]the tested["”]'''
+message = "CR-092 A1: do not call only the Polytechnic 'the tested'; both Bench and Field are brutal agons"
+kind = "fact"
+source = "CR-092"

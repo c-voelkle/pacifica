@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 89 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 91 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1675,6 +1675,44 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - The Realm's exports of pulp, caustic soda and intermediates to Japan and Japan's fibre exports wait for the next energy and trade workbook rebuild; no figure is set.
+
+### CR-091 — The Vances and the Altai siding: a Field family, Martin Lee and the Second Suzhou (1841–1932)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The Marcus I/II/III numbering is retired (D-1). Marcus Vance I is Caleb's younger, childless brother; his death at Vladivostok in February 1878 ends the regular-army branch (D-6). Caleb marries Soledad Escobar about 1856; their son Daniel Vance (born c.1858) and his son Jack Vance (born c.1888, stable ID CT-MARCUS-III) are a Field family of the companies (D-3, D-4, D-9).
+- Daniel Vance: Keelung (CR-074 C5) and a Customs preventive launch (C6) in 1885; marries Paz Dizon at Cavite in 1886; in the room at Donner, bound by Caleb's silence; Korea 1889–94; the captain of Jambongan in August 1895 (closes CR-074 M8); Cowie's escort at Palatan in April 1898; unarmed Huludao Harbour Trust surveyor 1910–14; the 1916 railway mission, hostage in Petrograd and brought up alive at Kronstadt (D-3).
+- Major-General Martin Lee (born 1868, Placer County), a Taishanese track-foreman's son, Carquinez 1882, Vallejo College 1889, succeeds Soberanes in 1915 as Polytechnic Chief on the Five; second atomic key from 1915; the 1917 halls and Sibert; the Expeditionary Corps, the depots, the Omsk hour with Kolchak and the Siberian line from 1919; opens the seal with Julian in 1927; holds the key in the summer of 1932 (closes CR-086's question). Pure Bench (D-5, D-12). Married to Grace Wong, five children (D-10).
+- Jack Vance is a Pacific Companies railway-escort captain under a capitulation with the Siberian government (activates CR-074 F7 / D-14): Perm beside Pepelyaev, the Volga bridge at Zelenodolsk beside Pepelyaev's riflemen and Tokhtamyshev's Alash cavalry; never one of the Five or Julian's foster brother (D-1, D-3).
+- The 1921 gas attack is retired (Tension 1, amending CR-040 R10: the holdouts are Siberian regionalists and Alash cavalry, no Red remnants). The Altai siding, the Second Suzhou: Pepelyaev and Tokhtamyshev surrender under Jack's company safe-conduct; Lee's 02:00 instruction under Julian's Harbin mandate hands them to Wrangel's gendarmerie; Jack stays rather than withdraw; Yermekov escapes (D-2, D-7).
+- Wrangel keeps his word: a federal field court-martial in closed session, fourteen death sentences, Vishnevsky to a fortress, clemency refused ("I promised you a court, not a pardon"), the gazette printing charge, verdict and sentence only. Julian learns of the safe-conduct the day after the handover and does not invoke it (D-11, D-15). Court interval, presiding general, defences and twelve officers PROPOSED.
+- The cover-up: Jack's false withdrawal report under the Suzhou article, confirmed by the Companies Office board on the Foreign Secretary's minute written at Julian's dictation (Julian's approval), with no finding against the host; the Office's tables count a refusal; the 1921 roll of deeds reads "Captain Jack Vance, Altai siding, 1921: withdrew his company"; Lee's sealed entry; Russia and Alash know, Pacifica hides its paper; Hirohito is not told (D-12, D-15, D-16).
+- Victoria's renunciation in two scenes: Jack's confession at Honolulu; the confrontation, with Julian's answer of the 1904 muster roll and her reply; she hands Jack's papers back ("These are yours to carry") (D-12, D-15).
+- Huludao: Jack as unarmed Harbour Trust superintendent executes the 1931 transport prohibition on the transit board's order with Lee; Vera Sokolova dies January 1931; Elena sent south; in May 1932 Vishnevsky shoots him in the Huludao yard and asks the Chinese railway police for a court; burial in California in June 1932, Madsen's line (D-8, D-10, D-13). Vishnevsky's amnesty, book date, the pass, the life sentence PROPOSED.
+- Sergeant Hyrum Madsen (born early 1854, Ephraim): Black Hawk's safe conduct of 1865, refuses the 1882 examination, Daniel's sergeant at Keelung and in Korea, Unsan 1904, Sacramento instructor and senior instructor, Jack's instructor 1906–07 and 1909–10, Ephraim temple records after 1922. Corporal Ignacio Duarte, named, not registered (D-14).
+- Registry: ten new dossiers (CT-MARTIN-LEE, CT-GRACE-WONG, CT-SOLEDAD-ESCOBAR, CT-PAZ-DIZON, CT-VERA-SOKOLOVA, CT-ANATOLY-PEPELYAEV, CT-KHAMIT-TOKHTAMYSHEV, CT-ALIMKHAN-YERMEKOV, CT-HYRUM-MADSEN, CT-YEVGENY-VISHNEVSKY); OPEN-018-18 and OPEN-016-06 resolved; Tokhtamyshev and Pepelyaev die in 1921 against their historical dates (Tension 3).
+
+**Still open:**
+- The Foreign Secretary's name in 1921.
+- Madsen's death date.
+
+### CR-092 — Two agons and a two-stamp Sovereign: the Bench and the Field, Julian's education and the roll at Sacramento (1886–1932)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Two proofs, the Bench (examination) and the Field (a man's own conduct under fire or hardship before witnesses), earned through the companies, regular service or unofficial frontier proof; headquarters command does not count; two-stamp leaders. Never call only the Polytechnic 'the tested' (D-1, D-11).
+- Sherman is Bench (D-12). Kuroda Kiyotada's Field stamp is OPEN for a later CR.
+- The political compass (Sufficers–Provisioners × Bench–Field) stays reference inside the CR; no storyline change (D-2, D-3, D-7).
+- Julian conducts where Elias built; Colonel Curtis Piʻehu Iaukea (1855–1940) is his teacher in negotiation from 1896 to 1903; the Bench earned on Carquinez's anonymous scripts; his Japanese is the naval party's, with diplomatic French (D-6). Closes the storyline's open slot on his education and Unresolved #13.
+- Unsan, February 1904 – early 1905: Private David Kahale on a twelve-month surveyor-clerk contract with the venture guard; the bridge, the culvert (the senior corporal and a Korean miner dead, the burned forearm, the honest casualty roll) and the timber yard; the prince's year as a doctored-roll vulnerability; the Tokyo year airtight (D-6).
+- Canon tension 1, Case B: service in a licensed venture's guard counts toward a warrant pro rata, and a deed done in one before witnesses goes on the Act's roll of deeds (amends CR-074) (D-14).
+- The 1915–20 vacuum is one of stature: Soberanes and Kiyoshi, the two men both halves trusted personally (D-4, D-9).
+- January 1922 at Sacramento: Madsen reads the year's dead as the Companies Office printed them, pauses and reads 'Private David Kahale, Unsan, 1904' among them (the Sovereign read out), passes over Jack Vance's false entry and resigns in penance and protest; Duarte will not swear alone; Tate's men set the 1904 muster roll beside the gazette; Julian's visit the night before; the Calamba comrade's letters stop (D-8, D-9, D-10, D-11, D-13, D-14).
+- PROPOSED: the roll's layout (D-10); the custom of reading out (D-13); a confirmed Suzhou withdrawal entered as the captain's deed, the 1863 walk-out first (D-14); the festival late in January, Madsen's bequest of Duarte's copy, Victoria's knowledge of Tate's copy, Tate's copy from Duarte's lodge (D-9).
+- Registry: CT-CURTIS-IAUKEA; compass and agon notes on the principal dossiers.
+
+**Still open:**
+- Kuroda Kiyotada's moment under fire before witnesses, and with it his Field stamp (a later CR).
 
 ### Author-approved editorial safeguards
 
