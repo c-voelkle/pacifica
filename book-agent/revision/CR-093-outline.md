@@ -1,6 +1,6 @@
 # CR-093 (outline) — Korea: the sovereign peninsula (1876–1932)
 
-**Status:** PART A DECIDED (Rev 4, 30 November 2026) — All Part A decisions (`A-1` to `A-12`) and all four review confirmations approved by the author, with six final pre-Part B fixes applied. Ready to draft **Part B (socioeconomic layer)** next; **Part C (political and diplomatic timeline, answering `CR-074 OPEN-1`)** and **Part D (cast, ledger, and canon tensions)** follow in order.
+**Status:** PART A DECIDED (Rev 4); **PART B DRAFT (for author decision)** — All Part A decisions (`A-1` to `A-12`) and all four review confirmations locked with the six author fixes. Part B (socioeconomic layer, decisions `S-1` to `S-12`) is drafted below; **Part C (political and diplomatic timeline, answering `CR-074 OPEN-1`)** and **Part D (cast, ledger, and canon tensions)** wait on Part B's decisions.
 **Modeled on:** `CR-081-outline.md` (China: the century's work, 1856–1932).
 **Model scope:** Lightweight standalone `MODEL` table in this CR (author decision: no changes to `finance/Pacifica_financial_model_1846-1932.xlsx` and no Python workbook rebuild).
 
@@ -237,3 +237,129 @@ Part A does not duplicate `CR-080` Part E (which owns the full electric-informat
 - Pujon (Fusen) hydro & Hungnam (Kōnan) complex (Noguchi Shitagau / *Chosen Chisso*, 1926–32; first 65 MW unit Nov 1929): JIIA and industrial history summaries.
 - *Kyŏngbang* (Kyongsong Spinning, Oct 1919, adding 4,000 spindles in 1930–32) & *Chosen Spinning* (*Chōbō*, Busan 1917, Jan 1930 strike of 2,270+ workers): Eckert (1991) and industrial labour histories.
 - Korean Morse (Kim Hak-woo, 1888) and Hangul typewriter (1914): National Hangeul Museum (also cited in `CR-080-outline.md`).
+
+
+---
+
+## B. The socioeconomic layer (draft for author decision)
+
+Built on Part A as locked (Rev 4) and on canon's technology and partner baseline: `CR-052` (electricity, hydro, motor vehicles), `CR-074` (Pacific Companies), `CR-077` (cards, Office methods), `CR-078` (wire, warnings compact, wireless, broadcasting), `CR-079` (film, newsreels, sound), `CR-080` Part E (Hangul & the machine), `CR-081` (China), `CR-085` (Japan & Kamchatka), and `CR-090` (1923 Kantō). Decisions are numbered **S-1 to S-12** to keep them apart from Part A's `A-1` to `A-12`. Historical baselines carry *Hist.* (sources at the end of Part B); unmodeled figures carry `MODEL`.
+
+### B0. What Part A and canon's technology already decide
+
+- **The two-leg fiscal frame (`A-9`, `A-12`):** Lean years (`1905–16`) on *Haegwan* Customs (~1–4M won/yr) give way after the **1908–16 card-tabulated cadastral survey + statutory Land Tax Reform** to ~12M won/yr in land tax, funding schools, river levees, rural credit, and sovereign buybacks from the late 1910s.
+- **The double rice squeeze (`A-1`, `L1809`):** Domestic rice per head **still falls from ~0.70 *koku* (1920) to ~0.55–0.60 *koku* (1932)** — better than colonial history's ~0.45–0.50 *koku*, yet leaving villages eating **barley** while landlords sell rice to Japan and Manchuria.
+- **Four channels bringing technology into Korea:** Not Pacifican-owned plants, but Korean sovereign and private institutions: (1) *Haegwan* Customs, harbour boards, and the **1908–16 Card Cadastre / Census Office**; (2) **Korean National Railways** and sovereign Korean Telegraph & Post (`A-5`, `A-12`); (3) Korean municipal utilities and native/Japanese mills (`A-7`, `A-8`); and (4) **skilled Koreans educated in Japan and Pacifica** (`L1055`), plus Hangul publishing and radio (`CR-080` E2).
+- **Card scale (`MODEL`):** Korea has Hollerith/Office card and relay installations only — none of `CR-077`'s stored-program machines — roughly **8–15 installations by 1932** at the Land Survey / Census Bureau, *Haegwan* Customs, Bank of Korea, Korean National Railways, and the Finance Ministry.
+
+---
+
+### B1. Disasters, cities, and the post-1908 business class (`S-1`)
+
+#### 1. Disasters and river works
+- **History:** Korea avoided China's multi-million-death famines in this period, but suffered devastating river floods — above all the **Eulchuk Great Flood of July 1925 (*Eulchuk-nyeon daehongsu*)**, when successive typhoons drove the Han, Nakdong, and Geum rivers over their banks, submerging large parts of Seoul and burying lowland paddies in sand (*Hist.*).
+- **Proposal (`S-1`, MODEL):** Because Korea joins the **1897 Warnings Compact (`C-1897-WARNINGS`, `A-6`)** through *Haegwan* lighthouses, sovereign river gauges on the Han and Nakdong, and early Korean radio (`S-9`), storm warnings evacuate riverbanks ahead of the July 1925 flood, cutting drownings roughly in half compared to history — **yet the flood still destroys crops and lowland suburbs**, forcing Seoul's Assembly to fund Han and Nakdong embankments and emergency rail relief out of the post-1916 land-tax leg.
+
+#### 2. Cities and the older merchant founders (`A-8` handoff)
+- **History (1930 census):** Seoul (*Keijō*) ~300–350k, Busan ~130–150k, Pyongyang ~120–140k, Daegu ~100k; ~5–6% in major cities.
+- **Proposal (`S-1`, MODEL):** Roughly **7–9% in major cities by 1932**: **Seoul ~400–450k** (sovereign capital, ministries, Hangul publishing/radio, card offices, Yeongdeungpo mills), **Pyongyang ~150–170k** (northern commercial, rubber, and Protestant hub), **Busan ~140–160k** (Japan gateway, Mitsui *Chōbō* mill, capped Japanese ferry depot), **Daegu ~100–110k**, **Incheon ~80k**, and **Wonsan ~60k** (Hamgyong rail junction and depot).
+- **Older merchant founders of the post-1908 wave (`A-8` handoff, *Hist.*):** Before **Kim Seong-su** founds *Kyŏngbang* in 1917–18 and **Kim Yeon-su** runs it from 1921, three real older Korean entrepreneurs carry the **1908–16 commercial-code wave** (candidates for Part D):
+  - **Yi Seung-hun (1864–1930):** North Pyongan merchant-industrialist (brassware, Pyongyang porcelain works in 1908, founder of **Osan Academy** in 1907 *Hist.*).
+  - **Pak Seung-jik (1864–1950):** Seoul Baeogae cloth merchant (*Pak Seung-jik Store*, 1896 *Hist.*, modernizing into wholesale textiles and consumer goods).
+  - **Han Sang-ryong (1880–1947):** Managing director of **Hanseong Bank** (~1910 *Hist.*) — a shrewd, Japan-friendly Korean financier who represents the accommodationist wing of Seoul's commercial elite (keeping Korean business politics realistic, not monolithically nationalist).
+
+---
+
+### B2. The village: the 1908–16 cadastre, tenancy, and the barley table (`S-2`, `S-3`)
+
+| Item | Colonial History (*Hist.*) | Canon Proposal (`S-2`, `S-3`, MODEL) |
+|---|---|---|
+| **Tenure & cadastre** | Colonial Land Survey (1910–18) codified single-owner titles, stripped customary cultivation rights (*doji*), transferred public/royal lands to the Oriental Development Company; by 1932 (*Chosen no Kosaku Kanko*) **50–55%+** of farm households were pure tenants and ~18% owner-cultivators | **S-2:** Sovereign **1908–16 card-tabulated cadastre (`A-12`)** avoids colonial expropriation, keeps former royal/public lands (*yeoktunto*) in Korean state leaseholds sold on instalment to cultivators, and records proven customary tenure — keeping **pure tenants lower (~35–42% by 1932) and owner-cultivators higher (~25–30%)**, with ~30–35% part-owners. **Does NOT abolish landlordism:** southern *yangban* families still own the richest paddy |
+| **Rent & the barley table** | Standard crop-share rent **≥50%** (*kosakuryo*) plus hidden levies; 45%+ rice drained to Japan; tenants forced onto Manchurian millet | **S-2:** Rents still run **45–50%** across the southern paddy provinces. As domestic rice/head falls from ~0.70 *koku* (1920) to **~0.55–0.60 (1932)** (`A-1`), landlords sell rice to Japan and Manchuria while tenants eat **barley** (*bori-gogae* — the spring "barley hump"). **Rural tenancy disputes erupt in the late 1920s**, forcing a fierce fight in Seoul's Assembly over a **40% rent-cap and written-lease Tenancy Bill** (watered down by the landlord bloc into county mediation boards by 1931–32 — leaving rural unrest very much alive!) |
+| **Rural credit & pumps** | *Geumyung Johap* (colonial Financial Associations) trapped distressed peasants in high-interest debt and foreclosure | **S-3:** Sovereign **Agricultural Credit Cooperatives** (*Nongchon Geumyung Johap*, reformed after the 1925 flood on Bank of Korea & Postal Savings credit) lend for **Columbia/Tacoma fertilizer (`L1627`, `L1794`)** and small electric/oil-engine pumps in the Nakdong/Geum valleys; daily grain-price reports on Korean radio (`S-9`) trim broker margins, though poorer tenants still borrow from landlords |
+
+---
+
+### B3. Labour: mills, strikes, and the Kamchatka contracts (`S-4`)
+
+- **History:** Young Korean women (*yeogong*) formed the bulk of spinning and rubber-shoe mill hands under grueling 12–14 hour shifts and sharp Korean-vs-Japanese wage gaps. Major strikes erupted in **January 1930 at Mitsui's Busan *Chosen Spinning* (*Chōbō*, 2,270+ workers)** and in **May 1931 among Pyongyang rubber-shoe workers** (led by **Kang Ju-ryong's** famous rooftop sit-in atop Eulmildae Pavilion *Hist.*).
+- **Proposal (`S-4`, MODEL):**
+  - **Two-tier factory floor (~350,000–450,000 modern factory and mine workers by 1932, `A-8`):** Mirrors China (`CR-081` S-7). Pacifican-financed or licensed ventures (Unsan mine, municipal power plants, card offices, railway workshops bought on Pacifican credit) carry **audited payrolls, direct wage payment, no debt bondage, and minimum age 14**. **Neither Mitsui's Busan mill nor native Korean textile/rubber firms are bound by that article** until Seoul passes a contested, loosely enforced **Factory Act (~1929)** over manufacturer objections.
+  - **Real strikes in a sovereign Korea:** Because native capitalists (*Kyŏngbang*, Pyongyang rubber shops) and Japanese branch mills (*Chōbō*) both squeeze young women workers during the 1930–31 slump, **real labour strikes still hit Busan's Mitsui mill (1930) and Pyongyang's rubber factories (1931, keeping Kang Ju-ryong in the historical notes!)** — proving that Korean independence does not erase class friction.
+  - **Kamchatka Company contract labour (`C-1927-KAMCHATKA-CO`, `L1757`):** Roughly **15,000–25,000 seasonal Korean cannery, fishery, and timber workers** travel north each year on paid, directly managed contracts overseen jointly by **Tokyo, Seoul, and Thalassia** (`L1757`), sending home wired remittances through the Postal Savings system — a concrete test of tri-capital labour oversight.
+
+---
+
+### B4. Four migration streams: Manchuria, Enkaishū, Japan, and Pacifica (`S-5`, `S-6`, `S-7`)
+
+| Stream | Colonial History (*Hist.*) | Canon Proposal (`MODEL`) | Political / Story Payoff |
+|---|---|---|---|
+| **Manchuria & Jiandao (`S-5`)** | ~396,000 Koreans in Jiandao (76% of district) and **~800,000–1,000,000** across Manchuria by 1930–31, legally treated as Japanese subjects | **~600,000–750,000 by 1931** (~300–350k in Jiandao) — slightly smaller than history (no colonial dispossession wave), still driven by northern land hunger and Korean wet-rice skill. Governed under a **bilateral Sino-Korean Consular & Land-Lease Convention** as Korean nationals | Directly grounds **July 1931 Wanbaoshan (`L1823`)**: a real irrigation quarrel between Korean settlers and Chinese farmers handled by sovereign China and Korea before Japan and Pacifica (the 1894 guarantors), denying Japan's army any pretext |
+| **Enkaishū / Urajio (`S-6`, `T-5`)** | ~51,000 Koreans in Russian Primorye (1910) → ~106,000–170,000 (1926); deported by Stalin to Central Asia in 1937 | **~120,000–160,000 Koreans living inside Japanese Enkaishū (`L1098`) by 1932** — never deported (no Soviet state after 1920), part of `L1557`'s *"mixed frontier society whose Russian, Buryat, Chinese and Korean inhabitants retain interests of their own"*. Korean-born migrants hold Korean consular papers; Enkaishū-born children may opt for Japanese municipal subjecthood | Live cross-Tumen family and tax/school friction between Seoul and Tokyo's Enkaishū authorities (`T-5`); links naturally to the Hamgyong–Tumen railway (`A-5`) |
+| **Japan proper (`S-6`)** | ~2,500 (1910) → ~40,000 (1920) → **~419,000 (1930)** cheap colonial labour; ~6,000+ killed in Sept 1923 Kantō massacre | **Far smaller and more skilled/commercial: ~120,000–160,000 by 1932** (students at Waseda/Kyoto/Tokyo, merchants, technicians, and voluntary dock/mill workers under reciprocal treaty entry). **No Sept 1923 Kantō massacre (`L1606`):** Korea's legation in Tokyo and verified battery-radio broadcasts block massacre rumours | Shows what sovereignty changes in everyday dignity while keeping real cultural/student gravity toward Japanese universities (Kim brothers, lawyers, engineers) |
+| **Hawaiʻi & Pacifica (`S-7`)** | **6,747 Koreans** reached Hawaiʻi in 1903–05 before the Japanese protectorate halted emigration; ~5,000–6,500 in Hawaiʻi by 1920–30 | **No 1905 cutoff:** steady, modest migration continues under **Hawaiʻi's own entry rules** (`CR-081` S-2) plus Pacifican recruitment of skilled Koreans and Polytechnic scholars (`L1055`). **~60,000–90,000 Korean-origin Pacificans by 1932** (tiny beside 5.8M Japanese and 4.8M Chinese Pacificans, concentrated in Oʻahu, the Bay Area, and Sacramento) | Feeds remittances by wire and trains engineers/card order-writers without turning Pacifica's story into another diaspora arc (`CR-037`) |
+
+---
+
+### B5. Schooling, Hangul literacy, press, radio, and cinema (`S-8`, `S-9`, `S-10`)
+
+*Directly sets the social floor for `CR-080` Part E (`E2`, `E4`, `X-4`).*
+
+| Item | Colonial History (*Hist.*) | Canon Proposal (`MODEL`) |
+|---|---|---|
+| **Literacy & schooling (`S-8`)** | 1930 census: **~70–78% adult illiteracy** (~36% male, <10% female literacy) under restricted colonial Japanese-language schooling | **Hangul is the national school and official script** (standardized by **Ju Si-gyeong**, 1876–1914, and his Korean Language Society successors, `CR-080` E2). Post-1916 land-tax funding expands public primary schools, converts village *seodang*, and backs night literacy drives: by **1932, ~55–60% of men and ~25–30% of women are Hangul-literate (~40–45% overall adult literacy — roughly double colonial history)**. Japanese remains a widely taught commercial/technical second language in secondary schools alongside English |
+| **Wire press & radio (`S-9`)** | Restricted colonial press (*Dong-A Ilbo*, *Chosun Ilbo* licensed 1920 under heavy censorship); **JODK** (Feb 1927) had only **~20,000 subscribers by 1932** (mostly Japanese; no dedicated Korean channel until 1933) | Following **Seo Jae-pil's** all-Hangul *Tongnip Sinmun* (1896 *Hist.*), sovereign Korea develops a sharp, noisy Hangul wire press fed by **~1910 Hangul teleprinters (`A-12`)**. **Korean Broadcasting Corporation (*Daehan Bangsong*, ~1924–25)** — a Korean state/public-chartered network on Pacifican transmitters at the one royalty (no Pacifican ownership, mirroring `CR-081` S-12) — broadcasts **in Korean from day one** (grain prices, storm warnings, Hangul lessons, Assembly debates, *pansori*/music): **~80,000–120,000 private sets (4–6× JODK) and ~3,000–5,000 village/county listening points**, reaching **~20–25% of Koreans monthly by 1932** |
+| **Cinema (`S-10`)** | Silent **Na Un-gyu's *Arirang* (Oct 1926)** — an anti-colonial allegory of Japanese police torture after March 1st; first Korean talkie only in 1935 | Korean studios license Pacifican sound-film equipment at the one royalty in the **mid-1920s**. **Na Un-gyu** still anchors Korean realist cinema, but without a 1919 anti-colonial rising, his landmark late-1920s films bite into **sovereign Korea's own raw nerves**: the rice-export/barley-table squeeze, Shibusawa's trams in Seoul, and northern railway life. Korea may set modest screening quotas against Pacifican and Japanese imports (`CR-081` S-13) |
+
+---
+
+### B6. Women's employment, education, and civil society (`S-11`, `S-12`)
+
+#### 1. Women in card rooms, exchanges, campuses, and mills (`S-11`)
+- **History:** Ewha Hakdang (1886; college department 1910), **Esther Park / Kim Jeom-dong** (1876–1910, first Korean woman physician, 1900), and **Kim Hwal-lan (Helen Kim, 1899–1970)** (Ewha 1918; first Korean woman PhD in 1931 *Hist.*), alongside a massive low-wage female workforce (*yeogong*) in textile and rubber mills.
+- **Proposal (`S-11`, MODEL — parallel to `CR-081` S-18):**
+  1. **Card rooms, exchanges, and typing pools:** Because Hangul is a 24-letter alphabet (`CR-080` E2), Korea's **8–15 card installations** (Land Survey/Census, *Haegwan*, Bank of Korea, Korean National Railways), municipal telephone exchanges, Hangul typing pools, and *Daehan Bangsong* radio studios employ **~8,000–12,000 examined Korean women by 1932** (initial order-writers trained at Pacifica's Office school and via Korean-Pacifican alumnae) — far higher per capita than China's 10–20k out of 500M!
+  2. **Higher education & professions:** **Ewha College** (alongside Seoul's national normal/medical schools and Pacifican Polytechnic scholarships on open examination, `CR-037`) trains women teachers, nurses, physicians, and administrators; **Kim Hwal-lan** still earns her doctorate by 1931 and leads Ewha's expansion.
+  3. **The class divide among Korean women:** Beside ~8–12k office/card-room "New Women" (*sin yeoseong*), **~120,000–150,000 young Korean women work in spinning, rubber, and rice-processing mills (`S-4`)** — generating both Confucian backlash against women in public offices and sharp working-class resentment toward elite reformers.
+
+#### 2. Religion, schools, and sovereign civil society (`S-12`)
+- **Canon & History:** `CR-074` (I9) notes: *"A Saints' company in Korea tempts missionaries to follow it."* Historically, **Pyongyang** became East Asia's densest Protestant center (1907 Revival; Presbyterian/Methodist schools like Osan and Ewha), alongside **Cheondogyo** (the modernized indigenous Donghak church under Son Byeong-hui) and Korean Buddhism.
+- **Proposal (`S-12`):** Sovereign Korea keeps religious toleration under constitutional law. **Protestant schools** (Presbyterian/Methodist, joined by a small **Pacifican Saints' mission** that follows the 1888–1905 Seoul guard company, `CR-074` I9, staying modest and school/medical-focused) flourish in Pyongyang and Seoul; **Cheondogyo** turns its deep rural network into **tenant cooperatives, Hangul night schools, and agrarian-reform politics** (channeling the barley-table grievance into Assembly petitions and rural strikes rather than an underground 1919 anti-colonial rising!).
+
+---
+
+### B7. Decisions for Part B (`S-1` to `S-12`)
+
+| # | Decision | Recommendation (draft) | Key link / constraint |
+|---|---|---|---|
+| **S-1** | Disasters, cities & post-1908 founders | July 1925 **Eulchuk Flood** warnings cut drownings via `C-1897-WARNINGS` yet force post-1925 Han/Nakdong levee spending; **7–9% in major cities** (Seoul ~400–450k, Pyongyang ~150–170k, Busan ~140–160k); older founders **Yi Seung-hun**, **Pak Seung-jik**, **Han Sang-ryong** carry the post-1908 commercial wave (`A-8`) | Feeds Part D cast; keeps Korean elites ideologically mixed |
+| **S-2** | Cadastre, tenancy & the barley table | Sovereign 1908–16 cadastre keeps pure tenancy lower (**~35–42%** vs. 50–55%+ colonial) and owner-cultivators higher (~25–30%), **yet rents stay 45–50%**; as domestic rice/head falls to ~0.55–0.60 *koku* (`A-1`), tenants eat **barley** while landlords export rice — triggering late-1920s tenancy disputes and a watered-down Assembly mediation bill | Directly carries Part A Fix #3 into real domestic class politics |
+| **S-3** | Rural credit & irrigation pumps | Reformed sovereign **Agricultural Credit Cooperatives** (backed by Bank of Korea & Postal Savings after 1925 flood) finance Columbia/Tacoma fertilizer (`L1627`, `L1794`) and valley pumps; daily radio grain prices trim broker margins | Keeps villages improving without erasing landlord power |
+| **S-4** | Labour, strikes & Kamchatka contracts | Pacifican-credit works carry audited-payroll/age-14 labour article (`CR-081` S-7); native mills and Mitsui's Busan *Chōbō* do not until a weak ~1929 Factory Act — so **1930–31 Busan textile & Pyongyang rubber strikes still occur** (*Kang Ju-ryong* in notes); **15–25k seasonal Kamchatka workers** under tri-capital oversight (`L1757`) | Preserves authentic working-class conflict in sovereign Korea |
+| **S-5** | Manchuria & Jiandao migration | **~600–750k Koreans in Manchuria by 1931** (~300–350k in Jiandao) as sovereign Korean nationals under a bilateral Sino-Korean Consular & Land-Lease Convention | Sets up **July 1931 Wanbaoshan (`L1823`)** cleanly |
+| **S-6** | Enkaishū (`T-5`) & Japan proper | **~120–160k Koreans in Japanese Enkaishū** (`L1098`, `L1557`, never deported; dual consular/municipal friction); **~120–160k in Japan proper** (far smaller, skilled/student-weighted vs. 419k colonial); **no Sept 1923 Kantō massacre (`L1606`)** | Reconciles `T-5`, `L1557`, and `L1606` cleanly |
+| **S-7** | Hawaiʻi & Pacifica migration | No 1905 protectorate cutoff; **~60–90k Korean-origin Pacificans by 1932** under Hawaiʻi's entry rules (`CR-081` S-2) + skilled/Polytechnic recruitment (`L1055`); wired remittances without becoming a diaspora-centered arc (`CR-037`) | Supplies technical/card-room bridge back to Seoul |
+| **S-8** | Schooling & Hangul literacy | Hangul national script (**Ju Si-gyeong**); post-1916 land-tax primary schools + *seodang* reform lift adult literacy to **~40–45% by 1932 (~55–60% male, ~25–30% female)** — roughly double colonial 1930 *Hist.*; Japanese kept as commercial/technical second language | Core engine for `CR-080` Part E |
+| **S-9** | Hangul wire press & broadcasting | Uncensored/contested Hangul wire press on **~1910 Hangul teleprinters** (**Seo Jae-pil** lineage); Korean state/public **Daehan Bangsong (~1924–25)** on Pacifican transmitters (no Pacifican ownership), **~80–120k sets + 3–5k listening points (20–25% monthly reach)** | Mirrors `CR-081` S-12; ~4–6× colonial JODK |
+| **S-10** | Cinema | Sound film at one royalty from mid-1920s; **Na Un-gyu** directs realist social cinema (barley-table squeeze, Seoul trams, northern rail) rather than underground anti-colonial allegory | Grounded cultural mirror of Part A/B's real tensions |
+| **S-11** | Women's employment & education | **~8–12k examined Korean women** in 8–15 card rooms, telephone exchanges, Hangul typing pools, and radio studios by 1932, alongside **~120–150k female mill workers**; **Ewha** & **Kim Hwal-lan** (PhD 1931) anchor higher education | Mirrors `CR-081` S-18 at higher per-capita density |
+| **S-12** | Religion & civil society | Constitutional religious toleration: Protestant schools (Pyongyang/Seoul) + small **Pacifican Saints' mission (`CR-074` I9)**; **Cheondogyo** channels southern tenant/barley-table grievance into cooperatives and Assembly politics | Answers `CR-074` I9 and replaces anti-colonial conspiracy with sovereign domestic politics |
+
+**Tradeoffs that cannot be avoided (Part B)**
+1. **Landlords vs. tenants inside a sovereign Assembly.** Without a colonial villain to blame, the 45–50% rent and rice-vs-barley squeeze pits Korean *yangban* Assemblymen directly against Korean tenants and Cheondogyo organizers — creating the central left-right fracture of Part C's domestic politics.
+2. **Enkaishū Koreans (`T-5`).** Keeping ~120–160k Koreans inside Japanese Enkaishū avoids Stalin's 1937 deportation, but creates a permanent cross-Tumen friction over municipal taxes, Hangul schooling, and loyalty between Seoul and Urajio.
+3. **Sovereign strikes.** Without the *Kaisaryō* or colonial police bans, Korean workers organize earlier — hitting both Mitsui's Busan mill and native heroes like *Kyŏngbang* and Pyongyang rubber firms during the 1930–31 slump.
+4. **High Hangul literacy and prickly nationalism.** A 40–45% Hangul-literate public wired by teleprinters and radio (`S-8`, `S-9`) makes every Japanese depot compound (`A-5`), tram fare (`A-7`), customs assessor (`A-9`), and Wanbaoshan incident (`S-5`) an instant nationwide political storm — narrowing Seoul's cabinet room to compromise with Tokyo.
+5. **The "New Women" divide.** Rapid entry of educated women into card rooms and exchanges (`S-11`) sparks Confucian pushback while leaving working-class *yeogong* mill hands largely untouched by elite gains.
+
+**For Part C (political & diplomatic timeline, next after Part B approval):**
+- 1878–80 Pacifican treaty (`C-1878-KR-TREATY`), 1882–87 neutrality & Port Hamilton (`C-1887-KR-GUARANTEE`), and 1888 Seoul guard treaty (`C-1888-CAPITULATION-KOREA`).
+- **1894–95 war & `CR-074 OPEN-1`:** exact mechanics of **Queen Min's survival in October 1895** and the Seoul Pacific Company's part (without violating the Act's neutrality/stand-down rule!).
+- 1897–1904 Gwangmu constitutional turn, 1905 Urajio / `C-1905-KR-JP-RIGHTS` instrument & end of the Seoul guard treaty, no 1910 annexation, Gojong's 1919 death & Sunjong's constitutional monarchy, party politics (landlord/merchant conservatives vs. Cheondogyo/agrarian reformers vs. Pyongyang Christian modernizers), Wanbaoshan (July 1931), and Korea's relationship to the August 1932 Final Act (`T-2`).
+
+**Sources outside the five reference works (Part B)**
+- Tenancy, 50%+ rent, *Chosen no Kosaku Kanko* (1932), *Geumyung Johap*, and the July 1925 Eulchuk Great Flood (*Eulchuk-nyeon daehongsu*): Gragert (1994), Brill agrarian histories, and Seoul metropolitan archives.
+- 1930 Korean census literacy (~70–78% illiteracy, steep gender gap), JODK Seoul Broadcasting (Feb 16, 1927; ~20,000 subscribers by 1932; Korean channel 1933), and Na Un-gyu's *Arirang* (Oct 1, 1926): UNESCO, *Korea Times*, and Korean film histories.
+- Migration baselines (Manchuria ~800k–1M & Jiandao ~395,847 in 1931; Primorye ~51k in 1910 → ~106k–170k in 1926; Japan proper ~40k in 1920 → ~419k in 1930; Hawaiʻi 6,747 in 1903–05): Stanford, Brill, University of Hawaiʻi, and Portland State demographic summaries.
+- Older Korean business founders (Yi Seung-hun 1864–1930 / Osan Academy 1907; Pak Seung-jik 1864–1950 / 1896 store; Han Sang-ryong 1880–1947 / Hanseong Bank ~1910): Korean biographical and banking histories.
+- Urban populations (1930: Seoul ~300–350k, Busan ~130–150k, Pyongyang ~120–140k, Daegu ~100k), Ewha (1886 / college 1910), Kim Hwal-lan (1899–1970, Ewha 1918, Columbia PhD 1931), and 1930–31 female factory strikes (Busan *Chōbō* Jan 1930; Pyongyang rubber strike / Kang Ju-ryong 1931): University of Washington, Boston University, and colonial labour histories.
