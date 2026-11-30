@@ -206,3 +206,11 @@ On the fresh-context review of Rev 14 (`CR-093-outline-canon-check-rev14.md`) an
 - **Corrections:** Korea's Emperor ratifies; a no-missionaries article and a private Saints' mission; A-12 no longer endorses CR-080; Cho's omission named as Julian's own concealment; "paid" removed; the silk districts named; Min's and Itō's approximate deaths guarded by forbidden phrasings; "Dosan" alias dropped; CR-074 F4 (line 181) and J3 (line 268); the fourth-crown reasons reworded; the guard ends 1905; "the Puʻuloa lease"; Empress noted; 1927 ministers overruled; railway bonds' parties; Hansung's franchise added (14 + 14 ledger entries).
 
 Preflight citation check: 0 errors (49 anchored lines); only the outline's expected structural errors remain.
+
+---
+
+## Rev 16 disposition (30 November 2026, 21:55)
+
+The author asked whether the 0.55 line was the best solution for the Concord and its century plan or baked-in story shrapnel. Answer given: mostly shrapnel. It was born in Rev 8 as a reservation against an Article II obligation Korea never had, survived the canon check by being moved into Japan's contracts, and Julian's July choice was then built to justify it. On the merits a provisioner would oppose a published export floor inside a guaranteed contract, since the century plan needs sellers to export in bad years; and Korea's rice matters little to the Realm. The author approved the alternative.
+
+Applied in Rev 16: the **Rice Reserve Law** (spring 1932) revives Joseon's ever-normal granary (*sangpyeongchang*) on the printed table: it buys below a published Busan price floor (the 1930 glut) and releases at cost below a published retained-rice line (MODEL ~0.60; target stock ~1.5M koku), financed by granary bonds (new ledger entry `C-1932-KR-RICE-RESERVE-BONDS`, replacing `C-1932-KR-JP-RICE-PROVISO`). Landlords and tenants both vote for it; Cho writes the table's definitions on the page; no contract is touched, so Japan's contracts are scheduled as written (L1953 amended as L1849 implies). Removed: the export line, Tokyo's legal objection, the proviso and Julian's July decision. Julian is not told of the reserve; the 1905 rhyme (Unsan's empty rice store, the grain bought from Cho) belongs to the reader. Preflight citation check: 0 errors.
