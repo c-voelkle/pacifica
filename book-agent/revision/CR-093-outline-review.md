@@ -220,3 +220,17 @@ Applied in Rev 16: the **Rice Reserve Law** (spring 1932) revives Joseon's ever-
 ## D-1 to D-5 approved; CR-093.md drafted (30 November 2026, 22:01 onward)
 
 The author approved D-1 to D-5 and asked for the formal CR. `CR-093.md` (revision 1) compiles outline Rev 16 into the template: the decided content by layer (A1–A6), the storyline text with its places and labels (A7), impact notes, set pieces, the ledger lists (14 amended, 14 new, no new parties), the registry (18 new, 16 notes), Tension 1 (Korea at Thalassia, Case B), the fact changes, decisions and sources. `preflight.py --draft` exits 0; its 18 warnings are the registry additions, which land with the registry at integration. `cr_facts.py preview`: canon lint clean; the only finding on the draft is the forbidden pattern's own text inside the fact-changes block. Sources are carried from the outline and still need URLs before integration.
+
+## Source check of CR-093 (30 November 2026)
+
+Andi asked (22:13): "Please check the sources and ensure historical accuracy." Every dated or numbered *Hist.* claim in `CR-093.md` was checked against a web source; the `## Sources` section now gives each claim's status (verified, partly verified, corrected, not rechecked) with a URL or a full citation.
+
+Corrections applied:
+
+1. Min Yeong-hwan: Gojong's maternal cousin (son of Min Gyeom-ho) and, by the Min clan's reckoning, Queen Min's nephew. `A7` Treaty of Seoul passage and the outline's cast row.
+2. Yi Kang: kept abroad by the Queen's distrust of a grown prince not her son, not by hostility to his mother (Lady Jang; the Queen backed his title in 1891). `P-11`. This also keeps CR-093 clear of a rival-mother expulsion (`T-9`).
+3. The cold summer of 1931 hit Tōhoku and Hokkaidō; it is not documented as the cause of Korea's smaller 1931 crop. `P-16` now separates the two; the 1930 record crop (19.18M *koku*) and the 1926–31 price fall (−56%) are added as *Hist.*
+4. Korean emigrants to Hawaiʻi 1903–05: ~7,200–7,400 (7,226 in Patterson), not 6,747. Outline.
+5. The Japanese-run bank of 1909 was the Bank of Korea, renamed the Bank of Chōsen in 1911. Outline.
+
+Partly verified: Pujon's commissioning (1929, 4 × 32.4 MW) but not "first 65 MW unit, Nov 1929"; a 1930 Busan spinning strike but not its month or size; Sunjong's death day (24 vs 25 April; the CR uses the month only). Preflight after the edits: 0 errors, 18 expected registry warnings.
