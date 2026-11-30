@@ -260,3 +260,7 @@ Andi supplied Gragert's book. It has no annual land-tax yields, so the drafted "
 ### Colonial land tax around 1932 (30 November 2026, 22:47)
 
 Found: the Government-General's fiscal-1930 revenue papers estimate the land tax at 15,291,622 yen (+50,692 on 1929). The jump from ~11.6M (1920) comes from the March 1922 rate rise from 13/1000 to 17/1000, which Gragert's "rate never changed" (pp. 116–117) misses; the provinces also levied a surcharge (60 sen per yen in 1927). The table's colonial column is now ~15 (was ~12–15); the model's ~14–16 is about equal to the colonial national land tax. The 1932 outturn itself (*Tōkei nenpō*) was not found online.
+
+### The Land Tax Amendment of 1923 (30 November 2026, 22:53)
+
+Andi chose option 1: the Assembly raises the land-tax rate by about a third in 1923 (mirroring the colonial 13/1000 → 17/1000 of March 1922), because the Gyeongbu bonds and the 1920s branch-line credit rest on the land tax. The landlord-merchant Conservatives resist; the line-up and margin are OPEN. Written into `CR-093.md` (`A-12` bullet, `P-13`, the §33 "Korea in the 1920s" passage, decision D-7, the OPEN list) and the outline (`F2` note, P-13, `MODEL` table). The 1932 land tax stays at ~14–16M won.
