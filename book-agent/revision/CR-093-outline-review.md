@@ -264,3 +264,5 @@ Found: the Government-General's fiscal-1930 revenue papers estimate the land tax
 ### The Land Tax Amendment of 1923 (30 November 2026, 22:53)
 
 Andi chose option 1: the Assembly raises the land-tax rate by about a third in 1923 (mirroring the colonial 13/1000 → 17/1000 of March 1922), because the Gyeongbu bonds and the 1920s branch-line credit rest on the land tax. The landlord-merchant Conservatives resist; the line-up and margin are OPEN. Written into `CR-093.md` (`A-12` bullet, `P-13`, the §33 "Korea in the 1920s" passage, decision D-7, the OPEN list) and the outline (`F2` note, P-13, `MODEL` table). The 1932 land tax stays at ~14–16M won.
+
+Line-up approved (22:55): the Civic-Modernizers and Han Sang-ryong's bankers carry the 1923 amendment against the landed Conservatives; the margin stays OPEN.
