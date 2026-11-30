@@ -81,7 +81,7 @@ The author prefers historical figures to invented ones. Two candidates fit Part 
 # Review — Part C (political and diplomatic timeline, P-1 to P-16)
 
 **Reviewed:** 30 November 2026, about 13:10. **Self-review** of the outline at commit `8fb8d13`, checked against `master_storyline.md`, `commitments/data/ledger.toml`, `CR-074.md`, `CR-091.md` and `AGENTS.md`. Written to the repository so that it is not lost: an earlier review of Part C, given in a chat thread, could not be recovered.
-**Author disposition:** pending.
+**Author disposition (30 November 2026, 15:30):** fixes to P-5, P-10, P-11 and P-16 and the recommended approvals written into the outline as Revision 8, with the answers on the 1916 Charter and Julian's Unsan thread (outline C6) and the set pieces (outline C7). The author changed one point: Julian does not refuse advisers for the Charter; he sends a mission under Iaukea instructed to listen and observe and to help shape something Korean, not a copy of Meiji or Pacifica (outline P-10).
 
 ## Verdict
 
