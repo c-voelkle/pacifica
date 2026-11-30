@@ -256,3 +256,7 @@ Andi: "I would say trim it. Can you please proceed to check the remaining source
 ### Gragert checked (30 November 2026, 22:38)
 
 Andi supplied Gragert's book. It has no annual land-tax yields, so the drafted "~6.6M yen (1910) → ~12.1M (1918)" was misattributed. Korean fiscal histories give ~6.25–6.65M (1911) → ~11.2M (1919) / ~11.6M (1920); the CR's Sources and the outline now say so. Gragert confirms the 1.3% rate unchanged to 1943 (pp. 116–117), the survey's 20.4M-yen cost (p. 71) and the 2.4 → 4.3M *jeongbo* rise in registered farmland (ch. 1, n. 16). The model's ×1.85 land-tax rise stays inside the historical range. The colonial 1932 comparison (~12–15M) remains unchecked.
+
+### Colonial land tax around 1932 (30 November 2026, 22:47)
+
+Found: the Government-General's fiscal-1930 revenue papers estimate the land tax at 15,291,622 yen (+50,692 on 1929). The jump from ~11.6M (1920) comes from the March 1922 rate rise from 13/1000 to 17/1000, which Gragert's "rate never changed" (pp. 116–117) misses; the provinces also levied a surcharge (60 sen per yen in 1927). The table's colonial column is now ~15 (was ~12–15); the model's ~14–16 is about equal to the colonial national land tax. The 1932 outturn itself (*Tōkei nenpō*) was not found online.

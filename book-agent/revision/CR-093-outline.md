@@ -175,7 +175,7 @@ All figures below are `MODEL` estimates benchmarked against Cha & Kim (*Hist.*) 
 | **Population (millions)** | ~11.0 | ~12.5 | ~14.2 | ~17.2 | **~20.5–21.0** | ~21.2 *(incl. ~0.53M Japanese; corrected from ~21.5)* |
 | **Japanese residents in Korea** | ~10,000 | ~45,000 | ~90,000 | ~150,000 | **~200,000–250,000** *(commercial/tech)* | ~530,000 *(colonial govt/settlers)* |
 | **Fiscal Leg 1: *Haegwan* Customs (M won/yr)** | ~0.5 | ~1.8 | ~3.2 | ~6–7 | **~14–18** *(post-1929 tariff)* | merged into JP zone (1920) |
-| **Fiscal Leg 2: Land Tax (M won/yr)** | ~4–5 *(leaky *gyeol*)* | ~5.5 | ~6.5 | **~12.0** *(1916 survey + rate reform)* | **~14–16** | ~12–15 *(1910–18 survey + 1914/18 ordinances)* |
+| **Fiscal Leg 2: Land Tax (M won/yr)** | ~4–5 *(leaky *gyeol*)* | ~5.5 | ~6.5 | **~12.0** *(1916 survey + rate reform)* | **~14–16** | ~15 *(national land tax, 1930 estimate 15.29M; rate raised to 17/1000 in 1922; corrected from ~12–15)* *(1910–18 survey + 1914/18 ordinances)* |
 | **Railways (km, standard gauge)** | 0 | **~500** *(Gyeongin + Gyeongbu opening)* | ~1,150 | ~1,800 *(Gyeongbu redeemed; Hamgyong begun)* | **~3,100–3,400** *(~2.45–2.7k KR state + ~0.7k JP Hamgyong)* | ~4,300 *(Sentetsu ~3,140 + private ~1,140)* |
 | **Rice output (M *koku*)** | ~9–10 | ~10–11 | ~12.0 | ~14.0 | **~16.5–17.5** | ~18–19 *(45%+ drained to JP)* |
 | **Rice exported to Japan (M *koku*)** | <0.2 | ~0.5 | ~0.8 | ~1.2 | **~0.5–1.0** *(cities & sake; cold-yr buffer up to ~2, as in 1931)* | ~7.5–8.5 |
