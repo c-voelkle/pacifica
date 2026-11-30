@@ -75,3 +75,81 @@ The author prefers historical figures to invented ones. Two candidates fit Part 
 3. Which inches does Korea lose: Hansung Electric, a later Gyeongbu buyback, both, or others (F3)?
 4. A-4: Option A with Noguchi's refused offer as a scene?
 5. A-2: raise the royalty rate or lower the figure?
+
+---
+
+# Review — Part C (political and diplomatic timeline, P-1 to P-16)
+
+**Reviewed:** 30 November 2026, about 13:10. **Self-review** of the outline at commit `8fb8d13`, checked against `master_storyline.md`, `commitments/data/ledger.toml`, `CR-074.md`, `CR-091.md` and `AGENTS.md`. Written to the repository so that it is not lost: an earlier review of Part C, given in a chat thread, could not be recovered.
+**Author disposition:** pending.
+
+## Verdict
+
+**Approve P-1 to P-4, P-6 to P-9 and P-12 to P-15. Refine P-5, P-10, P-11 and P-16.** Part C carries Parts A and B into politics well: the 1916 Charter grows out of the land tax, the three Assembly camps hold every Part A and B quarrel, and the Treaty of Seoul gives `C-1905-KR-JP-RIGHTS` its content. Two findings are factual (P-5's legal basis, P-11's heir); one is a canon citation (P-16).
+
+## Must fix
+
+### C-F1 — P-5: the Suzhou article is a right to refuse, not a duty to defend
+
+`CR-074`'s Suzhou article says that no company takes part in killing prisoners or serves a commander who does, and that a captain may take his company out. It does not oblige a company to intervene against a massacre. The company's lawful ground on 8 October 1895 is the guard contract alone (`C-1888-CAPITULATION-KOREA`: it "guards the palace"), in peacetime, against armed men breaking into the palace it is hired to guard. Drop the Suzhou article from P-5.2.
+
+### C-F2 — P-5: give Miura the historical trigger, and a Korean ally
+
+P-5 makes Miura act out of resentment of Victoria's short war and the Queen's blocking of Japanese "overreach". The historical trigger needs no Russia: less than a month after Miura arrived, the Queen ordered the Japanese-trained *Hullyeondae* disbanded (*Hist.*). In canon the order fits even better: the Queen wants palace security in the hands of the *Siwidae* the Pacific Company has drilled since 1888, so the order is aimed at Japan's regiment and points at Pacifica's. The Daewongun, the Queen's old enemy, was Miura's Korean figurehead (*Hist.*), and gives the raid a Korean side.
+
+### C-F3 — P-5: the aftermath with Japan
+
+Pacifican riflemen firing on Japanese subjects inside a palace, a year after Victoria backed Japan's war, is a crisis for the friendship that canon builds on. Recommendation: keep the Japanese legation guard out of the raid (only *sōshi* and mutinous *Hullyeondae*), have Victoria and Itō agree within days that the raid was Miura's own, and make the Hiroshima convictions Tokyo's price for keeping the friendship. Add the night to the army's list of grievances (`CR-088` G-table) as "the palace where Pacifica shot Japanese".
+
+### C-F4 — P-11: Yi Un is probably never born
+
+Yi Un (born 20 October 1897) was the son of Lady Eom, whom Queen Min expelled from the palace in 1885 and who returned only after the Queen's murder (*Hist.*; one account says an official's intercession let her stay, so the sources are not unanimous). With the Queen alive, the default is that Yi Un does not exist, and the Queen securing his betrothal to her own kinswoman becomes doubly unlikely.
+
+**Recommendation:** make P-11's alternative the main line. Prince Yi Kang (Uichinwang, 1877–1955) succeeds in 1926, an older, pricklier monarch, with his sons as the next generation; or Sunjong adopts an heir from the royal house. Author's choice.
+
+### C-F5 — P-16: L2110 is not an accession clause, and Article II covers only signatories
+
+`L2110` is unresolved item 42, which lists accession to the Final Act as OPEN; it is not an open-accession clause. And Article II binds the Concord "toward every signatory in peace", so Korea is protected only if it signs or accedes, while `L1849` already says flatly that Japan cannot make Korea's rice contracts a lever.
+
+**Recommendation:** Korea signs Article II at Thalassia on 1 August 1932, beside China, which closes the gap between `L1849` and Article II on the day itself. This adds Korea to `CR-086`'s PROPOSED list of signatories, so P-16 needs a Canon tension block. Autumn accession works only with an accession clause written for it.
+
+## Smaller points
+
+- **P-10, the Pacifica effect:** make the cause explicit. San Francisco's half of the Gyeongbu bonds is lent only on a voted budget, Julian's rule for China (`CR-081`). Pacifica's lending rule, not just fiscal pressure, forces the 1916 Charter.
+- **P-10, Itō:** without the 1909 Harbin shot Itō lives on. Part D should say what he does after 1909 (he is a natural Japanese partner for the Treaty of Seoul and its afterlife).
+- **P-13, Syngman Rhee:** choose one place for him (Assembly deputy, or critic in Honolulu). A Korean republican agitating against a monarchy from Victoria's kingdom would be a diplomatic problem of its own.
+- **P-6, Seo Jae-pil's school:** "San Francisco Methodist medical school" should name the school (historically Cooper Medical College was San Francisco's).
+
+## Item by item
+
+| # | Verdict |
+|---|---|
+| P-1 Treaty of Chemulpo, 1879 | Approve |
+| P-2 Gapsin and the Port Hamilton notes, 1887 | Approve |
+| P-3 The Seoul guard, 1888 | Approve (matches `CR-074` F2, `CR-091`, `S-12`) |
+| P-4 Armistice and guarantee, 1894 | Approve |
+| P-5 8 October 1895 | Refine: C-F1 to C-F3 |
+| P-6 Amnesty and Seo's return | Approve; name the school |
+| P-7 Korean Empire and the *Jungchuwon* | Approve |
+| P-8 Enkaishū and the winter of 1904–05 | Approve |
+| P-9 Treaty of Seoul | Approve; the six articles meet all four of Part B's constraints |
+| P-10 Charter 1916, Assembly 1918 | Approve with the Pacifica-effect cause made explicit |
+| P-11 Succession | Refine: C-F4 |
+| P-12 Transit and the rail vote | Approve |
+| P-13 Three camps | Approve; place Rhee |
+| P-14 Four clashes | Approve |
+| P-15 Wanbaoshan | Approve |
+| P-16 Final Act | Refine: C-F5 |
+
+## Memorable events for the page (author's request)
+
+Proposed set pieces for Part C, each with a witness and one image. All PROPOSED.
+
+1. **Seoul, 4–6 December 1884: the closed door.** The Pacifican legation does not open its gate to the Gapsin men (`L770`). Witness: the legation's secretary. Image: Seo Jae-pil, twenty, turned away in the snow, a door the book can open again in San Francisco.
+2. **Gyeongbokgung, before dawn, 8 October 1895: the inner door.** Hong Gye-hun holds the outer gate and falls; the company's captain bars the doors of Geoncheonggung with the *Siwidae*. Image: at daylight the captain lays Miura's orders on a table before three legations, the Japanese among them.
+3. **The palace, December 1895: the audience.** Seo Jae-pil, now a Pacifican citizen, bows before the Queen whose kinsman his coup tried to kill. She receives him in silence and gives him nothing. Image: the bow held too long.
+4. **Seoul, 30 November 1905: the pen instead of the knife.** On the day he took his life in history, Min Yeong-hwan signs the Treaty of Seoul with its residence article, knowing what it costs. Image: he signs, then writes the article's text into his own diary as a debt.
+5. **Gyeongbokgung, spring 1906: the last guard mount.** The Pacific Company marches out of the palace it guarded for eighteen years, and the Korean officers it trained take the gate. Image: the keys of the inner door handed over in Korean words of command.
+6. **Seoul, March 1919: the funeral where nothing breaks.** Gojong's procession, the crowds in mourning white, the day that began a rising in history, passes in silence and song. Witness: a Pacifican envoy who has read the Office's reports of the historical risk and waits for it all day.
+7. **Pyongyang, July 1931: the night of the radio.** After Wanbaoshan, rumours of massacred Koreans in Manchuria run through the city; historically anti-Chinese riots in Korea followed and many Chinese were killed. Here *Daehan Bangsong*'s announcer reads the verified consular figures every hour through the night, as Japan's stations did in 1923 (`CR-090`). Image: a crowd outside a Chinese shop, listening to a loudspeaker, then going home.
+8. **Seoul, August 1932: the Bank of Korea's vote.** The board divides on the *won* after the yen falls. Image: the Pacifican-trained clerks posting the new parity on the card board by hand, before the Assembly has finished speaking.
