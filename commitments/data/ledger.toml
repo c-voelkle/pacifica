@@ -1559,15 +1559,20 @@ open = "Term not stated. The unlabelled undertakings in the same paragraph (tech
 
 [[commitment]]
 id = "C-1878-KR-TREATY"
-from_approx = true
-name = "First Korean–Pacifican treaty"
+name = "Treaty of Chemulpo (first Korean–Pacifican treaty)"
 kind = "treaty"
 parties = ["KR", "PAC", "CN"]
-from = 1878
-status = "CANON"
+from = 1879
+conditions = [
+  "treaty ports, a published tariff of five to seven and a half per cent, good offices",
+  "mixed panels of a Pacifican and a Korean judge under a Korean president until 1905",
+  "no missionaries (the Treaty of Edo model)",
+]
+status = "APPROVED"
+cr = "CR-093"
 section = 14
-quote = "Korea signs its first Western treaty with Pacifica around 1878–1880 through Li Hongzhang's mediation"
-open = "Dated only 'around 1878–1880'; terms not stated. China (Li Hongzhang) is mediator, not a stated party to obligations."
+quote = "Korea signs its first Western treaty with Pacifica at Chemulpo in 1879"
+open = "Mixed panels ended in 1905 (Treaty of Seoul places foreign residents under Korean statutory law). China (Li Hongzhang) is mediator, not a stated party to obligations."
 
 # ---------------------------------------------------------------------------
 # §15 The Spanish window and the settlement of families
@@ -1842,9 +1847,9 @@ owes = [
 status = "APPROVED"
 cr = "CR-029"
 section = 16
-quote = "British withdrawal rests on a proposed China–Russia–Pacifica guarantee of Korean territory. The decision gives Pacifica a duty to protect Korea without owning it."
+quote = "British withdrawal rests on a China–Russia–Pacifica guarantee of Korean territory, concluded by exchange of notes in February 1887"
 more_quotes = ["The Port Hamilton settlement and the Chinese Customs appointment display an empire increasingly powerful through guarantees, finance and standards."]
-open = "Year not stated beyond 'Port Hamilton in 1885–1887' and §21 (1887). The guarantee is called 'proposed' in lower case under the paragraph's APPROVED label: whether it is concluded is ambiguous. Term not stated."
+open = "Concluded by exchange of notes in February 1887 (CR-093). Russia renounces its claims in Korea at Urajio in 1905; whether that ends Russia's part in the guarantee is not stated. Term not stated."
 
 [[commitment]]
 id = "C-1878-PAGO-PAGO"
@@ -2674,11 +2679,14 @@ owes = [
   { by = "CN", to = "KR", what = "Chinese suzerainty ended" },
   { by = "CN", to = "JP", what = "a moderate indemnity and commercial rights; Japanese economic predominance in Korea" },
 ]
-conditions = ["no mainland cession"]
+conditions = ["no mainland cession", "Japan's field troops leave Korea by early 1895; only a capped legation guard stays at Seoul (CR-093)"]
 status = "CANON"
 section = 25
 quote = "Korea independent and neutral under Chinese, Japanese and Pacifican guarantee, Chinese suzerainty ended, Japanese economic predominance, a moderate indemnity and commercial rights, with no mainland cession."
-more_quotes = ["Receipts pay the indemnity, Japan, Pacifica's fee and then the provincial treasury."]
+more_quotes = [
+  "Receipts pay the indemnity, Japan, Pacifica's fee and then the provincial treasury.",
+  "Under the armistice Japan's field troops leave Korea by early 1895, and only a capped legation guard stays at Seoul",
+]
 open = "Year of the armistice not stated (the paragraph is set in October–November 1894, after Pyongyang and the Yalu). Indemnity amount and schedule not stated; it appears to be paid from Formosan receipts under the 1895 Convention."
 
 [[commitment]]
@@ -2699,8 +2707,9 @@ quote = "Korea independent and neutral under Chinese, Japanese and Pacifican gua
 more_quotes = [
   "When Russia demands Port Arthur or a Korean harbor after Germany’s Kiaochow seizure, the guarantees are tested.",
   "Korea remains an independent guaranteed state with Japanese economic predominance and agreed military and transit rights; coordinated foreign policy does not make it a protectorate. It is not annexed in 1910.",
+  "Korea stays neutral",
 ]
-open = "Year not stated (armistice of 1894–1895); term not stated."
+open = "Year not stated (armistice of 1894–1895); term not stated. Korea stays neutral in the Russian war of 1918–21 (CR-093)."
 
 [[commitment]]
 id = "C-1895-FORMOSA"
@@ -2846,12 +2855,21 @@ name = "Unsan gold concession"
 kind = "concession"
 parties = ["KR"]
 from = 1897
-conditions = ["concession gold reaches San Francisco's reserve through sale to the Reserve Bank against credit; it is not Pacifican mineral ownership"]
+renewals = [1922]
+until = 1947
+conditions = [
+  "concession gold reaches San Francisco's reserve through sale to the Reserve Bank against credit; it is not Pacifican mineral ownership",
+  "Crown keeps its audited royalty of five per cent of the gross and fifteen of the net (CR-093)",
+]
 status = "CANON"
 section = 25
 quote = "the Unsan concession granted by Korea in 1897"
-more_quotes = ["Foreign concession gold reaches San Francisco's reserve through sale to the Reserve Bank against credit."]
-open = "Concessionaire and term not stated."
+more_quotes = [
+  "Foreign concession gold reaches San Francisco's reserve through sale to the Reserve Bank against credit.",
+  "refuses to sell out the Crown's audited royalty, five per cent of the gross and fifteen of the net",
+  "Korea renews the concession in 1922 for twenty-five years",
+]
+open = "Concessionaire not stated; renewed in 1922 for twenty-five years to 1947 (CR-093)."
 
 # ---------------------------------------------------------------------------
 # §26 — Japan's victory and the hard renewal
@@ -2892,16 +2910,27 @@ open = "Signed at Urajio, the former Vladivostok (CR-039); indemnity amount is M
 
 [[commitment]]
 id = "C-1905-KR-JP-RIGHTS"
-name = "Japan's agreed military and transit rights in Korea"
+name = "Treaty of Seoul (November 1905): Japan's agreed military and transit rights in Korea"
 kind = "treaty"
-parties = ["KR", "JP"]
+parties = ["KR", "JP", "PAC", "CN"]
 from = 1905
-owes = [{ by = "KR", to = "JP", what = "agreed military and transit rights; Japanese economic predominance; coordinated foreign policy" }]
-conditions = ["Korea remains independent and guaranteed; not a protectorate; not annexed in 1910"]
+owes = [
+  { by = "KR", to = "JP", what = "prior consultation on security treaties; transit rights and capped compounds at Busan, Wonsan and the Tumen; fifteen-year option to redeem the Gyeongbu; Japanese freedom of residence and commerce under Korean law" },
+  { by = "JP", to = "KR", what = "expressly no protectorate; everything needed beyond the compounds hired from Korean authorities for hard money and never requisitioned; Gyeongui line to Korea against customs bonds; Korean consulate-general at Urajio" },
+]
+conditions = [
+  "Korea remains independent and guaranteed; not a protectorate; not annexed in 1910",
+  "witnessed by Pacifica and China (CR-093)",
+  "ends the Pacific Company's service at Seoul, Korean officers taking the guard (C-1888-CAPITULATION-KOREA)",
+  "Japan keeps its permits for Korean labourers",
+]
 status = "CANON"
 section = 26
 quote = "Korea remains an independent guaranteed state with Japanese economic predominance and agreed military and transit rights; coordinated foreign policy does not make it a protectorate."
-open = "Instrument, date and content of the 'agreed' rights not stated."
+more_quotes = [
+  "The Treaty of Seoul, signed by Korea and Japan and witnessed by Pacifica and China, gives the agreed rights their content",
+]
+open = "Term not stated; signed November 1905 (CR-093)."
 
 [[commitment]]
 id = "C-1907-JP-RENEWAL"
@@ -3924,7 +3953,7 @@ more_quotes = [
   "Pacifica gains command of the standing alliance, its finance, the Lena gold concessions and the railway west of Chita.",
   "Pacifica's reconstruction credit reaches Wrangel's government in stages, against results",
   "The treaty obligation that replaces it, a guarantee of the federal compact and of Siberia's borders, keeps a smaller claim on the railway in reserve for war",
-  "Japan and China attend from the standing alliance.",
+  "Japan and China attend from the standing alliance",
 ]
 open = "Term, withdrawal and casus foederis not stated. 'Command of the standing alliance' is already given at Harbin in 1921. The reconstruction credit's amount and schedule are MODEL."
 
@@ -4281,7 +4310,7 @@ open = "Enacting body not named (Victoria brokers between Keawe and Julian). The
 id = "C-1932-THALASSIA"
 name = "Thalassia settlement (Thalassia Conference)"
 kind = "settlement"
-parties = ["PAC", "US", "CSA", "GULF", "UK", "DE", "FR", "JP", "CN"]
+parties = ["PAC", "US", "CSA", "GULF", "UK", "DE", "FR", "JP", "CN", "KR"]
 from = 1932
 owes = [
   { by = "US", to = "CSA", what = "Senate recognition of the Confederacy" },
@@ -4291,7 +4320,8 @@ owes = [
 ]
 conditions = [
   "Pacifica assumes neither a common Union budget nor common citizenship, free movement or automatic participation in its disputes.",
-  "Germany, Britain and France enter the monetary settlement; Japan and China attend from the standing alliance.",
+  "Germany, Britain and France enter the monetary settlement; Japan and China attend from the standing alliance",
+  "Korea attends in its own name",
   "its instruments are annexed to the Final Act of Thalassia of 1 August 1932 (C-1932-FINAL-ACT)",
   "a member names its own parity and consults before it changes it; the stabilization credits are placed with private San Francisco syndicates (PROPOSED, CR-086)",
 ]
@@ -4303,7 +4333,8 @@ more_quotes = [
   "Its Senate recognizes the Confederacy and Gulf Republic and renounces the surviving claims under the 1865 and 1871 lines",
   "The currency joins an adjustable gold-dollar order.",
   "Pacifica assumes neither a common Union budget nor common citizenship, free movement or automatic participation in its disputes.",
-  "Germany, Britain and France enter the monetary settlement; Japan and China attend from the standing alliance.",
+  "Germany, Britain and France enter the monetary settlement; Japan and China attend from the standing alliance",
+  "Korea attends in its own name",
   "until the 1932 Thalassia settlement makes parities adjustable",
   "After the messenger of 22 July the instruments are signed as their signers arrive: the retrenchment treaty with its protocol, the dominions' treaty, the Batavia Compact, Tonga's treaty at Thalassia and the Labuan lease at Brunei Town.",
   "on 1 August its instruments are gathered in one act with two great articles, the Final Act of Thalassia",
@@ -4311,7 +4342,7 @@ more_quotes = [
   "The stabilization credits are placed with private San Francisco syndicates.",
   "France stays inside the monetary settlement and refuses one thing only, Article I.",
 ]
-open = "Young endorses the settlement after his November 1932 election; his inauguration is in 1933. Term not stated. CR-084: C-1932-UK-RETRENCHMENT, the refined C-1932-ANZ-DEFENSE, C-1932-BATAVIA-COMPACT and C-1932-TONGA-FRIENDSHIP are signed at the conference in late July 1932 (C-1932-LABUAN-LEASE at Brunei Town). The Final Act itself is CR-086's. The yen's parity is reset beside the conference by C-1932-ADJUSTABLE-PARITY (CR-085), the only parity instrument between the two crowns. The Union's signature under the Final Act is unratified on 1 August 1932; the margin and date of its Senate's vote are not stated."
+open = "Young endorses the settlement after his November 1932 election; his inauguration is in 1933. Term not stated. CR-084: C-1932-UK-RETRENCHMENT, the refined C-1932-ANZ-DEFENSE, C-1932-BATAVIA-COMPACT and C-1932-TONGA-FRIENDSHIP are signed at the conference in late July 1932 (C-1932-LABUAN-LEASE at Brunei Town). The Final Act itself is CR-086's. The yen's parity is reset beside the conference by C-1932-ADJUSTABLE-PARITY (CR-085), the only parity instrument between the two crowns. Korea's August 1932 entry into the monetary settlement at its own parity is C-1932-KR-MONETARY-PARITY (CR-093). The Union's signature under the Final Act is unratified on 1 August 1932; the margin and date of its Senate's vote are not stated."
 
 [[commitment]]
 id = "C-1932-GERMAN-DEBT"
@@ -6572,17 +6603,28 @@ name = "Korea's treaty of service (the king's guard)"
 kind = "treaty"
 parties = ["PAC", "KR"]
 from = 1888
+ended = 1905
+ended_by = "Treaty of Seoul (November 1905; C-1905-KR-JP-RIGHTS)"
 owes = [
-  { by = "PAC", to = "KR", what = "a Pacific Company to drill the king's guard at Seoul in Korean words of command" },
+  { by = "PAC", to = "KR", what = "an open Pacific Company to drill the king's guard at Seoul in Korean words of command, guard the palace and command no Korean unit" },
   { by = "KR", to = "PAC", what = "pay from the Korean treasury through the Companies Office" },
 ]
-conditions = ["the first treaty of service under the Companies Act", "stands down from armed duty in the war of 1894"]
+conditions = [
+  "the first treaty of service under the Companies Act; open company of veterans of every faith",
+  "stands down from armed duty in the war of 1894",
+  "palace defended on 8 October 1895 on its guard contract; prisoners kept alive under the Suzhou article (CR-093)",
+]
 status = "APPROVED"
 cr = "CR-074"
 section = 25
 quote = "In 1888 Korea becomes the first partner to sign a treaty of service under the new Companies Act"
-more_quotes = ["Fong's revenue cruisers keep to the customs, and the guard at Seoul keeps to the palace."]
-open = "Its end (CR-074 F2: after 1905) is not stated in the storyline; the company's part in Queen Min's survival in 1895 OPEN (OPEN-1)."
+more_quotes = [
+  "Fong's revenue cruisers keep to the customs, and the guard at Seoul keeps to the palace.",
+  "the company, on the guard contract it serves, breaks the rush with volleys from its post",
+  "At daylight its captain refuses, under his contract's Suzhou article, to let the court kill the prisoners",
+  "the end of the company's service at Seoul, Korean officers taking the guard",
+]
+open = "CR-074 OPEN-1 (the company's part in Queen Min's survival on 8 October 1895) is closed by CR-093; the captain's name in October 1895 remains OPEN."
 
 [[commitment]]
 id = "C-1888-CAPITULATION-CHINA"
@@ -6789,7 +6831,7 @@ open = "The Tokyo Bay landing place is OPEN (CR-070 G8 suggests Yokosuka). The f
 id = "C-1897-WARNINGS"
 name = "The warnings compact (earthquakes at sea and typhoons)"
 kind = "compact"
-parties = ["JP", "PAC", "MANILA-OBS", "CMO-JP"]
+parties = ["JP", "PAC", "MANILA-OBS", "CMO-JP", "KR"]
 from = 1897
 owes = [
   { by = "PAC", to = "JP", what = "typhoon warnings: the Manila Observatory, with Guam and Chichijima, wires the storm tracks north to Japan" },
@@ -6802,8 +6844,9 @@ quote = "In 1897 the Realm and Japan agree to exchange warnings of earthquakes a
 more_quotes = [
   "The warnings run two ways, because the storms and the waves do.",
   "Okada Takematsu, head of Japan's Central Meteorological Observatory since 1923, runs the tracks on the Manila Observatory's reports and on ships' wireless reports.",
+  "Korea joins the Pacific warnings compact in 1897",
 ]
-label_note = "The compact is APPROVED (CR-078); the direction of each warning, the observatories and Okada's tracks on the Tokyo machine of 1931 are PROPOSED (CR-085)."
+label_note = "The compact and Korea's accession are APPROVED (CR-078, CR-093); the direction of each warning, the observatories and Okada's tracks on the Tokyo machine of 1931 are PROPOSED (CR-085)."
 open = "Term not stated. Carried into Hawaiian law by the harbour act of 1913 (C-1913-HARBOUR-ACT). The northern route is the Kuril cable (C-1903-KURIL-CABLE), the southern the wire of 1892 (C-1892-TOKYO-CABLE)."
 
 [[commitment]]
@@ -7981,12 +8024,13 @@ open = "Term not stated. It changes nothing in the diet tables of 1932. The komb
 id = "C-1932-FINAL-ACT"
 name = "Final Act of Thalassia"
 kind = "treaty"
-parties = ["CROWN", "JP", "UK", "CA", "ANZ", "CLD", "US", "CSA", "GULF", "DE", "FR", "CN", "MX", "NL"]
+parties = ["CROWN", "JP", "UK", "CA", "ANZ", "CLD", "US", "CSA", "GULF", "DE", "FR", "CN", "KR", "MX", "NL"]
 from = 1932
 owes = [
   { by = "FR", to = "CROWN", what = "its signature under the Act and Article II, with a reservation on Article I" },
   { by = "NL", to = "CROWN", what = "its signature under the Act's schedule for its straits only" },
   { by = "MX", to = "CROWN", what = "its signature under both articles, with a reservation keeping the Guaymas charter out of the Act" },
+  { by = "KR", to = "CROWN", what = "its signature under the Act and both articles after China, after consulting Tokyo under the Treaty of Seoul; ratified in the autumn by Emperor's act (CR-093)" },
 ]
 conditions = [
   "two articles; the instruments of the settlement annexed (PROPOSED list): the Union's settlement and the monetary settlement, the renewal of the Concord without term, Britain's retrenchment, the 10° S protocol, the Batavia Compact, the Labuan lease, Tonga's treaty, Caledonia's treaties and the Trilateral Treaty, the dominions' defense treaty, China's protocol, the Realm's declaration of custody",
@@ -8004,14 +8048,17 @@ more_quotes = [
   "It has its two articles and annexes everything else",
   "The Netherlands signs the Act's schedule for its straits and neither article.",
   "On that day the Act is signed by all. Both crowns have ratified the renewal and the two articles.",
+  "Korea by its envoy",
+  "Seoul consulted Tokyo before signing as the Treaty of Seoul requires",
+  "In the autumn Yi Kang ratifies by his Emperor's act under the Charter of 1916, without a vote of his assembly",
 ]
-open = "Term not stated. The list of annexes, the signatures of the Confederacy and the Gulf Republic and the Netherlands' footing are PROPOSED. Ratifications after 1 August (the King's, the Union's after its election, the dominions' parliaments, the States General) lie in the autumn of 1932 and after. Belgium's accession waits on a Postwar Europe CR; the accession of Italy, federal Russia, Austria-Hungary and Norway and the end of France's reservation are OPEN."
+open = "Term not stated. The list of annexes, the signatures of the Confederacy and the Gulf Republic and the Netherlands' footing are PROPOSED. Korea's signature is APPROVED (CR-093); Korea's envoy at Thalassia is OPEN. Ratifications after 1 August (the King's, Yi Kang's in the autumn, the Union's after its election, the dominions' parliaments, the States General) lie in the autumn of 1932 and after. Belgium's accession waits on a Postwar Europe CR; the accession of Italy, federal Russia, Austria-Hungary and Norway and the end of France's reservation are OPEN."
 
 [[commitment]]
 id = "C-1932-ARTICLE-I"
 name = "Article I of the Final Act of Thalassia: the renunciation and the Realm's pledge"
 kind = "treaty"
-parties = ["UK", "CA", "ANZ", "CLD", "US", "CSA", "GULF", "DE", "CN", "MX", "CROWN", "PAC", "JP"]
+parties = ["UK", "CA", "ANZ", "CLD", "US", "CSA", "GULF", "DE", "CN", "KR", "MX", "CROWN", "PAC", "JP"]
 from = 1932
 owes = [
   { by = "UK", to = "CROWN", what = "no separating plant, no test, all irradiated fuel delivered to the Works; its one separating plant dismantled before the court's observer (PROPOSED)" },
@@ -8020,6 +8067,7 @@ owes = [
   { by = "CA", to = "CROWN", what = "no separating plant, no test, all irradiated fuel delivered to the Works" },
   { by = "ANZ", to = "CROWN", what = "no separating plant, no test, all irradiated fuel delivered to the Works" },
   { by = "CN", to = "CROWN", what = "no separating plant, no test, all irradiated fuel delivered to the Works (signature PROPOSED)" },
+  { by = "KR", to = "CROWN", what = "no separating plant, no test, all irradiated fuel delivered to the Works" },
   { by = "CLD", to = "CROWN", what = "no separating plant, no test, all irradiated fuel delivered to the Works (signature PROPOSED)" },
   { by = "MX", to = "CROWN", what = "no separating plant, no test, all irradiated fuel delivered to the Works (signature PROPOSED)" },
   { by = "GULF", to = "CROWN", what = "no separating plant, no test, all irradiated fuel delivered to the Works (signature PROPOSED)" },
@@ -8030,6 +8078,7 @@ owes = [
   { by = "PAC", to = "CA", what = "the weapon is never used against a signatory that keeps the article" },
   { by = "PAC", to = "ANZ", what = "the weapon is never used against a signatory that keeps the article" },
   { by = "PAC", to = "CN", what = "the weapon is never used against a signatory that keeps the article" },
+  { by = "PAC", to = "KR", what = "the weapon is never used against a signatory that keeps the article" },
   { by = "PAC", to = "CLD", what = "the weapon is never used against a signatory that keeps the article" },
   { by = "PAC", to = "MX", what = "the weapon is never used against a signatory that keeps the article" },
   { by = "PAC", to = "GULF", what = "the weapon is never used against a signatory that keeps the article" },
@@ -8058,21 +8107,23 @@ more_quotes = [
   "For those complaints the Act adds to the court's bench a judge named by China and one named by the dominions together, and no party to a complaint sits on it.",
   "Canada signs for itself, and Australia and New Zealand sign on the same footing.",
   "China, Caledonia, Mexico, the Gulf Republic and the Confederacy have no programme; they sign both articles and receive the pledge.",
+  "Korea has no programme either, signs both articles and receives the pledge.",
 ]
-open = "Term not stated. The wording beyond the three clauses, the pledge's limiting words and its lapse is PROPOSED, as are the checks, the annexed declaration of custody and the signatures of China, Caledonia, Mexico, the Gulf Republic and the Confederacy. On 1 August 1932 only the two crowns have ratified. Accession by states not at the conference and how France's reservation ends are OPEN. The Polytechnic chief's key in the summer of 1932 is Martin Lee's (CR-091)."
+open = "Term not stated. The wording beyond the three clauses, the pledge's limiting words and its lapse is PROPOSED, as are the checks, the annexed declaration of custody and the signatures of China, Caledonia, Mexico, the Gulf Republic and the Confederacy; Korea's signature is APPROVED (CR-093). On 1 August 1932 only the two crowns have ratified. Accession by states not at the conference and how France's reservation ends are OPEN. The Polytechnic chief's key in the summer of 1932 is Martin Lee's (CR-091)."
 
 [[commitment]]
 id = "C-1932-ARTICLE-II"
 name = "Article II of the Final Act of Thalassia: the food order"
 kind = "treaty"
-parties = ["CROWN", "JP", "PAC", "UK", "CA", "ANZ", "CLD", "US", "CSA", "GULF", "DE", "FR", "CN", "MX"]
+parties = ["CROWN", "JP", "PAC", "UK", "CA", "ANZ", "CLD", "US", "CSA", "GULF", "DE", "FR", "CN", "KR", "MX"]
 from = 1932
 owes = [
   { by = "CROWN", to = "UK", what = "in peace: no embargo; the scheduled contracts honoured; neither food, its means nor credit for them made conditional on a concession; the means and the scheduled passage kept open at published prices" },
   { by = "CROWN", to = "US", what = "the same four undertakings" },
   { by = "CROWN", to = "DE", what = "the same four undertakings" },
   { by = "CROWN", to = "FR", what = "the same four undertakings, given although France reserves on Article I" },
-  { by = "CROWN", to = "CN", what = "the same four undertakings; the wheat credit of 1931 and the soybean compact scheduled" },
+  { by = "CROWN", to = "CN", what = "the same four undertakings; the wheat credit of 1931 and the soybean compact scheduled; Japan's contracts for Formosa's crops on the schedule" },
+  { by = "CROWN", to = "KR", what = "the same four undertakings; Japan's contracts for Korea's crops on the schedule" },
   { by = "CROWN", to = "CA", what = "the same four undertakings; the prairie wheat contract scheduled" },
   { by = "CROWN", to = "ANZ", what = "the same four undertakings; New Zealand's crop guarantee of 1931 scheduled" },
   { by = "CROWN", to = "CLD", what = "the same four undertakings" },
@@ -8098,12 +8149,14 @@ more_quotes = [
   "to make neither food, its means, nor credit for them conditional on any concession",
   "The Concord and its houses take no exclusive right from any seller, so that any signatory may buy from the same sellers as the Realm's own houses.",
   "All four undertakings hold in peace, and peace means peace between the Concord and that signatory; the article does not bind the Realm at war.",
-  "The article's schedule lists New Zealand's crop guarantee of 1931, the Gulf's provisioning compact of 1928, the soybean compact of 1929, the wheat credit to China of 1931, Chile's nitrate contracts, the prairie wheat contract, the Pampas contracts, and Malacca, Sunda, Lombok and Makassar held open.",
+  "The article's schedule lists New Zealand's crop guarantee of 1931, the Gulf's provisioning compact of 1928, the soybean compact of 1929, the wheat credit to China of 1931,",
+  "Japan's contracts for Formosa's and Korea's crops,",
+  "Chile's nitrate contracts, the prairie wheat contract, the Pampas contracts, and Malacca, Sunda, Lombok and Makassar held open.",
   "the eight aliʻi seats and their allies make it their price that the text be an article of the treaty and a guarantee of the Realm",
   "In 1932 the rule of never denying is published and voted as Article II of the Final Act of Thalassia, and the aim stays unstated.",
 ]
-label_note = "The text of the article is PROPOSED (CR-086 F-9, item 13). APPROVED within it: the food order as the ending (F-1), the fourth undertaking against conditions (F-12), the meaning of 'in peace' (F-17), the definition of a concession, the saving of treaties in force and the footing of non-signatories on the schedule (F-14), and the binding form on the sufficers' price in late May (F-16)."
-open = "Term not stated. None is fed in the Realm; abroad the article guarantees what its schedule carries, of which the prairie contract is bread for about a million (MODELauthor, 24 November 2026, 20:30). The schedule's entries for the prairie wheat contract and the straits are CR-083's and CR-084's instruments."
+label_note = "The text of the article is PROPOSED (CR-086 F-9, item 13). APPROVED within it: the food order as the ending (F-1), the fourth undertaking against conditions (F-12), the meaning of 'in peace' (F-17), the definition of a concession, the saving of treaties in force and the footing of non-signatories on the schedule (F-14), the binding form on the sufficers' price in late May (F-16), and Korea's signature and Japan's Formosan and Korean crop contracts on the schedule (CR-093)."
+open = "Term not stated. Korea owes nothing under Article II (CR-093). None is fed in the Realm; abroad the article guarantees what its schedule carries, of which the prairie contract is bread for about a million (MODEL, author, 24 November 2026, 20:30). The schedule's entries for the prairie wheat contract and the straits are CR-083's and CR-084's instruments."
 
 [[commitment]]
 id = "C-1926-BRAZIL-MONAZITE"
@@ -8243,3 +8296,226 @@ more_quotes = [
   "The Final Act notes it and does not annex it: Mexico will not put a domestic charter under a court at The Hague, and says so in a reservation.",
 ]
 open = "The charter's day and term are not stated; the port bonds are private and their amount is not stated. C-1867-GUAYMAS is not amended."
+
+# ---------------------------------------------------------------------------
+# CR-093 — Korea: the sovereign peninsula (1876–1932)
+# ---------------------------------------------------------------------------
+
+[[commitment]]
+id = "C-1905-KR-GYEONGUI-BONDS"
+name = "Korea's Gyeongui railway customs bonds (1905)"
+kind = "loan"
+parties = ["KR", "JP"]
+from = 1905
+owes = [
+  { by = "KR", to = "JP", what = "customs-secured bonds to acquire Korean ownership of the wartime Gyeongui railway" },
+]
+secured_on = "the customs"
+status = "APPROVED"
+cr = "CR-093"
+section = 26
+quote = "Korean ownership of the Gyeongui line, bought with bonds on the customs"
+open = "Amount and term are not stated."
+
+[[commitment]]
+id = "C-1905-KR-STABILIZATION"
+name = "Bank of Korea private currency stabilization credit (1905–07)"
+kind = "loan"
+parties = ["KR", "SANFRANCISCO"]
+from = 1905
+owes = [
+  { by = "SANFRANCISCO", to = "KR", what = "private stabilization credit (with Tokyo banks) backing the Bank of Korea's gold-exchange won at par with the yen" },
+]
+conditions = ["private syndicate; no Pacifican Treasury share"]
+status = "APPROVED"
+cr = "CR-093"
+section = 27
+quote = "stands at par with the yen on a stabilization credit from San Francisco houses and Tokyo banks"
+open = "Tokyo banks are not a party of the ledger; the credit's amount and term are not stated."
+
+[[commitment]]
+id = "C-1916-KR-CHARTER"
+name = "Korean Charter of 1916"
+kind = "constitution"
+parties = ["KR"]
+from = 1916
+conditions = [
+  "amends the Daehan Gukje of 1899",
+  "Emperor keeps executive, supreme command and his own cabinet",
+  "appointed upper house and taxpayer-elected assembly consent to taxes, loans, the army's budget, laws, and treaties or concessions that charge the revenue or bind the state railways",
+]
+status = "APPROVED"
+cr = "CR-093"
+section = 29
+quote = "The Charter of 1916 amends the constitution of 1899"
+open = "Term none (constitutional amendment)."
+
+[[commitment]]
+id = "C-1918-KR-TRANSIT-PROTOCOL"
+name = "Korean sealed-train ration and coin transit protocol (1918–21)"
+kind = "compact"
+parties = ["KR", "JP", "PAC"]
+from = 1918
+ended = 1921
+owes = [
+  { by = "JP", to = "KR", what = "secondary echelons and stores on sealed trains carry their own rations and pay posted prices in coin" },
+]
+conditions = ["Korea stays neutral; enforced at Pacifica's insistence as guarantor under the Treaty of Seoul"]
+status = "APPROVED"
+cr = "CR-093"
+section = 31
+quote = "they carry their own rations and pay posted prices in coin"
+open = "Yalu crossing details remain OPEN (unresolved item 37/44)."
+
+[[commitment]]
+id = "C-1918-KR-RAILWAY-BONDS"
+name = "Gyeongbu redemption gold-clause railway bonds (1918–20)"
+kind = "loan"
+parties = ["KR", "SANFRANCISCO"]
+from = 1918
+owes = [
+  { by = "KR", to = "SANFRANCISCO", what = "service on gold-clause bonds floated in Tokyo and San Francisco to redeem the Gyeongbu line in cash" },
+]
+secured_on = "the land tax"
+status = "APPROVED"
+cr = "CR-093"
+section = 31
+quote = "the redemption of the Gyeongbu for cash"
+more_quotes = [
+  "floated in Tokyo and San Francisco",
+  "because the railway bonds rest on it",
+]
+open = "Amount (about thirty million yen) is MODEL; Tokyo banks as private underwriters are not a party of the ledger; term is not stated."
+
+[[commitment]]
+id = "C-1919-HAMGYONG-CONCESSION"
+name = "Hamgyong–Tumen railway commercial concession (1919–49)"
+kind = "concession"
+parties = ["KR", "JP"]
+from = 1919
+from_approx = true
+term_years = 30
+until = 1949
+owes = [
+  { by = "KR", to = "JP", what = "thirty-year Japanese commercial concession on the line through Hamgyong to Enkaishū, in exchange for cash redemption of the Gyeongbu" },
+]
+conditions = ["policed in peace by Korean railway police"]
+status = "APPROVED"
+cr = "CR-093"
+section = 31
+quote = "a thirty-year Japanese concession on the line through Hamgyong to Enkaishū"
+open = "Assembly ratification spans 1918–1920."
+
+[[commitment]]
+id = "C-1924-ENKAISHU-PROTOCOL"
+name = "Enkaishū school and consular protocol (1924)"
+kind = "treaty"
+parties = ["KR", "JP"]
+from = 1924
+owes = [
+  { by = "JP", to = "KR", what = "agreed school and consular arrangements for Koreans living under Japanese rule in Enkaishū" },
+]
+status = "APPROVED"
+cr = "CR-093"
+section = 33
+quote = "a school and consular protocol for the Koreans living under Japanese rule in Enkaishū"
+open = "Detailed school-governance terms and term are not stated."
+
+[[commitment]]
+id = "C-1924-KR-TARIFF-AUTONOMY"
+name = "Korea–Japan staged tariff autonomy (1924–29)"
+kind = "treaty"
+parties = ["KR", "JP"]
+from = 1924
+until = 1929
+owes = [
+  { by = "JP", to = "KR", what = "staged recovery of Korean tariff autonomy from 1924 to completion in 1929, when Seoul dismisses the Japanese customs assessor" },
+]
+status = "APPROVED"
+cr = "CR-093"
+section = 33
+quote = "completes the staged recovery of its tariff begun in 1924"
+open = "Intermediate tariff schedule steps are not stated."
+
+[[commitment]]
+id = "C-1925-SINO-KOREAN-MANCHURIA"
+name = "Sino-Korean consular and land-lease convention on Manchuria"
+kind = "convention"
+parties = ["KR", "CN"]
+from = 1925
+from_approx = true
+owes = [
+  { by = "CN", to = "KR", what = "consular and land-lease framework governing Korean settlers in Manchuria" },
+]
+status = "APPROVED"
+cr = "CR-093"
+section = 33
+quote = "a Sino-Korean consular and land-lease convention governs the Korean settlers in Manchuria"
+open = "Exact year and lease terms are not stated."
+
+[[commitment]]
+id = "C-1926-KR-NORTHERN-HYDRO-BONDS"
+name = "Korean northern hydroelectric bonds (Tokyo and San Francisco)"
+kind = "loan"
+parties = ["KR", "SANFRANCISCO"]
+from = 1926
+from_approx = true
+owes = [
+  { by = "KR", to = "SANFRANCISCO", what = "service on private bonds sold in Tokyo and San Francisco for Korea's northern hydroelectric company" },
+]
+conditions = ["private bond houses in Tokyo and San Francisco; no Pacifican Treasury share"]
+status = "APPROVED"
+cr = "CR-093"
+section = 33
+quote = "builds the north's first hydro on bonds sold in Tokyo and San Francisco"
+open = "Tokyo banks are not a party of the ledger; amount and term are not stated."
+
+[[commitment]]
+id = "C-1931-WANBAOSHAN-AWARD"
+name = "Wanbaoshan four-capital panel award (1931)"
+kind = "settlement"
+parties = ["CN", "KR", "JP", "PAC"]
+from = 1931
+conditions = ["Seoul and Nanjing bring the Wanbaoshan quarrel before a panel of the four capitals, which gives its award within weeks"]
+status = "APPROVED"
+cr = "CR-093"
+section = 35
+quote = "Seoul and Nanjing bring the quarrel before"
+label_note = "Seoul and Nanjing bringing the quarrel is APPROVED; the four-capital panel form is PROPOSED."
+open = "The award's terms are not stated."
+
+[[commitment]]
+id = "C-1932-KR-RICE-RESERVE-BONDS"
+name = "Korean Rice Reserve Law granary bonds (1932)"
+kind = "loan"
+parties = ["KR", "SANFRANCISCO"]
+from = 1932
+owes = [
+  { by = "KR", to = "SANFRANCISCO", what = "service on granary bonds placed in Seoul and San Francisco under the Rice Reserve Law, each issue secured on the grain it buys" },
+]
+secured_on = "the grain each issue buys"
+conditions = ["private bond houses; buying begins on the next bumper harvest"]
+status = "APPROVED"
+cr = "CR-093"
+section = 36
+quote = "the law authorizes granary bonds to be placed in Seoul and San Francisco, each issue secured on the grain it buys"
+open = "Term and issue schedule are not stated."
+
+[[commitment]]
+id = "C-1932-KR-MONETARY-PARITY"
+name = "Korea's August 1932 entry into the Thalassia monetary settlement"
+kind = "settlement"
+parties = ["KR", "PAC"]
+from = 1932
+owes = [
+  { by = "KR", to = "PAC", what = "names its own gold parity (10–15% below old par, MODEL) and consults before changing it under the Thalassia monetary settlement rule" },
+]
+conditions = [
+  "no stabilization credit from the Realm or San Francisco syndicates",
+  "outside C-1932-ADJUSTABLE-PARITY; cross-linked to C-1932-THALASSIA",
+]
+status = "APPROVED"
+cr = "CR-093"
+section = 37
+quote = "entering the Thalassia monetary settlement at that parity without a stabilization credit"
+open = "Exact August parity rate (10–15% is MODEL) and date in August 1932 are not stated."

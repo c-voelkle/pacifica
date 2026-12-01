@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 91 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 92 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1237,7 +1237,7 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Logan Turner's mission stays a state mission; its veterans form the Hakodate company; 1870 as the reason why missions are acts of state.
 
 **Still open:**
-- Siberia's line guard (F7, deferred); the company's part in Queen Min's survival in 1895 (OPEN-1, for a Korea CR); the Shanghai and Hakodate captains; the Companies Office's first director and the school's first commandant; the 1895 captain in Borneo; Pacifica's naturalization rule (T9, PROPOSED); the model rows (MODEL).
+- Siberia's line guard (F7, deferred); the company's part in Queen Min's survival in 1895 (OPEN-1, closed by CR-093); the Shanghai and Hakodate captains; the Companies Office's first director and the school's first commandant; the 1895 captain in Borneo; Pacifica's naturalization rule (T9, PROPOSED); the model rows (MODEL).
 
 ### CR-075 — What the Republic went to war for: the aims of 1861 and why California and Hawaii agreed (1861–1867)
 
@@ -1713,6 +1713,22 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - Kuroda Kiyotada's moment under fire before witnesses, and with it his Field stamp (a later CR).
+
+### CR-093 — Korea: the sovereign peninsula (1876–1932)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Two-act sovereign Korea (1876–1905 bruised buffer state; 1905–1932 prickly, modernizing strong-crown monarchy), never a protectorate and never annexed.
+- Treaty of Chemulpo (1879) with mixed panels until 1905 and no missionaries; 1887 guarantee concluded by notes; open Seoul palace guard (1888–1905); 8 October 1895 defense of Gyeongbokgung by the Siwidae and company volleys with prisoners spared under the Suzhou article (closing CR-074 OPEN-1); Korea joins the 1897 warnings compact; Victoria refuses Port Hamilton in 1899.
+- Spring 1905 Pyongyang grain purchase: Private David Kahale copies Cho Man-sik's county price books, informing Julian's Pyongan report and the Treaty of Seoul's hire-for-coin clause; Min Yeong-hwan's published farewell defeats Itō's protectorate draft (November 1905), and the Treaty of Seoul settles consultation, capped compounds, Gyeongui customs bonds, Gyeongbu redemption option, Japanese residence under Korean law and Urajio consulate.
+- Lean years (1905–16) on Haegwan customs, Bank of Korea at par with the yen, small volunteer Imperial Army (~8–10k men in 1905–16 growing to ~15–20k after 1916, MODEL) and card-tabulated cadastre; Charter of 1916 gives a taxpayer-elected Minuiwon (cadastre and urban business rolls) the purse while the Emperor keeps executive and cabinet.
+- Julian's discreet Carquinez friendship with Yi Kang (Option A): quiet back-channel via Iaukea (1914–16, kept from Queen Min) and Julian's 1917 private rail float; Yi Kang hears of Sacramento 1922 off the page; after Julian's April 1926 letter triggers Tokyo's Noguchi suspicion, Yi Kang draws deliberate sovereign distance (1927 Ka Lōkahi refusal, 1931 Yi Geon–Matsudaira Yoshiko marriage bypassing Thalassia, Feb 1932 public refusal of a fourth crown).
+- 1918–21 neutrality with sealed trains paying coin; 1918–20 Gyeongbu-for-Hamgyong rail bargain carried by Han Sang-ryong; 1923 Land Tax Amendment (+1/3) carried by northern modernizers and Han Sang-ryong's bankers against landed Conservatives and Nongmindang; 1924 Enkaishū protocol, Sino-Korean Manchuria convention, 1924–29 staged tariff autonomy, northern hydro on private Tokyo/SF bonds, 1931 Wanbaoshan four-capital panel.
+- 1932: Rice Reserve Law (ever-normal granary on Cho Man-sik's definitions, authorizing granary bonds each secured on the grain it buys); Seoul consults Tokyo (Araki objects, Saitō and Takahashi overrule him); Korea signs the Final Act and both articles after China on 1 August (Tension 1 Case B, with Japan's Formosan and Korean crop contracts scheduled); August 10–15% won devaluation against gold leaving the won above the yen and entering the Thalassia monetary settlement without a stabilization credit (C-1932-KR-MONETARY-PARITY); autumn ratification by Emperor's act under the 1916 Charter.
+- Fifteen new canonical character IDs (419 -> 434); Itō, Kim Hwal-lan and Na Un-gyu stay unregistered in the background; twelve existing people gain Korea notes.
+
+**Still open:**
+- Korea's envoy at Thalassia; the captain of the Seoul company in October 1895; the paper that first prints Min Yeong-hwan's farewell; the margin of the 1923 land-tax vote; the terms of Korea's Gyeongui, Gyeongbu, northern hydro and granary bonds; the Yalu crossing's details before 1928 (with item 37); the rice reserve's exact floor and line (MODEL).
 
 ### Author-approved editorial safeguards
 

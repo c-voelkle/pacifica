@@ -2470,3 +2470,126 @@ pattern = '''(?:Carquinez|the Polytechnic|the examined)[^.\n]{0,20}(?:are|is) ca
 message = "CR-092 A1: do not call only the Polytechnic 'the tested'; both Bench and Field are brutal agons"
 kind = "fact"
 source = "CR-092"
+
+[[person]]
+id = "CT-QUEEN-MIN"
+aliases = ["Queen Min", "Empress Myeongseong"]
+born = 1851
+died = 1917
+source = "CR-093"
+
+[[person]]
+id = "CT-GOJONG"
+aliases = ["Gojong", "Emperor Gojong"]
+born = 1852
+died = 1919
+died_month = "January"
+source = "CR-093"
+
+[[person]]
+id = "CT-YI-KANG"
+aliases = ["Yi Kang", "Prince Uichinwang", "Emperor Yi Kang"]
+born = 1877
+source = "CR-093"
+
+[[person]]
+id = "CT-MIN-YEONG-HWAN"
+aliases = ["Min Yeong-hwan"]
+born = 1861
+source = "CR-093"
+
+[[person]]
+id = "CT-SEO-JAE-PIL"
+aliases = ["Seo Jae-pil", "Philip Jaisohn"]
+born = 1864
+source = "CR-093"
+
+[[person]]
+id = "CT-CHO-MAN-SIK"
+aliases = ["Cho Man-sik", "Godang"]
+born = 1883
+source = "CR-093"
+
+[[person]]
+id = "CT-YI-YONG-IK"
+aliases = ["Yi Yong-ik"]
+born = 1854
+died = 1907
+died_month = "February"
+source = "CR-093"
+
+[[person]]
+id = "CT-AHN-CHANG-HO"
+aliases = ["Ahn Chang-ho"]
+born = 1878
+source = "CR-093"
+
+[[person]]
+id = "CT-KIM-SEONG-SU"
+aliases = ["Kim Seong-su"]
+born = 1891
+source = "CR-093"
+
+[[person]]
+id = "CT-SYNGMAN-RHEE"
+aliases = ["Syngman Rhee"]
+born = 1875
+source = "CR-093"
+
+[[person]]
+id = "CT-MIURA-GORO"
+aliases = ["Miura Gorō", "Miura Goro"]
+born = 1847
+died = 1926
+source = "CR-093"
+
+[[person]]
+id = "CT-DAEWONGUN"
+aliases = ["Heungseon Daewongun", "the Daewongun"]
+born = 1820
+died = 1898
+source = "CR-093"
+
+[[person]]
+id = "CT-SUNJONG"
+aliases = ["Sunjong", "Emperor Sunjong"]
+born = 1874
+died = 1926
+died_month = "April"
+source = "CR-093"
+
+[[person]]
+id = "CT-YI-GEON"
+aliases = ["Yi Geon"]
+born = 1909
+source = "CR-093"
+
+[[person]]
+id = "CT-HAN-SANG-RYONG"
+aliases = ["Han Sang-ryong"]
+born = 1880
+source = "CR-093"
+
+[[forbidden]]
+pattern = "(?:(?:Queen Min|Empress Myeongseong)(?:'s)?[^.]{0,20}(?:murder|assassinat|killed)|(?:murder|assassination|killing) of (?:Queen Min|Empress Myeongseong))"
+message = "CR-093: Queen Min survives 8 October 1895 and dies in 1917"
+kind = "fact"
+source = "CR-093"
+
+[[forbidden]]
+pattern = "(?:Itō[^.]{0,40}(?:is|was) (?:assassinated|shot|killed) at Harbin|Itō's[ ]assassination|assassination[ ]of Itō|Resident-General[ ]Itō|Itō (?:becomes|became|is appointed|was appointed|serves as|served as)[^.]{0,20}Resident-General)"
+message = "CR-093: Itō Hirobumi is never Resident-General and never killed at Harbin"
+kind = "fact"
+source = "CR-093"
+
+[[forbidden]]
+pattern = "Crown Prince[ ]Yi Un"
+message = "CR-093: Yi Un is never born"
+kind = "fact"
+source = "CR-093"
+
+[[forbidden]]
+pattern = "Min Yeong-hwan[^.]{0,40}(?:commits suicide|committed suicide|kills himself|killed himself|takes his own life|took his own life)"
+message = "CR-093: Min Yeong-hwan lives past 1905 and dies about 1924"
+kind = "fact"
+source = "CR-093"
