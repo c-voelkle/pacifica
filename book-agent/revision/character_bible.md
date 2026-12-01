@@ -2634,3 +2634,95 @@ Hawaiian *aliʻi*, Collector General of Customs and Victoria's roving court dipl
 Between 1896 and 1903 (ages 41–48), serves as young **Julian Thorne's** (`CT-JULIAN`, ages 10–17) diplomatic **Chiron**, sharpening Julian's political craft through two methods: traditional Hawaiian silent observation behind real Regency meetings (*nānā ka maka, hoʻolohe ka pepeiao, paʻa ka waha* — *"Don't tell me what the Queen wanted. Tell me what the other man couldn't afford to carry home to his parliament"*), and diplomatic French drilled through archived legation post-mortems (Varigny's 1869 Russian treaty files, Elias's 1876 Madrid purchase, and Iaukea's own 1883 Moscow/St. Petersburg and 1884 Tokyo dispatches), teaching Julian St. Petersburg's habit of treating early concessions as weakness and Meiji officials' separation of public stance (*tatemae*) from unspoken intent (*honne*). Directly equips Julian both for his incognito 1904 Unsan parleys and for his 1908–13 European court mediations.
 
 **Voice:** Urbane, multilingual (*ʻŌlelo Hawaiʻi*, English, diplomatic French), patient and razor-sharp on what a foreign minister cannot afford to carry home to his parliament.
+## CR-093 — Korea: the sovereign peninsula (1 December 2026)
+
+Historical persons in alternate history (CR-093 `E`, `D-1`, `D-9`). Itō Hirobumi stays in the background without an ID (CR-090 `D-4`). Kim Hwal-lan (Helen Kim), Na Un-gyu, Kim Hong-jip, Kim Yun-sik, Hong Gye-hun, Woo Beom-seon, Yi Seung-hun, Pak Seung-jik, Kim Yeon-su, Yun Chi-ho, Matsudaira Yoshiko and the historical-note figures of the outline stay in the background without IDs; Korea's 1932 envoy at Thalassia and the captain of the Seoul company in October 1895 remain `OPEN`.
+
+**Notes on existing people (APPROVED for integration 1 December 2026, local labels retained):**
+- **CT-KAIULANI:** [CR-093] APPROVED: the 1887 guarantee concluded by notes in February 1887; agrees with Itō in 1895 that Miura's raid was his own; refuses Queen Min's Port Hamilton lease offer by letter in 1899 (giving Queen Min the true Puʻuloa reason and Tokyo the strategic one); reads Min Yeong-hwan's farewell to Tokyo's envoy in November 1905 as the guarantor's answer.
+- **CT-JULIAN:** [CR-093] APPROVED: Yi Kang's discreet mathematics friend from Carquinez (1900–03); his Pyongan report of 1905 rests on Cho Man-sik's copied county price books (never naming Cho), and the Treaty of Seoul's hire-for-coin clause comes from it; advises the Korean crown in 1914–16 to give an assembly the purse (knowing Sunjong is childless and Yi Kang will inherit it) and sends Iaukea privately to Yi Kang without Queen Min's knowledge; privately floats the Gyeongbu-for-Hamgyong rail exchange in 1917 through Yi Kang and Min Yeong-hwan; holds Japan's sealed trains to rations and coin in 1918–21; writes privately to Yi Kang in April 1926; reads the Realm's pledge that runs to Korea on 1 August 1932, knowing the Rice Reserve Law only as a line in the dispatches.
+- **CT-CURTIS-IAUKEA:** [CR-093] APPROVED: leads the small Pacifican mission to Seoul in 1914–16, sent to listen and answer and never to draft; calls privately on Yi Kang, without Queen Min's knowledge, with a letter from Julian.
+- **CT-KALANIMOKU-HEIR:** [CR-093] APPROVED: his betrothal to a princess of a collateral Japanese imperial house is what Yi Geon's October 1931 marriage to Matsudaira Yoshiko counterweighs.
+- **CT-FONG:** [CR-093] APPROVED: Korea's *Haegwan* customs takes his published-account tradition and examined commissioners.
+- **CT-LI-HONGZHANG:** [CR-093] APPROVED: mediates the Treaty of Chemulpo (1879).
+- **CT-VANCE-SURVEYOR:** [CR-093] APPROVED: serves in the open company at Seoul from 1889 to 1894.
+- **CT-HYRUM-MADSEN:** [CR-093] APPROVED: serves in the open company at Seoul from 1889 to 1894.
+- **CT-NOGUCHI-SHITAGAU:** [CR-093] APPROVED: his Pujon–Hungnam hydro and nitrogen enclave offer in Hamgyong is refused by Emperor Yi Kang in 1926.
+- **CT-ARAKI-SADAO:** [CR-093] APPROVED: objects in Tokyo in June–July 1932 to Korea signing the Final Act as an equal and receiving the Realm's pledge.
+- **CT-SAITO-MAKOTO:** [CR-093] APPROVED: overrules Araki and the Army Ministry with Takahashi on Korea's 1932 consultation because Japan is a party through the Concord, the Emperor's countersignature stands on the pledge that now runs to Korea, and Japan's Korean crop contracts sit on the Article II schedule.
+- **CT-TAKAHASHI:** [CR-093] APPROVED: overrules Araki and the Army Ministry with Saitō on Korea's 1932 consultation because Japan is a party through the Concord, the Emperor's countersignature stands on the pledge that now runs to Korea, and Japan's Korean crop contracts sit on the Article II schedule.
+
+### CT-QUEEN-MIN — Queen Min (Empress Myeongseong), consort of Gojong
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1851 (*hist.*). **Died:** 1917 (*divergence; hist. 8 October 1895*).
+
+Gojong's consort and the court's strongest will. Survives 8 October 1895 behind the *Siwidae* and the company's volleys; meets Seo Jae-pil's return with lasting hostility; sends the Port Hamilton offer to Victoria in 1899 and receives her refusal; keeps Yi Kang out of office while she lives; makes the Charter's bargain herself in 1914–16, trading only the purse to save the dynasty; dies in 1917. Empress from 1897; the storyline keeps the familiar style.
+
+### CT-GOJONG — Gojong, King and Emperor of Korea
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1852 (*hist.*). **Died:** 21 January 1919 (*hist.*).
+
+King and from 1897 Emperor of Korea. Opens Korea by the Treaty of Chemulpo (1879); never flees to the Russian legation; proclaims the Korean Empire (1897) and the constitution of 1899 (*Daehan Gukje*); recalls Yi Kang in 1905 over the Queen's objection; dies in January 1919 without a colony, a rumour or a rising.
+
+### CT-YI-KANG — Yi Kang (Prince Uichinwang), Emperor of Korea
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`, `D-9`). **Born:** 1877 (*hist.*).
+
+Gojong's son, kept abroad by the Queen's distrust of a grown prince not her own. Studies mathematics at Carquinez in 1900–05 and becomes the younger Julian's discreet friend, told only that Julian means to see Korea; recalled in 1905, without office while the Queen lives; receives Iaukea privately (without Queen Min's knowledge) with Julian's letter (1914–16) and Julian's 1917 private rail float. Hears of the Sacramento reading of 1922 like everyone else, off the page, and does nothing with it. Emperor from April 1926, a strong monarch governing through his own cabinet: refuses Noguchi's enclave (1926), draws a deliberate public distance from Thalassia once Tokyo suspects Julian's hand, overrules his ministers on Ka Lōkahi without asking Julian (1927), answers the fourth-crown talk in public (February 1932), backs the Rice Reserve Law, and ratifies the Final Act in the autumn under the 1916 Charter.
+
+### CT-MIN-YEONG-HWAN — Min Yeong-hwan, Prime Minister of Korea
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1861 (*hist.*). **Died:** about 1924 (*divergence; hist. 30 November 1905*).
+
+Gojong's cousin and by the Min clan's reckoning Queen Min's nephew. His farewell of November 1905 brings the crowds out and Itō withdraws the protectorate draft; he lives to be prime minister from 1905 to 1920, presses the Gyeongbu bill through the Assembly and retires to the upper house (*Chamuiwon*) in 1920.
+
+### CT-SEO-JAE-PIL — Seo Jae-pil (Philip Jaisohn), physician and reformer
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1864 (*hist.*).
+
+A Gapsin man shut out of the legation in December 1884; in San Francisco from 1885, a Pacifican citizen and a physician from Cooper Medical College; lands at Incheon in December 1895 under the spring pardon into Queen Min's lasting hostility and founds an all-Hangul newspaper (*Tongnip Sinmun*) and the Independence Club; later demands cabinet responsibility from the Assembly's benches and loses.
+
+### CT-CHO-MAN-SIK — Cho Man-sik (Godang), northern Civic-Modernizer
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1883 (*hist.*).
+
+A Pyongyang trader turned mission-school student whose county price books Private David Kahale copies in the spring of 1905; Julian's Pyongan report rests on them and never names him, and he never learns where his figures went. Leads the Civic-Modernizers in the Assembly and writes the definitions of the rice table for the Rice Reserve Law in 1932.
+
+### CT-YI-YONG-IK — Yi Yong-ik, Korean treasury chief
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1854 (*hist.*). **Died:** February 1907, Seoul (*place divergence; hist. died at Vladivostok*).
+
+Treasury chief who keeps the Crown's audited Unsan royalty (five per cent gross and fifteen net) in 1899, blocks Japan's currency reform, charters the Bank of Korea and dies of illness in Seoul.
+
+### CT-AHN-CHANG-HO — Ahn Chang-ho, organizer and Civic-Modernizer
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1878 (*hist.*).
+
+Organizes Riverside's Korean citrus workers under Pacifica's labour article; comes home in 1907; a northern Civic-Modernizer in Korea's public life and Assembly.
+
+### CT-KIM-SEONG-SU — Kim Seong-su, industrialist and Conservative
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1891 (*hist.*).
+
+Founds *Kyŏngbang* textiles in 1917–18 (a divergence; *hist.* 1919, under the colonial Company Law); an industrialist of the landlord-merchant Conservatives in the Assembly.
+
+### CT-SYNGMAN-RHEE — Syngman Rhee, republican deputy
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1875 (*hist.*).
+
+A republican deputy in Seoul who demands cabinet responsibility and keeps losing; attacks the palace over Yi Geon's marriage to Matsudaira Yoshiko in 1931.
+
+### CT-MIURA-GORO — Miura Gorō, Japanese minister at Seoul (1895)
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1847 (*hist.*). **Died:** 1926 (*hist.*).
+
+Japan's minister at Seoul who sends the raid of 8 October 1895 behind the Daewongun without committing the legation guard; acquitted at Hiroshima for want of a written order; later sits on the Privy Council and stays Korea's named enemy in Tokyo.
+
+### CT-DAEWONGUN — Heungseon Daewongun, Gojong's father
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1820 (*hist.*). **Died:** 1898 (*hist.*).
+
+Gojong's father and Queen Min's old rival; the Korean face of Miura's raid of 8 October 1895; confined at Unhyeongung after it. Yi U is adopted into his house in 1917.
+
+### CT-SUNJONG — Sunjong, Emperor of Korea (1919–1926)
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1874 (*hist.*). **Died:** April 1926 (*hist.*).
+
+Reigns quietly from January 1919 under the Charter of 1916; dies childless in April 1926, and his half-brother Yi Kang succeeds.
+
+### CT-YI-GEON — Yi Geon, Korean heir apparent
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1909 (*hist.*).
+
+Yi Kang's heir; marries Matsudaira Yoshiko of the Aizu house in October 1931, a Japanese tie of Seoul's own that bypasses Thalassia and counterweighs Kahekili's betrothal, and the Hangul press and Syngman Rhee's republicans accuse the palace of selling the next throne.
+
+### CT-HAN-SANG-RYONG — Han Sang-ryong, Korean banker and pragmatist leader
+**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`, `D-9`). **Born:** 1880 (*hist.*).
+
+Managing director of the Hanseong Bank; his pragmatists carry the Gyeongbu-for-Hamgyong rail bill of 1918–20 through the Assembly, and with the Civic-Modernizers his bankers—whose credit for the 1920s branch lines depends on servicing the railway bonds—carry the Land Tax Amendment of 1923 against the landed Conservatives and *Nongmindang*.

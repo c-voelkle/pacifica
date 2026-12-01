@@ -5101,7 +5101,7 @@
         "Logan Turner's mission stays a state mission; its veterans form the Hakodate company; 1870 as the reason why missions are acts of state."
       ],
       "open": [
-        "Siberia's line guard (F7, deferred); the company's part in Queen Min's survival in 1895 (OPEN-1, for a Korea CR); the Shanghai and Hakodate captains; the Companies Office's first director and the school's first commandant; the 1895 captain in Borneo; Pacifica's naturalization rule (T9, PROPOSED); the model rows (MODEL)."
+        "Siberia's line guard (F7, deferred); the company's part in Queen Min's survival in 1895 (OPEN-1, closed by CR-093); the Shanghai and Hakodate captains; the Companies Office's first director and the school's first commandant; the 1895 captain in Borneo; Pacifica's naturalization rule (T9, PROPOSED); the model rows (MODEL)."
       ],
       "facts": [
         {
@@ -7416,6 +7416,210 @@
           }
         }
       ]
+    },
+    {
+      "id": "CR-093",
+      "title": "Korea: the sovereign peninsula (1876–1932)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-01",
+      "decision_record": "CR-093.md",
+      "authorization": "Author, 30 November – 1 December 2026: working outline CR-093-outline.md (Revision 16) Parts A–D (A-1 to A-12, S-1 to S-13, P-1 to P-16 with C6–C7, D-1 to D-5, D-7 Land Tax Amendment of 1923); fresh-context canon check fixes D-8 (1 Dec 06:55, revision 2); architectural review sharpenings D-9 (1 Dec 08:40, revision 3); ten pre-integration fixes D-10 (1 Dec 09:41, revision 4); and explicit integration authorization ('Please go ahead and run the full integration pass.', 1 Dec 10:57).",
+      "requirements": [
+        "Two-act sovereign Korea (1876–1905 bruised buffer state; 1905–1932 prickly, modernizing strong-crown monarchy), never a protectorate and never annexed.",
+        "Treaty of Chemulpo (1879) with mixed panels until 1905 and no missionaries; 1887 guarantee concluded by notes; open Seoul palace guard (1888–1905); 8 October 1895 defense of Gyeongbokgung by the Siwidae and company volleys with prisoners spared under the Suzhou article (closing CR-074 OPEN-1); Korea joins the 1897 warnings compact; Victoria refuses Port Hamilton in 1899.",
+        "Spring 1905 Pyongyang grain purchase: Private David Kahale copies Cho Man-sik's county price books, informing Julian's Pyongan report and the Treaty of Seoul's hire-for-coin clause; Min Yeong-hwan's published farewell defeats Itō's protectorate draft (November 1905), and the Treaty of Seoul settles consultation, capped compounds, Gyeongui customs bonds, Gyeongbu redemption option, Japanese residence under Korean law and Urajio consulate.",
+        "Lean years (1905–16) on Haegwan customs, Bank of Korea at par with the yen, small volunteer Imperial Army (~8–10k men in 1905–16 growing to ~15–20k after 1916, MODEL) and card-tabulated cadastre; Charter of 1916 gives a taxpayer-elected Minuiwon (cadastre and urban business rolls) the purse while the Emperor keeps executive and cabinet.",
+        "Julian's discreet Carquinez friendship with Yi Kang (Option A): quiet back-channel via Iaukea (1914–16, kept from Queen Min) and Julian's 1917 private rail float; Yi Kang hears of Sacramento 1922 off the page; after Julian's April 1926 letter triggers Tokyo's Noguchi suspicion, Yi Kang draws deliberate sovereign distance (1927 Ka Lōkahi refusal, 1931 Yi Geon–Matsudaira Yoshiko marriage bypassing Thalassia, Feb 1932 public refusal of a fourth crown).",
+        "1918–21 neutrality with sealed trains paying coin; 1918–20 Gyeongbu-for-Hamgyong rail bargain carried by Han Sang-ryong; 1923 Land Tax Amendment (+1/3) carried by northern modernizers and Han Sang-ryong's bankers against landed Conservatives and Nongmindang; 1924 Enkaishū protocol, Sino-Korean Manchuria convention, 1924–29 staged tariff autonomy, northern hydro on private Tokyo/SF bonds, 1931 Wanbaoshan four-capital panel.",
+        "1932: Rice Reserve Law (ever-normal granary on Cho Man-sik's definitions, authorizing granary bonds each secured on the grain it buys); Seoul consults Tokyo (Araki objects, Saitō and Takahashi overrule him); Korea signs the Final Act and both articles after China on 1 August (Tension 1 Case B, with Japan's Formosan and Korean crop contracts scheduled); August 10–15% won devaluation against gold leaving the won above the yen and entering the Thalassia monetary settlement without a stabilization credit (C-1932-KR-MONETARY-PARITY); autumn ratification by Emperor's act under the 1916 Charter.",
+        "Fifteen new canonical character IDs (419 -> 434); Itō, Kim Hwal-lan and Na Un-gyu stay unregistered in the background; twelve existing people gain Korea notes."
+      ],
+      "open": [
+        "Korea's envoy at Thalassia; the captain of the Seoul company in October 1895; the paper that first prints Min Yeong-hwan's farewell; the margin of the 1923 land-tax vote; the terms of Korea's Gyeongui, Gyeongbu, northern hydro and granary bonds; the Yalu crossing's details before 1928 (with item 37); the rice reserve's exact floor and line (MODEL)."
+      ],
+      "facts": [
+        {
+          "add_person": {
+            "id": "CT-QUEEN-MIN",
+            "aliases": [
+              "Queen Min",
+              "Empress Myeongseong"
+            ],
+            "born": 1851,
+            "died": 1917
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-GOJONG",
+            "aliases": [
+              "Gojong",
+              "Emperor Gojong"
+            ],
+            "born": 1852,
+            "died": 1919,
+            "died_month": "January"
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-YI-KANG",
+            "aliases": [
+              "Yi Kang",
+              "Prince Uichinwang",
+              "Emperor Yi Kang"
+            ],
+            "born": 1877
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-MIN-YEONG-HWAN",
+            "aliases": [
+              "Min Yeong-hwan"
+            ],
+            "born": 1861
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-SEO-JAE-PIL",
+            "aliases": [
+              "Seo Jae-pil",
+              "Philip Jaisohn"
+            ],
+            "born": 1864
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-CHO-MAN-SIK",
+            "aliases": [
+              "Cho Man-sik",
+              "Godang"
+            ],
+            "born": 1883
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-YI-YONG-IK",
+            "aliases": [
+              "Yi Yong-ik"
+            ],
+            "born": 1854,
+            "died": 1907,
+            "died_month": "February"
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-AHN-CHANG-HO",
+            "aliases": [
+              "Ahn Chang-ho"
+            ],
+            "born": 1878
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-KIM-SEONG-SU",
+            "aliases": [
+              "Kim Seong-su"
+            ],
+            "born": 1891
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-SYNGMAN-RHEE",
+            "aliases": [
+              "Syngman Rhee"
+            ],
+            "born": 1875
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-MIURA-GORO",
+            "aliases": [
+              "Miura Gorō",
+              "Miura Goro"
+            ],
+            "born": 1847,
+            "died": 1926
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-DAEWONGUN",
+            "aliases": [
+              "Heungseon Daewongun",
+              "the Daewongun"
+            ],
+            "born": 1820,
+            "died": 1898
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-SUNJONG",
+            "aliases": [
+              "Sunjong",
+              "Emperor Sunjong"
+            ],
+            "born": 1874,
+            "died": 1926,
+            "died_month": "April"
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-YI-GEON",
+            "aliases": [
+              "Yi Geon"
+            ],
+            "born": 1909
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-HAN-SANG-RYONG",
+            "aliases": [
+              "Han Sang-ryong"
+            ],
+            "born": 1880
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "(?:(?:Queen Min|Empress Myeongseong)(?:'s)?[^.]{0,20}(?:murder|assassinat|killed)|(?:murder|assassination|killing) of (?:Queen Min|Empress Myeongseong))",
+            "message": "CR-093: Queen Min survives 8 October 1895 and dies in 1917",
+            "kind": "fact"
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "(?:Itō[^.]{0,40}(?:is|was) (?:assassinated|shot|killed) at Harbin|Itō's[ ]assassination|assassination[ ]of Itō|Resident-General[ ]Itō|Itō (?:becomes|became|is appointed|was appointed|serves as|served as)[^.]{0,20}Resident-General)",
+            "message": "CR-093: Itō Hirobumi is never Resident-General and never killed at Harbin",
+            "kind": "fact"
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "Crown Prince[ ]Yi Un",
+            "message": "CR-093: Yi Un is never born",
+            "kind": "fact"
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "Min Yeong-hwan[^.]{0,40}(?:commits suicide|committed suicide|kills himself|killed himself|takes his own life|took his own life)",
+            "message": "CR-093: Min Yeong-hwan lives past 1905 and dies about 1924",
+            "kind": "fact"
+          }
+        }
+      ]
     }
   ],
   "explicit_cautions": [
@@ -7743,7 +7947,7 @@
     "validation": "GitHub PR checks run sync_master_storyline.py --check for exact index sync and presence of approved CR coverage IDs in master_storyline.md.",
     "limits": "Neither automatic ledger sync nor a coverage-ID check proves substantive prose integration; each approval requires editorial review of changed narrative paragraphs."
   },
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "historical_background_path": "book-agent/revision/historical_background.md",
   "source_documents": [
     {

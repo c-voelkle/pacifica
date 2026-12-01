@@ -13,7 +13,7 @@
     "historical_person_in_alternate_history means the person is historical but their actions in Pacifica are fictional unless separately verified."
   ],
   "stats": {
-    "canonical_dossiers": 419,
+    "canonical_dossiers": 434,
     "legacy_profiles": 250,
     "legacy_profiles_cross_referenced": 71,
     "legacy_profiles_still_unmapped": 179,
@@ -184,7 +184,8 @@
         "CR-071",
         "CR-089",
         "CR-091",
-        "CR-092"
+        "CR-092",
+        "CR-093"
       ],
       "aliases": [
         "Victoria",
@@ -312,7 +313,8 @@
         "CR-050",
         "CR-051",
         "CR-091",
-        "CR-092"
+        "CR-092",
+        "CR-093"
       ]
     },
     {
@@ -2235,7 +2237,8 @@
       "source_authority": [
         "CR-021",
         "CR-027",
-        "Author-supplied master storyline 2026-10-23; CR-028–CR-031 and current MODEL plan, with local labels preserved"
+        "Author-supplied master storyline 2026-10-23; CR-028–CR-031 and current MODEL plan, with local labels preserved",
+        "CR-093"
       ]
     },
     {
@@ -2348,7 +2351,10 @@
       "links": [],
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
-      "cr015_reference": "CR-015.md"
+      "cr015_reference": "CR-015.md",
+      "source_authority": [
+        "CR-093"
+      ]
     },
     {
       "id": "CT-KURODA-KIYOTAKA",
@@ -2454,7 +2460,8 @@
         "CR-019",
         "CR-021",
         "CR-021 revision 9; direct user decision 2026-10-20",
-        "CR-027"
+        "CR-027",
+        "CR-093"
       ],
       "superseded_display_names": [
         "Kalanimoku, Julian and Chiyo’s heir"
@@ -2506,7 +2513,8 @@
         "CR-020",
         "CR-021",
         "Author-supplied master storyline 2026-10-23; CR-028–CR-031 and current MODEL plan, with local labels preserved",
-        "CR-057"
+        "CR-057",
+        "CR-093"
       ]
     },
     {
@@ -3944,7 +3952,8 @@
       "legacy_conflicts": [],
       "source_authority": [
         "CR-044",
-        "CR-091"
+        "CR-091",
+        "CR-093"
       ]
     },
     {
@@ -7426,7 +7435,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-085"
+        "CR-085",
+        "CR-093"
       ]
     },
     {
@@ -7441,7 +7451,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-085"
+        "CR-085",
+        "CR-093"
       ]
     },
     {
@@ -7503,7 +7514,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-085"
+        "CR-085",
+        "CR-093"
       ]
     },
     {
@@ -8113,7 +8125,8 @@
       "legacy_conflicts": [],
       "source_authority": [
         "CR-091",
-        "CR-092"
+        "CR-092",
+        "CR-093"
       ],
       "narrative_profile": "**Status:** APPROVED — CR-091 (`D-14`) & CR-092 (`D-11`). **Born:** early 1854, Ephraim, Sanpete Valley, Utah. **Death:** date OPEN.\n\nSon of Danish Latter-day Saint converts in the Sanpete Valley; as a boy herds cattle during the one-season Black Hawk war of 1865 and watches Black Hawk ride the settlements under safe conduct in the autumn — the lifelong root of his reverence for a white flag. Horseman and Nauvoo Legion militia sergeant who refuses the 1882 examination; marries Karen Sørensen of Manti in 1876 (six children). Daniel Vance's sergeant at Keelung (`CR-074` C5, 1885, Daniel a private in his section) and sergeant under Daniel as officer in Korea (1889–94); serves in Borneo (1895–99) at another station. In 1904 commands the fourteen-man Unsan outlying creek post (`CR-092`) where incognito eighteen-year-old Private David Kahale (Julian Thorne) serves under him; spots the Russian Cossacks' two lame bays at the April bridge parley and takes a rifle ball through the thigh at the culvert two nights later, transferring lawful command to Kahale. Invalided from frontier service, he becomes instructor (1904–05) and from about 1910 senior instructor at the **Sacramento Pacific Companies school**, famous for his energy, plain sayings (*\"Tired is a rumour your legs start\"*; *\"A horse does not read your diploma\"*) and pocket notebook of names; drills **Jack Vance** (1906–07 and officers' course 1909–10, correcting Jack's Cavite temper in the white-flag drill) and sapper Corporal Ignacio Duarte. Keeps the Word of Wisdom and holds a roll of the dead sacred. Recognizing Kahale in the 1907 Sovereign's portrait, he silences critics of *\"the prince's year\"* for fourteen years (*\"He's two-stamp; let it rest\"*). In **January 1922**, after Duarte brings him a copy of the Altai siding ledger and Julian comes quietly up from the coast the night before (*\"If I read what's true, they try Dan Vance's boy\"* — *\"I asked Wrangel for a court. He gave me one\"*), Madsen refuses Julian's hand; next day on the Sacramento festival ground he reads *\"Private David Kahale, Unsan, 1904\"* among the dead (reading the Sovereign out), passes over Jack's false Altai entry in silence, and resigns his chair that night in penance as well as protest. **[PROPOSED — CR-092]** Leaves Duarte's copy sealed at his death to the Companies Office. Spends his last years copying names of the dead in the Ephraim temple's records, and stands at seventy-eight beside silent Daniel at Jack's California burial in June 1932: *\"He kept his word on the iron, Dan.\"*\n\n**Further detail (CR-091):** Known in the companies as the Coach-Sergeant. His father is a stonemason who later cuts oolite for the Manti temple. In spring 1865, at eleven, he outrides a Ute raiding party to warn Ephraim, the ride his family tells for fifty years. He breaks horses for the freighters on the Salt Lake–Pioche road and refuses the officers' examination of 1882: *\"I can count horses and I can count men. The rest is for bankers.\"* First up and never seen tired, he learns every recruit's name and writes to the families of the dead; after 1922 he keeps horses at Ephraim.\n\n**Voice & compass:** Plain, energetic Sanpete cadence, horse-and-gear precision, zero cant; Sufficer × Field."
     },
@@ -8161,12 +8174,332 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-092"
+        "CR-092",
+        "CR-093"
       ],
       "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-092 (`A4`, `D-6`). **Born:** 13 December 1855, Waimea, Hawaiʻi (*hist.*). **Died:** 1940 (*hist.*).\n\nHawaiian *aliʻi*, Collector General of Customs and Victoria's roving court diplomat (`L850`). Enters the Foreign Office / court secretariat around 1879–80, mastering the archived French dispatches and 1869 Russian treaty files left by King Lot's French Foreign Minister **Charles de Varigny** (*hist.*, departed Honolulu July 1868). Accredited abroad on the Confederation's behalf on the pattern of Kalākaua's 1881 mission, Iaukea represents the Realm at **Tsar Alexander III's coronation in Moscow and diplomatic talks in St. Petersburg (1883)** — reopening court channels five years after the 1878 Vladivostok war — and travels to **Meiji Tokyo in spring 1884** following up the 1881 emigration convention, alongside postings across London, Paris, Berlin, Belgrade, Madrid and Rome.\n\nBetween 1896 and 1903 (ages 41–48), serves as young **Julian Thorne's** (`CT-JULIAN`, ages 10–17) diplomatic **Chiron**, sharpening Julian's political craft through two methods: traditional Hawaiian silent observation behind real Regency meetings (*nānā ka maka, hoʻolohe ka pepeiao, paʻa ka waha* — *\"Don't tell me what the Queen wanted. Tell me what the other man couldn't afford to carry home to his parliament\"*), and diplomatic French drilled through archived legation post-mortems (Varigny's 1869 Russian treaty files, Elias's 1876 Madrid purchase, and Iaukea's own 1883 Moscow/St. Petersburg and 1884 Tokyo dispatches), teaching Julian St. Petersburg's habit of treating early concessions as weakness and Meiji officials' separation of public stance (*tatemae*) from unspoken intent (*honne*). Directly equips Julian both for his incognito 1904 Unsan parleys and for his 1908–13 European court mediations.\n\n**Voice:** Urbane, multilingual (*ʻŌlelo Hawaiʻi*, English, diplomatic French), patient and razor-sharp on what a foreign minister cannot afford to carry home to his parliament."
+    },
+    {
+      "id": "CT-QUEEN-MIN",
+      "display_name": "Queen Min (Empress Myeongseong), consort of Gojong",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "major",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-QUEEN-MIN",
+      "links": [
+        {
+          "relationship": "consort_of",
+          "to": "CT-GOJONG"
+        },
+        {
+          "relationship": "mother_of",
+          "to": "CT-SUNJONG"
+        },
+        {
+          "relationship": "rival_of",
+          "to": "CT-DAEWONGUN"
+        },
+        {
+          "relationship": "corresponded_with",
+          "to": "CT-KAIULANI"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1851 (*hist.*). **Died:** 1917 (*divergence; hist. 8 October 1895*).\n\nGojong's consort and the court's strongest will. Survives 8 October 1895 behind the *Siwidae* and the company's volleys; meets Seo Jae-pil's return with lasting hostility; sends the Port Hamilton offer to Victoria in 1899 and receives her refusal; keeps Yi Kang out of office while she lives; makes the Charter's bargain herself in 1914–16, trading only the purse to save the dynasty; dies in 1917. Empress from 1897; the storyline keeps the familiar style."
+    },
+    {
+      "id": "CT-GOJONG",
+      "display_name": "Gojong, King and Emperor of Korea",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "major",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-GOJONG",
+      "links": [
+        {
+          "relationship": "son_of",
+          "to": "CT-DAEWONGUN"
+        },
+        {
+          "relationship": "consort_of",
+          "to": "CT-QUEEN-MIN"
+        },
+        {
+          "relationship": "father_of",
+          "to": "CT-SUNJONG"
+        },
+        {
+          "relationship": "father_of",
+          "to": "CT-YI-KANG"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1852 (*hist.*). **Died:** 21 January 1919 (*hist.*).\n\nKing and from 1897 Emperor of Korea. Opens Korea by the Treaty of Chemulpo (1879); never flees to the Russian legation; proclaims the Korean Empire (1897) and the constitution of 1899 (*Daehan Gukje*); recalls Yi Kang in 1905 over the Queen's objection; dies in January 1919 without a colony, a rumour or a rising."
+    },
+    {
+      "id": "CT-YI-KANG",
+      "display_name": "Yi Kang (Prince Uichinwang), Emperor of Korea",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "major",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-YI-KANG",
+      "links": [
+        {
+          "relationship": "son_of",
+          "to": "CT-GOJONG"
+        },
+        {
+          "relationship": "father_of",
+          "to": "CT-YI-GEON"
+        },
+        {
+          "relationship": "carquinez_friend_of",
+          "to": "CT-JULIAN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`, `D-9`). **Born:** 1877 (*hist.*).\n\nGojong's son, kept abroad by the Queen's distrust of a grown prince not her own. Studies mathematics at Carquinez in 1900–05 and becomes the younger Julian's discreet friend, told only that Julian means to see Korea; recalled in 1905, without office while the Queen lives; receives Iaukea privately (without Queen Min's knowledge) with Julian's letter (1914–16) and Julian's 1917 private rail float. Hears of the Sacramento reading of 1922 like everyone else, off the page, and does nothing with it. Emperor from April 1926, a strong monarch governing through his own cabinet: refuses Noguchi's enclave (1926), draws a deliberate public distance from Thalassia once Tokyo suspects Julian's hand, overrules his ministers on Ka Lōkahi without asking Julian (1927), answers the fourth-crown talk in public (February 1932), backs the Rice Reserve Law, and ratifies the Final Act in the autumn under the 1916 Charter."
+    },
+    {
+      "id": "CT-MIN-YEONG-HWAN",
+      "display_name": "Min Yeong-hwan, Prime Minister of Korea",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-MIN-YEONG-HWAN",
+      "links": [
+        {
+          "relationship": "minister_under",
+          "to": "CT-GOJONG"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1861 (*hist.*). **Died:** about 1924 (*divergence; hist. 30 November 1905*).\n\nGojong's cousin and by the Min clan's reckoning Queen Min's nephew. His farewell of November 1905 brings the crowds out and Itō withdraws the protectorate draft; he lives to be prime minister from 1905 to 1920, presses the Gyeongbu bill through the Assembly and retires to the upper house (*Chamuiwon*) in 1920."
+    },
+    {
+      "id": "CT-SEO-JAE-PIL",
+      "display_name": "Seo Jae-pil (Philip Jaisohn), physician and reformer",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-SEO-JAE-PIL",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1864 (*hist.*).\n\nA Gapsin man shut out of the legation in December 1884; in San Francisco from 1885, a Pacifican citizen and a physician from Cooper Medical College; lands at Incheon in December 1895 under the spring pardon into Queen Min's lasting hostility and founds an all-Hangul newspaper (*Tongnip Sinmun*) and the Independence Club; later demands cabinet responsibility from the Assembly's benches and loses."
+    },
+    {
+      "id": "CT-CHO-MAN-SIK",
+      "display_name": "Cho Man-sik (Godang), northern Civic-Modernizer",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-CHO-MAN-SIK",
+      "links": [
+        {
+          "relationship": "met_unwittingly_in_1905",
+          "to": "CT-JULIAN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1883 (*hist.*).\n\nA Pyongyang trader turned mission-school student whose county price books Private David Kahale copies in the spring of 1905; Julian's Pyongan report rests on them and never names him, and he never learns where his figures went. Leads the Civic-Modernizers in the Assembly and writes the definitions of the rice table for the Rice Reserve Law in 1932."
+    },
+    {
+      "id": "CT-YI-YONG-IK",
+      "display_name": "Yi Yong-ik, Korean treasury chief",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-YI-YONG-IK",
+      "links": [
+        {
+          "relationship": "treasury_chief_under",
+          "to": "CT-GOJONG"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1854 (*hist.*). **Died:** February 1907, Seoul (*place divergence; hist. died at Vladivostok*).\n\nTreasury chief who keeps the Crown's audited Unsan royalty (five per cent gross and fifteen net) in 1899, blocks Japan's currency reform, charters the Bank of Korea and dies of illness in Seoul."
+    },
+    {
+      "id": "CT-AHN-CHANG-HO",
+      "display_name": "Ahn Chang-ho, organizer and Civic-Modernizer",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-AHN-CHANG-HO",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1878 (*hist.*).\n\nOrganizes Riverside's Korean citrus workers under Pacifica's labour article; comes home in 1907; a northern Civic-Modernizer in Korea's public life and Assembly."
+    },
+    {
+      "id": "CT-KIM-SEONG-SU",
+      "display_name": "Kim Seong-su, industrialist and Conservative",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-KIM-SEONG-SU",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1891 (*hist.*).\n\nFounds *Kyŏngbang* textiles in 1917–18 (a divergence; *hist.* 1919, under the colonial Company Law); an industrialist of the landlord-merchant Conservatives in the Assembly."
+    },
+    {
+      "id": "CT-SYNGMAN-RHEE",
+      "display_name": "Syngman Rhee, republican deputy",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-SYNGMAN-RHEE",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1875 (*hist.*).\n\nA republican deputy in Seoul who demands cabinet responsibility and keeps losing; attacks the palace over Yi Geon's marriage to Matsudaira Yoshiko in 1931."
+    },
+    {
+      "id": "CT-MIURA-GORO",
+      "display_name": "Miura Gorō, Japanese minister at Seoul (1895)",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-MIURA-GORO",
+      "links": [
+        {
+          "relationship": "plotted_against",
+          "to": "CT-QUEEN-MIN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1847 (*hist.*). **Died:** 1926 (*hist.*).\n\nJapan's minister at Seoul who sends the raid of 8 October 1895 behind the Daewongun without committing the legation guard; acquitted at Hiroshima for want of a written order; later sits on the Privy Council and stays Korea's named enemy in Tokyo."
+    },
+    {
+      "id": "CT-DAEWONGUN",
+      "display_name": "Heungseon Daewongun, Gojong's father",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-DAEWONGUN",
+      "links": [
+        {
+          "relationship": "father_of",
+          "to": "CT-GOJONG"
+        },
+        {
+          "relationship": "rival_of",
+          "to": "CT-QUEEN-MIN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1820 (*hist.*). **Died:** 1898 (*hist.*).\n\nGojong's father and Queen Min's old rival; the Korean face of Miura's raid of 8 October 1895; confined at Unhyeongung after it. Yi U is adopted into his house in 1917."
+    },
+    {
+      "id": "CT-SUNJONG",
+      "display_name": "Sunjong, Emperor of Korea (1919–1926)",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-SUNJONG",
+      "links": [
+        {
+          "relationship": "son_of",
+          "to": "CT-GOJONG"
+        },
+        {
+          "relationship": "son_of",
+          "to": "CT-QUEEN-MIN"
+        },
+        {
+          "relationship": "half_brother_of",
+          "to": "CT-YI-KANG"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1874 (*hist.*). **Died:** April 1926 (*hist.*).\n\nReigns quietly from January 1919 under the Charter of 1916; dies childless in April 1926, and his half-brother Yi Kang succeeds."
+    },
+    {
+      "id": "CT-YI-GEON",
+      "display_name": "Yi Geon, Korean heir apparent",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-YI-GEON",
+      "links": [
+        {
+          "relationship": "son_of",
+          "to": "CT-YI-KANG"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`). **Born:** 1909 (*hist.*).\n\nYi Kang's heir; marries Matsudaira Yoshiko of the Aizu house in October 1931, a Japanese tie of Seoul's own that bypasses Thalassia and counterweighs Kahekili's betrothal, and the Hangul press and Syngman Rhee's republicans accuse the palace of selling the next throne."
+    },
+    {
+      "id": "CT-HAN-SANG-RYONG",
+      "display_name": "Han Sang-ryong, Korean banker and pragmatist leader",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-HAN-SANG-RYONG",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-093"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`, `D-9`). **Born:** 1880 (*hist.*).\n\nManaging director of the Hanseong Bank; his pragmatists carry the Gyeongbu-for-Hamgyong rail bill of 1918–20 through the Assembly, and with the Civic-Modernizers his bankers—whose credit for the 1920s branch lines depends on servicing the railway bonds—carry the Land Tax Amendment of 1923 against the landed Conservatives and *Nongmindang*."
     }
   ],
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "character_revision": {
     "request": "CR-091, CR-092",
     "source": "CR-091.md and CR-092.md; author's request of 29 November 2026, 23:58 (\"Can you go ahead and integrate the two?\")",
@@ -9020,6 +9353,41 @@
         "CT-SHIDEHARA-KIJURO"
       ],
       "limits": "Notes on existing people stand in the character bible's CR-090 section. Only the two persons the CR registers are added; Hamaguchi, Adachi, Minobe, Ichikawa, Amakasu, Ōsugi, Itō Noe, Tachibana Munekazu and the other background figures stay unregistered."
+    },
+    {
+      "request": "CR-093",
+      "source": "CR-093.md (revision 4); author approval of 1 December 2026 (D-1 through D-10 and integration authorization).",
+      "status": "approved_integrated",
+      "updated_ids": [
+        "CT-QUEEN-MIN",
+        "CT-GOJONG",
+        "CT-YI-KANG",
+        "CT-MIN-YEONG-HWAN",
+        "CT-SEO-JAE-PIL",
+        "CT-CHO-MAN-SIK",
+        "CT-YI-YONG-IK",
+        "CT-AHN-CHANG-HO",
+        "CT-KIM-SEONG-SU",
+        "CT-SYNGMAN-RHEE",
+        "CT-MIURA-GORO",
+        "CT-DAEWONGUN",
+        "CT-SUNJONG",
+        "CT-YI-GEON",
+        "CT-HAN-SANG-RYONG",
+        "CT-KAIULANI",
+        "CT-JULIAN",
+        "CT-CURTIS-IAUKEA",
+        "CT-KALANIMOKU-HEIR",
+        "CT-FONG",
+        "CT-LI-HONGZHANG",
+        "CT-VANCE-SURVEYOR",
+        "CT-HYRUM-MADSEN",
+        "CT-NOGUCHI-SHITAGAU",
+        "CT-ARAKI-SADAO",
+        "CT-SAITO-MAKOTO",
+        "CT-TAKAHASHI"
+      ],
+      "limits": "Fifteen Korean/1895 historical persons added; twelve existing persons gain Korea notes; Itō Hirobumi, Kim Hwal-lan and Na Un-gyu remain background without IDs; Korea's 1932 envoy and 1895 captain remain OPEN."
     }
   ],
   "institutional_groups": [
