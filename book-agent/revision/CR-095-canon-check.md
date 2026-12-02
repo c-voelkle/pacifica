@@ -62,3 +62,28 @@ Reviewed `book-agent/revision/CR-095.md` (Revision 4, commit `ec9aa29`) against 
 - **S5.** Reworded Clara Kovář in `A7 #3` to `"outside the inner seal until the 1927 newsreels reveal what she shipped."`
 - **S6.** Tightened Krivoshein → Tereshchenko transition in `A7 #4` (`"...dies naturally in Moscow in 1921–1922, and by the late 1920s the premiership passes to..."`).
 - **N1–N4.** Replaced `"an ~845-kilometre"` with `"a roughly 845-kilometre"`; split `A7 #1`'s closing sentence; tightened Abbeville to `"congested, bombed and shelled"`; anchored Bethlen to `"through the 1920s"`; noted `UA`/`RO` on `C-1919-HAGUE` and `CH`'s observer obligation on `C-1915-PARECCHIO-ACCORD`; named `"Chancellor Heinrich Brüning"` in `A7 #6` (`L1991`).
+
+
+---
+
+# Fresh-Context Adversarial Review of `CR-095.md` (Revision 7)
+
+Reviewed `book-agent/revision/CR-095.md` (Revision 7, commit `b669332`) against `master_storyline.md`, `commitments/data/ledger.toml`, `commitments/ledger.py`, `preflight.py`, `cr_facts.py`, `lint_canon.py`, `canon_facts.toml`, `character_registry.json`, `character_bible.md`, `AGENTS.md`, `CR-040.md`, `CR-041.md`, `CR-043.md`, `CR-086.md`, `CR-091.md`, and `CR-094.md`.
+
+**Verdict:** Near-ready (requires a quick Revision 8 before integration). All 46 `LNNNN` citations, all `ledger.toml` quote constraints, all 13 existing + 18 new registry IDs, Option A's coda boundary, the `§30`/`§32`/`§33`/`§34`/`§37` chronological split, and the double-blind Moscow Coda passed clean. Three Must-fix (`M1`–`M3`), six Should-fix (`S1`–`S6`), and four Nice-to-have (`N1`–`N4`) items remain:
+
+## Must-fix (M1–M3)
+
+- **M1. Flat Austrian non-belligerency vs. `master_storyline.md` `L1999` (`PROPOSED — CR-086`):** `L1997` defines Article II's peacetime test strictly bilaterally (*"peace between the Concord and that signatory"*), and `L1999` states *"It would not have covered Vienna, an enemy under armistice, nor the food offered for an armistice in the autumn of 1918."* Under bilateral non-belligerency, Vienna was not Pacifica's enemy under armistice. **Fix:** Add a surgical `A7` amendment to `L1999` (`PROPOSED — CR-086`) harmonizing the sentence with non-belligerency (e.g., contrasting `"Berlin, an enemy under armistice"` while noting non-belligerent Vienna and Bohemia would have stood beside Belgium under Article II in 1919).
+- **M2. Tereshchenko age/decade slip (`Canon tensions #7`, L298):** *"opening the premiership by the late 1920s to forty-six-year-old Mikhail Tereshchenko"* conflates his late-1920s appointment (age 41–43) with his 1932 age (46). **Fix:** Change to *"opening the premiership by the late 1920s to Mikhail Tereshchenko (forty-six by 1932)."*
+- **M3. Label self-contradiction (`## Decisions` vs. `PROPOSED by the drafter` L355 and `A7`):** Four Rev 6–7 additions (Cavalli/Masaryk May 1931 bridge, Kovář's post-1927 Jáchymov conflict, Julian's private Joachimsthal motive before Shinkolobwe, and Russia's spring 1932 declination / double-blind Moscow staging—plus `D-14`'s Skoropadskyi survival) are stamped `APPROVED` in `## Decisions` while listed under `PROPOSED by the drafter` and tagged `PROPOSED` in `A7`. **Fix:** Reconcile cleanly across `## Decisions`, L355, and `A7`.
+
+## Should-fix (S1–S6) & Nice-to-have (N1–N4)
+
+- **S1.** Add `C-1919-JOACHIMSTHAL-CONCESSION` (and `C-1909-JOACHIMSTHAL-CONTRACT`) to `### Amended commitments`; drop orphan party `NO` (or defer to a Norway/Coda CR).
+- **S2.** Fix the 1927 vs. 1930–31 telescope in `A7 #5` (`L1760`) (*"...and sharper still after 1930 as Berlin's pile runs short..."*).
+- **S3.** Reframe London's April 1915 vulnerability (`A1 #1`, `A7 #1`) from £50M alone to *multi-year wartime credit and grain advances* (`L1431`, `L1433`) for a fourth major belligerent.
+- **S4.** Clarify Tereshchenko (`A8 #1`) as a **conduit / co-signatory** inside Guchkov's British-funded 1916–17 palace-coup circle (fitting his vast personal wealth).
+- **S5.** Keep `"trade-bill and warehouse-warrant bridge"` and `"carries Prague's consent"` (constitutional government/Diet) in `A7 #6` (`L1814`).
+- **S6.** Bridge `"Jáchymov (Joachimsthal)"` on first storyline appearance in `A7 #3` (`L1459`).
+- **N1–N4.** Fix double possessive in `A7 #7` (`"the fuel of Germany's small Berlin–Dahlem pile"`); add the Nov 1918 United Baltic Duchy (Duke Adolf Friedrich of Mecklenburg) to `A4 #1`/`Sources`; note *SMS Kaiserin Elisabeth* for `historical_background.md`; add a `label_note` on `C-1915-PARECCHIO-ACCORD`.
