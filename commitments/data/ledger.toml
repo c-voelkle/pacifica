@@ -569,9 +569,9 @@ status = "CANON"
 section = 5
 quote = "A constitutional convention at Monterey in 1852 establishes a Council of State and the **Superintendency of Mines and Public Revenue**, combining management of the gold economy, currency, public credit and expenditure on works."
 more_quotes = [
-  "In 1852 the assembly reorganizes government at Monterey, creating a Council of State and elevating Elias to **Superintendent of Mines and Public Revenue**.",
+  "In 1852 the constitutional convention at Monterey reorganizes California's government, creating a Council of State at Sacramento and elevating Elias to **Superintendent of Mines and Public Revenue**.",
 ]
-open = "Exact incorporation, patent and recruitment measures are **[OPEN]**. §8 says 'the assembly reorganizes government', §5 'a constitutional convention' — same 1852 act, different body named."
+open = "Exact incorporation, patent and recruitment measures are **[OPEN]**."
 
 [[commitment]]
 id = "C-1852-SUPERINTENDENT"
