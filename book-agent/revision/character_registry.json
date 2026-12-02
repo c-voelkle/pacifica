@@ -13,12 +13,12 @@
     "historical_person_in_alternate_history means the person is historical but their actions in Pacifica are fictional unless separately verified."
   ],
   "stats": {
-    "canonical_dossiers": 434,
+    "canonical_dossiers": 449,
     "legacy_profiles": 250,
     "legacy_profiles_cross_referenced": 71,
     "legacy_profiles_still_unmapped": 179,
     "retired_identities": 6,
-    "active_or_provisional_identities": 413
+    "active_or_provisional_identities": 428
   },
   "people": [
     {
@@ -8497,9 +8497,336 @@
         "CR-093"
       ],
       "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`, `D-9`). **Born:** 1880 (*hist.*).\n\nManaging director of the Hanseong Bank; his pragmatists carry the Gyeongbu-for-Hamgyong rail bill of 1918–20 through the Assembly, and with the Civic-Modernizers his bankers—whose credit for the 1920s branch lines depends on servicing the railway bonds—carry the Land Tax Amendment of 1923 against the landed Conservatives and *Nongmindang*."
+    },
+    {
+      "id": "CT-CHARLES-DE-VARIGNY",
+      "display_name": "Charles de Varigny, Hawaiian minister and French essayist",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-CHARLES-DE-VARIGNY",
+      "links": [
+        {
+          "relationship": "minister_of",
+          "to": "CT-LOT"
+        },
+        {
+          "relationship": "correspondent_of",
+          "to": "CT-KAIULANI"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`, `D-15`), 1885 Chamber-count motive `PROPOSED`. **Born:** 1829 (*hist.*). **Died:** 1899 (*hist.*).\n\nVersailles-born veteran of San Francisco and King Lot's Finance Minister (from February 1864) and Foreign Minister and cabinet head (from October 1865; leave July 1868, resigned autumn 1870) who returns to Paris as Hawaii's plenipotentiary, *Revue des Deux Mondes* essayist (*Quatorze ans aux îles Sandwich*, 1874; *L'Océan Pacifique*, 1888), and Victoria's lifelong French correspondent. Grounded in his documented commercial-realist politics (`PROPOSED` for 1885), his candid Chamber seat counts time Elias's spring 1885 Keelung move without Varigny ever knowing they reach Li Hongzhang (`L856`), and his Paris articles warn of the 1889 Panama failure."
+    },
+    {
+      "id": "CT-FERDINAND-DE-LESSEPS",
+      "display_name": "Ferdinand de Lesseps, promoter of Suez and Panama",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-FERDINAND-DE-LESSEPS",
+      "links": [
+        {
+          "relationship": "correspondent_of",
+          "to": "CT-KAIULANI"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`). **Born:** 1805 (*hist.*). **Died:** 1894 (*hist.*).\n\nBuilder of the Suez Canal and promoter of the French Panama Canal company liquidated in February 1889 before Victoria's regency buys the unfinished works on the Treasury canal syndicate Ralston arranged, corresponding with Victoria in scrupulous formality during the buyout."
+    },
+    {
+      "id": "CT-JULES-FERRY",
+      "display_name": "Jules Ferry, Third Republic premier",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-JULES-FERRY",
+      "links": [
+        {
+          "relationship": "political_rival_of",
+          "to": "CT-GEORGES-CLEMENCEAU"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`). **Born:** 1832 (*hist.*). **Died:** 1893 (*hist.*).\n\nThird Republic premier whose 1884–85 Tonkin war collapses on 30 March 1885 after Lạng Sơn, leaving his Indochina policy to be undone by the Chamber's 24 December 1885 defeat of Brisson's bundled Tonkin-and-Madagascar credits."
+    },
+    {
+      "id": "CT-GEORGES-CLEMENCEAU",
+      "display_name": "Georges Clemenceau, Radical leader and Premier of France",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-GEORGES-CLEMENCEAU",
+      "links": [
+        {
+          "relationship": "antagonist_of",
+          "to": "CT-JULIAN"
+        },
+        {
+          "relationship": "negotiating_counterpart_of",
+          "to": "CT-KAIULANI-CLEGHORN"
+        },
+        {
+          "relationship": "negotiating_counterpart_of",
+          "to": "CT-CURTIS-IAUKEA"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`, `D-17`, `D-19`, `D-20`), three-meeting particulars `PROPOSED`. **Born:** 1841 (*hist.*). **Died:** 1929 (*hist.*).\n\nFrance's central political spine across half a century: topples Ferry and defeats the Tonkin credits on 24 December 1885 to guard the Vosges; is named as Pacifica's paid man in the forgeries of June 1893 through Cornelius Herz's San Francisco past and loses his seat in the Var when Iaukea's legation will not publish its true denial; as premier in March 1909 reads the Joachimsthal rider as a salt merchant's greed and presses the Russians into the Bosnian settlement; shot by Émile Cottin on 19 February 1919, agrees at 8 rue Franklin that France will abide by the Reichsland's vote without asking what Kaʻiulani expects; and at The Hague (1919) lays his pencil flat across the Strasbourg map before Kaʻiulani before breaking permanently with Julian. [Design note — off-page: Belbin Shaper (SH) + Monitor Evaluator (ME); PROPOSED, `D-20`.]"
+    },
+    {
+      "id": "CT-RAYMOND-POINCARE",
+      "display_name": "Raymond Poincaré, President and Premier of France",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-RAYMOND-POINCARE",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-4`, `D-6`). **Born:** 1860 (*hist.*).\n\nWartime President and *Union Nationale* premier (1926–29) who stabilizes the gold franc without German reparations, ratifies the 1926 San Francisco–Paris war-debt accord in July 1929, and builds the ~$3.0 billion gold fortress behind France's 1932 Thalassia holdout."
+    },
+    {
+      "id": "CT-ARISTIDE-BRIAND",
+      "display_name": "Aristide Briand, French Foreign Minister and Premier",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-ARISTIDE-BRIAND",
+      "links": [
+        {
+          "relationship": "correspondent_of",
+          "to": "CT-JULIAN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`). **Born:** 1862 (*hist.*). **Died:** 7 March 1932 (*hist.*).\n\nMeets Julian before 1914 (Agadir 1911) and remains Julian's one warm French working correspondent through the 1920s until his death in March 1932, months before Thalassia."
+    },
+    {
+      "id": "CT-EDOUARD-HERRIOT",
+      "display_name": "Édouard Herriot, Radical Premier of France",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-EDOUARD-HERRIOT",
+      "links": [
+        {
+          "relationship": "scientific_adviser",
+          "to": "CT-PAUL-LANGEVIN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`, superseding `CR-086.md` line 463). **Born:** 1872 (*hist.*).\n\nRadical premier (1924–26; returns 3 June 1932) who steers France's gold entry into the Thalassia Monetary Settlement and formal reservation on Article I, citing the 1947 second seal and refusing to sign away France's future irradiated fuel without reciprocity."
+    },
+    {
+      "id": "CT-JULIA-MORGAN",
+      "display_name": "Julia Morgan, Pacifican architect",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-JULIA-MORGAN",
+      "links": [
+        {
+          "relationship": "interlocutor_of",
+          "to": "CT-ANDRE-SIEGFRIED"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`). **Born:** 1872 (*hist.*).\n\nSan Francisco/Oakland engineer mentored by Bernard Maybeck and the first woman admitted to and graduated from the École des Beaux-Arts in Paris (1898–1902), returning to shape Pacific Modern (`L1267`) and serving as one of André Siegfried's 1925–26 interlocutors."
+    },
+    {
+      "id": "CT-IRENE-JOLIOT-CURIE",
+      "display_name": "Irène Joliot-Curie, Radium Institute radiochemist",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-IRENE-JOLIOT-CURIE",
+      "links": [
+        {
+          "relationship": "daughter_of",
+          "to": "CT-MARIE-CURIE"
+        },
+        {
+          "relationship": "spouse_and_collaborator_of",
+          "to": "CT-FREDERIC-JOLIOT-CURIE"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-5`, `D-6`). **Born:** 1897 (*hist.*).\n\nRadium Institute radiochemist carrying forward Marie Curie's Paris school after the 1927 Hillebrand disclosure and briefing Herriot's government on Article I's third clause in 1932."
+    },
+    {
+      "id": "CT-FREDERIC-JOLIOT-CURIE",
+      "display_name": "Frédéric Joliot-Curie, Radium Institute physicist",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-FREDERIC-JOLIOT-CURIE",
+      "links": [
+        {
+          "relationship": "spouse_and_collaborator_of",
+          "to": "CT-IRENE-JOLIOT-CURIE"
+        },
+        {
+          "relationship": "colleague_of",
+          "to": "CT-PAUL-LANGEVIN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-5`, `D-6`). **Born:** 1900 (*hist.*).\n\nRadium Institute physicist partnering with Irène Joliot-Curie and Paul Langevin in Paris's post-1927 nuclear research and 1932 assessment of Article I."
+    },
+    {
+      "id": "CT-PAUL-LANGEVIN",
+      "display_name": "Paul Langevin, Collège de France physicist",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-PAUL-LANGEVIN",
+      "links": [
+        {
+          "relationship": "colleague_of",
+          "to": "CT-MARIE-CURIE"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-5`, `D-6`). **Born:** 1872 (*hist.*).\n\nCollège de France physicist whose quartz echo-ranging plates Carquinez adapted for acoustic delay lines (`L1726`) and senior scientific adviser bridging the Radium Institute to Herriot's cabinet in 1932."
+    },
+    {
+      "id": "CT-ANDRE-SIEGFRIED",
+      "display_name": "André Siegfried, geographer and essayist",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-ANDRE-SIEGFRIED",
+      "links": [
+        {
+          "relationship": "interlocutor_of",
+          "to": "CT-JULIA-MORGAN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`, `D-13`). **Born:** 1875 (*hist.*).\n\n*Sciences Po* geographer and \"Tocqueville of Pacifica\" whose *Pacifica d'aujourd'hui* (Spring 1927, printing the Sierra power tables and mentioning the 1922 *Chicago Tribune* battleship-weapon rumour, `L1654`, before declining to endorse it) and 1928 Preface (*« Elle ne ment jamais, et elle sait se taire vingt ans »*, cutting against his own spring caution and pointing to 1947) set the vocabulary of European debate on the Realm."
+    },
+    {
+      "id": "CT-EMPEROR-HAM-NGHI",
+      "display_name": "Emperor Hàm Nghi of Đại Nam",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-EMPEROR-HAM-NGHI",
+      "links": [
+        {
+          "relationship": "negotiating_counterpart_of",
+          "to": "CT-CURTIS-IAUKEA"
+        },
+        {
+          "relationship": "interlocutor_of",
+          "to": "CT-JOSE-RIZAL"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-2`, `D-6`, `D-16`), court particulars `PROPOSED`. **Born:** 3 August 1871 (*hist.*).\n\n*Cần Vương* monarch who returns to Huế after France's December 1885 Tonkin vote, locks Beijing's 1886 replacement investiture seal unused in his treasury, grants the Hongay coal field to the Pacifican–Japanese syndicate in autumn 1896 with Manila's amnesty in the grant while refusing France's Saigon offer, eases hardline regent Tôn Thất Thuyết aside on the crown's royalties (keeping Thuyết's sons Tôn Thất Đạm and Tôn Thất Thiệp in his household), promulgates the 1908–12 Royal Charter, and balances Paris, Manila, and Tokyo over sovereign Đại Nam into 1932."
+    },
+    {
+      "id": "CT-PHAN-BOI-CHAU",
+      "display_name": "Phan Bội Châu, Vietnamese nationalist statesman",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-PHAN-BOI-CHAU",
+      "links": [
+        {
+          "relationship": "statesman_under",
+          "to": "CT-EMPEROR-HAM-NGHI"
+        },
+        {
+          "relationship": "interlocutor_of",
+          "to": "CT-JOSE-RIZAL"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-2`, `D-6`). **Born:** 1867 (*hist.*).\n\nForemost Pacific- and Tokyo-aligned nationalist statesman of sovereign Huế, contesting Phan Châu Trinh's Francophile reformers over the 1908–12 Royal Charter and southern reunification with French Cochinchina."
+    },
+    {
+      "id": "CT-ALEXANDRE-YERSIN",
+      "display_name": "Alexandre Yersin, Pasteurian physician in Đại Nam",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-ALEXANDRE-YERSIN",
+      "links": [
+        {
+          "relationship": "correspondent_of",
+          "to": "CT-ROBERT-KOCH"
+        },
+        {
+          "relationship": "interlocutor_of",
+          "to": "CT-JOSE-RIZAL"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-094"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`, `D-16`). **Born:** 1863 (*hist.*).\n\nSwiss-French Pasteurian who settles at Nha Trang in 1891, stands beside France's minister at the autumn 1896 Hongay audience in Cần Chánh hall, founds the Hanoi Medical School in 1902 under Emperor Hàm Nghi's sovereign crown as France's sharpest soft-power bridge in Đại Nam, and corresponds with Robert Koch's Manila school and José Rizal."
     }
   ],
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "character_revision": {
     "request": "CR-091, CR-092",
     "source": "CR-091.md and CR-092.md; author's request of 29 November 2026, 23:58 (\"Can you go ahead and integrate the two?\")",
@@ -9388,6 +9715,42 @@
         "CT-TAKAHASHI"
       ],
       "limits": "Fifteen Korean/1895 historical persons added; twelve existing persons gain Korea notes; Itō Hirobumi, Kim Hwal-lan and Na Un-gyu remain background without IDs; Korea's 1932 envoy and 1895 captain remain OPEN."
+    },
+    {
+      "request": "CR-094",
+      "source": "CR-094.md (revision 15); author approval of 2 December 2026, 09:20 (\"I approve Revision 15 in full and give you permission to integrate CR-094.\")",
+      "status": "approved_integrated",
+      "updated_ids": [
+        "CT-KIYOSHI",
+        "CT-ELIAS",
+        "CT-MARIE-CURIE",
+        "CT-EDVARD-BENES",
+        "CT-MAURICE-JANIN",
+        "CT-KAIULANI-CLEGHORN",
+        "CT-KAIULANI",
+        "CT-JULIAN",
+        "CT-CURTIS-IAUKEA",
+        "CT-JOSE-RIZAL",
+        "CT-ROBERT-KOCH"
+      ],
+      "new_ids": [
+        "CT-CHARLES-DE-VARIGNY",
+        "CT-FERDINAND-DE-LESSEPS",
+        "CT-JULES-FERRY",
+        "CT-GEORGES-CLEMENCEAU",
+        "CT-RAYMOND-POINCARE",
+        "CT-ARISTIDE-BRIAND",
+        "CT-EDOUARD-HERRIOT",
+        "CT-JULIA-MORGAN",
+        "CT-IRENE-JOLIOT-CURIE",
+        "CT-FREDERIC-JOLIOT-CURIE",
+        "CT-PAUL-LANGEVIN",
+        "CT-ANDRE-SIEGFRIED",
+        "CT-EMPEROR-HAM-NGHI",
+        "CT-PHAN-BOI-CHAU",
+        "CT-ALEXANDRE-YERSIN"
+      ],
+      "limits": "Fifteen French, Pacifican, and Vietnamese historical persons added (434 to 449); eleven existing persons gain CR-094 notes in character_bible.md; background/cameo figures remain unregistered; off-page Belbin anchors on Clemenceau, Iaukea, and Kaʻiulani stay in design notes only."
     }
   ],
   "institutional_groups": [

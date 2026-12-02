@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 92 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 93 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1729,6 +1729,18 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - Korea's envoy at Thalassia; the captain of the Seoul company in October 1895; the paper that first prints Min Yeong-hwan's farewell; the margin of the 1923 land-tax vote; the terms of Korea's Gyeongui, Gyeongbu, northern hydro and granary bonds; the Yalu crossing's details before 1928 (with item 37); the rice reserve's exact floor and line (MODEL).
+
+### CR-094 — France and its empire: the displaced universalism (1843–1932)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Connected four-act 19th-century progression (1849–58 Honolulu gunboats/Edo; 1865–71 Mexico/Baja/Sedan/Japan army mission; 1876–86 Manila/Elias's spring 1885 Keelung-Tamsui move timed on Varigny's Paris Chamber seat counts/Li withholding 4 April preliminaries/Courbet's 11 June death/24 Dec 1885 Chamber defeat of Brisson's bundled Tonkin-and-Madagascar credits; 1889–1914 Lesseps's Panama buyout, 1893 Panama forgeries, 1897 Truth of Labels, 1905 Russian bond squeeze, 1909 Bosnian loan, 1911 Nobel).
+- Madagascar survives the 24 December 1885 vote via the already-signed 17 December 1885 Treaty of Tamatave (Diégo-Suarez, Resident-General for foreign affairs, 10M-franc indemnity) and becomes France's 1895–96 consolation annexation, anchoring the Betafo uranium sealed in 1927 (L1705).
+- Vietnam Variant V1 (zero Pacifican gun-running): 1886 withdrawal leaves sovereign Đại Nam under Emperor Hàm Nghi while France retains Cochinchina (pensioning Đồng Khánh's line to Prince Vĩnh Thụy, b. 1913) and Cambodia; Siam keeps Laos; co-regent Nguyễn Văn Tường dies in Tahitian exile (Feb 1886); Beijing's 1886 replacement investiture seal is locked unused in Huế's treasury until 1894–95; rival Catholic protectors (Saigon vs. Manila's separate 1886 papal evacuation to Luzon); autumn 1896 Hongay concession audience at Cần Chánh (Iaukea, Kiyoshi, Rizal) frees Hàm Nghi from Tôn Thất Thuyết, supplies Kiyoshi's squadrons in 1898–99, and keeps France's Saigon card alive; France counter-attacks inside Huế via Phan Châu Trinh (d. March 1926), Alexandre Yersin, and civil codes; 1908–12 compromise Royal Charter; no Indochinese Communist Party; June 1932 Mekong drainage/yields tension vs. Mekong-last century plan and Huế envoy Nguyễn Tất Thành (born 1890) turned away by a conference official on Julian's decision.
+- New Caledonia Option NC-A: stays under the French flag inside the Concord's 10° S line (L1953) while loss of Tonkinese labor and the 1930 Calédonickel merger draw Yaté/Doniambo into Pacifica's 60 Hz and nickel-offtake orbit; French Oceania east of 155° W remains France's open Pacific anchorage; Africa and Levant kept at clean strategic altitude.
+- Clemenceau as France's central spine across three meetings (June 1893 La Justice with Iaukea over Panama forgeries via Herz; March 1909 Place Beauvau with Julian and Kaʻiulani over the Bosnian loan and blind Joachimsthal rider while Victoria honors Hillebrand's verification hold; late February 1919 rue Franklin with Kaʻiulani consenting to the Reichsland vote before his silent Strasbourg pencil at The Hague); off-page Belbin anchors (D-20) strictly outside A7/B/C.
+- Postwar France: Vosges–Meuse fortification behind neutral Alsace-Lorraine, Poincaré's ~$3.0B gold fortress (MODEL), 1926/1929 62-year San Francisco Treasury war-debt funding accord (C-1926-FR-DEBT-FUNDING, until 1988, ~$0.58B MODEL book uncut in 1932), André Siegfried's Pacifica d'aujourd'hui (Spring 1927) & 1928 Preface pointing to 1947, and France's confirmed August 1932 nuclear posture (no pile yet, Madagascar betafite, Curie/Joliot-Curie/Langevin, gold, 1947 seal objection over future fuel, Paribas/Norsk Hydro board inquiries; post-1932 outcome kept OPEN).
+- Standalone MODEL table only (no workbook edit); 15 new registered characters (434 -> 449) and notes on 11 existing entries; new ledger party VN, new commitments C-1886-HUE-WITHDRAWAL, C-1896-HONGAY-CONCESSION and C-1926-FR-DEBT-FUNDING, and amended C-1848-UK-DECLARATION, C-1914-ENTENTE-LOANS and C-1932-FINAL-ACT.
 
 ### Author-approved editorial safeguards
 

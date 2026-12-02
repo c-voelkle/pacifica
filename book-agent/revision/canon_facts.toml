@@ -2593,3 +2593,123 @@ pattern = "Min Yeong-hwan[^.]{0,40}(?:commits suicide|committed suicide|kills hi
 message = "CR-093: Min Yeong-hwan lives past 1905 and dies about 1924"
 kind = "fact"
 source = "CR-093"
+
+[[person]]
+id = "CT-CHARLES-DE-VARIGNY"
+aliases = ["Charles de Varigny", "Varigny"]
+born = 1829
+died = 1899
+source = "CR-094"
+
+[[person]]
+id = "CT-FERDINAND-DE-LESSEPS"
+aliases = ["Ferdinand de Lesseps", "Lesseps"]
+born = 1805
+died = 1894
+source = "CR-094"
+
+[[person]]
+id = "CT-JULES-FERRY"
+aliases = ["Jules Ferry"]
+born = 1832
+died = 1893
+source = "CR-094"
+
+[[person]]
+id = "CT-GEORGES-CLEMENCEAU"
+aliases = ["Georges Clemenceau", "Clemenceau"]
+born = 1841
+died = 1929
+source = "CR-094"
+
+[[person]]
+id = "CT-RAYMOND-POINCARE"
+aliases = ["Raymond Poincaré", "Raymond Poincare"]
+born = 1860
+source = "CR-094"
+
+[[person]]
+id = "CT-ARISTIDE-BRIAND"
+aliases = ["Aristide Briand"]
+born = 1862
+died = 1932
+died_month = "March"
+source = "CR-094"
+
+[[person]]
+id = "CT-EDOUARD-HERRIOT"
+aliases = ["Édouard Herriot", "Edouard Herriot"]
+born = 1872
+source = "CR-094"
+
+[[person]]
+id = "CT-JULIA-MORGAN"
+aliases = ["Julia Morgan"]
+born = 1872
+source = "CR-094"
+
+[[person]]
+id = "CT-IRENE-JOLIOT-CURIE"
+aliases = ["Irène Joliot-Curie", "Irene Joliot-Curie"]
+born = 1897
+source = "CR-094"
+
+[[person]]
+id = "CT-FREDERIC-JOLIOT-CURIE"
+aliases = ["Frédéric Joliot-Curie", "Frederic Joliot-Curie"]
+born = 1900
+source = "CR-094"
+
+[[person]]
+id = "CT-PAUL-LANGEVIN"
+aliases = ["Paul Langevin"]
+born = 1872
+source = "CR-094"
+
+[[person]]
+id = "CT-ANDRE-SIEGFRIED"
+aliases = ["André Siegfried", "Andre Siegfried"]
+born = 1875
+source = "CR-094"
+
+[[person]]
+id = "CT-EMPEROR-HAM-NGHI"
+aliases = ["Emperor Hàm Nghi", "Hàm Nghi", "Ham Nghi"]
+born = 1871
+source = "CR-094"
+
+[[person]]
+id = "CT-PHAN-BOI-CHAU"
+aliases = ["Phan Bội Châu", "Phan Boi Chau"]
+born = 1867
+source = "CR-094"
+
+[[person]]
+id = "CT-ALEXANDRE-YERSIN"
+aliases = ["Alexandre Yersin", "Yersin"]
+born = 1863
+source = "CR-094"
+
+[[forbidden]]
+pattern = "(?:Hàm[ ]Nghi|Ham[ ]Nghi)[^.]{0,30}(?:is|was)[ ](?:captured|exiled|deported)"
+message = "CR-094: Emperor Hàm Nghi is never captured or exiled to Algeria; he returns to Huế in 1886 and reigns over sovereign Đại Nam"
+kind = "fact"
+source = "CR-094"
+
+[[forbidden]]
+pattern = "(?<!no )(?<!without an )Indochinese[ ]Communist[ ]Party"
+message = "CR-094: sovereign Đại Nam produces no Indochinese Communist Party"
+kind = "fact"
+source = "CR-094"
+
+[[forbidden]]
+pattern = "(?:French[ ]Tonkin|French[ ]Annam|Governor-General[ ]of[ ]Indochina)"
+message = "CR-094: France evacuates Tonkin and Annam in 1886 and retains only Cochinchina and Cambodia"
+kind = "fact"
+source = "CR-094"
+
+[[forbidden]]
+pattern = "France[^.]{0,35}(?:runs|operates|has[ ]built|completes)[^.]{0,20}(?:heavy-water|atomic|uranium)[ ]pile[^.]{0,20}(?:1930|1931|1932)"
+message = "CR-094: France has no separating plant and no atomic pile in 1932"
+kind = "fact"
+source = "CR-094"
