@@ -7620,6 +7620,206 @@
           }
         }
       ]
+    },
+    {
+      "id": "CR-094",
+      "title": "France and its empire: the displaced universalism (1843–1932)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-02",
+      "decision_record": "CR-094.md",
+      "authorization": "Author, 1–2 December 2026: outline D-1 to D-7 (1 Dec 13:28), literary/cultural expansion D-10 (1 Dec 16:38 & 16:53), revisions 4–8 (D-11 to D-15), 1896 Cần Chánh Hongay audience D-16 (1 Dec 22:20), three-meeting Clemenceau arc D-17 to D-20 (1–2 Dec), final fresh-context review fixes D-21 (2 Dec 09:02), and full approval and integration permission ('I approve Revision 15 in full and give you permission to integrate CR-094.', 2 Dec 09:20).",
+      "requirements": [
+        "Connected four-act 19th-century progression (1849–58 Honolulu gunboats/Edo; 1865–71 Mexico/Baja/Sedan/Japan army mission; 1876–86 Manila/Elias's spring 1885 Keelung-Tamsui move timed on Varigny's Paris Chamber seat counts/Li withholding 4 April preliminaries/Courbet's 11 June death/24 Dec 1885 Chamber defeat of Brisson's bundled Tonkin-and-Madagascar credits; 1889–1914 Lesseps's Panama buyout, 1893 Panama forgeries, 1897 Truth of Labels, 1905 Russian bond squeeze, 1909 Bosnian loan, 1911 Nobel).",
+        "Madagascar survives the 24 December 1885 vote via the already-signed 17 December 1885 Treaty of Tamatave (Diégo-Suarez, Resident-General for foreign affairs, 10M-franc indemnity) and becomes France's 1895–96 consolation annexation, anchoring the Betafo uranium sealed in 1927 (L1705).",
+        "Vietnam Variant V1 (zero Pacifican gun-running): 1886 withdrawal leaves sovereign Đại Nam under Emperor Hàm Nghi while France retains Cochinchina (pensioning Đồng Khánh's line to Prince Vĩnh Thụy, b. 1913) and Cambodia; Siam keeps Laos; co-regent Nguyễn Văn Tường dies in Tahitian exile (Feb 1886); Beijing's 1886 replacement investiture seal is locked unused in Huế's treasury until 1894–95; rival Catholic protectors (Saigon vs. Manila's separate 1886 papal evacuation to Luzon); autumn 1896 Hongay concession audience at Cần Chánh (Iaukea, Kiyoshi, Rizal) frees Hàm Nghi from Tôn Thất Thuyết, supplies Kiyoshi's squadrons in 1898–99, and keeps France's Saigon card alive; France counter-attacks inside Huế via Phan Châu Trinh (d. March 1926), Alexandre Yersin, and civil codes; 1908–12 compromise Royal Charter; no Indochinese Communist Party; June 1932 Mekong drainage/yields tension vs. Mekong-last century plan and Huế envoy Nguyễn Tất Thành (born 1890) turned away by a conference official on Julian's decision.",
+        "New Caledonia Option NC-A: stays under the French flag inside the Concord's 10° S line (L1953) while loss of Tonkinese labor and the 1930 Calédonickel merger draw Yaté/Doniambo into Pacifica's 60 Hz and nickel-offtake orbit; French Oceania east of 155° W remains France's open Pacific anchorage; Africa and Levant kept at clean strategic altitude.",
+        "Clemenceau as France's central spine across three meetings (June 1893 La Justice with Iaukea over Panama forgeries via Herz; March 1909 Place Beauvau with Julian and Kaʻiulani over the Bosnian loan and blind Joachimsthal rider while Victoria honors Hillebrand's verification hold; late February 1919 rue Franklin with Kaʻiulani consenting to the Reichsland vote before his silent Strasbourg pencil at The Hague); off-page Belbin anchors (D-20) strictly outside A7/B/C.",
+        "Postwar France: Vosges–Meuse fortification behind neutral Alsace-Lorraine, Poincaré's ~$3.0B gold fortress (MODEL), 1926/1929 62-year San Francisco Treasury war-debt funding accord (C-1926-FR-DEBT-FUNDING, until 1988, ~$0.58B MODEL book uncut in 1932), André Siegfried's Pacifica d'aujourd'hui (Spring 1927) & 1928 Preface pointing to 1947, and France's confirmed August 1932 nuclear posture (no pile yet, Madagascar betafite, Curie/Joliot-Curie/Langevin, gold, 1947 seal objection over future fuel, Paribas/Norsk Hydro board inquiries; post-1932 outcome kept OPEN).",
+        "Standalone MODEL table only (no workbook edit); 15 new registered characters (434 -> 449) and notes on 11 existing entries; new ledger party VN, new commitments C-1886-HUE-WITHDRAWAL, C-1896-HONGAY-CONCESSION and C-1926-FR-DEBT-FUNDING, and amended C-1848-UK-DECLARATION, C-1914-ENTENTE-LOANS and C-1932-FINAL-ACT."
+      ],
+      "facts": [
+        {
+          "add_person": {
+            "id": "CT-CHARLES-DE-VARIGNY",
+            "aliases": [
+              "Charles de Varigny",
+              "Varigny"
+            ],
+            "born": 1829,
+            "died": 1899
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-FERDINAND-DE-LESSEPS",
+            "aliases": [
+              "Ferdinand de Lesseps",
+              "Lesseps"
+            ],
+            "born": 1805,
+            "died": 1894
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-JULES-FERRY",
+            "aliases": [
+              "Jules Ferry"
+            ],
+            "born": 1832,
+            "died": 1893
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-GEORGES-CLEMENCEAU",
+            "aliases": [
+              "Georges Clemenceau",
+              "Clemenceau"
+            ],
+            "born": 1841,
+            "died": 1929
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-RAYMOND-POINCARE",
+            "aliases": [
+              "Raymond Poincaré",
+              "Raymond Poincare"
+            ],
+            "born": 1860
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-ARISTIDE-BRIAND",
+            "aliases": [
+              "Aristide Briand"
+            ],
+            "born": 1862,
+            "died": 1932,
+            "died_month": "March"
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-EDOUARD-HERRIOT",
+            "aliases": [
+              "Édouard Herriot",
+              "Edouard Herriot"
+            ],
+            "born": 1872
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-JULIA-MORGAN",
+            "aliases": [
+              "Julia Morgan"
+            ],
+            "born": 1872
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-IRENE-JOLIOT-CURIE",
+            "aliases": [
+              "Irène Joliot-Curie",
+              "Irene Joliot-Curie"
+            ],
+            "born": 1897
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-FREDERIC-JOLIOT-CURIE",
+            "aliases": [
+              "Frédéric Joliot-Curie",
+              "Frederic Joliot-Curie"
+            ],
+            "born": 1900
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-PAUL-LANGEVIN",
+            "aliases": [
+              "Paul Langevin"
+            ],
+            "born": 1872
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-ANDRE-SIEGFRIED",
+            "aliases": [
+              "André Siegfried",
+              "Andre Siegfried"
+            ],
+            "born": 1875
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-EMPEROR-HAM-NGHI",
+            "aliases": [
+              "Emperor Hàm Nghi",
+              "Hàm Nghi",
+              "Ham Nghi"
+            ],
+            "born": 1871
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-PHAN-BOI-CHAU",
+            "aliases": [
+              "Phan Bội Châu",
+              "Phan Boi Chau"
+            ],
+            "born": 1867
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-ALEXANDRE-YERSIN",
+            "aliases": [
+              "Alexandre Yersin",
+              "Yersin"
+            ],
+            "born": 1863
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "(?:Hàm[ ]Nghi|Ham[ ]Nghi)[^.]{0,30}(?:is|was)[ ](?:captured|exiled|deported)",
+            "message": "CR-094: Emperor Hàm Nghi is never captured or exiled to Algeria; he returns to Huế in 1886 and reigns over sovereign Đại Nam",
+            "kind": "fact"
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "(?<!no )(?<!without an )Indochinese[ ]Communist[ ]Party",
+            "message": "CR-094: sovereign Đại Nam produces no Indochinese Communist Party",
+            "kind": "fact"
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "(?:French[ ]Tonkin|French[ ]Annam|Governor-General[ ]of[ ]Indochina)",
+            "message": "CR-094: France evacuates Tonkin and Annam in 1886 and retains only Cochinchina and Cambodia",
+            "kind": "fact"
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "France[^.]{0,35}(?:runs|operates|has[ ]built|completes)[^.]{0,20}(?:heavy-water|atomic|uranium)[ ]pile[^.]{0,20}(?:1930|1931|1932)",
+            "message": "CR-094: France has no separating plant and no atomic pile in 1932",
+            "kind": "fact"
+          }
+        }
+      ]
     }
   ],
   "explicit_cautions": [

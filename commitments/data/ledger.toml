@@ -106,6 +106,10 @@ id = "KR"
 name = "Korea"
 
 [[party]]
+id = "VN"
+name = "Đại Nam (Kingdom of Annam and Tonkin)"
+
+[[party]]
 id = "RU"
 name = "Russia"
 
@@ -529,8 +533,9 @@ section = 4
 quote = "It declares, as it had with France for Hawaii in 1843, that it will take no part of California under any form; France accedes in 1849."
 more_quotes = [
   "Britain, which had refused since 1844 to encourage California's separation, recognizes the Republic once Mexico has.",
+  "Even as Paris signs non-acquisition pledges for California and Hawaii, its Pacific squadron enforces consular capitulations in Honolulu: Admiral Tromelin sacks Honolulu Fort in August 1849 and sails off with Kamehameha III's yacht to Tahiti, and Commissioner Perrin arrives aboard a French warship in December 1850 and presses ten renewed demands in February 1851.",
 ]
-open = "Canon names no instrument; duration not stated."
+open = "Canon names no instrument; duration not stated. CR-094 (PROPOSED): France's 1849 California accession sits beside its 1849–51 Honolulu gunboat demands (Tromelin, Perrin), which school the Hawaiian negotiators who draft the 1858 Treaty of Edo (C-1858-EDO)."
 
 [[commitment]]
 id = "C-1850-MONTEREY"
@@ -1833,6 +1838,26 @@ more_quotes = ["Leo XIII's price and Pacifica's are one bargain: the Philippine 
 open = "Where Germany's trade and coaling rights apply and their term are not stated."
 
 [[commitment]]
+id = "C-1886-HUE-WITHDRAWAL"
+name = "1886 Huế–Tientsin Withdrawal Settlement"
+kind = "settlement"
+parties = ["FR", "CN", "VN"]
+from = 1886
+owes = [
+  { by = "FR", to = "VN", what = "evacuation of the Pescadores, Tonkin and Annam and rescission of its 1883–84 protectorates; retains Cochinchina (pensioning Đồng Khánh and his line in Saigon) and Cambodia with commercial navigation at Haiphong" },
+  { by = "CN", to = "VN", what = "withdrawal of Guangxi regulars and Liu Yongfu's Black Flags behind the border under nominal triennial tributary protocol and a replacement silver-gilt investiture seal (locked unused in Huế's treasury until China's 1894–95 defeat ends Qing suzerainty)" },
+  { by = "VN", to = "FR", what = "commercial navigation at Haiphong" },
+]
+status = "PROPOSED"
+cr = "CR-094"
+section = 16
+quote = "In the 1886 withdrawal settlement France evacuates the Pescadores, Tonkin and Annam, retains Cochinchina and Cambodia with commercial navigation at Haiphong, and pensions Đồng Khánh and his line in Saigon; Li Hongzhang pulls Guangxi regulars and Liu Yongfu's Black Flags behind the border under nominal triennial tributary protocol, sending a replacement silver-gilt investiture seal after the French melted the old one in 1884—which Thuyết accepts to clear Tonkin and Hàm Nghi locks unused in the palace treasury until China's 1894–1895 defeat ends Qing suzerainty."
+more_quotes = [
+  "On 24 December 1885 Clemenceau uses the opening and defeats Henri Brisson's bundled Tonkin-and-Madagascar credits in the Chamber to keep France's regiments for the Vosges, without a Pacifican rifle ever reaching an insurgent.",
+]
+open = "Open-ended; no fixed term stated. Outside this three-party settlement, on a separate 1886 papal request Manila's Filipino secular clergy and officials evacuate cut-off northern Catholic dioceses to Luzon while Manila binds Huế to a religious-amnesty article as a separate commercial-credit condition (most refugees flee south to French Cochinchina, making France and Manila rival Catholic protectors). Nominal Qing tributary protocol ends with China's 1894–95 defeat."
+
+[[commitment]]
 id = "C-1887-KR-GUARANTEE"
 name = "Port Hamilton settlement: guarantee of Korean territory"
 kind = "guarantee"
@@ -2833,6 +2858,31 @@ quote = "Credit offered before Li Hongzhang's 1896 tour supports a Chinese-owned
 open = "Lender (state or syndicate), amount, security and term not stated."
 
 [[commitment]]
+id = "C-1896-HONGAY-CONCESSION"
+name = "Hongay Concession and Amnesty Article"
+kind = "concession"
+parties = ["VN", "PAC", "JP"]
+from = 1896
+owes = [
+  { by = "VN", to = "PAC", what = "Hongay anthracite concession to the Pacifican and Japanese syndicate with export right and Cavite delivery contract, plus Manila's Catholic amnesty article written into the grant" },
+  { by = "VN", to = "JP", what = "Hongay anthracite concession to the Pacifican and Japanese syndicate with export right" },
+  { by = "PAC", to = "VN", what = "published royalties paid straight to the crown's privy purse (with the Japanese syndicate partner)" },
+  { by = "JP", to = "VN", what = "published royalties paid straight to the crown's privy purse (with the Pacifican syndicate partner)" },
+]
+conditions = [
+  "France's rival bid (larger payment in advance and renunciation of Đồng Khánh's Saigon line) is declined.",
+  "In 1898–99 Hàm Nghi answers Paris's contraband request that a neutral crown is not bound to stop a private company's sales (PROPOSED reading of the grant, not a term of it).",
+]
+status = "PROPOSED"
+cr = "CR-094"
+section = 25
+quote = "Hàm Nghi, twenty-five, grants the coal to a Pacifican and Japanese syndicate on published royalties paid straight to his own purse, with a delivery contract to Cavite and Manila's still-unkept Catholic amnesty written into the grant, and leaves France its Saigon prince."
+more_quotes = [
+  "His squadrons burn Hongay anthracite from the concession he helped win at Huế in 1896. When Paris asks Huế to stop the shipments as contraband, Hàm Nghi answers that a neutral crown is not bound to stop a private company's sales.",
+]
+open = "Term OPEN. Piers, rail spur and a Vietnamese mining school appear in CR-094 A2/E."
+
+[[commitment]]
 id = "C-1899-MANCHURIAN-RAILWAY"
 from_approx = true
 name = "Manchurian railway section: Japanese running rights and wartime railway board"
@@ -3324,7 +3374,7 @@ more_quotes = [
   "In autumn 1918 Julian stops the Treasury's lending and the San Francisco syndicates' new issues for the Entente",
   "The peace leaves two financial systems: Union loans in Berlin, Vienna and Germany's eastern clients; Pacifican claims in London, Paris and Asia.",
 ]
-open = "No term, maturity or interest stated. New lending stops in autumn 1918 (PROPOSED), but the debt continues. The fate of Russia's share after Russia's collapse is not stated. Amounts are MODEL (CR-025: $8.5bn advances). Britain's part is funded in 1923 (C-1923-UK-FUNDING); Hoover's 1931 moratorium suspends war debts (C-1931-HOOVER-MORATORIUM)."
+open = "No term, maturity or interest stated. New lending stops in autumn 1918 (PROPOSED), but the debt continues. The fate of Russia's share after Russia's collapse is not stated. Amounts are MODEL (CR-025: $8.5bn advances). Britain's part is funded in 1923 (C-1923-UK-FUNDING); France's intergovernmental Treasury share is funded in 1926/1929 over sixty-two years (C-1926-FR-DEBT-FUNDING, CR-094, MODEL ~$0.58bn by 1932, leaving private savers' bonds separate under L1435) and left uncut in 1932; Hoover's 1931 moratorium suspends war debts (C-1931-HOOVER-MORATORIUM)."
 
 [[commitment]]
 id = "C-1919-HAGUE"
@@ -3534,6 +3584,31 @@ conditions = [
   "The signature's four (1934–35 to 1937–38; MODEL) fall only when the King's ratification of both the Final Act and the retrenchment treaty has been deposited.",
   "The suspended annuity of 1931–32 is written off on the day of signature, 1 August 1932.",
 ]
+
+[[commitment]]
+id = "C-1926-FR-DEBT-FUNDING"
+name = "San Francisco–Paris War-Debt Funding Accord"
+kind = "loan"
+parties = ["FR", "PAC"]
+from = 1926
+until = 1988
+term_years = 62
+owes = [
+  { by = "FR", to = "PAC", what = "service of France's intergovernmental Pacifican Treasury gold-dollar war debt over sixty-two years (MODEL ~$0.58bn by 1932, ratified July 1929 under Poincaré); left uncut at Thalassia in 1932 because France reserves on Article I" },
+]
+conditions = [
+  "Suspended in 1931–32 under C-1931-HOOVER-MORATORIUM; because France receives no debt cut at Thalassia, its suspended 1931–32 annuity is re-amortized across the schedule and cash payments resume in December 1932.",
+  "Private French bonds held by Pacifican savers remain separate under L1435.",
+]
+status = "PROPOSED"
+cr = "CR-094"
+section = 30
+quote = "In 1926 France signs a sixty-two-year San Francisco funding accord for its Pacifican Treasury war debt"
+more_quotes = [
+  "about $0.58 billion, ratified painfully under Poincaré in July 1929, beside France's private bonds held by Pacifican savers",
+  "With France receiving no debt cut at Thalassia, its suspended 1931–1932 annuity is re-amortized across the schedule and the resumption of cash payments in December 1932 hangs over Herriot's Chamber",
+]
+open = "End year 1988 computed from the stated sixty-two-year term from 1926. Amounts are MODEL (CR-094 A4: ~$0.60bn funded in 1926 from ~$0.55bn 1920 principal plus accrued interest, amortizing to ~$0.58bn by 1932 at ~$23m/yr annuity, calibrated inside finance/CR-083-086-workbook.md's $809m non-UK Treasury ceiling). Ratified July 1929 under Poincaré."
 
 [[commitment]]
 id = "C-1918-SIB-COALITION"
@@ -8036,6 +8111,7 @@ conditions = [
   "two articles; the instruments of the settlement annexed (PROPOSED list): the Union's settlement and the monetary settlement, the renewal of the Concord without term, Britain's retrenchment, the 10° S protocol, the Batavia Compact, the Labuan lease, Tonga's treaty, Caledonia's treaties and the Trilateral Treaty, the dominions' defense treaty, China's protocol, the Realm's declaration of custody",
   "Mexico's charter of the Guaymas district is noted and not annexed (PROPOSED)",
   "France reserves on Article I",
+  "France has no separating plant and no pile in August 1932 (CR-094, APPROVED), holding Madagascar's Betafo uranium ore, Bank of France gold, its Paris school, and Paribas's Norsk Hydro board seat (PROPOSED); it cites the 1947 second seal in reserving on Article I",
   "on 1 August 1932 it is signed by all; both crowns have ratified the renewal and the two articles; no other signatory has ratified anything",
 ]
 status = "APPROVED"
@@ -8045,6 +8121,7 @@ quote = "The Final Act of Thalassia is signed and promulgated on 1 August 1932, 
 more_quotes = [
   "on 1 August its instruments are gathered in one act with two great articles, the Final Act of Thalassia",
   "France signs the Final Act and Article II and enters a reservation on Article I.",
+  "In August 1932 France has no separating plant and no pile—leaving Europe's one small heavy-water pile outside French hands—but Édouard Herriot's cabinet holds four cards",
   "It has its two articles and annexes everything else",
   "The Netherlands signs the Act's schedule for its straits and neither article.",
   "On that day the Act is signed by all. Both crowns have ratified the renewal and the two articles.",
@@ -8052,7 +8129,7 @@ more_quotes = [
   "Seoul consulted Tokyo before signing as the Treaty of Seoul requires",
   "In the autumn Yi Kang ratifies by his Emperor's act under the Charter of 1916, without a vote of his assembly",
 ]
-open = "Term not stated. The list of annexes, the signatures of the Confederacy and the Gulf Republic and the Netherlands' footing are PROPOSED. Korea's signature is APPROVED (CR-093); Korea's envoy at Thalassia is OPEN. Ratifications after 1 August (the King's, Yi Kang's in the autumn, the Union's after its election, the dominions' parliaments, the States General) lie in the autumn of 1932 and after. Belgium's accession waits on a Postwar Europe CR; the accession of Italy, federal Russia, Austria-Hungary and Norway and the end of France's reservation are OPEN."
+open = "Term not stated. The list of annexes, the signatures of the Confederacy and the Gulf Republic and the Netherlands' footing are PROPOSED. Korea's signature is APPROVED (CR-093); Korea's envoy at Thalassia is OPEN. CR-094 confirms France has no separating plant and no pile in August 1932 while leaving how France's reservation ends and whether it builds a pile after 1932 OPEN. Ratifications after 1 August (the King's, Yi Kang's in the autumn, the Union's after its election, the dominions' parliaments, the States General) lie in the autumn of 1932 and after. Belgium's accession waits on a Postwar Europe CR; the accession of Italy, federal Russia, Austria-Hungary and Norway and the end of France's reservation are OPEN."
 
 [[commitment]]
 id = "C-1932-ARTICLE-I"

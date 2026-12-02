@@ -2726,3 +2726,95 @@ Yi Kang's heir; marries Matsudaira Yoshiko of the Aizu house in October 1931, a 
 **Status:** Historical person in alternate history; APPROVED — CR-093 (`E`, `D-1`, `D-9`). **Born:** 1880 (*hist.*).
 
 Managing director of the Hanseong Bank; his pragmatists carry the Gyeongbu-for-Hamgyong rail bill of 1918–20 through the Assembly, and with the Civic-Modernizers his bankers—whose credit for the 1920s branch lines depends on servicing the railway bonds—carry the Land Tax Amendment of 1923 against the landed Conservatives and *Nongmindang*.
+
+## CR-094 — France and its empire: the displaced universalism (2 December 2026)
+
+Historical persons in alternate history (CR-094 `E`, `D-6`, `D-10`, `D-20`; approved 2 December 2026, local labels retained). Background and cameo figures—Admiral Tromelin, Commissioner Perrin, Admiral Courbet, Henri Brisson, Georges Périn, Camille Pelletan, Charles de Freycinet, Tôn Thất Thuyết, Tôn Thất Đạm, Tôn Thất Thiệp, Nguyễn Văn Tường (1824–Feb 1886, exiled to Papeete), Emperor Đồng Khánh (1864–1889), Prince Bửu Đảo (1885–Nov 1925), Prince Vĩnh Thụy (born 22 October 1913), Liu Yongfu, Phan Châu Trinh (1872–March 1926), Nguyễn Tất Thành (born 1890), France's minister at Huế in 1896 (unnamed), Cornelius Herz (1845–1898), Paul Déroulède, Lucien Millevoye, Jules Develle, Ernest Judet, Stephen Pichon, Joseph Jourdan, Mary Plummer, Émile Cottin, Sister Théoneste, General Henri Mordacq, Jean Martet, Sarah Bernhardt, the Tonkinese Catholic interpreter and Filipino secular priest of the 1896 mission, Francis Perrin, Albert Sarraut, Gertrude Stein, Isadora Duncan, Georges Duhamel, and Paul Valéry—remain unregistered.
+
+**Notes on existing people (APPROVED for integration 2 December 2026, local labels retained):**
+- **CT-KIYOSHI:** [CR-094] PROPOSED: as Kuroda Kiyoshi (37), Japan's officer on Iaukea's Hongay mission to Huế in autumn 1896, holding his side of the talk with the mandarins in written classical Chinese; his squadrons burn Hongay anthracite in the war of 1898–99 (`L1104`).
+- **CT-ELIAS:** [CR-094] APPROVED: authors the spring 1885 Keelung/Tamsui move—using Varigny's Parisian Chamber seat count (without Varigny knowing it is passed to Li Hongzhang)—to keep Hongay anthracite open and keep a French naval base out of Haiphong, within three days' steaming of Manila.
+- **CT-MARIE-CURIE:** [CR-094] APPROVED: her 1911 Nobel Prize and the autumn 1927 Hillebrand disclosure drive France's Madagascar ore closure, her unbroken post-1927 refusal of Pacifican honors, and the Radium Institute's 1932 reading of Article I's third clause.
+- **CT-EDVARD-BENES:** [CR-094] APPROVED: remains in Paris after 1919 as the bitter conscience of France's lost eastern security system (`CR-043`, `CR-094`).
+- **CT-MAURICE-JANIN:** [CR-094] APPROVED: French general commanding the Allied/Czechoslovak mission at Omsk, whose Czechoslovak Legion payroll France draws from Pacifican Entente credit (`CR-043`, `CR-094`).
+- **CT-KAIULANI-CLEGHORN:** [CR-094] PROPOSED: meets Clemenceau with Julian over the Bosnian loan in Paris (March 1909), visits the wounded Clemenceau at the rue Franklin in late February 1919 and obtains France's consent to the Reichsland's vote, receives his silent Strasbourg map gesture at The Hague (1919), answers France's Article I objection at Thalassia (1932), and discusses Siegfried's 1928 edition with Victoria in Honolulu. [Design note — off-page: Belbin Teamworker (TW) + Monitor Evaluator (ME), Coordinator by office at The Hague; PROPOSED, `D-20`.]
+- **CT-KAIULANI:** (Victoria) [CR-094] APPROVED/PROPOSED: governs execution beside the failing Elias in 1885, lets Julian carry the Joachimsthal rider to Paris in 1909 without telling him of the split she has known of since December 1908 (PROPOSED), keeps a warm French correspondence with Charles de Varigny until 1899, corresponds in scrupulous formality with Lesseps during the 1889 Panama buyout, and reads Siegfried's 1928 edition on selection and the sufficers in Honolulu with Kaʻiulani.
+- **CT-JULIAN:** [CR-094] PROPOSED: argues the Bosnian settlement with Clemenceau in March 1909 while the Joachimsthal rider, which he carries without knowing its purpose, passes as a salt merchant's greed; learns at home that Victoria knew, a first concrete cause of their drift; a wary respect with Clemenceau breaking after 1919, genuine working friendship with Briand until March 1932, guarded distance opposite Marie Curie, cool formality with Herriot, pencil-marking Siegfried's Saint-Simon and 1928 preface passages, and deciding in June 1932 to have a conference official turn away Huế's envoy Nguyễn Tất Thành because the century plan ranks the Mekong last while France's gold and Article II signature cannot wait.
+- **CT-CURTIS-IAUKEA:** [CR-094] PROPOSED: trained in diplomatic French on Charles de Varigny's Honolulu dispatches and carries the early diplomatic bridge to Paris; gives Foreign Minister Develle a true written denial of the 1893 forgeries naming Clemenceau but will not publish it during the Var election; leads the autumn 1896 Hongay mission that wins the concession at Huế against France and uses the audience as a teaching case for Julian; travels with Kaʻiulani to the rue Franklin in February 1919. [Design note — off-page: Belbin Specialist (SP) + Monitor Evaluator (ME), secondary Teamworker (TW); PROPOSED, `D-20`.]
+- **CT-JOSE-RIZAL:** [CR-094] PROPOSED: enters Huế's story with Iaukea's Hongay mission in autumn 1896, after Calamba (`L1157`) and weeks after declining to endorse Manila's August rising (`L1159`), auditing Manila's amnesty settlements beside Filipino secular clergy and serving as Manila's candid constitutional and sanitary interlocutor for Emperor Hàm Nghi, Phan Bội Châu, Phan Châu Trinh, and Alexandre Yersin.
+- **CT-ROBERT-KOCH:** [CR-094] PROPOSED: his Manila/Carquinez bacteriology school exchanges findings across the South China Sea with Alexandre Yersin at Nha Trang and Hanoi.
+
+### CT-CHARLES-DE-VARIGNY — Charles de Varigny, Hawaiian minister and French essayist
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`, `D-15`), 1885 Chamber-count motive `PROPOSED`. **Born:** 1829 (*hist.*). **Died:** 1899 (*hist.*).
+
+Versailles-born veteran of San Francisco and King Lot's Finance Minister (from February 1864) and Foreign Minister and cabinet head (from October 1865; leave July 1868, resigned autumn 1870) who returns to Paris as Hawaii's plenipotentiary, *Revue des Deux Mondes* essayist (*Quatorze ans aux îles Sandwich*, 1874; *L'Océan Pacifique*, 1888), and Victoria's lifelong French correspondent. Grounded in his documented commercial-realist politics (`PROPOSED` for 1885), his candid Chamber seat counts time Elias's spring 1885 Keelung move without Varigny ever knowing they reach Li Hongzhang (`L856`), and his Paris articles warn of the 1889 Panama failure.
+
+### CT-FERDINAND-DE-LESSEPS — Ferdinand de Lesseps, promoter of Suez and Panama
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`). **Born:** 1805 (*hist.*). **Died:** 1894 (*hist.*).
+
+Builder of the Suez Canal and promoter of the French Panama Canal company liquidated in February 1889 before Victoria's regency buys the unfinished works on the Treasury canal syndicate Ralston arranged, corresponding with Victoria in scrupulous formality during the buyout.
+
+### CT-JULES-FERRY — Jules Ferry, Third Republic premier
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`). **Born:** 1832 (*hist.*). **Died:** 1893 (*hist.*).
+
+Third Republic premier whose 1884–85 Tonkin war collapses on 30 March 1885 after Lạng Sơn, leaving his Indochina policy to be undone by the Chamber's 24 December 1885 defeat of Brisson's bundled Tonkin-and-Madagascar credits.
+
+### CT-GEORGES-CLEMENCEAU — Georges Clemenceau, Radical leader and Premier of France
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`, `D-17`, `D-19`, `D-20`), three-meeting particulars `PROPOSED`. **Born:** 1841 (*hist.*). **Died:** 1929 (*hist.*).
+
+France's central political spine across half a century: topples Ferry and defeats the Tonkin credits on 24 December 1885 to guard the Vosges; is named as Pacifica's paid man in the forgeries of June 1893 through Cornelius Herz's San Francisco past and loses his seat in the Var when Iaukea's legation will not publish its true denial; as premier in March 1909 reads the Joachimsthal rider as a salt merchant's greed and presses the Russians into the Bosnian settlement; shot by Émile Cottin on 19 February 1919, agrees at 8 rue Franklin that France will abide by the Reichsland's vote without asking what Kaʻiulani expects; and at The Hague (1919) lays his pencil flat across the Strasbourg map before Kaʻiulani before breaking permanently with Julian. [Design note — off-page: Belbin Shaper (SH) + Monitor Evaluator (ME); PROPOSED, `D-20`.]
+
+### CT-RAYMOND-POINCARE — Raymond Poincaré, President and Premier of France
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-4`, `D-6`). **Born:** 1860 (*hist.*).
+
+Wartime President and *Union Nationale* premier (1926–29) who stabilizes the gold franc without German reparations, ratifies the 1926 San Francisco–Paris war-debt accord in July 1929, and builds the ~$3.0 billion gold fortress behind France's 1932 Thalassia holdout.
+
+### CT-ARISTIDE-BRIAND — Aristide Briand, French Foreign Minister and Premier
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`). **Born:** 1862 (*hist.*). **Died:** 7 March 1932 (*hist.*).
+
+Meets Julian before 1914 (Agadir 1911) and remains Julian's one warm French working correspondent through the 1920s until his death in March 1932, months before Thalassia.
+
+### CT-EDOUARD-HERRIOT — Édouard Herriot, Radical Premier of France
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-6`, superseding `CR-086.md` line 463). **Born:** 1872 (*hist.*).
+
+Radical premier (1924–26; returns 3 June 1932) who steers France's gold entry into the Thalassia Monetary Settlement and formal reservation on Article I, citing the 1947 second seal and refusing to sign away France's future irradiated fuel without reciprocity.
+
+### CT-JULIA-MORGAN — Julia Morgan, Pacifican architect
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`). **Born:** 1872 (*hist.*).
+
+San Francisco/Oakland engineer mentored by Bernard Maybeck and the first woman admitted to and graduated from the École des Beaux-Arts in Paris (1898–1902), returning to shape Pacific Modern (`L1267`) and serving as one of André Siegfried's 1925–26 interlocutors.
+
+### CT-IRENE-JOLIOT-CURIE — Irène Joliot-Curie, Radium Institute radiochemist
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-5`, `D-6`). **Born:** 1897 (*hist.*).
+
+Radium Institute radiochemist carrying forward Marie Curie's Paris school after the 1927 Hillebrand disclosure and briefing Herriot's government on Article I's third clause in 1932.
+
+### CT-FREDERIC-JOLIOT-CURIE — Frédéric Joliot-Curie, Radium Institute physicist
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-5`, `D-6`). **Born:** 1900 (*hist.*).
+
+Radium Institute physicist partnering with Irène Joliot-Curie and Paul Langevin in Paris's post-1927 nuclear research and 1932 assessment of Article I.
+
+### CT-PAUL-LANGEVIN — Paul Langevin, Collège de France physicist
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-5`, `D-6`). **Born:** 1872 (*hist.*).
+
+Collège de France physicist whose quartz echo-ranging plates Carquinez adapted for acoustic delay lines (`L1726`) and senior scientific adviser bridging the Radium Institute to Herriot's cabinet in 1932.
+
+### CT-ANDRE-SIEGFRIED — André Siegfried, geographer and essayist
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`, `D-13`). **Born:** 1875 (*hist.*).
+
+*Sciences Po* geographer and "Tocqueville of Pacifica" whose *Pacifica d'aujourd'hui* (Spring 1927, printing the Sierra power tables and mentioning the 1922 *Chicago Tribune* battleship-weapon rumour, `L1654`, before declining to endorse it) and 1928 Preface (*« Elle ne ment jamais, et elle sait se taire vingt ans »*, cutting against his own spring caution and pointing to 1947) set the vocabulary of European debate on the Realm.
+
+### CT-EMPEROR-HAM-NGHI — Emperor Hàm Nghi of Đại Nam
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-2`, `D-6`, `D-16`), court particulars `PROPOSED`. **Born:** 3 August 1871 (*hist.*).
+
+*Cần Vương* monarch who returns to Huế after France's December 1885 Tonkin vote, locks Beijing's 1886 replacement investiture seal unused in his treasury, grants the Hongay coal field to the Pacifican–Japanese syndicate in autumn 1896 with Manila's amnesty in the grant while refusing France's Saigon offer, eases hardline regent Tôn Thất Thuyết aside on the crown's royalties (keeping Thuyết's sons Tôn Thất Đạm and Tôn Thất Thiệp in his household), promulgates the 1908–12 Royal Charter, and balances Paris, Manila, and Tokyo over sovereign Đại Nam into 1932.
+
+### CT-PHAN-BOI-CHAU — Phan Bội Châu, Vietnamese nationalist statesman
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-2`, `D-6`). **Born:** 1867 (*hist.*).
+
+Foremost Pacific- and Tokyo-aligned nationalist statesman of sovereign Huế, contesting Phan Châu Trinh's Francophile reformers over the 1908–12 Royal Charter and southern reunification with French Cochinchina.
+
+### CT-ALEXANDRE-YERSIN — Alexandre Yersin, Pasteurian physician in Đại Nam
+**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`, `D-16`). **Born:** 1863 (*hist.*).
+
+Swiss-French Pasteurian who settles at Nha Trang in 1891, stands beside France's minister at the autumn 1896 Hongay audience in Cần Chánh hall, founds the Hanoi Medical School in 1902 under Emperor Hàm Nghi's sovereign crown as France's sharpest soft-power bridge in Đại Nam, and corresponds with Robert Koch's Manila school and José Rizal.
