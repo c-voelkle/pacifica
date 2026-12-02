@@ -34,3 +34,31 @@ Reviewed `book-agent/revision/CR-095.md` (branch `draft/cr-095`) against `master
 - **N2.** Trim light AIisms in `A7` (*"not from battlefield rout but..."*, *"locus of Pacifican power"*, *"without becoming German garrisons"*, *"the very twelve-year recovery"*).
 - **N3.** Close the Dahlem pile loop explicitly inside `A7 #6` (`L1991`) with one short clause.
 - **N4.** Fermi age phrasing in `C #6` verified clean (31 from 29 Sept 1932); all 15 new birth/death years and 10 existing IDs verified exact.
+
+
+---
+
+# Fresh-Context Canon, Historical & Structural Review of `CR-095.md` (Revision 4)
+
+Reviewed `book-agent/revision/CR-095.md` (Revision 4, commit `ec9aa29`) against `master_storyline.md`, `commitments/data/ledger.toml`, `commitments/ledger.py`, `preflight.py`, `lint_canon.py`, `canon_facts.toml`, `character_registry.json`, `AGENTS.md`, `CR-041.md`, `CR-043.md`, `CR-086.md`, `CR-091.md`, and `CR-094.md`.
+
+**Verdict:** Strong dramatic, historical, and structural redesign; all protected intents, storyline anchors, zero-OTL-leakage checks, historical dates/portfolios, and August 1932 age checks passed. Six Must-fix (`M1`–`M6`), six Should-fix (`S1`–`S6`), and four Nice-to-have (`N1`–`N4`) items applied in **Revision 5**:
+
+## Must-fix (M1–M6)
+
+- **M1. `C-1932-IT-ACCESSION` vs. `ledger.py check` under Option A:** Under Option A, autumn 1932 European outcomes stay out of `master_storyline.md` `§37`, leaving `C-1932-IT-ACCESSION` with no valid `§37` quote. Deferred `C-1932-IT-ACCESSION` to the Coda CR (removed from `B` and `E -> New commitments`, unbackticked in prose, and noted that Coda-only details on amended commitments go strictly into `open` fields on integration).
+- **M2. Victoria Kamāmalu's active canonical ID:** Replaced retired provenance alias `CT-VICTORIA-KAMAMALU` with active canonical ID **`CT-KAIULANI`** in `B` and `E -> Registry`.
+- **M3. `CT-PAVLO-SKOROPADSKYI` alias collision vs. Danylo Skoropadskyi:** Narrowed aliases to `["Pavlo Skoropadskyi", "Hetman Skoropadskyi"]` (dropping bare `"Skoropadskyi"`) so `lint_canon.py` never false-fires against son Danylo (`b. 1904`).
+- **M4. Meta-editorial leakage in `A7 #6` (`L1991`):** Removed `"while their autumn answers and Moscow's price belong to the coda"` and kept `§37` strictly in-universe on 1 August (`"...with their autumn answers still ungiven on the day."`).
+- **M5. 1915 frontier geography (`"Salorno–Brenner line"`):** Corrected to **`"the Salorno line"`** (covering South Tyrol, Bozen, and the critical Franzensfeste Puster Valley rail junction ~85 km south of Brenner).
+- **M6. 1919 vs. 1921 Black Sea conflation (`A7 #4`):** Reworded to `"leaving Crimea and the Don–Kuban coast to federal Russia at Harbin"`.
+
+## Should-fix (S1–S6) & Nice-to-have (N1–N4)
+
+- **S1.** Aligned Kashevarov's Moscow Coda timing to **September / autumn 1932** (`"Months"` after May 1932, following his July yen gold-cover work at Thalassia, `L1905`).
+- **S2.** Added `"born_approx": true` to `CT-CLARA-KOVAR` and `CT-LORENZO-CAVALLI` in `## Fact changes`.
+- **S3.** Added `(?<!hist\. )(?<!historically )` immediately before `(?:dies|died)` in Karl I & Wrangel `add_forbidden` patterns as well.
+- **S4.** Aligned `APPROVED` / `PROPOSED` spans in `A7` consistently with `D-1`–`D-15`, and added an explicit `label_note` for `C-1919-TRIESTE-TRANSIT`.
+- **S5.** Reworded Clara Kovář in `A7 #3` to `"outside the inner seal until the 1927 newsreels reveal what she shipped."`
+- **S6.** Tightened Krivoshein → Tereshchenko transition in `A7 #4` (`"...dies naturally in Moscow in 1921–1922, and by the late 1920s the premiership passes to..."`).
+- **N1–N4.** Replaced `"an ~845-kilometre"` with `"a roughly 845-kilometre"`; split `A7 #1`'s closing sentence; tightened Abbeville to `"congested, bombed and shelled"`; anchored Bethlen to `"through the 1920s"`; noted `UA`/`RO` on `C-1919-HAGUE` and `CH`'s observer obligation on `C-1915-PARECCHIO-ACCORD`; named `"Chancellor Heinrich Brüning"` in `A7 #6` (`L1991`).
