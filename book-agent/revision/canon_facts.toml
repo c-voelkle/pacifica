@@ -2713,3 +2713,140 @@ pattern = "France[^.]{0,35}(?:runs|operates|has[ ]built|completes)[^.]{0,20}(?:h
 message = "CR-094: France has no separating plant and no atomic pile in 1932"
 kind = "fact"
 source = "CR-094"
+
+[[person]]
+id = "CT-CLARA-KOVAR"
+aliases = ["Clara Kovář", "Clara Kovar", "Kovář"]
+born = 1885
+born_approx = true
+source = "CR-095"
+
+[[person]]
+id = "CT-LORENZO-CAVALLI"
+aliases = ["Lorenzo Cavalli", "Cavalli"]
+born = 1885
+born_approx = true
+source = "CR-095"
+
+[[person]]
+id = "CT-MIKHAIL-TERESHCHENKO"
+aliases = ["Mikhail Tereshchenko", "Tereshchenko"]
+born = 1886
+source = "CR-095"
+
+[[person]]
+id = "CT-PRINCE-HEINRICH-OF-PRUSSIA"
+aliases = ["Prince Heinrich of Prussia", "Heinrich of Prussia"]
+born = 1862
+died = 1929
+source = "CR-095"
+
+[[person]]
+id = "CT-WILHELM-III"
+aliases = ["Kaiser Wilhelm III", "Wilhelm III", "Prince Wilhelm of Prussia"]
+born = 1906
+source = "CR-095"
+
+[[person]]
+id = "CT-GUSTAV-STRESEMANN"
+aliases = ["Gustav Stresemann", "Stresemann"]
+born = 1878
+died = 1929
+source = "CR-095"
+
+[[person]]
+id = "CT-HEINRICH-BRUNING"
+aliases = ["Heinrich Brüning", "Heinrich Bruning", "Brüning"]
+born = 1885
+source = "CR-095"
+
+[[person]]
+id = "CT-WALTHER-BOTHE"
+aliases = ["Walther Bothe", "Bothe"]
+born = 1891
+source = "CR-095"
+
+[[person]]
+id = "CT-EMPEROR-KARL-I"
+aliases = ["Emperor Karl I", "Emperor Karl", "Karl I"]
+born = 1887
+source = "CR-095"
+
+[[person]]
+id = "CT-GIUSEPPE-MOTTA"
+aliases = ["Giuseppe Motta", "Motta"]
+born = 1871
+source = "CR-095"
+
+[[person]]
+id = "CT-EUGENE-RICKLIN"
+aliases = ["Eugène Ricklin", "Eugene Ricklin", "Ricklin"]
+born = 1862
+source = "CR-095"
+
+[[person]]
+id = "CT-ROBERT-SCHUMAN"
+aliases = ["Robert Schuman", "Schuman"]
+born = 1886
+source = "CR-095"
+
+[[person]]
+id = "CT-GIOVANNI-GIOLITTI"
+aliases = ["Giovanni Giolitti", "Giolitti"]
+born = 1842
+died = 1928
+source = "CR-095"
+
+[[person]]
+id = "CT-ORSO-MARIO-CORBINO"
+aliases = ["Orso Mario Corbino", "Corbino"]
+born = 1876
+source = "CR-095"
+
+[[person]]
+id = "CT-ENRICO-FERMI"
+aliases = ["Enrico Fermi", "Fermi"]
+born = 1901
+source = "CR-095"
+
+[[person]]
+id = "CT-JOZEF-PILSUDSKI"
+aliases = ["Józef Piłsudski", "Jozef Pilsudski", "Piłsudski"]
+born = 1867
+source = "CR-095"
+
+[[person]]
+id = "CT-PAVLO-SKOROPADSKYI"
+aliases = ["Pavlo Skoropadskyi", "Hetman Skoropadskyi"]
+born = 1873
+source = "CR-095"
+
+[[person]]
+id = "CT-VLADIMIR-VERNADSKY"
+aliases = ["Vladimir Vernadsky", "Vernadsky"]
+born = 1863
+source = "CR-095"
+
+[[forbidden]]
+pattern = "(?:Weimar[ ]Republic|Nazi[ ]Party|Adolf[ ]Hitler[ ]becomes[ ]Chancellor)"
+message = "CR-095: Germany remains a parliamentary monarchy (Prince Heinrich regent 1919–27, Wilhelm III from 1927) and Nazism never takes root"
+kind = "fact"
+source = "CR-095"
+
+[[forbidden]]
+pattern = "(?:March[ ]on[ ]Rome|Mussolini[ ](?:seizes|takes)[ ]power|Fascist[ ]Italy)"
+message = "CR-095: Italy stays neutral in 1915 under Giolitti (il parecchio) and remains a parliamentary kingdom"
+kind = "fact"
+source = "CR-095"
+
+[[forbidden]]
+pattern = '''(?<!hist\. )(?<!\*hist\.\* )(?<!historically )(?:Emperor[ ]Karl|Karl[ ]I)[^.]{0,30}(?<!hist\. )(?<!\*hist\.\* )(?<!historically )(?:dies|died)(?! historically)[^.]{0,20}(?:1922|Madeira)'''
+message = "CR-095: Emperor Karl I reigns on through the 1920s and is crowned King of Bohemia in Prague in 1921"
+kind = "fact"
+source = "CR-095"
+
+[[forbidden]]
+pattern = '''(?<!hist\. )(?<!\*hist\.\* )(?<!historically )(?:Pyotr[ ])?Wrangel[^.]{0,30}(?<!hist\. )(?<!\*hist\.\* )(?<!historically )(?:dies|died)(?! historically)[^.]{0,20}(?:1928|Brussels)'''
+message = "CR-095: Pyotr Wrangel governs from Moscow into 1932"
+kind = "fact"
+source = "CR-095"

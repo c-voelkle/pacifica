@@ -126,6 +126,30 @@ id = "FR"
 name = "France"
 
 [[party]]
+id = "CH"
+name = "Switzerland (Swiss Confederation)"
+
+[[party]]
+id = "AL"
+name = "Republic of Alsace-Lorraine (neutral republic at Strasbourg in customs and Swiss-franc union with Switzerland)"
+
+[[party]]
+id = "LU"
+name = "Grand Duchy of Luxembourg"
+
+[[party]]
+id = "IT"
+name = "Kingdom of Italy"
+
+[[party]]
+id = "UA"
+name = "Ukraine (independent Ukrainian State under Hetman Pavlo Skoropadskyi)"
+
+[[party]]
+id = "RO"
+name = "Kingdom of Romania"
+
+[[party]]
 id = "VATICAN"
 name = "The Holy See"
 
@@ -3166,6 +3190,8 @@ name = "Bosnian settlement and standing commission"
 kind = "settlement"
 parties = ["AH", "RS", "OT", "RU", "PAC"]
 from = 1909
+ended = 1919
+ended_by = "Treaty of The Hague (1919), which formally lapses the 1909 Bosnian standing commission and replaces minority disputes inside Austria-Hungary with the Hague Arbitration Court"
 owes = [
   { by = "AH", to = "RS", what = "Serbian trade through Ottoman Salonica, with the Porte's consent; a Bosnian Diet under Habsburg sovereignty" },
   { by = "AH", to = "RS", what = "inquiry and a standstill before either side uses force, by order of the standing commission" },
@@ -3175,8 +3201,12 @@ status = "PROPOSED"
 cr = "CR-040"
 section = 27
 quote = "The settlement of 1909 gives Habsburg sovereignty with a Bosnian Diet, Serbian trade through Ottoman Salonica with the Porte's consent, and a standing commission that can order an inquiry and a standstill before either side uses force."
-more_quotes = ["Thalassia hears it the same day, half a day behind Europe's clock, and Julian's ministers invoke the commission of 1909.", "Julian offers the commission for that one point and Pacifica's guarantee of Serbian compliance, and only now says the oil will stop."]
-open = "Signatories and the commission's composition not stated. Invoked on 29 June 1914; Vienna does not answer, and the war of July 1914 ends its use."
+more_quotes = [
+  "Thalassia hears it the same day, half a day behind Europe's clock, and Julian's ministers invoke the commission of 1909.",
+  "Julian offers the commission for that one point and Pacifica's guarantee of Serbian compliance, and only now says the oil will stop.",
+  "The 1909 Bosnian standing commission lapses formally at The Hague",
+]
+open = "Signatories and the commission's composition not stated. Invoked on 29 June 1914; Vienna does not answer, and the war of July 1914 ends its use. CR-095: lapses formally at The Hague in 1919; its Ottoman Salonica trade clause was superseded when Salonica passed to Greece in 1912, with postwar Serbia relying on the rail corridor down to Greek Salonika."
 
 [[commitment]]
 id = "C-1914-GERMAN-OIL"
@@ -3377,10 +3407,36 @@ more_quotes = [
 open = "No term, maturity or interest stated. New lending stops in autumn 1918 (PROPOSED), but the debt continues. The fate of Russia's share after Russia's collapse is not stated. Amounts are MODEL (CR-025: $8.5bn advances). Britain's part is funded in 1923 (C-1923-UK-FUNDING); France's intergovernmental Treasury share is funded in 1926/1929 over sixty-two years (C-1926-FR-DEBT-FUNDING, CR-094, MODEL ~$0.58bn by 1932, leaving private savers' bonds separate under L1435) and left uncut in 1932; Hoover's 1931 moratorium suspends war debts (C-1931-HOOVER-MORATORIUM)."
 
 [[commitment]]
+id = "C-1915-PARECCHIO-ACCORD"
+name = "May 1915 Rome–Vienna Neutrality Accord (Il Parecchio)"
+kind = "treaty"
+parties = ["IT", "AH", "DE", "CH"]
+from = 1915
+owes = [
+  { by = "AH", to = "IT", what = "immediate phased transfer of Italian-speaking Trentino to the Salorno line, chartered commercial privileges at Trieste, and recognition of an Italian sphere in southern Albania (retaining South Tyrol, Trieste and Istria)" },
+  { by = "IT", to = "AH", what = "neutrality through the European war, ratified by Giolitti's parliamentary majority in May 1915" },
+  { by = "CH", to = "IT", what = "neutral diplomatic custody of the cession instrument and on-the-ground certification of Trentino's phased civil handover" },
+]
+conditions = [
+  "Follows Julian's confidential April 1915 refusal to Sir Edward Grey to underwrite London's Italian partition loan (APPROVED, CR-095) and Bülow's pressure on an unaware Vienna.",
+  "Paired on the Entente side with an Anglo-Italian coal-and-rationing blockade accord sealing neutral Italy against re-export to the Central Powers (PROPOSED).",
+]
+status = "PROPOSED"
+cr = "CR-095"
+section = 30
+quote = "meanwhile German diplomacy presses an unaware, hard-pressed Vienna to concede immediate transfer of Italian-speaking Trentino, its phased civil handover certified on the ground by Swiss neutral observers as Austrian garrisons withdraw to the Salorno line, alongside chartered commercial rights at Trieste and a free hand in southern Albania while Austria-Hungary keeps South Tyrol, Trieste and Istria."
+more_quotes = [
+  "In May more than three hundred deputies leave their visiting cards at Giovanni Giolitti's door, his parliamentary neutralist majority ratifies the accord, and Salandra's ministry falls.",
+  "London ties neutral Italy's British coal supply to a strict rationing accord that seals the blockade against re-export",
+]
+label_note = "Italy's neutrality and Giolitti's May 1915 ratification are APPROVED (CR-095 D-6); the Swiss-supervised Salorno handover terms and coal-rationing accord at the primary quote are PROPOSED."
+open = "Exact date in May 1915 and full commercial text at Trieste not stated."
+
+[[commitment]]
 id = "C-1919-HAGUE"
 name = "The Treaty of The Hague"
 kind = "treaty"
-parties = ["PAC", "US", "DE", "AH", "UK", "FR", "JP", "CN"]
+parties = ["PAC", "US", "DE", "AH", "UK", "FR", "JP", "CN", "UA", "RO", "RS"]
 from = 1919
 owes = [
   { by = "DE", to = "FR", what = "evacuation of Belgium and northern France; no indemnity" },
@@ -3393,10 +3449,11 @@ owes = [
 ]
 conditions = [
   "Made by special mediation under Article 8 of the 1907 Hague Convention: Pacifica named by the Allied Powers, the neutral Union by the Central Powers; Kaʻiulani and Bryan mediate.",
-  "No indemnity and no war-guilt clause; Germany's crown and Reich kept; Wilhelm II abdicates for his grandson under a regency.",
+  "No indemnity and no war-guilt clause; Germany's crown and Reich kept; Wilhelm II abdicates to Doorn and Crown Prince Wilhelm renounces throne and regency, with Prince Heinrich of Prussia serving as Regent (1919–27 under a joint Prussian Landtag and Reichstag Regency Act naming him over Wilhelm II's younger sons and extending majority to twenty-one until Wilhelm III accedes on 4 July 1927; breaks the 1920 Berlin putsch without civil war, CR-095).",
   "Britain and France keep their Ottoman and African conquests.",
   "The settlement creates a permanent arbitration court and carries Japan's racial equality clause (PROPOSED).",
-  "Bryan signs for the mediating Union; the Union Senate refuses the naval limits and the court.",
+  "Bryan signs for the mediating Union; the Union Senate refuses the naval limits, the European guarantee and the court.",
+  "Finland and the Baltic states drop their 1918 German princes from within as garrisons withdraw; truncated Congress Poland becomes a parliamentary republic under released Piłsudski (May 1926 coup); Skoropadskyi's Ukraine holds Odessa–Mariupol; Romania re-enters Nov 1918 voiding Germany's Ploiești lease and holds de facto Bessarabia; the 1909 Bosnian standing commission lapses formally and Serbia is restored to pre-1914 borders with Montenegro (no Yugoslavia; Bar outlet and Salonika rail corridor); Clemenceau fails to abolish the 1815 Geneva free zones (CR-095).",
 ]
 status = "APPROVED"
 cr = "CR-043"
@@ -3408,8 +3465,11 @@ more_quotes = [
   "Germany's clients in Poland, the Baltic region, Ukraine and Finland are recognized.",
   "The German Pacific islands are divided: the Marshalls go to Japan, and Samoa, German New Guinea with Rabaul, and Nauru to Pacifica.",
   "The settlement creates a permanent arbitration court and carries Japan's racial equality clause.",
+  "Wilhelm II retires to Doorn in the neutral Netherlands and Crown Prince Wilhelm renounces both throne and regency.",
+  "The 1909 Bosnian standing commission lapses formally at The Hague, and Serbia is restored to its pre-1914 borders with Montenegro",
+  "Ukraine signs the 1919 peace holding the Black Sea coast from the Dniester and Odessa to Perekop and Mariupol",
 ]
-open = "Germany's regent is OPEN. Which states sign is not listed beyond the mediators. CR-019 first proposed the settlement; CR-043 decides place, dates, mediation and the terms above. CR-088 divides the German islands (C-1919-MARSHALLS)."
+open = "Germany's regent is resolved by CR-095 (Prince Heinrich of Prussia, 1919–27, until Wilhelm III accedes on 4 July 1927). Which other states sign is not listed beyond the mediators and named parties. CR-019 first proposed the settlement; CR-043 decides place, dates, mediation and the core terms; CR-088 divides the German islands (C-1919-MARSHALLS); CR-095 settles Germany's regency, the Neutral Belt (C-1919-NEUTRAL-CORRIDOR), Trieste (C-1919-TRIESTE-TRANSIT), Serbia/Montenegro, Ukraine's coast, Romania/Ploiești/Bessarabia and the 1815 Geneva free zones."
 
 [[commitment]]
 id = "C-1919-MARSHALLS"
@@ -3435,16 +3495,17 @@ open = "Term not stated. Cross-links C-1919-HAGUE, C-1919-NAVAL-LIMITS and C-188
 id = "C-1919-ALSACE-LORRAINE"
 name = "Alsace-Lorraine: neutral republic in union with Switzerland"
 kind = "guarantee"
-parties = ["DE", "FR", "PAC", "US", "UK"]
+parties = ["DE", "FR", "PAC", "US", "UK", "CH", "AL"]
 from = 1919
 owes = [
   { by = "DE", to = "FR", what = "the Reichsland given up to a neutral republic confirmed by a vote of its people" },
   { by = "PAC", to = "FR", what = "the signatories guarantee the republic's neutrality" },
 ]
 conditions = [
-  "a customs and currency union with Switzerland on the franc",
-  "Strasbourg a free Rhine port",
+  "a customs and currency union with Switzerland on the franc (led by Felix Calonder and Giuseppe Motta in 1919 with Eugène Ricklin's Strasbourg Republic; sovereign Liechtenstein stays in Austria's customs orbit, CR-095)",
+  "Strasbourg a free Rhine port with free-port parity across Antwerp and Trieste (C-1919-NEUTRAL-CORRIDOR, C-1919-TRIESTE-TRANSIT)",
   "the Swiss, voting by people and cantons, refuse annexation and approve the union",
+  "1815 Geneva free customs zones kept in force; upheld by the Hague Arbitration Court on 7 June 1932 after Poincaré's unilateral 1923 customs move (CR-095)",
 ]
 status = "APPROVED"
 cr = "CR-043"
@@ -3452,14 +3513,72 @@ section = 30
 quote = "It gives up Alsace-Lorraine, though not to France: the Reichsland becomes a neutral republic in union with Switzerland."
 more_quotes = [
   "It enters a customs and currency union with Switzerland on the franc; Strasbourg is a free Rhine port; the signatories guarantee its neutrality.",
+  "Switzerland and Eugène Ricklin's Strasbourg Republic keep their customs and Swiss-franc union, with sovereign Liechtenstein staying in Austria's customs orbit.",
+  "On 7 June 1932 the Hague Arbitration Court rules for Switzerland in the Geneva Free Zones case brought by Swiss President Giuseppe Motta, ordering France to withdraw its customs line and keeping the 1815 zones in force until both states agree otherwise.",
 ]
-open = "Switzerland and the republic are not declared ledger parties; the guarantors are the signatories generally."
+open = "CR-095 declares CH and AL as ledger parties and links the Swiss–Strasbourg union to the broader Neutral Belt (C-1919-NEUTRAL-CORRIDOR) and Trieste Free Port (C-1919-TRIESTE-TRANSIT)."
+
+[[commitment]]
+id = "C-1919-NEUTRAL-CORRIDOR"
+name = "Hague Rhine–Meuse–Alpine Neutral Belt, Western Scheldt and Upgraded Mannheim Conventions"
+kind = "convention"
+parties = ["BE", "LU", "AL", "CH", "NL", "UK", "PAC", "DE", "FR"]
+from = 1919
+owes = [
+  { by = "UK", to = "BE", what = "standing security guarantee naming British naval intervention against any power crossing the neutral belt (held by Britain after the Union Senate refuses it, because Antwerp and the Low Countries coast matter directly to British home security)" },
+  { by = "PAC", to = "BE", what = "standing security guarantee naming Pacifican oil-and-credit denial against any power crossing the belt, ratified by two-thirds of Pacifica's Senate, plus reconstruction credit and Basel clearing" },
+  { by = "NL", to = "BE", what = "Treaty Associate guarantee of duty-free, deep-draft Western Scheldt navigation and dredging to Antwerp and upgraded Mannheim Rhine transit, while retaining full Dutch sovereignty, Zeelandic Flanders and Limburg borders, neutrality, guilder and monarchy" },
+  { by = "BE", to = "DE", what = "armed neutrality on the Swiss model (own franc, full Congo sovereignty) paired with free transit and non-discriminatory commercial access to Lorraine and Luxembourg minette ore and Alsace potash" },
+  { by = "DE", to = "LU", what = "Hague-guaranteed commercial transit of Ruhr coke as Luxembourg exits the Zollverein after the summer 1919 German evacuation into a monetary union with Belgium (UEBL)" },
+]
+conditions = [
+  "Links the Swiss–Strasbourg gold-franc union (C-1919-ALSACE-LORRAINE) with sovereign Belgium and Luxembourg through minimal transit and clearing conventions (Antwerp–Strasbourg–Trieste free-port parity, Basel Clearing Office, Hague Arbitration Court) with no Pacifican garrison.",
+  "Standing Anglo-Pacifican co-guarantee persists across the 1923–27 rivalry; Pacifica's oil-denial lever visibly thins by 1932 once Romanian crude returns to market and IG Farben licenses coal-to-oil (L1724); compatible with Article II (L1997).",
+]
+status = "APPROVED"
+cr = "CR-095"
+section = 30
+quote = "A neutral belt linked by Hague transit conventions separates France and Germany from the North Sea to the Alps without a Pacifican garrison, backed by a standing security guarantee naming British naval intervention and Pacifican oil-and-credit denial against any power that crosses it."
+more_quotes = [
+  "The Union Senate refuses that guarantee alongside the naval limits and the court, while Britain holds on alone with Pacifica because Antwerp and the Low Countries coast matter directly to British home security.",
+  "The Netherlands joins as a Treaty Associate retaining full sovereignty, its borders in Zeelandic Flanders and Limburg, neutrality, guilder and monarchy under upgraded Mannheim Rhine and Western Scheldt conventions guaranteeing deep-draft access to Antwerp.",
+  "Together with Romanian crude back in commercial trade, that coal-to-oil licence visibly thins the oil-denial clause Pacifica and Britain co-guaranteed for the western neutral belt in 1919—a frontier the two powers still underwrite together even across their 1923–1927 rivalry.",
+]
+open = "US is deliberately omitted from parties because the Union Senate refuses the European guarantee alongside the naval limits and the court (L1457). Term not stated. Swiss diplomatic portfolios and Schuman's 1920s transit-law work are PROPOSED."
+
+[[commitment]]
+id = "C-1919-TRIESTE-TRANSIT"
+name = "Hague Trieste Free Port Charter and Alpine Transit Convention"
+kind = "convention"
+parties = ["AH", "BOH", "CH", "AL", "PAC", "IT"]
+from = 1919
+owes = [
+  { by = "AH", to = "CH", what = "Trieste chartered as a Free Port under Habsburg sovereignty (free zones for every flag, leased quays for Switzerland, Alsace-Lorraine and Bohemia, Hague port commission, disputes to the Hague Arbitration Court) and an ~845 km non-Italian Habsburg rail spine to Basel" },
+  { by = "AH", to = "BOH", what = "Hague-guaranteed tariff shield on Bohemia's parallel Pyhrn (Linz) and Tauern (Salzburg) crossings to Trieste" },
+  { by = "PAC", to = "AH", what = "Basel Hague Transit and Clearing Office (staffed by Lorenzo Cavalli) settling cross-border accounts in gold francs and gold dollars backed by Pacifican warehouse-warrant credit" },
+]
+conditions = [
+  "Brenner and Puster tolls pay the private Südbahn's French bondholders while Swiss-franc transit tolls stay in Vienna under Bryan's co-sponsorship to service Union loans.",
+  "Carries the Light and Matter Works' blind bonded Joachimsthal–Budweis–Linz–Pyhrn–Trieste uranium rail corridor routed via Hoover into Kaʻiulani's Danubian commission (PROPOSED).",
+  "In the mid-1920s Italy activates the Venice–Trieste accession clause for a permanent legal and commercial foothold inside Trieste (PROPOSED).",
+]
+status = "APPROVED"
+cr = "CR-095"
+section = 30
+quote = "The settlement establishes free-port parity across Antwerp, Strasbourg and a Hague-chartered Free Port of Trieste under Habsburg sovereignty—free zones for every flag, leased quays for Switzerland, Alsace-Lorraine and Bohemia, a Hague port commission and disputes before the court—and guarantees a roughly 845-kilometre non-Italian Habsburg rail spine through Basel, Buchs, Arlberg, Innsbruck, Brenner, Franzensfeste, the Puster Valley, Villach, Karawanken and Wochein to Trieste, joined from Bohemia by the parallel Pyhrn line via Linz and Tauern line via Salzburg."
+more_quotes = [
+  "A Hague Transit and Clearing Office in Basel, staffed for Pacifica by San Francisco Ticinese banker Lorenzo Cavalli, settles cross-border accounts in gold francs and gold dollars backed by Pacifican warehouse-warrant credit.",
+  "Through Hoover and the Works, the bonded rail clause pulling Joachimsthal (Jáchymov) uranium ore down through Budweis, Linz and the Pyhrn line to Trieste outside foreign customs reaches Kaʻiulani's Danubian commission blind.",
+  "and in the mid-1920s Italy accedes for the Venice–Trieste rail link to gain a permanent legal and commercial foothold inside Trieste",
+]
+label_note = "The primary quote anchors on the APPROVED Trieste Free Port and ~845 km spine sentence; Italy's mid-1920s Venice–Trieste accession and the blind Works corridor staging in L1464 are PROPOSED."
+open = "US co-sponsored the charter through Bryan at The Hague and is noted here rather than in parties because the Union Senate declined the 1919 European treaty institutions (L1457). Term not stated."
 
 [[commitment]]
 id = "C-1919-BOHEMIA"
 name = "The Bohemian settlement and the legionnaires' amnesty"
 kind = "settlement"
-parties = ["AH", "PAC", "US", "FR"]
+parties = ["AH", "BOH", "PAC", "US", "FR"]
 from = 1919
 owes = [
   { by = "AH", to = "PAC", what = "Emperor Karl bound to his federal manifesto of October 1918; no partition" },
@@ -3471,6 +3590,7 @@ conditions = [
   "German Bohemians' rights under the court (PROPOSED)",
   "Slovakia stays in Hungary with a promised, postponed autonomy (PROPOSED)",
   "Pacifica offers land and citizenship to legionnaires who will not go home (PROPOSED)",
+  "Emperor Karl survives and is crowned King of Bohemia in Prague in 1921 under Masaryk; Bohemia receives a Hague tariff shield on the Pyhrn/Tauern–Trieste corridor (C-1919-TRIESTE-TRANSIT) and backs Cavalli's private May 1931 Creditanstalt bridge with a Bohemian Diet guarantee in return for written federal fiscal autonomy (CR-095)",
 ]
 status = "APPROVED"
 cr = "CR-043"
@@ -3478,8 +3598,10 @@ section = 30
 quote = "The peace binds Emperor Karl to his federal manifesto of October 1918, and Bohemia is its test."
 more_quotes = [
   "The legionnaires come home under an amnesty the treaty guarantees and form the core of the kingdom's guard.",
+  "Emperor Karl reigns over the federation and is crowned King of Bohemia in Prague in 1921 under Masaryk.",
+  "Tomáš Masaryk, at eighty-one, carries a Bohemian Diet guarantee pledging Bohemia's own fiscal credit and Pyhrn transit receipts—with Prague's Joachimsthal gold-dollar royalties posted as the visible first slice—behind a private trade-bill and warehouse-warrant bridge on strictly monetary clearing terms and written guarantees of Prague's federal fiscal autonomy",
 ]
-open = "The federal kingdom's detail is PROPOSED (CR-043 P8); Karl's coronation in Prague and the timing of Slovak autonomy are OPEN."
+open = "The federal kingdom's detail is PROPOSED (CR-043 P8); CR-095 resolves Karl's survival and 1921 Prague coronation and adds existing party BOH. Timing of Slovak autonomy and post-1932 federal constitutional trajectory remain OPEN."
 
 [[commitment]]
 id = "C-1919-TSINGTAO"
@@ -3500,11 +3622,13 @@ open = "Lessor and term not stated; that China is the lessor follows only from t
 id = "C-1919-ARBITRATION-COURT"
 name = "Permanent arbitration court"
 kind = "treaty"
-parties = ["PAC", "JP", "UK", "DE", "FR", "US"]
+parties = ["PAC", "JP", "UK", "DE", "FR", "US", "CH"]
 from = 1919
 renewals = [1932]
 owes = [{ by = "PAC", to = "JP", what = "the settlement carries Japan's racial equality clause" }]
 conditions = [
+  "hears minority disputes inside federal Austria-Hungary after C-1909-BOSNIA-SETTLEMENT lapses at The Hague, and disputes under C-1919-NEUTRAL-CORRIDOR and C-1919-TRIESTE-TRANSIT (CR-095)",
+  "on 7 June 1932 rules for Switzerland in the Geneva Free Zones case (France v. Switzerland), ordering France to withdraw its customs line and keeping the 1815 zones in force until both states agree otherwise (APPROVED, CR-095)",
   "from 1932 it hears complaints under Article I of the Final Act of Thalassia and keeps the register of fuel (PROPOSED); for those complaints the bench is widened by a judge named by China and one named by the dominions together, and no party to a complaint sits (APPROVED, CR-086)",
   "only the court's finding of breach ends the Realm's pledge toward a signatory of Article I",
 ]
@@ -3516,17 +3640,18 @@ more_quotes = [
   "and joins the arbitration court's new charter",
   "a founding seat in the renewed court",
   "After the Statute of Westminster, Australia and New Zealand agree to a defense treaty with Thalassia in 1932 while refusing the racial equality clause.",
+  "On 7 June 1932 the Hague Arbitration Court rules for Switzerland in the Geneva Free Zones case brought by Swiss President Giuseppe Motta, ordering France to withdraw its customs line and keeping the 1815 zones in force until both states agree otherwise.",
   "Complaints under the article go to the Hague Arbitration Court as renewed in 1932.",
   "For those complaints the Act adds to the court's bench a judge named by China and one named by the dominions together, and no party to a complaint sits on it.",
   "A signatory that runs a pile registers each charge of fuel with the court's registrar when it goes in, and the Works collects it when it comes out",
 ]
-open = "Membership, jurisdiction and the terms of the court's 1932 new charter are not stated beyond Article I; the Union joins the new charter and gains a founding seat in the renewed court (PROPOSED). CR-043: Bryan signs the 1919 treaty for the mediating Union, and the Union Senate refuses the court. CR-086: France, which reserves on Article I, sits on the bench that hears complaints under it."
+open = "Full membership and the terms of the court's 1932 new charter beyond Article I and European treaty disputes are not stated; the Union joins the new charter and gains a founding seat in the renewed court (PROPOSED). CR-043: Bryan signs the 1919 treaty for the mediating Union, and the Union Senate refuses the court. CR-086: France, which reserves on Article I, sits on the bench that hears complaints under it. CR-095: adds party CH, records pre-1932 jurisdiction over Austro-Hungarian minority, Neutral Belt and Trieste Free Port disputes, and records the 7 June 1932 Geneva Free Zones judgment."
 
 [[commitment]]
 id = "C-1919-NAVAL-LIMITS"
 name = "1919 naval limits"
 kind = "treaty"
-parties = ["PAC", "JP", "UK", "DE", "FR", "US"]
+parties = ["PAC", "JP", "UK", "DE", "FR", "US", "IT"]
 from = 1919
 owes = [
   { by = "UK", to = "PAC", what = "parity: the combined Pacifica–Japan fleets count at parity with Britain" },
@@ -3536,6 +3661,7 @@ owes = [
 conditions = [
   "Carrier tonnage is also limited, with the Pacific partners holding the largest allowance.",
   "The Union stays outside the limits until 1932, when it joins and accepts a ratio below the common fleet and Britain.",
+  "Neutral Italy's intact Mediterranean fleet enters the 1919 limits at parity with France below Germany (CR-095).",
 ]
 status = "PROPOSED"
 cr = "CR-019"
@@ -3548,8 +3674,9 @@ more_quotes = [
   "The crash halts further construction; the Union joins the limits in 1932.",
   "The Union accepts a naval ratio below the common fleet and Britain",
   "In the same year Britain accepts, in its retrenchment treaty with the Concord and beside these limits, a peacetime cap on its capital ships east of Ceylon.",
+  "Italy keeps its solvency, its parliamentary monarchy and an intact Mediterranean fleet.",
 ]
-open = "The disposal requirement (line 697) is unlabelled base text while the parity clause is PROPOSED; ship numbers are MODEL. Italy's adherence is implied by its ranking but not stated. Term not stated. CR-043: the Union Senate refuses the limits after Bryan signs the treaty. CR-084 does not amend these limits: Britain's peacetime capital-ship cap east of Ceylon (APPROVED) is a term of C-1932-UK-RETRENCHMENT and is cross-linked here."
+open = "The disposal requirement is unlabelled base text while the parity clause is PROPOSED; ship numbers are MODEL. CR-095 adds party IT (neutral Italy's intact fleet entering at parity with France below Germany). Term not stated. CR-043: the Union Senate refuses the limits after Bryan signs the treaty. CR-084 does not amend these limits: Britain's peacetime capital-ship cap east of Ceylon (APPROVED) is a term of C-1932-UK-RETRENCHMENT and is cross-linked here."
 
 [[commitment]]
 id = "C-1923-UK-FUNDING"
@@ -3796,8 +3923,10 @@ more_quotes = [
   "Chinese ships may pass down the Amur to the sea, Mongolia returns to Chinese suzerainty under its own Mongol government",
   "It gives up the old San Francisco claims to Wrangel Island and the De Long islands",
   "Russia retains the northern coast until 1921.",
+  "Ukraine signs the 1919 peace holding the Black Sea coast from the Dniester and Odessa to Perekop and Mariupol, leaving Crimea and the Don–Kuban coast to federal Russia at Harbin",
+  "Pyotr Wrangel governs from Moscow into 1932 beside Kolchak; Alexander Krivoshein dies in Moscow in 1921–1922, and by the late 1920s the premiership passes to Kyiv-born financier Mikhail Tereshchenko, who feels no debt to Pacifica.",
 ]
-open = "Name and year are settled; the detailed settlement is PROPOSED, except the Okhotsk-coast and Kamchatka articles (APPROVED — CR-031), federal Russia as the Moscow party and the western settlement (APPROVED — CR-040 R11) and the Tomsk vote, Alash and the oil (APPROVED — CR-041). Signatories other than Wrangel's government are not listed. Amount and schedule of the Nikolayevsk indemnity not stated. Which Ukraine, its coast and Bessarabia are OPEN; the Turkish frontier is C-1921-KARS (CR-047). Fortification freeze remains OPEN-031-11."
+open = "Name and year are settled; the detailed settlement is PROPOSED, except the Okhotsk-coast and Kamchatka articles (APPROVED — CR-031), federal Russia as the Moscow party and the western settlement (APPROVED — CR-040 R11) and the Tomsk vote, Alash and the oil (APPROVED — CR-041). Signatories other than Wrangel's government are not listed. Amount and schedule of the Nikolayevsk indemnity not stated. CR-095 settles Ukraine's Odessa–Perekop–Mariupol coast vs. Russian Crimea/Don–Kuban, Romania's de facto Bessarabia, Krivoshein's 1921–22 natural death, Wrangel's governance into 1932 and Tereshchenko's premiership, plus Allied backsliding on the 1915 Constantinople promise while Pacifica's Kars offer opens Turkish sovereignty over the Straits with open commercial passage (exact Straits treaty, date and warship-passage terms reserved to the dedicated Turkey CR per CR-047). Fortification freeze remains OPEN-031-11."
 
 [[commitment]]
 id = "C-1918-OMSK-PROMISE"
@@ -4423,10 +4552,11 @@ open = "Young endorses the settlement after his November 1932 election; his inau
 id = "C-1932-GERMAN-DEBT"
 name = "German debt settlement"
 kind = "settlement"
-parties = ["DE", "US"]
+parties = ["DE", "US", "SANFRANCISCO"]
 from = 1932
 owes = [
   { by = "DE", to = "US", what = "partial recovery for Union lenders: its debts to the Union's banks are settled, the banks taking a cut in principal (PROPOSED, CR-086)" },
+  { by = "SANFRANCISCO", to = "DE", what = "private San Francisco stabilization credits placed beside the Union bank principal cut (L1947, CR-095)" },
 ]
 status = "PROPOSED"
 cr = "CR-019"
@@ -4435,8 +4565,9 @@ quote = "partial recovery through the German debt settlement"
 more_quotes = [
   "is paid with the settlement of its debts to the Union's banks, which take a cut in principal",
   "The Chancellor decides to sign because the debt settlement comes with the Act or not at all",
+  "Chancellor Heinrich Brüning's government signs Article I on 1 August, committing the fuel of Germany's small Berlin–Dahlem pile to the Hague Court register upon ratification.",
 ]
-open = "The size of the cut, the date and the instrument are not stated. CR-086: the settlement comes with the Final Act or not at all, and the cut is why the Union's banks need the Realm's rescue (PROPOSED)."
+open = "The size of the cut, the date and the instrument are not stated. CR-086: the settlement comes with the Final Act or not at all, and the cut is why the Union's banks need the Realm's rescue (PROPOSED). CR-095 adds party SANFRANCISCO for the private stabilization credits (L1947) and identifies Chancellor Heinrich Brüning overruling Hahn to trade Article I's spent-fuel clause for the debt settlement."
 
 [[commitment]]
 id = "C-1932-PENSACOLA"
@@ -4586,8 +4717,11 @@ status = "APPROVED"
 cr = "CR-049"
 section = 27
 quote = "a finance rider to the loan gives the Light and Matter Works a thirty-year contract for all the uranium compounds and residues left after extraction at the Joachimsthal state works, with first refusal on new Bohemian uranium ore."
-more_quotes = ["In 1909 Austria pays the Porte for its lost rights in Bosnia with money lent by Pacifican banks"]
-open = "The loan's amount, rate and the uranium price are not stated. Shipments stop under the wartime blockade."
+more_quotes = [
+  "In 1909 Austria pays the Porte for its lost rights in Bosnia with money lent by Pacifican banks",
+  "wartime enemy-trading rules alongside the Allied blockade halt Bohemian uranium shipments even through neutral Genoa and suspend deliveries and service under the 1909 Bosnian loan rider and Joachimsthal contract for the war.",
+]
+open = "The loan's amount, rate and the uranium price are not stated. CR-095: Pacifica and Japan's joint 25 August 1914 war declaration on Austria-Hungary over SMS Kaiserin Elisabeth at Tsingtao brings Trading with the Enemy rules alongside the Allied blockade, halting Bohemian ore shipments even via neutral Genoa and suspending deliveries and service for the war—while denial of Joachimsthal to Germany, pride in 1909 and Danubian balance drive Julian's confidential April 1915 refusal to Grey."
 
 [[commitment]]
 id = "C-1915-SHINKOLOBWE-OPTION"
@@ -4650,8 +4784,12 @@ status = "APPROVED"
 cr = "CR-049"
 section = 30
 quote = "the Joachimsthal contract becomes a fifty-year concession"
-more_quotes = ["the mines stay the property of the Bohemian crown with royalties paid to Prague, and renewals pass through the Bohemian Diet."]
-open = "Royalty rate and the credit's amount are not stated."
+more_quotes = [
+  "the mines stay the property of the Bohemian crown with royalties paid to Prague, and renewals pass through the Bohemian Diet.",
+  "Just over the Erzgebirge ridge at Joachimsthal, veteran California mining engineer Clara Kovář has run the Works' dispatches outside the inner seal since 1920.",
+  "Prague, sheltered by Hague transit and crown royalties, never challenges the lease as Belgium does.",
+]
+open = "Royalty rate and the credit's amount are not stated. CR-095 records Clara Kovář's post-1920 Joachimsthal tenure and post-1927 Saxon-border conflict (refusing Czech legionnaires underground at the cost of losing Prague's police backing, an interior-ministry inquiry, a Works reprimand over two vanished ore lots and promotion), why Prague never challenges the lease, and Bohemia posting its Joachimsthal royalties as the visible first slice of the May 1931 Bohemian Diet guarantee behind Cavalli's Basel bridge."
 
 [[commitment]]
 id = "C-1919-FERGANA"
@@ -4664,7 +4802,10 @@ status = "APPROVED"
 cr = "CR-049"
 section = 32
 quote = "In 1919–1921 Wrangel's government grants Pacifica the Tyuya-Muyun deposit in Fergana, worked for the barium-borne element, as a concession alongside the Emba concession."
-open = "Granted in 1919–1921; the year, term and royalty are not stated."
+more_quotes = [
+  "geochemist Vladimir Vernadsky, who headed Kyiv's Academy of Sciences in 1918 and Petrograd's Radium Institute from 1922, studies Fergana's uranium-radium ores inside federal Russia.",
+]
+open = "Granted in 1919–1921; the year, term and royalty are not stated. CR-095 notes that Tyuya-Muyun was known uranium-radium ore (Vernadsky pre-1914; Hahn 1920) whose weapons purpose stayed behind Pacifica's seal until 1927."
 
 [[commitment]]
 id = "C-1931-TOKYO-FUEL-LEASE"
@@ -8128,8 +8269,10 @@ more_quotes = [
   "Korea by its envoy",
   "Seoul consulted Tokyo before signing as the Treaty of Seoul requires",
   "In the autumn Yi Kang ratifies by his Emperor's act under the Charter of 1916, without a vote of his assembly",
+  "Chancellor Heinrich Brüning's government signs Article I on 1 August, committing the fuel of Germany's small Berlin–Dahlem pile to the Hague Court register upon ratification.",
+  "Sounded in the spring, Tereshchenko's cabinet declined an invitation to a conference where Japan's Concord exemption was already fixed, asking for bilateral talks afterward. On 1 August 1932 Belgium, Italy, federal Russia, Austria-Hungary and Norway are absent from the hall.",
 ]
-open = "Term not stated. The list of annexes, the signatures of the Confederacy and the Gulf Republic and the Netherlands' footing are PROPOSED. Korea's signature is APPROVED (CR-093); Korea's envoy at Thalassia is OPEN. CR-094 confirms France has no separating plant and no pile in August 1932 while leaving how France's reservation ends and whether it builds a pile after 1932 OPEN. Ratifications after 1 August (the King's, Yi Kang's in the autumn, the Union's after its election, the dominions' parliaments, the States General) lie in the autumn of 1932 and after. Belgium's accession waits on a Postwar Europe CR; the accession of Italy, federal Russia, Austria-Hungary and Norway and the end of France's reservation are OPEN."
+open = "Term not stated. The list of annexes, the signatures of the Confederacy and the Gulf Republic and the Netherlands' footing are PROPOSED. Korea's signature is APPROVED (CR-093); Korea's envoy at Thalassia is OPEN. CR-094 confirms France has no separating plant and no pile in August 1932 while leaving how France's reservation ends and whether it builds a pile after 1932 OPEN. CR-095 (strict Option A through 1 August 1932) records Germany's unratified Article I signature committing Berlin–Dahlem's fuel upon ratification, Moscow's spring 1932 declination, and the five European absences on 1 August (all autumn 1932 Coda outcomes held OPEN in CR-095.md Section A8 for a future Coda CR). Ratifications after 1 August (the King's, Yi Kang's in the autumn, the Union's after its election, the dominions' parliaments, the States General) lie in the autumn of 1932 and after."
 
 [[commitment]]
 id = "C-1932-ARTICLE-I"
@@ -8185,8 +8328,10 @@ more_quotes = [
   "Canada signs for itself, and Australia and New Zealand sign on the same footing.",
   "China, Caledonia, Mexico, the Gulf Republic and the Confederacy have no programme; they sign both articles and receive the pledge.",
   "Korea has no programme either, signs both articles and receives the pledge.",
+  "That first European pile is Germany's: built at Berlin–Dahlem in 1930–1931 by Otto Hahn, Friedrich Paneth and Walther Bothe on Saxon Erzgebirge uranium and pre-1930 Norwegian heavy water",
+  "Chancellor Heinrich Brüning's government signs Article I on 1 August, committing the fuel of Germany's small Berlin–Dahlem pile to the Hague Court register upon ratification.",
 ]
-open = "Term not stated. The wording beyond the three clauses, the pledge's limiting words and its lapse is PROPOSED, as are the checks, the annexed declaration of custody and the signatures of China, Caledonia, Mexico, the Gulf Republic and the Confederacy; Korea's signature is APPROVED (CR-093). On 1 August 1932 only the two crowns have ratified. Accession by states not at the conference and how France's reservation ends are OPEN. The Polytechnic chief's key in the summer of 1932 is Martin Lee's (CR-091)."
+open = "Term not stated. The wording beyond the three clauses, the pledge's limiting words and its lapse is PROPOSED, as are the checks, the annexed declaration of custody and the signatures of China, Caledonia, Mexico, the Gulf Republic and the Confederacy; Korea's signature is APPROVED (CR-093). On 1 August 1932 only the two crowns have ratified. CR-095 identifies Europe's one small heavy-water pile as Germany's Berlin–Dahlem pile (1930–31: Hahn, Paneth, Bothe), committed to the Hague Court register upon ratification under Brüning's 1 August signature, while Belgium, Italy, federal Russia, Austria-Hungary and Norway are absent on 1 August (autumn 1932 outcomes held OPEN for the Coda CR under Option A). How France's reservation ends remains OPEN. The Polytechnic chief's key in the summer of 1932 is Martin Lee's (CR-091)."
 
 [[commitment]]
 id = "C-1932-ARTICLE-II"

@@ -13,12 +13,12 @@
     "historical_person_in_alternate_history means the person is historical but their actions in Pacifica are fictional unless separately verified."
   ],
   "stats": {
-    "canonical_dossiers": 449,
+    "canonical_dossiers": 467,
     "legacy_profiles": 250,
     "legacy_profiles_cross_referenced": 71,
     "legacy_profiles_still_unmapped": 179,
     "retired_identities": 6,
-    "active_or_provisional_identities": 428
+    "active_or_provisional_identities": 446
   },
   "people": [
     {
@@ -185,7 +185,8 @@
         "CR-089",
         "CR-091",
         "CR-092",
-        "CR-093"
+        "CR-093",
+        "CR-095"
       ],
       "aliases": [
         "Victoria",
@@ -314,7 +315,8 @@
         "CR-051",
         "CR-091",
         "CR-092",
-        "CR-093"
+        "CR-093",
+        "CR-095"
       ]
     },
     {
@@ -2610,7 +2612,8 @@
         "CR-020",
         "CR-051",
         "CR-089",
-        "CR-092"
+        "CR-092",
+        "CR-095"
       ]
     },
     {
@@ -3042,7 +3045,8 @@
         "CR-027",
         "CR-043",
         "CR-088",
-        "CR-089"
+        "CR-089",
+        "CR-095"
       ]
     },
     {
@@ -3709,7 +3713,8 @@
       "source_authority": [
         "CR-040",
         "CR-041",
-        "CR-091"
+        "CR-091",
+        "CR-095"
       ]
     },
     {
@@ -3730,7 +3735,8 @@
       "legacy_conflicts": [],
       "source_authority": [
         "CR-040",
-        "CR-041"
+        "CR-041",
+        "CR-095"
       ]
     },
     {
@@ -3753,7 +3759,8 @@
         "CR-041",
         "CR-044",
         "CR-045",
-        "CR-091"
+        "CR-091",
+        "CR-095"
       ]
     },
     {
@@ -3853,7 +3860,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-043"
+        "CR-043",
+        "CR-095"
       ]
     },
     {
@@ -3868,7 +3876,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-043"
+        "CR-043",
+        "CR-095"
       ]
     },
     {
@@ -3883,7 +3892,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-043"
+        "CR-043",
+        "CR-095"
       ]
     },
     {
@@ -4082,7 +4092,8 @@
       "source_authority": [
         "CR-045",
         "CR-046",
-        "CR-057"
+        "CR-057",
+        "CR-095"
       ]
     },
     {
@@ -4578,7 +4589,8 @@
       "legacy_conflicts": [],
       "source_authority": [
         "CR-050",
-        "CR-051"
+        "CR-051",
+        "CR-095"
       ]
     },
     {
@@ -4777,7 +4789,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-051"
+        "CR-051",
+        "CR-095"
       ]
     },
     {
@@ -8601,7 +8614,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-094"
+        "CR-094",
+        "CR-095"
       ],
       "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-4`, `D-6`). **Born:** 1860 (*hist.*).\n\nWartime President and *Union Nationale* premier (1926–29) who stabilizes the gold franc without German reparations, ratifies the 1926 San Francisco–Paris war-debt accord in July 1929, and builds the ~$3.0 billion gold fortress behind France's 1932 Thalassia holdout."
     },
@@ -8824,55 +8838,432 @@
         "CR-094"
       ],
       "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`, `D-16`). **Born:** 1863 (*hist.*).\n\nSwiss-French Pasteurian who settles at Nha Trang in 1891, stands beside France's minister at the autumn 1896 Hongay audience in Cần Chánh hall, founds the Hanoi Medical School in 1902 under Emperor Hàm Nghi's sovereign crown as France's sharpest soft-power bridge in Đại Nam, and corresponds with Robert Koch's Manila school and José Rizal."
+    },
+    {
+      "id": "CT-CLARA-KOVAR",
+      "display_name": "Clara Kovář, Resident Works Superintendent at Joachimsthal",
+      "nature": "fictional_or_composite",
+      "tier": "supporting",
+      "identity_state": "approved_canonical_person_CR095",
+      "story_bible_section": "CT-CLARA-KOVAR",
+      "links": [
+        {
+          "relationship": "recruited_by",
+          "to": "CT-HOOVER"
+        },
+        {
+          "relationship": "works_in_kingdom_of",
+          "to": "CT-TOMAS-MASARYK"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Fictional Pacifican character; APPROVED — CR-095 (`E`, `D-13`), post-1927 operational particulars `PROPOSED`. **Born:** c. 1885 in California (~35 in 1920, ~47 in 1932).\n\nVeteran bilingual Czech/German Carquinez mining engineer recruited by Lou Henry and Herbert Hoover in 1920 as Resident Works Superintendent at Joachimsthal. Works outside the inner seal until the 1927 newsreels expose what she shipped, then refuses Czech legionnaires underground while holding her German-Bohemian workforce by Pacifican wages and safety standards against sabotage and Saxon ore smuggling driven by German-Bohemian nationalism and Berlin's interest in the ridge's richest ore for later piles—at the cost of losing Prague's police protection, answering an interior-ministry inquiry and a Works reprimand when two ore lots vanish across the ridge, and forfeiting promotion out of the Erzgebirge."
+    },
+    {
+      "id": "CT-LORENZO-CAVALLI",
+      "display_name": "Lorenzo Cavalli, Pacifican Representative at the Basel Clearing Office",
+      "nature": "fictional_or_composite",
+      "tier": "supporting",
+      "identity_state": "approved_canonical_person_CR095",
+      "story_bible_section": "CT-LORENZO-CAVALLI",
+      "links": [
+        {
+          "relationship": "staff_of",
+          "to": "CT-KAIULANI-CLEGHORN"
+        },
+        {
+          "relationship": "interlocutor_of",
+          "to": "CT-GIUSEPPE-MOTTA"
+        },
+        {
+          "relationship": "co_architect_of_1931_bridge_with",
+          "to": "CT-TOMAS-MASARYK"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Fictional Pacifican character; APPROVED — CR-095 (`E`, `D-13`), May 1931 bridge particulars `PROPOSED`. **Born:** c. 1885 in San Francisco (~34 in 1919, ~46 in 1931).\n\nTicino-Californian Reserve Bank and Clearing House officer on Kaʻiulani's 1919 Hague staff who becomes Pacifica's permanent representative at the Basel Hague Transit and Clearing Office. Speaks *ticinese* with Motta, works with Ricklin and Schuman across the Neutral Belt, and in May 1931—after San Francisco refuses Reserve Bank liquidity during Creditanstalt's collapse—organizes a private Swiss–Pacifican warehouse-warrant bridge under the shadow of his Bank title backed by Masaryk's Bohemian Diet guarantee on strictly monetary clearing terms, costing him his Reserve Bank signing commission."
+    },
+    {
+      "id": "CT-MIKHAIL-TERESHCHENKO",
+      "display_name": "Mikhail Tereshchenko, Premier of Federal Russia",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-MIKHAIL-TERESHCHENKO",
+      "links": [
+        {
+          "relationship": "premier_under",
+          "to": "CT-PYOTR-WRANGEL"
+        },
+        {
+          "relationship": "successor_to",
+          "to": "CT-ALEXANDER-KRIVOSHEIN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 18 March 1886 in Kyiv (*hist.*; 46 in 1932).\n\nWealthy Kyiv-born sugar-dynasty financier and 1917 Finance and Foreign Minister who spent 1918–23 in European banking; appointed premier by Wrangel in the late 1920s as a financial equal to San Francisco and bridge to Duma moderates. Personally aggrieved by Skoropadskyi's land law capping his family's Ukrainian estates, and declines Thalassia's spring 1932 invitation, leaving federal Russia's seat empty on 1 August 1932."
+    },
+    {
+      "id": "CT-PRINCE-HEINRICH-OF-PRUSSIA",
+      "display_name": "Prince Heinrich of Prussia, Regent of the German Empire",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-PRINCE-HEINRICH-OF-PRUSSIA",
+      "links": [
+        {
+          "relationship": "regent_for",
+          "to": "CT-WILHELM-III"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-2`, `D-13`). **Born:** 1862 (*hist.*). **Died:** 20 April 1929 (*hist.*).\n\nGrand Admiral, former East Asia Squadron commander at Tsingtao (1897–98) and quiet critic of Tirpitz's naval confrontation, trusted by London, Tokyo, and Thalassia as Regent of the German Empire (1919–27, after Crown Prince Wilhelm renounces both throne and regency, named over Wilhelm II's younger sons by the 1919 Regency Act passed jointly by the Prussian *Landtag* and *Reichstag*, which also extends Hohenzollern majority from eighteen to twenty-one). Holds loyal Guard and naval commands behind the Regency to force the 1920 Berlin putschists to stand down without civil war and hands a constitutional Reich to Wilhelm III on 4 July 1927."
+    },
+    {
+      "id": "CT-WILHELM-III",
+      "display_name": "Kaiser Wilhelm III (Prince Wilhelm of Prussia)",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-WILHELM-III",
+      "links": [
+        {
+          "relationship": "ward_of_regent",
+          "to": "CT-PRINCE-HEINRICH-OF-PRUSSIA"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-2`, `D-13`). **Born:** 4 July 1906 (*hist.*).\n\nWilhelm II's grandson, reigning under Prince Heinrich's regency from 1919 and acceding at twenty-one on 4 July 1927 under the 1919 Regency Act as a constitutional parliamentary monarch."
+    },
+    {
+      "id": "CT-GUSTAV-STRESEMANN",
+      "display_name": "Gustav Stresemann, German parliamentary statesman",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-GUSTAV-STRESEMANN",
+      "links": [
+        {
+          "relationship": "parliamentary_statesman_under",
+          "to": "CT-PRINCE-HEINRICH-OF-PRUSSIA"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-2`, `D-13`). **Born:** 1878 (*hist.*). **Died:** 3 October 1929 (*hist.*).\n\nLeading Reichstag statesman of the 1920s steering Germany's parliamentary monarchy through its postwar adjustment to The Hague and Wall Street credit."
+    },
+    {
+      "id": "CT-HEINRICH-BRUNING",
+      "display_name": "Heinrich Brüning, Chancellor of the German Empire",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-HEINRICH-BRUNING",
+      "links": [
+        {
+          "relationship": "chancellor_under",
+          "to": "CT-WILHELM-III"
+        },
+        {
+          "relationship": "overrules_scientific_warning_of",
+          "to": "CT-OTTO-HAHN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-2`, `D-3`, `D-13`). **Born:** 1885 (*hist.*).\n\nCenter Party Chancellor (remaining in office past his historical May 1932 fall without Weimar's decree crisis) who overrules Otto Hahn in July 1932 to sign Article I on 1 August in exchange for the Union bank debt haircut and private San Francisco stabilization credits, committing Berlin–Dahlem's fuel to the Hague Court register upon ratification."
+    },
+    {
+      "id": "CT-WALTHER-BOTHE",
+      "display_name": "Walther Bothe, Berlin–Dahlem nuclear physicist",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-WALTHER-BOTHE",
+      "links": [
+        {
+          "relationship": "collaborator_of",
+          "to": "CT-OTTO-HAHN"
+        },
+        {
+          "relationship": "collaborator_of",
+          "to": "CT-FRIEDRICH-PANETH"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-3`, `D-13`). **Born:** 1891 (*hist.*).\n\nGerman nuclear physicist remaining at Berlin–Dahlem (rather than moving to Giessen in 1930) to build Europe's one small heavy-water pile (1930–31) alongside Otto Hahn and Friedrich Paneth."
+    },
+    {
+      "id": "CT-EMPEROR-KARL-I",
+      "display_name": "Emperor Karl I of Austria-Hungary",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-EMPEROR-KARL-I",
+      "links": [
+        {
+          "relationship": "crowned_in_prague_under",
+          "to": "CT-TOMAS-MASARYK"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-4`, `D-13`). **Born:** 17 August 1887 (*hist.*; *hist.* d. 1922 in Madeira).\n\nReigns over federal Austria-Hungary through the 1920s into 1932, crowned King of Bohemia in Prague in 1921 under Masaryk, signs the Hague Trieste Free Port charter, and steers Vienna through Creditanstalt's May 1931 collapse; Austria-Hungary is absent on 1 August 1932."
+    },
+    {
+      "id": "CT-GIUSEPPE-MOTTA",
+      "display_name": "Giuseppe Motta, Swiss Federal Councillor and President",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-GIUSEPPE-MOTTA",
+      "links": [
+        {
+          "relationship": "interlocutor_of",
+          "to": "CT-LORENZO-CAVALLI"
+        },
+        {
+          "relationship": "adversary_in_1932_court_case_of",
+          "to": "CT-RAYMOND-POINCARE"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-5`, `D-13`). **Born:** 1871 at Airolo, Ticino (*hist.*).\n\nSwiss Finance and Customs Minister in 1919 (architect of the Strasbourg customs/franc union and Basel clearing office), Foreign Minister from 1920, and President of the Swiss Confederation in 1915, 1920, 1927, and 1932, winning the landmark 7 June 1932 Geneva Free Zones judgment against France at the Hague Arbitration Court."
+    },
+    {
+      "id": "CT-EUGENE-RICKLIN",
+      "display_name": "Eugène Ricklin, Elder of the Strasbourg Republic",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-EUGENE-RICKLIN",
+      "links": [
+        {
+          "relationship": "corridor_partner_of",
+          "to": "CT-GIUSEPPE-MOTTA"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-5`, `D-13`). **Born:** 1862 (*hist.*).\n\nPresident of the Alsace-Lorraine *Landtag*'s Lower House (1911–18), leader of the November 1918 *Nationalrat*, and founding elder of the neutral Strasbourg Republic in strict customs and Swiss-franc union with Switzerland."
+    },
+    {
+      "id": "CT-ROBERT-SCHUMAN",
+      "display_name": "Robert Schuman, Metz jurist of the Neutral Belt",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-ROBERT-SCHUMAN",
+      "links": [
+        {
+          "relationship": "corridor_jurist_with",
+          "to": "CT-LORENZO-CAVALLI"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-5`, `D-13`). **Born:** 1886 (*hist.*).\n\nLuxembourg-born Metz lawyer and bilingual Lorrainer parliamentarian shaping the Rhine–Meuse–Alpine Neutral Belt's coal, steel, potash, and transit law through the 1920s alongside Cavalli and Motta."
+    },
+    {
+      "id": "CT-GIOVANNI-GIOLITTI",
+      "display_name": "Giovanni Giolitti, Premier of neutral Italy",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-GIOVANNI-GIOLITTI",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-6`, `D-13`). **Born:** 1842 (*hist.*). **Died:** 1928 (*hist.*).\n\nItalian premier whose >300-deputy neutralist majority ratifies *il parecchio* in May 1915 and whose parliamentary troops crush the 1920–21 Adriatic freebooter raid, preserving Italy's parliamentary monarchy and solvency."
+    },
+    {
+      "id": "CT-ORSO-MARIO-CORBINO",
+      "display_name": "Orso Mario Corbino, Italian physicist and senator",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-ORSO-MARIO-CORBINO",
+      "links": [
+        {
+          "relationship": "patron_of",
+          "to": "CT-ENRICO-FERMI"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 1876 (*hist.*).\n\nPhysicist, senator, and cabinet adviser in Rome who creates Italy's first chair of theoretical physics for Enrico Fermi in 1926 as neutral parliamentary Italy stays outside Thalassia on 1 August 1932."
+    },
+    {
+      "id": "CT-ENRICO-FERMI",
+      "display_name": "Enrico Fermi, Rome theoretical physicist",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-ENRICO-FERMI",
+      "links": [
+        {
+          "relationship": "protege_of",
+          "to": "CT-ORSO-MARIO-CORBINO"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 29 September 1901 (*hist.*).\n\nRome's young theoretical physicist (holding Italy's first chair of theoretical physics from 1926, *Via Panisperna* intact) working in neutral parliamentary Italy through 1932."
+    },
+    {
+      "id": "CT-JOZEF-PILSUDSKI",
+      "display_name": "Józef Piłsudski, Marshal and leader of Poland",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-JOZEF-PILSUDSKI",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-8`, `D-13`). **Born:** 1867 (*hist.*).\n\nDeliberately released from Magdeburg by Germany on 10 November 1918 to hold Warsaw against the Red Army without opening a German front; takes power from the Regency Council as truncated Congress Poland becomes a parliamentary Polish Republic, stages the May 1926 coup (`Sanation`), and shelters Symon Petliura's Ukrainian exiles in Warsaw."
+    },
+    {
+      "id": "CT-PAVLO-SKOROPADSKYI",
+      "display_name": "Pavlo Skoropadskyi, Hetman of Ukraine",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-PAVLO-SKOROPADSKYI",
+      "links": [
+        {
+          "relationship": "kyiv_academy_patron_of",
+          "to": "CT-VLADIMIR-VERNADSKY"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`, `D-14`). **Born:** 1873 (*hist.*).\n\nBattered strongman of the Ukrainian State who survives Petliura's 1919–20 rising via a hard land law (capping the great estates including Tereshchenko's), builds Ukraine's Academy and Odessa grain trade through the 1920s, and faces the 1929–32 slump with untested heir Danylo (b. 1904)."
+    },
+    {
+      "id": "CT-VLADIMIR-VERNADSKY",
+      "display_name": "Vladimir Vernadsky, geochemist and director of Petrograd's Radium Institute",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-VLADIMIR-VERNADSKY",
+      "links": [
+        {
+          "relationship": "headed_kyiv_academy_under",
+          "to": "CT-PAVLO-SKOROPADSKYI"
+        },
+        {
+          "relationship": "headed_tavrida_university_under",
+          "to": "CT-PYOTR-WRANGEL"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-095"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 1863 (*hist.*).\n\nGeochemist who headed Kyiv's Academy of Sciences under Skoropadskyi (1918), Crimea's Tavrida University under Wrangel (1920), and Petrograd's State Radium Institute (1922), studying Fergana's Tyuya-Muyun uranium-radium ores in federal Russia through 1932."
     }
   ],
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "character_revision": {
-    "request": "CR-091, CR-092",
-    "source": "CR-091.md and CR-092.md; author's request of 29 November 2026, 23:58 (\"Can you go ahead and integrate the two?\")",
+    "request": "CR-095",
+    "source": "CR-095.md (revision 18); author approval 3 December 2026",
     "status": "approved_integrated",
     "updated_ids": [
-      "CT-CALEB",
-      "CT-MARCUS-I",
-      "CT-MARCUS-II",
-      "CT-VANCE-SURVEYOR",
-      "CT-MARCUS-III",
-      "CT-SOBERANES",
-      "CT-KIYOSHI",
+      "CT-OTTO-HAHN",
+      "CT-FRIEDRICH-PANETH",
+      "CT-PYOTR-WRANGEL",
+      "CT-ALEXANDER-KRIVOSHEIN",
+      "CT-ALEXANDER-KOLCHAK",
+      "CT-TOMAS-MASARYK",
+      "CT-EDVARD-BENES",
+      "CT-KAIULANI-CLEGHORN",
+      "CT-WILLIAM-JENNINGS-BRYAN",
       "CT-JULIAN",
       "CT-KAIULANI",
-      "CT-CHRONICLER",
-      "CT-ALEXANDER-KOLCHAK",
-      "CT-ALIKHAN-BUKEIKHANOV",
-      "CT-PYOTR-WRANGEL",
-      "CT-HARLAN-TATE",
-      "CT-SHERMAN",
-      "CT-ELIAS",
-      "CT-JULIAN-MOTHER",
-      "CT-KEAWE",
-      "CT-KURODA-SON",
-      "CT-ROMUALDO-PACHECO",
-      "CT-GEORGE-PATTON",
-      "CT-SILAS-CLAIMANT",
       "CT-HOOVER",
-      "CT-DOHENY",
-      "CT-RALSTON",
-      "CT-ELWOOD-MEAD"
+      "CT-PAVEL-KASHEVAROV",
+      "CT-RAYMOND-POINCARE"
     ],
     "new_ids": [
-      "CT-MARTIN-LEE",
-      "CT-GRACE-WONG",
-      "CT-SOLEDAD-ESCOBAR",
-      "CT-PAZ-DIZON",
-      "CT-VERA-SOKOLOVA",
-      "CT-ANATOLY-PEPELYAEV",
-      "CT-KHAMIT-TOKHTAMYSHEV",
-      "CT-ALIMKHAN-YERMEKOV",
-      "CT-HYRUM-MADSEN",
-      "CT-YEVGENY-VISHNEVSKY",
-      "CT-CURTIS-IAUKEA"
+      "CT-CLARA-KOVAR",
+      "CT-LORENZO-CAVALLI",
+      "CT-MIKHAIL-TERESHCHENKO",
+      "CT-PRINCE-HEINRICH-OF-PRUSSIA",
+      "CT-WILHELM-III",
+      "CT-GUSTAV-STRESEMANN",
+      "CT-HEINRICH-BRUNING",
+      "CT-WALTHER-BOTHE",
+      "CT-EMPEROR-KARL-I",
+      "CT-GIUSEPPE-MOTTA",
+      "CT-EUGENE-RICKLIN",
+      "CT-ROBERT-SCHUMAN",
+      "CT-GIOVANNI-GIOLITTI",
+      "CT-ORSO-MARIO-CORBINO",
+      "CT-ENRICO-FERMI",
+      "CT-JOZEF-PILSUDSKI",
+      "CT-PAVLO-SKOROPADSKYI",
+      "CT-VLADIMIR-VERNADSKY"
     ],
-    "limits": "CT-MARCUS-III is Jack Vance and CT-VANCE-SURVEYOR Daniel Vance; the numeral is retired. Notes on existing people stand in their dossiers and in the character bible's CR-092 section. Corporal Ignacio Duarte, Elena Vance, the Calamba comrade and the Foreign Secretary of 1921 are not registered."
+    "limits": "Strictly through 1 August 1932 (Option A); zero autumn 1932 Coda outcomes leak into registry notes. Background and cameo figures remain unregistered."
   },
   "character_revision_history": [
     {
@@ -9751,6 +10142,53 @@
         "CT-ALEXANDRE-YERSIN"
       ],
       "limits": "Fifteen French, Pacifican, and Vietnamese historical persons added (434 to 449); eleven existing persons gain CR-094 notes in character_bible.md; background/cameo figures remain unregistered; off-page Belbin anchors on Clemenceau, Iaukea, and Kaʻiulani stay in design notes only."
+    },
+    {
+      "request": "CR-091, CR-092",
+      "source": "CR-091.md and CR-092.md; author's request of 29 November 2026, 23:58 (\"Can you go ahead and integrate the two?\")",
+      "status": "approved_integrated",
+      "updated_ids": [
+        "CT-CALEB",
+        "CT-MARCUS-I",
+        "CT-MARCUS-II",
+        "CT-VANCE-SURVEYOR",
+        "CT-MARCUS-III",
+        "CT-SOBERANES",
+        "CT-KIYOSHI",
+        "CT-JULIAN",
+        "CT-KAIULANI",
+        "CT-CHRONICLER",
+        "CT-ALEXANDER-KOLCHAK",
+        "CT-ALIKHAN-BUKEIKHANOV",
+        "CT-PYOTR-WRANGEL",
+        "CT-HARLAN-TATE",
+        "CT-SHERMAN",
+        "CT-ELIAS",
+        "CT-JULIAN-MOTHER",
+        "CT-KEAWE",
+        "CT-KURODA-SON",
+        "CT-ROMUALDO-PACHECO",
+        "CT-GEORGE-PATTON",
+        "CT-SILAS-CLAIMANT",
+        "CT-HOOVER",
+        "CT-DOHENY",
+        "CT-RALSTON",
+        "CT-ELWOOD-MEAD"
+      ],
+      "new_ids": [
+        "CT-MARTIN-LEE",
+        "CT-GRACE-WONG",
+        "CT-SOLEDAD-ESCOBAR",
+        "CT-PAZ-DIZON",
+        "CT-VERA-SOKOLOVA",
+        "CT-ANATOLY-PEPELYAEV",
+        "CT-KHAMIT-TOKHTAMYSHEV",
+        "CT-ALIMKHAN-YERMEKOV",
+        "CT-HYRUM-MADSEN",
+        "CT-YEVGENY-VISHNEVSKY",
+        "CT-CURTIS-IAUKEA"
+      ],
+      "limits": "CT-MARCUS-III is Jack Vance and CT-VANCE-SURVEYOR Daniel Vance; the numeral is retired. Notes on existing people stand in their dossiers and in the character bible's CR-092 section. Corporal Ignacio Duarte, Elena Vance, the Calamba comrade and the Foreign Secretary of 1921 are not registered."
     }
   ],
   "institutional_groups": [
