@@ -150,6 +150,26 @@ id = "RO"
 name = "Kingdom of Romania"
 
 [[party]]
+id = "GR"
+name = "Greece (Kingdom / Hellenic Republic)"
+
+[[party]]
+id = "IQ"
+name = "Kingdom of Iraq"
+
+[[party]]
+id = "BH"
+name = "Bahrain"
+
+[[party]]
+id = "KW"
+name = "Kuwait"
+
+[[party]]
+id = "IR"
+name = "Persia (Sublime State of Persia)"
+
+[[party]]
 id = "VATICAN"
 name = "The Holy See"
 
@@ -3451,6 +3471,7 @@ conditions = [
   "Made by special mediation under Article 8 of the 1907 Hague Convention: Pacifica named by the Allied Powers, the neutral Union by the Central Powers; Kaʻiulani and Bryan mediate.",
   "No indemnity and no war-guilt clause; Germany's crown and Reich kept; Wilhelm II abdicates to Doorn and Crown Prince Wilhelm renounces throne and regency, with Prince Heinrich of Prussia serving as Regent (1919–27 under a joint Prussian Landtag and Reichstag Regency Act naming him over Wilhelm II's younger sons and extending majority to twenty-one until Wilhelm III accedes on 4 July 1927; breaks the 1920 Berlin putsch without civil war, CR-095).",
   "Britain and France keep their Ottoman and African conquests.",
+  "Pacifica is never at war with the Ottoman Empire and takes no Near East territory or garrison; Britain and France hold their Ottoman conquests directly under the Hague settlement (no League mandates), while Lloyd George's separate Treaty of Sèvres of August 1920 rests on Britain, France and Greece alone (CR-096).",
   "The settlement creates a permanent arbitration court and carries Japan's racial equality clause (PROPOSED).",
   "Bryan signs for the mediating Union; the Union Senate refuses the naval limits, the European guarantee and the court.",
   "Finland and the Baltic states drop their 1918 German princes from within as garrisons withdraw; truncated Congress Poland becomes a parliamentary republic under released Piłsudski (May 1926 coup); Skoropadskyi's Ukraine holds Odessa–Mariupol; Romania re-enters Nov 1918 voiding Germany's Ploiești lease and holds de facto Bessarabia; the 1909 Bosnian standing commission lapses formally and Serbia is restored to pre-1914 borders with Montenegro (no Yugoslavia; Bar outlet and Salonika rail corridor); Clemenceau fails to abolish the 1815 Geneva free zones (CR-095).",
@@ -3468,8 +3489,9 @@ more_quotes = [
   "Wilhelm II retires to Doorn in the neutral Netherlands and Crown Prince Wilhelm renounces both throne and regency.",
   "The 1909 Bosnian standing commission lapses formally at The Hague, and Serbia is restored to its pre-1914 borders with Montenegro",
   "Ukraine signs the 1919 peace holding the Black Sea coast from the Dniester and Odessa to Perekop and Mariupol",
+  "Pacifica is never at war with the Ottoman Empire and takes no Near East territory or garrison; Britain and France hold their Ottoman conquests directly under the Hague settlement",
 ]
-open = "Germany's regent is resolved by CR-095 (Prince Heinrich of Prussia, 1919–27, until Wilhelm III accedes on 4 July 1927). Which other states sign is not listed beyond the mediators and named parties. CR-019 first proposed the settlement; CR-043 decides place, dates, mediation and the core terms; CR-088 divides the German islands (C-1919-MARSHALLS); CR-095 settles Germany's regency, the Neutral Belt (C-1919-NEUTRAL-CORRIDOR), Trieste (C-1919-TRIESTE-TRANSIT), Serbia/Montenegro, Ukraine's coast, Romania/Ploiești/Bessarabia and the 1815 Geneva free zones."
+open = "Germany's regent is resolved by CR-095 (Prince Heinrich of Prussia, 1919–27, until Wilhelm III accedes on 4 July 1927). Which other states sign is not listed beyond the mediators and named parties. CR-019 first proposed the settlement; CR-043 decides place, dates, mediation and the core terms; CR-088 divides the German islands (C-1919-MARSHALLS); CR-095 settles Germany's regency, the Neutral Belt (C-1919-NEUTRAL-CORRIDOR), Trieste (C-1919-TRIESTE-TRANSIT), Serbia/Montenegro, Ukraine's coast, Romania/Ploiești/Bessarabia and the 1815 Geneva free zones; CR-096 confirms Pacifican non-belligerency toward the Ottoman Empire (T1), direct Hague-confirmed British/French Ottoman holdings, and zero Pacifican Near East territory or garrison."
 
 [[commitment]]
 id = "C-1919-MARSHALLS"
@@ -3629,6 +3651,7 @@ owes = [{ by = "PAC", to = "JP", what = "the settlement carries Japan's racial e
 conditions = [
   "hears minority disputes inside federal Austria-Hungary after C-1909-BOSNIA-SETTLEMENT lapses at The Hague, and disputes under C-1919-NEUTRAL-CORRIDOR and C-1919-TRIESTE-TRANSIT (CR-095)",
   "on 7 June 1932 rules for Switzerland in the Geneva Free Zones case (France v. Switzerland), ordering France to withdraw its customs line and keeping the 1815 zones in force until both states agree otherwise (APPROVED, CR-095)",
+  "impartial judicial jurisdiction over Caucasus autonomy and transit disputes (C-1921-CAUCASUS-PROTOCOL), Turkish Straits peacetime commercial passage disputes (C-1923-LAUSANNE), and the 1925 legal Mosul frontier ruling along the Brussels Line confirming Mosul inside Iraq (C-1926-MOSUL-ANKARA; CR-096)",
   "from 1932 it hears complaints under Article I of the Final Act of Thalassia and keeps the register of fuel (PROPOSED); for those complaints the bench is widened by a judge named by China and one named by the dominions together, and no party to a complaint sits (APPROVED, CR-086)",
   "only the court's finding of breach ends the Realm's pledge toward a signatory of Article I",
 ]
@@ -3644,8 +3667,10 @@ more_quotes = [
   "Complaints under the article go to the Hague Arbitration Court as renewed in 1932.",
   "For those complaints the Act adds to the court's bench a judge named by China and one named by the dominions together, and no party to a complaint sits on it.",
   "A signatory that runs a pile registers each charge of fuel with the court's registrar when it goes in, and the Works collects it when it comes out",
+  "guarantee free peacetime commercial passage for Black Sea grain and Baku oil with disputes sent to the Hague Arbitration Court",
+  "In 1925 the Hague Arbitration Court rules strictly on the legal Mosul frontier along the Brussels Line, confirming Mosul inside King Faisal I's British-backed Iraq",
 ]
-open = "Full membership and the terms of the court's 1932 new charter beyond Article I and European treaty disputes are not stated; the Union joins the new charter and gains a founding seat in the renewed court (PROPOSED). CR-043: Bryan signs the 1919 treaty for the mediating Union, and the Union Senate refuses the court. CR-086: France, which reserves on Article I, sits on the bench that hears complaints under it. CR-095: adds party CH, records pre-1932 jurisdiction over Austro-Hungarian minority, Neutral Belt and Trieste Free Port disputes, and records the 7 June 1932 Geneva Free Zones judgment."
+open = "Full membership and the terms of the court's 1932 new charter beyond Article I and European treaty disputes are not stated; the Union joins the new charter and gains a founding seat in the renewed court (PROPOSED). CR-043: Bryan signs the 1919 treaty for the mediating Union, and the Union Senate refuses the court. CR-086: France, which reserves on Article I, sits on the bench that hears complaints under it. CR-095: adds party CH, records pre-1932 jurisdiction over Austro-Hungarian minority, Neutral Belt and Trieste Free Port disputes, and records the 7 June 1932 Geneva Free Zones judgment. CR-096: adds impartial jurisdiction over Caucasus autonomy/transit (C-1921-CAUCASUS-PROTOCOL), Turkish Straits commercial passage (C-1923-LAUSANNE), and the 1925 Brussels Line Mosul border judgment (C-1926-MOSUL-ANKARA)."
 
 [[commitment]]
 id = "C-1919-NAVAL-LIMITS"
@@ -3926,7 +3951,7 @@ more_quotes = [
   "Ukraine signs the 1919 peace holding the Black Sea coast from the Dniester and Odessa to Perekop and Mariupol, leaving Crimea and the Don–Kuban coast to federal Russia at Harbin",
   "Pyotr Wrangel governs from Moscow into 1932 beside Kolchak; Alexander Krivoshein dies in Moscow in 1921–1922, and by the late 1920s the premiership passes to Kyiv-born financier Mikhail Tereshchenko, who feels no debt to Pacifica.",
 ]
-open = "Name and year are settled; the detailed settlement is PROPOSED, except the Okhotsk-coast and Kamchatka articles (APPROVED — CR-031), federal Russia as the Moscow party and the western settlement (APPROVED — CR-040 R11) and the Tomsk vote, Alash and the oil (APPROVED — CR-041). Signatories other than Wrangel's government are not listed. Amount and schedule of the Nikolayevsk indemnity not stated. CR-095 settles Ukraine's Odessa–Perekop–Mariupol coast vs. Russian Crimea/Don–Kuban, Romania's de facto Bessarabia, Krivoshein's 1921–22 natural death, Wrangel's governance into 1932 and Tereshchenko's premiership, plus Allied backsliding on the 1915 Constantinople promise while Pacifica's Kars offer opens Turkish sovereignty over the Straits with open commercial passage (exact Straits treaty, date and warship-passage terms reserved to the dedicated Turkey CR per CR-047). Fortification freeze remains OPEN-031-11."
+open = "Name and year are settled; the detailed settlement is PROPOSED, except the Okhotsk-coast and Kamchatka articles (APPROVED — CR-031), federal Russia as the Moscow party and the western settlement (APPROVED — CR-040 R11) and the Tomsk vote, Alash and the oil (APPROVED — CR-041). Signatories other than Wrangel's government are not listed. Amount and schedule of the Nikolayevsk indemnity not stated. CR-095 settles Ukraine's Odessa–Perekop–Mariupol coast vs. Russian Crimea/Don–Kuban, Romania's de facto Bessarabia, Krivoshein's 1921–22 natural death, Wrangel's governance into 1932 and Tereshchenko's premiership, plus Allied backsliding on the 1915 Constantinople promise. CR-096 cross-links C-1923-LAUSANNE (federal Russia attends the Straits sessions and declines to sign the Straits Convention as Kolchak's sharpest grievance), C-1921-CAUCASUS-PROTOCOL for the South Caucasus republics' borders, and federal Russia's unrenounced Tsarist northern claims and Caspian Flotilla overlooking Persia. Fortification freeze remains OPEN-031-11."
 
 [[commitment]]
 id = "C-1918-OMSK-PROMISE"
@@ -3983,8 +4008,9 @@ quote = "London invokes the seventh-year review of the Baku agreement."
 more_quotes = [
   "The review is withdrawn: Pacifica stays operator, the navy takes a fixed allowance at Batum at market price, and London stops looking.",
   "shares Baku with Britain",
+  "Royal Navy destroyers under Admiral Sir Osmond Brock halt two loaded Pacifican-flagged Batum oil tankers inside the Dardanelles",
 ]
-open = "The storyline names the 1927 review as the seventh-year review, which puts the agreement in 1920; it is otherwise carried in the Treaty of Harbin (C-1921-HARBIN). Term, royalties and the size of the navy's allowance are not stated."
+open = "The storyline names the 1927 review as the seventh-year review, which puts the agreement in 1920; it is otherwise carried in the Treaty of Harbin (C-1921-HARBIN). CR-096 (D-3a, APPROVED): during the September 1922 Chanak standoff Royal Navy destroyers briefly halt two loaded Pacifican-flagged Batum tankers inside the Dardanelles before lifting the hold, and the Admiralty's grudge from those forty-eight hours feeds into the spring 1927 Baku review. Term, royalties and the size of the navy's allowance are not stated."
 
 [[commitment]]
 id = "C-1921-KARS"
@@ -4013,7 +4039,7 @@ more_quotes = [
   "Batum does not vote: Turkey renounces it for free transit, and it stays Georgian as a free port.",
   "Britain keeps the pipeline terminal and Pacifica loads its tankers at its own berth, and neither keeps a soldier there.",
 ]
-open = "The signatories (Turkey, Armenia and Georgia under the Entente guarantee, with Pacifica as supervising power) are in CR-047 D7, not in the storyline; Britain is listed for its Batum terminal. No term. Ararat (Surmalu) stays Armenian outside the treaty's three districts. Nakhichevan is not addressed."
+open = "The signatories (Turkey, Armenia and Georgia under the Entente guarantee, with Pacifica as supervising power) are in CR-047 D7, not in the storyline; Britain is listed for its Batum terminal. No term. Ararat (Surmalu) stays Armenian outside the treaty's three districts, leaving Turkey with no land border with Nakhichevan. CR-096 cross-links the companion 1921 Kars–Tiflis protocol (C-1921-CAUCASUS-PROTOCOL) settling Nakhichevan and Mountainous Karabakh beside the Office of Public Measures' independent Kars registers (distinct from Pacifica's Ankara envoy Owen Hargrave)."
 
 [[commitment]]
 id = "C-1921-KAMCHATKA"
@@ -5036,10 +5062,10 @@ open = "Quotas and term not stated. Pacifica stays outside the European aluminiu
 id = "C-1927-UK-OIL-TERMS"
 name = "The 1927 settlement's oil terms"
 kind = "settlement"
-parties = ["UK", "PAC", "US"]
+parties = ["UK", "PAC", "US", "BH", "KW"]
 from = 1927
 owes = [
-  { by = "UK", to = "PAC", what = "waives the sheikhdoms' nationality clause for the Pacifican company; consents to an enlarged American group in Mesopotamia" },
+  { by = "UK", to = "PAC", what = "waives Britain's own colonial nationality clause in Bahrain and Kuwait for the Pacifican company; consents to an enlarged American group in Mesopotamia" },
   { by = "PAC", to = "US", what = "joins the Union's group in Mesopotamia rather than displacing it; keeps the Red Line agreement of 1928 as a shared discipline" },
 ]
 status = "PROPOSED"
@@ -5047,8 +5073,8 @@ cr = "CR-053"
 section = 33
 quote = "The settlement of 1927 carries two quiet terms: Britain waives the sheikhdoms' nationality clause for the Pacifican company, and consents to an enlarged American group in Mesopotamia."
 more_quotes = ["Pacifica joins the Union's group there rather than displacing it, and the trust keeps the Red Line agreement of 1928 as a shared discipline."]
-label_note = "The British terms are PROPOSED; joining the Union's group and keeping the Red Line are APPROVED."
-open = "The Pacifican share inside the American group is not stated in the storyline (MODEL: about $8m)."
+label_note = "The British terms are PROPOSED (CR-053); joining the Union's group, keeping the Red Line, and the CR-096 split/exit rules carried in C-1928-RED-LINE and C-1926-GULF-OIL-OPTIONS are APPROVED."
+open = "CR-096 clarifies that Britain's 1927 waiver clears only Britain's colonial nationality clause in Bahrain and Kuwait, while C-1928-RED-LINE carries the 1/3 Pacifican (~7.92%) / 2/3 Union majors (~15.83%) Mesopotamian split (crude at cost proportional to equity; MODEL ~$8m stake) and Bahrain's July 1928 offer-and-declination + Gulbenkian override exit."
 
 # ---------------------------------------------------------------------------
 # CR-057: the economic order (integrated 6 November 2026)
@@ -8271,8 +8297,9 @@ more_quotes = [
   "In the autumn Yi Kang ratifies by his Emperor's act under the Charter of 1916, without a vote of his assembly",
   "Chancellor Heinrich Brüning's government signs Article I on 1 August, committing the fuel of Germany's small Berlin–Dahlem pile to the Hague Court register upon ratification.",
   "Sounded in the spring, Tereshchenko's cabinet declined an invitation to a conference where Japan's Concord exemption was already fixed, asking for bilateral talks afterward. On 1 August 1932 Belgium, Italy, federal Russia, Austria-Hungary and Norway are absent from the hall.",
+  "Turkey, Persia and the three Caucasus republics are likewise outside Thalassia on 1 August 1932, standing behind their regional treaties as the slump's credit freeze deepens.",
 ]
-open = "Term not stated. The list of annexes, the signatures of the Confederacy and the Gulf Republic and the Netherlands' footing are PROPOSED. Korea's signature is APPROVED (CR-093); Korea's envoy at Thalassia is OPEN. CR-094 confirms France has no separating plant and no pile in August 1932 while leaving how France's reservation ends and whether it builds a pile after 1932 OPEN. CR-095 (strict Option A through 1 August 1932) records Germany's unratified Article I signature committing Berlin–Dahlem's fuel upon ratification, Moscow's spring 1932 declination, and the five European absences on 1 August (all autumn 1932 Coda outcomes held OPEN in CR-095.md Section A8 for a future Coda CR). Ratifications after 1 August (the King's, Yi Kang's in the autumn, the Union's after its election, the dominions' parliaments, the States General) lie in the autumn of 1932 and after."
+open = "Term not stated. The list of annexes, the signatures of the Confederacy and the Gulf Republic and the Netherlands' footing are PROPOSED. Korea's signature is APPROVED (CR-093); Korea's envoy at Thalassia is OPEN. CR-094 confirms France has no separating plant and no pile in August 1932 while leaving how France's reservation ends and whether it builds a pile after 1932 OPEN. CR-095 (strict Option A through 1 August 1932) records Germany's unratified Article I signature committing Berlin–Dahlem's fuel upon ratification, Moscow's spring 1932 declination, and the five European absences on 1 August (all autumn 1932 Coda outcomes held OPEN in CR-095.md Section A8 for a future Coda CR). CR-096 records that Turkey, Persia and the three Caucasus republics are likewise outside Thalassia on 1 August 1932. Ratifications after 1 August (the King's, Yi Kang's in the autumn, the Union's after its election, the dominions' parliaments, the States General) lie in the autumn of 1932 and after."
 
 [[commitment]]
 id = "C-1932-ARTICLE-I"
@@ -8741,3 +8768,184 @@ cr = "CR-093"
 section = 37
 quote = "entering the Thalassia monetary settlement at that parity without a stabilization credit"
 open = "Exact August parity rate (10–15% is MODEL) and date in August 1932 are not stated."
+
+# ---------------------------------------------------------------------------
+# CR-096: Turkey, the Straits, and the Near East (integrated 3 December 2026)
+# ---------------------------------------------------------------------------
+
+[[commitment]]
+id = "C-1921-CAUCASUS-PROTOCOL"
+name = "Kars–Tiflis Caucasus Autonomy and Transit Protocol (1921)"
+kind = "convention"
+parties = ["AM", "AZ", "GE", "PAC", "UK"]
+from = 1921
+owes = [
+  { by = "AZ", to = "AM", what = "Nakhichevan kept as an autonomous Azeri-majority enclave under Azerbaijan with guaranteed Armenian rail transit on the 1908 Erivan–Nakhichevan–Julfa line to Persia; Mountainous Karabakh kept as an autonomous Armenian-majority district inside Azerbaijan" },
+  { by = "AM", to = "AZ", what = "guaranteed Azerbaijani road and planned rail transit across Armenian Zangezur" },
+  { by = "PAC", to = "AM", what = "Entente guarantee oversight and impartial Hague Arbitration Court recourse alongside the Office of Public Measures' independent Kars registers" },
+]
+conditions = [
+  "Companion instrument to C-1921-KARS; Armenian Surmalu (CR-047 D5) leaves Turkey with no land border with Nakhichevan.",
+  "Disputes referred to the impartial Hague Arbitration Court (C-1919-ARBITRATION-COURT).",
+]
+status = "APPROVED"
+cr = "CR-096"
+section = 32
+quote = "a companion Kars–Tiflis protocol under the Entente guarantee and the Hague Arbitration Court—negotiated beside the Office of Public Measures' independent Kars registers—keeps Nakhichevan an autonomous Azeri-majority enclave under Azerbaijan"
+more_quotes = [
+  "while keeping Mountainous Karabakh an autonomous Armenian-majority district inside Azerbaijan.",
+]
+label_note = "Core reciprocal autonomies and transit are APPROVED; road and planned rail transit phrasing across Zangezur is PROPOSED."
+open = "Post-1932 Caucasus security guarantees remain OPEN."
+
+[[commitment]]
+id = "C-1923-LAUSANNE"
+name = "Treaty of Lausanne and Turkish Straits Convention (24 July 1923)"
+kind = "treaty"
+parties = ["TR", "UK", "FR", "GR", "PAC"]
+from = 1923
+owes = [
+  { by = "UK", to = "TR", what = "restores full Turkish sovereignty and defensive control over Constantinople, Eastern Thrace and the Straits from 1923, abolishing capitulations and the Ottoman Public Debt Administration" },
+  { by = "FR", to = "TR", what = "restores full Turkish sovereignty and abolishes capitulations and the OPDA to French bondholders' cost" },
+  { by = "TR", to = "PAC", what = "free peacetime commercial passage through the Straits for Black Sea grain and Baku oil at published tariffs, with legal disputes referred to the Hague Arbitration Court, plus two-way peacetime warship caps" },
+  { by = "PAC", to = "TR", what = "co-signs as guarantor of the Straits Convention, obliging diplomatic and commercial support (credit and shipping leverage against a violator) and Hague Court recourse, with zero Pacifican garrison (PROPOSED)" },
+]
+conditions = [
+  "Replaces Sèvres after the September 1922 Chanak standoff and the 11 October 1922 Armistice of Mudanya.",
+  "Two-way peacetime warship caps limit non-Black Sea tonnage and restrict Black Sea capital ships to single-ship daylight transit on prior notice while neutral Turkey closes the Straits to belligerent warships (sub-rules PROPOSED).",
+  "Compulsory Greek–Turkish population exchange precedes Kemal's proclamation of the Republic of Turkey on 29 October 1923.",
+]
+status = "APPROVED"
+cr = "CR-096"
+section = 33
+quote = "The Treaty of Lausanne and its Straits Convention of 24 July 1923, negotiated by İsmet Pasha against Lord Curzon with Pacifica co-signing as guarantor of the Straits"
+more_quotes = [
+  "restore full Turkish sovereignty and defensive control over Constantinople, Eastern Thrace and the Straits, abolish capitulations and the Ottoman Public Debt Administration to French bondholders' cost, guarantee free peacetime commercial passage for Black Sea grain and Baku oil with disputes sent to the Hague Arbitration Court, and impose two-way peacetime warship caps",
+  "Federal Russia attends the Straits sessions and declines to sign the Straits Convention, turning the bottled Black Sea fleet into Admiral Kolchak's sharpest grievance against London and Thalassia.",
+]
+label_note = "Full Turkish Straits sovereignty, OPDA abolition, open commercial passage, two-way warship caps, and Russian non-signature are APPROVED; Pacifica's specific diplomatic/commercial guarantee scope, Japan's commercial alignment, Black Sea littoral attendance, and warship-cap sub-rules are PROPOSED."
+open = "Federal Russia (RU) attends the Straits sessions alongside Ukraine, Romania and Georgia and declines to sign the Straits Convention (Kolchak's sharpest grievance against London and Thalassia). Japan aligns commercially on transit (PROPOSED)."
+
+[[commitment]]
+id = "C-1923-BAGHDAD-RAILWAY"
+name = "Union–German Anatolian and Baghdad Railway & Mineral Consortium (1923–1929)"
+kind = "concession"
+parties = ["TR", "US", "DE"]
+from = 1923
+owes = [
+  { by = "TR", to = "US", what = "merged Chester mineral/port and Anatolian–Baghdad railway concession to Wall Street syndicates paired with German engineering houses" },
+  { by = "DE", to = "TR", what = "rehabilitation of the Anatolian trunk line and construction of new eastern Anatolian rail track toward Iraq strictly on Turkish soil (barred from French Syria)" },
+]
+conditions = [
+  "Private Wall Street syndicates and German engineering houses are the commercial counterparties rather than sovereign treasuries.",
+  "Wall Street's 1929–31 credit freeze and July 1931 German bank failures stall eastern construction unfinished short of Iraq, driving Kemal into state austerity.",
+]
+status = "APPROVED"
+cr = "CR-096"
+section = 33
+quote = "Denied Kars by a vote he cannot call unfair, Kemal awards Wall Street syndicates and German engineering houses a merged Chester and Anatolian–Baghdad railway consortium"
+more_quotes = [
+  "In Anatolia, Wall Street's credit freeze stalls the Union–German railway consortium short of Iraq, driving Kemal into state austerity",
+]
+label_note = "The Union–German Anatolian–Baghdad railway consortium and its 1929–31 credit freeze are APPROVED; Turkish-soil eastern Anatolian routing bypassing French Syria and 1932 quiet San Francisco clearing soundings are PROPOSED."
+open = "Whether the eastern Anatolian railway later links through to Mosul after 1932 remains OPEN."
+
+[[commitment]]
+id = "C-1926-MOSUL-ANKARA"
+name = "Treaty of Ankara (5 June 1926, implementing the 1925 Hague Mosul Border Ruling)"
+kind = "treaty"
+parties = ["TR", "UK", "IQ"]
+from = 1926
+until = 1951
+term_years = 25
+owes = [
+  { by = "TR", to = "IQ", what = "accepts the Hague Arbitration Court's impartial 1925 Brussels Line frontier confirming Mosul vilayet inside King Faisal I's Iraq" },
+  { by = "IQ", to = "TR", what = "uncommuted ten-per-cent share of Iraq's Mosul oil royalties for twenty-five years" },
+  { by = "UK", to = "TR", what = "co-signs the border and twenty-five-year Mosul oil royalty settlement alongside Iraq" },
+]
+conditions = [
+  "Implements politically the Hague Arbitration Court's strictly judicial 1925 Brussels Line border judgment (with no partisan commercial riders).",
+  "Paid through a neutral clearing account; Ankara refuses a lump-sum buyout because Wall Street and German railway credit is flowing into Anatolia in 1926 (PROPOSED).",
+]
+status = "APPROVED"
+cr = "CR-096"
+section = 33
+quote = "implementing the judgment in the Treaty of Ankara of 5 June 1926, Britain and Iraq grant Turkey an uncommuted ten-per-cent share of Mosul oil royalties for twenty-five years"
+more_quotes = [
+  "In 1925 the Hague Arbitration Court rules strictly on the legal Mosul frontier along the Brussels Line, confirming Mosul inside King Faisal I's British-backed Iraq",
+]
+label_note = "The impartial 1925 Hague border ruling and the uncommuted 10% 25-year royalty in the 5 June 1926 Treaty of Ankara are APPROVED; the neutral clearing account and non-commutation rationale are PROPOSED."
+open = "No lump-sum commutation occurs in 1926; post-1932 royalty flows depend on Kirkuk production."
+
+[[commitment]]
+id = "C-1926-GULF-OIL-OPTIONS"
+name = "Bahrain and Kuwait Oil Options and 1930 Bahrain Concession (1926–1932)"
+kind = "concession"
+parties = ["PAC", "UK", "BH", "KW"]
+from = 1926
+owes = [
+  { by = "BH", to = "PAC", what = "1926 Frank Holmes option converted into a published 1930 oil concession on a flat royalty per ton counted at the loading pier, beside 60-cycle AC power works; first commercial oil struck 1 June 1932" },
+  { by = "KW", to = "PAC", what = "1926 Frank Holmes oil option lying outside the Red Line, held as an undeveloped option through 1932" },
+  { by = "UK", to = "PAC", what = "waives Britain's own colonial nationality clause in Bahrain and Kuwait under C-1927-UK-OIL-TERMS" },
+]
+conditions = [
+  "Bahrain exits IPC's Red Line in July 1928 via offer-and-declination at cost plus Calouste Gulbenkian's small overriding royalty on future Bahrain crude (C-1928-RED-LINE).",
+  "No Bahrain commercial royalties are paid yet by 1 August 1932; production is planned for eastern shipment across the Indian Ocean.",
+]
+status = "APPROVED"
+cr = "CR-096"
+section = 33
+quote = "In Bahrain Pacifica ratifies a published 1930 concession on a flat royalty per ton counted at the loading pier beside 60-cycle AC power works, planned for eastern shipment across the Indian Ocean."
+more_quotes = [
+  "and in 1926 it buys Frank Holmes's Bahrain and Kuwait options, which no British company wants.",
+  "while Kuwait lies outside the line and stays an undeveloped option through 1932.",
+]
+open = "Kuwait's post-1932 drilling and post-1932 Bahrain export volumes remain OPEN. Acquisition cost of Holmes's options is MODEL ($1m, CR-053)."
+
+[[commitment]]
+id = "C-1928-RED-LINE"
+name = "Mesopotamian Red Line Agreement (31 July 1928)"
+kind = "concession"
+parties = ["UK", "FR", "US", "PAC"]
+from = 1928
+owes = [
+  { by = "PAC", to = "US", what = "holds one-third (~7.92% of TPC/IPC) beside the Union majors' two-thirds (~15.83%) inside the 23.75% American–Pacifican group, taking crude at cost proportional to equity and keeping the Red Line as a shared discipline" },
+  { by = "PAC", to = "UK", what = "complies with the Red Line self-denying covenant in July 1928 by offering its 1926 Bahrain option to the IPC partners at cost; upon their unanimous declination, pays Calouste Gulbenkian a small overriding royalty on future Bahrain crude" },
+]
+conditions = [
+  "Multilateral inter-company shareholder compact over Iraq's 1925 concession (host sovereign IQ): 23.75% Anglo-Persian, 23.75% Royal Dutch/Shell, 23.75% France's CFP, 5% Calouste Gulbenkian, and 23.75% American–Pacifican Group.",
+  "Closes CR-053 item 33's Mesopotamian split and entitlement form (crude at cost proportional to equity; MODEL ~$8m Pacifican stake; zero Mesopotamian crude before 1932).",
+  "Kuwait lies outside the Red Line; Bahrain exits cleanly via July 1928 offer-and-declination at cost plus Gulbenkian's override (D-8a, APPROVED).",
+]
+status = "APPROVED"
+cr = "CR-096"
+section = 33
+quote = "Under the 31 July 1928 Red Line Agreement drafted around Calouste Gulbenkian's five per cent beside Anglo-Persian, Shell and France's CFP, the 23.75 per cent American–Pacifican group splits one-third Pacifican (~7.92 per cent) and two-thirds Union majors, taking crude at cost proportional to equity"
+more_quotes = [
+  "Because Bahrain falls inside the Red Line and Britain's 1927 waiver clears only its own colonial nationality clause, Pacifica's trust offers its 1926 Bahrain option to the partners at cost in July 1928; none believes Bahrain holds oil and all decline, while Gulbenkian writes a small overriding royalty on future Bahrain crude into the 1928 compact as his price.",
+]
+open = "Host sovereign is Kingdom of Iraq (IQ). Exact percentage of Gulbenkian's Bahrain override is not stated. Whether the Gulf Republic's trust fronts the separate Maracaibo/Lago purchase remains OPEN (CR-053 item 33)."
+
+[[commitment]]
+id = "C-1928-PERSIA-AMITY"
+name = "Treaty of Amity and Commerce with Persia (May 1928)"
+kind = "treaty"
+parties = ["PAC", "IR"]
+from = 1928
+owes = [
+  { by = "PAC", to = "IR", what = "first great power to accept unconditionally Persia's May 1928 abolition of foreign capitulations with zero special courts, consular guards or concessions; maintains voluntary earmarked gold-dollar clearing in San Francisco for Bank Melli untouched even during political disputes" },
+  { by = "IR", to = "PAC", what = "ordinary diplomatic and commercial reciprocity, paying cash out of Tehran's tea-and-sugar Railway Fund for fee-for-service mountain railway contractors (1929–30)" },
+]
+conditions = [
+  "No Pacifican sovereign loans and no Reuter-style mining, oil or railway concessions in Persia.",
+  "Paired with a 1928 cohort of bonded Carquinez Polytechnic engineering students.",
+  "Tested in 1930–31 when Julian refuses Reza Shah's quiet request for coastal guns, patrol boats, military advisers and a northern oil concession; Reza Shah freezes new Pacifican railway contracts, and Thalassia leaves Bank Melli's San Francisco balances and Carquinez students completely untouched (D-9a, APPROVED).",
+]
+status = "APPROVED"
+cr = "CR-096"
+section = 33
+quote = "After 1927 Pacifica carries its treaty rule of published terms and no unbacked promises of force into Persia with zero concessions or debt hooks: first to accept Persia's May 1928 abolition of capitulations"
+more_quotes = [
+  "The test arrives in 1930–1931 when Reza Shah quietly asks Thalassia for coastal guns, patrol boats and military advisers alongside a northern Persian oil concession; Julian refuses all three to keep Harbin and Pacifica's no-concession rule intact. Reza Shah freezes new Pacifican railway contracts in anger, yet Thalassia never touches Bank Melli's San Francisco balances or expels the Carquinez students.",
+]
+open = "Reza Shah's autumn 1932 Anglo-Persian royalty crisis and post-1932 Persian clearing or Final Act accession remain OPEN."

@@ -13,12 +13,12 @@
     "historical_person_in_alternate_history means the person is historical but their actions in Pacifica are fictional unless separately verified."
   ],
   "stats": {
-    "canonical_dossiers": 467,
+    "canonical_dossiers": 477,
     "legacy_profiles": 250,
     "legacy_profiles_cross_referenced": 71,
     "legacy_profiles_still_unmapped": 179,
     "retired_identities": 6,
-    "active_or_provisional_identities": 446
+    "active_or_provisional_identities": 456
   },
   "people": [
     {
@@ -316,7 +316,8 @@
         "CR-091",
         "CR-092",
         "CR-093",
-        "CR-095"
+        "CR-095",
+        "CR-096"
       ]
     },
     {
@@ -3046,7 +3047,8 @@
         "CR-043",
         "CR-088",
         "CR-089",
-        "CR-095"
+        "CR-095",
+        "CR-096"
       ]
     },
     {
@@ -3714,7 +3716,8 @@
         "CR-040",
         "CR-041",
         "CR-091",
-        "CR-095"
+        "CR-095",
+        "CR-096"
       ]
     },
     {
@@ -3760,7 +3763,8 @@
         "CR-044",
         "CR-045",
         "CR-091",
-        "CR-095"
+        "CR-095",
+        "CR-096"
       ]
     },
     {
@@ -3845,7 +3849,8 @@
       "source_authority": [
         "CR-040",
         "CR-044",
-        "CR-046"
+        "CR-046",
+        "CR-096"
       ]
     },
     {
@@ -4093,7 +4098,8 @@
         "CR-045",
         "CR-046",
         "CR-057",
-        "CR-095"
+        "CR-095",
+        "CR-096"
       ]
     },
     {
@@ -4200,7 +4206,8 @@
       "source_authority": [
         "CR-044",
         "CR-046",
-        "CR-051"
+        "CR-051",
+        "CR-096"
       ]
     },
     {
@@ -4235,7 +4242,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-046"
+        "CR-046",
+        "CR-096"
       ]
     },
     {
@@ -9220,6 +9228,224 @@
         "CR-095"
       ],
       "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 1863 (*hist.*).\n\nGeochemist who headed Kyiv's Academy of Sciences under Skoropadskyi (1918), Crimea's Tavrida University under Wrangel (1920), and Petrograd's State Radium Institute (1922), studying Fergana's Tyuya-Muyun uranium-radium ores in federal Russia through 1932."
+    },
+    {
+      "id": "CT-OWEN-HARGRAVE",
+      "display_name": "Owen Hargrave, Pacifican Envoy at Ankara",
+      "nature": "fictional_or_composite",
+      "tier": "supporting",
+      "identity_state": "approved_canonical_person_CR096",
+      "story_bible_section": "CT-OWEN-HARGRAVE",
+      "links": [
+        {
+          "relationship": "envoy_to_government_of",
+          "to": "CT-MUSTAFA-KEMAL"
+        },
+        {
+          "relationship": "forwarded_1921_offer_from",
+          "to": "CT-KAMO"
+        },
+        {
+          "relationship": "reported_indirectly_to",
+          "to": "CT-PAVEL-KASHEVAROV"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Fictional Pacifican character; APPROVED Ankara envoy role — CR-096 (`E`, `D-10`), name, biography and reassignment particulars `PROPOSED`. **Born:** 1882 in Monterey, California (38 in 1920, 50 in 1932).\n\nCarquinez-trained surveyor and examined Pacifican Foreign Office officer fluent in French, Ottoman Turkish and Russian from pre-war Constantinople railway-bond audits (1909–1914). Serves strictly as Pacifica's non-belligerent envoy at Ankara (1920–1923)—distinct from the Office of Public Measures' independent Kars plebiscite commission so neither capital can taint the vote. In 1921 he risks forwarding Kamo's unverified verbal offer by courier to Thalassia knowing nothing of the Petrograd account, only to learn after Stalin's autumn Tiflis shooting that his legation door was Britain's tripwire; brokers Pacifica's commercial credit and Kars offer with Kemal and absorbs Kemal's fury when the independent registers award Kars to Armenia; crosses the Constantinople lines during the forty-eight hours of Chanak (September 1922) to clear trapped crews; and sits on Pacifica's 1923 Lausanne delegation before being quietly refused agrément as resident ambassador in late 1923 and reassigned to Pacifica's own Foreign Office Near East desk at Thalassia."
+    },
+    {
+      "id": "CT-MUSTAFA-KEMAL",
+      "display_name": "Mustafa Kemal, President of the Republic of Turkey",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-MUSTAFA-KEMAL",
+      "links": [
+        {
+          "relationship": "western_commander_and_premier",
+          "to": "CT-ISMET-INONU"
+        },
+        {
+          "relationship": "eastern_corps_commander",
+          "to": "CT-KAZIM-KARABEKIR"
+        },
+        {
+          "relationship": "pacifican_interlocutor",
+          "to": "CT-OWEN-HARGRAVE"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-2`, `D-4`, `D-5`, `D-10`; deferred from `CR-047`). **Born:** 1881 (*hist.*; pre-1934 usage kept strictly, no \"Atatürk\" surname before 1932).\n\nLeads Ankara to victory over Greece (1919–1922) without Soviet arms or an Italian Antalya handover, aided by Karabekir's freed XV Corps, France's October 1921 Cilicia exit and Pacifican commercial credit; accepts the Office of Public Measures' independent 1921 Kars vote without forgiving the loss of Kars; wins full Turkish sovereignty and defensive control over the Straits at Lausanne (24 July 1923); proclaims the Republic of Turkey on 29 October 1923; courts Wall Street and German engineering capital on eastern Anatolian railways and keeps an uncommuted 10% Mosul royalty in 1926 before Wall Street's 1929–31 credit freeze forces state austerity; keeps Turkey outside Thalassia on 1 August 1932."
+    },
+    {
+      "id": "CT-ISMET-INONU",
+      "display_name": "İsmet Pasha (İsmet İnönü), Prime Minister of Turkey",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-ISMET-INONU",
+      "links": [
+        {
+          "relationship": "deputy_and_prime_minister_under",
+          "to": "CT-MUSTAFA-KEMAL"
+        },
+        {
+          "relationship": "lausanne_counterpart_of",
+          "to": "CT-LORD-CURZON"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-2`, `D-4`, `D-10`). **Born:** 1884 (*hist.*; pre-1934 usage kept strictly, no \"İnönü\" surname before 1932).\n\nMustafa Kemal's western front commander against Greece, chief Turkish negotiator at Mudanya (11 October 1922) and Lausanne (24 July 1923) against Lord Curzon, and Prime Minister steering Turkey's state austerity (*étatism*) through the 1931–32 credit freeze."
+    },
+    {
+      "id": "CT-KAZIM-KARABEKIR",
+      "display_name": "Kâzım Karabekir, Ottoman XV Corps Commander",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-KAZIM-KARABEKIR",
+      "links": [
+        {
+          "relationship": "corps_commander_under",
+          "to": "CT-MUSTAFA-KEMAL"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-2`, `D-10`). **Born:** 1882 (*hist.*).\n\nCommander of the intact Ottoman XV Corps at Erzurum; spared an eastern war against Armenia by Pacifica's Kars plebiscite offer (`CR-047`), freeing his regulars and depots to reinforce İsmet Pasha on the western front against Greece."
+    },
+    {
+      "id": "CT-LORD-CURZON",
+      "display_name": "Lord Curzon (George Nathaniel Curzon), British Foreign Secretary",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-LORD-CURZON",
+      "links": [
+        {
+          "relationship": "cabinet_rival_at_chanak",
+          "to": "CT-WINSTON-CHURCHILL"
+        },
+        {
+          "relationship": "lausanne_counterpart_of",
+          "to": "CT-ISMET-INONU"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-3a`, `D-4`, `D-10`). **Born:** 1859 (*hist.*). **Died:** March 1925 (*hist.*).\n\nBritish Foreign Secretary (1919–1924) whose 1919 Anglo-Persian Agreement collapses in Tehran, who uses Thalassia's private, deniable Chanak warning alongside French withdrawal and Canadian and British Columbian refusals to break Lloyd George and Churchill in Cabinet as Britain's own choice (September–October 1922), and who duels İsmet Pasha at Lausanne (1923) before dying in March 1925."
+    },
+    {
+      "id": "CT-ELEFTHERIOS-VENIZELOS",
+      "display_name": "Eleftherios Venizelos, Greek Statesman",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-ELEFTHERIOS-VENIZELOS",
+      "links": [
+        {
+          "relationship": "lausanne_negotiator_opposite",
+          "to": "CT-ISMET-INONU"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-1`, `D-4`, `D-10`). **Born:** 1864 (*hist.*).\n\nGreek statesman who leads Greece into Lloyd George's separate Treaty of Sèvres (August 1920), loses the November 1920 election ahead of the 1922 Anatolian collapse, negotiates the bitter Treaty of Lausanne and Greek–Turkish population exchange for Athens (1923), and returns as Greek prime minister in 1928–32."
+    },
+    {
+      "id": "CT-CALOUSTE-GULBENKIAN",
+      "display_name": "Calouste Gulbenkian, Oil Financier",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-CALOUSTE-GULBENKIAN",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-8`, `D-8a`, `D-10`). **Born:** 1869 (*hist.*).\n\nOttoman-born Armenian oil financier (\"Mr. Five Per Cent\") who draws the 31 July 1928 Red Line around Mesopotamia and—when Pacifica complies with the self-denying covenant by offering its 1926 Bahrain option to the IPC partners at cost and all decline—writes a small overriding royalty on future Bahrain crude into the 1928 compact as his price."
+    },
+    {
+      "id": "CT-FRANK-HOLMES",
+      "display_name": "Frank Holmes, Mining Engineer and Gulf Oil Negotiator",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-FRANK-HOLMES",
+      "links": [],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-8`, `D-10`). **Born:** 1874 (*hist.*).\n\nNew Zealand mining engineer of the Eastern and General Syndicate who sells his Bahrain and Kuwait oil options to Pacifica's oil trust in 1926 (which no British company wants, `L1735`), opening the Arab Gulf coast to Pacifica's 1930 Bahrain concession and 1 June 1932 oil strike."
+    },
+    {
+      "id": "CT-REZA-SHAH",
+      "display_name": "Reza Shah Pahlavi (Reza Khan), Shah of Persia",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-REZA-SHAH",
+      "links": [
+        {
+          "relationship": "northern_border_rival_of",
+          "to": "CT-PYOTR-WRANGEL"
+        },
+        {
+          "relationship": "refused_arms_and_oil_by",
+          "to": "CT-JULIAN"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-9`, `D-9a`, `D-10`). **Born:** 1878 (*hist.*).\n\nPersian Cossack Brigade commander who takes Tehran on 21 February 1921, purges both White Russian officers and British advisers from his army, is crowned Reza Shah Pahlavi on 25 April 1926, and funds the Trans-Iranian Railway from 1927 via the 1925 tea and sugar monopoly without foreign sovereign loans. In 1930–31 he tests Pacifica by quietly requesting coastal guns, patrol boats, military advisers and a northern Persian oil concession; when Julian refuses all three he freezes Pacifican railway contracts, then watches Thalassia leave Bank Melli's San Francisco gold untouched through Britain's September 1931 sterling drop before confronting Anglo-Persian's collapsed 1931 payout beside Bahrain's published 1930 tonnage contract in June 1932."
+    },
+    {
+      "id": "CT-FAISAL-I",
+      "display_name": "King Faisal I of Iraq",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-FAISAL-I",
+      "links": [
+        {
+          "relationship": "mosul_royalty_counterparty",
+          "to": "CT-MUSTAFA-KEMAL"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-096"
+      ],
+      "narrative_profile": "**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-7`, `D-10`). **Born:** 1885 (*hist.*).\n\nHashemite Arab leader expelled from Damascus at Maysalun (1920), installed by Britain as King of Iraq (1921), retaining Mosul vilayet under the Hague Arbitration Court's impartial 1925 Brussels Line judgment and the 5 June 1926 Treaty of Ankara (granting Turkey an uncommuted 10% royalty for twenty-five years) and steering Iraq through the bilateral 1930 Anglo-Iraqi treaty."
     }
   ],
   "updated_on": "2026-12-03",

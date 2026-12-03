@@ -2928,3 +2928,67 @@ Battered strongman of the Ukrainian State who survives Petliura's 1919–20 risi
 **Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 1863 (*hist.*).
 
 Geochemist who headed Kyiv's Academy of Sciences under Skoropadskyi (1918), Crimea's Tavrida University under Wrangel (1920), and Petrograd's State Radium Institute (1922), studying Fergana's Tyuya-Muyun uranium-radium ores in federal Russia through 1932.
+
+## CR-096 — Turkey, the Straits, and the Near East (3 December 2026)
+
+One invented Pacifican bridge character and nine historical persons in alternate history (CR-096 `E`, `D-1` to `D-10`; approved 3 December 2026, strictly through 1 August 1932, local labels retained). Background and cameo figures—David Lloyd George, Admiral Sir Osmond Brock, Henri Franklin-Bouillon, Henri Gouraud, King Constantine I of Greece, Colby Chester, Noe Zhordania, Simon Vratsian, Emir Abdullah of Transjordan, Ibn Saud, Sheikh Hamad ibn Isa Al Khalifa of Bahrain, Sheikh Ahmad Al-Jaber Al-Sabah of Kuwait, Hassan Taqizadeh, Arthur Millspaugh, Vsevolod Starosselsky, and Kurt Lindenblatt—remain unregistered.
+
+**Notes on existing people (APPROVED for integration 3 December 2026, local labels retained):**
+- **CT-ALEXANDER-KOLCHAK:** [CR-096] APPROVED — federal Russia's navy minister; his sharpest standing grievance against London and Thalassia is the 1923 Lausanne Straits Convention's two-way warship caps bottling his intact Black Sea fleet behind Turkish shore batteries (Moscow attends and declines to sign the Straits Convention); retains an intact Caspian Flotilla overlooking northern Persia.
+- **CT-PYOTR-WRANGEL:** [CR-096] APPROVED — governs federal Russia as Tsarist legal successor holding unrenounced northern-Persia claims; attends the 1923 Lausanne Straits sessions and declines to sign the Straits Convention while keeping Black Sea trade commercially open; resents Pacifica's post-1927 Persian clearing and technical ties even after Julian refuses Reza Shah arms and northern oil.
+- **CT-PAVEL-KASHEVAROV:** [CR-096] APPROVED/PROPOSED — receives via Thalassia Owen Hargrave's 1921 courier report on Kamo's visit to Ankara without ever explaining the Petrograd account to Hargrave; stabilizes Baku in June 1927 (`L1720`).
+- **CT-JULIAN:** [CR-096] APPROVED — keeps Pacifica non-belligerent toward the Porte (`T1`), backs Kemal commercially (`T4`), holds two Pacifican cruisers outside the Dardanelles' three-mile line during Chanak (`T8`, `D-3a`) while sending Whitehall a private, deniable warning and paying reduced interest in 1923, co-signs sovereign Turkish Straits (`T5`), and proves Pacifica's restraint in Persia (`D-9a`) by refusing Reza Shah's 1930–31 request for coastal guns, advisers and northern oil without touching Bank Melli's San Francisco balances.
+- **CT-KAIULANI-CLEGHORN:** [CR-096] APPROVED — preserves impartial Hague Arbitration Court jurisdiction (`C-1919-ARBITRATION-COURT`) across Turkish Straits, Caucasus transit and the 1925 Mosul frontier ruling; as Concord Foreign Minister on 1 August 1932 notes Turkey, Persia and the Caucasus republics remain outside the hall.
+- **CT-WINSTON-CHURCHILL:** [CR-096] APPROVED — drives Lloyd George's Chanak confrontation in September 1922 until Curzon uses Thalassia's private warning alongside French withdrawal and Dominion refusals to break the war party in Cabinet (`D-3a`); later as Chancellor withdraws the 1927 Baku review (`L1720`).
+- **CT-KAMO:** [CR-096] APPROVED/PROPOSED — delivers Stalin's verbal offer to Owen Hargrave at Ankara in 1921, spotted at Hargrave's door by British intelligence (`L1580`).
+- **CT-STALIN:** [CR-096] APPROVED/PROPOSED — sends Kamo overland via Kars to Owen Hargrave's Ankara legation in 1921; shot in Tiflis that autumn (`L1580`).
+
+### CT-OWEN-HARGRAVE — Owen Hargrave, Pacifican Envoy at Ankara
+**Status:** Fictional Pacifican character; APPROVED Ankara envoy role — CR-096 (`E`, `D-10`), name, biography and reassignment particulars `PROPOSED`. **Born:** 1882 in Monterey, California (38 in 1920, 50 in 1932).
+
+Carquinez-trained surveyor and examined Pacifican Foreign Office officer fluent in French, Ottoman Turkish and Russian from pre-war Constantinople railway-bond audits (1909–1914). Serves strictly as Pacifica's non-belligerent envoy at Ankara (1920–1923)—distinct from the Office of Public Measures' independent Kars plebiscite commission so neither capital can taint the vote. In 1921 he risks forwarding Kamo's unverified verbal offer by courier to Thalassia knowing nothing of the Petrograd account, only to learn after Stalin's autumn Tiflis shooting that his legation door was Britain's tripwire; brokers Pacifica's commercial credit and Kars offer with Kemal and absorbs Kemal's fury when the independent registers award Kars to Armenia; crosses the Constantinople lines during the forty-eight hours of Chanak (September 1922) to clear trapped crews; and sits on Pacifica's 1923 Lausanne delegation before being quietly refused agrément as resident ambassador in late 1923 and reassigned to Pacifica's own Foreign Office Near East desk at Thalassia.
+
+### CT-MUSTAFA-KEMAL — Mustafa Kemal, President of the Republic of Turkey
+**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-2`, `D-4`, `D-5`, `D-10`; deferred from `CR-047`). **Born:** 1881 (*hist.*; pre-1934 usage kept strictly, no "Atatürk" surname before 1932).
+
+Leads Ankara to victory over Greece (1919–1922) without Soviet arms or an Italian Antalya handover, aided by Karabekir's freed XV Corps, France's October 1921 Cilicia exit and Pacifican commercial credit; accepts the Office of Public Measures' independent 1921 Kars vote without forgiving the loss of Kars; wins full Turkish sovereignty and defensive control over the Straits at Lausanne (24 July 1923); proclaims the Republic of Turkey on 29 October 1923; courts Wall Street and German engineering capital on eastern Anatolian railways and keeps an uncommuted 10% Mosul royalty in 1926 before Wall Street's 1929–31 credit freeze forces state austerity; keeps Turkey outside Thalassia on 1 August 1932.
+
+### CT-ISMET-INONU — İsmet Pasha (İsmet İnönü), Prime Minister of Turkey
+**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-2`, `D-4`, `D-10`). **Born:** 1884 (*hist.*; pre-1934 usage kept strictly, no "İnönü" surname before 1932).
+
+Mustafa Kemal's western front commander against Greece, chief Turkish negotiator at Mudanya (11 October 1922) and Lausanne (24 July 1923) against Lord Curzon, and Prime Minister steering Turkey's state austerity (*étatism*) through the 1931–32 credit freeze.
+
+### CT-KAZIM-KARABEKIR — Kâzım Karabekir, Ottoman XV Corps Commander
+**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-2`, `D-10`). **Born:** 1882 (*hist.*).
+
+Commander of the intact Ottoman XV Corps at Erzurum; spared an eastern war against Armenia by Pacifica's Kars plebiscite offer (`CR-047`), freeing his regulars and depots to reinforce İsmet Pasha on the western front against Greece.
+
+### CT-LORD-CURZON — Lord Curzon (George Nathaniel Curzon), British Foreign Secretary
+**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-3a`, `D-4`, `D-10`). **Born:** 1859 (*hist.*). **Died:** March 1925 (*hist.*).
+
+British Foreign Secretary (1919–1924) whose 1919 Anglo-Persian Agreement collapses in Tehran, who uses Thalassia's private, deniable Chanak warning alongside French withdrawal and Canadian and British Columbian refusals to break Lloyd George and Churchill in Cabinet as Britain's own choice (September–October 1922), and who duels İsmet Pasha at Lausanne (1923) before dying in March 1925.
+
+### CT-ELEFTHERIOS-VENIZELOS — Eleftherios Venizelos, Greek Statesman
+**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-1`, `D-4`, `D-10`). **Born:** 1864 (*hist.*).
+
+Greek statesman who leads Greece into Lloyd George's separate Treaty of Sèvres (August 1920), loses the November 1920 election ahead of the 1922 Anatolian collapse, negotiates the bitter Treaty of Lausanne and Greek–Turkish population exchange for Athens (1923), and returns as Greek prime minister in 1928–32.
+
+### CT-CALOUSTE-GULBENKIAN — Calouste Gulbenkian, Oil Financier
+**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-8`, `D-8a`, `D-10`). **Born:** 1869 (*hist.*).
+
+Ottoman-born Armenian oil financier ("Mr. Five Per Cent") who draws the 31 July 1928 Red Line around Mesopotamia and—when Pacifica complies with the self-denying covenant by offering its 1926 Bahrain option to the IPC partners at cost and all decline—writes a small overriding royalty on future Bahrain crude into the 1928 compact as his price.
+
+### CT-FRANK-HOLMES — Frank Holmes, Mining Engineer and Gulf Oil Negotiator
+**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-8`, `D-10`). **Born:** 1874 (*hist.*).
+
+New Zealand mining engineer of the Eastern and General Syndicate who sells his Bahrain and Kuwait oil options to Pacifica's oil trust in 1926 (which no British company wants, `L1735`), opening the Arab Gulf coast to Pacifica's 1930 Bahrain concession and 1 June 1932 oil strike.
+
+### CT-REZA-SHAH — Reza Shah Pahlavi (Reza Khan), Shah of Persia
+**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-9`, `D-9a`, `D-10`). **Born:** 1878 (*hist.*).
+
+Persian Cossack Brigade commander who takes Tehran on 21 February 1921, purges both White Russian officers and British advisers from his army, is crowned Reza Shah Pahlavi on 25 April 1926, and funds the Trans-Iranian Railway from 1927 via the 1925 tea and sugar monopoly without foreign sovereign loans. In 1930–31 he tests Pacifica by quietly requesting coastal guns, patrol boats, military advisers and a northern Persian oil concession; when Julian refuses all three he freezes Pacifican railway contracts, then watches Thalassia leave Bank Melli's San Francisco gold untouched through Britain's September 1931 sterling drop before confronting Anglo-Persian's collapsed 1931 payout beside Bahrain's published 1930 tonnage contract in June 1932.
+
+### CT-FAISAL-I — King Faisal I of Iraq
+**Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-7`, `D-10`). **Born:** 1885 (*hist.*).
+
+Hashemite Arab leader expelled from Damascus at Maysalun (1920), installed by Britain as King of Iraq (1921), retaining Mosul vilayet under the Hague Arbitration Court's impartial 1925 Brussels Line judgment and the 5 June 1926 Treaty of Ankara (granting Turkey an uncommuted 10% royalty for twenty-five years) and steering Iraq through the bilateral 1930 Anglo-Iraqi treaty.

@@ -2850,3 +2850,118 @@ pattern = '''(?<!hist\. )(?<!\*hist\.\* )(?<!historically )(?:Pyotr[ ])?Wrangel[
 message = "CR-095: Pyotr Wrangel governs from Moscow into 1932"
 kind = "fact"
 source = "CR-095"
+
+[[person]]
+id = "CT-OWEN-HARGRAVE"
+aliases = ["Owen Hargrave", "Hargrave"]
+born = 1882
+source = "CR-096"
+
+[[person]]
+id = "CT-MUSTAFA-KEMAL"
+aliases = ["Mustafa Kemal", "Mustafa Kemal Pasha", "Kemal"]
+born = 1881
+source = "CR-096"
+
+[[person]]
+id = "CT-ISMET-INONU"
+aliases = ["İsmet Pasha", "Ismet Pasha", "İsmet İnönü", "Ismet Inonu"]
+born = 1884
+source = "CR-096"
+
+[[person]]
+id = "CT-KAZIM-KARABEKIR"
+aliases = ["Kâzım Karabekir", "Kazim Karabekir", "Karabekir"]
+born = 1882
+source = "CR-096"
+
+[[person]]
+id = "CT-LORD-CURZON"
+aliases = ["Lord Curzon", "George Curzon", "Curzon"]
+born = 1859
+died = 1925
+source = "CR-096"
+
+[[person]]
+id = "CT-ELEFTHERIOS-VENIZELOS"
+aliases = ["Eleftherios Venizelos", "Venizelos"]
+born = 1864
+source = "CR-096"
+
+[[person]]
+id = "CT-CALOUSTE-GULBENKIAN"
+aliases = ["Calouste Gulbenkian", "Gulbenkian"]
+born = 1869
+source = "CR-096"
+
+[[person]]
+id = "CT-FRANK-HOLMES"
+aliases = ["Frank Holmes", "Major Frank Holmes"]
+born = 1874
+source = "CR-096"
+
+[[person]]
+id = "CT-REZA-SHAH"
+aliases = ["Reza Shah", "Reza Shah Pahlavi", "Reza Khan"]
+born = 1878
+source = "CR-096"
+
+[[person]]
+id = "CT-FAISAL-I"
+aliases = ["King Faisal I", "Faisal I", "Emir Faisal"]
+born = 1885
+source = "CR-096"
+
+[[event]]
+id = "lausanne-straits-convention"
+year = 1923
+patterns = ['''Treaty of Lausanne(?: and its Straits Convention)? of 24 July (?P<year>1[89]\d\d)''']
+source = "CR-096"
+
+[[event]]
+id = "mosul-hague-ankara"
+year = 1926
+patterns = ['''Treaty of Ankara of 5 June (?P<year>1[89]\d\d)''']
+source = "CR-096"
+
+[[event]]
+id = "red-line-agreement"
+year = 1928
+patterns = ['''Red Line [Aa]greement of (?P<year>1[89]\d\d)''']
+source = "CR-096"
+
+[[forbidden]]
+pattern = "(?:establishes?|creates?|grants?|under a|as a) League of Nations (?:mandate|Straits Commission)|League of Nations (?:awards?|Council awards?) Mosul"
+message = "CR-043/CR-096: No League of Nations exists in Pacifica; Ottoman conquests are Hague-confirmed and Mosul/Straits legal disputes go to the Hague Arbitration Court"
+kind = "fact"
+source = "CR-096"
+
+[[forbidden]]
+pattern = "(?:Turkey|Kemal) (?:annexes|wins|takes|recovers) Mosul|Mosul (?:goes|is awarded) to Turkey"
+message = "CR-096: 1925 Hague border ruling and 1926 Treaty of Ankara keep Mosul in Iraq with an uncommuted 10% Turkish oil royalty"
+kind = "fact"
+source = "CR-096"
+
+[[forbidden]]
+pattern = "Turkey (?:borders|shares a border with) Nakhichevan|(?:across|along) the Turkish[- ]Nakhichevan border"
+message = "CR-047 D5/CR-096: Armenian Surmalu (Ararat/Iğdır) leaves Turkey with no land border with Nakhichevan"
+kind = "fact"
+source = "CR-096"
+
+[[forbidden]]
+pattern = "Pacifica (?:declares war on|is at war with) the Ottoman Empire|Pacifican (?:troops|garrison|mandate) in (?:Anatolia|Syria|Iraq|Palestine|Constantinople|Persia)"
+message = "CR-096: Pacifica is never at war with the Ottoman Empire (T1) and holds no troops or mandates in the Near East"
+kind = "fact"
+source = "CR-096"
+
+[[forbidden]]
+pattern = "Pacifica (?:grants|extends|makes) a (?:sovereign )?railway loan to Persia|Pacifican (?:rail|mining|oil) concession in Persia"
+message = "CR-096: Reza Shah funds the Trans-Iranian Railway from the 1925 tea-and-sugar monopoly and refuses foreign sovereign loans or Reuter-style concessions"
+kind = "fact"
+source = "CR-096"
+
+[[forbidden]]
+pattern = "Turkey signs (?:the Final Act|Article I) on 1 August 1932"
+message = "CR-096: Turkey, Persia, and the Caucasus republics remain outside the 1 August 1932 Final Act"
+kind = "fact"
+source = "CR-096"
