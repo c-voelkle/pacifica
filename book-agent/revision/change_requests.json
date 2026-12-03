@@ -7820,6 +7820,242 @@
           }
         }
       ]
+    },
+    {
+      "id": "CR-095",
+      "title": "Postwar Europe: the displaced continent (1915–1932)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-03",
+      "decision_record": "CR-095.md",
+      "authorization": "Author, 2–3 December 2026: strategic scope and D-1 to D-15 across revisions 1–18 (2 Dec 11:20–22:18, 3 Dec 00:17–12:10), independent fresh-context review fixes (Rev 18), and final integration authorization ('Go ahead and fix what needs to be fixed. You can introduce the characters now in this CR.', 3 Dec 13:37).",
+      "requirements": [
+        "Joint Pacifican–Japanese war declaration on Austria-Hungary on 25 August 1914 over SMS Kaiserin Elisabeth at Tsingtao (halting Bohemian uranium shipments even via neutral Genoa while leaving CR-086 L1999 untouched), followed by Julian's confidential April 1915 refusal to Sir Edward Grey (combining Danubian balance, denial of Joachimsthal to Germany, and pride in 1909) so Giolitti's >300-deputy majority ratifies il parecchio neutrality under Swiss-supervised Salorno transfer while spring 1918 brings the military bill at Amiens, Lys and the 27 May Aisne offensive; Victoria keeps April 1915 out of her 1921 charge (L1577).",
+        "German Empire: Wilhelm II retires to Doorn and Crown Prince Wilhelm renounces throne and regency; Prince Heinrich of Prussia serves as Regent (1919–27 under a joint Prussian Landtag and Reichstag Regency Act naming him over Wilhelm II's younger sons and extending majority to twenty-one, forcing the 1920 Berlin putsch to stand down without civil war until Wilhelm III accedes on 4 July 1927); Europe's one small heavy-water pile is Germany's at Berlin–Dahlem (1930–31: Hahn, Paneth, Bothe), committed to the Hague Court register upon ratification under Brüning's 1 August 1932 Article I signature (L2011).",
+        "Rhine–Meuse–Alpine Neutral Belt & Standing Co-Guarantee: standing 1919 guarantee naming British naval intervention and Pacifican oil-and-credit denial (Pacifica's Senate consents by two-thirds per L1709; Union Senate refuses per L1457; Britain holds on alone with Pacifica because Antwerp and the Low Countries coast matter directly to British home security, standing co-guarantors across 1923–27 while Pacifica's oil lever visibly thins by 1932 via Romanian crude and IG Farben coal-to-oil L1724); Switzerland + Strasbourg Republic core linked to sovereign Belgium + post-evacuation Luxembourg (UEBL, backed by Ruhr coke transit, Strasbourg's rail network, and German commercial access to minette ore and Alsace potash) and the Netherlands as Treaty Associate under upgraded Mannheim Rhine and Western Scheldt conventions; Hague-chartered Free Port of Trieste, ~845 km non-Italian Alpine rail spine, Basel Clearing Office (Lorenzo Cavalli), blind Works bonded Joachimsthal–Trieste rail corridor via Hoover (L1464), Italy's mid-1920s Venice–Trieste accession, and the 7 June 1932 Geneva Free Zones judgment (L1828).",
+        "Federal Austria-Hungary, Eastern Europe, Serbia, Romania, Ukraine, Federal Russia, and Straits (Option S1): Emperor Karl I survives and is crowned in Prague in 1921 amid German-Bohemian and Galician unrest; Clara Kovář holds Joachimsthal's miners after 1927 without Czech legionnaires underground at stated personal/official cost; Cavalli mounts a private May 1931 Creditanstalt bridge behind Masaryk's Bohemian Diet guarantee at the cost of his Reserve Bank signing commission; 1909 Bosnian commission formally lapses and Serbia is restored with Montenegro (no Yugoslavia); Finland and Baltics drop 1918 German princes from within while Germany releases Piłsudski (10 Nov 1918) as truncated Congress Poland becomes a parliamentary republic (May 1926 coup); Romania re-enters Nov 1918 voiding Germany's Ploiești lease and holds de facto Bessarabia; Skoropadskyi's Ukraine holds Odessa–Mariupol; Wrangel governs solvent federal Russia (Volga/Kuban/Siberian grain, Ural metals/timber, Grozny/Maikop/Emba oil; Kolyma gold stays with Siberia's land government per L1593) with premier Mikhail Tereshchenko after Krivoshein's 1921–22 death; Allied backsliding on 1915 Constantinople vs. Pacifica's Kars offer opening Turkish Straits sovereignty (exact Straits/warship terms reserved to the dedicated Turkey CR per CR-047).",
+        "Strict Option A Coda boundary: master_storyline.md (§37 L1991 and unresolved item 42/46), ledger.toml, and character_registry.json stop strictly at 1 August 1932 (Germany signs unratified; Moscow declines spring invitation; five non-attendees absent); all autumn 1932 Coda outcomes live exclusively in CR-095.md Section A8. Standalone MODEL table only (no workbook edit); 18 new registered characters (449 -> 467) and pre-1-Aug-1932 notes on 14 existing entries; 6 new ledger parties (CH, AL, LU, IT, UA, RO), 3 new commitments (C-1915-PARECCHIO-ACCORD, C-1919-NEUTRAL-CORRIDOR, C-1919-TRIESTE-TRANSIT), and 13 amended commitments."
+      ],
+      "facts": [
+        {
+          "add_person": {
+            "id": "CT-CLARA-KOVAR",
+            "aliases": [
+              "Clara Kovář",
+              "Clara Kovar",
+              "Kovář"
+            ],
+            "born": 1885,
+            "born_approx": true
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-LORENZO-CAVALLI",
+            "aliases": [
+              "Lorenzo Cavalli",
+              "Cavalli"
+            ],
+            "born": 1885,
+            "born_approx": true
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-MIKHAIL-TERESHCHENKO",
+            "aliases": [
+              "Mikhail Tereshchenko",
+              "Tereshchenko"
+            ],
+            "born": 1886
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-PRINCE-HEINRICH-OF-PRUSSIA",
+            "aliases": [
+              "Prince Heinrich of Prussia",
+              "Heinrich of Prussia"
+            ],
+            "born": 1862,
+            "died": 1929
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-WILHELM-III",
+            "aliases": [
+              "Kaiser Wilhelm III",
+              "Wilhelm III",
+              "Prince Wilhelm of Prussia"
+            ],
+            "born": 1906
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-GUSTAV-STRESEMANN",
+            "aliases": [
+              "Gustav Stresemann",
+              "Stresemann"
+            ],
+            "born": 1878,
+            "died": 1929
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-HEINRICH-BRUNING",
+            "aliases": [
+              "Heinrich Brüning",
+              "Heinrich Bruning",
+              "Brüning"
+            ],
+            "born": 1885
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-WALTHER-BOTHE",
+            "aliases": [
+              "Walther Bothe",
+              "Bothe"
+            ],
+            "born": 1891
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-EMPEROR-KARL-I",
+            "aliases": [
+              "Emperor Karl I",
+              "Emperor Karl",
+              "Karl I"
+            ],
+            "born": 1887
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-GIUSEPPE-MOTTA",
+            "aliases": [
+              "Giuseppe Motta",
+              "Motta"
+            ],
+            "born": 1871
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-EUGENE-RICKLIN",
+            "aliases": [
+              "Eugène Ricklin",
+              "Eugene Ricklin",
+              "Ricklin"
+            ],
+            "born": 1862
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-ROBERT-SCHUMAN",
+            "aliases": [
+              "Robert Schuman",
+              "Schuman"
+            ],
+            "born": 1886
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-GIOVANNI-GIOLITTI",
+            "aliases": [
+              "Giovanni Giolitti",
+              "Giolitti"
+            ],
+            "born": 1842,
+            "died": 1928
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-ORSO-MARIO-CORBINO",
+            "aliases": [
+              "Orso Mario Corbino",
+              "Corbino"
+            ],
+            "born": 1876
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-ENRICO-FERMI",
+            "aliases": [
+              "Enrico Fermi",
+              "Fermi"
+            ],
+            "born": 1901
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-JOZEF-PILSUDSKI",
+            "aliases": [
+              "Józef Piłsudski",
+              "Jozef Pilsudski",
+              "Piłsudski"
+            ],
+            "born": 1867
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-PAVLO-SKOROPADSKYI",
+            "aliases": [
+              "Pavlo Skoropadskyi",
+              "Hetman Skoropadskyi"
+            ],
+            "born": 1873
+          }
+        },
+        {
+          "add_person": {
+            "id": "CT-VLADIMIR-VERNADSKY",
+            "aliases": [
+              "Vladimir Vernadsky",
+              "Vernadsky"
+            ],
+            "born": 1863
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "(?:Weimar[ ]Republic|Nazi[ ]Party|Adolf[ ]Hitler[ ]becomes[ ]Chancellor)",
+            "message": "CR-095: Germany remains a parliamentary monarchy (Prince Heinrich regent 1919–27, Wilhelm III from 1927) and Nazism never takes root",
+            "kind": "fact"
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "(?:March[ ]on[ ]Rome|Mussolini[ ](?:seizes|takes)[ ]power|Fascist[ ]Italy)",
+            "message": "CR-095: Italy stays neutral in 1915 under Giolitti (il parecchio) and remains a parliamentary kingdom",
+            "kind": "fact"
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "(?<!hist\\. )(?<!\\*hist\\.\\* )(?<!historically )(?:Emperor[ ]Karl|Karl[ ]I)[^.]{0,30}(?<!hist\\. )(?<!\\*hist\\.\\* )(?<!historically )(?:dies|died)(?! historically)[^.]{0,20}(?:1922|Madeira)",
+            "message": "CR-095: Emperor Karl I reigns on through the 1920s and is crowned King of Bohemia in Prague in 1921",
+            "kind": "fact"
+          }
+        },
+        {
+          "add_forbidden": {
+            "pattern": "(?<!hist\\. )(?<!\\*hist\\.\\* )(?<!historically )(?:Pyotr[ ])?Wrangel[^.]{0,30}(?<!hist\\. )(?<!\\*hist\\.\\* )(?<!historically )(?:dies|died)(?! historically)[^.]{0,20}(?:1928|Brussels)",
+            "message": "CR-095: Pyotr Wrangel governs from Moscow into 1932",
+            "kind": "fact"
+          }
+        }
+      ]
     }
   ],
   "explicit_cautions": [

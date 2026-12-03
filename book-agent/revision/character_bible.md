@@ -2818,3 +2818,113 @@ Foremost Pacific- and Tokyo-aligned nationalist statesman of sovereign Huế, co
 **Status:** Historical person in alternate history; APPROVED — CR-094 (`E`, `D-10`, `D-16`). **Born:** 1863 (*hist.*).
 
 Swiss-French Pasteurian who settles at Nha Trang in 1891, stands beside France's minister at the autumn 1896 Hongay audience in Cần Chánh hall, founds the Hanoi Medical School in 1902 under Emperor Hàm Nghi's sovereign crown as France's sharpest soft-power bridge in Đại Nam, and corresponds with Robert Koch's Manila school and José Rizal.
+
+## CR-095 — Postwar Europe: the displaced continent (3 December 2026)
+
+Two invented Pacifican bridge characters and sixteen historical persons in alternate history (CR-095 `E`, `D-2` to `D-8`, `D-13`, `D-14`; approved 3 December 2026, strictly through 1 August 1932 under Option A, local labels retained). Background and cameo figures—Felix Calonder, Edmund Schulthess, Gottlieb Bachmann, Grand Duchess Charlotte of Luxembourg, Queen Wilhelmina of the Netherlands, Jacques Peirotes, King Victor Emmanuel III, Antonio Salandra, Sidney Sonnino, Luigi Sturzo, Bernhard von Bülow, Benito Mussolini, Gabriele D'Annunzio, István Bethlen, Alfred Hugenberg, Werner Heisenberg, Carl Gustaf Emil Mannerheim, Antanas Smetona, Prince Frederick Charles of Hesse, Duke Wilhelm of Urach, King Alexander I of Serbia, Nikola Pašić, Sir Edward Grey, Théophile Delcassé, Symon Petliura, Danylo Skoropadskyi (b. 1904), King Albert I of Belgium, Axel Aubert, and Abram Ioffe—remain unregistered.
+
+**Notes on existing people (APPROVED for integration 3 December 2026, strictly through 1 August 1932, local labels retained):**
+- **CT-OTTO-HAHN:** [CR-095] APPROVED/PROPOSED — builds Europe's one small heavy-water pile at Berlin–Dahlem in 1930–31 with Paneth and Bothe on Saxon uranium and pre-1930 Norwegian heavy water; warns Brüning on Article I's third clause in July 1932 and is overruled for the debt settlement.
+- **CT-FRIEDRICH-PANETH:** [CR-095] APPROVED — radiochemical co-lead beside Hahn and Bothe on Berlin–Dahlem's 1930–31 heavy-water pile.
+- **CT-PYOTR-WRANGEL:** [CR-095] APPROVED — governs federal Russia from Moscow into 1932 (turning fifty-four in August 1932; *hist.* d. 1928 in Brussels); appoints Tereshchenko by the late 1920s as a financial equal to San Francisco; federal Russia's seat stands empty at Thalassia on 1 August 1932.
+- **CT-ALEXANDER-KRIVOSHEIN:** [CR-095] APPROVED — carries his 1920 agrarian reform and anchors the 1921 Harbin settlement before dying naturally in Moscow in 1921–22 (matching his historical October 1921 death).
+- **CT-ALEXANDER-KOLCHAK:** [CR-095] APPROVED — federal Russia's navy minister; stands firmly against signing permanent nuclear inferiority while Japan holds Urajio, Karafuto, Kamchatka, and the Concord's Navy ministry.
+- **CT-TOMAS-MASARYK:** [CR-095] APPROVED/PROPOSED — wins Prague's Hague tariff guarantee on the Pyhrn/Tauern–Trieste corridor in 1919, hosts Karl's 1921 Prague coronation amid German-Bohemian boycotts, keeps Prague's Joachimsthal lease untouched for Hague transit protection and crown royalties, and at eighty-one in May 1931 carries a Bohemian Diet sovereign guarantee (with Prague's Joachimsthal royalties as its visible first slice) behind Cavalli's Basel bridge—bailing out Vienna on Czech federal terms.
+- **CT-EDVARD-BENES:** [CR-095] APPROVED — watches from Paris through 1932 as Bohemia stays inside Karl's federation and Germany signs Article I on 1 August.
+- **CT-KAIULANI-CLEGHORN:** [CR-095] APPROVED/PROPOSED — chairs the 1919 Danubian Commission (dealing with Vienna as the Allied mediator whose sovereign sent no army to Europe) brokering the Trieste Free Port charter and carrying the Works' bonded Joachimsthal–Trieste rail clause blind through Hoover; receives European clearing reports through 1932.
+- **CT-WILLIAM-JENNINGS-BRYAN:** [CR-095] APPROVED/PROPOSED — co-sponsors the Habsburg Trieste Free Port charter at The Hague in 1919 so Vienna's customs and Basel-cleared transit tolls service Wall Street's Austrian loans.
+- **CT-JULIAN:** [CR-095] APPROVED/PROPOSED — declares war on Austria-Hungary with Japan on 25 August 1914 over *SMS Kaiserin Elisabeth* at Tsingtao while fighting no Austrian troops in Europe; confidentially refuses Sir Edward Grey in April 1915 to underwrite London's Italian partition treaty—combining Danubian balance, denial of Joachimsthal's uranium to Germany, and pride in his 1909 Bosnian settlement—whose military bill arrives at Amiens in spring 1918; routes the 1919 Joachimsthal–Trieste corridor blind through Hoover into Kaʻiulani's commission.
+- **CT-KAIULANI:** [CR-095] APPROVED/PROPOSED — (Victoria) knowing about the atomic seal since 1909 and seeing Julian's 1909 pride fail in July 1914, understands the bitter cost of his confidential April 1915 refusal when Amiens falls in 1918, giving her private winter 1917–18 cables their sharpest edge; keeps April 1915 out of her 1921 charge—which targets broken word and falsified accounts rather than a lawful loan refusal—and stays silent on it, as with the Petrograd ledger, to avoid handing London proof of wartime sabotage.
+- **CT-HOOVER:** [CR-095] APPROVED/PROPOSED — in 1919 (unbonded until 1920, told only Julian wants the uranium side secured) passes the Works' bonded Joachimsthal–Trieste rail clause blind into Kaʻiulani's Danubian Commission; with Lou Henry Hoover recruits veteran mining engineer Clara Kovář in 1920 to run Joachimsthal.
+- **CT-PAVEL-KASHEVAROV:** [CR-095] APPROVED — after his July 1932 gold-cover work at Thalassia, heads the Reserve Bank's Russian department as federal Russia's seat stands empty on 1 August 1932.
+- **CT-RAYMOND-POINCARE:** [CR-095] APPROVED — in 1923 unilaterally advances French customs posts to Geneva's border over the 1815 free zones in anger at the Neutral Belt's Antwerp–Strasbourg–Basel trade boom, setting up France's 7 June 1932 loss before the Hague Arbitration Court.
+
+### CT-CLARA-KOVAR — Clara Kovář, Resident Works Superintendent at Joachimsthal
+**Status:** Fictional Pacifican character; APPROVED — CR-095 (`E`, `D-13`), post-1927 operational particulars `PROPOSED`. **Born:** c. 1885 in California (~35 in 1920, ~47 in 1932).
+
+Veteran bilingual Czech/German Carquinez mining engineer recruited by Lou Henry and Herbert Hoover in 1920 as Resident Works Superintendent at Joachimsthal. Works outside the inner seal until the 1927 newsreels expose what she shipped, then refuses Czech legionnaires underground while holding her German-Bohemian workforce by Pacifican wages and safety standards against sabotage and Saxon ore smuggling driven by German-Bohemian nationalism and Berlin's interest in the ridge's richest ore for later piles—at the cost of losing Prague's police protection, answering an interior-ministry inquiry and a Works reprimand when two ore lots vanish across the ridge, and forfeiting promotion out of the Erzgebirge.
+
+### CT-LORENZO-CAVALLI — Lorenzo Cavalli, Pacifican Representative at the Basel Clearing Office
+**Status:** Fictional Pacifican character; APPROVED — CR-095 (`E`, `D-13`), May 1931 bridge particulars `PROPOSED`. **Born:** c. 1885 in San Francisco (~34 in 1919, ~46 in 1931).
+
+Ticino-Californian Reserve Bank and Clearing House officer on Kaʻiulani's 1919 Hague staff who becomes Pacifica's permanent representative at the Basel Hague Transit and Clearing Office. Speaks *ticinese* with Motta, works with Ricklin and Schuman across the Neutral Belt, and in May 1931—after San Francisco refuses Reserve Bank liquidity during Creditanstalt's collapse—organizes a private Swiss–Pacifican warehouse-warrant bridge under the shadow of his Bank title backed by Masaryk's Bohemian Diet guarantee on strictly monetary clearing terms, costing him his Reserve Bank signing commission.
+
+### CT-MIKHAIL-TERESHCHENKO — Mikhail Tereshchenko, Premier of Federal Russia
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 18 March 1886 in Kyiv (*hist.*; 46 in 1932).
+
+Wealthy Kyiv-born sugar-dynasty financier and 1917 Finance and Foreign Minister who spent 1918–23 in European banking; appointed premier by Wrangel in the late 1920s as a financial equal to San Francisco and bridge to Duma moderates. Personally aggrieved by Skoropadskyi's land law capping his family's Ukrainian estates, and declines Thalassia's spring 1932 invitation, leaving federal Russia's seat empty on 1 August 1932.
+
+### CT-PRINCE-HEINRICH-OF-PRUSSIA — Prince Heinrich of Prussia, Regent of the German Empire
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-2`, `D-13`). **Born:** 1862 (*hist.*). **Died:** 20 April 1929 (*hist.*).
+
+Grand Admiral, former East Asia Squadron commander at Tsingtao (1897–98) and quiet critic of Tirpitz's naval confrontation, trusted by London, Tokyo, and Thalassia as Regent of the German Empire (1919–27, after Crown Prince Wilhelm renounces both throne and regency, named over Wilhelm II's younger sons by the 1919 Regency Act passed jointly by the Prussian *Landtag* and *Reichstag*, which also extends Hohenzollern majority from eighteen to twenty-one). Holds loyal Guard and naval commands behind the Regency to force the 1920 Berlin putschists to stand down without civil war and hands a constitutional Reich to Wilhelm III on 4 July 1927.
+
+### CT-WILHELM-III — Kaiser Wilhelm III (Prince Wilhelm of Prussia)
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-2`, `D-13`). **Born:** 4 July 1906 (*hist.*).
+
+Wilhelm II's grandson, reigning under Prince Heinrich's regency from 1919 and acceding at twenty-one on 4 July 1927 under the 1919 Regency Act as a constitutional parliamentary monarch.
+
+### CT-GUSTAV-STRESEMANN — Gustav Stresemann, German parliamentary statesman
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-2`, `D-13`). **Born:** 1878 (*hist.*). **Died:** 3 October 1929 (*hist.*).
+
+Leading Reichstag statesman of the 1920s steering Germany's parliamentary monarchy through its postwar adjustment to The Hague and Wall Street credit.
+
+### CT-HEINRICH-BRUNING — Heinrich Brüning, Chancellor of the German Empire
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-2`, `D-3`, `D-13`). **Born:** 1885 (*hist.*).
+
+Center Party Chancellor (remaining in office past his historical May 1932 fall without Weimar's decree crisis) who overrules Otto Hahn in July 1932 to sign Article I on 1 August in exchange for the Union bank debt haircut and private San Francisco stabilization credits, committing Berlin–Dahlem's fuel to the Hague Court register upon ratification.
+
+### CT-WALTHER-BOTHE — Walther Bothe, Berlin–Dahlem nuclear physicist
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-3`, `D-13`). **Born:** 1891 (*hist.*).
+
+German nuclear physicist remaining at Berlin–Dahlem (rather than moving to Giessen in 1930) to build Europe's one small heavy-water pile (1930–31) alongside Otto Hahn and Friedrich Paneth.
+
+### CT-EMPEROR-KARL-I — Emperor Karl I of Austria-Hungary
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-4`, `D-13`). **Born:** 17 August 1887 (*hist.*; *hist.* d. 1922 in Madeira).
+
+Reigns over federal Austria-Hungary through the 1920s into 1932, crowned King of Bohemia in Prague in 1921 under Masaryk, signs the Hague Trieste Free Port charter, and steers Vienna through Creditanstalt's May 1931 collapse; Austria-Hungary is absent on 1 August 1932.
+
+### CT-GIUSEPPE-MOTTA — Giuseppe Motta, Swiss Federal Councillor and President
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-5`, `D-13`). **Born:** 1871 at Airolo, Ticino (*hist.*).
+
+Swiss Finance and Customs Minister in 1919 (architect of the Strasbourg customs/franc union and Basel clearing office), Foreign Minister from 1920, and President of the Swiss Confederation in 1915, 1920, 1927, and 1932, winning the landmark 7 June 1932 Geneva Free Zones judgment against France at the Hague Arbitration Court.
+
+### CT-EUGENE-RICKLIN — Eugène Ricklin, Elder of the Strasbourg Republic
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-5`, `D-13`). **Born:** 1862 (*hist.*).
+
+President of the Alsace-Lorraine *Landtag*'s Lower House (1911–18), leader of the November 1918 *Nationalrat*, and founding elder of the neutral Strasbourg Republic in strict customs and Swiss-franc union with Switzerland.
+
+### CT-ROBERT-SCHUMAN — Robert Schuman, Metz jurist of the Neutral Belt
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-5`, `D-13`). **Born:** 1886 (*hist.*).
+
+Luxembourg-born Metz lawyer and bilingual Lorrainer parliamentarian shaping the Rhine–Meuse–Alpine Neutral Belt's coal, steel, potash, and transit law through the 1920s alongside Cavalli and Motta.
+
+### CT-GIOVANNI-GIOLITTI — Giovanni Giolitti, Premier of neutral Italy
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-6`, `D-13`). **Born:** 1842 (*hist.*). **Died:** 1928 (*hist.*).
+
+Italian premier whose >300-deputy neutralist majority ratifies *il parecchio* in May 1915 and whose parliamentary troops crush the 1920–21 Adriatic freebooter raid, preserving Italy's parliamentary monarchy and solvency.
+
+### CT-ORSO-MARIO-CORBINO — Orso Mario Corbino, Italian physicist and senator
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 1876 (*hist.*).
+
+Physicist, senator, and cabinet adviser in Rome who creates Italy's first chair of theoretical physics for Enrico Fermi in 1926 as neutral parliamentary Italy stays outside Thalassia on 1 August 1932.
+
+### CT-ENRICO-FERMI — Enrico Fermi, Rome theoretical physicist
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 29 September 1901 (*hist.*).
+
+Rome's young theoretical physicist (holding Italy's first chair of theoretical physics from 1926, *Via Panisperna* intact) working in neutral parliamentary Italy through 1932.
+
+### CT-JOZEF-PILSUDSKI — Józef Piłsudski, Marshal and leader of Poland
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-8`, `D-13`). **Born:** 1867 (*hist.*).
+
+Deliberately released from Magdeburg by Germany on 10 November 1918 to hold Warsaw against the Red Army without opening a German front; takes power from the Regency Council as truncated Congress Poland becomes a parliamentary Polish Republic, stages the May 1926 coup (`Sanation`), and shelters Symon Petliura's Ukrainian exiles in Warsaw.
+
+### CT-PAVLO-SKOROPADSKYI — Pavlo Skoropadskyi, Hetman of Ukraine
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`, `D-14`). **Born:** 1873 (*hist.*).
+
+Battered strongman of the Ukrainian State who survives Petliura's 1919–20 rising via a hard land law (capping the great estates including Tereshchenko's), builds Ukraine's Academy and Odessa grain trade through the 1920s, and faces the 1929–32 slump with untested heir Danylo (b. 1904).
+
+### CT-VLADIMIR-VERNADSKY — Vladimir Vernadsky, geochemist and director of Petrograd's Radium Institute
+**Status:** Historical person in alternate history; APPROVED — CR-095 (`E`, `D-13`). **Born:** 1863 (*hist.*).
+
+Geochemist who headed Kyiv's Academy of Sciences under Skoropadskyi (1918), Crimea's Tavrida University under Wrangel (1920), and Petrograd's State Radium Institute (1922), studying Fergana's Tyuya-Muyun uranium-radium ores in federal Russia through 1932.
