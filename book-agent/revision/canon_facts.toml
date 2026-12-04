@@ -2965,3 +2965,16 @@ pattern = "Turkey signs (?:the Final Act|Article I) on 1 August 1932"
 message = "CR-096: Turkey, Persia, and the Caucasus republics remain outside the 1 August 1932 Final Act"
 kind = "fact"
 source = "CR-096"
+
+[[person]]
+id = "CT-LOST-SON"
+aliases = ["the lost Kalanimoku"]
+born = 1860
+died = 1877
+source = "CR-098"
+
+[[person]]
+id = "CT-UEHARA-HISA"
+aliases = ["Uehara Hisa", "Hisa"]
+born = 1838
+source = "CR-099"

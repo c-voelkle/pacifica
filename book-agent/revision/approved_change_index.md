@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 95 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 98 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1775,6 +1775,46 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Exact Kars plebiscite district vote figures and the independent Office of Public Measures commissioner's name (carried from CR-047).
 - Whether the Gulf Republic's trust fronts the separate Maracaibo/Lago purchase (carried from CR-053 item 33).
 - Post-1932 Caucasus security guarantees.
+
+### CR-097 — Decision round 1: Elias's making, the Colonel, the gold silence and Native policy (1836–1864)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The fight at Independence, summer 1836: Merritt cuffs the boy with an open hand; Elias, twelve, answers with his fist and breaks the man's nose (D-1).
+- The river, the fire with its three versions and the unreturned Plutarch as written (D-2).
+- The Colonel is Achille Delorme (D-3; CT-FRENCH-MENTOR).
+- The Taos court of April 1847 as written; the Carson sentence cut back to 'Lucien Maxwell, who rides with Carson, sits on the jury' (D-4).
+- The October 1847 find, the Querétaro pledge and the six-month official silence with Elias's private claims (D-5).
+- The 1851 refusal on the treasury's ground and the Miwok guide's people signing first (D-6).
+- Sand Creek happens on 29 November 1864 as the Union's crime; Captain Silas Soule refuses to fire, testifies and is murdered in Denver in April 1865 (D-7); the Chronicler does not draw the contrast with the Apache peace (D-8).
+
+### CR-098 — Decision round 2: Kalanimoku, Hilo, and the sons Elias did not name (1859–1887)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Kalanimoku born March 1860; Hawaiian first, his father's machines, the Puʻuloa pearl beds; the Mōkapu rescue of the Alvarado, January 1877 (D-1, D-2, D-10).
+- Hilo, 10 May 1877: the drained bay, the old fisherman who saw 1837, the bore; Victoria's broken pelvis and stick; the body never found; the empty coffin carried by the Alvarado's men (D-3, D-4, D-11, D-20).
+- The cylinder made by Kalanimoku at Heʻeia in 1876; after Hilo she never sings again, silent at Manila in 1907; after her death, after 1932, the box with Kalākaua's letter passes to the Thalassia archive (D-6, D-15, D-16).
+- Elias knows of Kiyoshi from 1859 and pays through Satsuma's Kagoshima house; Kiyoshi at Mare Island from 1872 under Soberanes's unofficial mentorship; Keelung at Pacifica's request; the Kuroda adoption of 1886 arranged by Elias (D-7, D-8, D-17, D-19, P-3).
+- 1881: Kiyoshi as Kalākaua's aide, Kuroda's drunken confirmation in reply to the Komatsu match, the Kagoshima remittances as proof, Kalākaua's letter by fast mail, the registers through Soberanes; Elias suspects Kalākaua, not Victoria (D-12, D-13, P-2, P-4).
+- December 1886: 'among his three sons' breaks the silence; the deathbed of 1887 tells Elias since when; the Truce sealed and the Act of 1907 the first statute to name Kiyoshi (D-14, D-18).
+- Julian in his brother's shadow: the ship, the reef, 'of Hilo', the inventory line, the boatswain at the lapse of 1924 (J-1 to J-5).
+
+**Still open:**
+- The year of the Kalanimoku's launch (1885–1887).
+- The year of Victoria's death (after 1932).
+
+### CR-099 — Uehara Hisa: the glassmaker's daughter, the assay and the silence (1838–1907)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Uehara Hisa, born 1838, Shūseikan glass master's daughter of Ryukyuan family, taught English by Manjirō at Kagoshima in 1851; Manjirō's letter of about 1853; interpreter of the Satsuma channel from 1855 (D-1).
+- Spring 1858: lent to the Californian mission, she and Elias assay the coins by night in the shogunate's own mint; Victoria out of reach, Ii's rise in June, kinship in the work (D-2).
+- The mixed reasons for Elias's silence (D-3).
+- 1863: the Shūseikan glassmen go to Carquinez; 1872: Kiyoshi at Mare Island and with his grandfather (D-4).
+- The Treaty of Edo passage at L320 approved (D-5); L793's 1877 sentence approved (D-6).
+- 1877: Kiyoshi a volunteer midshipman in the government's ships; Hisa carries the Kagoshima house's ledgers to the government side; Kuroda has them read (P-2).
+- March 1907: Hisa, glass mistress of Carquinez since 1888, is received by the Regent; Kiyoshi visits her ashore; nothing recorded; no hostage line in the storyline (P-1).
 
 ### Author-approved editorial safeguards
 
