@@ -3054,18 +3054,18 @@ parties = ["KURODA", "CROWN"]
 from = 1907
 owes = [
   { by = "KURODA", to = "CROWN", what = "renunciation of the crown for Kiyoshi and his descendants" },
-  { by = "CROWN", to = "KURODA", what = "Julian takes a wife from his house; the heir after Julian is of Kuroda blood" },
+  { by = "CROWN", to = "KURODA", what = "Julian takes a wife from the Satsuma Kuroda kin-group (Viscount Kiyotsuna's house); the heir after Julian is of Kuroda blood" },
 ]
 status = "APPROVED"
-cr = "CR-026; CR-040"
+cr = "CR-026; CR-040; CR-100"
 section = 26
 quote = "Kiyoshi accepts and renounces the crown for himself and his descendants."
 more_quotes = [
-  "Julian goes to Pearl Harbor without an escort and asks his brother, in Japanese, for a wife from his house.",
+  "Julian goes to Pearl Harbor without an escort and asks his brother, in Japanese, to act as go-between to Viscount Kuroda Kiyotsuna's house for Chiyo's hand.",
   "The Act recites Kiyoshi's renunciation and names him \"Kuroda Kiyoshi, son of Elias Thorne\", the only public document that ever does.",
-  "The match is the price of his renunciation: his house supplies the queen, and the heir after Julian is of Kuroda blood.",
+  "The match is the price of his renunciation: the Satsuma Kuroda kin-group supplies the queen, and the heir after Julian is of Kuroda blood.",
 ]
-open = "Renounced in March 1907 (CR-040); the wedding is November 1907; the heir is born about 1916 after daughters (CR-040)."
+open = "Renounced in March 1907 (CR-040); Kiyoshi acts as go-between to Viscount Kiyotsuna's house (CR-100); the wedding is November 1907; daughters Kīnaʻu / Fumiko (early 1910) and Leilani / Sumiko (1912) precede Kahekili (born about 1916; CR-040, CR-100)."
 
 [[commitment]]
 id = "C-1914-ACT-OF-SETTLEMENT"
