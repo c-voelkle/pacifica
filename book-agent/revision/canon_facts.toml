@@ -2978,3 +2978,62 @@ id = "CT-UEHARA-HISA"
 aliases = ["Uehara Hisa", "Hisa"]
 born = 1838
 source = "CR-099"
+
+[[person]]
+id = "CT-CHIYO"
+aliases = ["Empress Chiyo", "Lady Chiyo", "Chiyo"]
+born = 1885
+born_approx = true
+source = "CR-100"
+
+[[person]]
+id = "CT-KINAU-FUMIKO"
+aliases = ["Kīnaʻu / Fumiko", "Kina'u / Fumiko", "Fumiko"]
+born = 1910
+source = "CR-100"
+
+[[person]]
+id = "CT-LEILANI-SUMIKO"
+aliases = ["Leilani / Sumiko", "Sumiko"]
+born = 1912
+source = "CR-100"
+
+[[person]]
+id = "CT-KURODA-KIYOTSUNA"
+aliases = ["Viscount Kuroda Kiyotsuna", "Kuroda Kiyotsuna", "Kiyotsuna"]
+born = 1830
+died = 1917
+source = "CR-100"
+
+[[person]]
+id = "CT-KURODA-SEIKI"
+aliases = ["Kuroda Seiki"]
+born = 1866
+died = 1924
+source = "CR-100"
+
+[[person]]
+id = "CT-KURODA-KIYOHIDE"
+aliases = ["Kuroda Kiyohide", "Kiyohide"]
+born = 1873
+born_approx = true
+source = "CR-100"
+
+[[person]]
+id = "CT-ELIZABETH-KEKAANIAU"
+aliases = ["Elizabeth Kekaʻaniau", "Elizabeth Kekaʻaniau Laʻanui Pratt", "Kekaʻaniau"]
+born = 1834
+died = 1928
+source = "CR-100"
+
+[[event]]
+id = "julian-chiyo-shiba-meeting"
+year = 1905
+patterns = ['''Shiba[^.\n]{0,80}June (?P<year>1[89]\d\d)''', '''June (?P<year>1[89]\d\d)[^.\n]{0,40}Shiba''']
+source = "CR-100"
+
+[[forbidden]]
+pattern = "Julian (?:is|was) half[- ]Hawaiian"
+message = "CR-100 / L934: Noe Ward is half-Hawaiian (New England father, Maui chiefly mother), so Julian is one-quarter Hawaiian and Kahekili is one-eighth Hawaiian"
+kind = "fact"
+source = "CR-100"

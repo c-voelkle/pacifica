@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 98 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 99 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1815,6 +1815,27 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - The Treaty of Edo passage at L320 approved (D-5); L793's 1877 sentence approved (D-6).
 - 1877: Kiyoshi a volunteer midshipman in the government's ships; Hisa carries the Kagoshima house's ledgers to the government side; Kuroda has them read (P-2).
 - March 1907: Hisa, glass mistress of Carquinez since 1888, is received by the Regent; Kiyoshi visits her ashore; nothing recorded; no hostage line in the storyline (P-1).
+
+### CR-100 — Lady Chiyo: Shiba, the Nine-Stone Board, the Solo Year, and the Quiet Counterweight (1885–1932)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Lady Chiyo (CT-CHIYO, born early 1885) belongs to Viscount Kuroda Kiyotsuna's Satsuma kazoku house at Hirakawachō, Kōjimachi (linked to Kiyotaka's house by distant Satsuma Kuroda dōzoku kinship, PROPOSED), with late Satsuma shizoku mother (d. c. 1897, private Sōtō Zen rites), adoptive brother Kuroda Seiki, and elder brother Kuroda Kiyohide at the Bank of Japan; Kiyoshi acts strictly as go-between in 1907 (D-1, D-10, D-11).
+- June 1905 – spring 1906 meeting: Shiba convalescent veranda in tsuyu rain (petty officer's letter, relabelled Honolulu liniment bottle, umbrella held with Julian's burned arm, 'Where I was last winter, the clerk counted the blankets first'), followed by Thursday June 1905's first nine-stone Go game at Hirakawachō and Takahashi Korekiyo's visits from January 1906; public dinner version and September 1923 silent Yokohama umbrella echo (D-2, D-11).
+- March–November 1907: Julian asks specifically for Chiyo, Kiyoshi acts as go-between and wins Fleet-General command and a queen from the Satsuma Kuroda kin-group, and Victoria countersigns Viscount Kiyotsuna's four household conditions after narrowing Condition 3 (sealed Tokyo letters) to private family mail; Japanese is the inner-household language alongside Hawaiian and English, with Chiyo learning Hawaiian (D-9, D-11).
+- Victoria's double-edged bond: quietly hoped for an unnamed junior kinswoman of the House of Laʻanui from High Chiefess Elizabeth Kekaʻaniau's household, feels Hawaiian bloodline dilution (Julian 1/4, Kahekili 1/8) and the unspoken sting of a Thorne again choosing a Satsuma Japanese woman, yet comes to respect Chiyo's discipline (D-4, D-11).
+- Spring 1908 – spring 1909 solo tour across Hawaiʻi and California while cabinet, Kuhina Nui and Lugarteniente General govern day to day: notebooks inside CR-037 building organic officer/community ties, Queen's Hospital first refusal followed by unnamed nursing stipends with Victoria's leave, Julia Morgan and Pacific Modern, and Chinese-Pacifican/Californio visits (D-6, D-10).
+- Two daughters ahead of Kahekili (~1916): Kīnaʻu / Fumiko (born early 1910, heir presumptive 1910–1916, examined Foreign Office officer under Princess Kaʻiulani facing a political ceiling rooted in CR-037's anti-clique spirit against holding the ministry seat itself) and Leilani / Sumiko (born 1912, choosing San Francisco's Pacific Modern circle against Chiyo's preference) (D-3, D-11, D-12).
+- Chiyo suspects the 1921 Altai break without being told—reading Victoria's 1921 renunciation, Julian's unscheduled January 1922 train to Sacramento while she is with him on the California coast, and the sudden end of the Calamba comrade's annual letters—and declines to force the secret (D-5, D-11).
+- Twin-pillar friendship with Empress Nagako (September–October 1923 Tokyo Kuni-residence Red Cross supply rooms beside twenty-year-old betrothed Nagako, then confidantes after January 1924 across Nagako's four daughters), April 1927 opposite-court work with Takahashi, and Kahekili's collateral-imperial betrothal initiated by Chiyo while misjudging Restoration fury in 1928–30 (D-7, D-11).
+- Media discipline: work-only newsreels, zero interviews or speeches, rare New Year's waka in print, Walter Lippmann's 1931 remark, and one single authorized September 1923 two-minute Japanese emergency relief broadcast over Osaka and Nagoya transmitters via a relief ship's radiotelephone link, never speaking on air again (D-8, D-11, D-12).
+
+**Still open:**
+- Exact identity of Kahekili's collateral-imperial betrothed (D-7).
+- Chiyo's exact wedding day in November 1907.
+- Whether Kīnaʻu / Fumiko or Leilani / Sumiko marry before or after 1932.
+- Whether Julian ever learns in 1932 that Chiyo inferred his 1921 secret.
+- What Chiyo knows of the atomic seal.
 
 ### Author-approved editorial safeguards
 
