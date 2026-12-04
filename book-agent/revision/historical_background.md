@@ -94,8 +94,8 @@ Historical context:
 1. **1846**: Why Sloat extends his hesitation beyond the historical July 7 occupation, what Frémont's irregulars do, how Pico and Castro are reconciled, and why the crisis ends without American annexation.
 2. **Debt**: Which lender committee receives a California debt assumption, who authorizes Mexico's recognition, and how early payments are funded before the rush.
 3. **Revenue**: Claims register, exact royalty assessment, rights on grants and tribal lands, bullion assay, borrowing, and treasury legitimacy.
-4. **Hawaii:** CR-027 resolves Victoria’s identity, retained Kuhina Nui, 1866 survival, 1872 accession and the lease/ordinances distinction. The exact 1874–1876 instruments, judgment wording, Kiyoshi disclosure and scene-level factions retain their OPEN/PROPOSED labels.
-5. **Family chronology**: CR-022 and CR-027 settle earlier relationships: Silas is born in 1851 to Abigail Merritt and Kiyoshi in 1859 to a Satsuma mother. They precede the lost child’s later-1870s death; that is no longer an unresolved chronological choice. Victoria’s discovery of Kiyoshi and the lost child’s precise dates remain open.
+4. **Hawaii:** CR-027 resolves Victoria’s identity, retained Kuhina Nui, 1866 survival, 1872 accession and the lease/ordinances distinction; CR-098 resolves the 1881 Kiyoshi disclosure. The exact 1874–1876 instruments, judgment wording and scene-level factions retain their OPEN/PROPOSED labels.
+5. **Family chronology**: CR-022, CR-027, CR-098 and CR-099 settle the family chronology: Silas is born in 1851 to Abigail Merritt, Kiyoshi in 1859 to Uehara Hisa (discovered by Victoria in 1881), and Kalanimoku in March 1860 (drowned at Hilo on 10 May 1877).
 6. **Japan**: How the Californian treaty supersedes the historical Perry mission, how Japanese domain and court politics remain plausible, and how currency reforms interact with treaty terms.
 7. **Institutional dates**: The 1852 revenue office should not be described as the sovereign or first Providentor's presidency; later titles depend on the American wars.
 

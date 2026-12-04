@@ -385,7 +385,7 @@ quote = "The guide keeps the secret for a price: Elias's promise that the Republ
 more_quotes = [
   "Elias keeps his promise to the Miwok guide: his people sign first, and their homeland becomes the pattern.",
 ]
-open = "Honoured by the treaties of 1851–52 (C-1851-CA-TREATIES, PROPOSED in CR-033 A8a); where the homeland is remains unstated."
+open = "Honoured by the treaties of 1851–52 (C-1851-CA-TREATIES, APPROVED; Miwok priority APPROVED by CR-097); where the homeland is remains unstated."
 
 [[commitment]]
 id = "C-1851-CA-TREATIES"
@@ -822,10 +822,10 @@ from = 1858
 owes = [
   { by = "PAC", to = "JP", what = "partnership in commerce, shipbuilding, coal, technical exchange and naval training" },
   { by = "JP", to = "PAC", what = "technical advisers, training, observers, markets, harbors and resources" },
-  { by = "PAC", to = "JP", what = "California's coin exchanged by assayed weight and fineness, after Elias's warning on the gold–silver gap (CR-088, PROPOSED)" },
-  { by = "PAC", to = "JP", what = "no state-backed or treaty-protected mission on Japanese soil (CR-088, PROPOSED)" },
+  { by = "PAC", to = "JP", what = "California's coin exchanged by assayed weight and fineness, after Elias's warning on the gold–silver gap (CR-088, CR-099, APPROVED)" },
+  { by = "PAC", to = "JP", what = "no state-backed or treaty-protected mission on Japanese soil (CR-088, CR-099, APPROVED)" },
   { by = "PAC", to = "JP", what = "no consular court: mixed panels of one Californian and one Japanese judge under a Japanese president at Nagasaki and Kanagawa until a fixed date in 1870, Japanese law elsewhere, and the tariff Japan's own on that date (CR-088 D-18, D-19, APPROVED)" },
-  { by = "PAC", to = "JP", what = "two-way shipyard and foundry training (CR-088, PROPOSED)" },
+  { by = "PAC", to = "JP", what = "two-way shipyard and foundry training (CR-088, CR-099, APPROVED)" },
 ]
 conditions = ["no open cession of Japanese sovereignty; no large Japanese expeditionary combat forces yet", "The panels' end does not wait for Japan's promised codes (CR-088)."]
 until = 1870
@@ -841,7 +841,7 @@ more_quotes = [
   "Japan supplies technical advisers, training, observers, markets, harbors and resources.",
   "Japan remains a treaty partner.",
 ]
-open = "The panels and the fixed tariff end in 1870 (until); the rest of the treaty's term and its termination are not stated; the alliance of 1870–71 keeps the date (C-1870-JP-ALLIANCE). The assay, mission and reciprocity clauses are PROPOSED (CR-088)."
+open = "The panels and the fixed tariff end in 1870 (until); the rest of the treaty's term and its termination are not stated; the alliance of 1870–71 keeps the date (C-1870-JP-ALLIANCE). All four operative articles are APPROVED (CR-088, CR-099 D-5)."
 
 # ---------------------------------------------------------------------------
 # Washoe and the Civil War (1860–1865)
