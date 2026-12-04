@@ -378,7 +378,7 @@ owes = [
   { by = "MIWOK", to = "PAC", what = "the guide keeps the secret of the October 1847 gold find" },
   { by = "PAC", to = "MIWOK", what = "Elias's promise that the Republic will protect a homeland for his people when the miners come" },
 ]
-status = "PROPOSED"
+status = "APPROVED"
 cr = "CR-028"
 section = 5
 quote = "The guide keeps the secret for a price: Elias's promise that the Republic will protect a homeland for his people when the miners come."
@@ -425,7 +425,7 @@ owes = [
   { by = "PAC", to = "MX", what = "pledge never to cede itself or its territory to any power" },
 ]
 can_end = [{ who = "LONDON", how = "the bondholders' consent is sought (Hartnell carries the convention to London)" }]
-status = "PROPOSED"
+status = "APPROVED"
 cr = "CR-028"
 section = 4
 quote = "In the **Convention of Querétaro** of December 1847, Mexico recognizes California."
@@ -454,7 +454,7 @@ can_end = [
 conditions = [
   "the bonds of Mexico's 1846 conversion carry no land rights; California buys no territory from them",
 ]
-status = "PROPOSED"
+status = "APPROVED"
 cr = "CR-028"
 section = 4
 quote = "In return California assumes approximately **£3 million of Mexican obligations to London bondholders**, secured against customs and prospective mining revenue."
