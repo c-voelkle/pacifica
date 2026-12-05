@@ -3175,14 +3175,14 @@ parties = ["PRUETT", "CROWN"]
 from = 1906
 owes = [
   { by = "PRUETT", to = "CROWN", what = "renunciation, for Silas and his descendants, of any claim to the crown the Act will create" },
-  { by = "CROWN", to = "PRUETT", what = "the renewed compact reopens the mission school (PROPOSED)" },
+  { by = "CROWN", to = "PRUETT", what = "the renewed compact reopens the mission school" },
 ]
 status = "APPROVED"
-cr = "CR-040"
+cr = "CR-040; CR-101"
 section = 26
 quote = "In December 1906 Silas renounces, for himself and his descendants, any claim to the crown the Act will create."
 more_quotes = ["Victoria offers Silas a bargain: renounce, and the renewed compact reopens the mission school; refuse, and Tokyo refuses the renewal and the Regent says publicly why."]
-open = "The bargain's terms are PROPOSED; no written instrument is stated."
+open = "Bargain terms APPROVED (CR-101); no written instrument is stated."
 
 [[commitment]]
 id = "C-1908-UNION-NONASSISTANCE"

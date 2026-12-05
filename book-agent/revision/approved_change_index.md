@@ -875,7 +875,6 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Stalin's killers.
 - Pacifica's envoy at Ankara.
 - When Kashevarov gives the Chronicler the file.
-- Whether Julian answers Victoria with the ledger she kept shut.
 
 ### CR-047 — The three districts: Kars, Ardahan and Batum
 
@@ -1842,12 +1841,13 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 **Register status:** `approved_integrated_local_labels_retained`
 
 - December 1906: Victoria has held back the Act of Settlement while the founder's eldest son could still claim the crown it will create, and says nothing of Donner in the renunciation bargain; Silas does not know she knows (D-1, D-7).
-- Silas never knows a true Donner report exists; he takes the blame for the 1888 restriction for his own reasons; only when he confesses in 1912 does he learn that she knew and did not use it, even in 1906 (D-1, D-8).
-- November 1907: in the regency's sealed papers Julian finds that Noe's file proves nothing, and finds the true report of October 1887 in Soberanes's own hand, Soberanes having dictated the false dispatch, witnessed by Daniel Vance alone; he tells no one; Silas never learns (D-2, D-6, D-8).
+- Silas never knows a true Donner report exists; he takes the blame for the 1888 restriction for his own reasons; only when he confesses in 1912 does he learn that she had known for twenty-five years—every word Pacifica spoke in praise of his restraint at Donner spoken in her hearing—and had not used the shot even in 1906 (D-1, D-8, D-9).
+- November 1907: in the regency's sealed papers Julian finds that Noe's file proves nothing, and finds the true report of October 1887 in Soberanes's own hand, Soberanes having dictated the false dispatch, witnessed by Daniel Vance alone; he never lets Soberanes know he has seen both sheets before his 1915 retirement, seeing for the first time that even the Bench will falsify a dispatch and seal the truth beneath it to save a settlement; he tells no one; Silas never learns (D-2, D-6, D-8, D-9).
 - 1908–1909: the Bosnian lesson from the Donner file is approved as written (D-3).
-- 1921: "He has an answer, and does not give it"; he knows the Donner lie and the Petrograd ledger; she sees him stop and does not know what he held back; his three reasons stay out of the storyline (CR and CT-JULIAN only); OPEN-022-12 is closed (D-4, D-8).
-- 1928: before Victoria calls on Tate, Julian asks whether Tate knows why Silas came to Thalassia in 1912; she understands where he found it, when, and what he kept back; neither says more; at Sacramento neither she nor Tate mentions Donner (D-5, D-8).
+- 1921: "He has an answer, and does not give it"; he knows the Donner lie while she does not know he has ever seen the report, and she sees him stop without knowing what he held back; both know she kept the Petrograd ledger shut in 1920 for the same settlement and he does not throw that at her either; his three reasons stay out of the storyline (CR and CT-JULIAN only); OPEN-022-12 and CR-046's Petrograd open item are closed (D-4, D-8, D-9).
+- 1928: before Victoria calls on Tate, Julian asks whether Tate knows why Silas came to Thalassia in 1912; she understands where he found it, when, and what he kept back (inferences kept unspoken in the eventual scene, D-9); neither says more; at Sacramento neither she nor Tate mentions Donner (D-5, D-8, D-9).
 - CT-SILAS-CLAIMANT dies five years after the Act of Settlement he renounced (D-7).
+- C-1906-SILAS-RENUNCIATION amended to mark the bargain terms APPROVED under CR-101 (D-1, D-9).
 
 **Still open:**
 - Whether Harlan Tate was in the Donner hut in 1887.
