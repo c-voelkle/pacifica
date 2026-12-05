@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 99 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 100 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1836,6 +1836,21 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Whether Kīnaʻu / Fumiko or Leilani / Sumiko marry before or after 1932.
 - Whether Julian ever learns in 1932 that Chiyo inferred his 1921 secret.
 - What Chiyo knows of the atomic seal.
+
+### CR-101 — The Donner chain: the file Julian reads and does not use (1906–1928)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- December 1906: Victoria has held back the Act of Settlement while the founder's eldest son could still claim the crown it will create, and says nothing of Donner in the renunciation bargain; Silas does not know she knows (D-1, D-7).
+- Silas never knows a true Donner report exists; he takes the blame for the 1888 restriction for his own reasons; only when he confesses in 1912 does he learn that she knew and did not use it, even in 1906 (D-1, D-8).
+- November 1907: in the regency's sealed papers Julian finds that Noe's file proves nothing, and finds the true report of October 1887 in Soberanes's own hand, Soberanes having dictated the false dispatch, witnessed by Daniel Vance alone; he tells no one; Silas never learns (D-2, D-6, D-8).
+- 1908–1909: the Bosnian lesson from the Donner file is approved as written (D-3).
+- 1921: "He has an answer, and does not give it"; he knows the Donner lie and the Petrograd ledger; she sees him stop and does not know what he held back; his three reasons stay out of the storyline (CR and CT-JULIAN only); OPEN-022-12 is closed (D-4, D-8).
+- 1928: before Victoria calls on Tate, Julian asks whether Tate knows why Silas came to Thalassia in 1912; she understands where he found it, when, and what he kept back; neither says more; at Sacramento neither she nor Tate mentions Donner (D-5, D-8).
+- CT-SILAS-CLAIMANT dies five years after the Act of Settlement he renounced (D-7).
+
+**Still open:**
+- Whether Harlan Tate was in the Donner hut in 1887.
 
 ### Author-approved editorial safeguards
 
