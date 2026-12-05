@@ -7236,7 +7236,11 @@ cr = "CR-081"
 section = 28
 quote = "Her audiences with Yamagata and with Ōkuma's cabinet produce revised demands in April without the fifth group, and China agrees without an ultimatum; the treaties are signed on 25 May."
 more_quotes = ["Japan and Pacifica undertake that the tariff revision of 1918 will reach an effective five per cent."]
-open = "Term not stated."
+conditions = [
+  "the January text's fifth group and its leases of farm land are dropped in April without an ultimatum, after Victoria's audiences with the genrō and the cabinet, with Kiyoshi's backing (CR-103)",
+  "the farm-land leases, initialled whole by China's negotiators early in April, are struck after Pacifica's minister tells the Waijiaobu that the Realm regards the revised text as fair and expects it signed; this is the minister's word, not a guarantee of the Realm (CR-103)",
+]
+open = "Term not stated. CR-103 sets out how the April text was reached; it adds no obligation of the Realm."
 
 [[commitment]]
 id = "C-1918-KHINGAN"
