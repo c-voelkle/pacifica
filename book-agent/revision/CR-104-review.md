@@ -1,7 +1,7 @@
 # Fresh-Context Canon & Integration-Readiness Review — `CR-104.md` (Revision 4)
 
 **Reviewed:** 5 December 2026. The reviewer worked in a separate session from the drafter. The candidate text was `CR-104.md` revision 4 at commit `c2c55d1` on `draft/cr-104`. It was checked against `master_storyline.md`, `character_bible.md`, `character_registry.json`, `commitments/data/ledger.toml`, `AGENTS.md`, `preflight.py` and `cr_facts.py`. The reviewer read the whole of `CR-104.md`, including the drafter's rationale in `A1.3`, not only the candidate storyline text.
-**Author disposition:** pending.
+**Author disposition:** accepted (5 December 2026, 16:01); all findings (`B1`, `S1`–`S4`, `M1`–`M9`, corrected `D-1`, and rebase onto `main` `d4a7797`) applied in Revision 5 (`D-8`) and verified resolved in `CR-104-review-2.md`.
 
 ## Verdict
 **Not ready to integrate yet.** There is one blocker (`B1`), four should-fixes (`S1`–`S4`) and a rebase. A short revision 5 can fix all of them. The structure, the `D-7` clockwork and Case C hold up.

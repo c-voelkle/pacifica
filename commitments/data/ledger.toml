@@ -3413,7 +3413,10 @@ owes = [
   { by = "ENTENTE", to = "JP", what = "repayment of Japan's lending to Russia from 1916 and to Britain and France from 1917" },
 ]
 secured_on = "from the end of 1916, the Allies' requisitioned foreign securities, many of them Pacifican bonds (the collateral loans)"
-conditions = ["In 1914 Pacifica's own savers carry the loans alone, Washington discouraging loans to belligerents."]
+conditions = [
+  "In 1914 Pacifica's own savers carry the loans alone, Washington discouraging loans to belligerents.",
+  "In autumn 1918 Julian stops new Treasury advances and new San Francisco syndicate issues for the Entente without cancelling any signed contract or embargoing already-funded shipments (APPROVED, CR-104).",
+]
 status = "CANON"
 cr = "CR-025"
 section = 30
@@ -3424,7 +3427,7 @@ more_quotes = [
   "In autumn 1918 Julian stops the Treasury's lending and the San Francisco syndicates' new issues for the Entente",
   "The peace leaves two financial systems: Union loans in Berlin, Vienna and Germany's eastern clients; Pacifican claims in London, Paris and Asia.",
 ]
-open = "No term, maturity or interest stated. New lending stops in autumn 1918 (PROPOSED), but the debt continues. The fate of Russia's share after Russia's collapse is not stated. Amounts are MODEL (CR-025: $8.5bn advances). Britain's part is funded in 1923 (C-1923-UK-FUNDING); France's intergovernmental Treasury share is funded in 1926/1929 over sixty-two years (C-1926-FR-DEBT-FUNDING, CR-094, MODEL ~$0.58bn by 1932, leaving private savers' bonds separate under L1435) and left uncut in 1932; Hoover's 1931 moratorium suspends war debts (C-1931-HOOVER-MORATORIUM)."
+open = "No term, maturity or interest stated. New lending stops in autumn 1918 (APPROVED, CR-104), without breaking signed contracts, while the existing debt continues. The fate of Russia's share after Russia's collapse is not stated (Krivoshein and Wrangel undertake to honour Russia's foreign debts, CR-104). Amounts are MODEL (CR-025: $8.5bn advances). Britain's part is funded in 1923 (C-1923-UK-FUNDING); France's intergovernmental Treasury share is funded in 1926/1929 over sixty-two years (C-1926-FR-DEBT-FUNDING, CR-094, MODEL ~$0.58bn by 1932, leaving private savers' bonds separate under L1435) and left uncut in 1932; Hoover's 1931 moratorium suspends war debts (C-1931-HOOVER-MORATORIUM)."
 
 [[commitment]]
 id = "C-1915-PARECCHIO-ACCORD"

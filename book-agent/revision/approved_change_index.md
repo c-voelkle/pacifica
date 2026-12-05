@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 102 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 103 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1876,6 +1876,20 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Victoria keeps a private journal from the regency onward, passing to the Thalassia archive after her death; the Legation's unnamed senior interpreter writes recollections in the 1920s that the Chronicler quotes uncorrected; the return to Honolulu without ceremony (D-16, D-17).
 - Victoria's brief private call on Viscount Kuroda Kiyotsuna with Chiyo's letter, without politics (D-6). No registry additions; Yamagata, Ōkuma, Katō, Inoue, Matsukata, Ōyama, Hara, Hioki and Ōura stay unregistered background (D-8).
 - Victoria lands at Yokohama on 20 March 1915 from Honolulu in the Japanese liner Tenyo Maru and sails home in the Shinyo Maru; the first audience is at Chinzansō; the Shimbashi house and the Legation's interpreter are never named; her journal is bound volumes in her own hand, English with Hawaiian (D-19).
+
+### CR-104 — Autumn 1918 and Federal Russia: two uses of one power, and the republic that locked the throne (1918–1932)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Promotes the opening of L1475 (through Ballin's 9 November suicide, leaving CR-043's Hague passage unchanged) to APPROVED: in autumn 1918 Julian stops new Treasury lending and new San Francisco syndicate issues for the Entente without breaking signed contracts, and offers food and relief credit under the food lever Hoover administers to the starving Central Powers for an armistice on the line then held—confirming the autumn 1918 wartime armistice offer that L2029 (CR-086) distinguishes from The Hague in 1919 (D-1, D-8).
+- Promotes L1548 to APPROVED: in the exact same weeks Julian decides the Russian war cannot stop at the Urals—two opposite uses of the same creditor power in one season, with Europe's peace freeing San Francisco credit, the Black Sea passage and, after the peace of 1919, the Baltic, and opening the post-armistice Odessa–Kyiv corridor to Alexander Krivoshein under the Hetman's protection and through him Pyotr Wrangel; Hara's Tokyo cabinet, Peking, the Senate and Victoria (who agrees Moscow must fall while reminding Julian once of his 10 September public word to Siberia) set the coalition terms (D-2, D-3).
+- Records the double-red-teamed 9–19 November 1918 operational clockwork (A1.3, D-7, D-9): pre-authorized standing orders with explicit non-preemption, ~6–7.5 hr Omsk–Thalassia round-trip window with Omsk CW wireless blizzard bypass and CR-078 Pacific cable/wireless spine, Volkov's pre-arranged banquet pretext and Mikhailov's timed sale, silent station-yard staging to floodlit checkpoints at 01:00–03:30 AM, Lee's dawn logistics hour with Kolchak and Knox's failed 08:00 scramble, sealed Thalassia inventory for Mikhailov's British copy never shown to Volkov's Russian court-martial, 16–18 hr Knox wire hold, Czech station perimeter, Boldyrev's Ufa–Omsk special train arriving 18–19 November, and Rome–Taranto/Brindisi–Japanese Second Special Squadron destroyer–Odessa–Kyiv envoy transport plus winter Tokyo/Senate negotiations.
+- Closes federal Russia's constitutional form in both open places—L1589 (1920–21) and L1907 (1930s, plus Unresolved #46 at L2202)—under Case C (D-4, D-5): turning White non-predetermination (nepredreshenchestvo) into the 1922 Federal Charter, Russia becomes a conservative federal republic with an elected State Duma, a Federal Council of the Lands, and Pyotr Wrangel as Chief of State, locking any future restoration behind a two-thirds vote of both chambers ratified by the federal lands; Maria Feodorovna and Nikolai Nikolaevich split the monarchist camp, both Maria Feodorovna and Wrangel disavow Grand Duke Kirill's August 1924 Coburg proclamation as Emperor, and after Maria Feodorovna (1928) and Nikolai Nikolaevich (1929) die the clause is a dead letter and federal Russia stands in the 1930s as a settled conservative federal republic under Wrangel, Kolchak and Premier Tereshchenko.
+- Amends C-1914-ENTENTE-LOANS in commitments/data/ledger.toml (preserving verbatim quotes unchanged), updates CT-JULIAN, CT-KAIULANI, CT-HOOVER, CT-PYOTR-WRANGEL, CT-ALEXANDER-KRIVOSHEIN, CT-MIKHAIL-TERESHCHENKO, CT-VASILY-BOLDYREV and CT-ALFRED-KNOX, and keeps Maria Feodorovna, Grand Duke Kirill, Grand Duke Nikolai Nikolaevich, Prince Max of Baden and Albert Ballin as unregistered historical background (D-6, D-9).
+
+**Still open:**
+- Exact name of the Russian premier between Krivoshein's 1921–1922 death in Moscow and Tereshchenko's late-1920s appointment (none needed for storyline integration).
+- Exact renewal interval of the Russian Chief of State's term under the 1922 Federal Charter (Wrangel renewed into 1932).
 
 ### Author-approved editorial safeguards
 
