@@ -1875,11 +1875,7 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - The cost to Japan's pride: Katō's constitutional humiliation and his 1924–26 Foreign Ministry lock; the unasked service in Peking as a favour Japan cannot repay (the tariff undertaking is part of Japan's price); the army's later Manchurian land charge; the nationalist slur on Kiyoshi, never answered (D-4, D-15).
 - Victoria keeps a private journal from the regency onward, passing to the Thalassia archive after her death; the Legation's unnamed senior interpreter writes recollections in the 1920s that the Chronicler quotes uncorrected; the return to Honolulu without ceremony (D-16, D-17).
 - Victoria's brief private call on Viscount Kuroda Kiyotsuna with Chiyo's letter, without politics (D-6). No registry additions; Yamagata, Ōkuma, Katō, Inoue, Matsukata, Ōyama, Hara, Hioki and Ōura stay unregistered background (D-8).
-
-**Still open:**
-- Chinzansō or Kōkian for the first audience
-- exact arrival day (about 20 March 1915) and the ships out and home
-- the Shimbashi house's name; the interpreter's name; the journal's form in the archive
+- Victoria lands at Yokohama on 20 March 1915 from Honolulu in the Japanese liner Tenyo Maru and sails home in the Shinyo Maru; the first audience is at Chinzansō; the Shimbashi house and the Legation's interpreter are never named; her journal is bound volumes in her own hand, English with Hawaiian (D-19).
 
 ### Author-approved editorial safeguards
 
