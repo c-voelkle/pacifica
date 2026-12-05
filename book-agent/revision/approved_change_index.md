@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 100 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 101 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1851,6 +1851,17 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - Whether Harlan Tate was in the Donner hut in 1887.
+
+### CR-102 — The arsenal: the unquestioned lead (1909–1932)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Withdraws CR-086's approved L1788 sentence stopping assembly in 1927 (Canon tension #1, Case B) and closes the open question "how many devices are assembled after 1927" (CR-049, CR-086): after 1927 the Works goes on assembling devices at a steady, unhurried pace, each design smaller and lighter than the last, held under the two keys; weapon design stays off the page (D-1, D-4, D-5).
+- MODEL: by August 1932 about a dozen devices are assembled, the two of 1927 among them, with metal for more in the sealed store (within CR-051's ~15 devices in all, two spent in 1924 and 1927), and the weapons have taken about a tenth of all the uranium mined (550 of ~6,100 tonnes; no workbook change) (D-1, D-3, D-5, D-6).
+- From 1928 the Council of the Seal sets each year the share of separated light uranium that goes to weapons, falling as the power stations grow; narrows CR-055's open proportion item while keeping the figure open (D-3, D-5).
+- Approves Julian's 1909 peacetime-industry motive (triage item 360) with the end that the Realm's lead in the weapon stand beyond question: the ore is worth buying up only if no one else can make the thing in numbers that matter (D-2, D-5).
+- Approves Julian's winter 1931–32 proposal of Article I (first sentence of triage item 747; remainder keeps PROPOSED) as serving a rule the cabinet keeps and never states: the Realm does not race, because no race is allowed to begin; the cabinet knows the rule and not the number, which stays behind the seal; the Realm holds more devices than any rival could build in a decade, and Article I stops the rivals while binding the Realm to nothing but the pledge (D-2, D-5, D-6).
+- Approves Langmuir's Article I argument with "with the Works still building behind it" and "only stays ahead of them" (while keeping his Szilárd/King/weak-joint replies PROPOSED), and replaces "abandon"/"abandoning" with "retire(s) for diffusion" at L1783 and L2019 (D-4, D-5, D-6).
 
 ### Author-approved editorial safeguards
 
