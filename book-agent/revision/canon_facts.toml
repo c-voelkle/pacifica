@@ -3037,3 +3037,10 @@ pattern = "Julian (?:is|was) half[- ]Hawaiian"
 message = "CR-100 / L934: Noe Ward is half-Hawaiian (New England father, Maui chiefly mother), so Julian is one-quarter Hawaiian and Kahekili is one-eighth Hawaiian"
 kind = "fact"
 source = "CR-100"
+
+[[person]]
+id = "CT-LYDIA-MERCER"
+aliases = ["Lydia Mercer", "Lydia Pruett"]
+born = 1859
+born_approx = true
+source = "CR-105"
