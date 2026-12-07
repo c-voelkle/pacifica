@@ -78,6 +78,10 @@ id = "UK"
 name = "Britain"
 
 [[party]]
+id = "IE"
+name = "Irish Free State (Dominion from 1922; Free State legation at Thalassia from 1926–27)"
+
+[[party]]
 id = "LONDON"
 name = "London bondholders and lenders"
 
@@ -3738,6 +3742,7 @@ conditions = [
   "The retrenchment's eleven (1974–75 to 1984–85; MODEL) fall on the deposit of the King's ratification of the retrenchment treaty.",
   "The signature's four (1934–35 to 1937–38; MODEL) fall only when the King's ratification of both the Final Act and the retrenchment treaty has been deposited.",
   "The suspended annuity of 1931–32 is written off on the day of signature, 1 August 1932.",
+  "Britain's 15 June 1927 semi-annual gold-dollar instalment is paid on time under the Reserve Bank's May 1927 ninety-day sterling standby (C-1925-UK-STERLING-CREDIT, CR-106).",
 ]
 
 [[commitment]]
@@ -3969,7 +3974,10 @@ status = "APPROVED"
 cr = "CR-046"
 section = 31
 quote = "It is a promise of credit to whatever government sits in Omsk on 19 November, drawn on a British account; two copies were made, the mission's and the finance minister's."
-open = "Never in force. The finance minister's copy is sold to the Pacifican paymaster on 17 November 1918 and shown to Churchill in June 1927; the account is the Petrograd account (CR-046). Amount not stated."
+more_quotes = [
+  "initialled by Knox's liaison officer, Captain Leo Steveni,",
+]
+open = "Never in force. The finance minister's copy is sold to the Pacifican paymaster on 17 November 1918 and shown to Churchill in June 1927; the account is the Petrograd account (CR-046). CR-106 promotes Captain Leo Steveni's initialling from PROPOSED to APPROVED. Amount not stated."
 
 [[commitment]]
 id = "C-1920-COPENHAGEN"
@@ -4012,8 +4020,9 @@ more_quotes = [
   "The review is withdrawn: Pacifica stays operator, the navy takes a fixed allowance at Batum at market price, and London stops looking.",
   "shares Baku with Britain",
   "Royal Navy destroyers under Admiral Sir Osmond Brock halt two loaded Pacifican-flagged Batum oil tankers inside the Dardanelles",
+  "In the same weeks the cipher room's intercepts show the Admiralty's Batum orders and the Foreign Office's Baku instructions moving in step while the City pulls out of Tokyo, and Julian reads them as a cabinet that has seen its chance in Japan's panic and means to take Baku while Thalassia's money is tied up in Tokyo, and he gives Kashevarov leave to show a sheet.",
 ]
-open = "The storyline names the 1927 review as the seventh-year review, which puts the agreement in 1920; it is otherwise carried in the Treaty of Harbin (C-1921-HARBIN). CR-096 (D-3a, APPROVED): during the September 1922 Chanak standoff Royal Navy destroyers briefly halt two loaded Pacifican-flagged Batum tankers inside the Dardanelles before lifting the hold, and the Admiralty's grudge from those forty-eight hours feeds into the spring 1927 Baku review. Term, royalties and the size of the navy's allowance are not stated."
+open = "The storyline names the 1927 review as the seventh-year review, which puts the agreement in 1920; it is otherwise carried in the Treaty of Harbin (C-1921-HARBIN). CR-096 (D-3a, APPROVED): during the September 1922 Chanak standoff Royal Navy destroyers briefly halt two loaded Pacifican-flagged Batum tankers inside the Dardanelles before lifting the hold, and the Admiralty's grudge from those forty-eight hours feeds into the spring 1927 Baku review. CR-106 (D-2, D-3, APPROVED): links the spring 1927 cipher-room intercepts of Britain's Batum and Baku traffic to Julian's leave to Kashevarov to show a sheet, ending the review in June. Term, royalties and the size of the navy's allowance are not stated."
 
 [[commitment]]
 id = "C-1921-KARS"
@@ -5070,14 +5079,18 @@ from = 1927
 owes = [
   { by = "UK", to = "PAC", what = "waives Britain's own colonial nationality clause in Bahrain and Kuwait for the Pacifican company; consents to an enlarged American group in Mesopotamia" },
   { by = "PAC", to = "US", what = "joins the Union's group in Mesopotamia rather than displacing it; keeps the Red Line agreement of 1928 as a shared discipline" },
+  { by = "PAC", to = "UK", what = "Reserve Bank renews the Bank of England's gold credit on ordinary terms (C-1925-UK-STERLING-CREDIT); Thalassia publishes nothing from the Petrograd file, respects British political residency in the Gulf and takes no position on Ulster" },
 ]
-status = "PROPOSED"
-cr = "CR-053"
+status = "APPROVED"
+cr = "CR-053, CR-106"
 section = 33
 quote = "The settlement of 1927 carries two quiet terms: Britain waives the sheikhdoms' nationality clause for the Pacifican company, and consents to an enlarged American group in Mesopotamia."
-more_quotes = ["Pacifica joins the Union's group there rather than displacing it, and the trust keeps the Red Line agreement of 1928 as a shared discipline."]
-label_note = "The British terms are PROPOSED (CR-053); joining the Union's group, keeping the Red Line, and the CR-096 split/exit rules carried in C-1928-RED-LINE and C-1926-GULF-OIL-OPTIONS are APPROVED."
-open = "CR-096 clarifies that Britain's 1927 waiver clears only Britain's colonial nationality clause in Bahrain and Kuwait, while C-1928-RED-LINE carries the 1/3 Pacifican (~7.92%) / 2/3 Union majors (~15.83%) Mesopotamian split (crude at cost proportional to equity; MODEL ~$8m stake) and Bahrain's July 1928 offer-and-declination + Gulbenkian override exit."
+more_quotes = [
+  "Pacifica joins the Union's group there rather than displacing it, and the trust keeps the Red Line agreement of 1928 as a shared discipline.",
+  "The gusher at Baba Gurgur near Kirkuk in mid-October turns Mesopotamia's oil from a promise into a field, and Washington presses at once for its companies' place; London, already conceding to Thalassia, lets the enlarged group in rather than face both at the table.",
+  "In return the Reserve Bank renews the Bank of England's gold credit on ordinary terms, and Thalassia publishes nothing from the Petrograd file, respects British political residency in the Gulf and gives London the one assurance it asks about Ireland, that Pacifica takes no position on Ulster.",
+]
+open = "Promoted from PROPOSED to APPROVED by CR-106 (D-9, D-17), paired with the mid-October Baba Gurgur gusher and the renewal of C-1925-UK-STERLING-CREDIT across late October and November 1927. CR-096 clarifies that Britain's 1927 waiver clears only Britain's colonial nationality clause in Bahrain and Kuwait, while C-1928-RED-LINE carries the 1/3 Pacifican (~7.92%) / 2/3 Union majors (~15.83%) Mesopotamian split (crude at cost proportional to equity; MODEL ~$8m stake) and Bahrain's July 1928 offer-and-declination + Gulbenkian override exit."
 
 # ---------------------------------------------------------------------------
 # CR-057: the economic order (integrated 6 November 2026)
@@ -8956,3 +8969,78 @@ more_quotes = [
   "The test arrives in 1930–1931 when Reza Shah quietly asks Thalassia for coastal guns, patrol boats and military advisers alongside a northern Persian oil concession; Julian refuses all three to keep Harbin and Pacifica's no-concession rule intact. Reza Shah freezes new Pacifican railway contracts in anger, yet Thalassia never touches Bank Melli's San Francisco balances or expels the Carquinez students.",
 ]
 open = "Reza Shah's autumn 1932 Anglo-Persian royalty crisis and post-1932 Persian clearing or Final Act accession remain OPEN."
+
+# ---------------------------------------------------------------------------
+# CR-106: the 1927 confrontation (integrated 7 December 2026)
+# ---------------------------------------------------------------------------
+
+[[commitment]]
+id = "C-1925-UK-STERLING-CREDIT"
+name = "1925 Bank of England gold stabilization credit"
+kind = "loan"
+parties = ["PAC", "UK"]
+from = 1925
+renewals = [1927]
+ended = 1931
+ended_by = "Britain leaves gold in September 1931 rather than ask San Francisco for more credit"
+owes = [
+  { by = "PAC", to = "UK", what = "two-year gold stabilization credit from the Reserve Bank backing sterling's 1925 return at the old parity; held to a rolling ninety-day standby from May 1927 until renewed on ordinary terms after the autumn 1927 settlement" },
+  { by = "UK", to = "PAC", what = "gold-standard convertibility and ordinary credit terms; sterling remains convertible until London exits gold in September 1931" },
+]
+can_end = [
+  { who = "PAC", how = "Reserve Bank may decline automatic renewal at maturity (exercised May 1927) or withdraw the credit" },
+  { who = "UK", how = "leaves gold on 21 September 1931 rather than seek further credit" },
+]
+status = "APPROVED"
+cr = "CR-106"
+section = 33
+quote = "Written for two years in the spring of 1925, the facility falls due in May 1927, weeks before Britain's gold-dollar instalment of 15 June, and the Reserve Bank declines to renew it automatically: it holds London to a rolling ninety-day standby until the confrontation is settled that autumn."
+more_quotes = [
+  "Its gold credit to the Bank of England can be withdrawn, and London knows it through every year of the confrontation.",
+  "In return the Reserve Bank renews the Bank of England's gold credit on ordinary terms",
+  "The return rests on that credit, and in September 1931 London leaves gold rather than ask San Francisco for more of it.",
+]
+open = "Exact principal and interest rate are not stated (parallels the Gold Standard Act 1925 two-year exchange credit window). After September 1931 the facility's work is done (CR-084)."
+
+[[commitment]]
+id = "C-1925-IE-SHANNON"
+name = "Shannon hydroelectric scheme at Ardnacrusha (1925–1929)"
+kind = "concession"
+parties = ["ESTATES", "PAC", "IE"]
+from = 1925
+owes = [
+  { by = "ESTATES", to = "IE", what = "builds the Ardnacrusha hydroelectric scheme on the Shannon (1925–1929) to Pacifica's 60-cycle AC standard instead of Siemens" },
+  { by = "PAC", to = "IE", what = "Pacifican credit financing the Shannon scheme" },
+  { by = "IE", to = "PAC", what = "contract award and repayment on Pacifican credit; Free State electrical equipment standards follow 60-cycle AC from 1929" },
+]
+status = "APPROVED"
+cr = "CR-106"
+section = 33
+quote = "In 1925 W. T. Cosgrave's Irish Free State gave the hydroelectric scheme at Ardnacrusha to Pacifica's power estate instead of Siemens, on Pacifican credit and at sixty cycles; the next year Britain's Electricity Act fixed its own new grid at fifty."
+more_quotes = [
+  "When the station lights the Free State in 1929, Irish motors, transformers and lamps will be bought to Pacifican standards for a generation, and British electrical makers are shut out of the market next door.",
+]
+open = "Integrates CR-058 IR-3 (approved 5–6 November 2026) and CR-106 W1 (D-17). Contract amount and repayment schedule are not stated."
+
+[[commitment]]
+id = "C-1927-IE-CREDIT-LINE"
+name = "1927 San Francisco banks' standing commercial credit line to Dublin"
+kind = "loan"
+parties = ["SANFRANCISCO", "IE"]
+from = 1927
+owes = [
+  { by = "SANFRANCISCO", to = "IE", what = "standing commercial credit line to the Irish Free State on ordinary terms, arranged with Thalassia's knowledge and no Reserve Bank money" },
+  { by = "IE", to = "SANFRANCISCO", what = "repayment on ordinary commercial terms" },
+]
+conditions = [
+  "Zero Reserve Bank money; commercial syndicate facility only.",
+  "No arms go to Ireland, and Thalassia takes no position on Ulster (assured to London in C-1927-UK-OIL-TERMS).",
+]
+status = "APPROVED"
+cr = "CR-106"
+section = 33
+quote = "In the summer of 1927 San Francisco banks, with Thalassia's knowledge, agree a standing commercial credit line with Dublin on ordinary terms, so London knows the Free State could hold out in any squeeze."
+more_quotes = [
+  "No arms go to Ireland, and Thalassia says nothing about Ulster.",
+]
+open = "Integrates CR-058 IR-5 (approved 5–6 November 2026) and CR-106 D-4/D-16. Facility ceiling and term are not stated."

@@ -102,6 +102,8 @@ She continues as dowager diplomat until her 1921 renunciation after the Altai co
 
 **APPROVED — CR-105:** Through Soberanes's true Donner report she learns what the inland command will and will not do, and holds that paper like a marker never called. In December 1906 she puts the renunciation bargain to Silas (saying only true things and offering Abigail's chapel; whether in person or by letter stays OPEN), and the reader of faces can read no tell on her.
 
+**APPROVED — CR-106:** In spring 1927 tells her old court diplomat Curtis Piʻehu Iaukea (`CT-CURTIS-IAUKEA`) to take the Concord's common Foreign ministry so that her own man holds the unlawful seat, and her 1928 Act of Indemnity covers his acts (`L1751`). At eighty-eight in Honolulu in October 1927 she says nothing in public about the seal, writes in her private journal (`CR-103`), and tells Julian coldly when he comes home that he has broken her term a year early only to set another, and that she will not live to see it end—keeping the quarrel out of her work for the Concord's Senate consent (`L1761`, closing `CR-051` Unresolved #31).
+
 ### CT-LOST-SON — Kalanimoku, the lost son of Elias and Victoria
 **Status:** Name and parentage approved by CR-018 A6; birth, character, deed and death approved by CR-098. **Born:** March 1860; **died:** 10 May 1877 at Hilo, aged seventeen.
 
@@ -171,6 +173,8 @@ In 1931 he uses oil, transport and gold leverage against the Manchurian plot. Th
 **APPROVED — CR-103:** In February 1915 he sends Victoria to Tokyo as his envoy, with an instruction to strike the farm-land leases in South Manchuria and Eastern Inner Mongolia from the Demands and no reason given. His reason is the provisioner's: Manchuria's acres kept Chinese and open to Pacifican contracts. She does not ask. Afterwards he thanks her in a two-sentence cable drafted by the Foreign Office and does not ask her to Thalassia.
 
 **APPROVED — CR-104:** In autumn 1918 he executes two opposite uses of the same creditor-and-provisioner power in one season: stopping new Treasury lending and new San Francisco syndicate issues for the Entente without breaking signed contracts while offering food and relief credit—under the food lever Hoover administers—to the starving Central Powers for the 11 November armistice, and in the exact same weeks deciding the Russian war cannot stop at the Urals on the freed credit, Black Sea passage (and, after the peace of 1919, the Baltic) and the Odessa–Kyiv channel to Krivoshein and Wrangel. From Thalassia over 9–19 November 1918 he steers the Omsk counter-coup via pre-authorized non-preemption standing orders so the Ufa Directory survives to pass its lawful signature to Wrangel—planting the contradiction that breaks his 10 September Siberian word a year later.
+
+**APPROVED — CR-106:** In spring 1927 reads the General Staff cipher room's overseas intercepts of the Admiralty's Batum orders and the Foreign Office's Baku instructions moving in step while the City pulls out of Tokyo as a British cabinet using Japan's panic to take Baku while Thalassia's money is tied up in Tokyo, and gives Kashevarov leave to show a sheet (`L1756`). Appoints Colonel Curtis Piʻehu Iaukea (`CT-CURTIS-IAUKEA`) as the Concord's first Common Foreign Minister (1927–31, countersigned by Tokyo) and Princess Kaʻiulani when Iaukea retires at seventy-five (`L1742`, `L1888`). Watches the mid-October 1927 sea demonstration from Pacifica's flagship beside Prince Chichibu aboard Japan's (`L1761`), announces the Tokyo atomic station (`L1795`), opens the 1908–09 seal with Martin Lee in the days after (`L1761`), and takes Victoria's cold private rebuke in Honolulu for breaking her twenty-year term a year early only to set another to 1947 (`L1761`).
 
 ### CT-CALEB — Caleb Vance
 **Status:** Core relationship approved; ending retained provisionally. **Born:** early nineteenth century, exact year unresolved. **Death:** Autumn 1887 Donner Pass standoff, with no civil war under CR-016. CR-022 resolves the shooter: Silas aims at Soberanes and Caleb dies in his place.
@@ -404,6 +408,8 @@ He is not merely a vehicle for accurate historical exposition. His understanding
 **CR-068 (APPROVED 15 November 2026, local labels retained):** His Lincoln is adversarial in judgment and never in fact; he judges by declared terms; his blind spot is consent as procedure. He writes the Comparison of Thorne and Lincoln.
 
 **CR-091 (APPROVED 29 November 2026):** Receives Jack Vance's copper-bound parcel in 1932 containing the 1921 Altai safe-conduct, Pepelyaev's Siberian ribbon and the siding ledger, which join the Petrograd account inside the sealed copper cylinders.
+
+**APPROVED — CR-106:** Receives the complete Petrograd file (Moscow bank-ledger pages, Dzerzhinsky's dispatch case, and Mikhailov's sheet) from Pavel Kashevarov in the spring of 1932 for the sealed copper cylinders (`L2069`, closing `CR-046` Open #8).
 
 ### CT-KEAWE — Keawe Kahananui, environmental engineer
 **Status:** Biography, environmental programme and 1932 settlement approved by CR-020 B7 and section E. **Born:** 1895, Hilo. **Background:** Hapa; Hawaiian harbour-pilot father and a Japanese-Pacifican maternal family farming taro and sugar in Waimanu Valley.
@@ -1156,6 +1162,8 @@ His enjoyment of the outdoors is real, even when court publicity turns it into e
 
 **Desire:** Earn recognition through useful experience and field competence while representing Japan with dignity. **Contradiction:** A freely chosen Pacifican life becomes a political image others want to control. **Voice/POV:** Attentive to routes, weather, pace, companions and local knowledge; formality returns when he represents his brother. Guides and companions have agency beyond serving a prince’s reputation. **Open:** Particular decorations, climbs, companions, private exchanges and unprovided appointment dates; the resident identity, Pacifican orientation and career direction are settled.
 
+**APPROVED — CR-106:** Represents Emperor Shōwa aboard Japan's flagship beside Julian at the mid-October 1927 open-ocean sea demonstration (`L1761`), respecting canon's rule that a reigning *Tennō* stays in Japan (`L1816`).
+
 ## CR-027 — Additional Hawaiian figures and proposed estate personnel
 
 Historical people’s Pacifican acts below are fictional. PROPOSED membership is not an appointment.
@@ -1200,6 +1208,8 @@ APPROVED — CR-043 P2–P4: at The Hague in 1918–19 she is Mediator for the A
 
 **APPROVED — CR-100:** Fifty-six on 1 August 1932; mentors Julian and Chiyo's eldest daughter Kīnaʻu / Fumiko (`CT-KINAU-FUMIKO`) as an examined Foreign Office officer and bilingual aide, even as Senate and Bench purists invoke CR-037's anti-clique spirit against a Sovereign's daughter inheriting the ministry seat itself.
 
+**APPROVED — CR-106:** Succeeds retiring Common Foreign Minister Colonel Curtis Piʻehu Iaukea (`CT-CURTIS-IAUKEA`, seventy-five) in the autumn of 1931 (`L1742`, `L1888`).
+
 ### CT-HERMAN-HOLLERITH — Herman Hollerith
 **Status:** proposed_office_of_public_measures (CR-027, CR-049).
 
@@ -1227,6 +1237,8 @@ PROPOSED — CR-027 A22/B6: Recruited from Edison to provide film for the Five�
 Born at Fond du Lac in 1856 (*hist.*). He leaves school at sixteen, drives mules for a boundary survey and then works for Pacifica's state survey, which from 1876 maps California's anticlines; its geologists teach him to read rock. In the 1880s he mines at Kingston, New Mexico, marries Carrie Louella Wilkins there in 1883 and makes a friendship with Albert Fall that never becomes a transaction. He reaches Los Angeles about 1890 as a wildcatter after the survey has found the city field; his gift is selling, and the railways' fuel contracts, the Santa Fe's among them, make him the largest independent beside the trust. Invited to Mexico in 1900 by A. A. Robinson of the Mexican Central, he brings in El Ébano (1901) under the Mexican Petroleum Company and Cerro Azul No. 4 (February 1916) under Huasteca; Pan American carries his crude through the canal. From about 1896 he sits in the Senate for Los Angeles as the voice of the independents against the trust. **APPROVED — CR-058-R1:** about 1907, when Turner reaches sixty-eight, the Five bring the critic inside: he takes Turner's seat (naval construction, heavy industry and the champions) and holds it until he reaches sixty-eight in 1924, keeping the ownership of his companies and giving up their management, to Canfield until Ned is old enough. In 1917, as one of the Five, he must enforce Article 27 on his own company, and does, furious. Thalassia overrules him again in 1925, the year after he leaves the seat: he may not take Lago, because Venezuela must stay the Union's own source. In return his company is the Pacifican company in Peru (CR-053: Lobitos and the northern concessions International Petroleum does not hold), with the Union's reciprocal fifth. Lago's refusal is PROPOSED. Huasteca's heavy crude goes to the Union's Atlantic coast on long contracts with no political termination clause. Pan American's concessions cannot pass to foreign control, so it is never sold abroad. He pays the royalty on every barrel from the fields he wins at auction, and resents it. His money for the Irish republic in 1919–1921, from one of the Five while Britain is inside the coalition, is a private embarrassment Thalassia tolerates and Victoria holds against him, and later in the 1920s a public instrument against Britain (deferred to a later CR). No bribe: Elk Hills is the navy's reserve and the Office makes a quiet cash loan unthinkable. Ned lives and takes over the business in the 1930s. Doheny dies in 1935, beyond the book's horizon, and his name goes on a petroleum school at Carquinez.
 
 **Character use:** More successful and less criminal than the historical man: the drive and the luck without the corruption.
+
+**APPROVED — CR-106:** From 1927 Edward Doheny and the Pacifican Irish openly carry Éamon de Valera's private fundraising for the *Irish Press*, with no Pacifican state money (`CR-058` `IR-4`, `L1758`).
 
 ### CT-GIANNINI — Giannini, proposed successor
 **Status:** proposed_five_successor (CR-027).
@@ -1638,15 +1650,19 @@ Ivan Adrianovich Mikhailov, born in a convict prison, the son of a revolutionary
 
 **Character use:** The cleverest man in every room until he meets the one who holds the money. Charming, quick and unrepentant; never at the scene. His scenes: the railway car on 17 November; the refusal at Harbin; the hour with Julian in 1921.
 
+**APPROVED — CR-106:** London's late-1927 approach to Volkov in Harbin travels by SIS personal courier, outside the overseas diplomatic and naval circuits Pacifica's cipher room reads, so Thalassia misses the activation that leads to Mikhailov's January 1928 killing (`L1814`).
+
 ### CT-PAVEL-KASHEVAROV — Pavel Kashevarov
 
 **Status:** Invented; CR-045, APPROVED (31 October 2026; name OPEN); CR-046.
 
-Pavel (Paul) Kashevarov, born about 1884 at Sitka, a Creole of Russian and Alutiiq descent, Orthodox and Russian-speaking, a Pacifican since 1867. PROPOSED: of the family of the navigator A. F. Kashevarov (**VERIFY**), who charted the Alaskan coast for the Russian-American Company and died a Russian general. The Reserve Bank's paymaster at Omsk from 1918, to whom the Kazan gold escrow at Chelyabinsk answers. He outplays Mikhailov over the gold, has the Czech search called off, buys the coup on 17 November and wires Julian, and reads Mikhailov's Harbin reports before London does. In April 1920, auditing the Moscow bank ledgers, he recognises the Petrograd account from Mikhailov's sheet (PROPOSED). Stalin's offer of 1921 reaches him. In June 1927, as head of the Reserve Bank's Russian department, he lays one sheet before Churchill, knowing it names Mikhailov; Julian is not told what it costs. His warning reaches Harbin later than it could have, and Mikhailov's ledger comes to him. He gives the whole Petrograd file to the Chronicler.
+Pavel (Paul) Kashevarov, born about 1884 at Sitka, a Creole of Russian and Alutiiq descent, Orthodox and Russian-speaking, a Pacifican since 1867. PROPOSED: of the family of the navigator Major-General Alexander Filippovich Kashevarov (1809–1870, retired in the mid-1860s; historical check closed by CR-106), who charted the Alaskan coast for the Russian-American Company and died a Russian general. The Reserve Bank's paymaster at Omsk from 1918, to whom the Kazan gold escrow at Chelyabinsk answers. He outplays Mikhailov over the gold, has the Czech search called off, buys the coup on 17 November and wires Julian, and reads Mikhailov's Harbin reports before London does. In April 1920, auditing the Moscow bank ledgers, he recognises the Petrograd account from Mikhailov's sheet (PROPOSED). Stalin's offer of 1921 reaches him. In June 1927, as head of the Reserve Bank's Russian department, he lays one sheet before Churchill, knowing it names Mikhailov; Julian is not told what it costs. His warning reaches Harbin later than it could have, and Mikhailov's ledger comes to him. He gives the whole Petrograd file to the Chronicler.
 
 **Character use:** A ledger-keeper who sees Mikhailov's game because it is his own: a provincial, half an outsider, faster than his superiors. The one man on the Pacifican side who knows the full cost of the Omsk night. The storyline gives no verdict on him.
 
 **APPROVED — CR-057:** In the winter of 1931–32 he tells the Reserve Bank's board what printing does: he watched Mikhailov's treasury print Siberia's money away in the autumn of 1918, until the Kazan gold and Pacifican credit stopped it. His testimony carries the board's refusal to issue beyond its cover.
+
+**APPROVED — CR-106:** Acts on Julian's spring 1927 leave to show a sheet (`L1756`). The historical `VERIFY` on Major-General Alexander Filippovich Kashevarov (1809–1870, Kodiak-born Creole Russian-American Company navigator who charted Northwest Alaska in 1838 and retired a major-general of the Corps of Fleet Navigators in the mid-1860s) is closed (`D-11`), while Pavel's given name stays `OPEN` and `L1542`'s great-uncle sentence keeps its `PROPOSED — CR-045` label. Because London's SIS couriers to Harbin never pass over the overseas diplomatic and naval circuits Pacifica's cipher room reads, Thalassia misses the approach to Volkov—leaving `CR-045`'s verdict-free ambiguity on Kashevarov's own delay intact (`L1814`). Hands the complete Petrograd file to the Chronicler in the spring of 1932 (`L2069`, closing `CR-046` Open #8).
 
 ### CT-MARIA-GRISHINA-ALMAZOVA — Maria Grishina-Almazova
 
@@ -1690,13 +1706,17 @@ Secretary of State for War 1919–21 and Chancellor of the Exchequer 1924–29 (
 
 **APPROVED — CR-051:** In 1926 his Treasury, on Lindemann's advice, declines the separation factory Fowler's memo calls for. In the autumn of 1927 he sees the column of water in the newsreels; the memo is in his own files.
 
+**APPROVED — CR-106:** Faces the Reserve Bank's May 1927 ninety-day sterling credit standby ahead of Britain's 15 June gold-dollar instalment (`L1709`, `C-1925-UK-STERLING-CREDIT`). His June 1927 Treasury meeting with Kashevarov—ignorance of the 1920 Copenhagen gold and recognition of Victoria's 1920 cathedral snub—is promoted from `PROPOSED` (`L1758`), as is his 1928 Treasury funding for Britain's separating works after watching the autumn 1927 newsreel with Fowler's 1926 memo in his files (`L1721`, `L1763`).
+
 ### CT-SAMUEL-HOARE — Samuel Hoare
 
-**Status:** Historical person in alternate history; CR-046 (PROPOSED).
+**Status:** Historical person in alternate history; CR-046, CR-106 (APPROVED, 7 December 2026).
 
 Head of British intelligence in Russia in 1916–17 and Secretary of State for Air in Baldwin's cabinet, 1924–29 (*hist.*). His station keeps the Petrograd account. Named by the Chronicler; not on the page in 1927. (*Hist.:* he wrote that Russian rightists tried to frame the British for Rasputin's murder.)
 
 **Character use:** One line in MacDonald's committee of six in May 1932 (CR-084); otherwise off the page.
+
+**APPROVED — CR-106:** Promoted from `PROPOSED` (`CR-046` `P8`, `L1758`): his Petrograd station kept the account, and he sits in Baldwin's 1927 cabinet as Secretary of State for Air.
 
 ### CT-KAMO — Kamo
 
@@ -1708,11 +1728,13 @@ Simon Ter-Petrosian, "Kamo" (1882–1922), who led the Tiflis bank robbery of 19
 
 ### CT-LEO-STEVENI — Leo Steveni
 
-**Status:** Historical person in alternate history; CR-046 (PROPOSED).
+**Status:** Historical person in alternate history; CR-046, CR-106 (APPROVED, 7 December 2026).
 
 Leo Steveni (1893–1972), with the British military mission in Petrograd from 1915 and Knox's liaison officer at the White Army's Omsk headquarters from November 1918 to November 1919 (*hist.*; King's College London, Liddell Hart Centre). PROPOSED: he initials the Omsk promise of credit, carrying the Petrograd account east.
 
 **Character use:** Off the page.
+
+**APPROVED — CR-106:** Promoted from `PROPOSED` (`CR-046` `P11`, `L1756`): Knox's liaison officer at Omsk who initialled the November 1918 British mission promise of credit shown to Churchill in June 1927 (`C-1918-OMSK-PROMISE`).
 
 ## CR-048 — the rump Confederacy and the long emergency (31 October 2026)
 
@@ -1949,6 +1971,8 @@ Historical people in alternate careers; no invented scientists are added.
 
 **Voice:** Laconic, exact about dates, never raises his voice; a man who measures a promise by whether it was kept.
 
+**APPROVED — CR-106:** His White Bluffs cooling-time refusal under the Wanapum compact pushes the 1927 sea demonstration by one month from September to mid-October 1927—after Baku is settled and in the weeks London is deciding Gulf and Mesopotamian oil (`L1723`)—before he retires after the shot (`L1761`).
+
 ### CT-MICHAEL-OSHAUGHNESSY — Michael Maurice O'Shaughnessy, civil engineer
 **Status:** Historical person in alternate history (CR-051, APPROVED).
 
@@ -1962,6 +1986,8 @@ Historical people in alternate careers; no invented scientists are added.
 **APPROVED — CR-051:** Born in Honolulu in 1886, part-Hawaiian; trained at Pacifica's own naval school. He is the Works' naval ordnance officer from 1922, arms the device on the Black Rock Desert in May 1924 and at sea in 1927: Julian's choice for the sea is a Native Hawaiian. **Open:** his later career; scenes.
 
 **Voice:** Careful, formal on duty, warm off it.
+
+**APPROVED — CR-106:** Arms the single uranium device and fires it by wireless at the mid-October 1927 open-ocean demonstration (`L1761`).
 
 ### CT-RALPH-FOWLER — Ralph Fowler, theoretical physicist (Cambridge)
 **Status:** Historical person in alternate history (CR-051, APPROVED).
@@ -1977,12 +2003,16 @@ Historical people in alternate careers; no invented scientists are added.
 
 **Voice:** Assured, sardonic, certain of what cannot be done.
 
+**APPROVED — CR-106:** The autumn 1927 sound newsreel of the sea demonstration overturns his 1926 refusal of Fowler's separation-factory memo, leading Churchill's Treasury to begin funding Britain's separating works in 1928 (`L1721`, `L1763`).
+
 ### CT-HENRY-TIZARD — Henry Tizard, scientist (Department of Scientific and Industrial Research)
 **Status:** Historical person in alternate history (CR-051, APPROVED).
 
 **APPROVED — CR-051:** Born in 1885; at the Department of Scientific and Industrial Research from 1920. After the Tribune's story of 1922 he reads the Office's tables, sees that the nitrogen output fell after the war and the power did not, keeps the file open and asks for river-water samples below the Tuolumne; the samples of 1923 show nothing and the file closes. In May 1924 he reopens it and asks Cambridge what such a device would need, which sets Fowler to work. **Open:** scenes.
 
 **Voice:** Methodical, open-minded, a reader of other people's tables.
+
+**APPROVED — CR-106:** Vindicated alongside Ralph Fowler when the autumn 1927 sea demonstration newsreel reaches London and Churchill's Treasury funds Britain's separating works from 1928 (`L1721`, `L1763`).
 
 ### CT-OTTO-VON-BAEYER — Otto von Baeyer, physicist (Berlin)
 **Status:** Historical person in alternate history (CR-051, APPROVED).
@@ -2618,6 +2648,8 @@ Succeeds Rafael Soberanes in 1915 at Carquinez, on the Five (Polytechnic and Gen
 
 **Voice & compass:** Unhurried, dry, unshakeable in confrontation, speaking in axle loads, coal tonnage and institutional margins; Provisioner × Bench. [Design note — off-page: Belbin Monitor Evaluator (ME) + Coordinator (CO); composed executive gravity.]
 
+**APPROVED — CR-106:** Opens the 1908–09 atomic seal beside Julian on Oʻahu in the days of the mid-October 1927 sea demonstration and witnesses the re-sealing of Part II to the autumn of 1947 (`L1761`).
+
 ### CT-GRACE-WONG — Grace Wong (Wong Siu-lan), Cantonese opera and cinema star
 **Status:** APPROVED — CR-091 (`D-10`). **Born:** c.1878, San Francisco, California. **Name:** Grace Wong (*Wong Siu-lan*, 黃小蘭).
 
@@ -2717,6 +2749,8 @@ Hawaiian *aliʻi*, Collector General of Customs and Victoria's roving court dipl
 Between 1896 and 1903 (ages 41–48), serves as young **Julian Thorne's** (`CT-JULIAN`, ages 10–17) diplomatic **Chiron**, sharpening Julian's political craft through two methods: traditional Hawaiian silent observation behind real Regency meetings (*nānā ka maka, hoʻolohe ka pepeiao, paʻa ka waha* — *"Don't tell me what the Queen wanted. Tell me what the other man couldn't afford to carry home to his parliament"*), and diplomatic French drilled through archived legation post-mortems (Varigny's 1869 Russian treaty files, Elias's 1876 Madrid purchase, and Iaukea's own 1883 Moscow/St. Petersburg and 1884 Tokyo dispatches), teaching Julian St. Petersburg's habit of treating early concessions as weakness and Meiji officials' separation of public stance (*tatemae*) from unspoken intent (*honne*). Directly equips Julian both for his incognito 1904 Unsan parleys and for his 1908–13 European court mediations.
 
 **Voice:** Urbane, multilingual (*ʻŌlelo Hawaiʻi*, English, diplomatic French), patient and razor-sharp on what a foreign minister cannot afford to carry home to his parliament.
+
+**APPROVED — CR-106:** Serves as the Concord's first Common Foreign Minister from spring 1927 to the autumn of 1931 (`L1742`, `L1888`, closing `CR-084` `L2208` and `CR-086` `L2212`). Drafted at seventy-one outside `CR-038`'s Realm age-of-sixty-eight rule (countersigned by Tokyo's prime minister), he accepts only after asking Victoria, who tells him to take the ministry so that her own man holds it; the 1928 Act of Indemnity covers his acts (`L1751`). Trusted in Tokyo since 1884 and at Victoria's court for more than forty years, he stewards the quiet autumn 1927 settlement with Britain and the Concord's first four years before retiring at seventy-five in autumn 1931, when Julian names Princess Kaʻiulani (`CT-KAIULANI-CLEGHORN`) in his place.
 ## CR-093 — Korea: the sovereign peninsula (1 December 2026)
 
 Historical persons in alternate history (CR-093 `E`, `D-1`, `D-9`). Itō Hirobumi stays in the background without an ID (CR-090 `D-4`). Kim Hwal-lan (Helen Kim), Na Un-gyu, Kim Hong-jip, Kim Yun-sik, Hong Gye-hun, Woo Beom-seon, Yi Seung-hun, Pak Seung-jik, Kim Yeon-su, Yun Chi-ho, Matsudaira Yoshiko and the historical-note figures of the outline stay in the background without IDs; Korea's 1932 envoy at Thalassia and the captain of the Seoul company in October 1895 remain `OPEN`.
@@ -3029,9 +3063,11 @@ One invented Pacifican bridge character and nine historical persons in alternate
 - **CT-STALIN:** [CR-096] APPROVED/PROPOSED — sends Kamo overland via Kars to Owen Hargrave's Ankara legation in 1921; shot in Tiflis that autumn (`L1580`).
 
 ### CT-OWEN-HARGRAVE — Owen Hargrave, Pacifican Envoy at Ankara
-**Status:** Fictional Pacifican character; APPROVED Ankara envoy role — CR-096 (`E`, `D-10`), name, biography and reassignment particulars `PROPOSED`. **Born:** 1882 in Monterey, California (38 in 1920, 50 in 1932).
+**Status:** Fictional Pacifican character; APPROVED Ankara envoy role (`CR-096`) and name + late-1923 Thalassia Foreign Office Near East desk reassignment (`CR-106`), pre-1923 Monterey/Constantinople/Kamo/Chanak particulars `PROPOSED — CR-096`. **Born:** 1882 in Monterey, California (38 in 1920, 50 in 1932).
 
 Carquinez-trained surveyor and examined Pacifican Foreign Office officer fluent in French, Ottoman Turkish and Russian from pre-war Constantinople railway-bond audits (1909–1914). Serves strictly as Pacifica's non-belligerent envoy at Ankara (1920–1923)—distinct from the Office of Public Measures' independent Kars plebiscite commission so neither capital can taint the vote. In 1921 he risks forwarding Kamo's unverified verbal offer by courier to Thalassia knowing nothing of the Petrograd account, only to learn after Stalin's autumn Tiflis shooting that his legation door was Britain's tripwire; brokers Pacifica's commercial credit and Kars offer with Kemal and absorbs Kemal's fury when the independent registers award Kars to Armenia; crosses the Constantinople lines during the forty-eight hours of Chanak (September 1922) to clear trapped crews; and sits on Pacifica's 1923 Lausanne delegation before being quietly refused agrément as resident ambassador in late 1923 and reassigned to Pacifica's own Foreign Office Near East desk at Thalassia.
+
+**APPROVED — CR-106:** His late-1923 reassignment to Pacifica's own Foreign Office Near East desk at Thalassia is promoted from `PROPOSED — CR-096` to `APPROVED` (`L1753`); his desk stays inside Pacifica's own Foreign Office (beside the common ministry, as Japan's does) and briefs Common Foreign Minister Curtis Iaukea on Baku, Bahrain/Kuwait, and Mesopotamia through 1927–1931 without reporting to him (pre-1923 Monterey/Constantinople/Kamo/Chanak particulars stay `PROPOSED — CR-096`).
 
 ### CT-MUSTAFA-KEMAL — Mustafa Kemal, President of the Republic of Turkey
 **Status:** Historical person in alternate history; APPROVED — CR-096 (`E`, `D-2`, `D-4`, `D-5`, `D-10`; deferred from `CR-047`). **Born:** 1881 (*hist.*; pre-1934 usage kept strictly, no "Atatürk" surname before 1932).
