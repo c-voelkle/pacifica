@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 103 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 104 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1849,9 +1849,6 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - CT-SILAS-CLAIMANT dies five years after the Act of Settlement he renounced (D-7).
 - C-1906-SILAS-RENUNCIATION amended to mark the bargain terms APPROVED under CR-101 (D-1, D-9).
 
-**Still open:**
-- Whether Harlan Tate was in the Donner hut in 1887.
-
 ### CR-102 — The arsenal: the unquestioned lead (1909–1932)
 
 **Register status:** `approved_integrated_local_labels_retained`
@@ -1890,6 +1887,27 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 **Still open:**
 - Exact name of the Russian premier between Krivoshein's 1921–1922 death in Moscow and Tereshchenko's late-1920s appointment (none needed for storyline integration).
 - Exact renewal interval of the Russian Chief of State's term under the 1922 Federal Charter (Wrangel renewed into 1932).
+
+### CR-105 — Silas, Lydia and Tate: the founder's eldest son, the two ledgers and the keeper of silences (1851–1932)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Closes CR-101's sole open item: Lieutenant Harlan Tate (born c. 1866), Silas's adjutant at twenty-one, was in the Donner snowshed in October 1887, keeps the silence for life, stays away from the 1909 wedding, receives Silas's book of markers with his own page struck through in Silas's last winter, and loses in 1932 with both the siding ledger and the book of markers unused in his desk; Tate's 1922–1932 storyline sentences (L1611, L1733, L1929, L1931, L1953, L1983) and his 1928 abstention sentence are approved (D-6–D-9, D-11–D-12, D-20, D-27).
+- Establishes Henry Pruett's July 1862 death at Mesilla as commissary of the rear guard riding out under no flag with his requisition in hand (L523), and Caleb's 1863 account to Abigail in San Antonio with eleven-year-old Silas in the room asking whether his father could see the officer's face across the road (L568, D-28).
+- Gives Silas Pruett his Field at New Orleans in autumn 1870 at nineteen—holding the firing hut of one of Logan's mine fields with twelve Texan boys after reading the downstream lantern demonstration—and his sworn allegiance to the Confederation with his Auxiliary commission (L740, D-29, D-37).
+- Establishes Silas's 1876–79 Philippine service in Colonel Armistead's Atlantic Auxiliary regiment: rail transit via Sacramento and Mare Island; six weeks at Manila (customs house since 1874, tobacco factories, Cavite/Laguna friar-estate surveyors where Silas watches whom the tenants look at, Audiencia first sitting); Jolo's inherited Filipino garrison and First Sergeant Hilario Sumagaysay of Iloilo; the September 1877 springs relief (nine days, night shore march, eleven dead read by name across the number column, Pacheco's dispatch and majority at twenty-six); the autumn 1877 parleys where Rafael Soberanes as commissioner's naval aide minutes Silas's read of the three datus as unverified opinion and credits the interpreters; Pacheco's snub on anti-Chinese grounds; and Silas's 1879 return to Sacramento with fever and a Zamboanga card-table stake won off visiting naval officers and planters (L802, D-30, D-34–D-36, D-39–D-41).
+- Calibrates Silas's card-playing excellence (no superhuman card memory; ordinary live-card tracking; ten details of A4; Virginia City winter 1879 mine shares sold by Abigail to endow her Sacramento mission school; book of markers from men of standing; faro bank and track losses kept in a japanned tin box) and his 1882 refusal to open the examination books (L901, D-3–D-5, D-10, D-19–D-20, D-26).
+- Registers Lydia Mercer (CT-LYDIA-MERCER, born c. 1859, Ohio hotel-keeper's daughter ruined by the January 1862 Sacramento flood, believer in examinations and audited books): 1881 marriage, eight-year Sacramento triangle with Abigail Merritt (moved 1879), household ledger opposing Silas's book of markers, January examination-board notices beside his plate until the Truce, her 1888 table for examined officers, alone in withholding praise for Donner, her 1896 trade test in accounts, her 1906 ledger valuation of the renunciation, keeping up appearances at the 1909 chapel wedding, silently preserving her elder daughter's cut Polytechnic master-cook register slip in the back of her ledger, banking the tin box after Silas's funeral, and the 1913 oath (L901, L993, L1035, L1116, L1308, L1374, D-14–D-16, D-19–D-20, D-23, D-25, D-33, D-41).
+- Builds the four-beat Soberanes escalation to Donner (1877 Jolo minutes -> 1882 numbered scripts & Lydia's table -> January 1884 Donner snowshed rescue of 31 buried men & late-summer/autumn 1885 inspection by Soberanes as newly appointed Director of Telegraphs -> October 1887 Donner snowshed parley and shot), with off-page temperament notes kept strictly out of chronicle prose, and records Silas's silent Truce bluff and what Soberanes and Victoria learn at Donner (L903, L991, L993, L1029, D-21–D-22, D-31, D-41–D-42).
+- Gives Silas the Pacific Companies' school trial and drill and the January festival reading of the roll (Jan 1889–winter 1912, handed to Hyrum Madsen from Jan 1913; CR-092 custom approved), the 1894 Bread March kitchens at the wire, the post-1894 hollowing of his command by the 1882 rule and 1900 review, the 1906 lending of his name to Tate and renunciation fold for Abigail's chapel, the 1909 riding-hall exchange with Kiyoshi and landing coxswain, and his 1912 confession and gift of the book to Tate; restores L1733's CR-021 revision 9 label (L1035, L1037, L1039, L1113, L1281, L1308, L1374, L1733, L2073, D-1–D-2, D-24, D-32–D-33, D-38).
+
+**Still open:**
+- Exact given names of Silas and Lydia's two daughters (if needed in drafted scenes; none needed for storyline integration).
+- Exact year of Lydia Mercer's death (after 1913) and of Abigail Merritt's death (after October 1887; whether before 1906).
+- Whether the bargain of 1906 is put in person or by letter.
+- Silas's ranks between 1872 and 1882, beyond captain in 1876 and major from September 1877.
+- Names of the three Jolo datus, the Sultan's speaker, the Governor-General's commissioner at Jolo, the two Pacifican mine officers at New Orleans, and the Count's coxswain.
+- Year Tate first asks for Silas's name, if earlier than 1906, and date of Tate's first Sacramento election.
 
 ### Author-approved editorial safeguards
 
