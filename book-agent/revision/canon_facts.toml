@@ -3044,3 +3044,21 @@ aliases = ["Lydia Mercer", "Lydia Pruett"]
 born = 1859
 born_approx = true
 source = "CR-105"
+
+[[forbidden]]
+pattern = "Chronicler completes the history in a Thalassia that stands|history is completed in 1932"
+message = "CR-107 (Two-Stage Custody): Dao seals the 1932 copper cylinders; the unnamed Neutral Belt Chronicler writes nearly a century later (c. 2026)"
+kind = "fact"
+source = "CR-107"
+
+[[forbidden]]
+pattern = "Dao is the (?:young )?Cantonese assistant|Cantonese (?:assistant|archivist) Dao"
+message = "CR-107: Dao (CT-DAO) is Vietnamese (she/her), born in Saigon and educated via sovereign Đại Nam"
+kind = "fact"
+source = "CR-107"
+
+[[forbidden]]
+pattern = '''(?:south|whole Petrograd file)[^.\n]{0,45}to the Chronicler|sends the Chronicler|given the Chronicler|Hands the complete Petrograd file to the Chronicler|old Chronicler'''
+message = "CR-107 (Two-Stage Custody): Jack Vance's 1932 Altai parcel and Kashevarov's spring 1932 Petrograd file go to Dao at the Thalassia archive, not directly to a contemporary 1932 Chronicler"
+kind = "fact"
+source = "CR-107"

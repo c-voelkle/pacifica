@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 105 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 106 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -396,7 +396,6 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - OPEN-019-06: Resolved by CR-082 D19 (22 November 2026): a defence treaty with Thalassia in 1932, after the Statute of Westminster, without accepting the racial equality clause; White Australia survives as a hypocrisy Pacifica tolerates; New Zealand's crop guarantee of 1931 is carried by the treaty.
 - OPEN-019-07: The burning of London (canon §30). Recommendation remains proposed: Keep it as the German fire raid of 1918, the shock that makes London accept the broker.
 - OPEN-019-08: Germany's crown after 1918. Recommendation remains proposed: Wilhelm II abdicates as part of the peace in favour of his grandson Wilhelm, born 1906, under a regency: a boy king with a regent, like Puyi and like Julian's own childhood under Kaiulani.
-- OPEN-019-10: The Chronicler's archive. Recommendation remains proposed: As in J2: the cylinders are sealed, not saved from a fire, and hold the Altai report.
 - OPEN-019-11: Whether the Union's 1932 conditions include Pensacola. Recommendation remains proposed: Yes: the one territorial concession, a lease, not a cession.
 - OPEN-019-12: Franklin Roosevelt's office under Young. Recommendation remains proposed: Secretary of the Navy, after his governorship: the navy man who accepts second place at sea.
 - OPEN-019-13: Whether Kaiulani's opposition to Julian's timing in 1917–18 is known at court or private. Recommendation remains proposed: Private, until the Chronicler records it: the public sees her make the peace, not what she wanted first.
@@ -1922,6 +1921,20 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 **Still open:**
 - Exact calendar day in mid-October 1927 of the sea demonstration and exact latitude/longitude inside the North Pacific subtropical gyre (if needed in drafted scenes; not needed for storyline integration).
 - Remaining CR-046 atmospheric details not required for 1927: the Petrograd bank's name and cover account label, who fired in the Yusupov palace, and the King's representative at the 1920 burial.
+
+### CR-107 — The Chronicler, Dao, and the Sierpiński Multi-Voice Narrative Architecture (1824–1932; frame c. 2026)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Resolves Unresolved #17 (L2172) and closes OPEN-019-10 (L2073, L2184) via Two-Stage Archival Custody (Option 1A): Dao receives Jack Vance's May 1932 Altai parcel and Pavel Kashevarov's spring 1932 Petrograd file at the Thalassia Archive and seals them in copper cylinders; nearly a century later (c. 2026), an unnamed gentleman historian/essayist from Europe's co-guaranteed Rhine–Meuse–Alpine Neutral Belt (CR-043, CR-095) opens those cylinders beside Victoria's posthumous journals (CR-103), the unsealed 1947 atomic roll (CR-050, CR-086), and Legation files out of Plutarchan admiration and a desire to grapple with the greats (D-1).
+- Enforces Ambient 2020s Restraint (Option 2A, D-2): everyday sensory and institutional texture of the spared century without a textbook chronicle of 1933–2026 geopolitics, preserving 1932 suspense, France's post-1932 horizon (L2045), and CR-086 T-6.
+- Settles CT-DAO as Đào Minh Lan (Lan Đào; archive/canon shorthand Dao; Vietnamese peer address Minh Lan / Lan), Vietnamese woman (she/her), born in French colonial Saigon (acquiring working French first), moving north to sovereign Đại Nam (adding English under Hàm Nghi's Charter, CR-094) before entering Pacifica's examination/archive track and sealing the 1932 cylinders as Huế's envoy Nguyễn Tất Thành is turned away from Thalassia's hall (D-3, D-4; retires legacy Cantonese note and unresolved pronouns).
+- Establishes the conceptual three-book Sierpiński trilogy (Book I: The Founding 1824–1887; Book II: The Regency 1887–spring 1915; Book III: The Concord mid-1915–1932 -> 9 Fixed Movements -> 64 Chapters [18 / 20 / 26] with 1 Core POV by default, max 2 for shared scenes, 3 in 3.3.8) and three-layer Dune narrative frame uniting Close-Third POVs, Chronicler epigraphs/essays (2026 world showing through at 1.1.1, 2.2.4, 3.1.4, 3.3.8), and Primary Documents (D-5, D-9, D-10, D-13).
+- Locks the exact 12-character Core POV Roster (Tier 1 Spine: Elias, Victoria, Julian; Tier 2 Load-Bearing: Caleb Vance, Silas Pruett, Kuroda Kiyoshi, Princess Kaʻiulani, Jack Vance; Tier 3 Catalyst/Outsider-Hinges: Chiyo, William Luther Sibert to Oct 1927, Keawe Kahananui, Pavel Kashevarov), the Strict No-Five-POV Rule across all tiers with young Logan Turner (1862–1865 Mississippi–Gulf theater only, POV closing permanently after 1865) as sole pre-Five exception, Grace Wong carrying Martin Lee's 1899–1900 silent-film cameo, Protected Non-POV boundaries (Noe Ward's autumn-1888 window; foreign heads of state), 39 standalone place-and-date-headed Tier 4 Interchapters (9 / 9 / 21; 800–1,500 words; R4 Novelty Test; R5 cap <= 3; ~6% Book I, ~6% Book II, ~11–13% word share / ~45% of numbered reading units in Book III, retiring Rev 4's 50% word-share target), and stated R6 Void Cut Points (Donner Pass at Caleb's death with Book I showing only the false dispatch; Kiyoshi at the Kronstadt draw-cut; Altai Siding 3.2.1 at Martin Lee's 02:00 wire) (D-6, D-6a, D-7, D-8, D-12, D-13).
+
+**Still open:**
+- Dao's exact birth year (c. 1906 PROPOSED; exact year OPEN) and post-1932 life beyond the 1932 horizon.
+- Exact statutory closure term of the 1932 copper cylinders (e.g., 75 or 90 years) and names for the unnamed Interchapter POV witnesses during beats.json planning.
 
 ### Author-approved editorial safeguards
 
