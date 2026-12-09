@@ -138,3 +138,21 @@ Smaller open items listed in the reviews (Cantúa's rank, the flume analogue, Je
 > "I approve all as suggested, including option b for fremont, just for simplicity's sake. Please proceed with the alignment revisions"
 
 **APPROVED:** `P-1`–`P-14`, with `P-10` decided as **Option B** (the dead charter: French promoters buy up a pre-war Texas charter and put Frémont's name on the prospectus; he never builds). Stage 1 is authorized. Stages 2–4 follow the plan; the merge to `main` remains the author's.
+
+## 8. Stage 1 done (9 December 2026)
+
+| Draft | Revision | Branch | Preflight |
+|---|---|---|---|
+| `CR-108` | 17 | `draft/cr-108` | 0 errors |
+| `CR-110` | 8 | `draft/cr-110` (now contains `draft/cr-108`) | 0 errors |
+| `CR-109` | 8 | `draft/cr-109` (contains 108 and 110) | 0 errors |
+| `CR-111` | 6 | `draft/cr-111` (contains 108, 110, 109) | 0 errors |
+| `CR-112` | 4 | `draft/cr-112` (contains all five) | 0 errors |
+
+The five drafts sit on one line of history, and `draft/cr-112` holds all of them. Each has its review's blockers applied, its impact notes rebuilt line by line with one owner per shared storyline line, and its ledger, registry, tension and fact sections completed. Every decision in all five is approved.
+
+**Not done in stage 1, and carried into stage 2:**
+- `CR-112` is not trimmed (its review would cut about 200 lines); the history blocks and scene commentary move out at integration.
+- The workbook checks for 1849–52 (`CR-109` `## D`): the outlays against the surplus after the coupon, the Sacramento buy-out, the revenue guard.
+- The short cross-check of the five against each other, which the plan puts at the end of stage 1, is still to run.
+- Items marked `VERIFY` or OPEN in the drafts stay so; none blocks the pass.
