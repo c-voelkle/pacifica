@@ -33,6 +33,7 @@ independence: one fresh-context canon check of the outline's revision 1 (`CR-111
 
 ## Resume here
 
+- `CR-112-outline.md` revision 1 is on `draft/cr-112` (contains `draft/cr-111`): the four elders, Alvarado, Castro, Vallejo and Pico, 1836–1894, on the scope the author set at 13:55 and 14:05. All of it is PROPOSED. Waiting on his answers to its `Q-1`–`Q-14`; then a canon check, then the draft. It will settle `CR-111` `D-23` and take over Castro's death from `CR-109` `D-20`.
 - `CR-111.md` revision 1 is drafted on `draft/cr-111` (author, 13:45). `preflight.py --draft` exits 0. Revision 2 records his answers of 13:55: `D-1`–`D-22` and `D-24` approved, `T-5` Case A. `D-23` (Alvarado's last appearance) is held for a CR on the fates of Castro, Pico, Vallejo and Alvarado after 1856 (proposed `CR-112`), which the author raised and has not yet commissioned.
 - No fresh-context review yet of `CR-111.md`, `CR-108` revision 10 or `CR-109` revision 7. Run one per file once the author has answered; give the reviewer each draft's `## Canon tensions`.
 - The author is to choose among the scenes suggested for `H-24` (`CR-108` §A2.5; `CR-109` A2.6, A3.1; `CR-111` §A3.2, §A3.4).
