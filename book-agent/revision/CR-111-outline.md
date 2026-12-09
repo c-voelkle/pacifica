@@ -1,6 +1,6 @@
 # CR-111 — The gift of power: how the book-boy of 1841 becomes the Chancellor of 1856 — OUTLINE
 
-**Status:** OUTLINE, revision 5 (9 December 2026). The number is proposed. Not a CR draft; nothing in canon changes.
+**Status:** OUTLINE, revision 5 (9 December 2026). Not a CR draft; nothing in canon changes. **Superseded as the working text by `CR-111.md` (revision 1, drafted on the author's word of 13:45);** this file is kept as the record of the rounds, of the research (`## G`) and of each borrowing's source (`## H`). Where the two differ, `CR-111.md` governs.
 - **Revision 5** records the author's message of 13:31:
   - **Approved:** the name, *the Assayer* / *el Ensayador* (`C2`), and every borrowing, `H-1`–`H-33`. Three carry his own terms: `H-3` (the boy scorns rules; the examination is the staff's and he comes to own it), `H-8` (no official source spreads a tall tale; official sources tolerate and ignore them) and `H-19` (the loyal citizens, and his refusal to hang the Committee's leaders). `H-17` was approved pending verification and is verified in Haley.
   - **Written in:** `CR-108` revision 10 (`D-39`–`D-42`) for 1840–47 and `CR-109` revision 7 (`D-31`–`D-37`) for 1848–52. The borrowings that fall in 1853–56 have no CR yet and are held here, approved, for this CR's draft (`H8`).
@@ -328,7 +328,7 @@ Elias's power grows twice, by opposite means. First a faction lifts him; then st
 | 1847 | Pay night at Carquinez | The Battalion men sing; he does not know the hymns and is taught one; then asks where the wages go | not written; an option for `CR-108` §A5.3 |
 | 1850 | The high ground in the flood | The washtub wager, which he loses; the steersmen named without a paper, one wrong on purpose | `CR-109` A2.6 |
 | 1851 | The night of the oath | Hard sentences from the platform, then "the fiddlers are paid until morning"; the handkerchief on his arm; things brought to be assayed, a boot, a button, an infant; the men from the boats; Abigail and *Eli* | `CR-109` A3.1 |
-| 1854–55 | The foothills with Lot | Canon has them riding rough country (`L296`). The Superintendent is thrown at a river crossing in front of the prince's party and gets back on laughing; Lot is the one person who laughs at him without wanting anything | for this CR's draft, R9 |
-| 1856 | Honolulu, the night of 31 July | After the signing, the court's young men put the new confederation's architect in a canoe in the surf, and he comes in last. Victoria, who refused him Pearl Harbor (`L313`), watches from the shore | for this CR's draft, R11 |
+| 1855 | Riding with Lot on Oʻahu | Canon has them riding rough country in 1849 (`L296`). During the treaty talks the minister is thrown at a stream crossing in front of the prince's party and gets back on laughing; Lot is the one person who laughs at him without wanting anything. (Moved from the foothills: canon does not put Lot in California in 1854–55) | `CR-111.md` §A3.2, `D-16` |
+| 1856 | Honolulu, the night of 31 July | After the signing, the court's young men put the new confederation's architect in a canoe in the surf, and he comes in last. Victoria, who refused him Pearl Harbor (`L313`), watches from the shore | `CR-111.md` §A3.4, `D-21` |
 
 **What the scenes have in common.** He loses something small in each (a wager, a race, his dignity at a dance) in front of the people who obey him, and he enjoys it. The verdict is never softened to make him liked. The two halves stay separate and both are true.

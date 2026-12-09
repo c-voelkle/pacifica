@@ -28,14 +28,14 @@ independence: one fresh-context canon check of the outline's revision 1 (`CR-111
 
 - `draft/cr-108`: `CR-108` revision 9 (`D-38`, Castro bears no grudge), then revision 10 (`D-39`–`D-42`, the borrowings for 1840–47).
 - `draft/cr-109` (contains `draft/cr-108`): `CR-109` revision 6 (`D-23`–`D-30`, `T-2` Case B), revision 7 (`D-31`–`D-37`, the name and the borrowings for 1848–52) and `CR-109-review-2.md`.
-- `draft/cr-111` (contains `draft/cr-109`): `CR-111-outline.md` revision 5 and `CR-111-outline-review.md`.
+- `draft/cr-111` (contains `draft/cr-109`): `CR-111-outline.md` revision 5, `CR-111-outline-review.md` and the draft `CR-111.md` revision 1.
 - `preflight.py --draft` exits 0 for `CR-108.md` and `CR-109.md` (warnings only: the sibling CRs have no register entry yet).
 
 ## Resume here
 
-- Decided at 13:31: the name (*the Assayer* / *el Ensayador*) and all of `H-1`–`H-33`. Written into `CR-108` revision 10 (`D-39`–`D-42`) and `CR-109` revision 7 (`D-31`–`D-37`); the map is the outline's `H8`.
-- The author is to choose among the scenes suggested for `H-24` (outline `H8`; `CR-108` §A2.5; `CR-109` A2.6, A3.1).
-- `VERIFY` still open: how the news of Houston's inauguration reached the prisoners (Kendall); the *cascarón* and Providencia's losses (Bancroft); Sutter's part in the flood of January 1850.
+- `CR-111.md` revision 1 is drafted on `draft/cr-111` (author, 13:45). `preflight.py --draft` exits 0. Approved: the design and `D-1`–`D-14`. Waiting on the author: `D-15`–`D-24` (the particulars of 1855–56) and `T-5` (Case A recommended).
+- No fresh-context review yet of `CR-111.md`, `CR-108` revision 10 or `CR-109` revision 7. Run one per file once the author has answered; give the reviewer each draft's `## Canon tensions`.
+- The author is to choose among the scenes suggested for `H-24` (`CR-108` §A2.5; `CR-109` A2.6, A3.1; `CR-111` §A3.2, §A3.4).
+- `VERIFY` still open: how the news of Houston's inauguration reached the prisoners (Kendall); the *cascarón* and Providencia's losses (Bancroft); Sutter's part in the flood of January 1850; the Committee of 1856 (not checked in this pass).
 - Open in `CR-109-review-2.md`: `ST-1`, `ST-2`, `ST-5`–`ST-8`; `ST-4` has one answer in `CR-109` `D-36`.
-- `CR-108` revision 10 and `CR-109` revision 7 have had no fresh-context review. `preflight.py --draft` exits 0 for both.
-- Then draft `CR-111` itself from `CR-TEMPLATE.md`: R9–R11 carry the borrowings held in `H8`. Merge order stays `CR-108` → `CR-110` → `CR-109` → `CR-111`.
+- Merge order stays `CR-108` → `CR-110` → `CR-109` → `CR-111`. Nothing is integrated.
