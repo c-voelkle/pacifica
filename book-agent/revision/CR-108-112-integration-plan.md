@@ -156,3 +156,45 @@ The five drafts sit on one line of history, and `draft/cr-112` holds all of them
 - The workbook checks for 1849–52 (`CR-109` `## D`): the outlays against the surplus after the coupon, the Sacramento buy-out, the revenue guard.
 - The short cross-check of the five against each other, which the plan puts at the end of stage 1, is still to run.
 - Items marked `VERIFY` or OPEN in the drafts stay so; none blocks the pass.
+
+## 9. Verification pass and cross-check of the five (9 December 2026, 19:21)
+
+> "Please try to verify the remaining unverified claims and then proceed to cross check the five against each other."
+
+**Now at:** `CR-108` revision 18, `CR-110` revision 9, `CR-109` revision 9, `CR-111` revision 7, `CR-112` revision 5. All pass `preflight.py --draft` with 0 errors. `draft/cr-112` holds all five.
+
+### Verification
+
+| Claim | Draft | Result |
+|---|---|---|
+| Gold dust at $16 an ounce in San Francisco, $18 or more in the East | `CR-109` | Confirmed (the merchants' valuation of September 1848; assays about $17.90–$18.20) |
+| The Union leased its lead mines and would not sell them | `CR-109` | Confirmed: 1807 to 1846, in Missouri and then Illinois and Wisconsin |
+| Washington assumed $10 million of Texas's debt in 1850 | `CR-109` | Confirmed |
+| Lincoln to Jessie Frémont, "quite a female politician"; Hay's diary gives his side | `CR-110` | Confirmed (the diary entry is of 9 December 1863) |
+| Lincoln's reply "Now, at once" | `CR-110` | Not confirmed in the source read; the draft now says only that he told her to come at once |
+| Frémont's father a royalist émigré | `CR-110` | Corrected: by the recent biography a French Canadian from Quebec; a royalist émigré only in older accounts. The essay no longer leans on his politics |
+| The Western Department of July 1861 reached New Mexico | `CR-110` | Confirmed by the review of revision 7 |
+| Carson trapped with Gantt | `CR-112` | Confirmed (Peters's life of Carson: he joins "Gaunt's party" and winters on the Arkansas) |
+| 1844 a dry year | `CR-112` | Confirmed (1843–44 a recorded drought; Frémont's report on March 1844) |
+| How news of Houston's inauguration reached the Santa Fe prisoners | `CR-108` | No source found; marked as the CR's own |
+| A north-bank flume company on the Mokelumne, 1852–53 | `CR-108` | No analogue found; the company stays unnamed and invented |
+| The *cascarón* at a dance of mid-1845 | `CR-108` | Not checked in a source; marked as general knowledge and a small liberty with the season |
+
+**Still unverified, none blocking:** Lucien Maxwell's literacy (`CR-110`); how Andrés Pico died, beyond one web source; whether Hartnell translated the proclamation of November 1844; who attended Martina Castro's funeral; where Vallejo was in 1865 in history (`CR-112`).
+
+### Cross-check
+
+Method: a script checked every reference from one draft to another's decisions, tensions and sections (all resolve), and searches followed some forty shared facts through the five files.
+
+**Disagreements found and removed.**
+- `CR-110` still spoke of "the two rulings of 1852" in a set piece and in `D-38`, and still placed the Solon essay at 1855–56 in its design list and in `D-24`. Both now follow `D-45` and `D-46`.
+- `CR-108`'s source note still had Sutter join Micheltorena at Santa Barbara in February 1845, and its list of unregistered names still made Cantúa a lieutenant. `CR-108` did not yet say that Vallejo signs last, which `CR-112` `D-49` assigns to it.
+- `CR-109` called Broderick the Republic's "first friend" against `CR-111`'s rule that Elias makes no friend at home who is not also something else; had Vallejo bring "the letter and nothing else" against `CR-110`'s marked newspaper; did not keep Hock Farm back from the sale of 1852, where `CR-110` has Sutter die; cited the wrong section for Castro's end; and had Elias "at sea" through the summer of 1851 in its decision table.
+- `CR-111` `D-1` dated the staff's rules to 1853–55 against its own rule 6 and `CR-109` `D-45` (in stages from 1849).
+- `CR-112` still described `CR-110`'s Solon as one who "lives to see" his kinsman govern.
+
+**Checked and found in agreement:** Providencia and Cahuenga; Caleb on the eve; Castro's refusal in October 1847 and his testimony of 1851–52; the licence by residence; the gazette (quarterly from 1849, weekly from 1852); the revenue guard in 1852 and 1856; Alvarado's seat, ruin, speech and death; Castro's death; Sonoma before the 1836 table; Gavilan below the hill and at first light; the Mariposa sale of 10 February 1847 and what it pays; the rulings of 1852 and the Soscol act; June 1856; the crossing of 1886; the essays' placement.
+
+**Left as they are.** Castro is "thirty-six" in November 1844 on a birth of about 1808, where Bancroft has about 1810; the draft says so. `CR-112` is still untrimmed.
+
+Stage 1 is complete. Stage 2 has not started.
