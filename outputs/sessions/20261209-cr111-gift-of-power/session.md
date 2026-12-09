@@ -6,7 +6,7 @@ mode: drafting
 status: paused-for-author
 baseline:
   commit: 92b3dbd
-independence: one fresh-context canon check of the outline's revision 1 (`CR-111-outline-review.md`) by an agent that read only the outline, AGENTS.md and the cited canon; `CR-109-review-2.md` is a strategy review written in the drafting context (self-review); the amendments to `CR-108` and `CR-109` were written in the drafting context and have not been reviewed
+independence: fresh-context reviews of the `CR-111` outline's revision 1 (`CR-111-outline-review.md`) and of the `CR-112` outline's revision 7 (`CR-112-outline-review.md`), each by an agent that read only the outline, AGENTS.md and the cited canon; `CR-109-review-2.md` is a strategy review written in the drafting context (self-review); the amendments to `CR-108` and `CR-109` were written in the drafting context and have not been reviewed
 ---
 
 # CR-111 outline: the gift of power, and the amendments it caused in CR-108 and CR-109
@@ -33,7 +33,7 @@ independence: one fresh-context canon check of the outline's revision 1 (`CR-111
 
 ## Resume here
 
-- `CR-112-outline.md` revision 6 is on `draft/cr-112` (contains `draft/cr-111`): the four elders, 1836–1894. The author approved all of `Q-1`–`Q-18` at 15:43; the `CR-071` check for `Q-8` passes; the two Cahuenga scenes (`## C2`) are approved as suggested (16:06); the first approach to Castro at La Brea, November 1844 (`## C3`), is approved (16:20) and is in `CR-108` revision 12 (`D-45`); its opening, "Before the scene" (how Elias learns of the rising at the customs house, and why he goes), is approved (16:31; `CR-108` revision 13). At his wish the outline now carries the material and a five-paragraph sample for Monterey in October–November 1844 ("The air before it breaks"), PROPOSED. `CR-108` revision 11 (`D-43`, `D-44`) and `CR-111` revision 3 (`D-23`) carry the consequences; every decision in `CR-111` is now approved. Next: his word on the sample passage, a fresh-context canon check of the outline, then the draft of `CR-112`, which takes over Castro's death from `CR-109` `D-20`.
+- `CR-112-outline.md` revision 8 is on `draft/cr-112` (contains `draft/cr-111`): the four elders, 1836–1894. Approved by the author: `Q-1`–`Q-18` (15:43), the Cahuenga scenes (16:06), La Brea (16:20), its setup (16:31); the Monterey sample passage stands as a test (16:37). A fresh-context review of revision 7 is filed as `CR-112-outline-review.md`; its factual corrections are applied here and in `CR-108` revision 14 and `CR-111` revision 4. Waiting on the author: `R-1`–`R-8` in the outline's `## G2` (two approved scenes that canon makes impossible and their replacements; Las Mariposas; the review's literary points). Then draft `CR-112` from `CR-TEMPLATE.md`; it takes over Castro's death from `CR-109` `D-20`.
 - `CR-111.md` revision 1 is drafted on `draft/cr-111` (author, 13:45). `preflight.py --draft` exits 0. Revision 2 records his answers of 13:55: `D-1`–`D-22` and `D-24` approved, `T-5` Case A. `D-23` (Alvarado's last appearance) is held for a CR on the fates of Castro, Pico, Vallejo and Alvarado after 1856 (proposed `CR-112`), which the author raised and has not yet commissioned.
 - No fresh-context review yet of `CR-111.md`, `CR-108` revision 10 or `CR-109` revision 7. Run one per file once the author has answered; give the reviewer each draft's `## Canon tensions`.
 - The author is to choose among the scenes suggested for `H-24` (`CR-108` §A2.5; `CR-109` A2.6, A3.1; `CR-111` §A3.2, §A3.4).
