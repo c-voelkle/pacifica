@@ -240,4 +240,17 @@ In every variant the Story case has 0 failed checks and the Stress case 51. Resi
   - `CR-108`'s 10% royalty share for Carquinez falls inside Technical programmes.
 - E92 (licences) stays flat at $1m and is not rebuilt from miner counts. Plan `P-1` (licence by residence) moves it by less than its own uncertainty.
 
-`D-4`, `D-11`, `D-21` and `D-39` hold under `W-1`–`W-3`. Stage 2 waits on the author's answer to `W-1`–`W-4`.
+`D-4`, `D-11`, `D-21` and `D-39` hold under `W-1`–`W-3`.
+
+## 11. The author's answer (9 December 2026, 19:47) and the workbook built
+
+> "W1-w4 make sense to me and are approved. Please make the suggested changes and then hold before Integration"
+
+**APPROVED:** `W-1`–`W-4`. **Done:**
+- Events E266–E273 are in `finance/Pacifica_financial_model_1846-1932.xlsx`, built by `finance/build/cr108_112_founding.py` under the master lever `fy_on`; `fy_on` 0 reproduces the previous workbook exactly. Results are in `finance/CR-108-112-workbook.md`.
+- The budget stays in surplus after the coupon in 1849–52, London is clear in 1859, and the failed checks are unchanged at Story 0 and Stress 51.
+- `CR-109` revision 10 records `D-47` and amends A1.3, `D-4`, `D-39`, `## D` and the ledger note.
+- `CR-108` revision 19 records `## D`.
+- Both pass `preflight.py --draft` with 0 errors and 0 warnings.
+
+**On hold, at the author's instruction:** stage 2 (the integration branch, `integration/cr-108-112`) has not started. `AGENTS.md`'s workbook paragraph is updated at integration (stage 3).
