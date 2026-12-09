@@ -198,3 +198,46 @@ Method: a script checked every reference from one draft to another's decisions, 
 **Left as they are.** Castro is "thirty-six" in November 1844 on a birth of about 1808, where Bancroft has about 1810; the draft says so. `CR-112` is still untrimmed.
 
 Stage 1 is complete. Stage 2 has not started.
+
+## 10. Stage 2, step 0: the workbook check (9 December 2026, 19:55)
+
+> "It's time to proceed with stage 2 of the Integration plan for crs 108 through 112. Please do the workbook check first and report back on what these crs would change."
+
+**Method.** Candidate Events rows were added to scratch copies of `finance/Pacifica_financial_model_1846-1932.xlsx` and recalculated in LibreOffice, Story and Stress. The unchanged copy reproduces the saved values exactly. The workbook in the repo is not changed. All amounts are `MODEL` working figures.
+
+**Working rows tested.**
+
+| Row | Years | $m | Basis |
+|---|---|---|---|
+| Castro's soldiers' arrears (`CR-109` `D-21`) | 1849 | 0.08 | About 200 men, eighteen months, plus officers. The winter's royalties (E114's $0.11m for Oct–Dec 1848, then Jan–Mar 1849) cover it |
+| Counties' half of the licences (`CR-109` `D-4`) | 1849; 1850 on | −0.125; −0.5 a year | Half of E92's flat $1m |
+| War-damages act of 1849 (`CR-109` `D-10`) | 1850–52 | 0.1 a year | *Hist.* scale: the U.S. board on the California Battalion's claims had $865,803 presented and about $130,000 allowed when it reported |
+| San Francisco police grant and stone jail (`CR-109` `D-13`) | 1852–56; 1852 | 0.05 a year; 0.05 | The Republic's share |
+| Revenue guard (`CR-109` `D-39`) | 1852 on | 0.084 a year | 120 men tested as extra to the army path |
+| Sacramento buy-out, including Sutter's remaining lots (`CR-109` `D-11`) | 1852; 1853–57 | 0.4 out; 0.09 a year back | Instalments over five years |
+| Capitalized London coupons (`CR-108` `D-7`, `B3`) | 1848; 1849 | +0.888 principal; +0.47 cash | 1 July 1848 and 1 January 1849 coupons are rolled into principal, so 1849 pays only the July coupon in cash. The workbook charges no 1848 interest but adds nothing to principal, and it charges all of 1849 |
+
+**Results (Story).** London is counted as clear in the first year the total debt is no more than the Republic's own bonds issued to date.
+
+| | Balance 1849 / 50 / 51 / 52 | New bonds 1849 / 50 / 51 / 52 | Debt end-1859 | London clear |
+|---|---|---|---|---|
+| Workbook now | 0.33 / 0.27 / 1.42 / 1.18 | 1.40 / 0.34 / 0 / 0.04 | 1.12 | 1858 |
+| All rows as extra money | 0.54 / **−0.38** / 0.74 / **−0.12** | 1.29 / 0.81 / 0.32 / 1.49 | 6.05 | **1863** (1866 if the counties' half runs on) |
+| **Proposed** (counties' half earmarked, guard inside the army path) | 0.67 / 0.13 / 1.27 / 0.53 | 1.20 / 0.38 / 0 / 0.76 | 2.96 | **1859** |
+
+In every variant the Story case has 0 failed checks and the Stress case 51. Residents and GDP are unchanged, and the Story debt in 1887 and 1932 is unchanged.
+
+**Finding.** If the counties' half of the licences is new spending, `CR-109` overruns the surplus after the coupon in 1850 and 1852. The overrun pushes the London repayment past 1859 (`L383`) and into the war, against `CR-068`'s decision to clear London first. The other outlays fit. The counties' half is about $1.6m of the $2.6m that `CR-109` adds over 1849–52.
+
+**Proposals (PROPOSED, for the author).**
+- `W-1` **The counties' half is earmarked, not added.** It is spent in the mining counties on the courts, recorders and roads that the Budget's civil-services and works lines already carry ($1.7m and $1.2m in 1850), and it is published quarterly. The bondholders' agent protests the earmark because it binds money that would otherwise retire debt. There is no Events row and no new money. Alternatives: (B) treat it as extra money and amend `L383`; (C) reduce the share or move its start to 1851, which amends `D-4`.
+- `W-2` **The revenue guard is drawn from the army path,** which grows from 2,200 to 3,000 men in 1852. There is no row.
+- `W-3` **Stage 2 adds these Events rows:** the arrears, the war damages, the police grant and jail, the Sacramento buy-out and instalments, and `CR-108`'s capitalization (a Debt-assumed row and the 1849 cash correction). The amounts are those above, `MODEL`, under one master lever that reproduces the current workbook exactly at 0.
+- `W-4` `CR-110`, `CR-111` and `CR-112` change nothing in the workbook:
+  - the Soscol act conveys land without cash, and the workbook buys no Mare Island;
+  - Frémont's escrow is private rent;
+  - June 1856 falls inside the 1856 army path;
+  - `CR-108`'s 10% royalty share for Carquinez falls inside Technical programmes.
+- E92 (licences) stays flat at $1m and is not rebuilt from miner counts. Plan `P-1` (licence by residence) moves it by less than its own uncertainty.
+
+`D-4`, `D-11`, `D-21` and `D-39` hold under `W-1`–`W-3`. Stage 2 waits on the author's answer to `W-1`–`W-4`.
