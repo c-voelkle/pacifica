@@ -1,12 +1,13 @@
 # CR-112 — The four elders: how the Republic bends the lives of Alvarado, Castro, Vallejo and Pico (1836–1894) — OUTLINE
 
-**Status:** OUTLINE, revision 3 (9 December 2026). The number is proposed. Not a CR draft; nothing in canon changes.
+**Status:** OUTLINE, revision 4 (9 December 2026). The number is proposed. Not a CR draft; nothing in canon changes.
 - **Scope, as the author widened it at 14:05:** the four Californio founders' altered lives as a whole. How each man's arc is bent by the Republic; the altered events of 1844–48 that bend them; each man's first meeting with Elias; and, from his message of 13:55, each man's last meeting and last words with Elias, a last common scene, and when and where each dies.
 - **Revision 3** records the author's answers of 15:43: all eighteen recommendations approved (`## G`), `Q-8` pending a check against `CR-071`, which is made and passes (`D3`). At his request the two scenes at Cahuenga are written out in full (`## C2`). Bancroft's volume II, which he supplied, gives Castro's register entry (`D1`). `CR-108` revision 11 and `CR-111` revision 3 carry the consequences.
-- **Status of the content:** the premise, the four trades, the dates and places of death, the first and last meetings, the common scenes and the hinge of 1846 are APPROVED through `Q-1`–`Q-18`. Particulars the questions did not name, the samples of speech, and all of `## C2` are PROPOSED.
+- **Revision 4** records the author's message of 16:06: the two Cahuenga scenes (`## C2`) are APPROVED as suggested, and Elias's first approach to Castro is written out at the same level (`## C3`, PROPOSED), from Bancroft's account of the rising of November 1844.
+- **Status of the content:** the premise, the four trades, the dates and places of death, the first and last meetings, the common scenes and the hinge of 1846 are APPROVED through `Q-1`–`Q-18`. `## C2` is APPROVED as suggested (16:06). Particulars the questions did not name, the samples of speech elsewhere, and all of `## C3` are PROPOSED.
 - **Revision 2** cross-references the outline with the five works the author supplied at 15:22: Miller on Alvarado, Rosenus on Vallejo, Salomon on Pico, and Bancroft's *History of California*, volumes IV (1840–45) and V (1846–48). What they confirm, correct and add is in `## I`; `## B`–`## D` and the questions are revised from it. The largest gains: a cause for the early convention (`B`), Pico's two English deeds (`D4`), the son-in-law who never arrives (`D3`), Alvarado's refusal of office and his poverty (`D2`), and three rival memoirs in three years (`## E2`).
 - **Historical baselines** are marked *Hist.* The five works were read by passage, not whole (`## H`). No life of Castro was supplied and none is known to the drafter; his entry in Bancroft's Pioneer Register is in volume II, which was not supplied.
-- **Next:** the author's choices in `## C2`; a fresh-context canon check; then the draft.
+- **Next:** the author's word on `## C3`; a fresh-context canon check; then the draft.
 
 **Depends on:** `CR-108` revision 10 (1844–48 scene by scene; `D-20`, the mirror that is never drawn; `D-38`, Castro without a grudge); `CR-109` revision 7 (1848–52; `D-20`, Castro's death in 1860; `D-26`, `D-27`); `CR-110` revision 7 (Alvarado and Vallejo as Solon and Poplicola, A0.4, `D-17`); `CR-111` revision 2 (the factional arc; Benicia, June 1856; `D-23`, held for this CR); `CR-071` (1887); `CR-098` (the gunboat *Alvarado*).
 
@@ -19,6 +20,8 @@
 > "Here are the historical reference works I could find. Do you want to cross reference them for the next revision of cr-112?" (9 December 2026, 15:22, with Miller, Rosenus, Salomon and Bancroft IV and V)
 
 > "Here is vol 2 of bancroft. For the recommendations to questions Q: 1. approved … 8. approved, pending the CR-071 check … 10. approved Case A … 12. approved - the Pico scene on the field should be expanded. What exactly does Elias tell him that makes such an impression on him? How does he approach? The scene should be fully fleshed out, as it is one of the most fateful … 17. approved, this scene should also be fleshed out, same as 12 18. approved" (9 December 2026, 15:43; all eighteen approved)
+
+> "These scenes are good and I approve them as suggested. Another scene that should be fleshed out in this level of detail is Elias' first approach to Castro." (9 December 2026, 16:06)
 
 ## A. Premise
 
@@ -57,8 +60,8 @@
 
 | | Canon and drafts | Proposed |
 |---|---|---|
-| **Castro** | November 1844: Elias brings reports on routes and positions; "His judgment earns him a patron in Castro" (`L218`) | In the field, on the road south. Castro tests the first report by sending a rider to check one ford, and it is right. He never tests another. First words are about ground |
-| **Alvarado** | The same weeks (`L218`); godfather in mid-1845 (`L220`) | At Castro's table, the night of the first report. Alvarado asks who taught him to say the conclusion first, and gets the Colonel's name. He is the first Californian to ask Elias about himself |
+| **Castro** | November 1844: Elias brings reports on routes and positions; "His judgment earns him a patron in Castro" (`L218`) | La Brea, near San Juan Bautista, about 23 November 1844, the night Castro takes the command he did not want. Written out in `## C3`. Castro tests the report by sending a rider to one ford, and it is right. He never tests another |
+| **Alvarado** | The same weeks (`L218`); godfather in mid-1845 (`L220`) | Santa Clara, about 27 November 1844, when Alvarado comes in from San Pablo, where he has been working on his uncle (*Hist.*). Castro shows him the boy as a man shows a good horse. Alvarado asks who taught him to say the conclusion first, and gets the Colonel's name. He is the first Californian to ask Elias about himself. After Cahuenga he asks again, about the hill (`## C2`) |
 | **Pico** | Governs at Los Angeles from February 1845; grants Carquinez before the year ends (`L222`) | On the field at Cahuenga on 20 February 1845, written out in `## C2`. *Hist.*: Pico was on the field as head of the assembly, was sent for, and came down to the riflemen in person (Bancroft IV). Pico sees a foreigner of twenty who belongs to Castro and who tells him that the day is the governor's to end and not the general's. The Carquinez grant, months later, is a southern governor putting a northern general's adviser in his debt, and Elias knows it |
 | **Vallejo** | None before the convention. He "refuses to assume that permanent separation from the United States is in California's interest" (`L224`) | Sonoma, late 1845, when Elias comes north to take up Carquinez. *Hist.*: Vallejo's Rancho Soscol, about 80,000 acres from Micheltorena (1843–44), runs to the north shore of the strait, and the historical Benicia was laid out on it (Rosenus). Elias's grant is on the south shore (proposed), so they meet as neighbours across the water. There is an edge to it: Vallejo sat out the rising that made Elias's patrons, his title comes from the governor they expelled, and Pico has just planted Castro's adviser opposite it. Vallejo is courteous, lends him a guide, and decides that the young man means to stay |
 
@@ -66,7 +69,7 @@
 
 **What the four are to each other before he comes (*Hist.*).** Vallejo is Alvarado's uncle, and they grew up in one household. They quarrelled as commandant and governor in 1839–42, and it was Vallejo who got Mexico to send Micheltorena, the governor Alvarado and Castro then overthrew (Bancroft V, Pioneer Register). Castro is Alvarado's friend from boyhood (Miller). Pico and Castro are rivals over the customs. Elias walks into a family.
 
-## C2. Cahuenga, 19–21 February 1845: two scenes (`Q-12`, `Q-17`; written out at the author's request)
+## C2. Cahuenga, 19–21 February 1845: two scenes (`Q-12`, `Q-17`; APPROVED as suggested, author, 16:06)
 
 These are one afternoon. History has both halves and leaves a gap between them exactly the size of a messenger.
 
@@ -133,6 +136,55 @@ These are one afternoon. History has both halves and leaves a gap between them e
 - **The three histories (`## E2`).** Pico's says that he commanded in chief and ended the battle. Alvarado's says that Pico sent airy orders from a hill. Vallejo was not there. Only Pico's mentions an interpreter, and it does not give his name.
 - **Pico's last words** are revised to match. Sample: *"I gave you a rancho for leaving out my adjectives. Look what you did with it."*
 
+## C3. La Brea, November 1844: the first approach to Castro (written out at the author's request; PROPOSED)
+
+Canon: in November Elias "brings them accurate reports about routes and defensive positions and offers advice in the Spanish he refined during captivity in Mexico. His judgment earns him a patron in Castro" (`L218`). This is the first rung in California, and everything he is given afterwards is given by people who heard of it.
+
+**What history gives (*Hist.*: Bancroft IV, pp. 458–470; Bancroft II for Castro).**
+- The rising is made by younger men, Manuel Castro and Jesús Pico among them. About 15 November they drive off the government's horses from the Carmel valley, every one, and carry the powder from San Juan in an ox-cart.
+- On 18 November Micheltorena proclaims that foreigners who join the disorders will be put to death without quarter.
+- José Castro is not there. He is on Indian service in the Tulares with about twenty-five men. A courier fetches him. He joins the rebels at La Brea near San Juan and takes the command with a reluctance everyone notices: he is friendly to Micheltorena and owes him favours. Californians argued for forty years about what he meant by it. Vallejo and Alvarado both came to believe he had an understanding with the governor to fight a sham campaign.
+- Micheltorena leaves Monterey on the 22nd with about 150 infantry of the batallón and two or three guns, by forced night marches, "because the necessity of eating made itself felt". He has no horses and no spies. By his own report he knew only the ground he trod, while every movement of his was carried to the rebels by men who rode forty leagues a day.
+- The rebels fall back before him by San Juan to Santa Clara, emptying the ranchos of cattle as they go. By the 28th they are 220, with Weber's foreigners from San José. They come down and camp in the hills of the Santa Teresa rancho, a mile or two from the governor's camp at Laguna Seca. It is cold and it rains throughout.
+- After two or three days of manoeuvre and messages, the treaty of Santa Teresa, 1 December: the governor will send his convict battalion away within three months.
+- Castro is the officer who arrested the foreigners in 1840 and took them in irons to San Blas, where a Mexican court-martial tried and acquitted him. One of those foreigners, Isaac Graham, will ride with Sutter against him in January.
+
+**What that leaves for a boy to do.** The Californians do not need a spy to tell them where the governor is. What nobody in the rebel camp has is his number, his guns, how many days he can eat, and which crossing his guns can use. And nobody has yet shown the reluctant colonel a way to command this without fighting the man he owes.
+
+### The scene
+
+*Point of view: Elias. He is twenty, eight weeks in the country, a foreigner without papers, with a survey chain and a good horse from the trail. Caleb is with him and has no Spanish.*
+
+1. **Why he goes at all.** He has been measuring the Monterey road and the landing for the customs house (`L216`), and has watched the batallón for two months. He knows what it is. It is the infantry that marched him from Santa Fe to Mexico: convicts under officers who are owed pay (`CR-108` §A1). He turned down Sutter because Sutter's fortunes hang on this governor. On the 22nd he counts the column out of Monterey, by files, from the hill above the road, and that night he and Caleb ride round it.
+   - **The stake.** The proclamation of the 18th is four days old. A foreigner found carrying a count of the governor's column to the rebels is shot. Caleb says so once, on the road, and then does not mention it again.
+2. **The approach.** They reach La Brea after dark on about the 23rd, in rain. A hundred and fifty Californians, their sons, their horses and half the cattle of the Salinas are in the cañada. He has come from Monterey, so the pickets take him for the governor's man.
+   - He does not ask to be taken to Castro. To the first officer who will listen, Joaquín de la Torre (*Hist.* for his being there), he says one thing, in a Spanish that is plainly not a trader's. Sample: *"I have the governor's number and his road. I will give them to Colonel Castro, and I will wait wherever you put me."*
+   - They put him by the horse lines under two lancers and leave him there four hours. He asks for nothing but that the horses be fed. A vaquero, who has decided that Caleb is harmless, shares a serape and a bottle with him, and Caleb acquires his first forty words of Spanish.
+3. **Castro.** He comes after midnight, wet from the Tulares road, thirty-six, the colonel of a rising he did not start. He has just been told by boys that he commands it. He is a proud man, a plain soldier who knows ground, and the one Californian who has reason to distrust every foreigner in the country.
+   - His first words. Sample: *"The governor shoots foreigners who come to me. I only put them on ships."*
+   - He asks where the Spanish is from. *"Santiago Tlatelolco. Eight months."* Castro has been a prisoner of the same army, at San Blas and before its court-martial, three years ago. He knows the place by reputation, and he knows what kind of soldier guards it. Nothing more is said about it, then or ever.
+4. **The report.** Elias gives it as he gives everything, the conclusion first, and it is the wrong way to speak to this man. Samples, not canon text:
+   - *"You do not have to fight him, Colonel. He cannot feed a hundred and fifty men on a road you have emptied."*
+   - Castro asks who told a surveyor what a colonel has to do. Elias does not apologise. He gives the count: a hundred and fifty of the batallón, counted by files, no cavalry because there is not a government horse left between Monterey and San Juan; three guns, two of them field pieces and one that will not stand a wet road; beef on the hoof for four days and none to be had after.
+   - Then the road, from memory, in leagues: where infantry dragging guns must pass and where it cannot. The lower ford of the Pájaro is running to the hub and will not take a gun carriage, so he must go round by the upper crossing and loses a day. Beyond it the valley narrows between the Santa Teresa hills and the dry lake. A force with horses and no powder to speak of can sit on those hills, above the reach of guns that cannot be elevated, and need do nothing.
+   - And the time. Sample: *"Seven days from Monterey. On the eighth he will write to you."*
+5. **What Elias has seen and does not say.** Castro does not want this battle. He owes the governor, and it shows on him in the firelight to anyone who reads fear in a horse (`L188`). The report is a plan under which he never has to fire on Micheltorena, and the governor can leave with his honour. Elias saw that before he spoke. He leaves it unsaid, and Castro, who is not a clever man and is no fool, understands some hours later that the boy saw it and kept quiet. It is the first courtesy anyone has shown him in this business.
+6. **The test.** Castro does not take a foreign boy's word. He picks the one statement that can be checked by morning and sends a rider to the lower ford. Until the rider is back, Elias stays where he is, under the lancers. If the ford is passable he is what the pickets took him for, and both of them know what follows.
+   - The rider comes in at first light. The water is at the hub.
+   - Castro says nothing about it. He has Elias's horse brought, and tells de la Torre that the surveyor rides with the staff. He never tests another report of his, in sixteen years.
+7. **How it comes out (*Hist.*).** The rebels fall back by San Juan to Santa Clara. Micheltorena comes on by night marches, goes round by the upper crossing, and camps at Laguna Seca on about the 27th, with the Californians on the Santa Teresa hills above him in the rain. On 1 December he signs. Nobody has been hurt. The governor writes to Mexico that he was beaten by a people who knew every move he made, and never learns that one of them counted his files.
+   - **What was Elias's and what was not.** The Californians would have fallen back anyway. It is how they fight, and they needed no foreigner to teach it. What was his is the number, the four days' beef, the ford, the hills by name, and the eighth day. Canon's verb is that he *brings reports and offers advice*.
+
+### What the night sets going
+
+- **A patron, on Castro's terms.** Castro takes him on as surveyor and adviser on the coast's defences (`L220`). He has taken him as a man takes a good instrument. He does not like him and does not need to. Bancroft's Castro is "true to his friends", and Elias is never quite that. It is why the tie can end in 1847 on a rule, without a quarrel (`CR-108` `D-38`).
+- **The pattern of his advice to Castro is fixed that night.** At Gavilan in 1846 he will advise against a frontal assault (`L228`), and in the summer of 1846 he will hold a standstill for five months (`CR-108` §A4.3). Each time he gives a proud soldier a way to win without the battle, and each time leaves unsaid why it suits him.
+- **The treaty is broken.** Micheltorena does not send the batallón away, and calls in Sutter's riflemen. So the report of November leads straight to the gulch in February (`## C2`), where the same boy is sent up a hill because he is the only foreigner Castro trusts.
+- **Graham.** The man Castro shipped to San Blas rides south with Sutter for revenge. The only foreigner in Castro's camp who is believed in the riflemen's is the one who can say he holds nothing from either.
+- **The Americans' Castro.** The emigrants of 1845–49 arrive having read that he is a braggart and a coward (*Hist.*: Bancroft, on what American writers made of him). Elias never contradicts them in words. He goes on riding with the staff.
+- **The three histories (`## E2`).** Alvarado's and Vallejo's both say the campaign was a sham arranged between Castro and the governor. Castro left no account. The Chronicler has a surveyor's notebook with a count of files dated 22 November, and prints it without comment.
+- **The last meeting answers the first (`D1`).** At Monterey in the winter of 1859–60 the dying general asks him one thing about that night. Sample: *"How deep was the Pájaro?"* — *"To the hub."* Then: *"I was never yours. That is why they believed me."*
+
 ## D. The four lives
 
 ### D1. José Castro (1808–1860)
@@ -144,7 +196,7 @@ These are one afternoon. History has both halves and leaves a gap between them e
 - **A thread to Alvarado (proposed).** The salt venture of 1853 stands, as a private concession on Mexican soil. It is the two old friends' one business together, it earns nothing, as in history, and it is why Castro is on the southern road in some winters.
 - **Death.** `CR-109` `D-20` (APPROVED): he dies at Monterey in office in 1860, and Marcus Vance succeeds him.
   - *Approved (`Q-3`):* February 1860, of illness, at Monterey, in office; buried at Carmel as in history. The month is history's. The brawl in Baja is not; the Republic kept him in a command, and the command kept him from that end. Modesta survives him.
-- **Last meeting with Elias (proposed).** Winter 1859–60, Monterey, on the succession. Castro names Marcus Vance himself, before Elias can raise it. Sample: *"I was never yours. That is why they believed me."* Elias's answer is one word of agreement.
+- **Last meeting with Elias (proposed).** Winter 1859–60, Monterey, on the succession. Castro names Marcus Vance himself, before Elias can raise it. Then he asks about the ford of 1844 (`## C3`). Sample: *"How deep was the Pájaro?"* — *"To the hub."* — *"I was never yours. That is why they believed me."* Elias's answer is one word of agreement.
 - **The man (proposed, from Bancroft).** Not clever, and knows it. Loyal to friends, straight with public money, popular with soldiers, and hard to be near when he has been drinking. The Americans of 1849 arrive having read that he is a braggart and a coward, and the Republic's general has to be met to be believed. Elias, who is cleverer than he is, never once lets it show before Castro's officers, and Castro notices that too.
 - **How his end judges Elias.** The one man who dealt with him for sixteen years without liking him or resenting him. The army passes from him to a professional without a quarrel, as the patronage did.
 
@@ -271,12 +323,14 @@ Three candidates. They are not exclusive.
   - Carlos Manuel Salomon, *Pío Pico: The Last Governor of Mexican California* (2010): the council of 1846, the *Juno*, the flight, the return, the Forster and Cohn deeds, Andrés, the Pico House, the last years and funeral.
   - Hubert Howe Bancroft, *History of California*, vol. IV, 1840–1845 (1886): the campaign against Micheltorena, the treaty of San Fernando, the division of the revenue in 1845.
   - The same, vol. II (1885): the Pioneer Register entry on José Castro.
+  - The same, vol. IV, pp. 458–470, read through for `## C3`: the pronunciamiento, Castro's summons from the Tulares and his reluctance, the governor's proclamation and march, Laguna Seca and the treaty of Santa Teresa.
   - The same, vol. IV, pp. 501–511, read through for `## C2`: Cahuenga, the riflemen, McKinley and Wilson, Pico's promise, Sutter's capture.
   - The same, vol. V, 1846–1848 (1886): chapter II on the consejo general; the embrace at Santa Margarita; the Pioneer Register entry on Vallejo. The scan's text is poor and some passages could not be read.
 - **Checked on the web for revision 1, at the level of dates:** [Wikipedia, "José Castro"](https://en.wikipedia.org/wiki/Jos%C3%A9_Castro); [California State Military Museum, "José Castro"](https://www.militarymuseum.org/castro.html); [HMDB, the Alvarados' marker](https://www.hmdb.org/m.asp?m=220002); [Sonoma State University Library, "Mariano Guadalupe Vallejo"](https://library.sonoma.edu/research/guides/regional/notablepeople/vallejo); [Whittier Museum, Pío Pico timeline](https://whittiermuseum.org/wp-content/uploads/2018/02/PioPicoBrochure_ENGLISH_Feb2018.pdf).
 - **Still not verified.**
   - Castro: still no life of him. Bancroft's register entry (volume II, supplied at 15:43) is now read and is the whole of what is known here beyond dates. Alvarado's entry in the same volume could not be found in the scan's text.
   - For `## C2`: that Carson trapped for Gantt in 1831–33; that Workman lived at Taos before 1841; the wording of the colonization law on grants to foreigners. All from general knowledge.
+  - For `## C3`: the day Castro reached La Brea (Bancroft gives none; between about the 18th and the 26th); the fords of the Pájaro and Micheltorena's exact road; the make of his guns; Castro's age (Bancroft says born about 1810, others 1808). The ford, the count by files and the four days' beef are the drafter's.
   - Who attended Martina's funeral in history. Vallejo visited Alvarado in December 1874, so he was in touch; no more is known.
   - Where Vallejo was in 1865. Canon has him sign at Washington in December 1865; Rosenus was not read for that year.
   - Frisbie's arrival with the New York Volunteers is from general knowledge; Rosenus's own account of it was not found in the passages read.
