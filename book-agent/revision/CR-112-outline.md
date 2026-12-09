@@ -1,15 +1,16 @@
 # CR-112 — The four elders: how the Republic bends the lives of Alvarado, Castro, Vallejo and Pico (1836–1894) — OUTLINE
 
-**Status:** OUTLINE, revision 6 (9 December 2026). The number is proposed. Not a CR draft; nothing in canon changes.
+**Status:** OUTLINE, revision 7 (9 December 2026). The number is proposed. Not a CR draft; nothing in canon changes.
 - **Scope, as the author widened it at 14:05:** the four Californio founders' altered lives as a whole. How each man's arc is bent by the Republic; the altered events of 1844–48 that bend them; each man's first meeting with Elias; and, from his message of 13:55, each man's last meeting and last words with Elias, a last common scene, and when and where each dies.
 - **Revision 3** records the author's answers of 15:43: all eighteen recommendations approved (`## G`), `Q-8` pending a check against `CR-071`, which is made and passes (`D3`). At his request the two scenes at Cahuenga are written out in full (`## C2`). Bancroft's volume II, which he supplied, gives Castro's register entry (`D1`). `CR-108` revision 11 and `CR-111` revision 3 carry the consequences.
 - **Revision 4** records the author's message of 16:06: the two Cahuenga scenes (`## C2`) are APPROVED as suggested, and Elias's first approach to Castro is written out at the same level (`## C3`, PROPOSED), from Bancroft's account of the rising of November 1844.
 - **Revision 5** records the author's message of 16:20: the scene at La Brea (`## C3`) is APPROVED, and `CR-108` revision 12 (`D-45`) carries it. His two questions, how Elias learns of Castro and the rising and why he cares to help, are answered in a new opening to `## C3` ("Before the scene"), PROPOSED.
 - **Revision 6** records the author's message of 16:31: "Before the scene" (`## C3`) is APPROVED, and `CR-108` revision 13 carries it. At his wish the novel is to spend a few paragraphs on Monterey in those weeks; the material and a sample passage are in `## C3`, "The air before it breaks" (PROPOSED).
+- **Revision 7** records the author's message of 16:37: the sample passage is "a good test" and stands as one; the battalion's strength stays a story assumption; Alvarado's post is verified in Miller and the text corrected (he was customs inspector and second man at the customs house, not a clerk); the revenue figure is dated (1843). A fresh-context review follows this revision.
 - **Status of the content:** the premise, the four trades, the dates and places of death, the first and last meetings, the common scenes and the hinge of 1846 are APPROVED through `Q-1`–`Q-18`. `## C2` (16:06) and the scene of `## C3` (16:20) are APPROVED as suggested. "Before the scene" is APPROVED (16:31). Particulars the questions did not name, the samples of speech elsewhere, and "The air before it breaks" in `## C3` are PROPOSED.
 - **Revision 2** cross-references the outline with the five works the author supplied at 15:22: Miller on Alvarado, Rosenus on Vallejo, Salomon on Pico, and Bancroft's *History of California*, volumes IV (1840–45) and V (1846–48). What they confirm, correct and add is in `## I`; `## B`–`## D` and the questions are revised from it. The largest gains: a cause for the early convention (`B`), Pico's two English deeds (`D4`), the son-in-law who never arrives (`D3`), Alvarado's refusal of office and his poverty (`D2`), and three rival memoirs in three years (`## E2`).
 - **Historical baselines** are marked *Hist.* The five works were read by passage, not whole (`## H`). No life of Castro was supplied and none is known to the drafter; his entry in Bancroft's Pioneer Register is in volume II, which was not supplied.
-- **Next:** the author's word on the sample passage; a fresh-context canon check; then the draft.
+- **Next:** the fresh-context review of this revision; then the draft.
 
 **Depends on:** `CR-108` revision 10 (1844–48 scene by scene; `D-20`, the mirror that is never drawn; `D-38`, Castro without a grudge); `CR-109` revision 7 (1848–52; `D-20`, Castro's death in 1860; `D-26`, `D-27`); `CR-110` revision 7 (Alvarado and Vallejo as Solon and Poplicola, A0.4, `D-17`); `CR-111` revision 2 (the factional arc; Benicia, June 1856; `D-23`, held for this CR); `CR-071` (1887); `CR-098` (the gunboat *Alvarado*).
 
@@ -28,6 +29,8 @@
 > "I approve this scene. How does Elias find out about Castro and the uprising? Why does he care to meet him and help him in the first place?" (9 December 2026, 16:20)
 
 > "I approve of this setup for the scene. Indeed I think it's a very interesting moment in the novel and I would like to spend a few paragraphs in the story showing the reader the atmosphere of the place at that moment when a founding can be smelled on the air like a coming thunderstorm." (9 December 2026, 16:31)
+
+> "I think it's a good test. Do you want to try to verify Alvarado's post? The battalion's strength can remain a story assumption. Afterwards please run a fresh context review." (9 December 2026, 16:37)
 
 ## A. Premise
 
@@ -163,8 +166,8 @@ Canon: in November Elias "brings them accurate reports about routes and defensiv
 
 1. **The fort, October.** Sutter talks freely about his friend the governor and the land the governor will confirm to him. Elias asks to see the books and is poured wine (`CR-108` §A2.1). He leaves knowing that the fort's credit hangs on one man at Monterey, and wanting to look at that man's.
 2. **The customs house.** At Monterey he finds work "surveying land, roads, harbors and approaches to the coast" (`L216`). *Hist.*: in 1844 the acting administrator of customs is Pablo de la Guerra, and his first officer and interpreter is William Hartnell (Bancroft IV, p. 431). Both sign the declaration of 1846 in canon (`L232`). They take on a boy with a chain who writes Spanish and English and costs less than a ship's mate, to measure the landing, the anchorage and the roads the goods leave by.
-   - **Hartnell** is the first man in California he can talk to about a book. He taught Alvarado and Vallejo (`L292`). From him Elias hears, in the customs house itself, how a clerk of twenty-seven in that building declared California a free and sovereign state in 1836 and made it hold (*Hist.*, `VERIFY`, for Alvarado's post in the customs in 1836).
-3. **The books.** The customs are the government's only money, some fifty thousand dollars in a good year (*Hist.*: Bancroft gives $52,000; which year, `VERIFY`). He draws his plats at a table beside the ledgers, and this time nobody pours wine. He sees what is issued to the batallón and what is not. Bancroft could not find in any archive how those troops were fed, and reports the town's answer, which was that they stole. Elias has the ledger and the town's hen-roosts both in front of him. By the end of October he has done the sum on the governor that he did on Sutter.
+   - **Hartnell** is the first man in California he can talk to about a book. He taught Alvarado and Vallejo (`L292`). From him Elias hears, in the customs house itself, how the second man in that building, its inspector and the commander of its guard, declared California a free and sovereign state in 1836, at twenty-seven, and made it hold. (*Hist.*, verified: Alvarado was appointed *vista*, customs inspector, and commander of the revenue guards at Monterey in 1834, lodged with the administrator of customs, and was second-in-command at the customs house when he rose against Gutiérrez; Miller, ch. 2–3.) The guard Elias gossips with in 1844 is the guard Alvarado commanded.
+3. **The books.** The customs are the government's only money: about $52,000 in 1843, half of what they had been two years earlier, against a civil list of about $100,000 (*Hist.*: Bancroft IV, p. 377 and note). He draws his plats at a table beside the ledgers, and this time nobody pours wine. He sees what is issued to the batallón and what is not. Bancroft could not find in any archive how those troops were fed, and reports the town's answer, which was that they stole. Elias has the ledger and the town's hen-roosts both in front of him. By the end of October he has done the sum on the governor that he did on Sutter.
 4. **The talk.** The plot is no secret. *Hist.*: it was signed in October at Manuel Castro's house in the town, and the commandant of the customs guard, Rafael González, warned the governor of it more than once. Elias hears it as office gossip from the guard.
 5. **The door.** On about 15 November the government's horses are gone. On the 18th the governor's proclamation is posted, and the interpreter puts it into English for the foreigners. Elias reads the sentence about death for foreigners in Hartnell's hand, on the customs-house door. It is the first official paper in California addressed to him, and it tells him there is a side.
 6. **Castro, by name.** He has never seen him. He knows him two ways. Every foreigner at Larkin's store has told him about 1840, the arrests and the irons (*Hist.*). And the Californians of the customs guard say that the rising has no head until Don José comes in from the Tulares, and half of them say he will not come, because he is the governor's friend. So before he has met the man he knows that the rebels lack a soldier, and that the soldier they are waiting for does not want the fight.
@@ -180,7 +183,7 @@ Canon: in November Elias "brings them accurate reports about routes and defensiv
 
 **What this does to the scene.** The four hours under guard are the wait of a man who has already decided the governor will fall and has ridden to say so. The "four days" in the report is the ledger's figure. And Castro, who asks where the Spanish is from, never asks where the beef figure is from, because a rider has just told him the ford was right.
 
-### The air before it breaks: Monterey, October–November 1844 (the author's wish of 16:31; PROPOSED)
+### The air before it breaks: Monterey, October–November 1844 (the author's wish of 16:31; the sample accepted as "a good test", 16:37)
 
 A few paragraphs of the novel, placed between the customs house and the night ride. Nothing happens in them. They are there so that the reader smells what Elias smells, before anyone in the book says the word *founding*.
 
@@ -214,7 +217,7 @@ A few paragraphs of the novel, placed between the customs house and the night ri
 
 **Notes on the sample.**
 - The plaza at San Antonio is the Council House (`CR-108` §A1.1), so the passage ties his first shout to this silence. Independence is where he grew up (`CR-066`).
-- "Three hundred soldiers" is the drafter's figure and is to verify. That it had not rained since spring, and the rain on the night of the 15th, are the drafter's; the drought and the rainy campaign are history's.
+- "Three hundred soldiers" is a story assumption (author, 16:37). That it had not rained since spring, and the rain on the night of the 15th, are the drafter's; the drought and the rainy campaign are history's.
 - Hartnell is given no opinion. De la Guerra's locked drawer is the theft from his office.
 - The word *founding* does not appear, and the weather is named as weather only in the last two paragraphs.
 
@@ -399,7 +402,7 @@ Three candidates. They are not exclusive.
   - Castro: still no life of him. Bancroft's register entry (volume II, supplied at 15:43) is now read and is the whole of what is known here beyond dates. Alvarado's entry in the same volume could not be found in the scan's text.
   - For `## C2`: that Carson trapped for Gantt in 1831–33; that Workman lived at Taos before 1841; the wording of the colonization law on grants to foreigners. All from general knowledge.
   - For "The air before it breaks": the look and smell of Monterey and the arrival of the Stevens party are general knowledge; whether the drought year Bancroft mentions is 1844 or the season before; the date of the season's first rain.
-  - For "Before the scene" in `## C3`: Alvarado's post in the customs house in 1836; which year's revenue Bancroft's $52,000 is; whether Hartnell translated the proclamation of 18 November; the size of the batallón at Monterey that autumn (300 is the drafter's figure; 150 marched). The surveying for the Salinas family and Hartnell's warning are the drafter's.
+  - For "Before the scene" in `## C3`: whether Hartnell translated the proclamation of 18 November. (Alvarado's post and the revenue year are now verified; the batallón's strength at Monterey, 300, is a story assumption by the author's decision of 16:37; 150 marched.) The surveying for the Salinas family and Hartnell's warning are the drafter's.
   - For `## C3`: the day Castro reached La Brea (Bancroft gives none; between about the 18th and the 26th); the fords of the Pájaro and Micheltorena's exact road; the make of his guns; Castro's age (Bancroft says born about 1810, others 1808). The ford, the count by files and the four days' beef are the drafter's.
   - Who attended Martina's funeral in history. Vallejo visited Alvarado in December 1874, so he was in touch; no more is known.
   - Where Vallejo was in 1865. Canon has him sign at Washington in December 1865; Rosenus was not read for that year.
