@@ -22,18 +22,20 @@ independence: one fresh-context canon check of the outline's revision 1 (`CR-111
 - Castro's resentment removed; the outline runs to the Chancellorship; the factional alignment made explicit; the canon check's fixes approved (11:30).
 - `T-1` and `T-2` of the outline Case A; `Q-1`–`Q-13` approved; Abigail is the road not taken, not a conduit to power (11:58).
 - "I approve the borrowings you selected in the last pass. Please also amend CR-109." (12:21). Read as the six recommended: `H-1`, `H-3`, `H-6`, `H-12`, `H-17`, `H-19`.
+- "I approve the name." All of `H-1`–`H-33` approved, with his terms on `H-3`, `H-8`, `H-17` and `H-19`; "Please go ahead and write the approved borrowings into the respective CRs." (13:31).
 
 ## Work done
 
-- `draft/cr-108`: `CR-108` revision 9 (`D-38`, Castro bears no grudge).
-- `draft/cr-109` (contains `draft/cr-108`): `CR-109` revision 6 (`D-23`–`D-30`, `T-2` Case B) and `CR-109-review-2.md`.
-- `draft/cr-111` (contains `draft/cr-109`): `CR-111-outline.md` revision 4 and `CR-111-outline-review.md`.
+- `draft/cr-108`: `CR-108` revision 9 (`D-38`, Castro bears no grudge), then revision 10 (`D-39`–`D-42`, the borrowings for 1840–47).
+- `draft/cr-109` (contains `draft/cr-108`): `CR-109` revision 6 (`D-23`–`D-30`, `T-2` Case B), revision 7 (`D-31`–`D-37`, the name and the borrowings for 1848–52) and `CR-109-review-2.md`.
+- `draft/cr-111` (contains `draft/cr-109`): `CR-111-outline.md` revision 5 and `CR-111-outline-review.md`.
 - `preflight.py --draft` exits 0 for `CR-108.md` and `CR-109.md` (warnings only: the sibling CRs have no register entry yet).
 
 ## Resume here
 
-- Ask the author: is *the Assayer* / *el Ensayador* approved (outline `C2`)? Did "the borrowings you selected" mean the six, or all of `H-1`–`H-20`? Which of `H-21`–`H-33` (recommended first: `H-21`, `H-24`, `H-30`, `H-22`, `H-25`)?
-- Still to apply to `CR-108`: the approved `H-17` (Lamar and Houston, §A1) and `H-1` at Santa Barbara (§A3.2). `H-19` is `VERIFY` (the sparing of Santa Anna was not located in Haley).
-- Open in `CR-109-review-2.md`: `ST-1`, `ST-2`, `ST-4`–`ST-8`.
-- `CR-109` revision 6 has had no fresh-context review; `CR-108` revision 9 changed one beat since `CR-108-review-2.md`.
-- Then draft `CR-111` itself from `CR-TEMPLATE.md`. Merge order stays `CR-108` → `CR-110` → `CR-109` → `CR-111`.
+- Decided at 13:31: the name (*the Assayer* / *el Ensayador*) and all of `H-1`–`H-33`. Written into `CR-108` revision 10 (`D-39`–`D-42`) and `CR-109` revision 7 (`D-31`–`D-37`); the map is the outline's `H8`.
+- The author is to choose among the scenes suggested for `H-24` (outline `H8`; `CR-108` §A2.5; `CR-109` A2.6, A3.1).
+- `VERIFY` still open: how the news of Houston's inauguration reached the prisoners (Kendall); the *cascarón* and Providencia's losses (Bancroft); Sutter's part in the flood of January 1850.
+- Open in `CR-109-review-2.md`: `ST-1`, `ST-2`, `ST-5`–`ST-8`; `ST-4` has one answer in `CR-109` `D-36`.
+- `CR-108` revision 10 and `CR-109` revision 7 have had no fresh-context review. `preflight.py --draft` exits 0 for both.
+- Then draft `CR-111` itself from `CR-TEMPLATE.md`: R9–R11 carry the borrowings held in `H8`. Merge order stays `CR-108` → `CR-110` → `CR-109` → `CR-111`.

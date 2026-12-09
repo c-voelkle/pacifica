@@ -1,6 +1,10 @@
 # CR-111 — The gift of power: how the book-boy of 1841 becomes the Chancellor of 1856 — OUTLINE
 
-**Status:** OUTLINE, revision 4 (9 December 2026). The number is proposed. Not a CR draft; nothing in canon changes.
+**Status:** OUTLINE, revision 5 (9 December 2026). The number is proposed. Not a CR draft; nothing in canon changes.
+- **Revision 5** records the author's message of 13:31:
+  - **Approved:** the name, *the Assayer* / *el Ensayador* (`C2`), and every borrowing, `H-1`–`H-33`. Three carry his own terms: `H-3` (the boy scorns rules; the examination is the staff's and he comes to own it), `H-8` (no official source spreads a tall tale; official sources tolerate and ignore them) and `H-19` (the loyal citizens, and his refusal to hang the Committee's leaders). `H-17` was approved pending verification and is verified in Haley.
+  - **Written in:** `CR-108` revision 10 (`D-39`–`D-42`) for 1840–47 and `CR-109` revision 7 (`D-31`–`D-37`) for 1848–52. The borrowings that fall in 1853–56 have no CR yet and are held here, approved, for this CR's draft (`H8`).
+  - **Scenes for `H-24`** suggested at his request (`H8`).
 - **Revision 4** records the author's message of 12:21 and a second reading pass:
   - **Approved:** the six borrowings recommended in revision 3: `H-1`, `H-3`, `H-6`, `H-12`, `H-17`, `H-19`. The drafter reads "the borrowings you selected" as those six; the other fourteen of `H-1`–`H-20` stay `PROPOSED`.
   - **`CR-109` amended** to revision 6 for `Q-3`, `Q-4`, `Q-11` and for `H-1`, `H-3`, `H-6`, `H-12` (`## E`).
@@ -30,6 +34,8 @@
 > "Keep canon in T1 and T2 (both Case A). … 9. approved - Abigail is not a conduit to power, but represents the possibility of relinquishing power and living a 'normal life' - a road not taken … Sam Houston and Brigham Young are also interesting comparative subjects, perhaps even more apt than some of the other candidates we have. … Please cross reference them with the outline we have so far and judge what could be borrowed from each to make the story stronger, more believable and more resonant. I think it's important to dedicate a good deal of careful thought to these early years, as any weaknesses in the first few chapters will cause the reader to lose interest before getting to the more exciting parts later on." (9 December 2026, 11:58)
 
 > "Here is Turner's text as well. See if you can find any more useful borrowings by reading the relevant chapters from this one, as well as Dwyer on the speeches and Haley on San Jacinto. I approve the borrowings you selected in the last pass. Please also amend CR-109." (9 December 2026, 12:21)
+
+> "I approve the name. Regarding the borrowings H: 1. approved 2. approved 3. this is an important point and here we can show a changing tendency as well. The young Elias, especially as a boy does indeed scorn rules. His early close associates are not examined. The turn towards routine, regulation and examination needs some explanation and I think staff makes sense here. As a shaper, Elias delegates the finer bureaucratic points to implementers and completer finishers. When they are proven to work, he comes to see them as his own, as do his followers. 4.–7. approved 8. approved - although the tall tale must not be promulgated by an official source, as this would betray Pacifica's ethos. Official sources tolerate and benevolently ignore such tall tales. 9.–16. approved 17. approved pending verification 18. approved 19. approved (the loyal citizens and Elias' refusal to hang the Committee's leaders) 20.–23. approved 24. approved - this is very important! Please suggest some scenes and details 25.–28. approved 29. approved, very nice touch 30.–32. approved 33. approved by default. Please go ahead and write the approved borrowings into the respective CRs." (9 December 2026, 13:31; the runs of "approved" are condensed)
 
 ---
 
@@ -98,7 +104,7 @@ Elias's power grows twice, by opposite means. First a faction lifts him; then st
 
 **The end.** The CR closes when he takes the Chancellor's office. The Committee's word, *dictatorship*, was aimed at the plan before he used force (`L392`). After June it has a fact to point to. The narrow vote of September measures both things at once: enough people give, and nearly enough refuse.
 
-### C2. The name (`Q-2`, APPROVED; this suggestion `PROPOSED`)
+### C2. The name (`Q-2`; APPROVED, author, 13:31; written into `CR-109` A1.4, `D-31`)
 
 **The Assayer; in Spanish, *el Ensayador*.**
 - **Where it comes from.** San Francisco, 1849, the queue at the State Assay Office (`CR-109` set piece 1). The Sonorans say it first: the man who tells you the true weight of what you carry and does not shave it. The Americans translate it within the year.
@@ -125,7 +131,8 @@ Elias's power grows twice, by opposite means. First a faction lifts him; then st
 - `CR-108` A0.2 ("No one follows a seventeen-year-old book-boy"): kept as true of 1841, and dated.
 - `CR-109` revision 5 (`D-23`) and `CR-108` revision 9 (`D-38`): Castro amended; both are on their draft branches (`draft/cr-109`, `draft/cr-108`).
 - `CR-109` revision 6 (`D-24`–`D-30`, `T-2` Case B): amended for `Q-3`, `Q-4` and `Q-11` and for `H-1`, `H-3`, `H-6` and `H-12`. Done.
-- `CR-108`: still to amend for `H-17` (Lamar and Houston, §A1) and for `H-1` at Santa Barbara (§A3.2). `H-19` (June 1856) belongs to this CR's own draft.
+- `CR-108` revision 10 (`D-39`–`D-42`) and `CR-109` revision 7 (`D-31`–`D-37`): the approved borrowings for 1840–52 and the name. Done (`H8`).
+- `CR-110`: not amended. `H-5` is written in `CR-108` §A4.3 as a cross-reference; the Comparison stays `CR-110`'s.
 - `CR-109-review-2.md`: `ST-3` B is approved through `Q-4`. Its quotation of §8 is from a stale snapshot (`L351` reads "the constitutional convention at Monterey reorganizes California's government"). Corrected there on 9 December 2026.
 - `L282`, `L390`–`L398`: untouched; R9–R11 add content.
 - `CR-107`: Elias's and Caleb's points of view carry R0–R8; Victoria's is available for R9–R11.
@@ -182,8 +189,7 @@ Elias's power grows twice, by opposite means. First a faction lifts him; then st
 - **Napoleon is the best model for how a name is made,** and for the gap between a man who moves soldiers and crowds and the same man in a chamber.
 - **Weber supplies the rule the others illustrate:** a following is a claim that must keep being proven, and the vote is how a proven man turns followers into a mandate.
 - **Brigham Young (revision 4) is the best model for the inside of a following:** how a blunt, practical man holds a mass of people through a catastrophe, how his own council resists him, and how obligation runs both ways. He is also the only one of the five who touches canon directly, through the Mormon Battalion at Carquinez (`L240`).
-- **Approved (author, 12:21):** `H-1`, `H-3`, `H-6`, `H-12`, `H-17`, `H-19`.
-- **Recommended first from the second pass:** `H-21`, `H-24`, `H-30`, `H-22`, `H-25`.
+- **Approved (author, 13:31): all of `H-1`–`H-33`,** with his terms on `H-3`, `H-8`, `H-17` and `H-19`. Where each is written is in `H8`. The tables below keep the proposals as first put; where the author changed one, `H8` governs.
 
 ### H1. Weber (chapter 3, §§10–12a, §14)
 
@@ -255,4 +261,74 @@ Elias's power grows twice, by opposite means. First a faction lifts him; then st
 | H-32 | The idea of burning the bridge behind both armies came from a private in the ranks; it was carried up to the general, who weighed it and agreed | At least one decisive idea on the ladder comes from below, and he takes it and says whose it was. The gazette's list of names (`H-6`) is asked for by a miners' meeting; or the two entries read side by side at Sonora are a claim-holder's suggestion to Caleb | R7–R8 |
 | H-33 | Houston was baptized a Catholic at Nacogdoches to hold land under Mexican law; the man he called his godfather had in fact declined the office | A historical warrant for the baptism of 1845 (`CR-108` A2.4), where Elias's rite is also an act of allegiance and Caleb declines to kneel. No change proposed | R3 |
 
-**On `H-19`, a note.** Houston refused his army's demand for Santa Anna's life after San Jacinto. That is well attested but I could not locate Haley's passage in the scan, so `H-19` rests on the preface's sentence about mutiny and on general knowledge. `VERIFY` before drafting.
+**On `H-19`, a note.** Houston kept Santa Anna alive after San Jacinto against his army's demand for an execution, and wrote later that preserving that life was the offence his enemies charged him with ([*Writings of Sam Houston*, vol. VI](https://archive.texashistorytrust.org/view/728228370/20/); [World History Encyclopedia, "Battle of San Jacinto"](https://www.worldhistory.org/Battle_of_San_Jacinto/)). Haley's own passage on it was not located in the scan; his account of the two condemned mutineers Houston spared, knowing the army would not stand for the shooting, makes the same point from the other side.
+
+### H8. The author's decisions of 13:31, and where each borrowing is written (revision 5)
+
+**Changed by the author.**
+- **`H-3`.** Elias is not the anomaly who supplies the rules himself. As a boy he scorns them, and his first associates are called, not examined. The turn to routine comes through staff: he delegates the fine points to men who are good at them, and when their rules are proven he comes to see them as his own, as do his followers. Written as `CR-108` §A1.1 and `CR-109` A1.8 (`D-32`). For R9–R11 the same movement continues: Genth's school and Zeuner's course (`L364`), Marcus Vance's staff and academy (`L353`, `L385`), and by 1856 a founder who speaks of examinations as if he had invented them.
+- **`H-8`.** No office of the Republic issues, prints or repeats a tall tale; the offices tolerate such tales and leave them alone. Written as `CR-108` §A4.1 (the print) and `CR-109` A1.9 (no legends in the gazette). It holds for B6: the school readers and the broadcasts of later canon (`L717`, `L1263`) print his words, not legends about him.
+- **`H-19`.** The loyal citizens who come when he calls in June 1856 want the Committee's leaders hanged, and he refuses them. Held for this CR's draft (below).
+
+**Where each is written.**
+
+| # | Written in | Decision |
+|---|---|---|
+| H-1 | `CR-108` §A3.2 (Santa Barbara); `CR-109` A3.2 (the lost summer) | `CR-108` `D-41`; `CR-109` `D-30` |
+| H-2 | `CR-109` A3.1 (who swears) | `D-37` |
+| H-3 | `CR-108` §A1.1; `CR-109` A1.8 | `CR-108` `D-39`; `CR-109` `D-24`, `D-32` |
+| H-4 | `CR-109` A0.4, A4.4 | `D-37` |
+| H-5 | `CR-108` §A4.3 | `D-42` |
+| H-6, H-7 | `CR-109` A1.9 | `D-25`, `D-33` |
+| H-8 | `CR-108` §A2.2, §A4.1; `CR-109` A1.9 | `CR-108` `D-40`, `D-42`; `CR-109` `D-33` |
+| H-9 | `CR-109` A3.1 (who rode ahead) | `D-37` |
+| H-10 | `CR-108` §A5.6 | `D-42` |
+| H-11 | `CR-108` §A3.2; `CR-109` A0.4. R11: held | `CR-108` `D-41`; `CR-109` `D-37` |
+| H-12 | `CR-109` A2.3, A3.2. R10 (he borrows Castro's army): held | `D-26`, `D-37` |
+| H-13 | `CR-109` A1.4, A2.3. Honolulu, 1856: held | `D-31`, `D-37` |
+| H-14 | `CR-109` A2.3. The Chancellorship as a new prize: held | `D-37` |
+| H-15 | held (R10–R11) | |
+| H-16 | `CR-108` §A2.4 | `D-40` |
+| H-17 | `CR-108` §A1.2 | `D-39` |
+| H-18 | `CR-109` A1.4 | `D-31` |
+| H-19 | held (R10) | |
+| H-20 | `CR-109` A1.5, A1.6 | `D-36` |
+| H-21 | `CR-109` A2.6 | `D-34` |
+| H-22 | `CR-109` A4.3. The Chancellor's nomination: held | `D-37` |
+| H-23 | held (R9) | |
+| H-24 | `CR-108` §A2.5; `CR-109` A2.6, A3.1. R9–R11: suggested below | `CR-108` `D-40`; `CR-109` `D-35` |
+| H-25 | `CR-108` §A5.3; `CR-109` A1.6 | `CR-108` `D-42`; `CR-109` `D-36` |
+| H-26 | `CR-109` A1.10 | `D-33` |
+| H-27 | `CR-108` §A1.1; `CR-109` A1.9 | `CR-108` `D-39`; `CR-109` `D-33` |
+| H-28 | `CR-109` A1.4 (the coin). The narrow vote of 1856: held | `D-37` |
+| H-29 | `CR-108` §A3.2 | `D-41` |
+| H-30 | held (R10) | |
+| H-31 | `CR-108` §A4.3 | `D-42` |
+| H-32 | `CR-109` A1.9, A2.2 | `D-33` |
+| H-33 | `CR-108` §A2.4 (warrant only) | `D-40` |
+
+**Held for this CR's draft, all APPROVED (1853–56).**
+- **R9, late 1855 (`H-23`).** The step is named exactly: as Superintendent he is one seat on the Council of State; as First Minister he is its head and can decide without its assent. Vallejo's warning (`Q-13`) is about that step. Caleb and Alvarado, outside the two or three men he now consults, are entitled to the complaint that he thinks only a few of them good for anything.
+- **R10, June 1856 (`H-12`, `H-15`, `H-19`, `H-30`).**
+  - He has no force of his own. Castro's regulars do not move on the First Minister's word. They move when President Vallejo, who hesitated in 1851 (`L349`), stands beside him and gives the order, and says aloud what he will do if it is abused.
+  - The loyal citizens (`L392`) come when he calls, and some of them want the Committee's leaders hanged. He refuses his own followers, in the open, and hears Caleb's sentence of Olompali in his own mouth.
+  - The powers he uses are lawful and the standing is personal. The Chronicler notes that the word *dictatorship* arrived before any unlawful act.
+- **R11, 31 July – late 1856 (`H-11`, `H-13`, `H-14`, `H-22`, `H-28`).**
+  - At Honolulu he turns the day's honour to Vallejo.
+  - He does not carry California's assembly by speaking to it. It ratifies narrowly, through other men, and the Chronicler says in one line that a narrow vote is what a following looks like when it is given and not commanded.
+  - The Chancellor is nominated in the Confederal Council by a member who voted against the Articles.
+  - The Chancellorship is a prize nobody had been competing for. The office for life of 1864 is where that reverses.
+
+**Scenes for `H-24`, as the author asked (suggestions; his to choose).** The pattern is Young's at Winter Quarters: the hard word first, then the fiddlers. Each movement gets one scene in which he is liked as well as right.
+
+| Movement | Scene | Details | Written in |
+|---|---|---|---|
+| 1841–42 | Tlatelolco | He reads Plutarch aloud and translates for the guards; Caleb's joke about the Greeks on the Llano. Already in the draft | `CR-108` §A1.2 |
+| 1845 | The baile after the 1836 table | Martina Castro makes the godson who has just insulted the table dance; Taos steps danced like a muleteer; a freighters' verse corrected by the room until the room sings it; the *cascarón*; Caleb at the wall, then dancing well | `CR-108` §A2.5 |
+| 1847 | Pay night at Carquinez | The Battalion men sing; he does not know the hymns and is taught one; then asks where the wages go | not written; an option for `CR-108` §A5.3 |
+| 1850 | The high ground in the flood | The washtub wager, which he loses; the steersmen named without a paper, one wrong on purpose | `CR-109` A2.6 |
+| 1851 | The night of the oath | Hard sentences from the platform, then "the fiddlers are paid until morning"; the handkerchief on his arm; things brought to be assayed, a boot, a button, an infant; the men from the boats; Abigail and *Eli* | `CR-109` A3.1 |
+| 1854–55 | The foothills with Lot | Canon has them riding rough country (`L296`). The Superintendent is thrown at a river crossing in front of the prince's party and gets back on laughing; Lot is the one person who laughs at him without wanting anything | for this CR's draft, R9 |
+| 1856 | Honolulu, the night of 31 July | After the signing, the court's young men put the new confederation's architect in a canoe in the surf, and he comes in last. Victoria, who refused him Pearl Harbor (`L313`), watches from the shore | for this CR's draft, R11 |
+
+**What the scenes have in common.** He loses something small in each (a wager, a race, his dignity at a dance) in front of the people who obey him, and he enjoys it. The verdict is never softened to make him liked. The two halves stay separate and both are true.
