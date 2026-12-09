@@ -1,0 +1,111 @@
+# CR-108 to CR-112 — integration plan (PROPOSED)
+
+**Status:** PROPOSED, 9 December 2026. Written after five fresh-context reviews made that day, one per draft. Nothing here is authorized. Nothing is integrated; `main` is untouched.
+
+**The author's request (9 December 2026, 17:57):** "I think it's a good idea to review all the CRs in turn and come up with a plan for how best to integrate them."
+
+## 1. What the reviews found
+
+| Draft | Review file | Verdict | Blockers | History checked |
+|---|---|---|---|---|
+| `CR-108` revision 16 (the founding, 1841–48) | `CR-108-review-3.md` | needs fixes first | 3 | 20 of 27 confirmed, 4 not found |
+| `CR-110` revision 7 (Parallel Lives) | `CR-110-review-2.md` | not ready as it stands | 3 | 27 of 34 confirmed |
+| `CR-109` revision 7 (the American majority, 1848–52) | `CR-109-review-3.md` | needs fixes first; small | 2 | 21 checked, none wrong |
+| `CR-111` revision 5 (the gift of power) | `CR-111-review.md` | not ready | 5 | 18 of 21 confirmed |
+| `CR-112` revision 3 (the four elders) | `CR-112-review-2.md` | design sound; not yet safe to integrate from | 3 | 24 of 27 confirmed |
+
+No reviewer found a breach of protected intent, a new invented named character, or a hard contradiction with approved canon that the design depends on. The designs stand. What is wrong is of four kinds.
+
+1. **The framing sections lag the bodies.** In all five, `## B` (impact notes), `## E` (ledger and registry), the status blocks and parts of the Decisions tables describe an earlier revision. `CR-108`'s still has Elias turn the riflemen alone; `CR-109`'s stop at revision 5; `CR-112`'s still carry "Pico in the winter of 1886–87".
+2. **The drafts have grown into one another.** `CR-108` revision 16 and `CR-111` revision 5 narrate facts that only `CR-112` establishes; `CR-110` hands decisions to a `CR-109` that did not then exist. The serial merge order is circular.
+3. **About fifteen canon lines are rewritten by two to four drafts each** (section 3). Three facts are told in three drafts with different words: Castro's refusal of 1847, the rulings of 1852 on the Sobrante and Soscol, and Castro's death.
+4. **A handful of real errors and open choices** (sections 2 and 5).
+
+## 2. Errors the reviews found that need no decision
+
+To be corrected in the alignment revisions (stage 1).
+
+- **Against canon.** `CR-111`: never forgetting a name is called Silas's gift, and `L921` makes it his father's; publishing unwelcome results is called Genth's rule, and `L269`/`L272` make it Elias's own. `CR-111`'s registry list uses a retired ID for Victoria. `CR-109`: Elias "silent on the floor" in 1852 against `L292`.
+- **Against history.** Sutter joined Micheltorena at Salinas in January 1845, not at Santa Barbara in February. Castro's offer for New Helvetia was November 1845, not spring. Cantúa was an *alférez*. Vallejo's speech for the United States was at a meeting at Larkin's on 27 March 1846 (Miller), which Bancroft doubts took place; it was not the junta of April. The handkerchief dance is misattributed.
+- **Between drafts.** "Cahuenga" for February 1845 survives in `CR-108`, `CR-111` and twice in `CR-112`. The staff's rule of examination begins in 1849, 1852 or 1853–55 depending on the draft. June 1856: the regulars answer Elias's call in one section of `CR-111` and move only on Vallejo's order in another. Carson knows the grave in 1847 and is told of it in 1848 (`CR-110`). Gavilan: a night withdrawal in `CR-112`, an hour's reading on the road in `CR-110`. The Mariposa sale of February 1847 has no storyline line, because `CR-110` and `CR-112` each leave it to the other.
+- **Stale cross-references** to outline sections, to `Q-`/`R-`/`H-` numbers without a key, and to sections that do not exist.
+
+## 3. Shared canon lines: one owner each
+
+Each line is written once, by the owner, with the other drafts' sentences folded in at the same time.
+
+| Canon lines | Subject | Drafts | Owner |
+|---|---|---|---|
+| `L216`–`L224` | Arrival, La Brea, Providencia, the font, Sonoma, the table | 108, 110, 112 | `CR-108`; `CR-112` supplies La Brea, the hill, Sonoma |
+| `L228` | Gavilan | 110, 112 | written together: `CR-112` below the hill, `CR-110` on the road |
+| `L230`–`L232` | The convention; the franchise OPEN | 108, 109, 112 | `CR-108`; `CR-109` closes the OPEN |
+| `L236`–`L249` | Standstill, Frémont's exit, the Mariposa sale, Washington and Querétaro | 108, 110, 112 | `CR-108`; `CR-110` writes the sale; `CR-112` its motive |
+| `L257`, `L264` | The gold, who is told, Castro refused, the licence | 108, 109, 111, 112 | `CR-108`; `CR-109` the licence |
+| `L269`–`L278` | The ingot, the staff's rule, the name, the flood | 109, 111 | `CR-109` |
+| `L280`–`L292` | 1850–52: Sutter's titles, the chair declined, the Occupancy Act, the convention, the register, Soscol, Alvarado's seat, the school | 108, 109, 110, 112 | `CR-109`; **the heaviest collision** |
+| `L351`–`L358` | The Superintendency, the army, Benicia, Sacramento | 109, 110, 112 | `CR-109`; `CR-112` Benicia and Soscol |
+| `L361`, `L390`–`L398` | The panic of 1855, First Minister, the Committee, Honolulu, the Chancellor | 109, 111, 112 | `CR-111`; `CR-112` the cost of 1855 |
+| `L385` and §8 | Castro's death | 109, 112 | `CR-112`, once |
+| `L479`, `L622`, `L650` | The Protectorship | 112, (110 nearby) | `CR-112` |
+| `L872`–`L884` | Puʻuloa, Martina's funeral, the gunboat | 108, 112 | `CR-108`; `CR-112` adds |
+| `L993`–`L997` | 1886–87, the burial | 108, 110, 112 | `CR-110` the burial; `CR-112` the crossing and the requiem |
+
+**Ledger quotes that must stay word for word** (or the ledger changes in the same commit): `L282` and `L351` (`C-1852-CONSTITUTION`, `C-1852-SUPERINTENDENT`), `L390` (`C-1855-FIRST-MINISTER`), `L398` (`C-1856-CHANCELLOR`), `L479`/`L622`/`L650` (`C-1861-PROTECTOR`). At these lines sentences are added, never reworded.
+
+## 4. The plan
+
+**One pass, one branch, five register entries.** All five reviewers reached this independently. The CRs keep their numbers, their decisions and their separate entries in `change_requests.json`; the storyline is revised once.
+
+**Stage 0 — the author's decisions** (section 5). Nothing below starts on a point until it is answered.
+
+**Stage 1 — alignment revisions on the draft branches.** In the order 108, 110, 109, 111, 112, each draft gets one revision that:
+- corrects the errors of section 2 and its own review's blockers;
+- applies the author's answers;
+- rebuilds `## B` line by line from its review's table, naming for each shared line the owner from section 3;
+- completes `## E`, `## Fact changes` and `## Canon tensions`;
+- replaces forward narration of a sibling's facts by a pointer;
+- trims what its review marks as residue (`CR-112`: about 200 of 689 lines; `CR-108`: the section on 1848–52 that `CR-109` supersedes).
+`CR-110` is rebased so that all five sit on one line of history. A short check of the five against each other closes the stage; a full third round of reviews is not proposed.
+
+**Stage 2 — the integration branch** (`integration/cr-108-112`, from `main`), worked by storyline section, not by CR:
+1. §2–§4 (1824–1848): `CR-108` with `CR-110` and `CR-112` folded in.
+2. §5–§6 (1848–1852): `CR-109` with `CR-108`, `CR-110`, `CR-112`.
+3. §7–§8 (1853–1860): `CR-111` with `CR-109`, `CR-112`.
+4. §9–§12 (1861–1868): `CR-112`, `CR-110`.
+5. §13–§25 (1869–1902): `CR-108` (Puʻuloa), `CR-110` (Frémont, Sutter, the burial), `CR-112` (1875, 1886–94).
+After each block: `sync_master_storyline.py`, `commitments/ledger.py check`, the canon lint. Anchors are re-derived after each block, since every line number moves.
+
+**Stage 3 — everything that is not storyline.**
+- `character_bible.md`: one pass per person after all five (Alvarado, Castro, Vallejo, Pío Pico, Caleb, Sutter, Frémont, Carson, Larkin and Elias are each touched by three or more drafts).
+- **Design that must not go into the storyline.** `CR-111`'s rules of telling, ladder and friendship arcs, and the scene designs of `CR-108` and `CR-112`, go to `character_bible.md`, `planning/elias_rise_to_power_1844_1861.md` (rebuilt), `planning/part_i_plan.md` and `skills/sierpinski_structure.md`. `AGENTS.md` requires the storyline to read as what happens.
+- `historical_background.md`: the *Hist.* material and each divergence, above all Alvarado's death twenty years early.
+- `canon_facts.toml` through each CR's fact changes: the deaths (Castro, Alvarado, Vallejo, the Picos, Carson, Sutter, Frémont, Jessie), the dates five drafts lean on (18 May and 2 August 1846, 31 May 1851, February 1851), and a guard so that Alvarado's death is not later "corrected".
+- Ledger: the amendments each review lists. Registry: notes, and Jessie Frémont as the one new person.
+- `change_requests.json`, coverage comments, the `AGENTS.md` canon paragraphs, `CR-107`'s grid.
+
+**Stage 4 — check and hand over.** `preflight.py --integration`; one fresh-context review of the integrated storyline against the five CRs (the test is whether a reader of the storyline alone gets the approved story, and whether any ledger quote or protected intent moved); a pull request for the author. Merging to `main` is the author's.
+
+**Size.** The reviews estimate about 35, 18, 20, 9 and 25 storyline passages for the five. Allowing for the shared lines that is some 80 passages and 5,000–7,000 words of synopsis, a dozen ledger edits, some forty character notes, and the planning documents. It is the largest integration since the Civil War set.
+
+## 5. Decisions needed before stage 1
+
+Recommendations are the drafter's.
+
+| # | Question | Recommendation |
+|---|---|---|
+| I-1 | **One pass on one branch,** as above, in place of five serial integrations? | Yes |
+| I-2 | **Castro's refusal** is dated October 1847 in all five drafts, but its dialogue cites the Mines office, the sealed registry and Querétaro, all later. Keep the date and rewrite the exchange in the future tense, moving Castro's two retorts to his testimony of 1851–52; or move the scene to late 1848? | Keep October 1847 and rewrite the words |
+| I-3 | **Who is a "resident" for the $2 licence** (`CR-109`)? Six months' registered residence, or a declaration of intent to become a citizen. Under the first a Chinese or Sonoran miner of six months pays $2; under the second most Chinese pay $4 | The author's call; it decides what the Chinese pay and the labour argument of 1852–53 |
+| I-4 | **`CR-109`'s sixteen decisions still marked PROPOSED** (`D-1`, `D-3`–`D-6`, `D-8`–`D-16`, `D-21`), on which approved ones rest, and the strategy review's open points (`ST-1`, `ST-2`, `ST-4`–`ST-8`): approve, or go through them first? | Go through them in one short round; the reviewer sees none as risky |
+| I-5 | **The rulings of 1852** are told in three drafts. One sentence, owned by `CR-112`: the register voids the Sobrante and Soscol on the same ground, confirms Las Mariposas, and an act settles Soscol? And is the Soscol act a ledger entry? | Yes; a ledger entry, since it conveys Benicia and the arsenal ground to the Republic |
+| I-6 | **Frémont's railroad, 1866–73** (`CR-110`): the historical Memphis–El Paso company cannot exist as drawn, since Texas and El Paso are Confederate and the southern connection is Richmond's | Needs a redesign in `CR-110`; I would bring two options |
+| I-7 | **What Las Mariposas pays Frémont** (`CR-110`): several passages give him a fortune, against the rule that the gold is the Republic's and only citizens register lodes | He holds the surface and its rents; the grievance is that the lodes under his own land are other men's. To confirm |
+| I-8 | **The Chronicler's Solon essay** (`CR-110` `D-24`): move from 1855–56, where it now sits in the year of the ruin and beside `CR-111`'s essay, to 1867, after the speech of 1861 and Vallejo's leaving? | Yes |
+| I-9 | **Alvarado's death is over-determined** (`CR-112`, second review): four causes, and three devices for Elias's absence. Cut the flood's delay and "a day late", keeping the forbidden message: he forbids sending for Elias, nobody sends, and Elias learns of the death from the gazette? And drop "the Republic kills him"? | Yes to both; it is harder on Elias and simpler |
+| I-10 | **The letter of 1861 and Honolulu.** Approved `CR-068` has Elias sail to Honolulu in May 1863 to ask in person. May the letter be what the reader recognises there, without the book saying so? | Yes, unsaid |
+| I-11 | **The crossing of 1886** (`CR-112` `D-33`): canon has Noe as his physician and bearing Julian that year. Who advises against the crossing, and who presides at Santa Barbara on 31 May 1886 (the President of California in 1886 is OPEN)? | A named decision is needed; I would bring a proposal with the canon lines |
+| I-12 | **Vallejo's trade** fails the premise as worded: he does not lose "being right in public" *to Elias*. Reword as: he keeps his land and office and gives Elias the legality he never believed in? | Yes |
+| I-13 | **Where `CR-111`'s rules go.** Its rules of telling, ladder and arcs into the character bible and the planning and structure documents, and only its third movement (1853–56) into the storyline? | Yes |
+| I-14 | **June 1856:** if Vallejo "does not hesitate", why do the regulars sit for five weeks until Elias lands (`CR-111`)? | Needs one reason on the page; I would bring a proposal |
+
+Smaller open items listed in the reviews (Cantúa's rank, the flume analogue, Jessie's house, Elias's answer of 1848, who buys Las Mariposas at auction, whether Maxwell and Martina are registered, the gunboat's year) can stay OPEN through integration if their markers are narrowed and not removed.
