@@ -1,11 +1,12 @@
 # CR-112 — The four elders: how the Republic bends the lives of Alvarado, Castro, Vallejo and Pico (1836–1894) — OUTLINE
 
-**Status:** OUTLINE, revision 2 (9 December 2026). The number is proposed. Not a CR draft; nothing in canon changes.
+**Status:** OUTLINE, revision 3 (9 December 2026). The number is proposed. Not a CR draft; nothing in canon changes.
 - **Scope, as the author widened it at 14:05:** the four Californio founders' altered lives as a whole. How each man's arc is bent by the Republic; the altered events of 1844–48 that bend them; each man's first meeting with Elias; and, from his message of 13:55, each man's last meeting and last words with Elias, a last common scene, and when and where each dies.
-- **Everything below is PROPOSED** unless it cites canon (`main` at `92b3dbd`) or an approved decision of `CR-108`–`CR-111`. Samples of speech are samples.
+- **Revision 3** records the author's answers of 15:43: all eighteen recommendations approved (`## G`), `Q-8` pending a check against `CR-071`, which is made and passes (`D3`). At his request the two scenes at Cahuenga are written out in full (`## C2`). Bancroft's volume II, which he supplied, gives Castro's register entry (`D1`). `CR-108` revision 11 and `CR-111` revision 3 carry the consequences.
+- **Status of the content:** the premise, the four trades, the dates and places of death, the first and last meetings, the common scenes and the hinge of 1846 are APPROVED through `Q-1`–`Q-18`. Particulars the questions did not name, the samples of speech, and all of `## C2` are PROPOSED.
 - **Revision 2** cross-references the outline with the five works the author supplied at 15:22: Miller on Alvarado, Rosenus on Vallejo, Salomon on Pico, and Bancroft's *History of California*, volumes IV (1840–45) and V (1846–48). What they confirm, correct and add is in `## I`; `## B`–`## D` and the questions are revised from it. The largest gains: a cause for the early convention (`B`), Pico's two English deeds (`D4`), the son-in-law who never arrives (`D3`), Alvarado's refusal of office and his poverty (`D2`), and three rival memoirs in three years (`## E2`).
 - **Historical baselines** are marked *Hist.* The five works were read by passage, not whole (`## H`). No life of Castro was supplied and none is known to the drafter; his entry in Bancroft's Pioneer Register is in volume II, which was not supplied.
-- **Next:** the author's answers to `## G`; then a canon check; then the draft.
+- **Next:** the author's choices in `## C2`; a fresh-context canon check; then the draft.
 
 **Depends on:** `CR-108` revision 10 (1844–48 scene by scene; `D-20`, the mirror that is never drawn; `D-38`, Castro without a grudge); `CR-109` revision 7 (1848–52; `D-20`, Castro's death in 1860; `D-26`, `D-27`); `CR-110` revision 7 (Alvarado and Vallejo as Solon and Poplicola, A0.4, `D-17`); `CR-111` revision 2 (the factional arc; Benicia, June 1856; `D-23`, held for this CR); `CR-071` (1887); `CR-098` (the gunboat *Alvarado*).
 
@@ -16,6 +17,8 @@
 > "Maybe CR-112 could be the home for the four men's altered lives more generally. How each one's arc is bent by the Pacifica effect, especially also their first meeting and the altered timeline of events in the mid 1840's." (9 December 2026, 14:05)
 
 > "Here are the historical reference works I could find. Do you want to cross reference them for the next revision of cr-112?" (9 December 2026, 15:22, with Miller, Rosenus, Salomon and Bancroft IV and V)
+
+> "Here is vol 2 of bancroft. For the recommendations to questions Q: 1. approved … 8. approved, pending the CR-071 check … 10. approved Case A … 12. approved - the Pico scene on the field should be expanded. What exactly does Elias tell him that makes such an impression on him? How does he approach? The scene should be fully fleshed out, as it is one of the most fateful … 17. approved, this scene should also be fleshed out, same as 12 18. approved" (9 December 2026, 15:43; all eighteen approved)
 
 ## A. Premise
 
@@ -56,25 +59,93 @@
 |---|---|---|
 | **Castro** | November 1844: Elias brings reports on routes and positions; "His judgment earns him a patron in Castro" (`L218`) | In the field, on the road south. Castro tests the first report by sending a rider to check one ford, and it is right. He never tests another. First words are about ground |
 | **Alvarado** | The same weeks (`L218`); godfather in mid-1845 (`L220`) | At Castro's table, the night of the first report. Alvarado asks who taught him to say the conclusion first, and gets the Colonel's name. He is the first Californian to ask Elias about himself |
-| **Pico** | Governs at Los Angeles from February 1845; grants Carquinez before the year ends (`L222`) | On the field at Verdugo on 21 February 1845. *Hist.*: Micheltorena's flag of truce was taken to Pico, who was in the rebel camp as head of the assembly (Miller, from Alvarado). Pico sees a foreigner of twenty who has been among the riflemen and belongs to Castro. He notes both facts. The Carquinez grant, months later, is a southern governor putting a northern general's adviser in his debt, and Elias knows it |
+| **Pico** | Governs at Los Angeles from February 1845; grants Carquinez before the year ends (`L222`) | On the field at Cahuenga on 20 February 1845, written out in `## C2`. *Hist.*: Pico was on the field as head of the assembly, was sent for, and came down to the riflemen in person (Bancroft IV). Pico sees a foreigner of twenty who belongs to Castro and who tells him that the day is the governor's to end and not the general's. The Carquinez grant, months later, is a southern governor putting a northern general's adviser in his debt, and Elias knows it |
 | **Vallejo** | None before the convention. He "refuses to assume that permanent separation from the United States is in California's interest" (`L224`) | Sonoma, late 1845, when Elias comes north to take up Carquinez. *Hist.*: Vallejo's Rancho Soscol, about 80,000 acres from Micheltorena (1843–44), runs to the north shore of the strait, and the historical Benicia was laid out on it (Rosenus). Elias's grant is on the south shore (proposed), so they meet as neighbours across the water. There is an edge to it: Vallejo sat out the rising that made Elias's patrons, his title comes from the governor they expelled, and Pico has just planted Castro's adviser opposite it. Vallejo is courteous, lends him a guide, and decides that the young man means to stay |
 
 **What the four meetings have in common.** Each of them sees him first as somebody else's man or as a neighbour, never as a founder. Nobody at any of the four meetings is in awe.
 
 **What the four are to each other before he comes (*Hist.*).** Vallejo is Alvarado's uncle, and they grew up in one household. They quarrelled as commandant and governor in 1839–42, and it was Vallejo who got Mexico to send Micheltorena, the governor Alvarado and Castro then overthrew (Bancroft V, Pioneer Register). Castro is Alvarado's friend from boyhood (Miller). Pico and Castro are rivals over the customs. Elias walks into a family.
 
+## C2. Cahuenga, 19–21 February 1845: two scenes (`Q-12`, `Q-17`; written out at the author's request)
+
+These are one afternoon. History has both halves and leaves a gap between them exactly the size of a messenger.
+
+**What history gives (*Hist.*: Bancroft IV, pp. 501–511, chiefly from Benjamin Wilson's narrative; Miller).**
+- Micheltorena camps at Encino on the night of the 19th. The rebels are seven or eight miles off at Cahuenga, about 400 men with two small guns.
+- On Friday the 20th the two sides close along the Los Angeles River and its dry gulches, and from about noon cannonade each other at long range all afternoon, in a sandstorm. A horse or two is killed. No man is.
+- Fewer than fifty of Sutter's riflemen are left, under Captain John Gantt, in the creek bed. The rest went home on the march south. About fifty foreigners of Los Angeles are with the rebels a mile down the same gulch: Workman, Rowland, McKinley, Wilson.
+- McKinley and Wilson go up the gulch to the riflemen as their company's representatives. Their case is that it is neither the duty nor the interest of foreign residents to fight to keep Micheltorena's convict soldiers in the country. Gantt and his leading men come out a little way to meet them, grant the argument, and answer that their men are afraid of losing the lands Micheltorena has granted or promised them.
+- "To remove this difficulty" Pío Pico is sent for and comes in person. He tells them that Micheltorena's grants are worthless, since land can be granted lawfully only to Mexican citizens; that they will not be disturbed where they are; and that as soon as they choose to become citizens he will give them legal titles. They agree to leave the general's service, refuse to join the other side, and are off the field before night.
+- Sutter rides into the ravine while this is going on to learn why his men are not obeying. His arguments no longer work. On the way back he and Bidwell are taken.
+- Pico is on a hill out of range, with Botello. By his own later account he commands in chief that day, and has reprimanded Workman and McKinley on the field for trying to open relations with the enemy. By Alvarado's account he sends airy orders from the hill. The accounts do not agree.
+- Next morning at Verdugo, Micheltorena raises a white flag. His emissary is taken to Pico.
+
+**The gap.** Somebody found out what the riflemen were really afraid of. Somebody went up the hill to a governor who had just rebuked two men for parleying, and brought him down. History does not say who.
+
+### Scene 1. The gulch (`Q-17`)
+
+*Point of view: Caleb, at the horses. Elias is twenty, a foreigner, unbaptized, and holds nothing.*
+
+1. **The eve.** Elias and Caleb ride the seven miles to Encino after dark. Caleb is known to half the men from the trail, and gets them past the pickets (`CR-108` §A2.2).
+   - Gantt receives the boy because of one name. *Hist.*, `VERIFY`: Kit Carson trapped for Gantt in 1831–33, and Elias is the boy who read to Carson at Taos (`CR-066`).
+   - Elias makes no speech. He goes from fire to fire and asks each man the same three things: what he was promised, by whom, and on whose paper. The answers are all one answer: a league on the Sacramento or the Feather, from the governor, through Sutter.
+   - Then the verdict, first and short. They are not here for Micheltorena; they are here for a paper. The man who signed it cannot make it good, because the law of this country gives land to its citizens and they are not citizens. And a grant is worth only the government still standing in June.
+   - Gantt asks what he is offering in its place. Sample: *"Nothing. I'm what you are. I hold nothing either."* He rides back without having promised anything, because nothing is his to promise. It is the reverse of Sutter, and it is why they let him back into the gulch next day.
+2. **The afternoon.** Under the guns McKinley and Wilson go up the creek bed. Elias goes with them (proposed), for one reason: he can tell them what the hour will turn on, so that it is not spent on duty and interest.
+   - Why two established men take a boy along: Workman and Rowland of their company are Taos men, who came out by the Santa Fe road in 1841 and knew Reuben Thorne's son there (*Hist.* for Workman at Taos, `VERIFY`; the acquaintance proposed).
+   - Wilson makes the case history gives him. Gantt grants it, and says the men fear for their land. This is the moment history records, and Elias knew it was coming.
+   - Elias, verdict first. Sample: *"Then it isn't ours to answer. It needs the man who'll be governor tonight."*
+   - McKinley cannot go. Pico rebuked him that morning for exactly this. Wilson's Spanish is a trader's. The boy has the Spanish of two winters in a Mexican prison and a Monterey office. He is sent because he is the only one of the three whom the governor has not yet had cause to refuse.
+3. **Sutter.** He rides into the ravine as Elias is leaving it, and sees the boy who turned down a place among these same riflemen in the autumn (`L216`). Neither speaks. Sutter's eloquence fails with men who have already been asked the right question. He is taken on the way back (*Hist.*).
+4. **What it is.** Elias does not turn the companies. He finds the objection nobody had asked for, and knows whose answer it needs. Canon's phrase is that he "helps persuade" them (`L218`).
+
+### Scene 2. The hill (`Q-12`)
+
+*Point of view: Elias going up; then, for one paragraph in the gulch, Pico's. It is the only time before 1846 that the reader is inside Pico.*
+
+1. **Who he is going to.** Pío Pico is forty-three, born poor at San Gabriel, without schooling and no fool, head of the assembly and governor by its vote of five days ago. He has no soldiers of his own on this field. The men with guns belong to Castro and Alvarado, northerners, who will want the customs house when this is over. He is on a hill out of range because a civilian governor has nowhere else to be, and he knows how it looks.
+2. **The approach.** A rider coming fast from the enemy's end of the gulch is a deserter or a messenger. Elias walks his horse the last two hundred yards and leads it up the slope, hat in his hand. He gives his name, and then says what he is, since somebody will tell Pico anyway: Colonel Castro's surveyor. Botello, at Pico's elbow, says that the governor has already told the foreigners once today to keep away from the enemy.
+3. **What he says.** Four sentences, the conclusion first, in formal Spanish. Samples, not canon text:
+   - *"Señor Gobernador, the riflemen will leave the field today. They need one sentence, and it has to be yours."*
+   - Pico asks why his. *"Because it is about land, and a general cannot grant land."*
+   - Then the law, as flatly: Micheltorena promised them leagues; the colonization law grants to citizens; they hold nothing and half of them know it. Tell them so. Then tell them that they keep what they occupy, and have title the day they are citizens.
+   - And the cost, before he is asked: *"You will have to keep it. That is why they will believe you and not Captain Sutter."*
+4. **Why it strikes Pico.** Four things, and he is quick enough to count them.
+   - **The boy is Castro's man, and has just told him that the day belongs to the governor and not to the general.** Nobody from the north has ever handed Pico precedence over Castro, and this one did it to state a fact.
+   - **He has the law right,** better than Pico's secretary would on a horse.
+   - **He asks for nothing.** Pico asks what he wants. Sample: *"To interpret. They have no Spanish, and they must hear it as you say it."*
+   - **He told him the price.** Men who want something from a governor do not usually begin with what it will cost him.
+   - And Pico does one sum that the boy did not say aloud: fifty riflemen in the Sacramento valley who hold their farms from the civil governor are fifty that are not Castro's.
+5. **The gulch.** Pico goes down in person (*Hist.*), with the guns still firing over the creek bed. He speaks, and Elias renders it sentence by sentence.
+   - Pico is a generous speaker. Having said the three things, he adds a fourth: friendship, and land for every honest man who comes after.
+   - Elias does not translate it. He says so, in Spanish, aloud, before the governor's own officers. Sample: *"I have left that out, señor. They will hold you to every word I give them."*
+   - It is the most dangerous thing he does that day. Pico looks at him for some time, and then laughs, and tells him to go on. The riflemen, who have understood none of it, watch a governor be corrected by his interpreter and take the correction, and believe the three sentences they are given.
+   - They leave before night and join nobody (*Hist.*).
+6. **What Pico says afterwards,** to Botello, riding back up. Sample: *"Castro has a surveyor who measures words."*
+
+### What the afternoon sets going
+
+- **The Republic's bargain is first spoken here, by Pico, in Elias's translation:** you keep what you hold, and you have title when you are a citizen. Canon's settlement of 1846 rests naturalization on civil allegiance (`L220`); `CR-109` puts property before the vote and a page on the register. All of it is this sentence, kept.
+- **Elias is the first man to take Pico at his word.** He is baptized and naturalized in the middle of 1845, and before the year ends Pico grants him Carquinez (`L222`). The grant is the sentence of the gulch made good to the man who translated it. It is also a southern governor putting a northern general's adviser in his debt. Both are true, and Pico enjoys both.
+- **Castro** hears that his surveyor went up the hill to Pico. He asks whether it worked. It is the whole of his interest, in 1845 as in 1847.
+- **Alvarado** hears it too, and at Castro's table asks the boy who taught him to say the conclusion first (`## C`).
+- **Santa Barbara, May 1846.** When Elias shames Pico before the convention (`CR-108` §A3.2), it is the man of the gulch doing it, and Pico walks out on someone he had reason to think was fair. That is what makes the walking out cost something, and what makes the forgiveness at the end the least deserved of the four.
+- **The three histories (`## E2`).** Pico's says that he commanded in chief and ended the battle. Alvarado's says that Pico sent airy orders from a hill. Vallejo was not there. Only Pico's mentions an interpreter, and it does not give his name.
+- **Pico's last words** are revised to match. Sample: *"I gave you a rancho for leaving out my adjectives. Look what you did with it."*
+
 ## D. The four lives
 
 ### D1. José Castro (1808–1860)
 
 - *Hist.* Commander-General in 1845–46. In April 1846 his junta recognised Paredes as President of Mexico (Miller). Left for Mexico in August 1846 and lived in Sinaloa; came home in 1848; in March 1853 signed a partnership with Alvarado, his cousin Manuel Castro and the French consul Moerenhout to work salt at San Quintín in Baja California, on a title he had held since 1841, and went south that summer to office there (Miller); never gave up his Mexican citizenship or rank; killed there in February 1860; buried at the Carmel mission.
+- *Hist.* (Bancroft II, Pioneer Register). Born about 1810 and schooled at Monterey; secretary of its town council at eighteen; Alvarado's chief military supporter in 1836 and in the campaigns of 1837–38; the officer who arrested the foreigners in 1840 and took them to San Blas, where a court-martial acquitted him. After 1848 he lived privately at Monterey and San Juan until 1853; he was sub-jefe político and military commander of the Baja California frontier from about 1856, and was killed there in 1860 in a drunken brawl or, as some said, murdered, by one Manuel Márquez. His widow, Modesta Castro, was living in California in 1877. Bancroft's judgement: no Californian was so abused by American writers, and nine tenths of it without foundation; he behaved better than Frémont at Gavilan and better than Stockton in August 1846; energetic, popular, true to his friends, fairly honest in office; of ordinary ability and education; a man of vices, rough when drunk in his later years and kind when sober.
 - **Bent life.** He never leaves. Commander-General from 1846, with a customs share fixed by statute (`CR-108` §A3.3); refused a share of the gold on a rule he accepts (1847); his men's arrears paid (1849); believed when he testifies (1851–52); the regular army's first general (1852); at Benicia in June 1856 his regulars wait for the President (`CR-111` §A3.3).
 - **The trade.** He keeps his country, his rank and his command, which history took. He gives up two things. One is Mexico: of the four he was the most Mexican, and in history he died a Mexican officer. The other is being any man's patron. From 1847 he serves a rule.
 - **A thread to Alvarado (proposed).** The salt venture of 1853 stands, as a private concession on Mexican soil. It is the two old friends' one business together, it earns nothing, as in history, and it is why Castro is on the southern road in some winters.
 - **Death.** `CR-109` `D-20` (APPROVED): he dies at Monterey in office in 1860, and Marcus Vance succeeds him.
-  - *Proposed:* February 1860, of illness, at Monterey; buried at Carmel as in history. The month is history's.
-  - *Alternative for the author:* killed on the southern frontier on an inspection, by a deserter, as history had him killed in Baja. It keeps history's shape and gives Caleb's border road a death. It would amend `D-20`'s "at Monterey".
+  - *Approved (`Q-3`):* February 1860, of illness, at Monterey, in office; buried at Carmel as in history. The month is history's. The brawl in Baja is not; the Republic kept him in a command, and the command kept him from that end. Modesta survives him.
 - **Last meeting with Elias (proposed).** Winter 1859–60, Monterey, on the succession. Castro names Marcus Vance himself, before Elias can raise it. Sample: *"I was never yours. That is why they believed me."* Elias's answer is one word of agreement.
+- **The man (proposed, from Bancroft).** Not clever, and knows it. Loyal to friends, straight with public money, popular with soldiers, and hard to be near when he has been drinking. The Americans of 1849 arrive having read that he is a braggart and a coward, and the Republic's general has to be met to be believed. Elias, who is cleverer than he is, never once lets it show before Castro's officers, and Castro notices that too.
 - **How his end judges Elias.** The one man who dealt with him for sixteen years without liking him or resenting him. The army passes from him to a professional without a quarrel, as the patronage did.
 
 ### D2. Juan Bautista Alvarado (1809–1882)
@@ -108,7 +179,8 @@
 - **What he still loses, and it is his own.** The herds of 1846. The money he puts into towns that do not grow. And the argument of his life.
 - **Salvador (proposed).** The brother stays his foil. Salvador never forgives the Americans of the Bear Flag, and says of the Republic that it is the same men with a better book-keeper.
 - **The Documentos (proposed).** He gathers the Californios' papers, as he did, and gives them to the Republic's archive. They are the reason the college at Monterey takes his name.
-- **The end of his presidency (OPEN in canon; proposed).** He leaves office in 1867, at sixty, after the Senate's consent to the Western treaty, having signed both the convention of 1848 and the instrument that ended it. He names no successor.
+- **The end of his presidency (approved, `Q-8`; the `CR-071` check passes).** He leaves office in 1867, at sixty, after the Senate's consent to the Western treaty, having signed both the convention of 1848 and the instrument that ended it. He names no successor.
+  - *The check.* `CR-071` `R-3` (APPROVED) has the President of California chosen by the legislature in joint session after each November election, and makes Romualdo Pacheco, chosen in November 1886, the last. Nothing in `CR-071`, `CR-072` or on `main` names a President between Vallejo and Pacheco or fixes Vallejo's last term. Leaving in 1867 also fits `CR-072`: the Prosperity Party is founded in 1866, and from then the legislature that chooses the President is elected on its ticket. Vallejo was never the Party's man, and goes when it comes. Who holds the office from 1867 to 1886 stays OPEN and is not this CR's.
 - **His memoir.** He writes the *Recuerdos* in 1875, as he did, and is the one who talks his nephew into writing too (*Hist.*). See `## E2`.
 - **The elder (proposed).** History's public old man stands, with more reason: horticulture, the trees, the schools. In the Republic he is asked everywhere because he was its President. He goes, and says what he has always said, a little more politely each year.
 - **Last meetings with Elias (proposed).**
@@ -168,28 +240,28 @@ Three candidates. They are not exclusive.
 - Elias dies in August 1887. The Constitution takes effect on 1 August 1887.
 - The mirror between 1836 and Puʻuloa is never drawn (`CR-108` `D-20`).
 
-## G. Questions for the author
+## G. Questions and answers (all approved, author, 9 December 2026, 15:43)
 
 | # | Question | Recommendation |
 |---|---|---|
-| Q-1 | Is the premise right: each keeps what history took and loses something to Elias? | Yes |
-| Q-2 | History's death dates and places for all four, except where the Republic gives a reason? | Yes: Monterey 1860, San Pablo 1882, Sonoma 1890, Los Angeles 1894 |
-| Q-3 | Castro: illness at Monterey, or killed on the southern frontier as history had him killed? | Illness at Monterey, which keeps `CR-109` `D-20` |
-| Q-4 | Alvarado withdraws to San Pablo after 1852 and is last seen in public at Monterey in late 1856 (`CR-111` `D-23`)? | Yes |
-| Q-5 | Alvarado's last meeting with Elias is Martina's funeral in May 1875, with Puʻuloa unspoken? | Yes |
-| Q-6 | Three rival histories, Vallejo's (1875), Alvarado's (1876) and Pico's (1877), taken down for Bancroft as in history, none printed in the author's lifetime (`## E2`)? | Yes |
-| Q-7 | Vallejo keeps Soscol under the register of 1852; no Frisbie, because no occupation; Benicia given to the Republic? | Yes |
-| Q-8 | Vallejo leaves the presidency in 1867? | Yes; needs a check against `CR-071` and the Party of 1866 |
-| Q-9 | Vallejo and the dying Elias at Sonoma in the summer of 1887? | Yes |
-| Q-10 | Pico and the two English deeds: Case A (no conveyance recorded except in the grantor's own language) or Case B (history)? | Case A |
-| Q-11 | Which common scenes (`## E`)? | All three |
-| Q-12 | The four first meetings (`## C`): Pico on the field at Verdugo; Vallejo at Sonoma, with Elias's grant on the south shore opposite Soscol? | Yes |
-| Q-13 | The cause of the early convention (`## B`): Bandini's proposal of 2 March taken up after Gavilan, with equal delegations and the general's two thirds written into law? | Yes; it amends `CR-108` §A3.1 by one paragraph |
-| Q-14 | Andrés Pico, Pablo de la Guerra and Hartnell: in this CR or left out? | Left out, except where one of the four needs them: Andrés for Pío's money, Salvador Vallejo as Mariano's foil |
-| Q-15 | Castro and Pico were the two Mexican loyalists of 1846. Does each give up Mexico on the page, and why? | Yes. Castro because the Republic keeps his command; Pico because Mexico sent nothing |
-| Q-16 | Alvarado as history had him in private: poor, litigating with his in-laws, drinking, and refusing a seat on the Council of State in 1852? | Yes, told without comment |
-| Q-17 | Elias beside McKinley and Wilson at Cahuenga, not alone (`CR-108` §A2.2)? | Yes; it is what canon's "helps persuade" says |
-| Q-18 | The salt venture of 1853 as Castro's and Alvarado's one business together? | Yes, as a thread, not a scene |
+| Q-1 | Is the premise right: each keeps what history took and loses something to Elias? | Yes **APPROVED** (15:43) |
+| Q-2 | History's death dates and places for all four, except where the Republic gives a reason? | Yes: Monterey 1860, San Pablo 1882, Sonoma 1890, Los Angeles 1894 **APPROVED** (15:43) |
+| Q-3 | Castro: illness at Monterey, or killed on the southern frontier as history had him killed? | Illness at Monterey, which keeps `CR-109` `D-20` **APPROVED** (15:43) |
+| Q-4 | Alvarado withdraws to San Pablo after 1852 and is last seen in public at Monterey in late 1856 (`CR-111` `D-23`)? | Yes **APPROVED** (15:43); `CR-111` `D-23` |
+| Q-5 | Alvarado's last meeting with Elias is Martina's funeral in May 1875, with Puʻuloa unspoken? | Yes **APPROVED** (15:43) |
+| Q-6 | Three rival histories, Vallejo's (1875), Alvarado's (1876) and Pico's (1877), taken down for Bancroft as in history, none printed in the author's lifetime (`## E2`)? | Yes **APPROVED** (15:43) |
+| Q-7 | Vallejo keeps Soscol under the register of 1852; no Frisbie, because no occupation; Benicia given to the Republic? | Yes **APPROVED** (15:43) |
+| Q-8 | Vallejo leaves the presidency in 1867? | Yes; needs a check against `CR-071` and the Party of 1866 **APPROVED** (15:43), "pending the CR-071 check": made, passes (`D3`) |
+| Q-9 | Vallejo and the dying Elias at Sonoma in the summer of 1887? | Yes **APPROVED** (15:43) |
+| Q-10 | Pico and the two English deeds: Case A (no conveyance recorded except in the grantor's own language) or Case B (history)? | Case A **APPROVED: Case A** (15:43) |
+| Q-11 | Which common scenes (`## E`)? | All three **APPROVED** (15:43) |
+| Q-12 | The four first meetings (`## C`): Pico on the field at Verdugo; Vallejo at Sonoma, with Elias's grant on the south shore opposite Soscol? | Yes **APPROVED** (15:43); the scene written out (`## C2`) |
+| Q-13 | The cause of the early convention (`## B`): Bandini's proposal of 2 March taken up after Gavilan, with equal delegations and the general's two thirds written into law? | Yes; it amends `CR-108` §A3.1 by one paragraph **APPROVED** (15:43); `CR-108` `D-44` |
+| Q-14 | Andrés Pico, Pablo de la Guerra and Hartnell: in this CR or left out? | Left out, except where one of the four needs them: Andrés for Pío's money, Salvador Vallejo as Mariano's foil **APPROVED** (15:43) |
+| Q-15 | Castro and Pico were the two Mexican loyalists of 1846. Does each give up Mexico on the page, and why? | Yes. Castro because the Republic keeps his command; Pico because Mexico sent nothing **APPROVED** (15:43) |
+| Q-16 | Alvarado as history had him in private: poor, litigating with his in-laws, drinking, and refusing a seat on the Council of State in 1852? | Yes, told without comment **APPROVED** (15:43) |
+| Q-17 | Elias beside McKinley and Wilson at Cahuenga, not alone (`CR-108` §A2.2)? | Yes; it is what canon's "helps persuade" says **APPROVED** (15:43); the scene written out (`## C2`); `CR-108` `D-43` |
+| Q-18 | The salt venture of 1853 as Castro's and Alvarado's one business together? | Yes, as a thread, not a scene **APPROVED** (15:43) |
 
 ## H. Sources read and what is not verified
 
@@ -198,10 +270,13 @@ Three candidates. They are not exclusive.
   - Alan Rosenus, *General Vallejo and the Advent of the Americans* (1995): the neutrality of 1844, Soscol, Benicia, the Monterey speech, the last chapter ("Consequences") on Frisbie, the ruling of 1862 and his old age.
   - Carlos Manuel Salomon, *Pío Pico: The Last Governor of Mexican California* (2010): the council of 1846, the *Juno*, the flight, the return, the Forster and Cohn deeds, Andrés, the Pico House, the last years and funeral.
   - Hubert Howe Bancroft, *History of California*, vol. IV, 1840–1845 (1886): the campaign against Micheltorena, the treaty of San Fernando, the division of the revenue in 1845.
+  - The same, vol. II (1885): the Pioneer Register entry on José Castro.
+  - The same, vol. IV, pp. 501–511, read through for `## C2`: Cahuenga, the riflemen, McKinley and Wilson, Pico's promise, Sutter's capture.
   - The same, vol. V, 1846–1848 (1886): chapter II on the consejo general; the embrace at Santa Margarita; the Pioneer Register entry on Vallejo. The scan's text is poor and some passages could not be read.
 - **Checked on the web for revision 1, at the level of dates:** [Wikipedia, "José Castro"](https://en.wikipedia.org/wiki/Jos%C3%A9_Castro); [California State Military Museum, "José Castro"](https://www.militarymuseum.org/castro.html); [HMDB, the Alvarados' marker](https://www.hmdb.org/m.asp?m=220002); [Sonoma State University Library, "Mariano Guadalupe Vallejo"](https://library.sonoma.edu/research/guides/regional/notablepeople/vallejo); [Whittier Museum, Pío Pico timeline](https://whittiermuseum.org/wp-content/uploads/2018/02/PioPicoBrochure_ENGLISH_Feb2018.pdf).
 - **Still not verified.**
-  - Castro throughout: no life of him was read. His death is known here only as "killed in Baja California, February 1860". Bancroft's entry on him is in volume II.
+  - Castro: still no life of him. Bancroft's register entry (volume II, supplied at 15:43) is now read and is the whole of what is known here beyond dates. Alvarado's entry in the same volume could not be found in the scan's text.
+  - For `## C2`: that Carson trapped for Gantt in 1831–33; that Workman lived at Taos before 1841; the wording of the colonization law on grants to foreigners. All from general knowledge.
   - Who attended Martina's funeral in history. Vallejo visited Alvarado in December 1874, so he was in touch; no more is known.
   - Where Vallejo was in 1865. Canon has him sign at Washington in December 1865; Rosenus was not read for that year.
   - Frisbie's arrival with the New York Volunteers is from general knowledge; Rosenus's own account of it was not found in the passages read.
