@@ -284,3 +284,44 @@ In every variant the Story case has 0 failed checks and the Stress case 51. Resi
   - (6) Elias meets Ynitia at Sonoma on 6 November 1845 among Vallejo's allies, and tells him that a grant is as good as the government behind it. On 23 June 1846 Elias rides ahead of the lancers to Ynitia's adobe, and Ynitia decides that night, for three reasons: Vallejo's capture, Solano's compact and the founding settlement's guarantee of his title.
   - (7) At Olompali Elias shoots one of the four Bear Flag dead at a few paces. It is his first kill and the only man he ever kills with his own hand. He never speaks of it, and Caleb saw it. The man's name is OPEN.
   - (11) The Taos rising is for Mexico, against the American occupation. Its leaders know California's news, and the occupiers read California into the rising. Whether the Republic's example helped to hang the Colonel stays as unproven as the letter.
+
+## 13. Block 2 (§5–§6, 1848–1852), written 10 December 2026
+
+§5 is rebuilt in chronological order and every addition is labelled APPROVED under the CR that carries it. The canon sentences and all ledger-quoted sentences are kept word for word, with their labels in place, and new labelled text comes after them.
+
+- **CR-108:**
+  - the deed paragraph (Upper Big Bar, Quiroz's two terms, Tumu's condition, the Carquinez deed, Castro refused by the executive rule, the sealed registry, Sutter learning in October);
+  - Sutter's Fort as the northern licence station;
+  - the Occupancy Act (shared with CR-109);
+  - the Treaty of the Upper Mokelumne and the council's leave, with Caleb's mounted police from 1851;
+  - the register of 1852 (New Helvetia confirmed, the Sobrante void, Sutter paid at Sacramento).
+  - The old "[PROPOSED] Licence commissioners…" sentence is relabelled APPROVED — CR-108; it carries no ledger quote.
+- **CR-109:**
+  - landing paper and claim book;
+  - the Naturalization Act 1849;
+  - licence by residence, Quiroz's "pledge kept by half", the earmarked counties' half (W-1);
+  - first coupon and the pledge of claims, Castro's arrears, the war-damages act;
+  - the stamped ingot, the examination, the Olompali sergeant, *el Ensayador*;
+  - the gazette;
+  - the flood of January 1850;
+  - the $20 defeated and Sonora 1850;
+  - the chair declined and Vallejo asked second;
+  - the oath of 31 May 1851 (Marcus Vance introduced);
+  - the Committee of 1851 and the price of the amnesty (the revenue guard per W-2);
+  - the charge answered in 1851–52, Quiroz selling his quarter;
+  - the convention and ratification of 1852.
+- **CR-110:**
+  - Taos, January 1849;
+  - Frémont's entry by the Gila;
+  - Las Mariposas confirmed in 1852 as surface only.
+- **CR-112:**
+  - Pico after 1850, the south's patron;
+  - Alvarado's Council seat;
+  - Soscol void, then settled by act.
+- The courts [OPEN] is narrowed to statutes and jurisdictions (claim procedures are now the Mining Law's).
+- In §6, the Honolulu visit and Abigail's parting are dated June 1851, so that Elias is away for the Committee.
+- Left for block 3:
+  - the army lines of §8;
+  - the 1852 Council's composition beyond Alvarado's seat.
+
+Preflight: 7 of 7 pass. Held for the author's reading before block 3.
