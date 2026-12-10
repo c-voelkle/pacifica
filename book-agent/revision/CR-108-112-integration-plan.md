@@ -405,3 +405,13 @@ Changes to §5:
 - **The departure:** he leaves the one house where he was nobody's Director.
 
 All the other changes in §14.1 are approved. In stage 3, carry this into `CT-PASTOR-DAUGHTER` as her role in the design.
+
+### 14.3 Abigail and the Republic want the same man (author, 10 December 2026, 19:00)
+
+This corrects §14.2. Abigail and the Republic are two parties that want the same thing, which only one can have. She wants a simple, normal life with him. Giving it to her would take away the Republic's future leader, and most likely its future.
+
+Changes to §5:
+- **The winter of 1849–50:** "What she wants of him she does not say yet."
+- **By the spring of 1851:** she wants a house, his name, children and a man who comes home at night, and a farm on the American River would do. It is what the Republic wants of him too, all of him.
+- **The night of the oath:** walking back from the levee, she asks once. He says neither no nor yes, and the June sailing is his answer.
+- **Her silence about the child:** she will not have him by obligation, or take from the Republic by a child what she could not win from it by asking.
