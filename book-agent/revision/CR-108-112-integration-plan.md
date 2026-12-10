@@ -254,3 +254,22 @@ In every variant the Story case has 0 failed checks and the Stress case 51. Resi
 - Both pass `preflight.py --draft` with 0 errors and 0 warnings.
 
 **On hold, at the author's instruction:** stage 2 (the integration branch, `integration/cr-108-112`) has not started. `AGENTS.md`'s workbook paragraph is updated at integration (stage 3).
+
+## 12. Author's corrections during block 1
+
+- **9 December 2026, 20:43 and 20:51:** order-and-flow pass over block 1.
+- **20:59:** at the Llano Elias learns from Caleb how to move tired and frightened men; he already learned at Independence that being right is not enough.
+- **10 December 2026, 07:43:** "Caleb doesnt play any role in the Castro meeting. Maybe it makes more sense for him to stay with Sutter, whim he likes, and that's how he gets to know the riflemen?" **Applied:**
+  - Caleb takes the place among Sutter's riflemen that Elias declines and winters at the fort, promised a league like the rest.
+  - Elias rides alone to Monterey and to La Brea.
+  - At Providencia Elias crosses the pickets to Caleb's fires, and Caleb asks the riflemen what they are fighting for. He rides off the field with them and gives up his league with theirs.
+  - Caleb, still in Sutter's service, tells Sutter who spoke for him.
+  - Caleb leaves Sutter to build the Carquinez boatyard with Elias.
+
+  This amends `CR-108` A2 and `CR-112` A3, where Caleb rides to La Brea and crosses the pickets with Elias.
+
+## 12. The author's notes on block 1 (applied on `integration/cr-108-112`)
+
+- **N-1 (9 December 2026, 20:43 and 20:51):** the Santa Fe Expedition paragraph and the other mixed paragraphs of §2–§4 are rewritten in the order of events, each person introduced once and as few label changes as possible.
+- **N-2 (20:59):** Elias already knew from the pastor that being right is worth nothing without trust. What he learns from Caleb on the Llano is practical: how to move tired and frightened men. The convention paragraph no longer repeats the old lesson.
+- **N-3 (10 December 2026, 07:44):** "Caleb doesnt play any role in the Castro meeting. Maybe it makes more sense for him to stay with Sutter, whim he likes, and that's how he gets to know the riflemen?" Caleb therefore takes the riflemen's place at the fort that Elias declines. He marches south with Sutter in January 1845, and Elias rides to La Brea alone. On the eve of Providencia Elias comes to Caleb's fire. The verdict is carried by the man the riflemen trust, which is the Llano's lesson, and Caleb leaves the field with them. He leaves Sutter's service on good terms and joins Elias at Monterey. The league he was promised waits on a citizenship he will not kneel for, until the oath of 4 July 1846. **Stage 3 carries this into** `CR-111`'s ladder (R1a, R2 and Caleb's arc: "1844: he rides to La Brea and is left outside the hearing") and into the character bible.
