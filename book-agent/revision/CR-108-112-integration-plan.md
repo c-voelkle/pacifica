@@ -325,3 +325,32 @@ In every variant the Story case has 0 failed checks and the Stress case 51. Resi
   - the 1852 Council's composition beyond Alvarado's seat.
 
 Preflight: 7 of 7 pass. Held for the author's reading before block 3.
+
+## 14. Author's notes on block 2 (10 December 2026, 17:51)
+
+Eleven remarks.
+
+**Applied now:**
+
+- **7:** the bondholders' agent objects once, in writing, to the earmark; the other two protests are cut.
+- **8:** the rivermen bet pinches of dust on whether the Director can tell each man which roof he came off. At the oath nobody bets against him.
+- **11:**
+  - The Abigail paragraph is relabelled APPROVED — CR-022, CR-109.
+  - The §6 Honolulu sentence goes back to the canon "In 1851".
+
+**Approved without change:**
+
+- **9:** the Soscol settlement.
+- **10:** the delegate who moves the Superintendency article.
+
+**Proposed to the author, held for his answer:**
+
+- **1:** the examination rule's author: Frederick D. Kohler, the historical New York jeweller and assayer who came out with Broderick in 1849, as chief assayer and later the Republic's first examiner.
+- **2:** the Sonorans' earlier man: Juan Bautista de Anza.
+- **3 and 11:** Abigail's season, from autumn 1849 to June 1851, told in §5. The CR-022 paragraph moves there and is split at its dates.
+- **4:** the charge moves to the spring 1850 session, straight after the $20 fight. Caleb's testimony is cut. Castro answers one question. The hairline is answered by the pages printed in Elias's own name. This amends `CR-109` D-15 and `CR-108` §A5.6 in stage 3.
+- **5:**
+  - The "public government cannot coexist with private courts" sentence closes the Committee paragraph.
+  - The Superintendency gets its own case: the gold is a wasting asset, and one office must turn it into a country before it runs out.
+  - The [OPEN] on incorporation and patents is closed from `CR-108` §A8: the General Incorporation Act and the Patent Statute of 1852.
+- **6:** Frémont's fame rests on his Report, the overland companies' road book. The closing line is reworded.
