@@ -361,7 +361,7 @@ owes = [
   { by = "PAC", to = "US", what = "exchange of prisoners" },
 ]
 conditions = ["Frémont signs on his own authority, cut off; Kearny does not accept it"]
-status = "PROPOSED"
+status = "APPROVED"
 cr = "CR-028"
 section = 4
 quote = "At Cahuenga on 13 January 1847, Frémont, cut off and acting on his own authority, signs terms with Andrés Pico to get his battalion out of the country."
@@ -480,7 +480,7 @@ owes = [
   { by = "MX", to = "US", what = "cession of New Mexico, the Great Basin and the Rio Grande line" },
   { by = "US", to = "PAC", what = "respect for California's frontier as Mexico has recognized it" },
 ]
-status = "PROPOSED"
+status = "APPROVED"
 cr = "CR-028"
 section = 4
 quote = "The treaty he signs at Guadalupe Hidalgo on 2 February 1848 cedes New Mexico, the Great Basin and the Rio Grande line, and binds the United States to respect California's frontier as Mexico has recognized it."
@@ -508,7 +508,7 @@ conditions = [
   "no US guarantee of California's independence (refused: 'a guarantor has a right to come in')",
   "commercial articles run twelve years (C-1848-BV-COMMERCE); naval storehouse revocable (C-1848-SAUSALITO)",
 ]
-status = "PROPOSED"
+status = "APPROVED"
 cr = "CR-028"
 section = 4
 quote = "He sends the treaty to the Senate together with the **Buchanan–Vallejo Convention**, signed on 28 February."
@@ -535,7 +535,7 @@ renewals = [1860]
 owes = [
   { by = "PAC", to = "US", what = "most-favored-nation commerce, whalers' privileges and civil guarantees for American residents" },
 ]
-status = "PROPOSED"
+status = "APPROVED"
 cr = "CR-028"
 section = 4
 quote = "It grants most-favored-nation commerce, whalers' privileges and civil guarantees for American residents, the commercial and naval articles for twelve years."
@@ -555,7 +555,7 @@ ended = 1861
 ended_by = "sealed and its stores interned when war comes"
 owes = [{ by = "PAC", to = "US", what = "a revocable naval storehouse at Sausalito" }]
 can_end = [{ who = "PAC", how = "the storehouse is revocable" }]
-status = "PROPOSED"
+status = "APPROVED"
 cr = "CR-028"
 section = 4
 quote = "It opens San Francisco, Monterey and San Diego to American warships, with a revocable naval storehouse at Sausalito."
@@ -575,7 +575,7 @@ owes = [
   { by = "UK", to = "PAC", what = "recognition, and a declaration that it will take no part of California under any form" },
   { by = "FR", to = "PAC", what = "accession to the declaration (1849)" },
 ]
-status = "PROPOSED"
+status = "APPROVED"
 cr = "CR-028"
 section = 4
 quote = "It declares, as it had with France for Hawaii in 1843, that it will take no part of California under any form; France accedes in 1849."

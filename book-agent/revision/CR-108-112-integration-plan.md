@@ -267,3 +267,16 @@ In every variant the Story case has 0 failed checks and the Stress case 51. Resi
   - Caleb leaves Sutter to build the Carquinez boatyard with Elias.
 
   This amends `CR-108` A2 and `CR-112` A3, where Caleb rides to La Brea and crosses the pickets with Elias.
+- **10 December 2026, 10:20 (fifteen remarks on block 1; "The Proposed items from that section can all be considered approved").** The PROPOSED labels in §1–§4 (18) are now APPROVED, and so are the ledger entries C-1847-CAHUENGA, C-1848-GUADALUPE, C-1848-BV, C-1848-BV-COMMERCE, C-1848-SAUSALITO and C-1848-UK-DECLARATION. **Applied:**
+  - (1) The riflemen's leagues come under Micheltorena's general title of 22 December 1844. The Sobrante is Sutter's own price, granted on the march in February 1845; Elias reads it among Sutter's papers.
+  - (2, 3) Frémont: the news in December 1845; the meeting at Monterey in late January 1846, where Elias interprets for Castro and Castro grants leave to winter in the San Joaquin; the camp at Hartnell's Alisal early in March; Castro's order of 5 March; Gavilan on the 6th.
+  - (4) Solano is introduced at first mention: Sem-Yeto, the Patwin chief who has been Vallejo's ally since 1835.
+  - (5) Sonoma, 14 June 1846: Arce's horses taken on 10 June, the Casa Grande, the brandy and the capitulation, and Salvador Vallejo, Prudon and Leese.
+  - (8, 9) San Pasqual, Cahuenga, Frémont's road out with the Mariposa sale, the Mormon Battalion and Carquinez, Taos, Washington, and the court-martial, in that order. Marshall is placed with Frémont's departure.
+  - (10) Frémont's later dealings are named: 1849, with the Mariposa deed; 1856, as candidate.
+  - (12) Three missions.
+  - (13) Larkin, Benton, Jessie Frémont, Kearny, Andrés Pico, Gillespie and Bandini are introduced at first mention.
+  - (14) Vallejo sailed by Panama in the early summer of 1847, before the October find, and Elias does not write the secret to him. The pardon of 1848 is asked for that silence. This narrows `CR-109`'s pardon.
+  - (15) The Tromelin paragraph moves from §4 to §6, told by Lot on the ride of autumn 1849, as an argument for the partnership.
+
+  **Proposed, awaiting the author:** (6) Ynitia's first meeting and his reasons; (7) whether Elias kills at Olompali; (11) the Taos rising and the Republic.
