@@ -280,3 +280,7 @@ In every variant the Story case has 0 failed checks and the Stress case 51. Resi
   - (15) The Tromelin paragraph moves from §4 to §6, told by Lot on the ride of autumn 1849, as an argument for the partnership.
 
   **Proposed, awaiting the author:** (6) Ynitia's first meeting and his reasons; (7) whether Elias kills at Olompali; (11) the Taos rising and the Republic.
+- **10 December 2026, 10:45:** "Yes I approve the three proposals." **Applied:**
+  - (6) Elias meets Ynitia at Sonoma on 6 November 1845 among Vallejo's allies, and tells him that a grant is as good as the government behind it. On 23 June 1846 Elias rides ahead of the lancers to Ynitia's adobe, and Ynitia decides that night, for three reasons: Vallejo's capture, Solano's compact and the founding settlement's guarantee of his title.
+  - (7) At Olompali Elias shoots one of the four Bear Flag dead at a few paces. It is his first kill and the only man he ever kills with his own hand. He never speaks of it, and Caleb saw it. The man's name is OPEN.
+  - (11) The Taos rising is for Mexico, against the American occupation. Its leaders know California's news, and the occupiers read California into the rising. Whether the Republic's example helped to hang the Colonel stays as unproven as the letter.
