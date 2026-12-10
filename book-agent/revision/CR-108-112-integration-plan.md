@@ -393,3 +393,15 @@ Eleven remarks.
   - `CT-CASTRO`;
   - Kohler: new `CT-FREDERICK-KOHLER`, historical.
 - `CR-022`'s "Only Caleb knows" is amended: Pruett knows too.
+
+### 14.2 Abigail is not a work relationship (author, 10 December 2026, 18:45)
+
+Hisa is already the working partnership. Abigail stands for the retreat into private life, the womb, not public duty: with her Elias is not a hero, just a regular good man.
+
+Changes to §5:
+- **The first meeting:** a note to his lodging, then Sunday suppers at the mission house. She doesn't go to his office, reads no gazette after the first number and asks nothing about the gold.
+- **The flood:** she keeps the mission's kitchen, takes him out of the boat line on the third night, calls him a fool and makes him sleep. The matched lists are cut.
+- **The winter of 1850–51:** he carries her water, loses at checkers, sleeps in her father's chair and is scolded for his boots.
+- **The departure:** he leaves the one house where he was nobody's Director.
+
+All the other changes in §14.1 are approved. In stage 3, carry this into `CT-PASTOR-DAUGHTER` as her role in the design.
