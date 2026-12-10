@@ -415,3 +415,7 @@ Changes to §5:
 - **By the spring of 1851:** she wants a house, his name, children and a man who comes home at night, and a farm on the American River would do. It is what the Republic wants of him too, all of him.
 - **The night of the oath:** walking back from the levee, she asks once. He says neither no nor yes, and the June sailing is his answer.
 - **Her silence about the child:** she will not have him by obligation, or take from the Republic by a child what she could not win from it by asking.
+
+### 14.4 The first meeting (author, 10 December 2026, 19:26)
+
+§14.3 is confirmed. The first meeting is in person. She finds out where he lodges, waits on the street he walks home by and surprises him with "You broke my father's nose", in a joking, accusing way. The Sunday plate follows.
