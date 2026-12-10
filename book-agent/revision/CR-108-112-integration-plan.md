@@ -419,3 +419,43 @@ Changes to §5:
 ### 14.4 The first meeting (author, 10 December 2026, 19:26)
 
 §14.3 is confirmed. The first meeting is in person. She finds out where he lodges, waits on the street he walks home by and surprises him with "You broke my father's nose", in a joking, accusing way. The Sunday plate follows.
+
+## 15. Block 3 (§7–§8, 1853–1860), written 10 December 2026
+
+§7 needs no change: none of the five CRs writes a line in it.
+
+**§6:**
+- `CR-111` L313: the refusal he keeps; the ride with Lot on Oʻahu, thrown at the stream crossing.
+
+**§8:**
+- **The opener and the Council:**
+  - The opener (old L349) points back to §5. The police board of 1852 is the seed of 1856 (`CR-109`).
+  - L351: the Council is his answer to 1851 and is not enough in 1856 (`CR-109`). The ledger quotes stay first, as they were.
+- **The army and the settlement:**
+  - L353: Castro the first general, Marcus his chief of staff, the arsenal on the Soscol ground (`CR-109`, `CR-112`).
+  - L358: Sacramento as the pattern; the exceptions of 1852 (`CR-109`, `CR-112`).
+- **1853–55:**
+  - L361: the proof without a crowd, and its cost: *el Padrino*, the list, the three years of silence, San Pablo, Vallejo's loan (`CR-111`, `CR-112`).
+  - L364: the staff's state, 1853–55. Kohler is named per the author's approval of block 2. The gazette is the Republic's and weekly from 1852 (`CR-109` D-45).
+  - L371: the warning's speaker is Vallejo.
+- **The army's succession:**
+  - L385: the General Staff under Marcus.
+  - Castro's last meeting (winter 1859–60) and death (February 1860, Monterey, Carmel); Marcus succeeds (`CR-109`, `CR-112`, told once).
+- **1855–56:**
+  - L390, after the ledger quote: Vallejo's reason, the step named, the warning, the gazette.
+  - L392: the second Committee in two paragraphs:
+    - the core and the handbills; Vallejo holds the arsenal and the money on Castro's Gavilan advice; Sherman resigns his command;
+    - the call and the steamers; the Benicia wharf; no storming, no shot; the Plaza and the refusal to hang; the trials; Caleb's letter; Sherman's quarrel.
+  - L394–L396: what Hawaii gives, the toast given away, the canoe. Frémont's 1856 campaign follows ("Thorne's tenant"; `CR-110` F8).
+  - L398, as a paragraph after the ledger-quoted one: the narrow vote; the nomination by a delegate who voted no; Alvarado a guest; the parties' reasons, which do not agree.
+- **Unresolved list:** items 6 and 7 narrowed by `CR-108`, `CR-109` and `CR-111`.
+
+Still OPEN, as in `CR-111`:
+- whether the second Committee hangs anyone before Elias returns;
+- whether he keeps the First Ministry and the Superintendency;
+- who presides in July 1856;
+- Marcus Vance's part at Benicia.
+
+`CR-111` rule 11 ("no new characters"; the assayers unnamed) is to be amended in stage 3 for Kohler and Pruett.
+
+Preflight: 7 of 7 pass. Held for the author's reading before block 4.
