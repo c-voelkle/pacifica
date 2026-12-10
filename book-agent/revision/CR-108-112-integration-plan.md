@@ -354,3 +354,42 @@ Eleven remarks.
   - The Superintendency gets its own case: the gold is a wasting asset, and one office must turn it into a country before it runs out.
   - The [OPEN] on incorporation and patents is closed from `CR-108` §A8: the General Incorporation Act and the Patent Statute of 1852.
 - **6:** Frémont's fame rests on his Report, the overland companies' road book. The closing line is reworded.
+
+### 14.1 Proposals approved (10 December 2026, 18:26) and applied
+
+- **1:** Frederick Kohler is the chief assayer from the summer of 1849, comes out with Broderick, writes the examination, becomes the first examiner in 1852 and dies in 1864.
+- **2:** "another Anza".
+- **3 and 11:** the CR-022 paragraph leaves §6 and is split across §5:
+  - autumn 1849: the gazette and the office;
+  - the flood: the matched lists;
+  - October 1850: the cholera, then the winter and spring as lovers;
+  - the oath, where Abigail keeps the mission's tables and takes no oath;
+  - June to August 1851: Pruett's proposal and the wedding.
+- **Pruett, made explicit (author's direction):**
+  - Caleb's messmate on the Jornada and at Tlatelolco, shipped home by Veracruz in 1842.
+  - Brought out by Caleb's letter of 1848, by the Gila road in the spring of 1849.
+  - A teamster who boards at the mission and files no first paper.
+  - Elias knows him as Caleb's friend.
+  - Abigail tells him the truth before she answers; he asks again and never speaks of it.
+  - Caleb keeps it from Elias.
+  - This motivates the watch of 1863 and makes Mesilla 1862 harder.
+- **4:** the charge moves to spring 1850, after the $20.
+  - Three-part answer, and Castro answers one question.
+  - Caleb's testimony cut; Quiroz's sale moves to the 1852 register.
+  - "never quite erased", with 1856 named rather than "never leaves the pamphlets".
+- **5:**
+  - The canon private-courts sentence opens the remedies of winter 1851–52.
+  - Elias's case for the Superintendency: the gold as a wasting asset, one office from claim book to works, printing its accounts.
+  - The [OPEN] on incorporation and patents is closed with the General Incorporation Act, the Patent Statute of 1852 and the trades of the assisted passages.
+- **6:** "Many Americans in California stay foreigners; the most famous of them is the man whose Report the overland companies carried west."
+
+**Stage 3 follow-ups:**
+
+- `CR-109` D-15 and A3.4: the charge's date and content.
+- `CR-108` §A5.6: "four years later, under oath" becomes the spring of 1850, one question.
+- Character bible:
+  - `CT-PASTOR-DAUGHTER`;
+  - Pruett: register `CT-HENRY-PRUETT` if not present;
+  - `CT-CASTRO`;
+  - Kohler: new `CT-FREDERICK-KOHLER`, historical.
+- `CR-022`'s "Only Caleb knows" is amended: Pruett knows too.
