@@ -662,3 +662,49 @@ Block 4 is approved, apart from two notes.
 - He asks for one thing: California's assent lapses unless the Protector asks for it again in person before the houses.
 - Vallejo declines the condition as one laid on Hawaii's ally in Hawaii's quarrel, and it is not voted.
 - The letter puts privately what the houses would not put in law.
+
+### 17.2 Block 4 approved (author, 11 December 2026, 11:52)
+
+Alvarado's speech and the two Halleck paragraphs (the Jomini dinner and Fort Craig) are relabelled APPROVED. The Halleck paragraph of §9 stays PROPOSED — CR-064, as `CR-064` itself is.
+
+## 18. Block 5 (§13–§25, 1865–1902), written 11 December 2026
+
+**§13:**
+- **The San Juan lease:** consent general by 1873 (`CR-108` L739).
+- **The Juárez credit:** Quiroz is the Republic's Sonoran merchant for it, and dies at Álamos about 1875, the first of the four (`CR-108` L742, D-34).
+- **Frémont's dead charter, 1866–73:** the register's one published line; Paris, May 1873; no Arizona to govern; Jessie's pen (`CR-110` D-43).
+
+**§16:** Soberanes before 1877 (`CR-108` §A10): the register of 1852 and his father's lost rancho; the 1861 examination; Mare Island and Kiyoshi; Jolo. The PROPOSED "qualified" sentence is replaced.
+
+**§17:**
+- **Puʻuloa** (`CR-108` §A9): who asks for each step; Kanoa and Cummins; the bench of 1876 (Allen, Harris, Judd). The gunboat is named for the dead lawgiver (`CR-112`).
+- **The schools:** Ruth speaks in Hawaiian; Victoria asks; Elias's reason, the Court, kept beside canon's "minor".
+- **May 1875** (`CR-112`): Martina's funeral; the three histories (1875, 1877), none mentioning Hawaii; the Pico House; Andrés's death; the conveyance rule saves Pico from the two English deeds.
+
+**§19:** Sutter dies at Hock Farm, June 1880; the register never moves (`CR-110` A1.5).
+
+**§20:** the last crossing, May–June 1886 (`CR-112` D-33, D-46).
+- The platform at Santa Barbara on 31 May; Pico the next morning; Sonoma.
+- Vallejo's private doubt, said thirty years late, replaces the 1855 warning cut from §8 (author, 11 December 2026, 07:14).
+
+**§21, after the deathbed:**
+- the *Memoirs* reaching the Realm;
+- Carson's letter buried in the Colonel's Plutarch (`CR-110` D-31);
+- the requiem at San Carlos (`CR-112`);
+- Tumu hears the news read twice and dies in the winter of 1888–89, the last of the four (`CR-108` D-35).
+
+**§25:**
+- **The roll of deeds:** Cantúa's is the first name (`CR-108` L1057).
+- **Vallejo College:** named in his lifetime; he does not attend.
+- **The deaths:** Vallejo (18 January 1890), Frémont (13 July 1890), Pico (11 September 1894), Jessie (27 December 1902) and the passage of her papers.
+
+**Unresolved list:** items 8 and 24 narrowed.
+
+**Not on the page, by design:** "how his end judges Elias" (`CR-112`), the Comparison (`CR-110`) and the 1836 mirror at Puʻuloa (`CR-108` D-20, left to the reader).
+
+**Stage 3 notes:**
+- `CR-112`'s bent life of Vallejo ("names Elias First Minister with a warning (1855)") must follow §16.1: the warning is private and comes in 1886.
+- `CR-108` D-35's flume case: "let in for a fee" afterwards.
+- Caleb's death stays in the Donner void.
+
+Preflight: 7 of 7 pass. This completes stage 2. Held for the author's reading before stage 3.
