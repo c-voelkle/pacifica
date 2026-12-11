@@ -640,3 +640,25 @@ In the Confederation run, the Articles' content comes before the ratification. T
 **Not added:** the Comparison of Thorne and Frémont (`CR-110` A2.1) is the Chronicler's form and goes to planning in stage 3. `CR-112` L568, L622 and L650 add nothing.
 
 Preflight: 7 of 7 pass. Held for the author's reading before block 5.
+
+### 17.1 Author's notes on block 4 (11 December 2026, 11:42)
+
+Block 4 is approved, apart from two notes.
+
+**1. Halleck (outside these CRs; `CR-064` is PROPOSED).**
+- **Can he be president of the San José railroad without naturalizing?** Yes, if the rule is stated. The Incorporation Act asks a company's officers for residence, not citizenship, as the licence follows residence. A foreigner may not vote, hold a lode, hold office or command. The franchise is the company's, and the Defense Law lets the government take the line in war. This is added to the Halleck paragraph of §9.
+- **The Jomini scene, winter 1854–55:** Halleck, back as a lawyer, argues before the register for the Benicia buyers under the Soscol act and dines with the Superintendent.
+  - The two men read Jomini differently: places and lines for Halleck, what can be fed at the end of a road for Elias.
+  - Elias offers him the academy's chair of military art, and Halleck refuses.
+  - Elias keeps the lesson: such a man holds a place to its last ration.
+  - It sits in §8 after the settlement paragraph.
+- **The callback, §10 after the Canby paragraph:** the column does not storm Fort Craig; it takes the road behind it and lets Halleck's order keep Canby there.
+- All three are PROPOSED — CR-064.
+
+**2. Alvarado's speech, revised and PROPOSED again.** Its intention is now explicit: a warning in Solon's line, given when the Athenians voted Pisistratus his guard.
+- He doesn't say the man is dangerous. Each of them alone would never give one man what all together are about to give.
+- The danger is that the givers will not ask for the power back: 1836, and every year another emergency.
+- The limit is theirs to keep: easy to raise a man up, hard to hold him once he stands too high.
+- He asks for one thing: California's assent lapses unless the Protector asks for it again in person before the houses.
+- Vallejo declines the condition as one laid on Hawaii's ally in Hawaii's quarrel, and it is not voted.
+- The letter puts privately what the houses would not put in law.
