@@ -1,14 +1,14 @@
 # Pacifica — Part I planning companion (1824–1861, consequences through 1867)
 
-**Updated:** 18 October 2026 · **Authority:** [master storyline](../master_storyline.md), CR-014 and [CR-015 H–I](../CR-015.md). This is a current derived companion. The separate original Part I planning document cited by CR-015 is not present in this mirror; this file does not purport to reproduce it.
+**Updated:** 11 December 2026 (integration of `CR-108`–`CR-112`) · **Authority:** [master storyline](../master_storyline.md), CR-014, [CR-015 H–I](../CR-015.md) and `CR-108`–`CR-112`. This is a current derived companion. The separate original Part I planning document cited by CR-015 is not present in this mirror; this file does not purport to reproduce it.
 
 | Sequence | Narrative purpose and current decision |
 |---|---|
 | Rocky Mountains, c.1824–1837 | French veteran's practical teaching, terrain and geology, pastor confrontation and dispossession. Birthplace, migration, holding and jurisdiction remain open. |
-| Texas and Mexico, 1840–1842 | Council House violated parley; Santa Fe expedition and captivity with Caleb deepen reciprocal dependence and Spanish. |
-| California, 1844–1846 | Castro/Alvarado service, Providencia and a negotiated Californio–Anglophone founding bargain; retain Indigenous partners' specific interests. |
-| Republic, 1846–1852 | English and Spanish public standing, religious liberty, civic rights, recognition crisis, regulated public gold and separate public/private wealth. |
-| Capability and office, 1852–1856 | Elias is revenue superintendent and later First Minister under President Vallejo; institutions, workshops, migrants and public contracts make continuity attractive. |
+| Texas and Mexico, 1840–1842 | Council House violated parley; Santa Fe expedition, the Llano and Salazar's Jornada, captivity at Tlatelolco and the road home by Sonora with Caleb deepen reciprocal dependence and Spanish; the gold hunch kept secret (`CR-108` §A0–§A1). |
+| California, 1844–1846 | Sutter's Fort; the customs house; La Brea, Providencia and Gavilan in Castro's service; the font and the 1836 table; the convention of 18–31 May 1846; Olompali; Vallejo's release on 2 August 1846; retain Indigenous partners' specific interests (Solano, Ynitia) (`CR-108`, `CR-112`). |
+| Republic, 1846–1852 | English and Spanish public standing, religious liberty, civic rights, recognition crisis; the find at Big Bar with Quiroz and Tumu (October 1847); regulated public gold and separate public/private wealth; the Naturalization Act and Mining Law of 1849, Kohler's examination, the flood, the charge of 1850, the oath of 31 May 1851, the treaty of the Upper Mokelumne, the convention and register of 1852; Abigail as the private life (`CR-108`, `CR-109`). |
+| Capability and office, 1852–1856 | Elias is revenue superintendent and later First Minister under President Vallejo; institutions, workshops, migrants and public contracts make continuity attractive. The panic of 1855 ruins Alvarado; the Committee of 1856 is answered by Vallejo's order, the citizens' dated rolls and the courts; Sherman's first meeting (`CR-111`, `CR-112`). |
 | Confederation, 1856–1857 | California and Hawaii ratify as sovereign members; Elias becomes Chancellor, marries Kaiulani in February 1857. She is Kuhina Nui from 1855. |
 | Japan, 1858–1860 | Definitive Edo treaty in 1858; Kanrin Maru visit in 1860 is a subsequent exchange. |
 | Utah contacts, 1857–1858 | Religious freedom is a founding principle for all. Trade and discreet Mormon contacts are proposed; Pacifica initially declines military protection. Mountain Meadows makes a later bargain costly. |
@@ -24,6 +24,15 @@ The later Western line keeps Denver, the Front Range, Pikes Peak, Leadville and 
 The 1861 population of about 1.2 million remains a modeling assumption. Family recruitment, women’s assisted passage, bilingual institutions and technical employment explain potential growth, but do not validate that figure. The existing family-programme workbook is a separate scenario; count its migrants and descendants once.
 
 Later constitutional consequences must be seeded accurately: Lot retains the Kuhina Nui; no personal countersignature belongs to Kaiulani. The 1864–1865 consolidation uses dissolution and election followed by an expressly ratified enabling law. The 1874 Hawaiian incorporation tests the guarantees, and the 1887 constitution precedes any potential Confederate-state admission. Exact franchise, assent, sunset, title and post-1874 office status remain open.
+
+
+## Book I scene designs carried here, not in the storyline (integration of `CR-108`–`CR-112`)
+
+- **Book I opens cold on Olompali** (24 June 1846, Elias's point of view) before the Chronicler's overture and Taos 1834 (`CR-108` T-9 Case B; `CR-107`'s Book I row and [the Sierpiński skill](../../skills/sierpinski_structure.md) amended to match). Olompali's single forward flash (`CR-108` D-25) plants what the Comparison below later questions.
+- **Jessie's interchapter** (Washington, June 1847: Carson dictates his letter about the boy) replaces the 1871–72 Texas rail inspection in Book I's interchapter roster (`CR-110` T-3 Case B). What it drops is the roster's one view of the founder's Republic from below in those years.
+- **The Comparison of Thorne and Frémont** (`CR-110` A2.1, `D-3`, `D-13`) is the Chronicler's Plutarchan form, placed at Frémont's removal in 1861. It opens on "Now, at once" and the hero's wife before the President; argues Thorne's case (the ledger against the legend; Gavilan; the standstill that made Cahuenga possible); turns on acting on one's own authority (Cahuenga and the Missouri proclamation), asking whether the founder shares the fault and leaving it; argues Frémont's case (courage, fame, and the proclamation that freed slaves before his President did); blames Frémont for Olompali more firmly than the scene did, by design; and ends without a verdict on Carson, who served the one, was read to by the other, and could read neither man's papers.
+- **The set pieces of `CR-108` `## C`, `CR-111` `## C` and `CR-112`** (La Brea, the night session at Santa Barbara, the font, Big Bar, the library at Sonoma, the flood, the oath night, the Plaza and the Benicia wharf, Alvarado's speech of 1861, the 1886 crossing, the deathbed and the requiem in the Royal Presidio Chapel) are designed in those files; the [rise-to-power companion](elias_rise_to_power_1844_1861.md) holds the rules of telling that bind them.
+- **Left to the reader, by design:** how his end judges Elias (`CR-112`); the 1836 mirror at Puʻuloa (`CR-108` D-20).
 
 
 ## Later CR-016 continuity
