@@ -11,7 +11,7 @@ Elias arrives in California in 1844 with Caleb, earns standing through Castro's 
 | 1847–1848 | The standstill; Querétaro; the find at Big Bar (October 1847); Director of Mines from late 1848 | No officer of the executive holds a share; the record credits four finders. |
 | 1850 | Declines the presidency and names Vallejo | The only offer and refusal. |
 | 1852 | Superintendent of Mines and Public Revenue | Vallejo keeps the presidency; the office is a servant's, moved by a delegate who had fought him. |
-| Late 1855 | First Minister under Vallejo | Answers in the Assembly; dismissible by the President. |
+| Late 1855 | First Minister under Vallejo | Answers in the Assembly; Vallejo's three reasons. |
 | 1856 | Confederal Chancellor; resigns the First Ministry and the Superintendency | One office. De la Guerra becomes First Minister; the Superintendency is divided. |
 | 1857 | Sherman engaged as Inspector-General on his own price | Commission from the President; no company holds arms at home; reports printed; no command against the United States. |
 | 1858 | Edo treaty; marriage to Victoria (Kaiulani) in November | 1860 visit renews an existing treaty; she retains independent Hawaiian co-executive standing. |

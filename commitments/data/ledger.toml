@@ -306,7 +306,7 @@ conditions = [
   "bill of rights: representative government, jury trial, habeas corpus, due process, protection against arbitrary seizure",
   "existing laws continue where consistent: prohibition of slavery, vested property rights, mining rules (the 1783 Mining Ordinances)",
   "made by the convention of 18–31 May 1846 at the Casa de la Guerra, north and south seated in equal numbers; split keys: Monterey the constitutional capital 1846–49, Pico's presidency with the Southern Circuit Court, the winter sitting and the southern civil administration at Los Angeles, Castro at Monterey on a statutory, audited customs share; Vallejo's article on commerce with the United States (CR-108)",
-  "the franchise and naturalization left open in 1846 are filled by the Naturalization Act of 1849: the licence follows six months' registered residence and the vote follows the declaration (CR-109 D-1, D-2, D-38)",
+  "the franchise and naturalization left open in 1846 are filled by the Naturalization Act of 1849: the licence follows six months' registered residence, while citizenship and the vote require a declaration of intention, two years' residence and the civil oath (CR-109 D-1, D-2, D-38)",
 ]
 status = "CANON"
 section = 4
@@ -329,8 +329,9 @@ section = 4
 quote = "Solano signs or marks a separate compact as an allied chief rather than acquiring a fictitious mandate to speak for every Indigenous people."
 more_quotes = [
   "Sem-Yeto, known as Solano, negotiates on behalf of Suisun interests that include recognition of territorial and political authority, not ceremonial admission to a settler republic.",
+  "The compact, made on 30 May at Solano's own demand and drafted by Elias, recognises the Suisun villages and grazing lands and the Carquinez transit tolls, with mutual non-aggression and the trial of trespassers.",
 ]
-open = "Signed on 30 May 1846, apart from the convention's acts (CR-108). Terms of the compact are not stated; §3 states only what Solano sought (recognition of territorial and political authority). Duration and end not stated."
+open = "Signed on 30 May 1846, apart from the convention's acts (CR-108), recognising Suisun villages, grazing lands, Carquinez transit tolls, mutual non-aggression and the trial of trespassers. Duration and end not stated."
 
 [[commitment]]
 id = "C-1846-STANDSTILL"

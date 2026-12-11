@@ -2,7 +2,7 @@
 
 Built by `finance/build/cr108_112_founding.py` on the CR-083–086 workbook. Master lever `fy_on`: at 0 the build reproduces the input workbook exactly (checked after LibreOffice recalculation: 117,117 values outside Levers, Events and Changes, none differs). All amounts MODEL.
 
-**Authorization:** the author, 9 December 2026, 19:47 ("W1-w4 make sense to me and are approved. Please make the suggested changes and then hold before Integration"), on section 10 of `book-agent/revision/CR-108-112-integration-plan.md`. The CRs are not yet integrated. The rows follow drafts whose decisions are all approved, and their Story status reads Approved for that reason. The column is not a canon label.
+**Authorization:** the author, 9 December 2026, 19:47 ("W1-w4 make sense to me and are approved. Please make the suggested changes and then hold before Integration"), on section 10 of `book-agent/revision/CR-108-112-integration-plan.md`. The CRs were integrated on 11 December 2026 on `integration/cr-108-112`. The rows follow drafts whose decisions are all approved, and their Story status reads Approved for that reason. The column is not a canon label.
 
 ## What is added (Events rows)
 
@@ -34,7 +34,7 @@ Built by `finance/build/cr108_112_founding.py` on the CR-083–086 workbook. Mas
 | The same, Stress | 0.33 / 0.26 / 1.41 / 1.03 | 0.62 / 0.07 / 1.21 / 0.08 |
 | New bonds 1849 / 1850 / 1851 / 1852, Story ($m) | 1.40 / 0.34 / 0 / 0.04 | 1.20 / 0.38 / 0 / 0.76 |
 | Public debt, end 1852 / 1859, Story ($m) | 16.08 / 1.12 | 17.57 / 2.95 |
-| London clear (total debt no more than the Republic's own bonds issued to date) | 1858 | **1859** (`L383`) |
+| London clear (total debt no more than the Republic's own bonds issued to date) | 1858 | **1859** (§8) |
 | Story / Stress failed checks | 0 / 51 | **0 / 51** |
 | Public debt 1887 / 1932, Story ($m) | 106.86 / 1,927.63 | unchanged |
 | Residents, GDP | | unchanged |
