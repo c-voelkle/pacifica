@@ -3062,3 +3062,143 @@ pattern = '''(?:south|whole Petrograd file)[^.\n]{0,45}to the Chronicler|sends t
 message = "CR-107 (Two-Stage Custody): Jack Vance's 1932 Altai parcel and Kashevarov's spring 1932 Petrograd file go to Dao at the Thalassia archive, not directly to a contemporary 1932 Chronicler"
 kind = "fact"
 source = "CR-107"
+
+[[person]]
+id = "CT-SONORAN-MINER"
+aliases = ["Mateo Quiroz", "Quiroz"]
+born = 1808
+born_approx = true
+source = "CR-108"
+
+[[person]]
+id = "CT-MIWOK-GUIDE"
+aliases = ["Tumu", "Tomás de Mokelumne"]
+born = 1814
+born_approx = true
+source = "CR-108"
+
+[[person]]
+id = "CT-THORNE-MOTHER"
+aliases = ["Hannah Thorne"]
+source = "CR-108"
+
+[[event]]
+id = "convention-1846-opens"
+year = 1846
+patterns = ['''opens at the Casa de la Guerra on 18 May (?P<year>1[89]\d\d)''', '''convention opens at Santa Barbara on 18 May (?P<year>1[89]\d\d)''']
+source = "CR-108"
+
+[[event]]
+id = "caleb-oath-1846"
+year = 1846
+patterns = ['''swore to California on 4 July (?P<year>1[89]\d\d)''', '''Caleb(?:'s|’s) oath of 4 July (?P<year>1[89]\d\d)''', '''before the alcalde at Monterey on 4 July (?P<year>1[89]\d\d)''']
+source = "CR-108"
+
+[[event]]
+id = "vallejo-release-1846"
+year = 1846
+patterns = ['''On 2 August (?P<year>1[89]\d\d), at the gate of Sutter(?:'s|’s) Fort''', '''released at Sutter(?:'s|’s) Fort on 2 August (?P<year>1[89]\d\d)''']
+source = "CR-108"
+
+[[event]]
+id = "upper-mokelumne-treaty"
+year = 1851
+patterns = ['Treaty of the Upper Mokelumne (?:of |in |is signed in )(?:February )?(?P<year>1[89]\d\d)', 'In February (?P<year>1[89]\d\d)[^.;]{0,60}Treaty of the Upper Mokelumne']
+source = "CR-108"
+
+[[event]]
+id = "republic-oath-1851"
+year = 1851
+patterns = ['''oath of 31 May (?P<year>1[89]\d\d)''', '''swears in the front rank on 31 May (?P<year>1[89]\d\d)''']
+source = "CR-109"
+
+[[person]]
+id = "CT-JESSIE-FREMONT"
+aliases = ["Jessie Benton Frémont", "Jessie Frémont"]
+born = 1824
+died = 1902
+died_month = "December"
+source = "CR-110"
+
+[[person]]
+id = "CT-FREMONT"
+aliases = ["John C. Frémont", "John Charles Frémont"]
+born = 1813
+died = 1890
+died_month = "July"
+source = "CR-110"
+
+[[person]]
+id = "CT-SUTTER"
+aliases = ["John Sutter", "Johann August Sutter"]
+born = 1803
+died = 1880
+died_month = "June"
+source = "CR-110"
+
+[[person]]
+id = "CT-KIT-CARSON"
+aliases = ["Kit Carson", "Christopher Carson"]
+born = 1809
+died = 1868
+died_month = "May"
+source = "CR-110"
+
+[[person]]
+id = "CT-CASTRO"
+aliases = ["José Castro"]
+born = 1808
+born_approx = true
+died = 1860
+died_month = "February"
+source = "CR-112"
+
+[[person]]
+id = "CT-ALVARADO"
+aliases = ["Juan Bautista Alvarado"]
+born = 1809
+died = 1862
+died_month = "January"
+source = "CR-112"
+
+[[person]]
+id = "CT-VALLEJO"
+aliases = ["Mariano Guadalupe Vallejo", "Mariano Vallejo"]
+born = 1807
+died = 1890
+died_month = "January"
+source = "CR-112"
+
+[[person]]
+id = "CT-PIO-PICO"
+aliases = ["Pío Pico"]
+born = 1801
+died = 1894
+died_month = "September"
+source = "CR-112"
+
+[[person]]
+id = "CT-ANDRES-PICO"
+aliases = ["Andrés Pico"]
+born = 1810
+died = 1876
+died_month = "February"
+source = "CR-112"
+
+[[forbidden]]
+pattern = "Alvarado (?:dictates|dictated) his (?:history|Historia)|Alvarado (?:dies|died) (?:at San Pablo )?in (?:July )?1882"
+message = "In this timeline Alvarado dies at San Pablo in January 1862 and leaves an unfinished memoir; he does not dictate a history in 1876 or live to 1882 (CR-112 D-28, D-6)"
+kind = "fact"
+source = "CR-112"
+
+[[event]]
+id = "vallejo-leaves-presidency"
+year = 1867
+patterns = ['Vallejo leaves (?:the presidency|office)(?: of California)? in (?:November )?(?P<year>1[89]\d\d)']
+source = "CR-112"
+
+[[event]]
+id = "last-crossing-1886"
+year = 1886
+patterns = ['last crossing (?:to California )?(?:of |in )(?:(?:May|June) )?(?P<year>1[89]\d\d)', 'one last crossing to California[^.;]{0,20} in (?P<year>1[89]\d\d)']
+source = "CR-112"

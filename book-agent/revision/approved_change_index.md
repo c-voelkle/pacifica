@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 106 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 111 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -556,12 +556,12 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Register status:** `approved_as_embodied_in_author_supplied_storyline_proposals_retained`
 
-- Recognition follows the supplied 1847–1848 sequence; its Cahuenga, suspension, Querétaro, Trist and Buchanan–Vallejo mechanics remain explicitly PROPOSED, including the October 1847 discovery and delayed public gold confirmation.
+- Recognition follows the supplied 1847–1848 sequence; its Cahuenga, suspension, Querétaro, Trist and Buchanan–Vallejo mechanics, the October 1847 discovery and the delayed public gold confirmation are approved (amended 10 December 2026: the author approved the §1–§4 labels and the ledger entries C-1847-CAHUENGA, C-1848-GUADALUPE, C-1848-BV, C-1848-BV-COMMERCE, C-1848-SAUSALITO and C-1848-UK-DECLARATION; CR-108-112-integration-plan.md §12).
 - APPROVED in the supplied narrative: the Sausalito naval storehouse is sealed and its stores interned in 1861.
 - The approximate £3m debt assumption is a MODEL/PROPOSED working valuation, not a purchase of land rights or a British guarantee.
 
 **Still open:**
-- As stated in the supplied unresolved item 5: Olompali casualties, including whether Caleb is wounded; Sloat’s exact referral; commission survey; debt service before first royalties. Proposed recognition mechanics are not final treaty clauses.
+- As stated in the supplied unresolved item 5: Sloat's exact referral; the commission's survey. The Olompali casualties and the debt service before the first royalties are resolved by CR-108.
 
 ### CR-029 — Manila, Puʻuloa and the Philippine crown
 
@@ -1935,6 +1935,55 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 **Still open:**
 - Dao's exact birth year (c. 1906 PROPOSED; exact year OPEN) and post-1932 life beyond the 1932 horizon.
 - Exact statutory closure term of the 1932 copper cylinders (e.g., 75 or 90 years) and names for the unnamed Interchapter POV witnesses during beats.json planning.
+
+### CR-108 — Book I: the founding crucible, the gold coalition and the first break (1840–1852; Puʻuloa 1874–1876)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The Santa Fe expedition, the Jornada and the road home by Sonora (1841–44) form Elias and Caleb: the Llano lesson, Paso del Norte, Tlatelolco, the gold hunch kept secret; Elias's mother is Hannah Thorne (D-31).
+- California 1844–46: Sutter's Fort (Caleb takes the riflemen Elias declines), the customs house under de la Guerra, La Brea and Providencia, the baptism of 1845 with Alvarado and Martina as godparents, Sonoma (6 November 1845), the 1836 table at Monterey, Gavilan, Olompali; the convention opens at the Casa de la Guerra on 18 May 1846; Caleb swears on 4 July 1846 under the service clause; Vallejo is released at Sutter's Fort on 2 August 1846.
+- The find at Upper Big Bar, October 1847: Elias, Caleb, Mateo Quiroz (CT-SONORAN-MINER) and Tumu (CT-MIWOK-GUIDE); the deed (Elias a half, Caleb and Quiroz a quarter each), Quiroz's two terms, Tumu's homeland condition; Castro's share refused by the rule that no officer of the executive holds one; the sealed registry of 1848.
+- The Treaty of the Upper Mokelumne (February 1851) restores the council's leave for Tumu's people alone; the flume case of 1852–53; consent is made general by the Homelands Act of 1873 after the leasing bill of 1872 fails in the Confederal Council.
+- Puʻuloa 1874–1876: the lease's requesters, the Hawaiian schools left to the Kingdom because Elias will not spend his capital or his coalition on a language question he thinks minor beside Pearl Harbor (amends the motive in CR-027/CR-038).
+
+### CR-109 — Winning the majority: how the Republic makes Californians of the rush (1848–1852)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The Naturalization Act of 1849 and the Mining Law: the licence follows six months' registered residence, while citizenship and the vote require a declaration of intention, two years' residence and the civil oath (D-38); the double licence; the stamped ingot; Kohler's examination (CT-FREDERICK-KOHLER), the gazette and el Ensayador; the $20 bill defeated in 1850.
+- Abigail Merritt (CT-PASTOR-DAUGHTER), 1849–51, is the private life the Republic and she both want from the same man; first meeting "You broke my father's nose"; she marries Henry Pruett (CT-HENRY-PRUETT), who knows and is silent (amends CR-022's "Only Caleb knows").
+- The charge against Elias is answered in the spring 1850 session (amends D-15 and A3.4; CR-108 §A5.6): Castro answers one question, and the pages printed in Elias's own name answer the rest.
+- The oath of 31 May 1851; the Committee of 1851 and the winter remedies (public government against private courts); the Convention of 1852 with the Superintendency as a wasting-asset office; the General Incorporation Act and Patent Statute of 1852; the register of 1852 with its Sobrante, Soscol and Mariposas rulings (sentence owned by CR-112).
+
+### CR-110 — Parallel Lives: Sutter, Frémont and Carson, toward the Comparison of Thorne and Lincoln (1826–1872)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Kit Carson's letter about the boy, dictated to Jessie Benton Frémont (CT-JESSIE-FREMONT) in Washington in 1847 and carried to Elias by Vallejo in 1848, is buried with Elias folded in the Colonel's Plutarch; Carson at Fort Garland trusts a convention he cannot read (K8, APPROVED at integration); Carson dies at Taos in May 1868.
+- Frémont: Las Mariposas bought through Larkin in February 1847; confirmed in 1852 in the surface only, so he is a landlord paid in rent; the nominee of 1856; the Western Department of 1861 with the Treasury holding his rents in escrow; the dead railroad charter of 1866–73 (D-43); restored rank and pension in April 1890 for the Missouri proclamation; dies in New York in July 1890.
+- Sutter: not told of the gold; New Helvetia confirmed and the Sobrante held void in 1852; dies at Hock Farm in June 1880 with the chambers never moving on his relief act.
+- Jessie: her Los Angeles house bought by subscription in 1891; dies there in December 1902. The Comparison of Thorne and Frémont (A2.1) is the Chronicler's form and goes to planning, not the storyline.
+
+### CR-111 — The gift of power: how the book-boy of 1841 becomes the Chancellor of 1856 (1840–1856)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Only §A3 is storyline (D-26): the rules of telling, the ladder and the friendship arcs go to the character bible and the planning and structure documents.
+- The ladder 1844–1856: Director of Mines from 1848; Superintendent from 1852; First Minister in late 1855 on Vallejo's three reasons and with no warning; the Committee of 1856 (Broderick's machine, Casey, King and Cora, the hangings of 22 May) answered in June 1856 by Vallejo's order, Marcus Vance at Benicia and the dated rolls of the citizens' companies; Chancellor in November 1856, giving up the First Ministry and the Superintendency for one office; Pablo de la Guerra First Minister; the detractors' line that the offices go to his own circle.
+- Sherman (CT-SHERMAN): sees Monterey from the Lexington on 26 January 1847 and is sent on to La Paz; meets Elias at the bank in June 1856; joins in 1857 on his price (commission from the President, answerable to the law; no company holds arms at home; his inspection reports printed) and his condition that he will not command an army in the United States.
+- Frederick Kohler and Henry Pruett are named in the storyline (amends rule 11); Vallejo's warning of 1855 is cut, his doubt being said privately in 1886.
+
+### CR-112 — The four elders: how the Republic bends the lives of Alvarado, Castro, Vallejo and Pico (1836–1894)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Castro: tests the boy at La Brea; refused a gold share in 1847 by the rule; the regular army's first general from 1852; dies at Monterey in February 1860, in office, naming Marcus Vance his successor.
+- Alvarado: El Padrino 1848–55; ruined in the panic of February 1855 by his godson's rule; speaks against the Protectorship at Sacramento in May 1861 in Solon's line; writes the one letter; dies at San Pablo in January 1862, forbidding anyone to send for Elias (a divergence of twenty years from history, guarded in canon_facts.toml).
+- Vallejo: President from 1850; Soscol settled by act in 1852; makes Elias First Minister in 1855; carries California's assent in 1861; leaves the presidency in November 1867; presides at Santa Barbara in 1886 and parts coldly at Sonoma; Vallejo College named in his lifetime; dies at Lachryma Montis in January 1890.
+- Pío Pico forgives Elias aloud at Santa Barbara in 1886 and dies in September 1894; Andrés Pico dies in February 1876. The last crossing of 1886 against Noe's advice; the deathbed, the coffin and the requiem of 1887; the age-of-sixty-eight statute of 1888 and Sherman's Commissions Board.
+
+**Still open:**
+- The instruments of the Protectorship of 1861 and Hawaii's participants in them remain open (Unresolved items 6–8 narrowed).
 
 ### Author-approved editorial safeguards
 
