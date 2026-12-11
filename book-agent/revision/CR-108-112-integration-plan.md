@@ -459,3 +459,91 @@ Still OPEN, as in `CR-111`:
 `CR-111` rule 11 ("no new characters"; the assayers unnamed) is to be amended in stage 3 for Kohler and Pruett.
 
 Preflight: 7 of 7 pass. Held for the author's reading before block 4.
+
+## 16. Author's notes on block 3 (11 December 2026, 07:14) and the proposed answers
+
+The author raised five concerns:
+1. The second Committee is patchy: its grievance with Broderick; how it arises despite the remedies of 1851–52; Sherman's command and his reasons; how its claims are answered; whether Elias's citizens are forerunners of the Pacific Companies.
+2. Vallejo's motive is unclear. The warning and the Benicia threat read as conflicted, and the "dismissable" reason is weak.
+3. §8 chops the Confederation into scattered small paragraphs.
+4. The "it works / don't do it" tic is overused and runs against Pacifica's ethos.
+5. Settle the open points.
+
+**Proposed answers, held for the author:**
+
+**P-1. The Committee of 1856.** It follows the history (Casey, King, Cora, Coleman, Sherman, Wool's arms), translated into the Republic's institutions.
+
+- **Grievance:**
+  - Broderick's machine, built on the fire companies and the ward polls, carries the city elections of 1854–55 with repeaters. The roll lists who may vote, but the ward inspectors are his firemen and nobody checks the poll-books against it.
+  - The city's contracts go to his friends. The sheriff, David Scannell, and the county jail are his.
+  - James King of William's *Bulletin* prints it daily, including the Sing Sing record of James Casey, a Broderick supervisor. Casey shoots King on 14 May 1856, and King dies on 20 May.
+- **Why the remedies of 1851–52 don't prevent it:**
+  - They gave the merchants the police board and the grand jury, but not the ballot, the sheriff, the jail or the trial juries, which the sheriff draws.
+  - In January 1856 the jury hangs in the trial of Charles Cora, who shot a marshal of the circuit court. To the merchants that proves the juries are packed, and Casey in Scannell's jail is Cora again.
+  - The men of the police board reconvene the Committee under William T. Coleman, its president in 1851.
+  - The handbills connect the city to Sacramento: Broderick's members carry the First Minister's majority, hence the "combined personal dictatorship".
+- **Before Elias lands:**
+  - The Committee takes Casey and Cora from the jail on 18 May and hangs them on 22 May.
+  - Yankee Sullivan dies in its rooms on 31 May.
+  - In early June it ships a handful of Broderick's ward men out on the steamer.
+- **Sherman:**
+  - He commands the government's militia division, not the Committee. A West Point man and manager of Lucas, Turner & Co.'s branch, he filed his first paper in 1853, and a declared resident may hold a militia commission. Vallejo commissions him in May.
+  - Why he accepts: a bank lives on courts that enforce contracts, a soldier holds that only the state may hang, and he thinks the Committee a mob in good coats.
+  - Why he resigns on 6 June, beyond the arms:
+    - His militia is the Committee: the amnesty of 1852 mustered its companies in, and most of his rolls are its men.
+    - His depositors are its merchants, and they are withdrawing.
+    - The government will not let him fight before Elias brings a civil force. On Castro's advice Vallejo keeps the arsenal for the regulars and will not arm companies he cannot trust.
+- **The citizens are forerunners of the Pacific Companies:**
+  - They come as companies, enrolled on the Benicia wharf by Marcus Vance's staff. Each has a roll with every man's name (the Olompali practice), a captain it elects and a regular officer attached.
+  - They are sworn as the circuit court's posse for thirty days and disbanded by date, and their rolls are filed with the court.
+  - The Companies Act of 1888 counts these rolls next after Olompali. Its rule that a company may not hold arms at home is Sherman's lesson of 1856.
+- **The claims answered:**
+  - **Fraud:** the circuit court checks the 1855 poll-books against the roll the gazette has printed since 1851. False returns are voided and the offices won by them are vacated.
+  - **A Registry Act:** ward inspectors are drawn by lot from the roll, poll-books are printed, and juries are drawn by the court clerk from the roll, not by the sheriff.
+  - **The Consolidation Act of 1856:** city and county are merged, the rate is capped and the accounts are printed quarterly.
+  - **Broderick:** he is not touched. His own seat was honest, and he cuts loose the men the audit names.
+- **The Plaza and the trial:**
+  - Elias refuses the crowd its hangings with an argument that works: they will be tried as Casey should have been, and a Republic that hangs the hangers without a court has made the Committee's case for it.
+  - In August the six members of the executive committee who voted the hangings are convicted of manslaughter. They serve two years in the stone jail their own police rate built in 1852.
+  - The rest of the executive is fined and barred from office and militia commissions for ten years. The rank and file take the oath again under an act of oblivion.
+- **Caleb's letter:** it says the next man to fill the steamers will not be Elias, so let the rolls go back to the court on the day.
+- **Sherman's quarrel:** it is with the call. Elias answers it with the dated rolls, and Sherman is not wholly answered.
+
+**P-2. Vallejo.** His reasons:
+- The Confederation is his second treaty, after the convention of 1848.
+- Hawaii will negotiate with a government, not with a suitor; only a minister can commit the treasury and the navy.
+- A First Minister answers in the Assembly for policy, as a Superintendent never did: Vallejo brings the man's power into the light, where it can be questioned and censured.
+
+He stands by it. The private warning of 1855 and the Benicia threat are cut. He gives the order on the wharf himself, beside Elias. The `CR-111` L371 sentence is withdrawn, so the canon "some correctly warn" stands alone. Private doubt can come later and stays private.
+
+**P-3. §8 reordered into four sub-sequences.** Canon and ledger sentences are kept word for word, and paragraphs may be split.
+- (a) The Superintendency, 1852–55.
+- (b) The working community, 1852–59. The school paragraphs from after Oregon join it.
+- (c) The Confederation, 1855–59, in one run:
+  - talks and First Ministry;
+  - the Committee;
+  - 31 July;
+  - what the Articles say (the 524 content, the member powers, Article XIV, dissolution, amendment, Hawaii's price);
+  - ratification and the Chancellor;
+  - the offices settled;
+  - the Paris note;
+  - Frémont;
+  - the Reserve Bank;
+  - the marriage, Kalama Island and Lahaina.
+- (d) The border years, 1857–61:
+  - Utah;
+  - Oregon;
+  - Pike's Peak and Washoe;
+  - Castro's death in February 1860;
+  - Lincoln;
+  - preparations;
+  - 1861.
+
+**P-4. The tic.** "It would work, and it will not be done" and "it worked, and don't do it again" are cut. Refusals carry a working reason.
+
+**P-5. The open points settled:**
+- **The hangings:** Casey and Cora are hanged on 22 May, as in history. Hetherington and Brace are not hanged, because order is restored in June.
+- **The offices:** at the Chancellorship Elias gives up the First Ministry and the Superintendency. This is the answer to "combined personal dictatorship": he holds one office. The Articles split the Superintendency: the mint and credit go to the Confederation (and in 1857 to the Reserve Bank); mines and revenue stay California's under its deputy, a staff man (unnamed).
+- **The Council:** Pablo de la Guerra, the senior Councillor, presides in July 1856 and becomes First Minister in November.
+- **Marcus at Benicia:** he plans the steamers' landings, enrols the companies on the wharf and leads the regulars' column under Castro.
+- **Stage 3:** `CR-111` D-9, D-18, D-20 and the ledger's `open` on C-1855-FIRST-MINISTER.
