@@ -305,6 +305,8 @@ conditions = [
   "religious liberty protects public worship alongside Catholic institutions",
   "bill of rights: representative government, jury trial, habeas corpus, due process, protection against arbitrary seizure",
   "existing laws continue where consistent: prohibition of slavery, vested property rights, mining rules (the 1783 Mining Ordinances)",
+  "made by the convention of 18–31 May 1846 at the Casa de la Guerra, north and south seated in equal numbers; split keys: Monterey the constitutional capital 1846–49, Pico's presidency with the Southern Circuit Court, the winter sitting and the southern civil administration at Los Angeles, Castro at Monterey on a statutory, audited customs share; Vallejo's article on commerce with the United States (CR-108)",
+  "the franchise and naturalization left open in 1846 are filled by the Naturalization Act of 1849: the licence follows six months' registered residence and the vote follows the declaration (CR-109 D-1, D-2, D-38)",
 ]
 status = "CANON"
 section = 4
@@ -314,7 +316,7 @@ more_quotes = [
   "Existing laws continue where consistent with that settlement, including the prohibition of slavery, vested property rights and mining rules awaiting legislative adaptation.",
   "The republic publicly administers claims under laws inherited from the Spanish and Mexican mining regime, including the 1783 Mining Ordinances, continued in force by the founding constitution.",
 ]
-open = "Exact franchise and naturalization rules are **[OPEN]** in canon; amendment procedure not stated. Replaced or revised by the 1852 Monterey convention to an extent not stated."
+open = "Franchise and naturalization filled by the Act of 1849 (CR-109). Amendment procedure not stated. Revised by the 1852 Monterey convention (C-1852-CONSTITUTION)."
 
 [[commitment]]
 id = "C-1846-SOLANO"
@@ -328,7 +330,7 @@ quote = "Solano signs or marks a separate compact as an allied chief rather than
 more_quotes = [
   "Sem-Yeto, known as Solano, negotiates on behalf of Suisun interests that include recognition of territorial and political authority, not ceremonial admission to a settler republic.",
 ]
-open = "Terms of the compact are not stated; §3 states only what Solano sought (recognition of territorial and political authority). Duration and end not stated."
+open = "Signed on 30 May 1846, apart from the convention's acts (CR-108). Terms of the compact are not stated; §3 states only what Solano sought (recognition of territorial and political authority). Duration and end not stated."
 
 [[commitment]]
 id = "C-1846-STANDSTILL"
@@ -347,6 +349,7 @@ more_quotes = [
   "The standstill is put in writing until Washington replies, and Stockton adheres for the squadron.",
   "Polk orders his commodore to observe the Cahuenga arrangements and sends Stevenson's New York regiment, already at sea for San Francisco, on to Mazatlán and La Paz. He calls it a suspension.",
 ]
+conditions = ["its first test: the Sonoma prisoners are released at Sutter's Fort on 2 August 1846 in a wartime exchange for the Olompali prisoners, without parole; American officers may not hold Californian officials while provisioning in Californian ports (CR-108 D-15)"]
 open = "Put in writing at Cahuenga (1847, PROPOSED) 'until Washington replies'; whether the 1848 Buchanan–Vallejo Convention supersedes it is not stated."
 
 [[commitment]]
@@ -360,7 +363,7 @@ owes = [
   { by = "US", to = "PAC", what = "the naval standstill, in writing, until Washington replies; Stockton adheres for the squadron" },
   { by = "PAC", to = "US", what = "exchange of prisoners" },
 ]
-conditions = ["Frémont signs on his own authority, cut off; Kearny does not accept it"]
+conditions = ["Frémont signs on his own authority, cut off; Kearny does not accept it", "the amnesty of 13 January 1847 extinguishes Monterey's open indictments against the American-citizen Bear Flag men; it is distinct from the wartime prisoner exchange of 2 August 1846 (CR-108)"]
 status = "APPROVED"
 cr = "CR-028"
 section = 4
@@ -389,7 +392,8 @@ quote = "The guide keeps the secret for a price: Elias's promise that the Republ
 more_quotes = [
   "Elias keeps his promise to the Miwok guide: his people sign first, and their homeland becomes the pattern.",
 ]
-open = "Honoured by the treaties of 1851–52 (C-1851-CA-TREATIES, APPROVED; Miwok priority APPROVED by CR-097); where the homeland is remains unstated."
+conditions = ["the guide is Tumu (CT-MIWOK-GUIDE), Northern Sierra Miwok, brother of a hereditary headman; his condition, told to Caleb at Big Bar, is a homeland that cannot be sold, where no camp, flume or road enters without the council's leave (CR-108)"]
+open = "Honoured by the Treaty of the Upper Mokelumne, February 1851, the first of the eighteen, with the council's leave restored for Tumu's people alone; the flume case of 1852–53; Tumu hayapo about 1856. The homeland is the Cosumnes tract (CR-071 I-50, I-51; CR-108 T-10)."
 
 [[commitment]]
 id = "C-1851-CA-TREATIES"
@@ -403,7 +407,7 @@ owes = [
   { by = "CANATIONS", to = "PAC", what = "land beyond the homelands sold only to the Republic, the sole lawful buyer" },
   { by = "PAC", to = "CANATIONS", what = "the spirits article (CR-076): no spirits enter a homeland except as the nation's council decides; no annuity, price, wage or debt paid in spirits; a trader who breaks it loses licence and bond and answers in the Republic's court on the nation's complaint" },
 ]
-conditions = ["The Land Fund is kept outside the revenues pledged to London.", "Each sale is entered in the public register, and the entry is the title."]
+conditions = ["The Land Fund is kept outside the revenues pledged to London.", "Each sale is entered in the public register, and the entry is the title.", "eighteen treaties and nineteen tracts on one form; under the seventeen a flume or road crossing a reserve is a lease the Republic grants on the nation's behalf at a fixed royalty; the Upper Mokelumne alone carries the council's consent (CR-108 T-8, T-10)", "entrenched by the constitution of 1852 (CR-109)", "the Homelands Act of 1873 gives the seventeen nations the consent the Mokelumne won, after the leasing bill of 1872 fails in the Confederal Council (CR-108)"]
 status = "APPROVED"
 cr = "CR-033"
 section = 5
@@ -412,9 +416,11 @@ more_quotes = [
   "Beyond the homelands only the Republic may buy Native land.",
   "The treaties hold, but long leases at low rents, annuity claims signed over to merchants for debts, and court rulings on boundaries and water keep moving land out of Native hands, and the Realm earns a fee on every lease.",
   "Every treaty carries a spirits article.",
+  "Elias drafts one form for all eighteen treaties, and under it a flume or road crossing a reserve is registered as a lease the Republic grants on the nation's behalf, at a fixed royalty paid into the nation's own account at the Land Fund.",
+  "Ouray negotiated the San Juan lease the next year, and the Homelands Act of 1873 gave the seventeen nations of 1851 the consent the Mokelumne had won alone, on the ground that no Californian nation should have less than a Ute.",
   "No spirits enter a homeland except as the nation's council decides, no annuity, price, wage or debt is paid in spirits, and a trader who breaks the article loses his licence and his bond and answers in the Republic's court on the nation's complaint, under the nation's ordinance.",
 ]
-open = "Signed 1851–52. Prices, annuity terms and boundaries are OPEN. The storyline gives no term and does not say who can end the treaties; CR-033 A22 (consent of the nation to undo the compact) is not in the prose."
+open = "Signed 1851–52, the Upper Mokelumne first (February 1851). Prices, annuity terms and boundaries are OPEN. The storyline gives no term and does not say who can end the treaties; CR-033 A22 (consent of the nation to undo the compact) is not in the prose."
 
 [[commitment]]
 id = "C-1847-QUERETARO"
@@ -438,7 +444,7 @@ more_quotes = [
   "William Hartnell carries the convention to London for the bondholders' consent.",
   "Buchanan asks for an accession clause, and Vallejo refuses, citing Querétaro.",
 ]
-open = "Whether and when the bondholders consent is not stated. No term; the non-cession pledge is unlimited in time. CR-039 narrows the pledge to joining the United States and ceding territory, so the 1856 Confederation does not breach it."
+open = "Entrenched by the constitution of 1852 (CR-109). Whether and when the bondholders consent is not stated. No term; the non-cession pledge is unlimited in time. CR-039 narrows the pledge to joining the United States and ceding territory, so the 1856 Confederation does not breach it."
 
 [[commitment]]
 id = "C-1847-LONDON-DEBT"
@@ -457,6 +463,10 @@ can_end = [
 ]
 conditions = [
   "the bonds of Mexico's 1846 conversion carry no land rights; California buys no territory from them",
+  "Hartnell is not told of the gold; the security is written as a general clause on mines and minerals (CR-108)",
+  "twelve months of capitalized interest: the coupons of 1 July 1848 and 1 January 1849 are rolled into principal, and the first cash coupon is paid on 1 July 1849 (CR-108; MODEL)",
+  "from July 1849 the war damages and the city police are paid from the surplus after the coupon, and the counties' share is earmarked inside the Republic's own spending, over the bondholders' agent's protest (CR-109)",
+  "Elias's personal pledge of 1849, lodged with the bondholders' agent, is returned uncalled (CR-109 D-36)",
 ]
 status = "APPROVED"
 cr = "CR-028"
@@ -465,6 +475,7 @@ quote = "In return California assumes approximately **£3 million of Mexican obl
 more_quotes = [
   "Elias pledges royalties from a find that only seven people in the world know of, and he says nothing false: the mines, he tells the Mexican foreign minister, are California's hope.",
   "The precise valuation, creditor arrangements and amortization remain matters of financial modeling.",
+  "He wins twelve months of capitalized interest: the coupons of 1 July 1848 and 1 January 1849 are rolled into principal, so that the Republic owes London no cash until its first coupon on 1 July 1849.",
   "The republic's mining revenue finances infrastructure, but its debt to London remains. British bondholders hold claims secured by gold royalties and San Francisco customs.",
   "In 1859 the Republic repays the London bondholders in full, and the pledge of its gold royalties and of San Francisco's customs ends.",
 ]
@@ -612,14 +623,15 @@ name = "Monterey constitutional convention of 1852"
 kind = "constitution"
 parties = ["PAC"]
 from = 1852
-conditions = ["establishes a Council of State and the Superintendency of Mines and Public Revenue; no presidency for Elias"]
+conditions = ["establishes a Council of State and the Superintendency of Mines and Public Revenue; no presidency for Elias", "the convention is elected on the roll of 1851 and its constitution ratified by the roll of 1852; two years' residence kept; Assembly seats by registered population; freedom of association; the passage-debt rule (CR-109)", "the pledge, the treaties of 1851 and Querétaro entrenched; the coupon a standing charge until 1859, voted by the mining counties (CR-109)", "no conveyance of land is recorded unless executed before the recorder in a language the grantor reads, or after a sworn reading to him in his own (CR-109, CR-112 D-10)", "a regular army under Castro, with a revenue guard of the Republic as its first unit (CR-109 D-16, D-39)", "the General Incorporation Act and the Patent Statute of 1852 (CR-109)"]
 status = "CANON"
 section = 5
 quote = "A constitutional convention at Monterey in 1852 establishes a Council of State and the **Superintendency of Mines and Public Revenue**, combining management of the gold economy, currency, public credit and expenditure on works."
 more_quotes = [
   "In 1852 the constitutional convention at Monterey reorganizes California's government, creating a Council of State at Sacramento and elevating Elias to **Superintendent of Mines and Public Revenue**.",
+  "The majority gets Assembly seats by registered population from the next election, freedom of association in the constitution, the register with the squatters' instalments and patents for the old grants, and the rule that no conveyance of land is recorded unless it is executed before the recorder in a language the grantor reads, or after a sworn reading to him in his own.",
 ]
-open = "Exact incorporation, patent and recruitment measures are **[OPEN]**."
+open = "Incorporation and patents settled by the General Incorporation Act and Patent Statute of 1852 (CR-109); recruitment beyond the trades of the assisted passages not stated."
 
 [[commitment]]
 id = "C-1852-SUPERINTENDENT"
@@ -628,14 +640,33 @@ kind = "office"
 parties = ["PAC"]
 from = 1852
 holder = "CT-ELIAS"
-conditions = ["controls mineral royalties, the mint, public credit and works contracts; legislators can still frustrate him"]
+ended = 1856
+ended_by = "Elias resigns it on taking the Chancellorship; the Articles divide the office: the mint and public credit pass to the Confederation (in 1857 to its Reserve Bank), and mines and public revenue stay California's under its deputy, a man of the staff (CR-111)"
+conditions = ["controls mineral royalties, the mint, public credit and works contracts; legislators can still frustrate him", "a servant's office: moved by the mining-county delegate who lost the fight for one year's residence, and ratified on the roll of 1852 (CR-109)", "four bureaus and a revenue guard for the customs house, the Assay Office, the mint and the harbour (CR-108, CR-109)", "a working 10% net royalty share for the Carquinez school (CR-108; MODEL)"]
 status = "CANON"
 section = 5
 quote = "Elias receives the superintendency, a seat on the council and unprecedented influence over industrial policy."
 more_quotes = [
   "He controls the collection and investment of mineral royalties, the mint, public credit and important works contracts but does not become president.",
+  "The Articles divide the Superintendency: the mint and public credit pass to the Confederation, and in 1857 to its Reserve Bank, and the Superintendency of Mines and Public Revenue stays California's under its deputy, a man of the staff.",
 ]
-open = "Tenure and how the office ends (or whether he keeps it as First Minister, Chancellor or Providentor) not stated."
+open = "Elias holds it as First Minister (1855–56) and gives it up as Chancellor (CR-111). The deputy who holds California's half from 1856 is unnamed."
+
+[[commitment]]
+id = "C-1852-SOSCOL"
+name = "The Soscol act"
+kind = "settlement"
+parties = ["CAL"]
+from = 1852
+conditions = ["Vallejo conveys to the Republic the Benicia townsite, the arsenal ground and Mare Island, and receives a new title to the rest of Soscol as a purchase for what he paid Micheltorena", "the register holds Soscol void as a grant on the ground that voids Sutter's Sobrante; the Assembly settles it by act; Sutter gets no such act (CR-112 D-34, D-48; CR-110 A1.3)"]
+status = "APPROVED"
+cr = "CR-112"
+section = 5
+quote = "The Assembly then settles Soscol by act: Vallejo conveys to the Republic the Benicia townsite, the arsenal ground and Mare Island, which the grant's bounds include, and receives a new title to the rest as a purchase for what he paid."
+more_quotes = [
+  "In the same term the register holds Vallejo's Soscol void, a grant Micheltorena sold for cash and supplies for his battalion.",
+]
+open = "The reason not given, that Vallejo is President, is the storyline's; the act's date within 1852 is not stated."
 
 [[commitment]]
 id = "C-1855-KUHINA-NUI"
@@ -707,11 +738,16 @@ kind = "office"
 parties = ["PAC"]
 from = 1855
 holder = "CT-ELIAS"
-conditions = ["head of the Californian Council of State; the presidency is not transferred"]
+ended = 1856
+ended_by = "Elias resigns the First Ministry on taking the Chancellorship; Pablo de la Guerra becomes First Minister (CR-111)"
+conditions = ["head of the Californian Council of State; the presidency is not transferred", "settles between sittings what the Council used to vote on; dismissible by the President (CR-111 D-3, D-15)", "answers in the Assembly; Vallejo's reasons are the second treaty with Hawaii, that Hawaii treats with a government, and that a First Minister answers in the Assembly (CR-111)"]
 status = "CANON"
 section = 8
 quote = "By late 1855 President Vallejo names Elias **First Minister**, head of the Californian Council of State, without transferring the presidency."
-open = "Whether he keeps the office after becoming Chancellor (1856) is not stated."
+more_quotes = [
+  "When he takes the Chancellorship he resigns the First Ministry and the Superintendency, and that is his answer to the handbills of May: the combined personal dictatorship has one chair.",
+  "Pablo de la Guerra becomes First Minister.",
+]
 
 # ---------------------------------------------------------------------------
 # The Confederation of Pacifica (1856)
@@ -766,8 +802,36 @@ can_end = [{ who = "PAC", how = "elected by the equal member delegations of the 
 status = "CANON"
 section = 8
 quote = "The equal member delegations of the Confederal Council elect the Chancellor, and Elias takes that office."
-more_quotes = ["Elias becomes Providentor for life and presides over the cabinet; the chancellorship lapses."]
+more_quotes = ["Elias becomes Providentor for life and presides over the cabinet; the chancellorship lapses.", "When the Confederal Council first sits at Monterey, the delegate who nominates Elias for Chancellor is a Californian who voted against the Articles in September."]
+conditions = ["elected at Monterey in late 1856 on the nomination of a Californian delegate who voted against the Articles; Elias holds no other office (CR-111)"]
 open = "Term of office and removal procedure not stated."
+
+[[commitment]]
+id = "C-1857-SHERMAN"
+name = "Sherman's commission and conditions"
+kind = "office"
+parties = ["CAL"]
+from = 1857
+holder = "CT-SHERMAN"
+conditions = [
+  "Inspector-General of California's militia and reserves under the Defense Law, offered by Vallejo on Elias's idea",
+  "commission from the President of California; answerable to the President and the law, not to the Chancellor",
+  "no volunteer company holds its arms at home: arms in the state's armouries, companies drawn by district from the Defense Law's rolls, officers commissioned on examination",
+  "his inspection reports printed, the bad ones with the good",
+  "he will not command an army in the United States",
+  "his oath of citizenship at Monterey in the summer of 1857",
+]
+status = "APPROVED"
+cr = "CR-111"
+section = 8
+quote = "His commission comes from the President of California, and he answers to the President and the law, not to the Chancellor."
+more_quotes = [
+  "No volunteer company holds its arms at home: the militia's arms stay in the state's armouries, its companies are drawn by district from the rolls of the Defense Law, and its officers are commissioned on examination.",
+  "His inspection reports are printed, the bad ones with the good.",
+  "And he will not command an army in the United States: he will train the Republic's men and defend its ground, and he will not lead them against the flag he served.",
+  "Sherman swears his oath of citizenship at Monterey that summer.",
+]
+open = "His later confederal offices (CR-068 and after) are not this entry's; under the statute of 1888 he keeps the Commissions Board for his term (CR-112)."
 
 [[commitment]]
 id = "C-1856-ART-XIV"
@@ -910,6 +974,7 @@ conditions = [
   "a separate resolution authorizes limited coercive operations with civilian protections, no forced allegiance, no annexation by emergency decree and renewed negotiations when adequate redress becomes possible",
   "Hawaii's conditions for the third renewal (1864): no annexation, the Carson Convention's guarantees kept, and Hawaii's control of entry at its own ports",
   "the war resolution's published objects (July 1861): every later resolution of the war names the object it serves (CR-075)",
+  "California's side: the President's assent, given on the advice of the two houses after a hearing at Sacramento in the last days of May 1861, where Alvarado asks that the assent lapse unless the Protector asks again in person; the condition is not voted (CR-112 D-27, D-36)",
 ]
 status = "CANON"
 section = 9
@@ -1976,7 +2041,7 @@ parties = ["PAC", "HI"]
 from = 1874
 owes = [{ by = "HI", to = "PAC", what = "(imposed) harbour police, the Honolulu port administration, the defence districts and, from 1876, an appointed Territorial Council that takes over the legislature's business" }]
 can_end = [{ who = "HI", how = "Hawaii's Supreme Court declares the ordinances void; the judgment is never enforced or reversed" }]
-conditions = ["The ordinances breach the Enabling Law's protected provisions and Article XIV's bar on annexation."]
+conditions = ["The ordinances breach the Enabling Law's protected provisions and Article XIV's bar on annexation.", "four steps with their triggers; the Port Administration of spring 1875 takes over Hawaii's retained port and quarantine powers, not customs reciprocity; two sugar-allied aliʻi, Paul Kanoa and John Adams Cummins, sit on the Territorial Council beside planters and confederal officials; the schools ordinance stands; the judgment of autumn 1876 is given by Chief Justice Allen with Harris and Judd (CR-108 D-32, T-6)"]
 status = "APPROVED"
 cr = "CR-027"
 section = 17
@@ -5351,7 +5416,9 @@ quote = "As France withdraws, Pacifica recognises Juárez's government and lends
 more_quotes = [
   "From the autumn of 1865 until June 1866 Juárez's government sits at Paso del Norte itself, and the crossing outlives his stay.",
   "The rifles go down the Rio Grande's west bank from Mesilla to the boundary at the Pass, where a customs post agreed with Mexico passes them overland into Chihuahua",
+  "In 1865–66, while the French still hold Guaymas and Álamos is fought over, the rifles are bought on the credit of Sonoran merchants against the customs to come, and the loan proper is made on the Sonora customs only after Guaymas falls to the Republicans in September 1866.",
 ]
+conditions = ["in 1865–66 the rifles are bought on the credit of Sonoran merchants against the customs to come; the loan proper is made on the Sonora customs after Guaymas falls to the Republicans in September 1866; the Republic's merchant at Álamos is Mateo Quiroz (CR-108 D-34)"]
 open = "From the autumn of 1865 (CR-061 CT4; CR-058 'Juárez backed in 1865–67'). The credit's amount and term are not stated."
 
 [[commitment]]
