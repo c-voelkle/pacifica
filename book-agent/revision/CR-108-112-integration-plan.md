@@ -615,3 +615,28 @@ In the Confederation run, the Articles' content comes before the ratification. T
   - the eldest kept by the Ewings.
 
   This closes the bible's "Open: initial appointment, naturalization, household choices".
+
+## 17. Block 4 (§9–§12, 1861–1868), written 11 December 2026
+
+**§9:**
+- After the Protectorship paragraph (L479 on old main) (`CR-112`): California's assent, May 1861.
+  - Vallejo lays the request before the two houses.
+  - Alvarado's speech at Sacramento: his grievance first, then what an emergency is to the man it is given to, on the ground of 1836.
+  - Vallejo's answer; he carries the advice and signs.
+  - The letter: "go and ask them yourself".
+  - The paragraph's [OPEN] is narrowed to the instruments and Hawaii's participants.
+- At the end of §9:
+  - `CR-110` F9: Frémont's Western Department (July–November 1861), the proclamation of 30 August, Jessie's midnight interview, the removal, and the escrow of the Mariposas rents.
+  - `CR-112`: Valentin's death in June 1861; Alvarado's death at San Pablo in January 1862 (nobody sends; Elias reads it in the gazette); the funeral from St Mary's, Oakland, with Vallejo, Pico and Elias at one grave.
+
+**§10, Fort Garland (`CR-110` K8):** Carson cannot read the convention he carries, and trusts it because it carries the compact's name. This was "the trust", PROPOSED by the drafter in `CR-110`; here it is APPROVED, flagged for the author.
+
+**§12:**
+- In the Party of 1866 (`CR-109` L662): Broderick has known Elias since the fire contracts of 1851; the audit of 1856 cut his repeaters loose and left him his seat.
+- After San Miguel and Mora (October 1867):
+  - Vallejo leaves the presidency in November 1867 and names no successor (`CR-112` D-8);
+  - Carson dies at Taos in May 1868, a month after Josefa (`CR-110` T-2).
+
+**Not added:** the Comparison of Thorne and Frémont (`CR-110` A2.1) is the Chronicler's form and goes to planning in stage 3. `CR-112` L568, L622 and L650 add nothing.
+
+Preflight: 7 of 7 pass. Held for the author's reading before block 5.
