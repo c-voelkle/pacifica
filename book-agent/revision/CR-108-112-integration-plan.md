@@ -708,3 +708,39 @@ Alvarado's speech and the two Halleck paragraphs (the Jomini dinner and Fort Cra
 - Caleb's death stays in the Donner void.
 
 Preflight: 7 of 7 pass. This completes stage 2. Held for the author's reading before stage 3.
+
+### 18.1 Author's notes on block 5 (11 December 2026, 12:58) and what was done
+
+1. **Jessie, 1891:**
+   - She goes west with her daughter for her health and the Realm's better-paying magazines.
+   - The house is bought by subscription among the American-born women of the city's clubs and her readers, not by the city.
+   - APPROVED — CR-110 (author's direction).
+2. **Frémont's scheme:**
+   - The Paris pitch: a rival to Huntington's line, trading on French resentment of the republic that armed Juárez; the Huntington treaty is misused as proof; the late-Empire Bourse.
+   - July 1870 finishes it twice: the Franco-Prussian War and Grant's war.
+   - The Paris sentence is given without OTL's exact terms, and the four death dates are reduced to month and year.
+   - The April 1890 pension honours the Missouri emancipation proclamation of August 1861 in a Union that lived beside the Confederacy until its abolition in 1888–89.
+   - APPROVED (author's direction).
+3. **Consent:** PROPOSED.
+   - The lever is the war: the Ute alliance, the Santa Rita peace and the Diné treaty; the clause carried by Caleb into the peaces of 1865–66.
+   - The fight is the leasing bill of 1872 (Mountain Districts and Washoe), defeated by the General Staff's price of a Ute war, the New Mexican members and Elias.
+   - The Homelands Act of 1873 extends consent to the seventeen nations of 1851.
+   - **The Apache:**
+     - leases are signed group by group, Naiche for the Chokonen at Bisbee from 1880;
+     - royalties go to each signing group's Land Fund account and are drawn at the agency;
+     - non-signers draw nothing, and raids are crimes tried in court and tracked by the signers' scouts;
+     - Juh and Geronimo raid the Bisbee road, and the feud is part of what the royalty buys.
+   - The ledger-quoted canon sentence is kept.
+4. **Juárez:**
+   - The rifles of 1865–66 are bought on Sonoran merchants' credit against future customs; the loan proper comes after Guaymas falls in September 1866. Folded into `CR-108`'s Quiroz sentence.
+   - France leaves for its own reasons (Königgrätz, cost, guerrillas), and Pacifica's credit is not overclaimed.
+   - The liberals are grateful and afraid: Baja, Guaymas, the customs lien, the Confederacy.
+   - The maxim is understood as addressed to both neighbours.
+   - PROPOSED; the ledger-quoted sentences are kept.
+5. **Vallejo at Sonoma:** cold, not a reconciliation. He refuses to fight in public for three reasons: the only defenders are the Committee party; the irrigation counties are already the Land Fund's; and his own signatures (1855, 1861, 1865). His private doubt is said with his own complicity, and Elias does not agree. PROPOSED.
+6. **Caleb's last meeting, Santa Barbara 1886:** the chapel; his oath of 4 July 1846; he will not watch California become a map of counties; the handshake on the wharf. Noe is nursing Julian, born in January 1886 (`CR-092`). PROPOSED.
+7. **Soberanes:**
+   - A younger son. His father refused, out of pride, to present his grant before the register's two-year cutoff of 1854; the Land Fund held it abandoned and sold it to the occupants, paid the father for his improvements, and he lost the house in 1858.
+   - Rafael's lesson ("a man is what he can show; a younger son has only his examination") differs from Lydia's.
+   - Rank: chief of staff of the Asian station from 1877, naval liaison at Jolo, then Marcus's chief of staff for the combined operation. §15's `CR-105` sentence is amended from "naval aide".
+   - PROPOSED; `CR-108` §A10 and `CR-105` are to be amended in stage 3.
