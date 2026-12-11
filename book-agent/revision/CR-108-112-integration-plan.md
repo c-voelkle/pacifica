@@ -547,3 +547,31 @@ He stands by it. The private warning of 1855 and the Benicia threat are cut. He 
 - **The Council:** Pablo de la Guerra, the senior Councillor, presides in July 1856 and becomes First Minister in November.
 - **Marcus at Benicia:** he plans the steamers' landings, enrols the companies on the wharf and leads the regulars' column under Castro.
 - **Stage 3:** `CR-111` D-9, D-18, D-20 and the ledger's `open` on C-1855-FIRST-MINISTER.
+
+### 16.1 Approved and applied (author, 11 December 2026, 07:36)
+
+All five proposals of §16 are approved and applied, with two additions from the author:
+
+- **The detractors:** the offices always go to someone from Elias's circle who supports and entrenches his programme. This is added after the offices are settled at the Chancellorship.
+- **Sherman's scenes:** the author asked for his first meeting with Elias and the negotiation that brings him on board. Both are written as **[PROPOSED — CR-111]**, for the author's reading:
+  - **June 1856, at the bank:** Sherman's objection to the call becomes the design of the dated rolls. He refuses the command, and Elias does not dispute "lucky in the man".
+  - **Spring 1857, his price:**
+    - his commission comes from the President and he answers to the law;
+    - no company holds arms at home;
+    - his reports are printed;
+    - a colonel's pay, and he pays his own debts.
+  - Then the oath at Monterey ("to the Republic, which is not the same as swearing to him") and Ellen's winter in Lancaster.
+  - These close the canon [OPEN] on his appointment, naturalization and household.
+
+**§8 now has four subheadings:**
+- The Superintendency (1852–1855)
+- The working community (1852–1859)
+- The Confederation (1855–1859)
+- The border years (1857–1861)
+
+In the Confederation run, the Articles' content comes before the ratification. The ratification and Chancellor sentences (ledger quotes, kept word for word) now open the paragraph on the narrow vote. The Paris note and Frémont follow. Castro's last meeting and death move to 1860, before Pyramid Lake.
+
+**Stage 3 follow-ups:**
+- `CT-SHERMAN`: appointment, citizenship and household, if the author approves the scenes.
+- The ledger `open` on C-1855-FIRST-MINISTER: resolved.
+- `CR-111` D-9, D-18, D-20.
