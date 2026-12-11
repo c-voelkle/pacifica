@@ -595,3 +595,23 @@ In the Confederation run, the Articles' content comes before the ratification. T
 7. **Irony.** In October 1857 the panic closes the Wall Street branch he would have run, which historically made him "the Jonah of banking".
 
 **Proposed for the author, not written:** the *Lexington*, January 1847. Company F, Third Artillery (Sherman, Ord, Halleck) arrives at Monterey after Cahuenga. It is held under the standstill until the April suspension and then sent on to La Paz with Stevenson's regiment. Sherman misses the war again, but first sees the Republic's Monterey. This would explain the character bible's "returns to independent California".
+
+### 16.3 Approved (author, 11 December 2026, 08:25)
+
+- **The 1857 paragraph** and **the June 1856 first meeting** are approved and relabelled APPROVED — CR-111.
+- **The condition** ("he will not command an army in the United States") is confirmed.
+- **The 1847 arrival** is confirmed and added in §4 after the Kearny paragraph:
+  - the *Lexington* reaches Monterey on 26 January 1847;
+  - under the standstill the company may not land under arms;
+  - the officers go ashore unarmed (Sherman, Ord, Halleck), and Sherman rides out along the Salinas to hunt;
+  - the suspension sends the company on to La Paz with Stevenson's men, and Sherman sees no battle.
+- **Mentioned to Elias at the first meeting**, as the author asked: Sherman first saw the coast from the *Lexington*'s deck, and Elias says the terms that kept the company in the bay were his own drafting. The 1857 paragraph's coast is "the coast he first saw from the *Lexington*".
+- **Stage 3:** `CT-SHERMAN`:
+  - the *Lexington* in 1847;
+  - the June 1856 meeting;
+  - the 1857 price and condition;
+  - the oath of summer 1857;
+  - Ellen's winter in Lancaster and her return in 1858;
+  - the eldest kept by the Ewings.
+
+  This closes the bible's "Open: initial appointment, naturalization, household choices".
