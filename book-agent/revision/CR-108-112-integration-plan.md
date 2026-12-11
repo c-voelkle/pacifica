@@ -778,3 +778,18 @@ The revisions of §18.1 are approved and relabelled: consent, the Apache, Juáre
 - `CR-027` and `CR-038` amendments: the schools motive, the statute and the exception.
 - A `CR-074` note on recruitment.
 - `CR-112` §A9: the memoirs sealed.
+
+### 18.3 Snags and polishes (author, 11 December 2026, 14:27)
+
+1. **The leasing bill of 1872:** it passes the confederal Assembly and fails in the Confederal Council, where Elias speaks against it.
+2. **Soberanes's father:** paid the valuation of his improvements; with it he buys a house in Monterey and borrows against it until 1858.
+3. **The age of sixty-eight:** the statute is carried by the Party's majorities through both chambers.
+4. **Pico in June 1886:** "that everyone in the room knows he means to fold into counties", with no hindsight.
+5. **Checked against §4:** Caleb's oath is 4 July (1846), as written there. Jessie gives Vallejo Carson's letter that winter (`CR-110`), so "carried to him by Vallejo in 1848" has its setup.
+6. **Frémont's scheme in July 1870:** Grant's war puts the Mississippi and Texas under arms, closes the Gulf and shuts the Republic's ports.
+
+**Polishes:**
+- the duplicate lead-in on consent in §13 is trimmed;
+- the schools motive is merged into one sentence ("will not spend his capital, or his coalition, on a language question he thinks minor beside Pearl Harbor");
+- §17 is reordered: Puʻuloa, the schools ordinance, Martina and the memoirs, Emma, then the marriage;
+- the double colon in "read out" is now a semicolon.
