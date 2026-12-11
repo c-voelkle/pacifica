@@ -575,3 +575,23 @@ In the Confederation run, the Articles' content comes before the ratification. T
 - `CT-SHERMAN`: appointment, citizenship and household, if the author approves the scenes.
 - The ledger `open` on C-1855-FIRST-MINISTER: resolved.
 - `CR-111` D-9, D-18, D-20.
+
+### 16.2 Sherman's hinges (author, 11 December 2026, 08:03)
+
+**The author's notes:**
+- "Sworn to the Republic, not to him" need not be said aloud: cut.
+- The children's school need not be Catholic: cut.
+- Sherman's reasons must go beyond pay, so do a deep dive into his biography for the structural hinges.
+
+**Sources:** Marszalek, *Sherman: A Soldier's Passion for Order*, chapters 3–6; Sherman, *Memoirs*, chapters IV–V. Both were supplied by the author.
+
+**Hinges taken into the 1857 paragraph (still PROPOSED):**
+1. **Independence from Thomas Ewing.** Every civilian failure pushed him back toward Ewing's patronage: Chauncey salt wells, Lancaster, Kansas, London. In California he was "somebody". The Republic offers a post no Ewing gave him.
+2. **The army as family.** The US Army had no vacancy, and its places went by political pull (the Pay Department, 1859). Historically he took Louisiana's seminary for soldier's work, and the Republic offers it two years earlier, with commissions by examination.
+3. **Debts of honour.** The officers' trust money lost in the bank's failures, which he repaid by selling land for years; the assets that could repay it are in California.
+4. **Order.** In 1856 Wool betrayed him and the Committee "wrote their own history". The Republic did what he said should be done ("some legal mode of redress"). He distinguished established government (California) from establishing government (Kansas), and the US is becoming Kansas.
+5. **His American allegiance.** A new condition: he will not command an army in the United States. This fits his later canon role (Inspector-General, reserves, holding operations to written objects, no field command against the Union, negotiating with Grant) and his historical 1861 line to Louisiana.
+6. **Ellen.** She thought Casey and Cora were hanged as Catholics and called the merchants pharisees. The Republic jails six of them. She still winters in Lancaster, comes back in 1858, and the grandparents keep the eldest.
+7. **Irony.** In October 1857 the panic closes the Wall Street branch he would have run, which historically made him "the Jonah of banking".
+
+**Proposed for the author, not written:** the *Lexington*, January 1847. Company F, Third Artillery (Sherman, Ord, Halleck) arrives at Monterey after Cahuenga. It is held under the standstill until the April suspension and then sent on to La Paz with Stevenson's regiment. Sherman misses the war again, but first sees the Republic's Monterey. This would explain the character bible's "returns to independent California".
