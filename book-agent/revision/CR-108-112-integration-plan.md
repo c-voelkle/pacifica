@@ -744,3 +744,37 @@ Preflight: 7 of 7 pass. This completes stage 2. Held for the author's reading be
    - Rafael's lesson ("a man is what he can show; a younger son has only his examination") differs from Lydia's.
    - Rank: chief of staff of the Asian station from 1877, naval liaison at Jolo, then Marcus's chief of staff for the combined operation. §15's `CR-105` sentence is amended from "naval aide".
    - PROPOSED; `CR-108` §A10 and `CR-105` are to be amended in stage 3.
+
+### 18.2 Block 5 revisions approved; further notes (author, 11 December 2026, 14:08)
+
+The revisions of §18.1 are approved and relabelled: consent, the Apache, Juárez and Soberanes as APPROVED — CR-108; Caleb and Vallejo at Sonoma as APPROVED — CR-112.
+
+**The author's quick fixes, applied:**
+- Carson's letter is "dictated in Washington in 1847 and carried to him by Vallejo in 1848". Victoria has the book and the sheet entered in the coffin list, which is how the Chronicler knows.
+- The requiem is in the Royal Presidio Chapel of San Carlos at Monterey, and Castro's grave is at the Carmel mission.
+- The bench of 1876: Allen on the bench since 1857; Harris and Judd appointed by Victoria in February 1874 to steady a haole bench; Judd the brother of the Colonel she sacrificed in September 1873; three haole judges void the ordinances.
+- "The register" is no longer a catch-all: the Treasury holds and pays the Mariposas escrow (§9, §13); the confederal railway office answers Frémont's company; Sutter petitions the chambers for a relief act, and the chambers never move.
+- The three memoirs are written for the Monterey archive and sealed until each author's death.
+- "History's two deeds in English" becomes diegetic: the Los Angeles lenders cannot pass off a deed of sale as a mortgage, or a deed for all as a deed for half.
+- The gunboat's name moves beside the landing of February 1874.
+- Pico's forgiveness is for 1846 and for what Elias made of the ranchos' California, which will not be a state by next summer.
+- "Read out": the companies hold him dead to them, no company takes him, and his name is not spoken at their tables.
+- Martina: "with her both of the godparents who stood beside him at the font are gone" (Caleb stood at the back and is alive).
+
+**Three further notes, applied:**
+1. **The schools ordinance** is fused into one motive: the planters' price for the bonds and for sitting on the Council. Victoria asks Elias to have the confederal officials require bilingual schools; he will not break the coalition over a language question he holds secondary to Pearl Harbor. Canon's "will not spend his capital on what he thinks minor" stays, as its last sentence.
+2. **The age of sixty-eight:**
+   - The vehicle is a constitutional statute carried by the Party's Senate majority in 1888, running from each office's next appointment. The ledger-quoted sentence is kept word for word.
+   - The Truce exception is attacked as hypocrisy.
+   - Sherman keeps the Commissions Board for his term, which squares with his death in office in February 1891, and says the critics are right.
+   - Vallejo College also makes a mandarinate: the alumni cover for their own and look down on the unexamined.
+3. **Raised companies:**
+   - A council raises one for the land the Land Fund will not sell outright.
+   - Young men enlist for five years for coin, the warrant and a warrior's standing, many from the bands that sign no lease.
+   - Deseret raises them to keep its young men drilled and employed.
+   - Warrant land comes from the Land Fund's unsold domain beside the line, never from a patent, and the neighbouring counties resent every return.
+
+**Stage 3 additions:**
+- `CR-027` and `CR-038` amendments: the schools motive, the statute and the exception.
+- A `CR-074` note on recruitment.
+- `CR-112` §A9: the memoirs sealed.
