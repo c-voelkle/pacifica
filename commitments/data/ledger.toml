@@ -350,7 +350,7 @@ more_quotes = [
   "Polk orders his commodore to observe the Cahuenga arrangements and sends Stevenson's New York regiment, already at sea for San Francisco, on to Mazatlán and La Paz. He calls it a suspension.",
 ]
 conditions = ["its first test: the Sonoma prisoners are released at Sutter's Fort on 2 August 1846 in a wartime exchange for the Olompali prisoners, without parole; American officers may not hold Californian officials while provisioning in Californian ports (CR-108 D-15)"]
-open = "Put in writing at Cahuenga (1847, PROPOSED) 'until Washington replies'; whether the 1848 Buchanan–Vallejo Convention supersedes it is not stated."
+open = "Put in writing at Cahuenga (1847) 'until Washington replies'; whether the 1848 Buchanan–Vallejo Convention supersedes it is not stated."
 
 [[commitment]]
 id = "C-1847-CAHUENGA"
@@ -407,7 +407,7 @@ owes = [
   { by = "CANATIONS", to = "PAC", what = "land beyond the homelands sold only to the Republic, the sole lawful buyer" },
   { by = "PAC", to = "CANATIONS", what = "the spirits article (CR-076): no spirits enter a homeland except as the nation's council decides; no annuity, price, wage or debt paid in spirits; a trader who breaks it loses licence and bond and answers in the Republic's court on the nation's complaint" },
 ]
-conditions = ["The Land Fund is kept outside the revenues pledged to London.", "Each sale is entered in the public register, and the entry is the title.", "eighteen treaties and nineteen tracts on one form; under the seventeen a flume or road crossing a reserve is a lease the Republic grants on the nation's behalf at a fixed royalty; the Upper Mokelumne alone carries the council's consent (CR-108 T-8, T-10)", "entrenched by the constitution of 1852 (CR-109)", "the Homelands Act of 1873 gives the seventeen nations the consent the Mokelumne won, after the leasing bill of 1872 fails in the Confederal Council (CR-108)"]
+conditions = ["The Land Fund is kept outside the revenues pledged to London.", "Each sale is entered in the public register, and the entry is the title.", "eighteen treaties on one form; under the seventeen a flume or road crossing a reserve is a lease the Republic grants on the nation's behalf at a fixed royalty; the Upper Mokelumne alone carries the council's consent (CR-108 T-8, T-10)", "entrenched by the constitution of 1852 (CR-109)", "the Homelands Act of 1873 gives the seventeen nations the consent the Mokelumne won, after the leasing bill of 1872 fails in the Confederal Council (CR-108)"]
 status = "APPROVED"
 cr = "CR-033"
 section = 5
@@ -420,7 +420,7 @@ more_quotes = [
   "Ouray negotiated the San Juan lease the next year, and the Homelands Act of 1873 gave the seventeen nations of 1851 the consent the Mokelumne had won alone, on the ground that no Californian nation should have less than a Ute.",
   "No spirits enter a homeland except as the nation's council decides, no annuity, price, wage or debt is paid in spirits, and a trader who breaks the article loses his licence and his bond and answers in the Republic's court on the nation's complaint, under the nation's ordinance.",
 ]
-open = "Signed 1851–52, the Upper Mokelumne first (February 1851). Prices, annuity terms and boundaries are OPEN. The storyline gives no term and does not say who can end the treaties; CR-033 A22 (consent of the nation to undo the compact) is not in the prose."
+open = "Signed 1851–52, the Upper Mokelumne first (February 1851). Nineteen tracts (CR-071 I-50; CR-108 T-10) is background, not in the storyline. Prices, annuity terms and boundaries are OPEN. The storyline gives no term and does not say who can end the treaties; CR-033 A22 (consent of the nation to undo the compact) is not in the prose."
 
 [[commitment]]
 id = "C-1847-QUERETARO"
@@ -574,7 +574,7 @@ more_quotes = [
   "The convention also renews, for a further term, the commercial articles of 1848, which had run out that year: the ports, the Sausalito storehouse, commerce and the rights of American residents.",
   "When war comes, the American naval storehouse at Sausalito is sealed and its stores interned.",
 ]
-open = "The 1861 sealing is **[APPROVED — CR-028]**; the 1848 grant and 1860 renewal are PROPOSED."
+open = "The 1861 sealing and the 1848 grant are **[APPROVED — CR-028]**; the 1860 renewal is PROPOSED."
 
 [[commitment]]
 id = "C-1848-UK-DECLARATION"
@@ -642,7 +642,7 @@ from = 1852
 holder = "CT-ELIAS"
 ended = 1856
 ended_by = "Elias resigns it on taking the Chancellorship; the Articles divide the office: the mint and public credit pass to the Confederation (in 1857 to its Reserve Bank), and mines and public revenue stay California's under its deputy, a man of the staff (CR-111)"
-conditions = ["controls mineral royalties, the mint, public credit and works contracts; legislators can still frustrate him", "a servant's office: moved by the mining-county delegate who lost the fight for one year's residence, and ratified on the roll of 1852 (CR-109)", "four bureaus and a revenue guard for the customs house, the Assay Office, the mint and the harbour (CR-108, CR-109)", "a working 10% net royalty share for the Carquinez school (CR-108; MODEL)"]
+conditions = ["controls mineral royalties, the mint, public credit and works contracts; legislators can still frustrate him", "moved by the mining-county delegate who lost the fight for one year's residence (CR-109)", "a revenue guard for the customs house, the Assay Office, the mint and the harbour (CR-109)"]
 status = "CANON"
 section = 5
 quote = "Elias receives the superintendency, a seat on the council and unprecedented influence over industrial policy."
@@ -650,7 +650,7 @@ more_quotes = [
   "He controls the collection and investment of mineral royalties, the mint, public credit and important works contracts but does not become president.",
   "The Articles divide the Superintendency: the mint and public credit pass to the Confederation, and in 1857 to its Reserve Bank, and the Superintendency of Mines and Public Revenue stays California's under its deputy, a man of the staff.",
 ]
-open = "Elias holds it as First Minister (1855–56) and gives it up as Chancellor (CR-111). The deputy who holds California's half from 1856 is unnamed."
+open = "Elias holds it as First Minister (1855–56) and gives it up as Chancellor (CR-111). The deputy who holds California's half from 1856 is unnamed. Background in CR-108 D-8, not in the storyline: four bureaus and a working 10% net royalty share for the Carquinez school (MODEL); the share's amount is OPEN in the storyline (Unresolved item 6)."
 
 [[commitment]]
 id = "C-1852-SOSCOL"
@@ -740,7 +740,7 @@ from = 1855
 holder = "CT-ELIAS"
 ended = 1856
 ended_by = "Elias resigns the First Ministry on taking the Chancellorship; Pablo de la Guerra becomes First Minister (CR-111)"
-conditions = ["head of the Californian Council of State; the presidency is not transferred", "settles between sittings what the Council used to vote on; dismissible by the President (CR-111 D-3, D-15)", "answers in the Assembly; Vallejo's reasons are the second treaty with Hawaii, that Hawaii treats with a government, and that a First Minister answers in the Assembly (CR-111)"]
+conditions = ["head of the Californian Council of State; the presidency is not transferred", "answers in the Assembly; Vallejo's reasons are the second treaty with Hawaii, that Hawaii treats with a government, and that a First Minister answers in the Assembly (CR-111)"]
 status = "CANON"
 section = 8
 quote = "By late 1855 President Vallejo names Elias **First Minister**, head of the Californian Council of State, without transferring the presidency."

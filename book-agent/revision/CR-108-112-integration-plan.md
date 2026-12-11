@@ -808,3 +808,7 @@ Authorized by the author at 14:33 ("Ok go ahead and proceed to stage 3"). Everyt
 **Left for the author:** whether Martina Castro de Alvarado and Lucien Maxwell are registered (both OPEN in the CRs); Kohler's death year (1864, the storyline's) is to be verified before scene drafting.
 
 Preflight: 7 of 7 pass. Stage 4 (one fresh-context review, then a pull request) waits for the author's word.
+
+## 20. Stage 4: fresh-context review and pull request (11 December 2026)
+
+Authorized by the author at 15:12 ("Please go forward with Stage 4"). One fresh-context review (`CR-108-112-integration-review.md`): the storyline alone carries the approved story; no ledger quote or protected intent moved; 2 blocking, 5 substantive and 15 minor findings, all applied as recorded in the review's disposition. Preflight 7 of 7. Pull request opened for the author; merging to `main` is his.

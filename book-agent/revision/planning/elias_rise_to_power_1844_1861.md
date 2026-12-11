@@ -13,9 +13,8 @@ Elias arrives in California in 1844 with Caleb, earns standing through Castro's 
 | 1852 | Superintendent of Mines and Public Revenue | Vallejo keeps the presidency; the office is a servant's, moved by a delegate who had fought him. |
 | Late 1855 | First Minister under Vallejo | Answers in the Assembly; dismissible by the President. |
 | 1856 | Confederal Chancellor; resigns the First Ministry and the Superintendency | One office. De la Guerra becomes First Minister; the Superintendency is divided. |
-| February 1857 | Marriage to Victoria (Kaiulani) | She retains independent Hawaiian co-executive standing. |
 | 1857 | Sherman engaged as Inspector-General on his own price | Commission from the President; no company holds arms at home; reports printed; no command against the United States. |
-| 1858 | Edo treaty | 1860 visit renews an existing treaty. |
+| 1858 | Edo treaty; marriage to Victoria (Kaiulani) in November | 1860 visit renews an existing treaty; she retains independent Hawaiian co-executive standing. |
 | 1860 | Washoe restraint and Carson withdrawal; Castro's death | Hawaiian institutional assent can be withheld. |
 | 1861 | Temporary Protector under Article XIV | California assents after Alvarado's speech at Sacramento; one-year mandate, renewal by both members. |
 

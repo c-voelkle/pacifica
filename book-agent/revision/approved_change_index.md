@@ -556,12 +556,12 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Register status:** `approved_as_embodied_in_author_supplied_storyline_proposals_retained`
 
-- Recognition follows the supplied 1847–1848 sequence; its Cahuenga, suspension, Querétaro, Trist and Buchanan–Vallejo mechanics remain explicitly PROPOSED, including the October 1847 discovery and delayed public gold confirmation.
+- Recognition follows the supplied 1847–1848 sequence; its Cahuenga, suspension, Querétaro, Trist and Buchanan–Vallejo mechanics, the October 1847 discovery and the delayed public gold confirmation are approved (amended 10 December 2026: the author approved the §1–§4 labels and the ledger entries C-1847-CAHUENGA, C-1848-GUADALUPE, C-1848-BV, C-1848-BV-COMMERCE, C-1848-SAUSALITO and C-1848-UK-DECLARATION; CR-108-112-integration-plan.md §12).
 - APPROVED in the supplied narrative: the Sausalito naval storehouse is sealed and its stores interned in 1861.
 - The approximate £3m debt assumption is a MODEL/PROPOSED working valuation, not a purchase of land rights or a British guarantee.
 
 **Still open:**
-- As stated in the supplied unresolved item 5: Olompali casualties, including whether Caleb is wounded; Sloat’s exact referral; commission survey; debt service before first royalties. Proposed recognition mechanics are not final treaty clauses.
+- As stated in the supplied unresolved item 5: Sloat's exact referral; the commission's survey. The Olompali casualties and the debt service before the first royalties are resolved by CR-108.
 
 ### CR-029 — Manila, Puʻuloa and the Philippine crown
 
