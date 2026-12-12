@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 111 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 112 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1984,6 +1984,20 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - The instruments of the Protectorship of 1861 and Hawaii's participants in them remain open (Unresolved items 6–8 narrowed).
+
+### CR-108-R1 — Chapter 1.1.1 as locked: the Jornada as sourced, Tlatelolco, the College of Mines and the road home (1834–1844)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The Jornada as Kendall gives it: McAllister before the Jornada; Golpin and Griffith on it; five pairs of ears on buckskin before Elías González, the commandant, at Paso del Norte; the Valverde mule; the night bargain recast (Elias would steal, Caleb trades the knife, Pruett given water); the corporal with the tally calls them present (R-1).
+- The flag rule's seed is Caleb's memory of the Dodge–Leavenworth expedition of 1834 (a private of dragoons at eighteen), not a maxim; still the only time Elias tells anyone of the Council House; Pruett sleeps through it; at the release Pruett takes ship at Vera Cruz and Elias and Caleb hand back their papers; Houston's news (CR-108 D-39) moves to a later chapter (R-2).
+- The Minería guard is Corporal Teodoro Lanuza of Guanajuato (CT-TEODORO-LANUZA); in June 1842 he takes Elias to del Río at the College of Mines (R-3).
+- The passport (no particular marks) and the interior road: the Ures register (Caleb twenty-seven, a limp on the right leg); Zacatecas quicksilver and the Monterey joke; a private scalp company at Chihuahua refused; Mateo Quiroz in person at Álamos; Ortiz 1828 · Placerita 1842 on the Plutarch's back flyleaf (R-4).
+- Henry Pruett is a Methodist saddler of San Antonio, not a teamster; Champ d'Asile had two generals; Spurlock, not Boggs, at the Taos fire; Carson writes 'on the far side of a war'; Paso del Norte for the Mexican town; US spelling throughout the novel; the general's order at Olompali; Alférez Manuel Cantúa (R-5).
+- Scene 2 is mixed: close sensory detail of an unrecorded moment belongs to a point-of-view layer, and the Chronicler renders only what a source gives him or says it does not; one oblique 2020s detail (R-6).
+
+**Still open:**
+- The issuing authority of a Mexican passport in June 1842; Chihuahua's state scalp bounty in 1843; Lanuza's birth year (about 1819) and the passport's endorsement dates are PROPOSED.
 
 ### Author-approved editorial safeguards
 
