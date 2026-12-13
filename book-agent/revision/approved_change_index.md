@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 113 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 114 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2013,6 +2013,15 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - Whether Caleb ever tells Elias about the kill; who filed the Olompali report with the Puʻuloa dispatches; the passport's issuing authority; the text of Missouri's 1835 statute on administration (inferred, not seen).
+
+### CR-108-R3 — Chapter 1.1.1: the Llano as the sources give it, Camp Resolution, and why Elias goes (1841)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The commissioners' route (strike the Red, cross it, find the Canadian on Gregg's road) is sound; the quartermaster's belief that the Red runs to the mountains is camp talk; Elias, who knows the two rivers called Colorado at Taos, knows it and says nothing (R-14).
+- Elias goes because Santa Fe is the road back to Taos, where he owes the Colonel the Plutarch (R-14).
+- The Llano: twelve days on the Wichita taken for the Red; the true Red reached on 20 August and followed to the caprock; at Camp Resolution Elias reads the gravel and argues for the caprock and the New Mexicans' cart roads; Caleb's remedy is taken and McLeod's resolution divides the column; amends CR-108-R2 R-12 on Kenney's Fort (R-14).
+- The Martin reward restored to Caleb's Dodge memory on the page; no canon change (R-14).
 
 ### Author-approved editorial safeguards
 
