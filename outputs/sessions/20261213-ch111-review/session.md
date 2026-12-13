@@ -36,6 +36,6 @@ independence: one fresh-context review of chapter 1.1.1 r13 in the claude.ai Pro
 
 ## Resume here
 
-- **PR #106 now carries `CR-108-R1`, `CR-108-R2` and `CR-108-R3`; the merge to `main` is the author's.**
-- Chapter 1.1.1 r17 needs the author's relock (header still says "LOCKED 12 Dec").
+- **PR #106 (`CR-108-R1` to `CR-108-R3`) merged to `main` on the author's word (16:16).**
+- Chapter 1.1.1 relocked at r18 (author, 16:16) after four small fixes; PR #106 merged on the author's word.
 - Later: the visible-break rule into `CR-107` and the style skill; where chapters live in the repo.

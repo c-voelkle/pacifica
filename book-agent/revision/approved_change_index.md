@@ -2022,6 +2022,7 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Elias goes because Santa Fe is the road back to Taos, where he owes the Colonel the Plutarch (R-14).
 - The Llano: twelve days on the Wichita taken for the Red; the true Red reached on 20 August and followed to the caprock; at Camp Resolution Elias reads the gravel and argues for the caprock and the New Mexicans' cart roads; Caleb's remedy is taken and McLeod's resolution divides the column; amends CR-108-R2 R-12 on Kenney's Fort (R-14).
 - The Martin reward restored to Caleb's Dodge memory on the page; no canon change (R-14).
+- Relock at r18 (author, 16:16): the Council House dead are 'thirteen of them'; the two Colorados are 'neither of them the Red' (R-14).
 
 ### Author-approved editorial safeguards
 
