@@ -46,5 +46,5 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 
 ## Resume here
 
-- Branch `tooling/manuscript` pushed, PR #107 open for the author; nothing merged.
+- **PR #107 merged to `main` on the author's word (16:46).** The Project document `claude/ch-1-1-1-redraft.md` is marked as moved; the chapter's text lives only in `manuscript/sections/flooded-river/`.
 - Next: the author's corrections to the records, then the archive register CR and the CR-107 terminology amendment.
