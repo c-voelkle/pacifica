@@ -7,6 +7,7 @@ This folder holds the novel's text. Canon (what is true in Pacifica) lives in `b
 ```
 manuscript/
   structure.toml            books → movements → sections, in reading order
+  whereabouts.toml          pins: where a person has to be, or cannot be, and on whose authority
   style/voices/<voice>.toml one file per voice: its layer, profile and measured targets
   sections/<slug>/
     section.toml            title, synopsis, turn, chapter order
@@ -97,6 +98,20 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 
 A **stub** is a § line and its record with no prose under it. Stubs are the outline: write them ahead of drafting, and drafting fills them in. A chapter's status is its lowest scene's.
 
+## Where people are
+
+`present`, `where` and the § line's time already say where everyone on the page is; `outline.py characters CT-…` lists a person's scenes in story order, with place and age. What the scenes cannot know is where history or canon puts a person *outside* them: Carson is in the northern mountains every winter but one while Elias is at Taos (CR-108-R2 A3). Such a constraint is pinned in `manuscript/whereabouts.toml` (format in the file's header): a person, a window in the § line's time format, `at` or `not_at` (words the scene's `where` must or must not name) and a `source`.
+
+- **Pins are a research step between outlining and drafting** (author, 13 December 2026, 18:55). When a scene's record is ready and before its prose is drafted, every historical person in its `present` is checked for its dates, against the CRs and the sources, and every constraint found is pinned. The file is never seeded ahead of the scenes that need it.
+- A pin carries its authority in `source`: the CR, or the historical source with page. A pin with no source is an error.
+- The check fails a scene that lies wholly inside a pin's window and breaks it, and warns when the scene only overlaps the window (a year against a month): then check the day.
+- A pin binds `present` only. The Chronicler may write about anyone anywhere.
+- Changing a pin changes canon's reading of a source: the CR that fixed it is amended, or the source is corrected in `notes.md`.
+
+## Which chapters rest on a CR
+
+Each chapter's front matter lists the CRs it rests on in `canon`; the check fails an ID that is not in `change_requests.json`. When a CR is amended, `python3 tools/outline.py affected CR-108` lists every chapter whose `canon` names it or any of its amendments (`CR-108-R2`), with status and lock date. A named amendment (`CR-108-R2`) matches only itself. Those are the chapters to recheck; a locked one reopens only on the author's word.
+
 ## Working rules
 
 - **Locked chapters** change only on the author's word. Record the change in the section's `notes.md` (date, what changed, the approval), bump `draft`, and keep `locked` as the relock date.
@@ -110,5 +125,5 @@ python3 book-agent/revision/voice_check.py manuscript/sections/<slug>   # each v
 python3 book-agent/revision/lint_canon.py                         # dates, ages and IDs against canon (chapters included)
 ```
 
-- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `timeline`, `characters CT-…`, and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `affected CR-…`, `timeline`, `characters CT-…` (scenes and pins), and `render --edition reader|review` (the review edition labels every scene with its voice and time).
 - A CR that changes a fact (`cr_facts.py preview`) now also lists the chapter passages that still state the old value.

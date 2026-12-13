@@ -12,7 +12,7 @@ import outline  # noqa: E402
 
 VOICES = {"elias": {"name": "Elias Thorne", "layer": "pov"},
           "chronicler": {"name": "The Chronicler", "layer": "chronicler"}}
-REGISTRY = {"CT-ELIAS", "CT-THORNE-FATHER"}
+REGISTRY = {"CT-ELIAS", "CT-THORNE-FATHER", "CT-KIT-CARSON"}
 FACTS = {"CT-ELIAS": {"born": 1824, "born_approx": True}, "CT-THORNE-FATHER": {"born": 1798, "died": 1837}}
 
 STRUCTURE = """title = "Test"
@@ -64,8 +64,10 @@ Reuben's note survives.
 """
 
 
-def build(body, front=FRONT):
+def build(body, front=FRONT, pins=""):
     d = Path(tempfile.mkdtemp())
+    if pins:
+        (d / "whereabouts.toml").write_text(pins, encoding="utf-8")
     (d / "structure.toml").write_text(STRUCTURE, encoding="utf-8")
     sec = d / "sections" / "sec"
     sec.mkdir(parents=True)
@@ -74,10 +76,12 @@ def build(body, front=FRONT):
     return d
 
 
-def run_check(body, front=FRONT):
-    structure, sections, findings = outline.load_book(build(body, front))
-    out = outline.check(structure, sections, findings, REGISTRY, FACTS, VOICES)
-    return [m for lvl, w, m in out if lvl == "error"], sections
+def run_check(body, front=FRONT, pins="", cr_ids=frozenset(), level="error"):
+    d = build(body, front, pins)
+    structure, sections, findings = outline.load_book(d)
+    pin_list = outline.load_pins(d, findings)
+    out = outline.check(structure, sections, findings, REGISTRY, FACTS, VOICES, pin_list, set(cr_ids))
+    return [m for lvl, w, m in out if lvl == level], sections
 
 
 class WhenTest(unittest.TestCase):
@@ -154,7 +158,7 @@ class CheckTest(unittest.TestCase):
 class StyleTest(unittest.TestCase):
     def findings(self, body):
         structure, sections, findings = outline.load_book(build(body))
-        return outline.check(structure, sections, findings, REGISTRY, FACTS, VOICES)
+        return outline.check(structure, sections, findings, REGISTRY, FACTS, VOICES, [], set())
 
     def test_mentioned_dead_man_is_fine_and_unknown_id_is_not(self):
         body = GOOD.replace("1837-06", "1838-06").replace("present: CT-ELIAS, CT-THORNE-FATHER", "present: CT-ELIAS\nmentioned: CT-THORNE-FATHER")
@@ -207,6 +211,59 @@ class ThreadTest(unittest.TestCase):
         self.assertTrue(any("same scene" in e for e in errs))
         errs, _ = self.threads("plants: Flag_Rule\n", "")
         self.assertTrue(any("not a slug" in e for e in errs))
+
+
+class PinTest(unittest.TestCase):
+    """manuscript/whereabouts.toml: where a person has to be, or cannot be."""
+    CARSON = """[[pin]]
+person = "CT-KIT-CARSON"
+when = "1834-11/1835-03"
+not_at = ["Taos"]
+source = "CR-108-R2 A3"
+"""
+    SCENE = """§ fire · elias · {when}
+<!--
+where: {where}
+present: CT-ELIAS, CT-KIT-CARSON
+turn: t
+synopsis: s
+reveals: culture: c
+status: drafted
+-->
+
+Carson by the fire.
+"""
+
+    def test_carson_at_taos_in_the_first_winter_is_an_error(self):
+        errs, _ = run_check(self.SCENE.format(when="1835-01", where="Taos, Reuben's house"), pins=self.CARSON)
+        self.assertTrue(any("pinned not at Taos" in e for e in errs), errs)
+
+    def test_second_winter_is_clean_and_overlap_only_warns(self):
+        errs, _ = run_check(self.SCENE.format(when="1836-01", where="Taos"), pins=self.CARSON)
+        self.assertEqual(errs, [])
+        warns, _ = run_check(self.SCENE.format(when="1835", where="Taos"), pins=self.CARSON, level="warning")
+        self.assertTrue(any("check the day" in w for w in warns), warns)
+
+    def test_at_pin_and_bad_pin(self):
+        pin = 'person = "CT-KIT-CARSON"\nwhen = "1835-01"\nat = ["Snake"]\nsource = "x"\n'
+        errs, _ = run_check(self.SCENE.format(when="1835-01", where="Taos"), pins="[[pin]]\n" + pin)
+        self.assertTrue(any("pinned at Snake" in e for e in errs), errs)
+        errs, _ = run_check(GOOD, pins='[[pin]]\nperson = "CT-NOBODY"\nwhen = "1835"\n')
+        self.assertTrue(any("no 'source'" in e for e in errs))
+        self.assertTrue(any("either 'at' or 'not_at'" in e for e in errs))
+        self.assertTrue(any("CT-NOBODY" in e for e in errs))
+
+
+class CanonTest(unittest.TestCase):
+    def test_unknown_cr_and_affected(self):
+        front = FRONT.replace('turn = "t"', 'turn = "t"\ncanon = ["CR-108-R2", "CR-999"]')
+        errs, secs = run_check(GOOD, front=front, cr_ids={"CR-108", "CR-108-R2"})
+        self.assertTrue(any("CR-999" in e for e in errs), errs)
+        for crs, hit in ((["CR-108"], True), (["CR-108-R2"], True), (["CR-108-R1"], False), (["CR-10"], False)):
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                outline.cmd_affected(secs, crs)
+            self.assertEqual("`sec/one`" in buf.getvalue(), hit, crs)
 
 
 class RenderTest(unittest.TestCase):

@@ -13,6 +13,7 @@ Usage:
   python3 tools/outline.py timeline [--section SLUG]   # scenes in story time, by voice
   python3 tools/outline.py characters [CT-ID ...]      # where each person is, and their age
   python3 tools/outline.py threads [--section SLUG]    # long-arc threads: open, and paid off where
+  python3 tools/outline.py affected CR-ID [...]         # chapters whose canon lists a CR or its amendments
   python3 tools/outline.py render [--edition reader|review] [--section SLUG]
 
 Standard library only.
@@ -31,6 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MS = ROOT / "manuscript"
 REGISTRY = ROOT / "book-agent" / "revision" / "character_registry.json"
 FACTS = ROOT / "book-agent" / "revision" / "canon_facts.toml"
+REGISTER = ROOT / "book-agent" / "revision" / "change_requests.json"
 
 STATUSES = ["stub", "drafted", "reviewed", "locked"]
 REVEAL_CATEGORIES = ["food", "culture", "technology", "architecture", "science", "economy",
@@ -264,6 +266,54 @@ def load_voices(ms: Path) -> dict:
     return out
 
 
+@dataclass
+class Pin:
+    """Where a person has to be (at) or cannot be (not_at) during a window, fixed by canon or a source."""
+    person: str
+    when_raw: str
+    at: list
+    not_at: list
+    source: str
+    note: str
+    n: int
+    start: tuple | None = None
+    end: tuple | None = None
+
+    def describe(self):
+        place = ("at " + " or ".join(self.at)) if self.at else ("not at " + " or ".join(self.not_at))
+        return f"{place} ({self.source})"
+
+    def breaks(self, where: str) -> bool:
+        w = where.lower()
+        if self.at and not any(a.lower() in w for a in self.at):
+            return True
+        return any(x.lower() in w for x in self.not_at)
+
+
+def load_pins(ms: Path, findings: list) -> list:
+    path = ms / "whereabouts.toml"
+    if not path.exists():
+        return []
+    where = str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path)
+    pins = []
+    for n, d in enumerate(load_toml(path, findings).get("pin", []), 1):
+        tag = f"{where} pin {n}"
+        pin = Pin(d.get("person", ""), d.get("when", ""), list(d.get("at", [])), list(d.get("not_at", [])),
+                  d.get("source", ""), d.get("note", ""), n)
+        for k in ("person", "when", "source"):
+            if not d.get(k):
+                findings.append(("error", tag, f"pin has no '{k}'"))
+        if bool(pin.at) == bool(pin.not_at):
+            findings.append(("error", tag, "a pin gives either 'at' or 'not_at', not both or neither"))
+        try:
+            pin.start, pin.end = parse_when(pin.when_raw)
+        except ValueError as e:
+            findings.append(("error", tag, str(e)))
+            continue
+        pins.append(pin)
+    return pins
+
+
 def load_book(ms: Path = MS):
     """Returns (structure, sections in reading order, findings)."""
     findings = []
@@ -304,8 +354,10 @@ def load_book(ms: Path = MS):
 
 # ---------------------------------------------------------------- checks
 
-def check(structure, sections, findings, registry_ids=None, facts=None, voices=None):
+def check(structure, sections, findings, registry_ids=None, facts=None, voices=None, pins=None, cr_ids=None):
     registry_ids = registry_ids if registry_ids is not None else load_registry_ids()
+    pins = pins if pins is not None else load_pins(MS, findings)
+    cr_ids = cr_ids if cr_ids is not None else load_cr_ids()
     facts = facts if facts is not None else load_facts()
     voices = voices if voices is not None else load_voices(MS)
     out = list(findings)
@@ -329,6 +381,9 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
             for k in ("dateline", "synopsis", "turn"):
                 if not ch.meta.get(k):
                     E(cp, f"front matter has no '{k}'")
+            for cr in ch.meta.get("canon", []):
+                if cr_ids and cr not in cr_ids:
+                    E(cp, f"canon: {cr} is not in change_requests.json")
             if ch.preamble and not all(l.startswith(">") or not l.strip() for l in ch.preamble.split("\n")):
                 E(cp, "text before the first § line (only an epigraph, as a > quote, may stand there)")
             if not ch.scenes:
@@ -408,6 +463,36 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
         if len(wheres) > 1:
             W(xs[0][1], f"{p} is in {len(wheres)} places on {fmt_point(day)}: " + " | ".join(sorted(wheres)))
     out += check_threads(sections)
+    out += check_pins(sections, pins, registry_ids)
+    return out
+
+
+def _span(start, end):
+    return _key(start), (_key(end, last=True) if end else (9999, 12, 31))
+
+
+def check_pins(sections, pins, registry_ids):
+    """A person present in a scene that falls in a pin's window must be where the pin says.
+    Error when the scene lies wholly inside the window; warning when it only overlaps it."""
+    out = []
+    for pin in pins:
+        if pin.person not in registry_ids:
+            out.append(("error", f"manuscript/whereabouts.toml pin {pin.n}", f"{pin.person} is not in character_registry.json"))
+    for s in all_scenes(sections):
+        if not s.start:
+            continue
+        s0, s1 = _span(s.start, s.end)
+        here = f"{s.chapter.path.relative_to(ROOT) if s.chapter.path.is_relative_to(ROOT) else s.chapter.path}:{s.line}"
+        for pin in pins:
+            if pin.person not in s.present() or not pin.start:
+                continue
+            p0, p1 = _span(pin.start, pin.end)
+            if s0 > p1 or p0 > s1 or not pin.breaks(s.record.get("where", "")):
+                continue
+            inside = p0 <= s0 and s1 <= p1
+            msg = (f"present: {pin.person} is pinned {pin.describe()} for {fmt_when(pin.start, pin.end)}"
+                   + ("" if inside else "; the scene overlaps that window, so check the day"))
+            out.append(("error" if inside else "warning", here, msg))
     return out
 
 
@@ -460,6 +545,14 @@ def load_registry_ids():
 def load_registry_names():
     data = json.loads(REGISTRY.read_text(encoding="utf-8"))
     return {p["id"]: p["display_name"] for p in data["people"]}
+
+
+def load_cr_ids():
+    try:
+        data = json.loads(REGISTER.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return set()
+    return {r["id"] for r in data.get("requests", []) if r.get("id")}
 
 
 def load_facts():
@@ -637,24 +730,55 @@ def cmd_timeline(sections, voices):
               f"`{s.chapter.section.number}/{s.chapter.slug}/{s.id}` | {s.record.get('where', '')} |")
 
 
-def cmd_characters(sections, ids):
+def cmd_characters(sections, ids, pins=()):
     names, facts = load_registry_names(), load_facts()
     sc = [s for s in all_scenes(sections) if s.start]
-    people = ids or sorted({p for s in sc for p in s.present() + s.mentioned() if p.startswith("CT-")})
+    people = ids or sorted({p for s in sc for p in s.present() + s.mentioned() if p.startswith("CT-")}
+                           | {pin.person for pin in pins})
     print("# Character tracks\n")
+    print("Scenes and pins (manuscript/whereabouts.toml) in story order.\n")
     for p in people:
         f = facts.get(p, {})
         print(f"## {p}: {names.get(p, '(not in registry)')}\n")
-        for s in sorted((s for s in sc if p in s.present() + s.mentioned()), key=lambda s: _key(s.start)):
+        rows = []
+        for s in (s for s in sc if p in s.present() + s.mentioned()):
             if p not in s.present():
-                print(f"- {fmt_when(s.start, s.end)}: mentioned in `{s.chapter.slug}/{s.id}`")
+                rows.append((_key(s.start), f"- {fmt_when(s.start, s.end)}: mentioned in `{s.chapter.slug}/{s.id}`"))
                 continue
             age = ""
             if f.get("born"):
                 a = s.start[0] - f["born"]
                 age = f", age {'about ' if f.get('born_approx') else ''}{a}" if a >= 0 else ""
-            print(f"- {fmt_when(s.start, s.end)}{age}: `{s.chapter.slug}/{s.id}`, {s.record.get('where', '')}")
+            rows.append((_key(s.start), f"- {fmt_when(s.start, s.end)}{age}: `{s.chapter.slug}/{s.id}`, {s.record.get('where', '')}"))
+        for pin in pins:
+            if pin.person == p and pin.start:
+                rows.append((_key(pin.start), f"- {fmt_when(pin.start, pin.end)}: **pinned** {pin.describe()}"
+                             + (f". {pin.note}" if pin.note else "")))
+        for _, line in sorted(rows, key=lambda r: r[0]):
+            print(line)
         print()
+
+
+def cmd_affected(sections, crs):
+    """Chapters whose front-matter canon names a CR or, for a base CR, any of its amendments (CR-108 → CR-108-R2)."""
+    print("# Chapters that rest on " + ", ".join(crs) + "\n")
+    hits = []
+    for sec in sections:
+        for ch in sec.chapters:
+            got = [c for c in ch.meta.get("canon", [])
+                   if any(c == cr or (re.fullmatch(r"CR-\d+", cr) and c.startswith(cr + "-R")) for cr in crs)]
+            if got:
+                hits.append((sec, ch, got))
+    if not hits:
+        print("None.")
+        return
+    print("| Chapter | Status | Locked | Through |")
+    print("|---|---|---|---|")
+    for sec, ch, got in hits:
+        print(f"| {sec.number} `{sec.slug}/{ch.slug}` | {ch.status} | {ch.meta.get('locked', '')} | {', '.join(got)} |")
+    locked = [h for h in hits if h[1].meta.get("locked")]
+    if locked:
+        print(f"\n{len(locked)} locked: a change to these CRs reopens them only on the author's word (manuscript/AGENTS.md).")
 
 
 def cmd_render(structure, sections, edition, voices):
@@ -706,11 +830,14 @@ def main(argv=None):
             p.add_argument("--edition", default="reader", choices=["reader", "review"])
     c = sub.add_parser("characters")
     c.add_argument("ids", nargs="*")
+    a = sub.add_parser("affected")
+    a.add_argument("crs", nargs="+", metavar="CR-ID")
     args = ap.parse_args(argv)
 
     structure, sections, findings = load_book()
     voices = load_voices(MS)
-    findings = check(structure, sections, findings, voices=voices)
+    pins = load_pins(MS, findings)
+    findings = check(structure, sections, findings, voices=voices, pins=pins)
     idx = threads_index(sections)  # over the whole book, before any --section filter
     if getattr(args, "section", None):
         sections = [s for s in sections if s.slug == args.section]
@@ -733,7 +860,9 @@ def main(argv=None):
     elif args.cmd == "timeline":
         cmd_timeline(sections, voices)
     elif args.cmd == "characters":
-        cmd_characters(sections, args.ids)
+        cmd_characters(sections, args.ids, pins)
+    elif args.cmd == "affected":
+        cmd_affected(sections, args.crs)
     elif args.cmd == "threads":
         cmd_threads(sections, idx)
     elif args.cmd == "render":
