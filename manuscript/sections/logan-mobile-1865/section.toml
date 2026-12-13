@@ -1,0 +1,13 @@
+# I-7 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Logan Turner"
+heading = "Mobile, February 1865"
+when = "1865-02"
+person = "CT-LOGAN-TURNER"
+voices = ["logan"]
+chapters = []
+outline_after = "1.2.5"
+aspect = "Alternate history: Farragut killed by Logan's minefield."
+plan = "**Logan's POV closes permanently here.**"
+plan_source = "macro outline Rev 4 (11 December 2026)"

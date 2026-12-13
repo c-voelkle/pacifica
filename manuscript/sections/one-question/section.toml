@@ -1,0 +1,12 @@
+# 3.2.9 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "One Question"
+span = "1928"
+when = "1928"
+voices = ["victoria"]
+pov_note = "Victoria"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Julian asks whether Tate knows why Silas came to Thalassia in 1912; Victoria visits Tate; Tate's bloc splits and he abstains. Senate consent & Thalassia Plan. Chronicler: Mikhailov shot (Jan); Zhang Zuolin (June); Treaty of Nanjing."
+plan_source = "macro outline Rev 3 (7 December 2026)"

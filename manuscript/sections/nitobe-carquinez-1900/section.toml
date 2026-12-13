@@ -1,0 +1,13 @@
+# I-13 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Nitobe Inazō"
+heading = "Carquinez Challenge Evening, c. 1900"
+when = "1900"
+person = "CT-NITOBE-INAZO"
+voices = ["nitobe"]
+chapters = []
+outline_after = "2.1.5"
+aspect = "Intellectual culture & Japan: a Sapporo scholar with a Halle doctorate laying out Japan's real institutional engines (*terakoya*, Mitsui, Dōjima futures, adoption) — then delivering the unexpected fourth point (*\"loyalty without an account: one day men will act in the Emperor's name against his government\"*), with Peirce as respondent."
+plan = "Grounds why Japan masters modernity so fast AND plants the 1932 Restoration coup 32 years early. canon `CR-088 §C`"
+plan_source = "macro outline Rev 3 (7 December 2026)"

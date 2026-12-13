@@ -1,0 +1,12 @@
+# 2.3.9 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "Rain at Chinzansō"
+span = "Spring 1915"
+when = "1915-03/1915-05"
+voices = ["victoria", "kiyoshi"]
+pov_note = "Victoria, Kiyoshi"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Layer 3: Legation interpreter's 1920s memoir quoted uncorrected and silently contradicted by Victoria's POV and private journal. Yokohama; Katō; Yamagata at Chinzansō; Shimbashi; Ōura refused; Hirakawachō; *Shinyo Maru*. Chronicler: Julian refuses Grey on Italy (April); Soberanes retires and Martin Lee joins the Five."
+plan_source = "macro outline Rev 3 (7 December 2026)"

@@ -1,0 +1,13 @@
+# I-11 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "José Rizal"
+heading = "Huế, autumn 1896"
+when = "1896-09/1896-11"
+person = "CT-JOSE-RIZAL"
+voices = ["rizal"]
+chapters = []
+outline_after = "2.1.4"
+aspect = "Architecture & alternate history: the Cần Chánh audience at independent Đại Nam under Hàm Nghi; Rizal alive and auditing Manila's amnesty while negotiating Hongay coal."
+plan = "Wins Hongay coal; shows Kiyoshi from outside before his POV; **Dao institutional seed:** Polytechnic places for Đại Nam students."
+plan_source = "macro outline Rev 3 (7 December 2026)"

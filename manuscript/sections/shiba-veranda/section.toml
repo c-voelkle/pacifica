@@ -1,0 +1,12 @@
+# 2.2.2 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Shiba Veranda"
+span = "June 1905–Jan 1906"
+when = "1905-06/1906-01"
+voices = ["julian", "chiyo"]
+pov_note = "Julian, Chiyo *(enters)*"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Rainy veranda & Julian's burned arm; Go from nine stones at Hirakawachō; Takahashi joins (Jan 1906). Chronicler: Min Yeong-hwan's farewell; Treaty of Seoul."
+plan_source = "macro outline Rev 3 (7 December 2026)"

@@ -1,0 +1,13 @@
+# I-5 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Logan Turner"
+heading = "New Orleans, spring 1862"
+when = "1862-03/1862-05"
+person = "CT-LOGAN-TURNER"
+voices = ["logan"]
+chapters = []
+outline_after = "1.2.1"
+aspect = "Technology: Confederate repair yard and *Louisiana* gun mountings built by a future member of the Five."
+plan = "Origin of a Five member; the war from the Southern side. *(Backstory to be fleshed out in `CR-113`.)* sole pre-Five exception"
+plan_source = "macro outline Rev 4 (11 December 2026)"

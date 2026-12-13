@@ -1,0 +1,13 @@
+# I-31 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Lorenzo Cavalli"
+heading = "Basel, May 1931"
+when = "1931-05"
+person = "CT-LORENZO-CAVALLI"
+voices = ["cavalli"]
+chapters = []
+outline_after = "3.3.1"
+aspect = "Economics: the private Creditanstalt bridge in Basel at the cost of his signing commission (`CR-095`)."
+plan = "Shows how the slump is held off in Europe; echoes the Chronicler's Neutral Belt."
+plan_source = "macro outline Rev 3 (7 December 2026)"

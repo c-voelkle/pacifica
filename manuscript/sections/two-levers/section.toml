@@ -1,0 +1,12 @@
+# 3.1.2 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Two Levers"
+span = "May–Oct 1918"
+when = "1918-05/1918-10"
+voices = ["julian"]
+pov_note = "Julian"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "May 1918 line (Plan C); August treaty; 10 September promise; Entente credit halt & Hoover food armistice against taking Moscow."
+plan_source = "macro outline Rev 3 (7 December 2026)"

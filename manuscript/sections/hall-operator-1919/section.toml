@@ -1,0 +1,13 @@
+# I-20 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "A magnet-hall operator"
+heading = "Hetch Hetchy, 1919–20"
+when = "1919/1920"
+person = "a magnet-hall operator"
+voices = ["hall-operator"]
+chapters = []
+outline_after = "3.1.5"
+aspect = "Science & economics: examined young women running the first halls, which fail and are rebuilt, inside a walled college in a lush valley with the Me-Wuk inside the secret."
+plan = "Only view of the atomic industry from below."
+plan_source = "macro outline Rev 3 (7 December 2026)"

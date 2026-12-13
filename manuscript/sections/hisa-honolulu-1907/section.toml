@@ -1,0 +1,13 @@
+# I-16 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Uehara Hisa"
+heading = "Honolulu, March 1907"
+when = "1907-03"
+person = "CT-UEHARA-HISA"
+voices = ["hisa"]
+chapters = []
+outline_after = "2.2.3"
+aspect = "Craft & technology: Carquinez's glass mistress since 1888 — a Japanese craftswoman as a Pacifican institution."
+plan = "Approaches the unrecorded meeting without breaking it; closes Hisa's arc."
+plan_source = "macro outline Rev 3 (7 December 2026)"

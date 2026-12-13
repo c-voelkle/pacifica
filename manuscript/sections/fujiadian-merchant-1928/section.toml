@@ -1,0 +1,13 @@
+# I-30 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "A Chinese merchant of Fujiadian"
+heading = "Harbin, January 1928"
+when = "1928-01"
+person = "a Chinese merchant of Fujiadian"
+voices = ["fujiadian-merchant"]
+chapters = []
+outline_after = "3.2.8"
+aspect = "Culture, economics & China: Harbin's three-currency economy; full *Shōkin-jan* hand using `CR-088` Category Knife (`S28`) against Mikhailov's Paper *Riichi*."
+plan = "Last game Mikhailov plays before Volkov kills him in Modyagou; Chinese view of the Manchurian plot's unseen officers. *(Distinct from `CR-088 §C`'s Tokyo table.)* Shōkin-jan"
+plan_source = "macro outline Rev 3 (7 December 2026)"

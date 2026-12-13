@@ -1,0 +1,13 @@
+# I-10 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "A Bread March man"
+heading = "California, 1894"
+when = "1894"
+person = "a Bread March man"
+voices = ["bread-march-man"]
+chapters = []
+outline_after = "2.1.3"
+aspect = "Social history & economics: the qualified-immigration and examination regime's cost to Pacifica's own unexamined poor, and the shadow of the penal colony."
+plan = "Counter-voice to Silas's leadership of the march and Victoria's examination state; keeps the domestic cost visible in Book II."
+plan_source = "macro outline Rev 3 (7 December 2026)"

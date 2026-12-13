@@ -76,11 +76,12 @@ def build(body, front=FRONT, pins=""):
     return d
 
 
-def run_check(body, front=FRONT, pins="", cr_ids=frozenset(), level="error"):
+def run_check(body, front=FRONT, pins="", cr_ids=frozenset(), level="error", cast=None):
+    cast = {} if cast is None else cast
     d = build(body, front, pins)
     structure, sections, findings = outline.load_book(d)
     pin_list = outline.load_pins(d, findings)
-    out = outline.check(structure, sections, findings, REGISTRY, FACTS, VOICES, pin_list, set(cr_ids))
+    out = outline.check(structure, sections, findings, REGISTRY, FACTS, VOICES, pin_list, set(cr_ids), cast)
     return [m for lvl, w, m in out if lvl == level], sections
 
 
@@ -158,7 +159,7 @@ class CheckTest(unittest.TestCase):
 class StyleTest(unittest.TestCase):
     def findings(self, body):
         structure, sections, findings = outline.load_book(build(body))
-        return outline.check(structure, sections, findings, REGISTRY, FACTS, VOICES, [], set())
+        return outline.check(structure, sections, findings, REGISTRY, FACTS, VOICES, [], set(), {})
 
     def test_mentioned_dead_man_is_fine_and_unknown_id_is_not(self):
         body = GOOD.replace("1837-06", "1838-06").replace("present: CT-ELIAS, CT-THORNE-FATHER", "present: CT-ELIAS\nmentioned: CT-THORNE-FATHER")
@@ -264,6 +265,73 @@ class CanonTest(unittest.TestCase):
             with contextlib.redirect_stdout(buf):
                 outline.cmd_affected(secs, crs)
             self.assertEqual("`sec/one`" in buf.getvalue(), hit, crs)
+
+
+class CastTest(unittest.TestCase):
+    """CR-107: twelve Core POVs, none of the Five (young Logan 1862–1865 excepted), interchapters, caps."""
+    CAST = {
+        "core": [{"voice": "elias", "person": "CT-ELIAS"},
+                 {"voice": "sibert", "person": "CT-SIBERT", "until": "1927-10", "_until": (1927, 10, None)}],
+        "five": {"members": ["CT-LOGAN-TURNER", "CT-SOBERANES"],
+                 "exception": [{"person": "CT-LOGAN-TURNER", "when": "1862/1865", "_span": ((1862, None, None), (1865, None, None))}]},
+        "interchapter_caps": {"CT-LOGAN-TURNER": 3},
+    }
+    REG = {"CT-ELIAS", "CT-SIBERT", "CT-LOGAN-TURNER", "CT-SOBERANES", "CT-HISA"}
+    FACTS_ = {"CT-ELIAS": {"born": 1824, "died": 1887}}
+
+    def units(self, *metas):
+        d = Path(tempfile.mkdtemp())
+        slugs = [f"u{i}" for i in range(len(metas))]
+        (d / "structure.toml").write_text(STRUCTURE.replace('sections = ["sec"]', "sections = " + str(slugs).replace("'", '"')), encoding="utf-8")
+        for slug, meta in zip(slugs, metas):
+            (d / "sections" / slug).mkdir(parents=True)
+            (d / "sections" / slug / "section.toml").write_text(meta, encoding="utf-8")
+        structure, sections, findings = outline.load_book(d)
+        out = outline.check(structure, sections, findings, self.REG, self.FACTS_, VOICES, [], set(), self.CAST)
+        return [m for lvl, w, m in out if lvl == "error"], sections
+
+    def plan(self, voices, when):
+        return f'title = "t"\nwhen = "{when}"\nvoices = {voices}\nchapters = []\n'
+
+    def inter(self, person, when, voice="x"):
+        return (f'kind = "interchapter"\ntitle = "t"\nheading = "h"\nperson = "{person}"\n'
+                f'when = "{when}"\nvoices = ["{voice}"]\nchapters = []\n')
+
+    def test_planned_core_section_is_clean_and_numbering_skips_interchapters(self):
+        errs, secs = self.units(self.plan('["elias"]', "1850"), self.inter("CT-HISA", "1858", "hisa"),
+                                self.plan('["elias"]', "1860"))
+        self.assertEqual(errs, [])
+        self.assertEqual([s.number for s in secs], ["1.1.1", "I-1", "1.1.2"])
+
+    def test_non_core_voice_death_and_until(self):
+        errs, _ = self.units(self.plan('["soberanes"]', "1890"))
+        self.assertTrue(any("not one of the twelve Core POVs" in e for e in errs), errs)
+        errs, _ = self.units(self.plan('["elias"]', "1890"))
+        self.assertTrue(any("died in 1887" in e for e in errs), errs)
+        errs, _ = self.units(self.plan('["sibert"]', "1928"))
+        self.assertTrue(any("only until 1927-10" in e for e in errs), errs)
+
+    def test_the_five_and_logans_window(self):
+        errs, _ = self.units(self.inter("CT-LOGAN-TURNER", "1863", "logan"))
+        self.assertEqual(errs, [])
+        errs, _ = self.units(self.inter("CT-LOGAN-TURNER", "1870", "logan"))
+        self.assertTrue(any("sits among the Five" in e for e in errs), errs)
+        errs, _ = self.units(self.inter("CT-SOBERANES", "1863", "soberanes"))
+        self.assertTrue(any("sits among the Five" in e for e in errs), errs)
+
+    def test_interchapter_core_voice_and_cap(self):
+        errs, _ = self.units(self.inter("CT-ELIAS", "1850", "elias"))
+        self.assertTrue(any("is a Core POV" in e for e in errs), errs)
+        errs, _ = self.units(self.inter("CT-HISA", "1858", "hisa"), self.inter("CT-HISA", "1877", "hisa"))
+        self.assertTrue(any("the cap is 1" in e for e in errs), errs)
+        errs, _ = self.units(*[self.inter("CT-LOGAN-TURNER", y, "logan") for y in ("1862", "1863", "1865")])
+        self.assertEqual(errs, [])
+
+    def test_scene_voice_outside_the_core(self):
+        errs, _ = run_check(GOOD, cast={"core": [{"voice": "elias", "person": "CT-ELIAS"}]})
+        self.assertEqual(errs, [])
+        errs, _ = run_check(GOOD, cast={"core": [{"voice": "julian", "person": "CT-ELIAS"}]})
+        self.assertTrue(any("not a Core POV" in e for e in errs), errs)
 
 
 class RenderTest(unittest.TestCase):

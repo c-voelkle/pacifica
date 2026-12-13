@@ -1,0 +1,12 @@
+# 2.3.8 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "July and Tsingtao"
+span = "1914"
+when = "1914"
+voices = ["julian", "sibert"]
+pov_note = "Julian, Sibert"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "July 1914 failure (Julian's own errors included); Zimmermann snub; letters of marque; Tsingtao siege (November)."
+plan_source = "macro outline Rev 3 (7 December 2026)"

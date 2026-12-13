@@ -1,0 +1,12 @@
+# 3.3.5 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Ballast"
+span = "May 1932"
+when = "1932-05"
+voices = ["jack"]
+pov_note = "Jack *(final)*"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Jack ships the Altai parcel south, steps onto the ballast unarmed a second time, and is shot by Vishnevsky. Chronicler: 15 May coup fails."
+plan_source = "macro outline Rev 3 (7 December 2026)"

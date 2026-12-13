@@ -1,0 +1,12 @@
+# 1.2.2 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Wrong Hour"
+span = "1862"
+when = "1862"
+voices = ["caleb"]
+pov_note = "Caleb"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Columbia, Washoe, Deseret, Santa Fe (Carson resigns); Mesilla and Henry Pruett's death (July 1862); Two Emergencies; The Spot. Doc: Sherman's refusal letter. Alvarado's Jan 1862 funeral in the flood and Dec 1862 Taos graves with Carson citing Jessie's fair copy."
+plan_source = "macro outline Rev 3 (7 December 2026), with Rev 4's additions"

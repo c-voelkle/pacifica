@@ -1,0 +1,12 @@
+# 1.2.6 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Paid Cession"
+span = "1865–1867"
+when = "1865/1867"
+voices = ["elias", "victoria"]
+pov_note = "Elias, Victoria"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "1865 peace and life Providentorship; Enabling Law; Prosperity Party (1866); 1867 Western treaty and Alaska; Lincoln's 1867 *Tribune* letter. Docs: Elias's one line & Lincoln's letter to Herndon. Vallejo stepping down and **Solon and Poplicola** essay at 1867."
+plan_source = "macro outline Rev 3 (7 December 2026), with Rev 4's additions"

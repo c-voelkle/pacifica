@@ -1,0 +1,12 @@
+# 2.1.2 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "Lock-and-Lake"
+span = "1889–1900"
+when = "1889/1900"
+voices = ["sibert"]
+pov_note = "Sibert *(enters)*"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "1889 Panama purchase through the Patrimony; canal opens 1900; Gulf Republic & Gulf Compact arrive with it. Chronicler: Russian famine relief (1891); Kalākaua's death. Chronicler bridge: Frémont's death (July 1890). Sibert's pre-1889 Birmingham/Carquinez arc to be fleshed out in `CR-113` ahead of `2.1.2`."
+plan_source = "macro outline Rev 3 (7 December 2026), with Rev 4's additions"

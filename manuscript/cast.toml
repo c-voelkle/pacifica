@@ -1,0 +1,105 @@
+# CR-107's cast rules, read by tools/outline.py check. Change them only through a CR.
+#
+# core                 the twelve Core POVs (Tiers 1–3, CR-107 A4, D-6, D-6a, D-12). Outside an
+#                      interchapter only these hold POV (R2). `until` ends a POV early.
+# five                 no member of the Five holds POV in any tier, at any date (A4.1), except as
+#                      listed under five.exception.
+# interchapter_caps    figures who recur across interchapters (R5); anyone else has one.
+#
+# A voice is also closed by the person's death in canon_facts.toml.
+
+[[core]]
+voice = "elias"
+person = "CT-ELIAS"
+name = "Elias Thorne"
+tier = 1
+
+[[core]]
+voice = "victoria"
+person = "CT-KAIULANI"
+name = "Victoria Kamāmalu"
+tier = 1
+
+[[core]]
+voice = "julian"
+person = "CT-JULIAN"
+name = "Julian Thorne"
+tier = 1
+
+[[core]]
+voice = "caleb"
+person = "CT-CALEB"
+name = "Caleb Vance"
+tier = 2
+
+[[core]]
+voice = "silas"
+person = "CT-SILAS-CLAIMANT"
+name = "Silas Pruett"
+tier = 2
+
+[[core]]
+voice = "kiyoshi"
+person = "CT-KIYOSHI"
+name = "Kuroda Kiyoshi"
+tier = 2
+
+[[core]]
+voice = "kaiulani"
+person = "CT-KAIULANI-CLEGHORN"
+name = "Princess Kaʻiulani"
+tier = 2
+
+[[core]]
+voice = "jack"
+person = "CT-MARCUS-III"
+name = "Jack Vance"
+tier = 2
+
+[[core]]
+voice = "chiyo"
+person = "CT-CHIYO"
+name = "Chiyo"
+tier = 3
+
+[[core]]
+voice = "sibert"
+person = "CT-WILLIAM-SIBERT"
+name = "William Luther Sibert"
+tier = 3
+until = "1927-10"     # CR-107 A4: Tier 3 "to Oct 1927", when he retires
+
+[[core]]
+voice = "keawe"
+person = "CT-KEAWE"
+name = "Keawe Kahananui"
+tier = 3
+
+[[core]]
+voice = "kashevarov"
+person = "CT-PAVEL-KASHEVAROV"
+name = "Pavel Kashevarov"
+tier = 3
+
+[five]
+# The ten approved seat-holders (CR-107 A4.1); any future holder is added here.
+members = [
+  "CT-SOBERANES", "CT-LOGAN-TURNER", "CT-WILLIAM-HILLEBRAND", "CT-IRVING-LANGMUIR", "CT-TESLA",
+  "CT-HARRIS-RYAN", "CT-WILLIAM-RANDOLPH-HEARST", "CT-DOHENY", "CT-WALTER-LIPPMANN", "CT-MARTIN-LEE",
+]
+
+[[five.exception]]
+person = "CT-LOGAN-TURNER"
+when = "1862/1865"
+source = "CR-107 A4.1 (D-6a, D-12, S1): young Logan Turner, New Orleans, Vicksburg and Mobile only; his POV closes after Mobile"
+
+[interchapter_caps]
+# CR-107 R5. Grace Wong's flash in the 1 August 1932 montage does not count.
+"CT-LOGAN-TURNER" = 3
+"CT-UEHARA-HISA" = 3
+"CT-CHARLES-PEIRCE" = 2
+"CT-GRACE-WONG" = 2
+"CT-YI-KANG" = 2
+"CT-MARIA-GRISHINA-ALMAZOVA" = 2
+"CT-PAZ-DIZON" = 2
+"CT-DAO" = 2

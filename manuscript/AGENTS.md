@@ -7,10 +7,11 @@ This folder holds the novel's text. Canon (what is true in Pacifica) lives in `b
 ```
 manuscript/
   structure.toml            books → movements → sections, in reading order
+  cast.toml                 CR-107's cast rules: the twelve Core POVs, the Five, interchapter caps
   whereabouts.toml          pins: where a person has to be, or cannot be, and on whose authority
   style/voices/<voice>.toml one file per voice: its layer, profile and measured targets
   sections/<slug>/
-    section.toml            title, synopsis, turn, chapter order
+    section.toml            title, span, when, voices, synopsis, turn, chapter order (and plan, while planned)
     notes.md                decisions, waivers, review rounds, the lock log
     <chapter>.md            one file per chapter
 ```
@@ -18,6 +19,7 @@ manuscript/
 - **Book → Movement → Section → Chapter → Scene.** Three books and nine movements (CR-107). A section is the planning unit of about fifty paperback pages that CR-107 and the macro outline call a "chapter" (1.1.1 is a section). Sections are not printed: readers see Book, Part (the movement) and Chapter.
 - A **chapter** is about ten pages and one file. It is the unit that is drafted, reviewed and locked.
 - A **scene** is one voice in one stretch of time. It opens with a § line. A chapter holds several.
+- An **interchapter** (CR-107 R3) is a unit of its own between sections: 800–1,500 words, headed by place and date, one non-Core POV. Its folder's `section.toml` says `kind = "interchapter"` and gives `heading` (place and date) and `person`. Interchapters are numbered I-1 to I-39 in reading order and take no section or chapter number; the reader sees the heading.
 - Folders and files are **stable slugs**. Numbers (1.1.1, Chapter 4) come from the order in `structure.toml` and `section.toml`, so splitting or moving a section renames nothing.
 
 ## A chapter file
@@ -97,6 +99,24 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 7. **Threads** (author, 13 December 2026, 18:23): a scene that starts something a later scene must answer names it in `plants` with a short slug, and the answering scene names the same slug in `pays-off`. A thread is planted once; a scene that only mentions it again records nothing; a thread may be paid off more than once (the flag rule in 1862–63 and inverted at the Altai siding in 1921). Tag only what a reader would miss if it were cut: threads that cross sections, or that the `note` already records. The check fails a payoff with no plant, a payoff that comes before its plant in reading order, a thread planted twice, and a slug that is not lowercase words joined by hyphens. A planted thread with no payoff yet is not an error: `outline.py threads` lists it as open, and a stub may carry the payoff ahead of drafting. The prune sheet's threads column shows what each cut would break.
 
 A **stub** is a § line and its record with no prose under it. Stubs are the outline: write them ahead of drafting, and drafting fills them in. A chapter's status is its lowest scene's.
+
+## The skeleton
+
+`structure.toml` lists all 65 sections and 39 interchapters in reading order (from the macro outline: Rev 4 for Movement 1, Rev 3 for the rest; author, 13 December 2026, 19:05). A **planned** section or interchapter has a folder with only `section.toml` and `chapters = []`: its `title`, `span`, `when` (the § line's time format), `voices` (its POVs), and the outline's material in `plan` with `plan_source`. `plan` is planning, not canon. When a section is stubbed, its chapter files are created, `chapters` lists them, and `synopsis` and `turn` become required; `plan` may then go.
+
+`outline.py outline --level section` reads the whole skeleton; `report` counts planned and written units, lists the sections still without a synopsis, and shows **the spine on the page**: the longest run of sections in each book with none of the book's spine (CR-107 A3, `spine` in `structure.toml`) among its POVs.
+
+## The cast rules (CR-107)
+
+`manuscript/cast.toml` holds CR-107's rules as data, and the check applies them to every section's `voices` and every scene's voice:
+
+- Outside an interchapter only the **twelve Core POVs** hold POV (R2); the Chronicler is a layer, not a POV.
+- **No member of the Five** holds POV in any tier at any date; young Logan Turner in 1862–1865 is the one exception (A4.1). A future seat-holder is added to `five.members`.
+- An interchapter holds **one non-Core POV**; only the montage of 1 August 1932 (`montage = true`) holds more.
+- **Caps** (R5): the figures in `interchapter_caps` may recur up to their number; anyone else has one interchapter.
+- No POV after the person's death in `canon_facts.toml`, or after a Core POV's `until` (Sibert, October 1927).
+
+The rules change only through a CR, and `cast.toml` with it.
 
 ## Where people are
 

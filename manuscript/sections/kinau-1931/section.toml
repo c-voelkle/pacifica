@@ -1,0 +1,13 @@
+# I-32 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Kīnaʻu / Fumiko"
+heading = "Thalassia or London, Sept 1931"
+when = "1931-09"
+person = "CT-KINAU-FUMIKO"
+voices = ["kinau"]
+chapters = []
+outline_after = "3.3.2"
+aspect = "Culture: *Shōkin-jan* as the parlour language of the talks; Emergency Rate invoked the night sterling breaks gold."
+plan = "The next generation under the anti-clique ceiling (`CR-100`); puts the monetary order on the table. age 21, b. early 1910; Shōkin-jan"
+plan_source = "macro outline Rev 3 (7 December 2026)"

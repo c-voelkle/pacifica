@@ -1,0 +1,13 @@
+# I-9 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Uehara Hisa"
+heading = "Kagoshima, 1877"
+when = "1877"
+person = "CT-UEHARA-HISA"
+voices = ["hisa"]
+chapters = []
+outline_after = "1.3.3"
+aspect = "Alternate history & economics: the Satsuma rebellion from inside a merchant house; carrying the house's books to government ships where Kuroda lets her read them; Kiyoshi as volunteer midshipman."
+plan = "Introduces Kiyoshi nearly twenty years before his POV; continues Hisa's arc."
+plan_source = "macro outline Rev 4 (11 December 2026)"

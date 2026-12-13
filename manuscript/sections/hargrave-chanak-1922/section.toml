@@ -1,0 +1,13 @@
+# I-25 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Owen Hargrave"
+heading = "Chanak, September 1922"
+when = "1922-09"
+person = "CT-OWEN-HARGRAVE"
+voices = ["hargrave"]
+chapters = []
+outline_after = "3.2.3"
+aspect = "Alternate history: Pacifica's envoy inside the Near East crisis; 48-hour standoff."
+plan = "First Anglo-Pacifican confrontation ahead of 1927."
+plan_source = "macro outline Rev 3 (7 December 2026)"

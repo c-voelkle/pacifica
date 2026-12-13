@@ -1,0 +1,12 @@
+# 2.1.3 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Bread March"
+span = "1894–1895"
+when = "1894/1895"
+voices = ["silas"]
+pov_note = "Silas"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "1894 Bread March and Silas's part in it; 1895 trades congress. Chronicler: Seoul, 8 October 1895 (Queen Min survives)."
+plan_source = "macro outline Rev 3 (7 December 2026)"

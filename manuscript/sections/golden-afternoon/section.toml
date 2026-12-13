@@ -1,0 +1,12 @@
+# 1.3.5 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Golden Afternoon"
+span = "1881–1885"
+when = "1881/1885"
+voices = ["victoria", "silas"]
+pov_note = "Victoria, Silas"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Kalākaua's March 1881 letter (Kiyoshi as naval aide); Victoria's silence & private request to Soberanes; Silas marries Lydia (1881) & fails Sherman's board (1882); 1884 Donner rescue; 1885 Soberanes inspection; Keelung & Tonkin (1885). Docs: Kalākaua's letter; Lydia's ledger vs. Silas's markers. Sutter's June 1880 Hock Farm death."
+plan_source = "macro outline Rev 3 (7 December 2026), with Rev 4's additions"

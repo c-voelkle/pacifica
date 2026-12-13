@@ -1,0 +1,13 @@
+# I-12 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Grace Wong"
+heading = "San Francisco pier, 1899–1900"
+when = "1899/1900"
+person = "CT-GRACE-WONG"
+voices = ["grace-wong"]
+chapters = []
+outline_after = "2.1.5"
+aspect = "Technology & culture: Pacifica's pre-1900 silent-film industry; Chinese-Pacifican San Francisco."
+plan = "Shows Major Martin Lee without breaking the No-Five-POV rule; plants him for 1915 and 1921."
+plan_source = "macro outline Rev 3 (7 December 2026)"

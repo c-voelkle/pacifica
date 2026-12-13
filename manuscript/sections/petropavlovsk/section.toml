@@ -1,0 +1,12 @@
+# 2.2.1 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "Petropavlovsk"
+span = "May 1905"
+when = "1905-05"
+voices = ["kiyoshi"]
+pov_note = "Kiyoshi"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Kiyoshi defeats the Petropavlovsk squadron; Vladivostok signing; 1904 Aleutian cable in retrospect."
+plan_source = "macro outline Rev 3 (7 December 2026)"

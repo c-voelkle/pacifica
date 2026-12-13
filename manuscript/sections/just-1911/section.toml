@@ -1,0 +1,13 @@
+# I-18 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Ernest Everett Just"
+heading = "1911"
+when = "1911"
+person = "CT-ERNEST-EVERETT-JUST"
+voices = ["just"]
+chapters = []
+outline_after = "2.3.5"
+aspect = "Alternate history: life under the Confederate rump state's Parchman Act."
+plan = "The talent drain as a mechanism; plants Moku o Loʻe (1922)."
+plan_source = "macro outline Rev 3 (7 December 2026)"
