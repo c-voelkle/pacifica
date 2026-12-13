@@ -44,7 +44,8 @@ DEFAULT_FILES = [
     BASE / "master_storyline.md",
     BASE / "character_bible.md",
     REGISTRY,
-]
+] + sorted(p for p in (ROOT / "manuscript" / "sections").glob("*/*.md")
+           if p.name != "notes.md")  # the chapters: a CR's fact change shows every scene it makes stale
 
 SEASONS = ("spring", "summer", "autumn", "fall", "winter")
 MONTHS = ("January", "February", "March", "April", "May", "June", "July",

@@ -1,0 +1,13 @@
+# The Chronicler: an unnamed historian of c. 2026 working in the Thalassia Archive (CR-107).
+name = "The Chronicler"
+layer = "chronicler"
+character = "CT-CHRONICLER"
+profile = """First person, essayist and archivist. Renders only what a source gives him, or says that it does not (CR-108-R1 layer rule): close sensory detail of an unrecorded moment belongs to a point-of-view layer. Every scene cites its sources. 12-15 % of sentences over forty words; no paragraph opens with a long sentence, has two back to back, or more than two."""
+placement = true
+
+[targets]
+"share_sent_over_40w_%" = [12, 15]
+"sent_len_mean" = [21, 26]
+"share_sent_under_8w_%" = [6, 14]
+"semicolons_per_1k" = [0, 3]
+"which_per_1k" = [0, 5]

@@ -366,6 +366,8 @@ INTEGRATION = [
     ("character documents", ["book-agent/revision/validate_character_docs.py"]),
     ("revision tests", ["-m", "unittest", "discover", "-s", "book-agent/revision/tests"]),
     ("ledger tests", ["-m", "unittest", "discover", "-s", "commitments/tests"]),
+    ("manuscript", ["tools/outline.py", "check"]),
+    ("manuscript tests", ["-m", "unittest", "discover", "-s", "tools/tests"]),
 ]
 
 

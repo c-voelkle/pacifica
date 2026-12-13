@@ -1,0 +1,10 @@
+# Elias Thorne in the point-of-view layer. Targets are read by
+# book-agent/revision/voice_check.py; each is [low, high].
+name = "Elias Thorne"
+layer = "pov"
+character = "CT-ELIAS"
+profile = """Close third person. Sees ground, routes, water and sums; reckons costs before he feels them. Sentences longer than Caleb's, varied; 8-12 % over forty words."""
+
+[targets]
+"share_sent_over_40w_%" = [8, 12]
+"sent_len_mean" = [17, 26]

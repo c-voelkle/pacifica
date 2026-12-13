@@ -1,0 +1,80 @@
+# The book's order. Books, movements and sections are listed here in reading order;
+# a section's number (1.1.1) is its position, and its folder under sections/ keeps a
+# stable slug, so moving or splitting sections never renames a folder.
+# Three books and nine movements are fixed by CR-107 (D-5, D-13); titles and synopses
+# left empty are not yet written. Sections are for planning: readers see Book, Part
+# (the movement) and Chapter.
+
+title = "Pacifica"
+
+[[book]]
+id = "founding"
+title = "The Founding"
+span = "1824–1887"
+synopsis = ""
+
+  [[book.movement]]
+  id = "founding-1"
+  title = ""
+  synopsis = ""
+  sections = ["flooded-river"]
+
+  [[book.movement]]
+  id = "founding-2"
+  title = ""
+  synopsis = ""
+  sections = []
+
+  [[book.movement]]
+  id = "founding-3"
+  title = ""
+  synopsis = ""
+  sections = []
+
+[[book]]
+id = "regency"
+title = "The Regency"
+span = "1887–spring 1915"
+synopsis = ""
+
+  [[book.movement]]
+  id = "regency-1"
+  title = ""
+  synopsis = ""
+  sections = []
+
+  [[book.movement]]
+  id = "regency-2"
+  title = ""
+  synopsis = ""
+  sections = []
+
+  [[book.movement]]
+  id = "regency-3"
+  title = ""
+  synopsis = ""
+  sections = []
+
+[[book]]
+id = "concord"
+title = "The Concord"
+span = "mid-1915–1932"
+synopsis = ""
+
+  [[book.movement]]
+  id = "concord-1"
+  title = ""
+  synopsis = ""
+  sections = []
+
+  [[book.movement]]
+  id = "concord-2"
+  title = ""
+  synopsis = ""
+  sections = []
+
+  [[book.movement]]
+  id = "concord-3"
+  title = ""
+  synopsis = ""
+  sections = []

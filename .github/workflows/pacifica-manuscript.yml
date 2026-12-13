@@ -1,0 +1,35 @@
+name: Pacifica — check the manuscript
+
+on:
+  pull_request:
+    paths:
+      - "manuscript/**"
+      - "tools/outline.py"
+      - "tools/tests/**"
+      - "book-agent/revision/voice_check.py"
+      - "book-agent/revision/lint_canon.py"
+      - "book-agent/revision/canon_facts.toml"
+      - "book-agent/revision/character_registry.json"
+      - ".github/workflows/pacifica-manuscript.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-manuscript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Structure, scene lines, records, people and time order
+        run: python3 tools/outline.py check
+      - name: Dates, ages and IDs in the chapters against canon_facts.toml
+        run: python3 book-agent/revision/lint_canon.py
+      - name: Each voice against its profile, section by section
+        run: |
+          for d in manuscript/sections/*/; do
+            echo "== $d"
+            python3 book-agent/revision/voice_check.py "$d"
+          done
+      - name: Test the outline tool
+        run: python3 -m unittest discover -s tools/tests -v

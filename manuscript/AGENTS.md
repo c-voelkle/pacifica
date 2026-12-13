@@ -1,0 +1,99 @@
+# The manuscript: instructions for drafters
+
+This folder holds the novel's text. Canon (what is true in Pacifica) lives in `book-agent/revision/`; the models live in `finance/`, `population/`, `energy/` and `commitments/`. The manuscript reads canon and never the reverse: anything a draft invents that later chapters must honor goes back into canon through a CR or an amendment, and is never read out of the prose as canon.
+
+## Layout
+
+```
+manuscript/
+  structure.toml            books → movements → sections, in reading order
+  style/voices/<voice>.toml one file per voice: its layer, profile and measured targets
+  sections/<slug>/
+    section.toml            title, synopsis, turn, chapter order
+    notes.md                decisions, waivers, review rounds, the lock log
+    <chapter>.md            one file per chapter
+```
+
+- **Book → Movement → Section → Chapter → Scene.** Three books and nine movements (CR-107). A section is the planning unit of about fifty paperback pages that CR-107 and the macro outline call a "chapter" (1.1.1 is a section). Sections are not printed: readers see Book, Part (the movement) and Chapter.
+- A **chapter** is about ten pages and one file. It is the unit that is drafted, reviewed and locked.
+- A **scene** is one voice in one stretch of time. It opens with a § line. A chapter holds several.
+- Folders and files are **stable slugs**. Numbers (1.1.1, Chapter 4) come from the order in `structure.toml` and `section.toml`, so splitting or moving a section renames nothing.
+
+## A chapter file
+
+```
++++
+dateline = "Main Plaza, San Antonio de Béxar, Republic of Texas · 19 March 1840"
+synopsis = """Two to four sentences."""
+turn = """What is different at the end of the chapter."""
+canon = ["CR-108", "CR-108-R2"]     # the CRs the chapter relies on
+draft = "r18"                       # the author's draft label
+locked = 2026-12-13                 # only when the author has locked it
++++
+
+> An epigraph, if any: a quote before the first scene.
+
+§ council-house · elias · 1840-03-19
+<!--
+where: Main Plaza, San Antonio de Béxar
+present: CT-ELIAS, Matilda Lockhart, the lieutenant
+turn: What is different when the scene ends, in one line.
+synopsis: Two to four sentences.
+reveals: character: what the scene shows the reader that no other scene has.
+status: locked
+-->
+
+The prose of the scene.
+
+§ whose-voice · chronicler · 1840-03/1882
+<!--
+…
+cites: the commissioners' report of 20 March 1840; …
+-->
+
+The next scene's prose.
+```
+
+### The § line
+
+`§ <slug> · <voice> · <when>`, alone on a line, followed at once by the record.
+
+- **slug**: lowercase words joined by hyphens, unique within the section.
+- **voice**: a file in `style/voices/` (`elias`, `caleb`, `chronicler`, …). The voice decides the layer and the rules: the measured targets that `voice_check.py` applies, and for the Chronicler the sourcing rule.
+- **when**: story time, `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, or a range `start/end` (`?` for an open end). For the Chronicler it is the period the passage covers; his own present is always c. 2026.
+
+### The visible-break rule
+
+Every change of voice is a new scene, and so is every cut in time or place that the prose does not carry the reader across. A skip the narration bridges ("In January a string came up from Tepic") stays inside its scene. **Never type `* * *`**: the build draws the break at every § line except a chapter's first. Do not use the older `<!-- layer: -->`, `<!-- pov: -->` or `<!-- year: -->` markers, and no headings inside a chapter (titles and datelines are front matter).
+
+### The record
+
+| Field | Needed | What it holds |
+|---|---|---|
+| `where` | always | the places, plainly |
+| `present` | always | everyone on the page: registry IDs (`CT-…`) where they exist, names otherwise |
+| `turn` | always | one line: what is different when the scene ends. The outline's shortest form. |
+| `synopsis` | always | two to four sentences. The same field sits on chapters, sections, movements and books, so the outline zooms the way the structure does. |
+| `reveals` | always | `category: line` — what the scene shows the reader that is new: food, culture, technology, architecture, science, economy, alternate history or character. `none: reason` marks a scene for the prune sheet. |
+| `cites` | Chronicler | the sources the passage renders; the Chronicler renders only what a source gives him, or says that it does not (CR-108-R1) |
+| `status` | always | `stub` → `drafted` → `reviewed` → `locked` |
+| `flashback` | optional | `yes` lets a POV scene go back in time |
+| `kind`, `target`, `note` | optional | `main` or `vignette`; a word target for a stub; a free note |
+
+A **stub** is a § line and its record with no prose under it. Stubs are the outline: write them ahead of drafting, and drafting fills them in. A chapter's status is its lowest scene's.
+
+## Working rules
+
+- **Locked chapters** change only on the author's word. Record the change in the section's `notes.md` (date, what changed, the approval), bump `draft`, and keep `locked` as the relock date.
+- Write records in plain words; they are read by the author in the generated outline and prune sheet.
+- `present` uses registry IDs so the checks can find people; a name without an ID is listed in the report as a candidate for one.
+- Before handing over a draft, run:
+
+```
+python3 tools/outline.py check                                   # structure, records, people, time order
+python3 book-agent/revision/voice_check.py manuscript/sections/<slug>   # each voice against its profile
+python3 book-agent/revision/lint_canon.py                         # dates, ages and IDs against canon (chapters included)
+```
+
+- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `timeline`, `characters CT-…`, and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- A CR that changes a fact (`cr_facts.py preview`) now also lists the chapter passages that still state the old value.
