@@ -68,7 +68,7 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 
 ## Resume here
 
-- **1.1.2 Stage 2 is stubbed** (24 scenes in six chapters: `monterey`, `providencia`, `sonoma`, `gavilan`, `santa-barbara`, `the-gate`; 8 set pieces, 10 scenes, 6 bridges; Caleb 4, Elias 15, Chronicler 5; targets 15,750 words). A fresh-context outline review runs on the blind packet in `/home/claude/work/g2-packet`; its findings and the author's read make G2. Then `research.md` (Stage 3) and `CR-108-R4`, which gains Hipólito Salazar (now in two sections) beside Q4's nine.
+- **1.1.2 is at G2.** 25 scene stubs in six chapters (7 set pieces, 13 scenes, 5 bridges; Elias 16, Caleb 4, Chronicler 5; 15,900 words). The fresh-context outline review's A findings and most B and C findings are applied (gulch and hill split; the standstill on the gate's page; Santa Clara after 1 December per L230). Not taken: the Plutarch's volume II (1.1.1's, author 12 Dec). The G2 doc carries six questions for the author. Then Stage 3 (`research.md`, pins) and `CR-108-R4` (Q2, Q4 with Hipólito Salazar, Q5).
 - PR #110 (procedure, brief) and the author's PR #111 (`lint_prose.py`, `lint_book_tics.py`, `stage2_harness.py`) are open with no overlapping files. Whichever merges second points `PROCEDURE.md` Stage 5 at the author's tools in place of `prose_audit.py`'s tic report.
 
 - **PR #108 merged (19:05); PR #109, the skeleton, merged on the author's word (22:02).**
