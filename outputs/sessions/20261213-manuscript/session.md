@@ -68,7 +68,7 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 
 ## Resume here
 
-- **1.1.2 passed G1 (D17).** Next: Stage 2, the chapter files with stubs (records with build, unsaid, weight; chapter mode), held to the brief's spine, triage and Caleb's share, for G2; `research.md` beside it; `CR-108-R4` drafted alongside (Q2, Q4, Q5).
+- **1.1.2 Stage 2 is stubbed** (24 scenes in six chapters: `monterey`, `providencia`, `sonoma`, `gavilan`, `santa-barbara`, `the-gate`; 8 set pieces, 10 scenes, 6 bridges; Caleb 4, Elias 15, Chronicler 5; targets 15,750 words). A fresh-context outline review runs on the blind packet in `/home/claude/work/g2-packet`; its findings and the author's read make G2. Then `research.md` (Stage 3) and `CR-108-R4`, which gains Hipólito Salazar (now in two sections) beside Q4's nine.
 - PR #110 (procedure, brief) and the author's PR #111 (`lint_prose.py`, `lint_book_tics.py`, `stage2_harness.py`) are open with no overlapping files. Whichever merges second points `PROCEDURE.md` Stage 5 at the author's tools in place of `prose_audit.py`'s tic report.
 
 - **PR #108 merged (19:05); PR #109, the skeleton, merged on the author's word (22:02).**
