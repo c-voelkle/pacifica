@@ -3202,3 +3202,10 @@ id = "last-crossing-1886"
 year = 1886
 patterns = ['last crossing (?:to California )?(?:of |in )(?:(?:May|June) )?(?P<year>1[89]\d\d)', 'one last crossing to California[^.;]{0,20} in (?P<year>1[89]\d\d)']
 source = "CR-112"
+
+[[person]]
+id = "CT-TEODORO-LANUZA"
+aliases = ["Teodoro Lanuza", "Corporal Lanuza", "Lanuza"]
+born = 1819
+born_approx = true
+source = "CR-108-R1"

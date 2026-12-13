@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 111 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 114 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1984,6 +1984,45 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - The instruments of the Protectorship of 1861 and Hawaii's participants in them remain open (Unresolved items 6–8 narrowed).
+
+### CR-108-R1 — Chapter 1.1.1 as locked: the Jornada as sourced, Tlatelolco, the College of Mines and the road home (1834–1844)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The Jornada as Kendall gives it: McAllister before the Jornada; Golpin and Griffith on it; five pairs of ears on buckskin before Elías González, the commandant, at Paso del Norte; the Valverde mule; the night bargain recast (Elias would steal, Caleb trades the knife, Pruett given water); the corporal with the tally calls them present (R-1).
+- The flag rule's seed is Caleb's memory of the Dodge–Leavenworth expedition of 1834 (a private of dragoons at eighteen), not a maxim; still the only time Elias tells anyone of the Council House; Pruett sleeps through it; at the release Pruett takes ship at Vera Cruz and Elias and Caleb hand back their papers; Houston's news (CR-108 D-39) moves to a later chapter (R-2).
+- The Minería guard is Corporal Teodoro Lanuza of Guanajuato (CT-TEODORO-LANUZA); in June 1842 he takes Elias to del Río at the College of Mines (R-3).
+- The passport (no particular marks) and the interior road: the Ures register (Caleb twenty-seven, a limp on the right leg); Zacatecas quicksilver and the Monterey joke; a private scalp company at Chihuahua refused; Mateo Quiroz in person at Álamos; Ortiz 1828 · Placerita 1842 on the Plutarch's back flyleaf (R-4).
+- Henry Pruett is a Methodist saddler of San Antonio, not a teamster; Champ d'Asile had two generals; Spurlock, not Boggs, at the Taos fire; Carson writes 'on the far side of a war'; Paso del Norte for the Mexican town; US spelling throughout the novel; the general's order at Olompali; Alférez Manuel Cantúa (R-5).
+- Scene 2 is mixed: close sensory detail of an unrecorded moment belongs to a point-of-view layer, and the Chronicler renders only what a source gives him or says it does not; one oblique 2020s detail (R-6).
+
+**Still open:**
+- The issuing authority of a Mexican passport in June 1842; Chihuahua's state scalp bounty in 1843; Lanuza's birth year (about 1819) and the passport's endorsement dates are PROPOSED.
+
+### CR-108-R2 — Chapter 1.1.1 after review: the sources checked, the Council House count, Carson's one winter, Olompali remembered by Caleb (1834–1846)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The road home as the sources give it: quicksilver in iron flasks, three to a mule, nearly two marks lost per mark of silver at Veta Grande; the Monterey salute the right way round; at Chihuahua in 1843 no state bounty, the buyer a merchants' subscription; a silver half-real; the prefect's register at Ures; Veracruz the house spelling; Henry Pruett named once (R-7).
+- The Council House count as McLeod gives it: 35 dead, 29 jailed (the women who ran for the river among them), one Mexican escaped; Lockhart's fifteen; thirteen of sixteen killed; the news in April with the three returned captives (R-8).
+- Carson at Taos once, in the winter of 1835–36; his 1856 account leaves it out, unexplained; the seasonal round is out from Missouri in the autumn, the winter at Taos, home in the spring (R-9).
+- Missouri 1837: the family Bible not exempt, taken in the writ and bought back by Merritt at the sale; Hannah signed the mortgage, releasing her dower (R-10).
+- Olompali: Elias does not remember the one man he kills by his own hand; Caleb saw it; whether Caleb tells him is OPEN. D-25 is replaced: Elias's report is filed in the Thalassia archive with his Puʻuloa dispatches (who filed them is OPEN); D-20 stands (R-11).
+- Two point-of-view characters in chapter 1.1.1 (Caleb for the Jornada, Tlatelolco and Chihuahua) as a CR-107 D-13 exception to CR-108 T-9; Lanuza of Mexico City; Kenney's Fort, del Río on the page, the Mormon fires, Spurlock and Florencio reconciled (R-12).
+- Settled by the review: Dacier's tome I; the release on St. Anthony's day; del Río at seventy-seven; Salazar's hanging (R-13).
+
+**Still open:**
+- Whether Caleb ever tells Elias about the kill; who filed the Olompali report with the Puʻuloa dispatches; the passport's issuing authority; the text of Missouri's 1835 statute on administration (inferred, not seen).
+
+### CR-108-R3 — Chapter 1.1.1: the Llano as the sources give it, Camp Resolution, and why Elias goes (1841)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The commissioners' route (strike the Red, cross it, find the Canadian on Gregg's road) is sound; the quartermaster's belief that the Red runs to the mountains is camp talk; Elias, who knows the two rivers called Colorado at Taos, knows it and says nothing (R-14).
+- Elias goes because Santa Fe is the road back to Taos, where he owes the Colonel the Plutarch (R-14).
+- The Llano: twelve days on the Wichita taken for the Red; the true Red reached on 20 August and followed to the caprock; at Camp Resolution Elias reads the gravel and argues for the caprock and the New Mexicans' cart roads; Caleb's remedy is taken and McLeod's resolution divides the column; amends CR-108-R2 R-12 on Kenney's Fort (R-14).
+- The Martin reward restored to Caleb's Dodge memory on the page; no canon change (R-14).
+- Relock at r18 (author, 16:16): the Council House dead are 'thirteen of them'; the two Colorados are 'neither of them the Red' (R-14).
 
 ### Author-approved editorial safeguards
 
