@@ -13,12 +13,15 @@ locked = 2026-12-13
 
 § the-colonel · chronicler · 1824/1847
 <!--
-where: Thalassia Archive; Franklin and Jackson County, Missouri; Taos
-present: CT-ELIAS, CT-THORNE-FATHER, CT-THORNE-MOTHER, CT-FRENCH-MENTOR, CT-KIT-CARSON
-turn: The boy, recorded only by creditors and the women of his family, acquires at Taos a witness who was not a creditor: the Colonel.
+where: Franklin, Howard County, and Jackson County, Missouri; Taos; Champ d'Asile on the Trinity
+present: CT-CHRONICLER
+mentioned: CT-ELIAS, CT-THORNE-FATHER, CT-THORNE-MOTHER, CT-FRENCH-MENTOR, CT-KIT-CARSON, Lallemand, Hipólito Salazar
+turn: The founder's childhood turns out to be creditors' paper, and the Colonel enters as its first witness who was not a creditor.
 synopsis: The Chronicler assembles the founder's childhood from a tax roll, a caravan ledger and Hannah's letters, notes the fires the school histories add, and guesses the boy's first Spanish was the muleteers'. He then pieces the Colonel, Achille Delorme, together from people who disliked him: Champ d'Asile, the assays, the hanging of 1847 still to come, and French lessons from Dacier's Plutarch that went badly.
-reveals: alternate history: the founder's state would later examine every child it could find, and its school histories improve his childhood.
+reveals: institutions: the state the boy will found examines every child it can find
 cites: the Franklin tax roll; a St. Louis caravan ledger, 1826; Hannah Thorne's letters; the Hartford trader's journal; the Taos parish book
+note: The Chronicler's distance from his subject first shows ('The site is farmland now'). The Colonel's January 1847 and the French letter are promised 'in their place'.
+plants: colonel-january, french-letter
 status: locked
 -->
 
@@ -34,9 +37,11 @@ What the Colonel was paid survives only in the boy's later and unkind version: t
 <!--
 where: Taos; the road to the pueblo; a canyon ledge above it
 present: CT-ELIAS, CT-FRENCH-MENTOR
-turn: At the ledge Elias finds the sea's fossils high above Missouri and forgets the generals; the Colonel will not give him a number.
+turn: Elias finds sea fossils high above Missouri and forgets the generals; the Colonel refuses him a number.
 synopsis: Elias shuts the Plutarch on his thumb rather than read Theseus again, and the Colonel takes him to read the pueblo as Vauban would. Elias puts six-pounders on the bench; the Colonel asks who carries them and on what water, and talks of the Trinity, the spoiled cornmeal and two generals who would not dig. On a ledge Elias finds his Missouri fossil rings in the gray rock and argues for more than six thousand years; the Colonel wants what he sees, not what he wishes.
-reveals: science: the age of the earth read in the strata, against the preachers.
+reveals: science: the age of the earth read in the strata, against the preachers' six thousand years
+note: The quartermaster's question, 'on what water?', returns at Camp Resolution.
+plants: on-what-water
 status: locked
 -->
 <!-- placement waiver: the 61-word opener of the next paragraph is the author's choice (12 Dec 2026, 23:45) -->
@@ -49,12 +54,15 @@ They went on up the hill in no good temper with each other, the old man leaning 
 
 § carsons-letter · chronicler · 1835/1931
 <!--
-where: Thalassia Archive; Taos
-present: CT-ELIAS, CT-KIT-CARSON, CT-JESSIE-FREMONT, CT-FRENCH-MENTOR, CT-THORNE-FATHER, CT-THORNE-MOTHER, Spurlock, Simeon Turley
-turn: The letter puts Carson at the fire and his own account leaves the fire out; the Chronicler leaves the gap unexplained.
+where: Thalassia Archive reading room; Taos; Washington
+present: CT-CHRONICLER
+mentioned: CT-ELIAS, CT-KIT-CARSON, CT-JESSIE-FREMONT, CT-FRENCH-MENTOR, CT-THORNE-FATHER, CT-THORNE-MOTHER, Spurlock, Simeon Turley
+turn: The reader learns the boy never returned the Colonel's Plutarch; it lies in the founder's grave with Carson's letter.
 synopsis: The one account of the second winter is Carson's letter of 1847, dictated to Jessie Frémont: the boy putting Theseus into American at his father's fire, Carson asking for the road to Athens. Carson's own account of 1856 leaves Taos and the boy out. The volume the boy kept lies in his grave; the archive has the second, bought in 1931. The boy's French goes from gravel to sand, and Reuben buys Turley's whiskey every spring.
-reveals: culture: the founder is buried with Carson's letter and the Colonel's Plutarch.
+reveals: culture: the founder's Taos childhood survives in a copy kept in a Frémont letter-book
 cites: Jessie Frémont's letter-book copy of Carson's letter, June 1847; Carson's dictated account, 1856; the Dacier Plutarch, volume II, accessioned 1931; Reuben's account book
+note: The frame shows through: the reading room, and Thalassia's place on windward Oʻahu (the rain off Kāneʻohe Bay). The letter's original pays off in Jessie's interchapter (June 1847).
+plants: carsons-letter
 status: locked
 -->
 
@@ -74,7 +82,9 @@ where: Turley's mill, Arroyo Hondo; the Arkansas, four days east of Bent's post
 present: CT-ELIAS, CT-THORNE-FATHER
 turn: Elias sees Turley's mark on a staved keg in a silent camp; his father calls it no business of a boy's.
 synopsis: Elias loads Turley's kegs onto the packsaddles. East of Bent's the string passes a camp of twenty lodges after a whiskey trade: an old woman beaten, a child that does not cry, a dead fire and a staved keg with Turley's T in a ring. His father will not look, and says every trader on the river deals at Turley's.
-reveals: economy: the trade that keeps the Thornes, robes for whiskey, seen from the far end.
+reveals: economy: robes bought for whiskey, seen from the camp that paid for them
+note: Plants the spirits article of the treaties of 1851–52 (CR-076).
+plants: spirits-article
 status: locked
 -->
 
@@ -85,11 +95,13 @@ Elias looked anyway. An old woman sat in the dirt before the nearest lodge with 
 § third-winter · chronicler · 1836-05/1837-05
 <!--
 where: Independence; Taos
-present: CT-ELIAS
-turn: Nothing at all survives of the third winter at Taos.
+present: CT-CHRONICLER
+mentioned: CT-ELIAS
+turn: Nothing survives of the third winter at Taos, at whose end the Colonel lends the boy his book.
 synopsis: Back at Independence by the end of May, the boy turns twelve there or on the road, and in the autumn they go back to Taos for a third winter of which nothing survives.
 reveals: none: a bridge of three sentences
 cites: no source for the third winter survives, and the passage says so
+kind: bridge
 status: locked
 -->
 

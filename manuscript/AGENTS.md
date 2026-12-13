@@ -7,6 +7,7 @@ This folder holds the novel's text. Canon (what is true in Pacifica) lives in `b
 ```
 manuscript/
   structure.toml            books → movements → sections, in reading order
+  whereabouts.toml          pins: where a person has to be, or cannot be, and on whose authority
   style/voices/<voice>.toml one file per voice: its layer, profile and measured targets
   sections/<slug>/
     section.toml            title, synopsis, turn, chapter order
@@ -71,16 +72,45 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | Field | Needed | What it holds |
 |---|---|---|
 | `where` | always | the places, plainly |
-| `present` | always | everyone on the page: registry IDs (`CT-…`) where they exist, names otherwise |
+| `present` | always | everyone physically on the page, unnamed people who speak or turn the scene included ("the deputy"): registry IDs where they exist, names otherwise. In a Chronicler scene: `CT-CHRONICLER`. |
+| `mentioned` | optional | people the passage cites or names who are not on the page: the dead, the sources, everyone the Chronicler writes about |
 | `turn` | always | one line: what is different when the scene ends. The outline's shortest form. |
 | `synopsis` | always | two to four sentences. The same field sits on chapters, sections, movements and books, so the outline zooms the way the structure does. |
-| `reveals` | always | `category: line` — what the scene shows the reader that is new: food, culture, technology, architecture, science, economy, alternate history or character. `none: reason` marks a scene for the prune sheet. |
+| `reveals` | always | `category: line` — what the scene shows the reader that is new: food, culture, technology, architecture, science, economy, institutions, alternate history or character. `none: reason` marks a scene for the prune sheet. |
 | `cites` | Chronicler | the sources the passage renders; the Chronicler renders only what a source gives him, or says that it does not (CR-108-R1) |
 | `status` | always | `stub` → `drafted` → `reviewed` → `locked` |
 | `flashback` | optional | `yes` lets a POV scene go back in time |
-| `kind`, `target`, `note` | optional | `main` or `vignette`; a word target for a stub; a free note |
+| `kind` | optional | `main` (the default), `vignette` or `bridge` (a short transition; the prune sheet lists bridges apart) |
+| `note` | optional | what a thread is and where it is meant to pay off, first appearances, anything that is not the turn or the reveal |
+| `plants` | optional | slugs of long-arc threads this scene starts (`flag-rule, big-bar-gold`); each thread is planted once |
+| `pays-off` | optional | slugs of threads this scene pays off, inverts or settles; the plant must come earlier in reading order |
+| `target` | optional | a word target for a stub |
+
+### House style for records (author, 13 December 2026)
+
+1. **`turn` is one irreversible shift**, about 15–22 words (the check warns above 25), and it does not repeat the synopsis. A Chronicler scene's turn says what the passage changes for the reader: the illusion it punctures, the later file it links to, or the silence it exposes. Never merely "the sources disagree" or "the papers cannot tell".
+2. **`reveals` is one clause.** Milestones ("first appearance of the archive") go in `note`, plants in `plants` (rule 7). `character` is kept for a new, load-bearing trait, habit or rule not shown before, never a restatement of the plot. No two scenes in a section lean on the same reveal. Nine categories (the author's eight and `institutions`, added 13 December 2026, 17:58): law, treaties, courts, writs, offices and official papers → institutions; credit, tax, prices and trade → economy; press, schools, customs and manners → culture; what the divergence changes in the world's events → alternate history.
+3. **`present` and `mentioned` are kept apart** (see the table). The checks run ages and deaths on `present` only.
+4. **`where` names the Thalassia Archive only when the reading room of c. 2026 is on the page** (CR-107 R7); otherwise it lists the historical places the passage covers. The report lists those scenes as the places where the frame shows through.
+5. **`kind: bridge`** marks a genuine short transition, so the prune sheet keeps it apart from scenes to cut. A bridge may reveal `none`; any other scene that reveals nothing is flagged.
+6. **Registry IDs:** a person who recurs across two or more sections, or who is named in a CR, gets a `CT-` ID (through the registry's own process); a one-section extra stays a plain name. The report lists names without IDs in those two groups.
+7. **Threads** (author, 13 December 2026, 18:23): a scene that starts something a later scene must answer names it in `plants` with a short slug, and the answering scene names the same slug in `pays-off`. A thread is planted once; a scene that only mentions it again records nothing; a thread may be paid off more than once (the flag rule in 1862–63 and inverted at the Altai siding in 1921). Tag only what a reader would miss if it were cut: threads that cross sections, or that the `note` already records. The check fails a payoff with no plant, a payoff that comes before its plant in reading order, a thread planted twice, and a slug that is not lowercase words joined by hyphens. A planted thread with no payoff yet is not an error: `outline.py threads` lists it as open, and a stub may carry the payoff ahead of drafting. The prune sheet's threads column shows what each cut would break.
 
 A **stub** is a § line and its record with no prose under it. Stubs are the outline: write them ahead of drafting, and drafting fills them in. A chapter's status is its lowest scene's.
+
+## Where people are
+
+`present`, `where` and the § line's time already say where everyone on the page is; `outline.py characters CT-…` lists a person's scenes in story order, with place and age. What the scenes cannot know is where history or canon puts a person *outside* them: Carson is in the northern mountains every winter but one while Elias is at Taos (CR-108-R2 A3). Such a constraint is pinned in `manuscript/whereabouts.toml` (format in the file's header): a person, a window in the § line's time format, `at` or `not_at` (words the scene's `where` must or must not name) and a `source`.
+
+- **Pins are a research step between outlining and drafting** (author, 13 December 2026, 18:55). When a scene's record is ready and before its prose is drafted, every historical person in its `present` is checked for its dates, against the CRs and the sources, and every constraint found is pinned. The file is never seeded ahead of the scenes that need it.
+- A pin carries its authority in `source`: the CR, or the historical source with page. A pin with no source is an error.
+- The check fails a scene that lies wholly inside a pin's window and breaks it, and warns when the scene only overlaps the window (a year against a month): then check the day.
+- A pin binds `present` only. The Chronicler may write about anyone anywhere.
+- Changing a pin changes canon's reading of a source: the CR that fixed it is amended, or the source is corrected in `notes.md`.
+
+## Which chapters rest on a CR
+
+Each chapter's front matter lists the CRs it rests on in `canon`; the check fails an ID that is not in `change_requests.json`. When a CR is amended, `python3 tools/outline.py affected CR-108` lists every chapter whose `canon` names it or any of its amendments (`CR-108-R2`), with status and lock date. A named amendment (`CR-108-R2`) matches only itself. Those are the chapters to recheck; a locked one reopens only on the author's word.
 
 ## Working rules
 
@@ -95,5 +125,5 @@ python3 book-agent/revision/voice_check.py manuscript/sections/<slug>   # each v
 python3 book-agent/revision/lint_canon.py                         # dates, ages and IDs against canon (chapters included)
 ```
 
-- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `timeline`, `characters CT-…`, and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `affected CR-…`, `timeline`, `characters CT-…` (scenes and pins), and `render --edition reader|review` (the review edition labels every scene with its voice and time).
 - A CR that changes a fact (`cr_facts.py preview`) now also lists the chapter passages that still state the old value.

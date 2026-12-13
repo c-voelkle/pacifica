@@ -10,10 +10,10 @@ locked = 2026-12-13
 § council-house · elias · 1840-03-19
 <!--
 where: Main Plaza, San Antonio de Béxar
-present: CT-ELIAS, Matilda Lockhart, the Penateka boy, the lieutenant
-turn: Elias warns the lieutenant, is sent back to his wagons, and when the room breaks the shout to the women is already in his mouth.
+present: CT-ELIAS, Matilda Lockhart, the Penateka boy, the lieutenant, the teamster
+turn: Elias warns the lieutenant, is sent away, and as the room breaks the shout is already in his mouth.
 synopsis: Elias trades for a Penateka boy's buckskin shirt and learns the other captives are not this band's to give. The Lockhart girl's burned face makes him want someone made to pay. When the soldiers file round the council house he sees the trap, tells a lieutenant it will get the captives killed, and is sent away with the question whether he saw her face. When the cry goes up he turns toward the women at the ramada with the Spanish words already in his mouth.
-reveals: character: Elias's wish to see someone pay, and the warning it may have become.
+reveals: character: Elias's anger wants someone made to pay, at once and where he can see it
 status: locked
 -->
 
@@ -31,11 +31,12 @@ Inside the room somebody was speaking Comanche, and then the interpreter's Spani
 
 § whose-voice · chronicler · 1840-03/1882
 <!--
-where: Thalassia Archive; San Antonio
-present: CT-ELIAS, William Fisher, Muguara
-turn: No source settles when the shout came or whose it was, and Elias left no account.
+where: San Antonio; Monterey, 1882
+present: CT-CHRONICLER
+mentioned: CT-ELIAS, William Fisher, Muguara, McLeod, the Comanche woman, the Tejano teamster
+turn: The reader, who saw the words in Elias's mouth, learns that no record confirms the shout and that Elias never claimed it.
 synopsis: The Texan accounts disagree who moved first; the commissioners' report has no shout; a Comanche woman says someone called in Spanish to run for the river; only a Tejano teamster, forty years on, names a tall gringo boy who shouted and dragged him behind the trough. The count follows McLeod: thirty-five Penateka and seven Texans dead, twenty-nine jailed, one man away.
-reveals: culture: the school readers print a cleaned-up shout under the founder's name.
+reveals: culture: Pacifica's school readers print a cleaned-up shout under the founder's name
 cites: the Texan accounts; the commissioners' report of 20 March 1840; the Comanche woman's statement to the interpreter; a Tejano teamster's account in a Monterey paper, 1882
 status: locked
 -->
@@ -47,10 +48,10 @@ Sixty-five Penateka came into San Antonio that morning. Thirty-five of them died
 § linnville-ash · elias · 1840-03-19/1840-08
 <!--
 where: San Antonio; a wagon yard at Gonzales; the road along the Guadalupe
-present: CT-ELIAS
-turn: When the ash of Linnville falls, Elias folds the buckskin shirt away.
+present: CT-ELIAS, the wagon boss, the man at Gonzales
+turn: Told at Gonzales that the hill captives died for the council house, Elias puts the Penateka shirt away.
 synopsis: Elias remembers nothing more of the morning and tells the wagon boss a mule raised the lump behind his ear. In April he hears at Gonzales that the captives in the hills were killed, the Lockhart girl's sister among them, told as proof you cannot treat with them, and does not answer. In August ash from burned Linnville falls on the freight string, and he puts the shirt in the bottom of his pack.
-reveals: character: a consequence Elias cannot answer, put away in a shirt.
+reveals: character: Elias's first kept silence, about the blow behind his ear and about the captives' deaths
 status: locked
 -->
 

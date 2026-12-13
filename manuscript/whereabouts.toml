@@ -1,0 +1,37 @@
+# Where a person has to be, or cannot be, during a window, as canon or a source fixes it.
+#
+# This file is filled between outlining and drafting: before a scene with historical people is
+# drafted, their whereabouts for its dates are researched or checked against the CRs, and any
+# constraint found is pinned here, so that no later revision can break it. It is never seeded ahead.
+#
+#   person  registry ID
+#   when    as on a § line: 1835, 1835-11, 1845-11-06, 1834-11/1835-03
+#   at      the scene's `where` must name one of these, or
+#   not_at  the scene's `where` must name none of these (give one of the two)
+#   source  the CR, or the historical source, that fixes the pin (required)
+#   note    optional
+#
+# outline.py check: a scene with the person in `present` that lies wholly inside the window and breaks
+# the pin is an error; one that only overlaps the window is a warning. `outline.py characters CT-…`
+# shows the pins among the person's scenes.
+
+[[pin]]
+person = "CT-KIT-CARSON"
+when = "1834-11/1835-03"
+not_at = ["Taos"]
+source = "CR-108-R2 A3; Kit Carson's Own Story (ed. Grant, 1926), pp. 29–42"
+note = "The first of Elias's Taos winters. Carson is on the Big Snake; the Blackfeet shoot him in February 1835."
+
+[[pin]]
+person = "CT-KIT-CARSON"
+when = "1836-11/1837-03"
+not_at = ["Taos"]
+source = "CR-108-R2 A3; Kit Carson's Own Story (ed. Grant, 1926), pp. 29–42"
+note = "The third winter. Carson is on Powder River until April 1837. His one visit to Taos is in the middle of the second winter, 1835–36, and is not pinned."
+
+[[pin]]
+person = "CT-CASTRO"
+when = "1845-11-06"
+at = ["Sonoma"]
+source = "Bancroft, History of California IV, as cited in the CR-112 outline, C4"
+note = "On his tour of the north with Castillero, Castro hears the immigrants of the Sonoma and Napa valleys and lets them stay."

@@ -10,6 +10,7 @@ on:
       - "book-agent/revision/lint_canon.py"
       - "book-agent/revision/canon_facts.toml"
       - "book-agent/revision/character_registry.json"
+      - "book-agent/revision/change_requests.json"
       - ".github/workflows/pacifica-manuscript.yml"
   workflow_dispatch:
 

@@ -12,6 +12,8 @@ Usage:
   python3 tools/outline.py prune [--section SLUG]      # reveals and turns side by side
   python3 tools/outline.py timeline [--section SLUG]   # scenes in story time, by voice
   python3 tools/outline.py characters [CT-ID ...]      # where each person is, and their age
+  python3 tools/outline.py threads [--section SLUG]    # long-arc threads: open, and paid off where
+  python3 tools/outline.py affected CR-ID [...]         # chapters whose canon lists a CR or its amendments
   python3 tools/outline.py render [--edition reader|review] [--section SLUG]
 
 Standard library only.
@@ -30,12 +32,16 @@ ROOT = Path(__file__).resolve().parent.parent
 MS = ROOT / "manuscript"
 REGISTRY = ROOT / "book-agent" / "revision" / "character_registry.json"
 FACTS = ROOT / "book-agent" / "revision" / "canon_facts.toml"
+REGISTER = ROOT / "book-agent" / "revision" / "change_requests.json"
 
 STATUSES = ["stub", "drafted", "reviewed", "locked"]
 REVEAL_CATEGORIES = ["food", "culture", "technology", "architecture", "science", "economy",
-                     "alternate history", "character"]
+                     "institutions", "alternate history", "character"]
 REQUIRED = ["where", "present", "turn", "synopsis", "reveals", "status"]
-OPTIONAL = ["cites", "kind", "flashback", "target", "note"]
+OPTIONAL = ["mentioned", "cites", "kind", "flashback", "target", "note", "plants", "pays-off"]
+KINDS = ["main", "vignette", "bridge"]
+TURN_WORDS = 25  # house style: one shift in about 15-22 words; warn above this
+THREAD_SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 SCENE_LINE = re.compile(r"^§ ([a-z0-9]+(?:-[a-z0-9]+)*) · ([a-z0-9-]+) · (\S+)$")
 WORD = re.compile(r"[A-Za-zÀ-ÿĀ-žʻ'’-]+")
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -120,6 +126,23 @@ class Scene:
     def present(self):
         return [p.strip() for p in self.record.get("present", "").split(",") if p.strip()]
 
+    def mentioned(self):
+        return [p.strip() for p in self.record.get("mentioned", "").split(",") if p.strip()]
+
+    @property
+    def kind(self):
+        return self.record.get("kind", "main")
+
+    def plants(self):
+        return [p.strip() for p in self.record.get("plants", "").split(",") if p.strip()]
+
+    def pays_off(self):
+        return [p.strip() for p in self.record.get("pays-off", "").split(",") if p.strip()]
+
+    @property
+    def ref(self):
+        return f"{self.chapter.section.number}/{self.chapter.slug}/{self.id}"
+
     def reveal(self):
         cat, _, text = self.record.get("reveals", "").partition(":")
         return cat.strip(), text.strip()
@@ -162,7 +185,7 @@ def parse_record(lines, path, start_line, findings):
         if raw[:1] in (" ", "\t") and key:
             rec[key] += " " + raw.strip()
             continue
-        m = re.match(r"([a-z]+):\s*(.*)$", raw)
+        m = re.match(r"([a-z]+(?:-[a-z]+)*):\s*(.*)$", raw)
         if not m:
             findings.append(("error", f"{path}:{start_line + i}", f"record line not 'key: value': {raw!r}"))
             continue
@@ -243,6 +266,54 @@ def load_voices(ms: Path) -> dict:
     return out
 
 
+@dataclass
+class Pin:
+    """Where a person has to be (at) or cannot be (not_at) during a window, fixed by canon or a source."""
+    person: str
+    when_raw: str
+    at: list
+    not_at: list
+    source: str
+    note: str
+    n: int
+    start: tuple | None = None
+    end: tuple | None = None
+
+    def describe(self):
+        place = ("at " + " or ".join(self.at)) if self.at else ("not at " + " or ".join(self.not_at))
+        return f"{place} ({self.source})"
+
+    def breaks(self, where: str) -> bool:
+        w = where.lower()
+        if self.at and not any(a.lower() in w for a in self.at):
+            return True
+        return any(x.lower() in w for x in self.not_at)
+
+
+def load_pins(ms: Path, findings: list) -> list:
+    path = ms / "whereabouts.toml"
+    if not path.exists():
+        return []
+    where = str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path)
+    pins = []
+    for n, d in enumerate(load_toml(path, findings).get("pin", []), 1):
+        tag = f"{where} pin {n}"
+        pin = Pin(d.get("person", ""), d.get("when", ""), list(d.get("at", [])), list(d.get("not_at", [])),
+                  d.get("source", ""), d.get("note", ""), n)
+        for k in ("person", "when", "source"):
+            if not d.get(k):
+                findings.append(("error", tag, f"pin has no '{k}'"))
+        if bool(pin.at) == bool(pin.not_at):
+            findings.append(("error", tag, "a pin gives either 'at' or 'not_at', not both or neither"))
+        try:
+            pin.start, pin.end = parse_when(pin.when_raw)
+        except ValueError as e:
+            findings.append(("error", tag, str(e)))
+            continue
+        pins.append(pin)
+    return pins
+
+
 def load_book(ms: Path = MS):
     """Returns (structure, sections in reading order, findings)."""
     findings = []
@@ -283,8 +354,10 @@ def load_book(ms: Path = MS):
 
 # ---------------------------------------------------------------- checks
 
-def check(structure, sections, findings, registry_ids=None, facts=None, voices=None):
+def check(structure, sections, findings, registry_ids=None, facts=None, voices=None, pins=None, cr_ids=None):
     registry_ids = registry_ids if registry_ids is not None else load_registry_ids()
+    pins = pins if pins is not None else load_pins(MS, findings)
+    cr_ids = cr_ids if cr_ids is not None else load_cr_ids()
     facts = facts if facts is not None else load_facts()
     voices = voices if voices is not None else load_voices(MS)
     out = list(findings)
@@ -308,6 +381,9 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
             for k in ("dateline", "synopsis", "turn"):
                 if not ch.meta.get(k):
                     E(cp, f"front matter has no '{k}'")
+            for cr in ch.meta.get("canon", []):
+                if cr_ids and cr not in cr_ids:
+                    E(cp, f"canon: {cr} is not in change_requests.json")
             if ch.preamble and not all(l.startswith(">") or not l.strip() for l in ch.preamble.split("\n")):
                 E(cp, "text before the first § line (only an epigraph, as a > quote, may stand there)")
             if not ch.scenes:
@@ -339,7 +415,18 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
                     E(where, "a stub has no prose; set status: drafted")
                 if s.status in STATUSES[1:] and not s.prose.strip():
                     E(where, f"status '{s.status}' but no prose")
+                if s.kind not in KINDS:
+                    E(where, f"kind '{s.kind}' is not one of {', '.join(KINDS)}")
                 cat, text = s.reveal()
+                if cat == "none" and s.kind != "bridge":
+                    W(where, "reveals nothing: mark it 'kind: bridge' if it is a transition, or cut it")
+                if re.search(r"[.;!?]\s+\S", text.rstrip(".")):
+                    W(where, "reveals holds more than one clause (put milestones and plants in 'note')")
+                if len(WORD.findall(s.record.get("turn", ""))) > TURN_WORDS:
+                    W(where, f"turn is over {TURN_WORDS} words (one shift, about 15-22 words)")
+                for p in s.mentioned():
+                    if p.startswith("CT-") and p not in registry_ids:
+                        E(where, f"mentioned: {p} is not in character_registry.json")
                 if s.record.get("reveals") and cat not in REVEAL_CATEGORIES + ["none"]:
                     E(where, f"reveals category '{cat}' is not one of: {', '.join(REVEAL_CATEGORIES)}, or none")
                 if s.record.get("reveals") and not text:
@@ -375,6 +462,78 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
         wheres = {w for w, _ in xs}
         if len(wheres) > 1:
             W(xs[0][1], f"{p} is in {len(wheres)} places on {fmt_point(day)}: " + " | ".join(sorted(wheres)))
+    out += check_threads(sections)
+    out += check_pins(sections, pins, registry_ids)
+    return out
+
+
+def _span(start, end):
+    return _key(start), (_key(end, last=True) if end else (9999, 12, 31))
+
+
+def check_pins(sections, pins, registry_ids):
+    """A person present in a scene that falls in a pin's window must be where the pin says.
+    Error when the scene lies wholly inside the window; warning when it only overlaps it."""
+    out = []
+    for pin in pins:
+        if pin.person not in registry_ids:
+            out.append(("error", f"manuscript/whereabouts.toml pin {pin.n}", f"{pin.person} is not in character_registry.json"))
+    for s in all_scenes(sections):
+        if not s.start:
+            continue
+        s0, s1 = _span(s.start, s.end)
+        here = f"{s.chapter.path.relative_to(ROOT) if s.chapter.path.is_relative_to(ROOT) else s.chapter.path}:{s.line}"
+        for pin in pins:
+            if pin.person not in s.present() or not pin.start:
+                continue
+            p0, p1 = _span(pin.start, pin.end)
+            if s0 > p1 or p0 > s1 or not pin.breaks(s.record.get("where", "")):
+                continue
+            inside = p0 <= s0 and s1 <= p1
+            msg = (f"present: {pin.person} is pinned {pin.describe()} for {fmt_when(pin.start, pin.end)}"
+                   + ("" if inside else "; the scene overlaps that window, so check the day"))
+            out.append(("error" if inside else "warning", here, msg))
+    return out
+
+
+def threads_index(sections):
+    """Long-arc threads in reading order: slug -> (planting scene or None, [paying-off scenes])."""
+    idx = {}
+    for s in all_scenes(sections):
+        for t in s.plants():
+            idx.setdefault(t, [None, []])
+            if idx[t][0] is None:
+                idx[t][0] = s
+        for t in s.pays_off():
+            idx.setdefault(t, [None, []])[1].append(s)
+    return idx
+
+
+def check_threads(sections):
+    out, order, planted = [], {}, {}
+    sc = all_scenes(sections)
+    for i, s in enumerate(sc):
+        order[id(s)] = i
+    where = lambda s: f"{s.chapter.path.relative_to(ROOT) if s.chapter.path.is_relative_to(ROOT) else s.chapter.path}:{s.line}"
+    for s in sc:
+        for field_, slugs in (("plants", s.plants()), ("pays-off", s.pays_off())):
+            for t in slugs:
+                if not THREAD_SLUG.match(t):
+                    out.append(("error", where(s), f"{field_}: '{t}' is not a slug (lowercase words joined by hyphens)"))
+        for t in s.plants():
+            if t in planted:
+                out.append(("error", where(s), f"plants: '{t}' is already planted in {planted[t].ref}"))
+            else:
+                planted[t] = s
+        for t in set(s.plants()) & set(s.pays_off()):
+            out.append(("error", where(s), f"'{t}' is planted and paid off in the same scene"))
+    for s in sc:
+        for t in s.pays_off():
+            p = planted.get(t)
+            if p is None:
+                out.append(("error", where(s), f"pays-off: '{t}' is planted nowhere (cut, never written, or misspelt)"))
+            elif p is not s and order[id(p)] > order[id(s)]:
+                out.append(("error", where(s), f"pays-off: '{t}' is planted later in reading order, in {p.ref}"))
     return out
 
 
@@ -386,6 +545,14 @@ def load_registry_ids():
 def load_registry_names():
     data = json.loads(REGISTRY.read_text(encoding="utf-8"))
     return {p["id"]: p["display_name"] for p in data["people"]}
+
+
+def load_cr_ids():
+    try:
+        data = json.loads(REGISTER.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return set()
+    return {r["id"] for r in data.get("requests", []) if r.get("id")}
 
 
 def load_facts():
@@ -465,12 +632,29 @@ def cmd_report(structure, sections, findings, voices):
         parts = ", ".join(f"{voice_name(voices, v)} {100 * n / total:.0f}%" for v, n in sorted(w.items(), key=lambda x: -x[1]))
         print(f"- {sec.number} `{sec.slug}`: {parts}")
     print()
-    names = set()
+    seen = {}
     for s in sc:
-        names |= {p for p in s.present() if not p.startswith("CT-")}
-    if names:
-        print("## People on the page without a registry ID\n")
-        print(", ".join(sorted(names)) + "\n")
+        for p in s.present() + s.mentioned():
+            if not p.startswith("CT-") and not p.startswith("the "):
+                seen.setdefault(p, set()).add(s.chapter.section.slug)
+    if seen:
+        recurring = sorted(p for p, secs in seen.items() if len(secs) > 1)
+        print("## Names without a registry ID\n")
+        print("A name in two or more sections, or named in a CR, should get an ID; a one-section extra stays a name.\n")
+        if recurring:
+            print("- **In two or more sections:** " + ", ".join(recurring))
+        print("- **In one section:** " + ", ".join(sorted(p for p in seen if p not in recurring)) + "\n")
+    frame = [s for s in sc if "Thalassia Archive" in s.record.get("where", "")]
+    print("## Where the frame shows through\n")
+    print("Scenes whose `where` names the Thalassia Archive, that is, where the reading room of c. 2026 is on the page (CR-107 R7).\n")
+    for s in frame:
+        print(f"- `{s.chapter.section.number}/{s.chapter.slug}/{s.id}`")
+    print()
+    idx = threads_index(sections)
+    planted = [t for t, (p, _) in idx.items() if p]
+    open_ = [t for t in planted if not idx[t][1]]
+    print("## Threads\n")
+    print(f"{len(planted)} threads planted, {len(open_)} open; `outline.py threads` lists them.\n")
     errs = [f for f in findings if f[0] == "error"]
     warns = [f for f in findings if f[0] == "warning"]
     print(f"## Findings: {len(errs)} errors, {len(warns)} warnings\n")
@@ -478,21 +662,62 @@ def cmd_report(structure, sections, findings, voices):
         print(f"- **{lvl}** `{where}`: {msg}")
 
 
-def cmd_prune(sections, voices):
+def thread_cell(s, idx):
+    """What cutting this scene would break: its plants with their payoffs, its payoffs with their plant."""
+    parts = []
+    for t in s.plants():
+        pays = idx.get(t, [None, []])[1]
+        parts.append(f"plants `{t}`: " + (", ".join(f"`{p.ref}`" for p in pays) if pays else "open"))
+    for t in s.pays_off():
+        p = idx.get(t, [None, []])[0]
+        parts.append(f"pays off `{t}` from " + (f"`{p.ref}`" if p else "nowhere"))
+    return "; ".join(parts)
+
+
+def cmd_prune(sections, voices, idx=None):
+    idx = idx if idx is not None else threads_index(sections)
     print("# Prune sheet\n")
     print("Each section's scenes grouped by what they reveal, with their turns. A scene that shows nothing "
-          "another has not, and turns nothing, is a candidate to cut; the decision is the author's.\n")
+          "another has not, and turns nothing, is a candidate to cut; the decision is the author's. The threads "
+          "column shows what a cut would break: the scenes that pay off what this one plants, and the plant of "
+          "what it pays off.\n")
     for sec in sections:
         print(f"## {sec.number} {sec.meta.get('title', '')} (`{sec.slug}`)\n")
-        print("| Reveals | Scene | Voice | Words | What it reveals | Turn |")
-        print("|---|---|---|---|---|---|")
+        print("| Reveals | Scene | Voice | Words | What it reveals | Turn | Threads |")
+        print("|---|---|---|---|---|---|---|")
         order = ["none"] + REVEAL_CATEGORIES
-        rows = sorted(all_scenes([sec]), key=lambda s: (order.index(s.reveal()[0]) if s.reveal()[0] in order else 99))
+        scenes = all_scenes([sec])
+        bridges = [s for s in scenes if s.kind == "bridge"]
+        rows = sorted((s for s in scenes if s.kind != "bridge"),
+                      key=lambda s: (order.index(s.reveal()[0]) if s.reveal()[0] in order else 99))
         for s in rows:
             cat, text = s.reveal()
             flag = "**none**" if cat == "none" else cat
-            print(f"| {flag} | `{s.chapter.slug}/{s.id}` | {voice_name(voices, s.voice)} | {s.words:,} | {text} | {s.record.get('turn', '')} |")
+            print(f"| {flag} | `{s.chapter.slug}/{s.id}` | {voice_name(voices, s.voice)} | {s.words:,} | {text} | {s.record.get('turn', '')} | {thread_cell(s, idx)} |")
         print()
+        if bridges:
+            print("Bridges (transitions, not cut candidates): " + ", ".join(
+                f"`{s.chapter.slug}/{s.id}` ({s.words} words)" + (f", {thread_cell(s, idx)}" if thread_cell(s, idx) else "")
+                for s in bridges) + "\n")
+
+
+def cmd_threads(sections, idx):
+    """The ledger: threads planted in these sections, open first, then paid off."""
+    secs = {sec.slug for sec in sections}
+    rows = [(t, p, pays) for t, (p, pays) in idx.items() if p and p.chapter.section.slug in secs]
+    open_ = [r for r in rows if not r[2]]
+    paid = [r for r in rows if r[2]]
+    print("# Threads\n")
+    print(f"{len(rows)} threads planted, {len(open_)} open, {len(paid)} paid off.\n")
+    print("## Open\n")
+    print("Planted and not yet paid off in any scene, stubs included. Each is owed somewhere ahead.\n")
+    for t, p, _ in open_:
+        note = p.record.get("note", "")
+        print(f"- `{t}`: planted in `{p.ref}`" + (f". {note}" if note else ""))
+    print("\n## Paid off\n")
+    for t, p, pays in paid:
+        print(f"- `{t}`: `{p.ref}` → " + ", ".join(f"`{x.ref}`" for x in pays))
+    print()
 
 
 def cmd_timeline(sections, voices):
@@ -505,24 +730,55 @@ def cmd_timeline(sections, voices):
               f"`{s.chapter.section.number}/{s.chapter.slug}/{s.id}` | {s.record.get('where', '')} |")
 
 
-def cmd_characters(sections, ids):
+def cmd_characters(sections, ids, pins=()):
     names, facts = load_registry_names(), load_facts()
     sc = [s for s in all_scenes(sections) if s.start]
-    people = ids or sorted({p for s in sc for p in s.present() if p.startswith("CT-")})
+    people = ids or sorted({p for s in sc for p in s.present() + s.mentioned() if p.startswith("CT-")}
+                           | {pin.person for pin in pins})
     print("# Character tracks\n")
+    print("Scenes and pins (manuscript/whereabouts.toml) in story order.\n")
     for p in people:
         f = facts.get(p, {})
         print(f"## {p}: {names.get(p, '(not in registry)')}\n")
-        for s in sorted((s for s in sc if p in s.present()), key=lambda s: _key(s.start)):
-            if s.voice == "chronicler":
-                print(f"- {fmt_when(s.start, s.end)}: written about in `{s.chapter.slug}/{s.id}` (Chronicler)")
+        rows = []
+        for s in (s for s in sc if p in s.present() + s.mentioned()):
+            if p not in s.present():
+                rows.append((_key(s.start), f"- {fmt_when(s.start, s.end)}: mentioned in `{s.chapter.slug}/{s.id}`"))
                 continue
             age = ""
             if f.get("born"):
                 a = s.start[0] - f["born"]
                 age = f", age {'about ' if f.get('born_approx') else ''}{a}" if a >= 0 else ""
-            print(f"- {fmt_when(s.start, s.end)}{age}: `{s.chapter.slug}/{s.id}`, {s.record.get('where', '')}")
+            rows.append((_key(s.start), f"- {fmt_when(s.start, s.end)}{age}: `{s.chapter.slug}/{s.id}`, {s.record.get('where', '')}"))
+        for pin in pins:
+            if pin.person == p and pin.start:
+                rows.append((_key(pin.start), f"- {fmt_when(pin.start, pin.end)}: **pinned** {pin.describe()}"
+                             + (f". {pin.note}" if pin.note else "")))
+        for _, line in sorted(rows, key=lambda r: r[0]):
+            print(line)
         print()
+
+
+def cmd_affected(sections, crs):
+    """Chapters whose front-matter canon names a CR or, for a base CR, any of its amendments (CR-108 → CR-108-R2)."""
+    print("# Chapters that rest on " + ", ".join(crs) + "\n")
+    hits = []
+    for sec in sections:
+        for ch in sec.chapters:
+            got = [c for c in ch.meta.get("canon", [])
+                   if any(c == cr or (re.fullmatch(r"CR-\d+", cr) and c.startswith(cr + "-R")) for cr in crs)]
+            if got:
+                hits.append((sec, ch, got))
+    if not hits:
+        print("None.")
+        return
+    print("| Chapter | Status | Locked | Through |")
+    print("|---|---|---|---|")
+    for sec, ch, got in hits:
+        print(f"| {sec.number} `{sec.slug}/{ch.slug}` | {ch.status} | {ch.meta.get('locked', '')} | {', '.join(got)} |")
+    locked = [h for h in hits if h[1].meta.get("locked")]
+    if locked:
+        print(f"\n{len(locked)} locked: a change to these CRs reopens them only on the author's word (manuscript/AGENTS.md).")
 
 
 def cmd_render(structure, sections, edition, voices):
@@ -567,18 +823,22 @@ def main(argv=None):
     sub.add_parser("check")
     o = sub.add_parser("outline")
     o.add_argument("--level", default="chapter", choices=["book", "movement", "section", "chapter", "scene"])
-    for name in ("outline", "report", "prune", "timeline", "render"):
+    for name in ("outline", "report", "prune", "timeline", "render", "threads"):
         p = o if name == "outline" else sub.add_parser(name)
         p.add_argument("--section", help="only this section's slug")
         if name == "render":
             p.add_argument("--edition", default="reader", choices=["reader", "review"])
     c = sub.add_parser("characters")
     c.add_argument("ids", nargs="*")
+    a = sub.add_parser("affected")
+    a.add_argument("crs", nargs="+", metavar="CR-ID")
     args = ap.parse_args(argv)
 
     structure, sections, findings = load_book()
     voices = load_voices(MS)
-    findings = check(structure, sections, findings, voices=voices)
+    pins = load_pins(MS, findings)
+    findings = check(structure, sections, findings, voices=voices, pins=pins)
+    idx = threads_index(sections)  # over the whole book, before any --section filter
     if getattr(args, "section", None):
         sections = [s for s in sections if s.slug == args.section]
         if not sections:
@@ -596,11 +856,15 @@ def main(argv=None):
     elif args.cmd == "report":
         cmd_report(structure, sections, findings, voices)
     elif args.cmd == "prune":
-        cmd_prune(sections, voices)
+        cmd_prune(sections, voices, idx)
     elif args.cmd == "timeline":
         cmd_timeline(sections, voices)
     elif args.cmd == "characters":
-        cmd_characters(sections, args.ids)
+        cmd_characters(sections, args.ids, pins)
+    elif args.cmd == "affected":
+        cmd_affected(sections, args.crs)
+    elif args.cmd == "threads":
+        cmd_threads(sections, idx)
     elif args.cmd == "render":
         cmd_render(structure, sections, args.edition, voices)
     return 0
