@@ -172,7 +172,7 @@ Settled: US spelling in every voice; Veracruz; Paso del Norte; one name for a pl
 
 Settled at G1 (the author took the recommendations, with his change to San Carlos):
 
-| Thing | Recommendation | Why |
+| Thing | Settled | Why |
 |---|---|---|
 | The town on the bay | **Yerba Buena** until its renaming in January 1847, San Francisco after | what everyone called it in 1844–46 |
 | Sutter's place | **Sutter's Fort** in narration; New Helvetia only in documents and in Sutter's mouth | canon uses both (L227, L273); one name in the voice, the other for a reason |
