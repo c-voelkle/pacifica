@@ -55,7 +55,7 @@ From the review and decision rounds of 8–13 December (memory and the CRs' Deci
 - **Legends**: no official source spreads one about Elias; the Republic's sources tolerate and ignore them (9 Dec).
 - **The tic** "it works, don't do it again" runs against Pacifica's ethos (11 Dec): no line of that kind.
 - **People** are introduced at first mention (Larkin, Benton and the like; 10 Dec).
-- **Every jump** in point of view, layer or time inside a scene gets a visible break, `* * *` (13 Dec).
+- **Every jump** in point of view, layer, or time the prose does not bridge is a visible break (13 Dec): it opens a new scene, and the build draws the break at its § line; `* * *` is never typed (`manuscript/AGENTS.md`).
 - **The early chapters** need the most care: weakness there loses readers before the stronger parts come (9 Dec).
 
 ## 2. The cast
