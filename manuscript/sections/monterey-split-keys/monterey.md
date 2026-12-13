@@ -1,6 +1,6 @@
 +++
 dateline = "Sutter's Fort, Monterey and La Brea · September to December 1844"
-synopsis = """Caleb takes Sutter's wine and a rifleman's place, and the two friends part for the first time since Texas. Elias finds Monterey's fort hollow and its governor unfed, counts the column out of town and rides alone to the rebels, where a colonel who does not want the fight tests one statement of his and never another."""
+synopsis = """Caleb takes Sutter's wine and a rifleman's place, and the two friends part for the first time since Texas. Elias finds Monterey's fort hollow and its governor unfed, counts the column out of town and rides alone to the rebels, where their new colonel tests one statement of his and never another."""
 turn = """Elias trades being right early for a patron, and Caleb is on the other side of the country's quarrel."""
 canon = ["CR-108", "CR-110", "CR-111", "CR-112"]
 mode = "pov"
@@ -45,7 +45,7 @@ status: stub
 where: the hill above the Monterey road; the night ride round the column; the rebels' camp in the cañada at La Brea near San Juan Bautista
 present: CT-ELIAS, CT-CASTRO, de la Torre, two lancers, a vaquero, a rider
 mentioned: CT-MICHELTORENA, CT-WILLIAM-HARTNELL, CT-CALEB
-turn: Castro checks one statement, finds the ford as the boy said, and never checks another of his reports.
+turn: Castro checks one statement, finds the ford as Elias said, and never checks another of his reports.
 synopsis: Against Hartnell's word Elias counts Micheltorena's column out of Monterey by files and rides round it alone, four days after the proclamation. At La Brea he is held four hours under guard by the horse lines until Castro, wet from the Tulares and newly told by boys that he commands their rising, hears the count, the road and the conclusion: the governor need not be fought, because he cannot be fed, and will treat on the eighth day. Castro sends a rider to the lower ford of the Pájaro; at first light the water is at the hub.
 reveals: character: he gives the conclusion first, to a proud man, and leaves unsaid what he has seen in him
 build: Enters on the hill above the road with the column below, counting by files. Particulars: the proclamation four days old in his head; the horse lines and the two lancers through four hours of rain; the rider coming back at first light with the water at the hub. Stops on Castro saying nothing about the ford and having his horse brought.

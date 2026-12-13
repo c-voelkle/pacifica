@@ -1,6 +1,6 @@
 +++
 dateline = "Encino, the Los Angeles River and Monterey · February to April 1845"
-synopsis = """Caleb has marched south with Sutter's riflemen, and Elias comes to their fires from the other camp. Caleb gets the riflemen's real fear; next day Elias brings it up the gulch, fetches the one man who can answer it off his hill, and interprets him, leaving out a sentence. In the spring Elias's arithmetic frees Sutter, Alvarado gives Castro the credit, and Caleb tells Sutter who spoke for him."""
+synopsis = """Caleb has marched south with Sutter's riflemen, and Elias comes to their fires from the other camp. Caleb gets the riflemen's real fear; next day Elias brings it up the gulch, fetches the one man who can answer it off his hill, and interprets him, leaving out a sentence. In the spring Elias's arithmetic frees Sutter, Elias lets Castro take the credit on Alvarado's advice, and Caleb tells Sutter who spoke for him."""
 turn = """Elias learns he can find the sentence armed men are waiting for, and Caleb has given up his league to let him."""
 canon = ["CR-108", "CR-111", "CR-112"]
 mode = "pov"
