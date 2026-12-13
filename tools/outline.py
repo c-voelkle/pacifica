@@ -12,6 +12,7 @@ Usage:
   python3 tools/outline.py prune [--section SLUG]      # reveals and turns side by side
   python3 tools/outline.py timeline [--section SLUG]   # scenes in story time, by voice
   python3 tools/outline.py characters [CT-ID ...]      # where each person is, and their age
+  python3 tools/outline.py threads [--section SLUG]    # long-arc threads: open, and paid off where
   python3 tools/outline.py render [--edition reader|review] [--section SLUG]
 
 Standard library only.
@@ -35,9 +36,10 @@ STATUSES = ["stub", "drafted", "reviewed", "locked"]
 REVEAL_CATEGORIES = ["food", "culture", "technology", "architecture", "science", "economy",
                      "institutions", "alternate history", "character"]
 REQUIRED = ["where", "present", "turn", "synopsis", "reveals", "status"]
-OPTIONAL = ["mentioned", "cites", "kind", "flashback", "target", "note"]
+OPTIONAL = ["mentioned", "cites", "kind", "flashback", "target", "note", "plants", "pays-off"]
 KINDS = ["main", "vignette", "bridge"]
 TURN_WORDS = 25  # house style: one shift in about 15-22 words; warn above this
+THREAD_SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 SCENE_LINE = re.compile(r"^§ ([a-z0-9]+(?:-[a-z0-9]+)*) · ([a-z0-9-]+) · (\S+)$")
 WORD = re.compile(r"[A-Za-zÀ-ÿĀ-žʻ'’-]+")
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -129,6 +131,16 @@ class Scene:
     def kind(self):
         return self.record.get("kind", "main")
 
+    def plants(self):
+        return [p.strip() for p in self.record.get("plants", "").split(",") if p.strip()]
+
+    def pays_off(self):
+        return [p.strip() for p in self.record.get("pays-off", "").split(",") if p.strip()]
+
+    @property
+    def ref(self):
+        return f"{self.chapter.section.number}/{self.chapter.slug}/{self.id}"
+
     def reveal(self):
         cat, _, text = self.record.get("reveals", "").partition(":")
         return cat.strip(), text.strip()
@@ -171,7 +183,7 @@ def parse_record(lines, path, start_line, findings):
         if raw[:1] in (" ", "\t") and key:
             rec[key] += " " + raw.strip()
             continue
-        m = re.match(r"([a-z]+):\s*(.*)$", raw)
+        m = re.match(r"([a-z]+(?:-[a-z]+)*):\s*(.*)$", raw)
         if not m:
             findings.append(("error", f"{path}:{start_line + i}", f"record line not 'key: value': {raw!r}"))
             continue
@@ -395,6 +407,48 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
         wheres = {w for w, _ in xs}
         if len(wheres) > 1:
             W(xs[0][1], f"{p} is in {len(wheres)} places on {fmt_point(day)}: " + " | ".join(sorted(wheres)))
+    out += check_threads(sections)
+    return out
+
+
+def threads_index(sections):
+    """Long-arc threads in reading order: slug -> (planting scene or None, [paying-off scenes])."""
+    idx = {}
+    for s in all_scenes(sections):
+        for t in s.plants():
+            idx.setdefault(t, [None, []])
+            if idx[t][0] is None:
+                idx[t][0] = s
+        for t in s.pays_off():
+            idx.setdefault(t, [None, []])[1].append(s)
+    return idx
+
+
+def check_threads(sections):
+    out, order, planted = [], {}, {}
+    sc = all_scenes(sections)
+    for i, s in enumerate(sc):
+        order[id(s)] = i
+    where = lambda s: f"{s.chapter.path.relative_to(ROOT) if s.chapter.path.is_relative_to(ROOT) else s.chapter.path}:{s.line}"
+    for s in sc:
+        for field_, slugs in (("plants", s.plants()), ("pays-off", s.pays_off())):
+            for t in slugs:
+                if not THREAD_SLUG.match(t):
+                    out.append(("error", where(s), f"{field_}: '{t}' is not a slug (lowercase words joined by hyphens)"))
+        for t in s.plants():
+            if t in planted:
+                out.append(("error", where(s), f"plants: '{t}' is already planted in {planted[t].ref}"))
+            else:
+                planted[t] = s
+        for t in set(s.plants()) & set(s.pays_off()):
+            out.append(("error", where(s), f"'{t}' is planted and paid off in the same scene"))
+    for s in sc:
+        for t in s.pays_off():
+            p = planted.get(t)
+            if p is None:
+                out.append(("error", where(s), f"pays-off: '{t}' is planted nowhere (cut, never written, or misspelt)"))
+            elif p is not s and order[id(p)] > order[id(s)]:
+                out.append(("error", where(s), f"pays-off: '{t}' is planted later in reading order, in {p.ref}"))
     return out
 
 
@@ -503,6 +557,11 @@ def cmd_report(structure, sections, findings, voices):
     for s in frame:
         print(f"- `{s.chapter.section.number}/{s.chapter.slug}/{s.id}`")
     print()
+    idx = threads_index(sections)
+    planted = [t for t, (p, _) in idx.items() if p]
+    open_ = [t for t in planted if not idx[t][1]]
+    print("## Threads\n")
+    print(f"{len(planted)} threads planted, {len(open_)} open; `outline.py threads` lists them.\n")
     errs = [f for f in findings if f[0] == "error"]
     warns = [f for f in findings if f[0] == "warning"]
     print(f"## Findings: {len(errs)} errors, {len(warns)} warnings\n")
@@ -510,14 +569,29 @@ def cmd_report(structure, sections, findings, voices):
         print(f"- **{lvl}** `{where}`: {msg}")
 
 
-def cmd_prune(sections, voices):
+def thread_cell(s, idx):
+    """What cutting this scene would break: its plants with their payoffs, its payoffs with their plant."""
+    parts = []
+    for t in s.plants():
+        pays = idx.get(t, [None, []])[1]
+        parts.append(f"plants `{t}`: " + (", ".join(f"`{p.ref}`" for p in pays) if pays else "open"))
+    for t in s.pays_off():
+        p = idx.get(t, [None, []])[0]
+        parts.append(f"pays off `{t}` from " + (f"`{p.ref}`" if p else "nowhere"))
+    return "; ".join(parts)
+
+
+def cmd_prune(sections, voices, idx=None):
+    idx = idx if idx is not None else threads_index(sections)
     print("# Prune sheet\n")
     print("Each section's scenes grouped by what they reveal, with their turns. A scene that shows nothing "
-          "another has not, and turns nothing, is a candidate to cut; the decision is the author's.\n")
+          "another has not, and turns nothing, is a candidate to cut; the decision is the author's. The threads "
+          "column shows what a cut would break: the scenes that pay off what this one plants, and the plant of "
+          "what it pays off.\n")
     for sec in sections:
         print(f"## {sec.number} {sec.meta.get('title', '')} (`{sec.slug}`)\n")
-        print("| Reveals | Scene | Voice | Words | What it reveals | Turn |")
-        print("|---|---|---|---|---|---|")
+        print("| Reveals | Scene | Voice | Words | What it reveals | Turn | Threads |")
+        print("|---|---|---|---|---|---|---|")
         order = ["none"] + REVEAL_CATEGORIES
         scenes = all_scenes([sec])
         bridges = [s for s in scenes if s.kind == "bridge"]
@@ -526,11 +600,31 @@ def cmd_prune(sections, voices):
         for s in rows:
             cat, text = s.reveal()
             flag = "**none**" if cat == "none" else cat
-            print(f"| {flag} | `{s.chapter.slug}/{s.id}` | {voice_name(voices, s.voice)} | {s.words:,} | {text} | {s.record.get('turn', '')} |")
+            print(f"| {flag} | `{s.chapter.slug}/{s.id}` | {voice_name(voices, s.voice)} | {s.words:,} | {text} | {s.record.get('turn', '')} | {thread_cell(s, idx)} |")
         print()
         if bridges:
             print("Bridges (transitions, not cut candidates): " + ", ".join(
-                f"`{s.chapter.slug}/{s.id}` ({s.words} words)" for s in bridges) + "\n")
+                f"`{s.chapter.slug}/{s.id}` ({s.words} words)" + (f", {thread_cell(s, idx)}" if thread_cell(s, idx) else "")
+                for s in bridges) + "\n")
+
+
+def cmd_threads(sections, idx):
+    """The ledger: threads planted in these sections, open first, then paid off."""
+    secs = {sec.slug for sec in sections}
+    rows = [(t, p, pays) for t, (p, pays) in idx.items() if p and p.chapter.section.slug in secs]
+    open_ = [r for r in rows if not r[2]]
+    paid = [r for r in rows if r[2]]
+    print("# Threads\n")
+    print(f"{len(rows)} threads planted, {len(open_)} open, {len(paid)} paid off.\n")
+    print("## Open\n")
+    print("Planted and not yet paid off in any scene, stubs included. Each is owed somewhere ahead.\n")
+    for t, p, _ in open_:
+        note = p.record.get("note", "")
+        print(f"- `{t}`: planted in `{p.ref}`" + (f". {note}" if note else ""))
+    print("\n## Paid off\n")
+    for t, p, pays in paid:
+        print(f"- `{t}`: `{p.ref}` → " + ", ".join(f"`{x.ref}`" for x in pays))
+    print()
 
 
 def cmd_timeline(sections, voices):
@@ -605,7 +699,7 @@ def main(argv=None):
     sub.add_parser("check")
     o = sub.add_parser("outline")
     o.add_argument("--level", default="chapter", choices=["book", "movement", "section", "chapter", "scene"])
-    for name in ("outline", "report", "prune", "timeline", "render"):
+    for name in ("outline", "report", "prune", "timeline", "render", "threads"):
         p = o if name == "outline" else sub.add_parser(name)
         p.add_argument("--section", help="only this section's slug")
         if name == "render":
@@ -617,6 +711,7 @@ def main(argv=None):
     structure, sections, findings = load_book()
     voices = load_voices(MS)
     findings = check(structure, sections, findings, voices=voices)
+    idx = threads_index(sections)  # over the whole book, before any --section filter
     if getattr(args, "section", None):
         sections = [s for s in sections if s.slug == args.section]
         if not sections:
@@ -634,11 +729,13 @@ def main(argv=None):
     elif args.cmd == "report":
         cmd_report(structure, sections, findings, voices)
     elif args.cmd == "prune":
-        cmd_prune(sections, voices)
+        cmd_prune(sections, voices, idx)
     elif args.cmd == "timeline":
         cmd_timeline(sections, voices)
     elif args.cmd == "characters":
         cmd_characters(sections, args.ids)
+    elif args.cmd == "threads":
+        cmd_threads(sections, idx)
     elif args.cmd == "render":
         cmd_render(structure, sections, args.edition, voices)
     return 0

@@ -80,17 +80,20 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | `status` | always | `stub` → `drafted` → `reviewed` → `locked` |
 | `flashback` | optional | `yes` lets a POV scene go back in time |
 | `kind` | optional | `main` (the default), `vignette` or `bridge` (a short transition; the prune sheet lists bridges apart) |
-| `note` | optional | plants and payoffs across sections, first appearances, anything that is not the turn or the reveal |
+| `note` | optional | what a thread is and where it is meant to pay off, first appearances, anything that is not the turn or the reveal |
+| `plants` | optional | slugs of long-arc threads this scene starts (`flag-rule, big-bar-gold`); each thread is planted once |
+| `pays-off` | optional | slugs of threads this scene pays off, inverts or settles; the plant must come earlier in reading order |
 | `target` | optional | a word target for a stub |
 
 ### House style for records (author, 13 December 2026)
 
 1. **`turn` is one irreversible shift**, about 15–22 words (the check warns above 25), and it does not repeat the synopsis. A Chronicler scene's turn says what the passage changes for the reader: the illusion it punctures, the later file it links to, or the silence it exposes. Never merely "the sources disagree" or "the papers cannot tell".
-2. **`reveals` is one clause.** Milestones ("first appearance of the archive") and plants go in `note`. `character` is kept for a new, load-bearing trait, habit or rule not shown before, never a restatement of the plot. No two scenes in a section lean on the same reveal. Nine categories (the author's eight and `institutions`, added 13 December 2026, 17:58): law, treaties, courts, writs, offices and official papers → institutions; credit, tax, prices and trade → economy; press, schools, customs and manners → culture; what the divergence changes in the world's events → alternate history.
+2. **`reveals` is one clause.** Milestones ("first appearance of the archive") go in `note`, plants in `plants` (rule 7). `character` is kept for a new, load-bearing trait, habit or rule not shown before, never a restatement of the plot. No two scenes in a section lean on the same reveal. Nine categories (the author's eight and `institutions`, added 13 December 2026, 17:58): law, treaties, courts, writs, offices and official papers → institutions; credit, tax, prices and trade → economy; press, schools, customs and manners → culture; what the divergence changes in the world's events → alternate history.
 3. **`present` and `mentioned` are kept apart** (see the table). The checks run ages and deaths on `present` only.
 4. **`where` names the Thalassia Archive only when the reading room of c. 2026 is on the page** (CR-107 R7); otherwise it lists the historical places the passage covers. The report lists those scenes as the places where the frame shows through.
 5. **`kind: bridge`** marks a genuine short transition, so the prune sheet keeps it apart from scenes to cut. A bridge may reveal `none`; any other scene that reveals nothing is flagged.
-6. **Registry IDs:** a person who recurs across two or more sections, or who is named in a CR, gets a `CT-` ID (through the registry's own process); a one-section extra stays a plain name. The report lists names without IDs in those two groups. Long-arc plants go in `note`.
+6. **Registry IDs:** a person who recurs across two or more sections, or who is named in a CR, gets a `CT-` ID (through the registry's own process); a one-section extra stays a plain name. The report lists names without IDs in those two groups.
+7. **Threads** (author, 13 December 2026, 18:23): a scene that starts something a later scene must answer names it in `plants` with a short slug, and the answering scene names the same slug in `pays-off`. A thread is planted once; a scene that only mentions it again records nothing; a thread may be paid off more than once (the flag rule in 1862–63 and inverted at the Altai siding in 1921). Tag only what a reader would miss if it were cut: threads that cross sections, or that the `note` already records. The check fails a payoff with no plant, a payoff that comes before its plant in reading order, a thread planted twice, and a slug that is not lowercase words joined by hyphens. A planted thread with no payoff yet is not an error: `outline.py threads` lists it as open, and a stub may carry the payoff ahead of drafting. The prune sheet's threads column shows what each cut would break.
 
 A **stub** is a § line and its record with no prose under it. Stubs are the outline: write them ahead of drafting, and drafting fills them in. A chapter's status is its lowest scene's.
 
@@ -107,5 +110,5 @@ python3 book-agent/revision/voice_check.py manuscript/sections/<slug>   # each v
 python3 book-agent/revision/lint_canon.py                         # dates, ages and IDs against canon (chapters included)
 ```
 
-- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `timeline`, `characters CT-…`, and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `timeline`, `characters CT-…`, and `render --edition reader|review` (the review edition labels every scene with its voice and time).
 - A CR that changes a fact (`cr_facts.py preview`) now also lists the chapter passages that still state the old value.

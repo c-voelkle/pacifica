@@ -15,6 +15,7 @@ turn: Elias goes down the grass without an order, costing Cantúa's life; de la 
 synopsis: Elias leads twelve dismounted lancers up the wash behind Ynitia to the shelf above the Bears, on the plan he argued at the fence. The volley works, but thinking the Bears are breaking for their horses he goes down the open grass he had refused to let the troop ride, and the lancers follow him into the Bears' fire before de la Torre's charge breaks them. Cantúa dies dragging the wounded Caleb to the corral; the Republic's star hangs over the dead, and Elias begins the report in his head.
 reveals: alternate history: the Republic of California fights under Alvarado's red star, proclaimed in Spanish and English
 note: The report he begins here, and its silence about the slope, returns with the Puʻuloa dispatches (1.3.2).
+plants: slope-silence
 status: locked
 -->
 
@@ -48,6 +49,7 @@ synopsis: Cantúa is buried at San Rafael, the first name on the Roll of Deeds t
 reveals: culture: the Pacific Companies still read the Roll of Deeds aloud in 1922, Cantúa's name first
 cites: Elias's report to Monterey, 1846, filed with the Puʻuloa dispatches; the Roll of Deeds
 note: First appearance of the archive, not yet named ('this archive'). The box links Olompali to Puʻuloa (1.3.2).
+plants: roll-of-deeds, puuloa-box
 status: locked
 -->
 

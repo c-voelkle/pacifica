@@ -21,6 +21,7 @@ synopsis: The Chronicler assembles the founder's childhood from a tax roll, a ca
 reveals: institutions: the state the boy will found examines every child it can find
 cites: the Franklin tax roll; a St. Louis caravan ledger, 1826; Hannah Thorne's letters; the Hartford trader's journal; the Taos parish book
 note: The Chronicler's distance from his subject first shows ('The site is farmland now'). The Colonel's January 1847 and the French letter are promised 'in their place'.
+plants: colonel-january, french-letter
 status: locked
 -->
 
@@ -40,6 +41,7 @@ turn: Elias finds sea fossils high above Missouri and forgets the generals; the 
 synopsis: Elias shuts the Plutarch on his thumb rather than read Theseus again, and the Colonel takes him to read the pueblo as Vauban would. Elias puts six-pounders on the bench; the Colonel asks who carries them and on what water, and talks of the Trinity, the spoiled cornmeal and two generals who would not dig. On a ledge Elias finds his Missouri fossil rings in the gray rock and argues for more than six thousand years; the Colonel wants what he sees, not what he wishes.
 reveals: science: the age of the earth read in the strata, against the preachers' six thousand years
 note: The quartermaster's question, 'on what water?', returns at Camp Resolution.
+plants: on-what-water
 status: locked
 -->
 <!-- placement waiver: the 61-word opener of the next paragraph is the author's choice (12 Dec 2026, 23:45) -->
@@ -60,6 +62,7 @@ synopsis: The one account of the second winter is Carson's letter of 1847, dicta
 reveals: culture: the founder's Taos childhood survives in a copy kept in a Frémont letter-book
 cites: Jessie Frémont's letter-book copy of Carson's letter, June 1847; Carson's dictated account, 1856; the Dacier Plutarch, volume II, accessioned 1931; Reuben's account book
 note: The frame shows through: the reading room, and Thalassia's place on windward Oʻahu (the rain off Kāneʻohe Bay). The letter's original pays off in Jessie's interchapter (June 1847).
+plants: carsons-letter
 status: locked
 -->
 
@@ -81,6 +84,7 @@ turn: Elias sees Turley's mark on a staved keg in a silent camp; his father call
 synopsis: Elias loads Turley's kegs onto the packsaddles. East of Bent's the string passes a camp of twenty lodges after a whiskey trade: an old woman beaten, a child that does not cry, a dead fire and a staved keg with Turley's T in a ring. His father will not look, and says every trader on the river deals at Turley's.
 reveals: economy: robes bought for whiskey, seen from the camp that paid for them
 note: Plants the spirits article of the treaties of 1851–52 (CR-076).
+plants: spirits-article
 status: locked
 -->
 

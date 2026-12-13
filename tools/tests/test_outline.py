@@ -178,6 +178,37 @@ class StyleTest(unittest.TestCase):
         self.assertTrue(any("more than one clause" in m for m in warns))
 
 
+class ThreadTest(unittest.TestCase):
+    """plants / pays-off: one plant per thread, paid off later in reading order."""
+
+    def threads(self, first, second):
+        body = GOOD.replace("status: drafted\n-->\n\nHis", first + "status: drafted\n-->\n\nHis")
+        body = body.replace("status: drafted\n-->\n\nReuben", second + "status: drafted\n-->\n\nReuben")
+        return run_check(body)
+
+    def test_plant_then_payoff_is_clean_and_listed(self):
+        errs, secs = self.threads("plants: the-note, open-end\n", "pays-off: the-note\n")
+        self.assertEqual(errs, [])
+        idx = outline.threads_index(secs)
+        self.assertEqual([s.id for s in idx["the-note"][1]], ["note"])
+        self.assertEqual(idx["open-end"][1], [])
+        self.assertIn("1.1.1/one/note", outline.thread_cell(secs[0].chapters[0].scenes[0], idx))
+
+    def test_orphan_and_reverse_order(self):
+        errs, _ = self.threads("pays-off: the-note\n", "")
+        self.assertTrue(any("planted nowhere" in e for e in errs))
+        errs, _ = self.threads("pays-off: the-note\n", "plants: the-note\n")
+        self.assertTrue(any("planted later in reading order" in e for e in errs))
+
+    def test_twice_planted_same_scene_and_bad_slug(self):
+        errs, _ = self.threads("plants: the-note\n", "plants: the-note\n")
+        self.assertTrue(any("already planted" in e for e in errs))
+        errs, _ = self.threads("plants: x\npays-off: x\n", "")
+        self.assertTrue(any("same scene" in e for e in errs))
+        errs, _ = self.threads("plants: Flag_Rule\n", "")
+        self.assertTrue(any("not a slug" in e for e in errs))
+
+
 class RenderTest(unittest.TestCase):
     def test_reader_edition_draws_breaks_and_hides_records(self):
         d = build(GOOD)

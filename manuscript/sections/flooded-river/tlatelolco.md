@@ -15,6 +15,7 @@ turn: Elias confesses the shout might have been his; Caleb answers with Dodge, a
 synopsis: In the convent prison Elias talks Spanish in his sleep, telling someone to wait. In May he tells Caleb flatly about the Council House and the shout that might have been his. Caleb answers with the Dodge–Leavenworth march of 1834, where the Colonel talked for days and a captive boy came back with no price asked. On Santa Anna's saint's day Pruett takes his paper for the Veracruz ships; Elias and Caleb give theirs back.
 reveals: character: Caleb's memory of Dodge's parley, where the colonel talked for days and kept his pistols on
 note: Seed of the flag rule (CR-108-R1); it returns in 1862–63 and at the Altai siding in 1921.
+plants: flag-rule
 status: locked
 -->
 
@@ -81,6 +82,7 @@ turn: Elias spreads the old king's map and finds the coast running off the sheet
 synopsis: Elias weighs in the quicksilver and keeps the book: nearly two marks lost for every mark of silver, and old men called azogados whose hands shake. In January the arriero Florencio tells of the American commodore who took Monterey by mistake and gave it back; Elias asks the distance and the guns. That night he spreads the administrator's map of New Spain, where the coast runs off the sheet past Monterey, until the administrator rolls it up.
 reveals: technology: the patio process, and what its quicksilver costs in men
 note: Jones at Monterey (1842) and Elias's questions about the fort plant the Californias.
+plants: monterey-fort
 status: locked
 -->
 
@@ -121,6 +123,7 @@ turn: Elias writes Ortiz 1828 · Placerita 1842 on the Plutarch's last flyleaf.
 synopsis: Mateo Quiroz comes down from the hills with a goose quill of gold dust from the Placerita above San Fernando, found on wild-onion roots in 1842 and worked out in two years. Elias asks what the gravel looked like and what rock lies north; nobody has been there. Remembering the Colonel's hands for the old bench and the new, he writes the two placers small on the flyleaf.
 reveals: science: gold goes downhill and waits on the old bench above the creek
 note: Pays off at Upper Big Bar in October 1847, with Mateo Quiroz.
+plants: big-bar-gold
 status: locked
 -->
 

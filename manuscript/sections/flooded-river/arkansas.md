@@ -53,6 +53,7 @@ turn: Merritt, whose nose Elias broke, takes the Thornes in without looking at h
 synopsis: Elias comes up from the creek to the house burning, the deputy taking the Bible under the writ and his mother keeping the papers. Merritt comes, takes the papers and offers a room and corn for the winter, to Hannah and not to Elias. Abigail runs the house, feeds him and sews the Plutarch's leaves back; Merritt buys the Bible back at the sale; Elias reads Lycurgus: the young man who put out his eye made a friend, and the oath kept by never coming back.
 reveals: institutions: Missouri's writ of 1837 takes even the family Bible, which Merritt buys back at the sheriff's sale
 note: Elias takes two rules from Lycurgus: make a friend of your assailant; bind your laws and leave. Abigail's 'Eli' and the sewn Plutarch return in Sacramento, 1850.
+plants: lycurgus-friend, lycurgus-oath, sewn-plutarch
 status: locked
 -->
 
@@ -76,6 +77,7 @@ synopsis: Abigail's papers record her father's deathbed wish that she marry the 
 reveals: character: Abigail Merritt, the source for the fire and the wish, writes what she needs to have been said
 cites: Abigail Merritt's papers
 note: Plants Abigail for Sacramento, 1850, and Silas's conception (1851).
+plants: merritts-wish
 status: locked
 -->
 
