@@ -1,0 +1,610 @@
+#!/usr/bin/env python3
+"""Read the manuscript (manuscript/) and print its outline, reports and editions, or check it.
+
+The scene records are the outline: every scene opens with a § line and a record, and an
+unwritten scene is a record with no prose under it (a stub). See manuscript/AGENTS.md.
+
+Usage:
+  python3 tools/outline.py check                       # exit 1 on any error
+  python3 tools/outline.py outline [--level LEVEL] [--section SLUG]
+        LEVEL: book | movement | section | chapter | scene (default: chapter)
+  python3 tools/outline.py report [--section SLUG]     # progress, POV share, findings
+  python3 tools/outline.py prune [--section SLUG]      # reveals and turns side by side
+  python3 tools/outline.py timeline [--section SLUG]   # scenes in story time, by voice
+  python3 tools/outline.py characters [CT-ID ...]      # where each person is, and their age
+  python3 tools/outline.py render [--edition reader|review] [--section SLUG]
+
+Standard library only.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import tomllib
+from dataclasses import dataclass, field
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+MS = ROOT / "manuscript"
+REGISTRY = ROOT / "book-agent" / "revision" / "character_registry.json"
+FACTS = ROOT / "book-agent" / "revision" / "canon_facts.toml"
+
+STATUSES = ["stub", "drafted", "reviewed", "locked"]
+REVEAL_CATEGORIES = ["food", "culture", "technology", "architecture", "science", "economy",
+                     "alternate history", "character"]
+REQUIRED = ["where", "present", "turn", "synopsis", "reveals", "status"]
+OPTIONAL = ["cites", "kind", "flashback", "target", "note"]
+SCENE_LINE = re.compile(r"^§ ([a-z0-9]+(?:-[a-z0-9]+)*) · ([a-z0-9-]+) · (\S+)$")
+WORD = re.compile(r"[A-Za-zÀ-ÿĀ-žʻ'’-]+")
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
+          "September", "October", "November", "December"]
+ROMAN = ["I", "II", "III", "IV", "V", "VI"]
+
+
+# ---------------------------------------------------------------- dates
+
+def _point(s: str):
+    if s == "?":
+        return None
+    m = re.fullmatch(r"(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?", s)
+    if not m:
+        raise ValueError(f"bad date {s!r}")
+    y, mo, d = (int(x) if x else None for x in m.groups())
+    if mo is not None and not 1 <= mo <= 12 or d is not None and not 1 <= d <= 31:
+        raise ValueError(f"bad date {s!r}")
+    return (y, mo, d)
+
+
+def parse_when(s: str):
+    """'1846-06-24', '1835', '1841-06/1841-08', '1837/?' -> (start, end); end None if open."""
+    a, _, b = s.partition("/")
+    start = _point(a)
+    if start is None:
+        raise ValueError(f"a scene's time must have a start: {s!r}")
+    end = _point(b) if b else start
+    if end is not None and _key(end, last=True) < _key(start):
+        raise ValueError(f"ends before it starts: {s!r}")
+    return start, end
+
+
+def _key(p, last=False):
+    y, m, d = p
+    return (y, m if m is not None else (12 if last else 1), d if d is not None else (31 if last else 1))
+
+
+def fmt_point(p):
+    if p is None:
+        return "onward"
+    y, m, d = p
+    if d:
+        return f"{d} {MONTHS[m - 1]} {y}"
+    if m:
+        return f"{MONTHS[m - 1]} {y}"
+    return str(y)
+
+
+def fmt_when(start, end):
+    if end == start:
+        return fmt_point(start)
+    if end is None:
+        return f"{fmt_point(start)} onward"
+    if start[0] == end[0] and start[1] and end[1] and not start[2] and not end[2]:
+        return f"{MONTHS[start[1] - 1]}–{MONTHS[end[1] - 1]} {start[0]}"
+    return f"{fmt_point(start)}–{fmt_point(end)}"
+
+
+# ---------------------------------------------------------------- model
+
+@dataclass
+class Scene:
+    id: str
+    voice: str
+    when_raw: str
+    record: dict
+    prose: str
+    line: int
+    chapter: "Chapter" = None
+    start: tuple | None = None
+    end: tuple | None = None
+
+    @property
+    def words(self) -> int:
+        return count_words(self.prose)
+
+    @property
+    def status(self) -> str:
+        return self.record.get("status", "")
+
+    def present(self):
+        return [p.strip() for p in self.record.get("present", "").split(",") if p.strip()]
+
+    def reveal(self):
+        cat, _, text = self.record.get("reveals", "").partition(":")
+        return cat.strip(), text.strip()
+
+
+@dataclass
+class Chapter:
+    slug: str
+    path: Path
+    meta: dict
+    preamble: str
+    scenes: list
+    section: "Section" = None
+    number: int = 0
+
+    @property
+    def status(self):
+        st = [s.status for s in self.scenes if s.status in STATUSES]
+        return min(st, key=STATUSES.index) if st else "stub"
+
+
+@dataclass
+class Section:
+    slug: str
+    meta: dict
+    chapters: list
+    number: str = ""
+    book: dict = field(default_factory=dict)
+    movement: dict = field(default_factory=dict)
+
+
+def count_words(text: str) -> int:
+    text = re.sub(r"<!--.*?-->", " ", text, flags=re.S)
+    return len(WORD.findall(text.replace("*", "")))
+
+
+def parse_record(lines, path, start_line, findings):
+    rec, key = {}, None
+    for i, raw in enumerate(lines):
+        if raw[:1] in (" ", "\t") and key:
+            rec[key] += " " + raw.strip()
+            continue
+        m = re.match(r"([a-z]+):\s*(.*)$", raw)
+        if not m:
+            findings.append(("error", f"{path}:{start_line + i}", f"record line not 'key: value': {raw!r}"))
+            continue
+        key, val = m.groups()
+        if key in rec:
+            findings.append(("error", f"{path}:{start_line + i}", f"field '{key}' given twice"))
+        rec[key] = val.strip()
+    return rec
+
+
+def parse_chapter(path: Path, findings: list) -> Chapter:
+    text = path.read_text(encoding="utf-8")
+    meta = {}
+    m = re.match(r"\+\+\+\n(.*?)\n\+\+\+\n", text, re.S)
+    body_offset = 0
+    if m:
+        try:
+            meta = tomllib.loads(m.group(1))
+        except tomllib.TOMLDecodeError as e:
+            findings.append(("error", str(path), f"front matter: {e}"))
+        body_offset = m.group(0).count("\n")
+        text = text[m.end():]
+    else:
+        findings.append(("error", str(path), "no front matter (+++ … +++)"))
+    lines = text.split("\n")
+    scenes, preamble, i = [], [], 0
+    cur = None
+    while i < len(lines):
+        ln = lines[i]
+        lineno = body_offset + i + 1
+        if ln.startswith("§"):
+            sm = SCENE_LINE.match(ln.rstrip())
+            if not sm:
+                findings.append(("error", f"{path}:{lineno}", f"bad § line: {ln!r} (want '§ slug · voice · when')"))
+                i += 1
+                continue
+            rec_lines = []
+            if i + 1 < len(lines) and lines[i + 1].strip() == "<!--":
+                j = i + 2
+                while j < len(lines) and lines[j].strip() != "-->":
+                    rec_lines.append(lines[j])
+                    j += 1
+                if j == len(lines):
+                    findings.append(("error", f"{path}:{lineno}", "record not closed with -->"))
+                rec = parse_record(rec_lines, path, body_offset + i + 3, findings)
+                i = j + 1
+            else:
+                findings.append(("error", f"{path}:{lineno}", "§ line not followed by a record (<!-- … -->)"))
+                rec = {}
+                i += 1
+            cur = Scene(sm.group(1), sm.group(2), sm.group(3), rec, "", lineno)
+            scenes.append(cur)
+            continue
+        if cur is None:
+            preamble.append(ln)
+        else:
+            cur.prose += ln + "\n"
+        i += 1
+    for s in scenes:
+        s.prose = s.prose.strip("\n")
+    return Chapter(path.stem, path, meta, "\n".join(preamble).strip("\n"), scenes)
+
+
+def load_toml(path: Path, findings: list) -> dict:
+    try:
+        return tomllib.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        findings.append(("error", str(path), "missing"))
+    except tomllib.TOMLDecodeError as e:
+        findings.append(("error", str(path), str(e)))
+    return {}
+
+
+def load_voices(ms: Path) -> dict:
+    out = {}
+    for p in sorted((ms / "style" / "voices").glob("*.toml")):
+        out[p.stem] = tomllib.loads(p.read_text(encoding="utf-8"))
+    return out
+
+
+def load_book(ms: Path = MS):
+    """Returns (structure, sections in reading order, findings)."""
+    findings = []
+    structure = load_toml(ms / "structure.toml", findings)
+    sections, placed = [], set()
+    for bi, book in enumerate(structure.get("book", []), 1):
+        chap_no = 0
+        for mi, mov in enumerate(book.get("movement", []), 1):
+            for si, slug in enumerate(mov.get("sections", []), 1):
+                if slug in placed:
+                    findings.append(("error", "manuscript/structure.toml", f"section '{slug}' listed twice"))
+                placed.add(slug)
+                d = ms / "sections" / slug
+                meta = load_toml(d / "section.toml", findings)
+                sec = Section(slug, meta, [], f"{bi}.{mi}.{si}", book, mov)
+                for cslug in meta.get("chapters", []):
+                    p = d / f"{cslug}.md"
+                    if not p.exists():
+                        findings.append(("error", str(d / "section.toml"), f"chapter '{cslug}' has no file {p.name}"))
+                        continue
+                    ch = parse_chapter(p, findings)
+                    chap_no += 1
+                    ch.section, ch.number = sec, chap_no
+                    for s in ch.scenes:
+                        s.chapter = ch
+                    sec.chapters.append(ch)
+                listed = set(meta.get("chapters", []))
+                for p in sorted(d.glob("*.md")):
+                    if p.stem not in listed and p.name != "notes.md" and p.stem != "outline":
+                        findings.append(("error", str(p), "chapter file not listed in section.toml"))
+                sections.append(sec)
+    if (ms / "sections").is_dir():
+        for d in sorted((ms / "sections").iterdir()):
+            if d.is_dir() and d.name not in placed:
+                findings.append(("warning", str(d), "section folder not placed in structure.toml"))
+    return structure, sections, findings
+
+
+# ---------------------------------------------------------------- checks
+
+def check(structure, sections, findings, registry_ids=None, facts=None, voices=None):
+    registry_ids = registry_ids if registry_ids is not None else load_registry_ids()
+    facts = facts if facts is not None else load_facts()
+    voices = voices if voices is not None else load_voices(MS)
+    out = list(findings)
+    E = lambda where, msg: out.append(("error", where, msg))
+    W = lambda where, msg: out.append(("warning", where, msg))
+    for book in structure.get("book", []):
+        if not book.get("synopsis"):
+            W("manuscript/structure.toml", f"book '{book.get('id')}' has no synopsis yet")
+        for mov in book.get("movement", []):
+            if mov.get("sections") and not mov.get("synopsis"):
+                W("manuscript/structure.toml", f"movement '{mov.get('id')}' has sections but no synopsis yet")
+    places = {}
+    for sec in sections:
+        sp = f"manuscript/sections/{sec.slug}/section.toml"
+        for k in ("title", "synopsis", "turn", "chapters"):
+            if not sec.meta.get(k):
+                E(sp, f"section.toml has no '{k}'")
+        seen = {}
+        for ch in sec.chapters:
+            cp = str(ch.path.relative_to(ROOT)) if ch.path.is_relative_to(ROOT) else str(ch.path)
+            for k in ("dateline", "synopsis", "turn"):
+                if not ch.meta.get(k):
+                    E(cp, f"front matter has no '{k}'")
+            if ch.preamble and not all(l.startswith(">") or not l.strip() for l in ch.preamble.split("\n")):
+                E(cp, "text before the first § line (only an epigraph, as a > quote, may stand there)")
+            if not ch.scenes:
+                E(cp, "no scenes (every chapter opens with a § line)")
+            last_pov = None
+            for s in ch.scenes:
+                where = f"{cp}:{s.line}"
+                if s.id in seen:
+                    E(where, f"scene id '{s.id}' already used in {seen[s.id]}")
+                seen[s.id] = ch.slug
+                if s.voice not in voices:
+                    E(where, f"voice '{s.voice}' has no profile in manuscript/style/voices/")
+                try:
+                    s.start, s.end = parse_when(s.when_raw)
+                except ValueError as e:
+                    E(where, str(e))
+                for k in REQUIRED:
+                    if not s.record.get(k):
+                        E(where, f"record has no '{k}'")
+                for k in s.record:
+                    if k not in REQUIRED + OPTIONAL:
+                        E(where, f"unknown record field '{k}'")
+                layer = voices.get(s.voice, {}).get("layer")
+                if layer == "chronicler" and not s.record.get("cites"):
+                    E(where, "a Chronicler scene cites its sources ('cites')")
+                if s.status and s.status not in STATUSES:
+                    E(where, f"status '{s.status}' is not one of {', '.join(STATUSES)}")
+                if s.status == "stub" and s.prose.strip():
+                    E(where, "a stub has no prose; set status: drafted")
+                if s.status in STATUSES[1:] and not s.prose.strip():
+                    E(where, f"status '{s.status}' but no prose")
+                cat, text = s.reveal()
+                if s.record.get("reveals") and cat not in REVEAL_CATEGORIES + ["none"]:
+                    E(where, f"reveals category '{cat}' is not one of: {', '.join(REVEAL_CATEGORIES)}, or none")
+                if s.record.get("reveals") and not text:
+                    E(where, "reveals needs a line after the category")
+                if ch.meta.get("locked") and s.status != "locked":
+                    E(where, "chapter is locked but this scene is not")
+                for pat, msg in ((r"^\* \* \*\s*$", "a literal * * * (the build draws breaks; open a scene instead)"),
+                                 (r"^#{1,6} ", "a heading inside a chapter (titles and datelines live in front matter)"),
+                                 (r"<!-- (layer|pov|year):", "an old layer/pov/year marker (the § line replaces it)")):
+                    if re.search(pat, s.prose, re.M):
+                        E(where, f"prose contains {msg}")
+                for p in s.present():
+                    if p.startswith("CT-"):
+                        if p not in registry_ids:
+                            E(where, f"present: {p} is not in character_registry.json")
+                        elif s.start and layer == "pov":
+                            f = facts.get(p, {})
+                            slack = 1 if f.get("born_approx") else 0
+                            endy = s.end[0] if s.end else 9999
+                            if f.get("born") and endy < f["born"] - slack:
+                                E(where, f"present: {p} is born in {f['born']}, after this scene")
+                            if f.get("died") and s.start[0] > f["died"]:
+                                E(where, f"present: {p} died in {f['died']}, before this scene")
+                            if s.start == s.end and s.start[2]:
+                                places.setdefault((p, s.start), []).append((s.record.get("where", ""), where))
+                if s.start and layer == "pov":
+                    if last_pov and _key(s.start) < _key(last_pov.start) and s.record.get("flashback", "") not in ("yes", "true"):
+                        E(where, f"POV time runs back from '{last_pov.id}' ({last_pov.when_raw}); mark the record 'flashback: yes' if meant")
+                    last_pov = s
+                if s.status == "locked" and not ch.meta.get("locked"):
+                    W(where, "scene is locked but its chapter has no 'locked' date")
+    for (p, day), xs in places.items():
+        wheres = {w for w, _ in xs}
+        if len(wheres) > 1:
+            W(xs[0][1], f"{p} is in {len(wheres)} places on {fmt_point(day)}: " + " | ".join(sorted(wheres)))
+    return out
+
+
+def load_registry_ids():
+    data = json.loads(REGISTRY.read_text(encoding="utf-8"))
+    return {p["id"] for p in data["people"]}
+
+
+def load_registry_names():
+    data = json.loads(REGISTRY.read_text(encoding="utf-8"))
+    return {p["id"]: p["display_name"] for p in data["people"]}
+
+
+def load_facts():
+    data = tomllib.loads(FACTS.read_text(encoding="utf-8"))
+    return {p["id"]: p for p in data.get("person", [])}
+
+
+# ---------------------------------------------------------------- outputs
+
+def all_scenes(sections):
+    return [s for sec in sections for ch in sec.chapters for s in ch.scenes]
+
+
+def voice_name(voices, v):
+    return voices.get(v, {}).get("name", v)
+
+
+def cmd_outline(structure, sections, level, voices):
+    levels = ["book", "movement", "section", "chapter", "scene"]
+    depth = levels.index(level)
+    by_slug = {s.slug: s for s in sections}
+    print(f"# {structure.get('title', 'Pacifica')}: outline\n")
+    for bi, book in enumerate(structure.get("book", []), 1):
+        print(f"## Book {ROMAN[bi - 1]}: {book.get('title', '')} ({book.get('span', '')})\n")
+        print((book.get("synopsis") or "*Synopsis not yet written.*") + "\n")
+        if depth < 1:
+            continue
+        for mi, mov in enumerate(book.get("movement", []), 1):
+            print(f"### Part {bi}.{mi}" + (f": {mov['title']}" if mov.get("title") else "") + "\n")
+            if mov.get("synopsis"):
+                print(mov["synopsis"] + "\n")
+            if depth < 2:
+                continue
+            for slug in mov.get("sections", []):
+                sec = by_slug.get(slug)
+                if not sec:
+                    continue
+                words = sum(s.words for s in all_scenes([sec]))
+                print(f"#### {sec.number} {sec.meta.get('title', '')} (`{slug}`, {words:,} words)\n")
+                print(sec.meta.get("synopsis", "") + "\n")
+                print(f"**Turn:** {sec.meta.get('turn', '')}\n")
+                if depth < 3:
+                    continue
+                for ch in sec.chapters:
+                    print(f"- **Chapter {ch.number}** (`{ch.slug}`, {ch.status}) *{ch.meta.get('dateline', '')}*  ")
+                    print(f"  {ch.meta.get('synopsis', '')}  ")
+                    print(f"  **Turn:** {ch.meta.get('turn', '')}")
+                    if depth >= 4:
+                        for s in ch.scenes:
+                            when = fmt_when(s.start, s.end) if s.start else s.when_raw
+                            print(f"  - `{s.id}` · {voice_name(voices, s.voice)} · {when} · {s.words:,} words  ")
+                            print(f"    {s.record.get('turn', '')}")
+                print()
+
+
+def cmd_report(structure, sections, findings, voices):
+    print("# Manuscript report\n")
+    print("| Section | Chapters | Scenes | " + " | ".join(STATUSES) + " | Words |")
+    print("|---|---|---|" + "---|" * len(STATUSES) + "---|")
+    tot = {k: 0 for k in STATUSES}
+    for sec in sections:
+        sc = all_scenes([sec])
+        counts = {k: sum(s.status == k for s in sc) for k in STATUSES}
+        for k in STATUSES:
+            tot[k] += counts[k]
+        print(f"| {sec.number} `{sec.slug}` | {len(sec.chapters)} | {len(sc)} | "
+              + " | ".join(str(counts[k]) for k in STATUSES) + f" | {sum(s.words for s in sc):,} |")
+    sc = all_scenes(sections)
+    print(f"| **All** | {sum(len(s.chapters) for s in sections)} | {len(sc)} | "
+          + " | ".join(str(tot[k]) for k in STATUSES) + f" | {sum(s.words for s in sc):,} |\n")
+    print("## Share of words by voice\n")
+    for sec in sections:
+        w = {}
+        for s in all_scenes([sec]):
+            w[s.voice] = w.get(s.voice, 0) + s.words
+        total = sum(w.values()) or 1
+        parts = ", ".join(f"{voice_name(voices, v)} {100 * n / total:.0f}%" for v, n in sorted(w.items(), key=lambda x: -x[1]))
+        print(f"- {sec.number} `{sec.slug}`: {parts}")
+    print()
+    names = set()
+    for s in sc:
+        names |= {p for p in s.present() if not p.startswith("CT-")}
+    if names:
+        print("## People on the page without a registry ID\n")
+        print(", ".join(sorted(names)) + "\n")
+    errs = [f for f in findings if f[0] == "error"]
+    warns = [f for f in findings if f[0] == "warning"]
+    print(f"## Findings: {len(errs)} errors, {len(warns)} warnings\n")
+    for lvl, where, msg in errs + warns:
+        print(f"- **{lvl}** `{where}`: {msg}")
+
+
+def cmd_prune(sections, voices):
+    print("# Prune sheet\n")
+    print("Each section's scenes grouped by what they reveal, with their turns. A scene that shows nothing "
+          "another has not, and turns nothing, is a candidate to cut; the decision is the author's.\n")
+    for sec in sections:
+        print(f"## {sec.number} {sec.meta.get('title', '')} (`{sec.slug}`)\n")
+        print("| Reveals | Scene | Voice | Words | What it reveals | Turn |")
+        print("|---|---|---|---|---|---|")
+        order = ["none"] + REVEAL_CATEGORIES
+        rows = sorted(all_scenes([sec]), key=lambda s: (order.index(s.reveal()[0]) if s.reveal()[0] in order else 99))
+        for s in rows:
+            cat, text = s.reveal()
+            flag = "**none**" if cat == "none" else cat
+            print(f"| {flag} | `{s.chapter.slug}/{s.id}` | {voice_name(voices, s.voice)} | {s.words:,} | {text} | {s.record.get('turn', '')} |")
+        print()
+
+
+def cmd_timeline(sections, voices):
+    print("# Timeline (story time)\n")
+    print("| When | Voice | Scene | Where |")
+    print("|---|---|---|---|")
+    sc = [s for s in all_scenes(sections) if s.start]
+    for s in sorted(sc, key=lambda s: _key(s.start)):
+        print(f"| {fmt_when(s.start, s.end)} | {voice_name(voices, s.voice)} | "
+              f"`{s.chapter.section.number}/{s.chapter.slug}/{s.id}` | {s.record.get('where', '')} |")
+
+
+def cmd_characters(sections, ids):
+    names, facts = load_registry_names(), load_facts()
+    sc = [s for s in all_scenes(sections) if s.start]
+    people = ids or sorted({p for s in sc for p in s.present() if p.startswith("CT-")})
+    print("# Character tracks\n")
+    for p in people:
+        f = facts.get(p, {})
+        print(f"## {p}: {names.get(p, '(not in registry)')}\n")
+        for s in sorted((s for s in sc if p in s.present()), key=lambda s: _key(s.start)):
+            if s.voice == "chronicler":
+                print(f"- {fmt_when(s.start, s.end)}: written about in `{s.chapter.slug}/{s.id}` (Chronicler)")
+                continue
+            age = ""
+            if f.get("born"):
+                a = s.start[0] - f["born"]
+                age = f", age {'about ' if f.get('born_approx') else ''}{a}" if a >= 0 else ""
+            print(f"- {fmt_when(s.start, s.end)}{age}: `{s.chapter.slug}/{s.id}`, {s.record.get('where', '')}")
+        print()
+
+
+def cmd_render(structure, sections, edition, voices):
+    by_slug = {s.slug: s for s in sections}
+    print(f"# {structure.get('title', 'Pacifica')}\n")
+    for bi, book in enumerate(structure.get("book", []), 1):
+        secs = [by_slug[x] for m in book.get("movement", []) for x in m.get("sections", []) if x in by_slug]
+        if not secs:
+            continue
+        print(f"# Book {ROMAN[bi - 1]}: {book.get('title', '')}\n")
+        for mi, mov in enumerate(book.get("movement", []), 1):
+            msecs = [by_slug[x] for x in mov.get("sections", []) if x in by_slug]
+            if not msecs:
+                continue
+            print(f"## Part {mi}" + (f": {mov['title']}" if mov.get("title") else "") + "\n")
+            for sec in msecs:
+                if edition == "review":
+                    print(f"<!-- section {sec.number} {sec.slug}: {sec.meta.get('title', '')} -->\n")
+                for ch in sec.chapters:
+                    print(f"### Chapter {ch.number}\n")
+                    print(f"*{ch.meta.get('dateline', '')}*\n")
+                    if ch.preamble:
+                        print(ch.preamble + "\n")
+                    for k, s in enumerate(ch.scenes):
+                        if k:
+                            print("* * *\n")
+                        if edition == "review":
+                            when = fmt_when(s.start, s.end) if s.start else s.when_raw
+                            layer = voices.get(s.voice, {}).get("layer", "")
+                            label = voice_name(voices, s.voice) + (", POV" if layer == "pov" else "")
+                            print(f"**[{s.id} · {label} · {when}]**\n")
+                        prose = s.prose if edition == "review" else re.sub(r"\n?<!--.*?-->\n?", "\n", s.prose, flags=re.S).strip("\n")
+                        if prose:
+                            print(prose + "\n")
+                        elif edition == "review":
+                            print(f"*(stub)* {s.record.get('synopsis', '')}\n")
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("check")
+    o = sub.add_parser("outline")
+    o.add_argument("--level", default="chapter", choices=["book", "movement", "section", "chapter", "scene"])
+    for name in ("outline", "report", "prune", "timeline", "render"):
+        p = o if name == "outline" else sub.add_parser(name)
+        p.add_argument("--section", help="only this section's slug")
+        if name == "render":
+            p.add_argument("--edition", default="reader", choices=["reader", "review"])
+    c = sub.add_parser("characters")
+    c.add_argument("ids", nargs="*")
+    args = ap.parse_args(argv)
+
+    structure, sections, findings = load_book()
+    voices = load_voices(MS)
+    findings = check(structure, sections, findings, voices=voices)
+    if getattr(args, "section", None):
+        sections = [s for s in sections if s.slug == args.section]
+        if not sections:
+            ap.error(f"no section '{args.section}' in structure.toml")
+    if args.cmd == "check":
+        errs = [f for f in findings if f[0] == "error"]
+        for lvl, where, msg in findings:
+            print(f"{lvl.upper():7} {where}: {msg}")
+        n = len(all_scenes(sections))
+        print(f"{'FAIL' if errs else 'OK'}: {len(sections)} sections, {n} scenes, "
+              f"{len(errs)} errors, {len(findings) - len(errs)} warnings")
+        return 1 if errs else 0
+    if args.cmd == "outline":
+        cmd_outline(structure, sections, args.level, voices)
+    elif args.cmd == "report":
+        cmd_report(structure, sections, findings, voices)
+    elif args.cmd == "prune":
+        cmd_prune(sections, voices)
+    elif args.cmd == "timeline":
+        cmd_timeline(sections, voices)
+    elif args.cmd == "characters":
+        cmd_characters(sections, args.ids)
+    elif args.cmd == "render":
+        cmd_render(structure, sections, args.edition, voices)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

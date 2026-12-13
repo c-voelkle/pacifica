@@ -21,6 +21,10 @@ After a substantial draft or before adoption, run one review in a fresh context:
 9. `book-agent/revision/approved_change_index.md` — **generated** change-list and chronology, not story prose.
 10. `book-agent/manuscript_chaptered.md`, `book-agent/beats.json`, `book-agent/character_bible.json`, `book-agent/bible.md`, `book-agent/concept.txt` — first-draft sources, potentially superseded by approved canon.
 
+## The manuscript
+
+The novel's text lives in `manuscript/` (author's decisions of 13 December 2026): `structure.toml` orders the books, movements and sections; each section folder holds one file per chapter, and every scene in a chapter opens with a § line (`§ slug · voice · when`) and a record (where, present, turn, synopsis, reveals, cites, status). Drafters follow `manuscript/AGENTS.md`. Chapter 1.1.1 (r18, locked) is `manuscript/sections/flooded-river/`, six chapter files and twenty-two scenes. What CR-107 and the macro outline call a chapter (1.1.1) is a **section** here, a planning unit readers do not see; what the Project document called its scenes are the chapters. Every change of voice, and every cut in time or place the prose does not bridge, opens a scene and so a visible break, which the build draws. CR-107's wording is not yet amended for these terms. `lint_canon.py` and `cr_facts.py preview` read the chapters, `voice_check.py` reads the § lines and the profiles in `manuscript/style/voices/`, and `preflight.py --integration` runs `tools/outline.py check`.
+
 ## Mandatory on author approval
 
 - Revise the **actual narrative prose** in `master_storyline.md`, including knock-on effects across later sections, **before** calling it integrated. Never merely write a new entry saying the old material will be changed. Don't fill unresolved decisions with unsupported inventions.

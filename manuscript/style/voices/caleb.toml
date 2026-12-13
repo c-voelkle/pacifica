@@ -1,0 +1,13 @@
+# Caleb Vance in the point-of-view layer (CR-108-R2: Caleb's own profile).
+name = "Caleb Vance"
+layer = "pov"
+character = "CT-CALEB"
+profile = """Close third person. Short paratactic sentences; people and animals, not ground and systems; dry humor. Elias is "the boy" until Caleb says his name. None of Elias's words of reckoning."""
+
+[targets]
+"share_sent_over_40w_%" = [2, 5]
+"sent_len_mean" = [13, 17]
+"share_sent_under_8w_%" = [25, 60]
+"which_per_1k" = [0, 1]
+"seemed_perhaps_per_1k" = [0, 1.5]
+"elias_words_per_1k" = [0, 0]
