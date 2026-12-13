@@ -1,0 +1,80 @@
+# How a section is built
+
+The procedure for every section of the trilogy (author, 13 December 2026, 22:32), first used for 1.1.2. It exists because 1.1.1 reached quality late: scenes went through 8 to 11 drafts, and 13 more revisions followed its first lock, almost all from a decision or a fact settled after prose existed. Each stage below settles one of those before the prose. `manuscript/AGENTS.md` holds the drafting rules this file refers to.
+
+Six stages and four gates. At a gate the author decides the stage before it, so a change of mind never reaches back further than one stage. Between gates, everything is checked by script and reviewed before it reaches the author.
+
+| Stage | Output | Gate |
+|---|---|---|
+| 1. The brief | `sections/<slug>/brief.md` | G1: the author reads the brief and decides its open questions |
+| 2. Scene records | chapter files in stubs | G2: the author approves, cuts or moves scenes |
+| 3. Research | `sections/<slug>/research.md`, pins in `whereabouts.toml` | none, unless a canon conflict needs the author |
+| 4. Drafting | prose, chapter by chapter | G3: the author reads chapter 1 before the rest is drafted |
+| 5. Checks and review | one consolidated fix list, applied | none |
+| 6. The lock | `locked` in the chapters, `notes.md`, any canon amendment | G4: the author reads the whole section |
+
+The author reads at each gate in a review doc generated from the repository; at G4 the scene records sit in a second tab.
+
+## Stage 1: the brief
+
+`brief.md` governs canon, cast, voices and conventions for the section. It stays lean: citations with one-line summaries, not quoted passages, so that G1 is a short read. It holds:
+
+1. **Canon** for the section's span, cited by line (`L224 ("...")`) or CR section: the master storyline and every CR and amendment the section rests on.
+2. **The cast:** everyone who can appear, with registry ID, age in each year, whereabouts canon already fixes, and who must stay off the page.
+3. **The handover** from the previous section: open threads due here (`outline.py threads`), what the POV characters know and carry.
+4. **Voices and layers:** the profiles in `style/voices/`, and the layer rules (the Chronicler renders only what a source gives him; sensory detail lives in POV scenes).
+5. **Conventions:** US spelling, the house names, and the names this section needs settled once.
+6. **Open questions:** every canon gap or tension the section touches, each with a recommendation. The author decides them at G1; nothing open goes into Stage 2.
+
+## Stage 2: scene records
+
+The whole section is written as stubs before any prose: chapter files holding only § lines and records. A scene moved, cut or re-aimed here costs a line, not a draft.
+
+1. **Chapter split and length.** About six chapters and 14,000 to 16,000 words a section (1.1.1 runs about 13,500).
+2. **Each chapter's front matter** carries its `mode` (`pov`, `chronicler` or `mixed`) and a one-line `mode_note` saying why.
+3. **Each scene's record** in the house style, plus three fields:
+   - `build`: where the scene enters, its two or three concrete particulars, and where it stops (mid-motion if it can);
+   - `unsaid`: the one thing the scene must never state aloud. The drafter keeps it off the page and the Stage 5 reviewer checks for leaks;
+   - `weight`: `set-piece`, `scene` or `bridge`, which sets how deep Stage 3 goes.
+4. **Machine checks:** `outline.py check` (it warns on a stub without `build`, `unsaid` or `weight`, and a chapter in stubs without `mode`), the spine measure in `report`, `prune`, `threads`.
+5. **A fresh-context outline review** by a separate reviewer: canon consistency, whether every scene turns something, repeated reveals, POV balance.
+6. **G2.** If the last chapter runs long, the Chronicler compresses it; a section's boundaries do not move without the author.
+
+## Stage 3: research
+
+`research.md` governs historical particulars and whereabouts, as the brief governs canon. For every scene:
+
+1. **Whereabouts:** for each historical person in `present`, where history and canon put them on the scene's dates. Every constraint goes into `whereabouts.toml` with its source (`manuscript/AGENTS.md`, "Where people are").
+2. **A particulars sheet, scaled to weight:** ten to fifteen sourced details for a set piece, three or four for a bridge; each with source and page.
+3. **A fact list:** every date, number, distance and name the scene will state, checked against the sheet.
+4. **Canon conflicts,** listed with a recommendation; the author decides them on one short sheet before drafting, if any arise.
+
+`research.md` is a **pantry, not a checklist**: the drafter takes what a scene needs and leaves the rest on the shelf.
+
+## Stage 4: drafting
+
+Scenes are drafted in reading order, each continuing from the text before it, never written cold from a summary.
+
+1. **The drafter gets:** the scene's record (with build and unsaid), the chapter's mode, the scene's particulars and fact list, the voice profile, the conventions, and the final text of the scene before it (for a section's first scene, the end of the previous section).
+2. **The drafting rules:**
+   - **opener rule:** a paragraph's first sentence hangs on the one before, continuing the action, referring back or starting mid-thought; it never announces what the paragraph will show and is never balanced for effect (`claude/prose-quality-pivot-findings.md`);
+   - **layer rule:** the Chronicler only renders sources; sensory detail belongs to the POV scenes;
+   - **pantry rule:** two to four particulars that do work in the scene, the rest left on the shelf; nothing invented that the research could have supplied;
+   - **unsaid rule:** the record's unsaid line stays unsaid. Characters' own idiom may stand inside the narration.
+3. **After each scene:** `outline.py check`, `voice_check.py`, and `tools/prose_audit.py openers` (each opener beside the sentence before it, judged by eye, never a gate); then one revision pass by the drafter.
+4. **G3** after the first chapter only: the early check on voice, mode and register, and the live test of the method. The author's notes apply to every chapter still to come.
+5. The remaining chapters follow in order, each continuing from the last approved text.
+
+## Stage 5: checks and review
+
+1. **Scripts:** `outline.py check`, `voice_check.py` per section, `lint_canon.py`; a hygiene pass for mechanical tells (dashes, dated words) where a tool for it is at hand, never a gate.
+2. **Cross-section tics:** `tools/prose_audit.py tics` over every drafted section so far, for house formulas that only show across sections (the watch words in `style/tics.toml`, repeated four-word phrases, the short closing sentences). A new formula found here goes into `tics.toml`.
+3. **Fact audit:** every checkable statement in the prose (dates, numbers, places, objects, who was where) is traced to `research.md` or canon; anything untraced is sourced or cut.
+4. **Fresh-context review** (root `AGENTS.md`): a separate reviewer gets only the blind packet, meaning the prose, the canon passages it rests on, the rules and the unsaid lines, never the drafting notes. It covers consistency (dates, identities, knowledge, protected mysteries), literary effect (agency, motive, conflict, viewpoint, clarity) and leaks of the unsaid. Every check returns verbatim quotes with a proposed cut or change, or says it searched and found nothing.
+5. **One consolidated fix list,** applied; the scripts run again.
+
+## Stage 6: the lock
+
+1. **G4:** the author reads the reader edition (`outline.py render --edition reader --section <slug>`), records in a second tab, and gives decisions in one sheet: accept, reject or change, point by point. The aim is one round of fixes, two at most.
+2. **The lock:** `locked` in each chapter's front matter, the log in `notes.md`.
+3. **Canon follows the chapter, above a threshold.** A canon amendment is filed only when the section introduces a fact, date, name or object that later sections must honor, as one amendment for the section, approved with the lock. Particulars local to one scene stay in the manuscript and `notes.md`.

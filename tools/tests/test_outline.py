@@ -342,6 +342,52 @@ class CastTest(unittest.TestCase):
         self.assertTrue(any("not a Core POV" in e for e in errs), errs)
 
 
+class ProcedureFieldTest(unittest.TestCase):
+    """PROCEDURE.md Stage 2: stubs carry build, unsaid and weight; chapters in stubs carry mode."""
+    STUB = """§ plan · elias · 1844-11
+<!--
+where: La Brea
+present: CT-ELIAS
+turn: t
+synopsis: s
+reveals: culture: c
+status: stub
+{extra}-->
+"""
+
+    def test_stub_without_fields_warns_and_bad_values_fail(self):
+        warns, _ = run_check(self.STUB.format(extra=""), level="warning")
+        self.assertTrue(any("needs build, unsaid, weight" in w for w in warns), warns)
+        self.assertTrue(any("needs its mode" in w for w in warns), warns)
+        errs, _ = run_check(self.STUB.format(extra="build: b\nunsaid: u\nweight: huge\n"))
+        self.assertTrue(any("weight 'huge'" in e for e in errs), errs)
+        front = FRONT.replace('turn = "t"', 'turn = "t"\nmode = "epic"')
+        errs, _ = run_check(self.STUB.format(extra="build: b\nunsaid: u\nweight: scene\n"), front=front)
+        self.assertTrue(any("mode 'epic'" in e for e in errs), errs)
+
+    def test_complete_stub_is_clean(self):
+        front = FRONT.replace('turn = "t"', 'turn = "t"\nmode = "pov"\nmode_note = "Elias alone."')
+        body = self.STUB.format(extra="build: b\nunsaid: u\nweight: set-piece\n")
+        errs, _ = run_check(body, front=front)
+        self.assertEqual(errs, [])
+        warns, _ = run_check(body, front=front, level="warning")
+        self.assertFalse([w for w in warns if "PROCEDURE" in w or "mode" in w], warns)
+
+
+class ProseAuditTest(unittest.TestCase):
+    def test_openers_and_tics_on_a_small_section(self):
+        import prose_audit
+        body = GOOD.replace("His", "His father counted the days. The note was due.\n\nAnd the river rose. He counted again.")
+        structure, sections, findings = outline.load_book(build(body))
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            prose_audit.cmd_openers(sections, "sec", None)
+            prose_audit.cmd_tics(sections, [])
+        out = buf.getvalue()
+        self.assertIn("↳ And the river rose.", out)
+        self.assertIn("Cross-section tics", out)
+
+
 class RenderTest(unittest.TestCase):
     def test_reader_edition_draws_breaks_and_hides_records(self):
         d = build(GOOD)

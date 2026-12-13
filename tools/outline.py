@@ -38,8 +38,14 @@ STATUSES = ["stub", "drafted", "reviewed", "locked"]
 REVEAL_CATEGORIES = ["food", "culture", "technology", "architecture", "science", "economy",
                      "institutions", "alternate history", "character"]
 REQUIRED = ["where", "present", "turn", "synopsis", "reveals", "status"]
-OPTIONAL = ["mentioned", "cites", "kind", "flashback", "target", "note", "plants", "pays-off"]
+OPTIONAL = ["mentioned", "cites", "kind", "flashback", "target", "note", "plants", "pays-off",
+            "build", "unsaid", "weight"]
 KINDS = ["main", "vignette", "bridge"]
+# manuscript/PROCEDURE.md, Stage 2: a stub carries its build, its unsaid line and its weight;
+# its chapter carries the mode (front matter).
+STUB_FIELDS = ["build", "unsaid", "weight"]
+WEIGHTS = ["set-piece", "scene", "bridge"]
+MODES = ["pov", "chronicler", "mixed"]
 TURN_WORDS = 25  # house style: one shift in about 15-22 words; warn above this
 THREAD_SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 SCENE_LINE = re.compile(r"^§ ([a-z0-9]+(?:-[a-z0-9]+)*) · ([a-z0-9-]+) · (\S+)$")
@@ -461,6 +467,16 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
             for cr in ch.meta.get("canon", []):
                 if cr_ids and cr not in cr_ids:
                     E(cp, f"canon: {cr} is not in change_requests.json")
+            mode = ch.meta.get("mode", "")
+            if mode and mode not in MODES:
+                E(cp, f"mode '{mode}' is not one of {', '.join(MODES)}")
+            if not mode and any(s.status == "stub" for s in ch.scenes):
+                W(cp, "a chapter in stubs needs its mode (pov, chronicler or mixed) and mode_note in front matter (manuscript/PROCEDURE.md)")
+            if mode in ("pov", "chronicler"):
+                layers = {voices.get(s.voice, {}).get("layer", "pov") for s in ch.scenes}
+                want = "chronicler" if mode == "chronicler" else "pov"
+                if layers - {want}:
+                    W(cp, f"mode is {mode} but the chapter has {', '.join(sorted(layers - {want}))} scenes (use mixed)")
             if ch.preamble and not all(l.startswith(">") or not l.strip() for l in ch.preamble.split("\n")):
                 E(cp, "text before the first § line (only an epigraph, as a > quote, may stand there)")
             if not ch.scenes:
@@ -494,6 +510,12 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
                     E(where, f"status '{s.status}' but no prose")
                 if s.kind not in KINDS:
                     E(where, f"kind '{s.kind}' is not one of {', '.join(KINDS)}")
+                if s.record.get("weight") and s.record["weight"] not in WEIGHTS:
+                    E(where, f"weight '{s.record['weight']}' is not one of {', '.join(WEIGHTS)}")
+                if s.status == "stub":
+                    missing = [k for k in STUB_FIELDS if not s.record.get(k)]
+                    if missing:
+                        W(where, "a stub needs " + ", ".join(missing) + " before its section's gate G2 (manuscript/PROCEDURE.md)")
                 cat, text = s.reveal()
                 if cat == "none" and s.kind != "bridge":
                     W(where, "reveals nothing: mark it 'kind: bridge' if it is a transition, or cut it")

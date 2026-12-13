@@ -1,5 +1,7 @@
 # The manuscript: instructions for drafters
 
+Every section is built by the six stages and four gates of [`PROCEDURE.md`](PROCEDURE.md); this file holds the rules they refer to.
+
 This folder holds the novel's text. Canon (what is true in Pacifica) lives in `book-agent/revision/`; the models live in `finance/`, `population/`, `energy/` and `commitments/`. The manuscript reads canon and never the reverse: anything a draft invents that later chapters must honor goes back into canon through a CR or an amendment, and is never read out of the prose as canon.
 
 ## Layout
@@ -9,9 +11,13 @@ manuscript/
   structure.toml            books → movements → sections, in reading order
   cast.toml                 CR-107's cast rules: the twelve Core POVs, the Five, interchapter caps
   whereabouts.toml          pins: where a person has to be, or cannot be, and on whose authority
+  PROCEDURE.md              how a section is built: six stages, four gates
   style/voices/<voice>.toml one file per voice: its layer, profile and measured targets
+  style/tics.toml           watch words for the cross-section tic report
   sections/<slug>/
     section.toml            title, span, when, voices, synopsis, turn, chapter order (and plan, while planned)
+    brief.md                Stage 1: canon, cast, voices, conventions, open questions
+    research.md             Stage 3: sourced particulars and whereabouts, a pantry for the drafter
     notes.md                decisions, waivers, review rounds, the lock log
     <chapter>.md            one file per chapter
 ```
@@ -31,6 +37,8 @@ dateline = "Main Plaza, San Antonio de Béxar, Republic of Texas · 19 March 184
 synopsis = """Two to four sentences."""
 turn = """What is different at the end of the chapter."""
 canon = ["CR-108", "CR-108-R2"]     # the CRs the chapter relies on
+mode = "mixed"                      # pov, chronicler or mixed (PROCEDURE.md, Stage 2)
+mode_note = "Why this mode."
 draft = "r18"                       # the author's draft label
 locked = 2026-12-13                 # only when the author has locked it
 +++
@@ -88,6 +96,9 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | `plants` | optional | slugs of long-arc threads this scene starts (`flag-rule, big-bar-gold`); each thread is planted once |
 | `pays-off` | optional | slugs of threads this scene pays off, inverts or settles; the plant must come earlier in reading order |
 | `target` | optional | a word target for a stub |
+| `build` | stubs | where the scene enters, its two or three concrete particulars, and where it stops (PROCEDURE.md, Stage 2) |
+| `unsaid` | stubs | the one thing the scene must never state aloud; the reviewer checks for leaks |
+| `weight` | stubs | `set-piece`, `scene` or `bridge`: how deep the research goes |
 
 ### House style for records (author, 13 December 2026)
 
@@ -147,4 +158,5 @@ python3 book-agent/revision/lint_canon.py                         # dates, ages 
 ```
 
 - Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `affected CR-…`, `timeline`, `characters CT-…` (scenes and pins), and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- Prose diagnostics, never gates: `tools/prose_audit.py openers --section <slug>` (each paragraph's opener beside the sentence before it) and `tools/prose_audit.py tics` (cross-section house formulas).
 - A CR that changes a fact (`cr_facts.py preview`) now also lists the chapter passages that still state the old value.
