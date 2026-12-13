@@ -10,10 +10,11 @@ locked = 2026-12-13
 § santiago · caleb · 1842-02/1842-06
 <!--
 where: Santiago Tlatelolco, Mexico City
-present: CT-CALEB, CT-ELIAS, CT-HENRY-PRUETT
-turn: Elias tells Caleb the shout might have been his; Caleb answers with Dodge's march, and at the release both give their papers home back.
+present: CT-CALEB, CT-ELIAS, CT-HENRY-PRUETT, CT-TEODORO-LANUZA, the clerk
+turn: Elias confesses the shout might have been his; Caleb answers with Dodge, and both refuse the ships home.
 synopsis: In the convent prison Elias talks Spanish in his sleep, telling someone to wait. In May he tells Caleb flatly about the Council House and the shout that might have been his. Caleb answers with the Dodge–Leavenworth march of 1834, where the Colonel talked for days and a captive boy came back with no price asked. On Santa Anna's saint's day Pruett takes his paper for the Veracruz ships; Elias and Caleb give theirs back.
-reveals: character: Caleb's memory of Dodge's march, the seed of the flag rule.
+reveals: character: Caleb's memory of Dodge's parley, where the colonel talked for days and kept his pistols on
+note: Seed of the flag rule (CR-108-R1); it returns in 1862–63 and at the Altai siding in 1921.
 status: locked
 -->
 
@@ -36,10 +37,10 @@ Santa Anna let them go on his saint's day in June. A clerk sat at the gate with 
 § del-rio · elias · 1842-06
 <!--
 where: The College of Mines, Mexico City
-present: CT-ELIAS, CT-TEODORO-LANUZA, CT-CALEB, del Río
-turn: Del Río turns his brown lead red and names the metal Paris took from him; nobody has ever paid him for it.
+present: CT-ELIAS, CT-TEODORO-LANUZA, CT-CALEB, del Río, the porter
+turn: Del Río turns his brown lead red and names a metal that Paris took from him and nobody has paid for.
 synopsis: Lanuza keeps his promise and takes Elias, in a borrowed shirt, into the sinking palace of the College of Mines, paid for with eight granos on every mark of silver. Del Río, deaf and seventy-seven, has him name the Zimapán ore and turns its salts red: erythronium, which Paris called chromium and a Swede renamed. On the stair Lanuza tells how the old man lost the credit, and that nobody has yet found a use for the metal.
-reveals: science: del Río's red metal, found in Mexico, doubted in Paris and named by a Swede.
+reveals: science: del Río's red metal, found in Mexico, doubted in Paris and named by a Swede
 status: locked
 -->
 
@@ -55,12 +56,14 @@ Lanuza told the rest on the stair going down. The old man had found the metal in
 
 § the-passport · chronicler · 1842-06/1844-08
 <!--
-where: Thalassia Archive; the interior road from Mexico City to Altar
-present: CT-ELIAS, CT-CALEB
-turn: The passport makes eleven signatures of two years that the school readers make a romance of; the Chronicler gives the rest in pieces.
+where: The interior road from Mexico City to Altar; Ures; Hermosillo
+present: CT-CHRONICLER
+mentioned: CT-ELIAS, CT-CALEB
+turn: Two years shrink to eleven signatures, and the reader learns of Caleb's limp, which no later record mentions.
 synopsis: Elias's passport describes him and carries eleven endorsements from Querétaro to Altar. Caleb's survives only in the Ures prefect's register, which gives him a limp that nothing later mentions. Between the signatures lie gaps the paper cannot fill.
-reveals: culture: the archive's paper set against the school readers' romance of the road north.
+reveals: culture: Mexico's interior passports describe their bearer and collect each official's endorsement
 cites: Elias's Mexican passport of June 1842 and its eleven endorsements; the register of foreigners at Ures, state archive, Hermosillo
+note: The Ures register is the only description of Caleb from those years.
 status: locked
 -->
 
@@ -73,10 +76,11 @@ Between the endorsements lie the gaps, seven months at Zacatecas and more than s
 § veta-grande · elias · 1842-08/1843-03
 <!--
 where: The reduction works below Veta Grande, Zacatecas
-present: CT-ELIAS, Florencio
-turn: Elias spreads the old king's map and finds nothing printed beyond Monterey.
+present: CT-ELIAS, Florencio, the administrator
+turn: Elias spreads the old king's map and finds the coast running off the sheet just past Monterey.
 synopsis: Elias weighs in the quicksilver and keeps the book: nearly two marks lost for every mark of silver, and old men called azogados whose hands shake. In January the arriero Florencio tells of the American commodore who took Monterey by mistake and gave it back; Elias asks the distance and the guns. That night he spreads the administrator's map of New Spain, where the coast runs off the sheet past Monterey, until the administrator rolls it up.
-reveals: technology: the patio process, and what its quicksilver costs in men.
+reveals: technology: the patio process, and what its quicksilver costs in men
+note: Jones at Monterey (1842) and Elias's questions about the fort plant the Californias.
 status: locked
 -->
 
@@ -89,10 +93,10 @@ The administrator at the works had a map of New Spain from the old king's time, 
 § hair-buyer · caleb · 1843-07
 <!--
 where: The plaza at Chihuahua
-present: CT-CALEB, CT-ELIAS
-turn: Caleb asks how the buyer tells an Apache's hair from a Mexican's and walks away before the answer is translated; they leave town by noon.
+present: CT-CALEB, CT-ELIAS, the scalp buyer
+turn: Caleb asks how the buyer tells an Apache's hair from a Mexican's and walks away before the answer.
 synopsis: A buyer under the arches posts the merchants' prices for scalps, a hundred pesos for a man down to twenty-five for a child, and offers Caleb work. Elias translates and sets the money against his wages. Caleb asks the one question, leaves before the answer, and they are out of town by noon on the west road, Elias ahead.
-reveals: economy: scalps bought at posted prices on a merchants' subscription.
+reveals: economy: scalps bought at posted prices on a merchants' subscription
 status: locked
 -->
 
@@ -111,10 +115,12 @@ They had meant to stay the week, and they were out of town by noon on the west r
 § the-quill · elias · 1844
 <!--
 where: The Quiroz yards below the church at Álamos
-present: CT-ELIAS, CT-SONORAN-MINER, CT-CALEB
+present: CT-ELIAS, CT-SONORAN-MINER, the Quiroz uncles
+mentioned: CT-CALEB, CT-FRENCH-MENTOR, López
 turn: Elias writes Ortiz 1828 · Placerita 1842 on the Plutarch's last flyleaf.
 synopsis: Mateo Quiroz comes down from the hills with a goose quill of gold dust from the Placerita above San Fernando, found on wild-onion roots in 1842 and worked out in two years. Elias asks what the gravel looked like and what rock lies north; nobody has been there. Remembering the Colonel's hands for the old bench and the new, he writes the two placers small on the flyleaf.
-reveals: science: gold goes downhill and waits on the old bench above the creek.
+reveals: science: gold goes downhill and waits on the old bench above the creek
+note: Pays off at Upper Big Bar in October 1847, with Mateo Quiroz.
 status: locked
 -->
 

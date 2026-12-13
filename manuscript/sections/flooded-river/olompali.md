@@ -10,10 +10,11 @@ locked = 2026-12-13
 § the-slope · elias · 1846-06-24
 <!--
 where: Rancho Olompali: the wash, the shelf, the orchard, the lower corral
-present: CT-ELIAS, CT-CALEB, Ynitia, Cantúa, de la Torre
-turn: Elias goes down the grass without an order and the lancers follow; Cantúa dies bringing Caleb in, and de la Torre says nothing about the slope and gives Elias the report to write.
+present: CT-ELIAS, CT-CALEB, Ynitia, Cantúa, de la Torre, the Bear with the red handkerchief
+turn: Elias goes down the open grass without an order; the lancers follow him, and Cantúa dies bringing Caleb in.
 synopsis: Elias leads twelve dismounted lancers up the wash behind Ynitia to the shelf above the Bears, on the plan he argued at the fence. The volley works, but thinking the Bears are breaking for their horses he goes down the open grass he had refused to let the troop ride, and the lancers follow him into the Bears' fire before de la Torre's charge breaks them. Cantúa dies dragging the wounded Caleb to the corral; the Republic's star hangs over the dead, and Elias begins the report in his head.
-reveals: alternate history: the Republic of California fights under Alvarado's red star of 1836, sewn for a proclamation in Spanish and English; the Bears fly a copy lettered in English only.
+reveals: alternate history: the Republic of California fights under Alvarado's red star, proclaimed in Spanish and English
+note: The report he begins here, and its silence about the slope, returns with the Puʻuloa dispatches (1.3.2).
 status: locked
 -->
 
@@ -39,12 +40,14 @@ De la Torre came across the yard with his hat in his hand. He looked at Cantúa,
 
 § roll-of-deeds · chronicler · 1846/1922
 <!--
-where: Thalassia Archive; San Rafael
-present: CT-ELIAS, CT-CALEB, Cantúa
-turn: The report that gives the ground and the hour says nothing about why the lancers came down the grass.
+where: San Rafael; the companies' muster of 1922
+present: CT-CHRONICLER
+mentioned: CT-ELIAS, CT-CALEB, Cantúa
+turn: The founder's own report leaves out why the lancers came down the grass, so the reader alone knows what it hides.
 synopsis: Cantúa is buried at San Rafael, the first name on the Roll of Deeds that the companies still read in 1922, and the day's dead are counted. Elias's report, written with a surveyor's care and one silence, lies in the same box as his Puʻuloa dispatches of thirty years on.
-reveals: culture: the Pacific Companies read the Roll of Deeds aloud, Cantúa's name first.
+reveals: culture: the Pacific Companies still read the Roll of Deeds aloud in 1922, Cantúa's name first
 cites: Elias's report to Monterey, 1846, filed with the Puʻuloa dispatches; the Roll of Deeds
+note: First appearance of the archive, not yet named ('this archive'). The box links Olompali to Puʻuloa (1.3.2).
 status: locked
 -->
 

@@ -71,14 +71,26 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | Field | Needed | What it holds |
 |---|---|---|
 | `where` | always | the places, plainly |
-| `present` | always | everyone on the page: registry IDs (`CT-…`) where they exist, names otherwise |
+| `present` | always | everyone physically on the page, unnamed people who speak or turn the scene included ("the deputy"): registry IDs where they exist, names otherwise. In a Chronicler scene: `CT-CHRONICLER`. |
+| `mentioned` | optional | people the passage cites or names who are not on the page: the dead, the sources, everyone the Chronicler writes about |
 | `turn` | always | one line: what is different when the scene ends. The outline's shortest form. |
 | `synopsis` | always | two to four sentences. The same field sits on chapters, sections, movements and books, so the outline zooms the way the structure does. |
 | `reveals` | always | `category: line` — what the scene shows the reader that is new: food, culture, technology, architecture, science, economy, alternate history or character. `none: reason` marks a scene for the prune sheet. |
 | `cites` | Chronicler | the sources the passage renders; the Chronicler renders only what a source gives him, or says that it does not (CR-108-R1) |
 | `status` | always | `stub` → `drafted` → `reviewed` → `locked` |
 | `flashback` | optional | `yes` lets a POV scene go back in time |
-| `kind`, `target`, `note` | optional | `main` or `vignette`; a word target for a stub; a free note |
+| `kind` | optional | `main` (the default), `vignette` or `bridge` (a short transition; the prune sheet lists bridges apart) |
+| `note` | optional | plants and payoffs across sections, first appearances, anything that is not the turn or the reveal |
+| `target` | optional | a word target for a stub |
+
+### House style for records (author, 13 December 2026)
+
+1. **`turn` is one irreversible shift**, about 15–22 words (the check warns above 25), and it does not repeat the synopsis. A Chronicler scene's turn says what the passage changes for the reader: the illusion it punctures, the later file it links to, or the silence it exposes. Never merely "the sources disagree" or "the papers cannot tell".
+2. **`reveals` is one clause.** Milestones ("first appearance of the archive") and plants go in `note`. `character` is kept for a new, load-bearing trait, habit or rule not shown before, never a restatement of the plot. No two scenes in a section lean on the same reveal. Categories stay the author's eight; map the rest: law, treaties, offices and institutions → alternate history; credit, tax, prices and trade → economy; press, schools, customs and manners → culture.
+3. **`present` and `mentioned` are kept apart** (see the table). The checks run ages and deaths on `present` only.
+4. **`where` names the Thalassia Archive only when the reading room of c. 2026 is on the page** (CR-107 R7); otherwise it lists the historical places the passage covers. The report lists those scenes as the places where the frame shows through.
+5. **`kind: bridge`** marks a genuine short transition, so the prune sheet keeps it apart from scenes to cut. A bridge may reveal `none`; any other scene that reveals nothing is flagged.
+6. **Registry IDs:** a person who recurs across two or more sections, or who is named in a CR, gets a `CT-` ID (through the registry's own process); a one-section extra stays a plain name. The report lists names without IDs in those two groups. Long-arc plants go in `note`.
 
 A **stub** is a § line and its record with no prose under it. Stubs are the outline: write them ahead of drafting, and drafting fills them in. A chapter's status is its lowest scene's.
 

@@ -35,7 +35,9 @@ STATUSES = ["stub", "drafted", "reviewed", "locked"]
 REVEAL_CATEGORIES = ["food", "culture", "technology", "architecture", "science", "economy",
                      "alternate history", "character"]
 REQUIRED = ["where", "present", "turn", "synopsis", "reveals", "status"]
-OPTIONAL = ["cites", "kind", "flashback", "target", "note"]
+OPTIONAL = ["mentioned", "cites", "kind", "flashback", "target", "note"]
+KINDS = ["main", "vignette", "bridge"]
+TURN_WORDS = 25  # house style: one shift in about 15-22 words; warn above this
 SCENE_LINE = re.compile(r"^§ ([a-z0-9]+(?:-[a-z0-9]+)*) · ([a-z0-9-]+) · (\S+)$")
 WORD = re.compile(r"[A-Za-zÀ-ÿĀ-žʻ'’-]+")
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -119,6 +121,13 @@ class Scene:
 
     def present(self):
         return [p.strip() for p in self.record.get("present", "").split(",") if p.strip()]
+
+    def mentioned(self):
+        return [p.strip() for p in self.record.get("mentioned", "").split(",") if p.strip()]
+
+    @property
+    def kind(self):
+        return self.record.get("kind", "main")
 
     def reveal(self):
         cat, _, text = self.record.get("reveals", "").partition(":")
@@ -339,7 +348,18 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
                     E(where, "a stub has no prose; set status: drafted")
                 if s.status in STATUSES[1:] and not s.prose.strip():
                     E(where, f"status '{s.status}' but no prose")
+                if s.kind not in KINDS:
+                    E(where, f"kind '{s.kind}' is not one of {', '.join(KINDS)}")
                 cat, text = s.reveal()
+                if cat == "none" and s.kind != "bridge":
+                    W(where, "reveals nothing: mark it 'kind: bridge' if it is a transition, or cut it")
+                if re.search(r"[.;!?]\s+\S", text.rstrip(".")):
+                    W(where, "reveals holds more than one clause (put milestones and plants in 'note')")
+                if len(WORD.findall(s.record.get("turn", ""))) > TURN_WORDS:
+                    W(where, f"turn is over {TURN_WORDS} words (one shift, about 15-22 words)")
+                for p in s.mentioned():
+                    if p.startswith("CT-") and p not in registry_ids:
+                        E(where, f"mentioned: {p} is not in character_registry.json")
                 if s.record.get("reveals") and cat not in REVEAL_CATEGORIES + ["none"]:
                     E(where, f"reveals category '{cat}' is not one of: {', '.join(REVEAL_CATEGORIES)}, or none")
                 if s.record.get("reveals") and not text:
@@ -465,12 +485,24 @@ def cmd_report(structure, sections, findings, voices):
         parts = ", ".join(f"{voice_name(voices, v)} {100 * n / total:.0f}%" for v, n in sorted(w.items(), key=lambda x: -x[1]))
         print(f"- {sec.number} `{sec.slug}`: {parts}")
     print()
-    names = set()
+    seen = {}
     for s in sc:
-        names |= {p for p in s.present() if not p.startswith("CT-")}
-    if names:
-        print("## People on the page without a registry ID\n")
-        print(", ".join(sorted(names)) + "\n")
+        for p in s.present() + s.mentioned():
+            if not p.startswith("CT-") and not p.startswith("the "):
+                seen.setdefault(p, set()).add(s.chapter.section.slug)
+    if seen:
+        recurring = sorted(p for p, secs in seen.items() if len(secs) > 1)
+        print("## Names without a registry ID\n")
+        print("A name in two or more sections, or named in a CR, should get an ID; a one-section extra stays a name.\n")
+        if recurring:
+            print("- **In two or more sections:** " + ", ".join(recurring))
+        print("- **In one section:** " + ", ".join(sorted(p for p in seen if p not in recurring)) + "\n")
+    frame = [s for s in sc if "Thalassia Archive" in s.record.get("where", "")]
+    print("## Where the frame shows through\n")
+    print("Scenes whose `where` names the Thalassia Archive, that is, where the reading room of c. 2026 is on the page (CR-107 R7).\n")
+    for s in frame:
+        print(f"- `{s.chapter.section.number}/{s.chapter.slug}/{s.id}`")
+    print()
     errs = [f for f in findings if f[0] == "error"]
     warns = [f for f in findings if f[0] == "warning"]
     print(f"## Findings: {len(errs)} errors, {len(warns)} warnings\n")
@@ -487,12 +519,18 @@ def cmd_prune(sections, voices):
         print("| Reveals | Scene | Voice | Words | What it reveals | Turn |")
         print("|---|---|---|---|---|---|")
         order = ["none"] + REVEAL_CATEGORIES
-        rows = sorted(all_scenes([sec]), key=lambda s: (order.index(s.reveal()[0]) if s.reveal()[0] in order else 99))
+        scenes = all_scenes([sec])
+        bridges = [s for s in scenes if s.kind == "bridge"]
+        rows = sorted((s for s in scenes if s.kind != "bridge"),
+                      key=lambda s: (order.index(s.reveal()[0]) if s.reveal()[0] in order else 99))
         for s in rows:
             cat, text = s.reveal()
             flag = "**none**" if cat == "none" else cat
             print(f"| {flag} | `{s.chapter.slug}/{s.id}` | {voice_name(voices, s.voice)} | {s.words:,} | {text} | {s.record.get('turn', '')} |")
         print()
+        if bridges:
+            print("Bridges (transitions, not cut candidates): " + ", ".join(
+                f"`{s.chapter.slug}/{s.id}` ({s.words} words)" for s in bridges) + "\n")
 
 
 def cmd_timeline(sections, voices):
@@ -508,14 +546,14 @@ def cmd_timeline(sections, voices):
 def cmd_characters(sections, ids):
     names, facts = load_registry_names(), load_facts()
     sc = [s for s in all_scenes(sections) if s.start]
-    people = ids or sorted({p for s in sc for p in s.present() if p.startswith("CT-")})
+    people = ids or sorted({p for s in sc for p in s.present() + s.mentioned() if p.startswith("CT-")})
     print("# Character tracks\n")
     for p in people:
         f = facts.get(p, {})
         print(f"## {p}: {names.get(p, '(not in registry)')}\n")
-        for s in sorted((s for s in sc if p in s.present()), key=lambda s: _key(s.start)):
-            if s.voice == "chronicler":
-                print(f"- {fmt_when(s.start, s.end)}: written about in `{s.chapter.slug}/{s.id}` (Chronicler)")
+        for s in sorted((s for s in sc if p in s.present() + s.mentioned()), key=lambda s: _key(s.start)):
+            if p not in s.present():
+                print(f"- {fmt_when(s.start, s.end)}: mentioned in `{s.chapter.slug}/{s.id}`")
                 continue
             age = ""
             if f.get("born"):

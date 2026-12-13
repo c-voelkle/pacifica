@@ -151,6 +151,33 @@ class CheckTest(unittest.TestCase):
         self.assertTrue(any("chapter is locked" in e for e in errors))
 
 
+class StyleTest(unittest.TestCase):
+    def findings(self, body):
+        structure, sections, findings = outline.load_book(build(body))
+        return outline.check(structure, sections, findings, REGISTRY, FACTS, VOICES)
+
+    def test_mentioned_dead_man_is_fine_and_unknown_id_is_not(self):
+        body = GOOD.replace("1837-06", "1838-06").replace("present: CT-ELIAS, CT-THORNE-FATHER", "present: CT-ELIAS\nmentioned: CT-THORNE-FATHER")
+        self.assertEqual([m for l, w, m in self.findings(body) if l == "error"], [])
+        body = body.replace("mentioned: CT-THORNE-FATHER", "mentioned: CT-NOBODY")
+        self.assertTrue(any("CT-NOBODY" in m for l, w, m in self.findings(body) if l == "error"))
+
+    def test_bridge_and_none(self):
+        body = GOOD.replace("reveals: economy: one note, one day", "reveals: none: a bridge")
+        warns = [m for l, w, m in self.findings(body) if l == "warning"]
+        self.assertTrue(any("reveals nothing" in m for m in warns))
+        warns = [m for l, w, m in self.findings(body.replace("status: drafted", "kind: bridge\nstatus: drafted", 1)) if l == "warning"]
+        self.assertFalse(any("reveals nothing" in m for m in warns))
+        errors = [m for l, w, m in self.findings(GOOD.replace("status: drafted", "kind: interlude\nstatus: drafted", 1)) if l == "error"]
+        self.assertTrue(any("kind 'interlude'" in m for m in errors))
+
+    def test_long_turn_and_two_clause_reveal_warn(self):
+        body = GOOD.replace("turn: he drowns", "turn: " + "word " * 30).replace("one note, one day", "one note. A second thought")
+        warns = [m for l, w, m in self.findings(body) if l == "warning"]
+        self.assertTrue(any("turn is over" in m for m in warns))
+        self.assertTrue(any("more than one clause" in m for m in warns))
+
+
 class RenderTest(unittest.TestCase):
     def test_reader_edition_draws_breaks_and_hides_records(self):
         d = build(GOOD)

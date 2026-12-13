@@ -10,10 +10,10 @@ locked = 2026-12-13
 § the-crossing · elias · 1837-06
 <!--
 where: The Arkansas crossing; the road east to Council Grove
-present: CT-ELIAS, CT-THORNE-FATHER
-turn: Reuben drowns forcing the risen ford with the silver; afterward Elias cannot make his mule cross even a creek.
+present: CT-ELIAS, CT-THORNE-FATHER, the Missouri wagon men
+turn: Reuben drowns forcing the risen ford for the note, and afterward Elias cannot make his mule cross a creek.
 synopsis: With the note due on the twentieth, Reuben counts the days again and takes the two silver mules over the risen Arkansas while the Missouri wagons wait. Two-thirds of the way over the sorrel swims, and the river takes him, a mule and the silver. Elias digs the grave in sliding sand under a board that misspells the name, and on the road east cannot make his mule cross a creek until the wagon men lead it.
-reveals: economy: a family's whole life rests on one note falling due on one day.
+reveals: economy: a family's whole holding rests on one note falling due on one day
 status: locked
 -->
 
@@ -31,11 +31,12 @@ They took Elias east with them as far as Independence, with the mare and the two
 
 § three-fires · chronicler · 1836/1837
 <!--
-where: Thalassia Archive; Independence; St. Louis
-present: CT-THORNE-FATHER, CT-THORNE-MOTHER, CT-PASTOR-DAUGHTER
-turn: The sources part over how the Thorne house burned, and Hannah, who could settle it, never mentions the fire.
+where: Independence; St. Louis; New York
+present: CT-CHRONICLER
+mentioned: CT-THORNE-FATHER, CT-THORNE-MOTHER, CT-PASTOR-DAUGHTER, the sheriff, the outfitter
+turn: Reuben's death is traced back to Washington's coin order and the New York banks, far from the ford.
 synopsis: Reuben's note, signed after the Specie Circular to buy his eighty acres in coin, was called when the Panic of 1837 reached St. Louis. The writ took the land, the stock and the goods, and the house burned while it was executed. The sheriff, the outfitter and Abigail Merritt each give a different fire, and each had a reason.
-reveals: economy: the Panic of 1837 travels west at the speed of the mails and ends a family's holding.
+reveals: economy: the Panic of 1837 travels west at the speed of the mails and ends a family's holding
 cites: Reuben's note, in the outfitter's papers; the sheriff's return; the outfitter's letter to St. Louis; Abigail Merritt's papers
 status: locked
 -->
@@ -47,10 +48,11 @@ That is where the sources part, and each witness had a reason for his answer. Th
 § merritts-room · elias · 1837-10/1838-04
 <!--
 where: The Thorne place; the Merritt house near Independence
-present: CT-ELIAS, CT-THORNE-MOTHER, CT-PASTOR, CT-PASTOR-DAUGHTER
-turn: Merritt, whose nose Elias broke, takes the Thornes in without looking at him; Elias spends the winter on Lycurgus.
+present: CT-ELIAS, CT-THORNE-MOTHER, CT-PASTOR, CT-PASTOR-DAUGHTER, the deputy
+turn: Merritt, whose nose Elias broke, takes the Thornes in without looking at him, and Elias spends the winter on Lycurgus.
 synopsis: Elias comes up from the creek to the house burning, the deputy taking the Bible under the writ and his mother keeping the papers. Merritt comes, takes the papers and offers a room and corn for the winter, to Hannah and not to Elias. Abigail runs the house, feeds him and sews the Plutarch's leaves back; Merritt buys the Bible back at the sale; Elias reads Lycurgus: the young man who put out his eye made a friend, and the oath kept by never coming back.
-reveals: character: Lycurgus's two lessons, which Elias goes back to all winter.
+reveals: character: Elias takes two rules from Lycurgus, to make a friend of his assailant and to bind his laws and leave
+note: Abigail's 'Eli' and the sewn Plutarch return in Sacramento, 1850.
 status: locked
 -->
 
@@ -66,12 +68,14 @@ Elias read. He had nothing of his own but the pack, and in the pack the Colonel'
 
 § deathbed · chronicler · 1837/?
 <!--
-where: Thalassia Archive
-present: CT-PASTOR, CT-PASTOR-DAUGHTER, CT-ELIAS
-turn: Merritt told Abigail on his deathbed to marry the boy he had taken in; the papers cannot say why.
+where: Independence
+present: CT-CHRONICLER
+mentioned: CT-PASTOR, CT-PASTOR-DAUGHTER, CT-ELIAS
+turn: The pastor Elias struck wished his daughter married to the boy, so Merritt can no longer be read as an enemy.
 synopsis: Abigail's papers record her father's deathbed wish that she marry the boy he took in, written down years later when it mattered to her that he had said it. Whether he forgave the boy, admired him or was remembered as she needed, the papers cannot tell.
-reveals: character: the pastor wished Abigail to marry the boy who broke his nose.
+reveals: character: Abigail Merritt, the source for the fire and the wish, writes what she needs to have been said
 cites: Abigail Merritt's papers
+note: Plants Abigail for Sacramento, 1850, and Silas's conception (1851).
 status: locked
 -->
 

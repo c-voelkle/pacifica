@@ -28,6 +28,7 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 | D6 | A short synopsis at every level, as well as the one-line turn, in line with the Sierpiński structure. | 15:56 |
 | D7 | A visible-break rule with a defined syntax for drafters: every POV, layer or time jump formatted the same way throughout. | 14:55 |
 | D8 | The scene record as the outline, and an archive register for the Chronicler's sources. | 14:55 |
+| D9 | Six house-style rules for records: one-shift turns (Chronicler turns say what the passage changes for the reader); one-clause reveals, `character` only for new load-bearing traits, no duplicate reveals in a section, categories mapped; `present` apart from `mentioned`; the archive in `where` only when the reading room is on the page; `kind: bridge`; IDs for people in two or more sections or named in a CR, plants in `note`. | 17:38 (feedback written with Neon, read and agreed by the author) |
 
 ## Work done
 
@@ -35,9 +36,11 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 - The chapter is r18 (the Project document, relocked 16:16), rebuilt from the uploaded r17 with the r18 log's six changes and checked against the Project text. The prose round-trips: the reader edition matches r18 paragraph for paragraph (117 of 117), and `voice_check.py` gives the same figures as on r18.
 - The 22 records (where, present, turn, synopsis, reveals, cites) were written at the move; they are not author-approved.
 
+- Evening: branch `manuscript/record-style` carries D9: `tools/outline.py` (`mentioned`, `kind: bridge`, style warnings, the frame list and ID groups in the report, bridges apart on the prune sheet), `manuscript/AGENTS.md` (the house style), and the 22 records rewritten to it, with the author's two notes from the review doc moved to `note`. Prose unchanged (the reader edition is byte-identical).
+
 ## Open
 
-- Q1: the records' wording, above all the `turn` and `reveals` lines, for the author to correct.
+- Q1: the records' wording: the author's review gave the house style (D9); the rewritten records await his read.
 - Q2: `third-winter` is the one `reveals: none` scene (three sentences), so it heads the prune sheet.
 - Q3: synopses for the books and movement 1.1; the movements' titles.
 - Q4: the archive register (canon, so a CR): the Chronicler's `cites` are free text until it exists.

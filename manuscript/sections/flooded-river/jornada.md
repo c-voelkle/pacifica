@@ -10,10 +10,12 @@ locked = 2026-12-13
 § camp-resolution · elias · 1841-06/1841-08
 <!--
 where: Austin; Kenney's Fort; Camp Resolution, below the caprock
-present: CT-ELIAS, CT-CALEB, Navarro, McLeod
-turn: Elias's gravel says no river here comes off the mountains; Caleb's remedy, not his, divides the column, and Elias hears his own road come back to him.
+present: CT-ELIAS, CT-CALEB, Navarro, the quartermaster, the man filling canteens
+mentioned: McLeod
+turn: Elias reads the ground right, but the column takes Caleb's remedy and repeats Elias's reading as Vance's.
 synopsis: Elias signs on with Lamar's Santa Fe expedition as an interpreter, still owing the Colonel a book, and knows the quartermaster's Red is camp talk. At Camp Resolution, after twelve days on the Wichita and the true Red run out against the caprock, a fistful of gravel shows him no river here comes off the mountains. He tells Caleb to go up the caprock to the cart roads; Caleb would stop, slaughter, ration and send riders. Within the hour the camp repeats Elias's reading with Caleb's remedy, and McLeod writes the resolution to divide the command.
-reveals: science: a watershed read from a fistful of creek gravel.
+reveals: science: a watershed read from a fistful of creek gravel
+note: First of the pair's judgments: Caleb's of men over Elias's of ground.
 status: locked
 -->
 
@@ -30,10 +32,11 @@ Within the hour Elias heard his own road come back to him from a man filling can
 § the-jornada · caleb · 1841-09/1841-10
 <!--
 where: Anton Chico; Laguna Colorada; Valverde; the Jornada del Muerto; Paso del Norte
-present: CT-CALEB, CT-ELIAS, CT-HENRY-PRUETT, CT-TEODORO-LANUZA, Salazar, Golpin, Griffith
-turn: On the Jornada the boy carries Caleb and trades his knife for the muleteers' water, the corporal counts them both present, and at Paso del Norte Caleb calls him Elias.
+present: CT-CALEB, CT-ELIAS, CT-HENRY-PRUETT, CT-TEODORO-LANUZA, Salazar, Golpin, Griffith, the sergeant, the commandant
+turn: Carried across the Jornada by the boy who traded his knife for water, Caleb calls him Elias at Paso del Norte.
 synopsis: The expedition surrenders without a shot; a sergeant takes the boy's French book and misses his knife. A mule kicks Caleb's knee at Valverde, and on the Jornada Salazar has the men who fall behind shot and takes their ears. When the knee gives, the boy stands Caleb up and carries him; at night he trades the knife for a canteen and corn, and Caleb shares with Pruett, who stayed back with him. The quiet corporal counts them both present and returns the book, and at Paso del Norte the commandant calls Salazar's five pairs of ears murder. Caleb asks Elias, by name, for the broth.
-reveals: character: Caleb has never let a man haul for him unpaid.
+reveals: character: Caleb never lets a man haul for him unpaid
+note: The quiet corporal is Lanuza (named in Mexico City). Pruett's peach trees and watch return in 1862–63.
 status: locked
 -->
 
