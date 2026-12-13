@@ -1,6 +1,8 @@
 # 1.1.2 Monterey and the Split Keys: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, for gate G1. This file governs canon, cast, voices and conventions for the section; historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L227`) are `book-agent/revision/master_storyline.md` as of 13 December 2026.
+Stage 1 of `manuscript/PROCEDURE.md`. **Passed G1 on 13 December 2026 (23:22), with the author's additions: the relationship spine, Elias's arc, the triage of what is dramatized, Caleb's share and the ending (§1–§2); his answers are in §7.** This file governs canon, cast, voices and conventions for the section; historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L227`) are `book-agent/revision/master_storyline.md` as of 13 December 2026.
+
+**What the section is about** (author, G1): a twenty-year-old earning, stretching and paying for the trust of older, prouder men. It is not condensed Californio civics. Every scene in Stage 2 justifies itself by moving one of the bonds in the spine below.
 
 **Span:** autumn 1844 to 9 April 1847. **POV:** Elias and Caleb, with the Chronicler. **Length:** about 14,000 to 16,000 words in about six chapters. **Seam:** the section ends on Delorme's hanging at Taos; I-1 (Jessie Frémont, Washington, June 1847) follows, then 1.1.3 (October 1847).
 
@@ -32,6 +34,28 @@ Stage 1 of `manuscript/PROCEDURE.md`, for gate G1. This file governs canon, cast
 | L286 | 19 January 1847, Taos: Bent killed. April: the court (Beaubien), the French letter, Delorme hanged 9 April beside Salazar; his January conduct never established. |
 | L288 | 26 January 1847: the *Lexington* at Monterey; Sherman, Ord and Halleck ashore unarmed; Sherman rides out along the Salinas, sees no battle. (He first meets Elias in June 1856, L540.) |
 
+### The relationship spine (author, G1)
+
+Each chapter shifts at least one of these bonds; a scene that moves none is cut or compressed.
+
+| Bond | How it moves |
+|---|---|
+| **Caleb**, the emotional baseline | parting at Sutter's Fort → giving up his league in silence at Providencia → standing at the back of San Carlos → arm in a sling at the 4 July oath |
+| **Sutter** | wine poured over unopened books (Caleb warms to him; Elias doesn't) → Elias saves his grant of 1841 → Sutter stands surety at the 2 August gate and loses Frémont for it |
+| **Castro** | guarded suspicion at La Brea → earned trust, tested at Gavilan → witness to Caleb's civil oath |
+| **Pico** | given the day at Providencia → cornered by Elias in public at Santa Barbara, and walks out |
+| **Alvarado** | amused patron at Santa Clara → *padrino* who keeps him after the 1836 table and rescues his split keys in the night room at Santa Barbara → quietly breaks his word on the Mariposa for $3,000 |
+| **Vallejo** | the aristocrat who thinks he won the library argument → the prisoner who rides out of Sutter's Fort owing his freedom to the clerk he talked down to |
+| **Carson** | the dark mirror on the morning after Gavilan: he asks a man of twenty-two to read him what print has made of him |
+
+### Elias's arc (author, G1)
+
+He does not glide from win to win. Three beats:
+
+1. **Competence opens the door** (La Brea, Providencia), and he finds, a little dangerously, that he can find the sentence armed men are waiting for.
+2. **Belonging costs more than arithmetic**: San Carlos, where he is not sure he believes; Sonoma, where being right does not persuade; Alvarado's table, where a ledger verdict insults a room of men and Martina has to dance him out of it.
+3. **Hubris, and the bill**: at Santa Barbara he tries a camp move in a chamber, blows up Pico and ends unnamed on the customs schedule; then Olompali's fallout, five months of silent abuse after the gate, and Alvarado's $3,000 sale.
+
 ### The CRs behind it
 
 - **CR-112** §A1 (the altered timeline 1844–48), §A2 (the first meetings: none of the four is in awe), §A3 La Brea, §A4 Providencia (two scenes), §A5 Sonoma, §A6 Gavilan; §A7 for where each of the four is going; §C set pieces 1–5.
@@ -58,7 +82,38 @@ From the review and decision rounds of 8–13 December (memory and the CRs' Deci
 - **Every jump** in point of view, layer, or time the prose does not bridge is a visible break (13 Dec): it opens a new scene, and the build draws the break at its § line; `* * *` is never typed (`manuscript/AGENTS.md`).
 - **The early chapters** need the most care: weakness there loses readers before the stronger parts come (9 Dec).
 
-## 2. The cast
+## 2. What goes on the page (author, G1)
+
+### Dramatize or compress
+
+At 14,000 to 16,000 words there is room for about seven or eight unhurried set pieces, where people pour wine, evade questions, misread each other and lose their temper. Stage 2 gives `weight = "set-piece"` to at most eight scenes. These mechanics get **no dramatized scene**:
+
+- **The customs house's arithmetic and the split of a third and two thirds** (L227, L237). Show the consequence in physical stakes (unpaid soldiers, hens counted, Sutter's grant saved) and Alvarado's human rule ("let Castro believe the mercy was his"), never the tariff schedule.
+- **L250, the coalition's parties and what each wants.** No briefing scene and no Chronicler taxonomy. The reader meets Alvarado, Pico, Castro, Vallejo and Solano as men in chapters 1–4; if those scenes work, L250 is felt before Santa Barbara opens.
+- **Santa Barbara's machinery** (L258–L262): no apportionment of thirty-two delegates, no committee drafting, no charter of the Customs and Defence Board. Two human rooms go on the page:
+  1. Elias pressing Pico in public until Pico walks out;
+  2. the night room, where Alvarado and de la Guerra turn Elias's split keys into Alvarado's proverb while Elias sits silent as a clerk.
+
+  A tight Chronicler page carries the settled constitution and the Pentecost signatures.
+- **The military and diplomatic wrap after Olompali** (L270, L276–L278): Sloat, HMS *Juno*, Seymour, Stockton, San Pasqual and Cahuenga are crisp Chronicler compression, so chapter 6 keeps its weight on Caleb's oath, the gate of 2 August and the Mariposa.
+
+### Caleb's share
+
+Caleb is the lens against drawing-room exposition. He likes Sutter, sits at the fire with Gantt's riflemen, sees what men are actually afraid of, and does not care about decrees. **Stage 2 gives him three or four scenes of his own**, from among:
+- taking service at Sutter's Fort;
+- the eve at Encino;
+- telling Sutter who spoke for him, or Gavilan from the ridge;
+- the civil oath of 4 July.
+
+### The ending
+
+Chapter 6 must not turn into an almanac of 1847. Elias learning that Alvarado has sold the Mariposa (February 1847) is a short, quiet POV beat, the personal close of his Californio apprenticeship. The Chronicler then closes Delorme at Taos, and the section ends. Two things stay out:
+- the Larkin memorandum's journey east with Kearny (May), which belongs to 1.1.3 or I-1, so that it is told once;
+- the *Lexington* (Q6).
+
+James Marshall leaving with Frémont's battalion is one tight phrase, because it sets up 1.1.3.
+
+## 3. The cast
 
 Ages in each year of the span (born from `canon_facts.toml`; "c." where canon has an approximate year).
 
@@ -80,28 +135,28 @@ Ages in each year of the span (born from `canon_facts.toml`; "c." where canon ha
 | Manuel Micheltorena | CT-MICHELTORENA | | | | | | the governor; Santa Teresa |
 | Sem-Yeto (Solano) | CT-SEM-YETO | | | | | | Sonoma; the separate compact |
 | Sloat, Stockton, Seymour, Kearny | CT-SLOAT, CT-STOCKTON, CT-SEYMOUR, CT-KEARNY | | | | | | 1846–47, mostly Chronicler |
-| Sherman, Ord, Halleck | CT-SHERMAN, CT-EDWARD-ORD, CT-HENRY-HALLECK | Sherman 1820 | | | | 26 | the *Lexington*, January 1847 |
 | Achille Delorme | CT-FRENCH-MENTOR | | | | | | Chronicler only; hanged 9 April 1847 (not in facts, see Q5) |
-| Camilo Ynitia | none (see Q4) | | | 1845 | 1846 | | Sonoma 1845; Olompali in 1.1.1 |
-| de la Torre | none (see Q4) | | | | 1846 | | Olompali's captain in 1.1.1 |
-| Martina Castro | none (see Q4) | | | 1845 | | | godmother |
-| John Gantt, James McKinley, Benjamin Wilson | none (see Q4) | | | 1845 | | | Providencia |
+| Camilo Ynitia | to register (Q4) | | | 1845 | 1846 | | Sonoma 1845; Olompali in 1.1.1 |
+| de la Torre | to register (Q4) | | | | 1846 | | Olompali's captain in 1.1.1 |
+| Martina Castro | to register (Q4) | | | 1845 | | | godmother |
+| John Gantt, James McKinley, Benjamin Wilson | to register (Q4) | | | 1845 | | | Providencia; Gantt and McKinley are one-scene walk-ons there, IDs or not |
 | Juan Bandini; Salvador Vallejo, Victor Prudon, Jacob Leese; Edward Kern; Francisco Arce; Charles Beaubien, Hipólito Salazar; James Marshall | none | | | | | | named in canon; on the page briefly or through the Chronicler |
 
-**Off the page in 1.1.2:** Jessie Frémont (I-1); Mateo Quiroz and Tumu (October 1847, 1.1.3); Abigail Merritt (1849); Victoria (1851). Henry Pruett stayed in Mexico; Lanuza stays in Mexico City.
+**Off the page in 1.1.2:** Sherman, Ord and Halleck (the *Lexington* waits for June 1856, Q6); Jessie Frémont (I-1); Mateo Quiroz and Tumu (October 1847, 1.1.3); Abigail Merritt (1849); Victoria (1851). Henry Pruett stayed in Mexico; Lanuza stays in Mexico City.
 
-## 3. What 1.1.1 hands over
+## 4. What 1.1.1 hands over
 
-- **Threads due here** (`outline.py threads`): `colonel-january` and `french-letter`, closed by the Chronicler with the Taos court and the hanging (L286). The thread planted in 1.1.1's Taos scenes promises they come "in their place"; January stays unestablished.
-- **Threads that pass through:** `slope-silence` and `puuloa-box` (Elias's Olompali report to Monterey, written in June 1846, returns in 1.3.3); `carsons-letter` (I-1); `big-bar-gold` (1.1.3); `monterey-fort` (paid off by Elias's survey of Monterey's approaches, L227, and his coastal-defence work, L239: a candidate payoff here).
+- **Threads due here** (`outline.py threads`): `colonel-january` and `french-letter`, closed by the Chronicler with the Taos court and the hanging (L286); `monterey-fort`, paid off in autumn 1844 at the fort itself (Q7). The thread planted in 1.1.1's Taos scenes promises they come "in their place"; January stays unestablished.
+- **Threads that pass through:** `slope-silence` and `puuloa-box` (Elias's Olompali report to Monterey, written in June 1846, returns in 1.3.3); `carsons-letter` (I-1); `big-bar-gold` (1.1.3).
 - **What they carry at the end of 1844:**
   - Elias: the Colonel's Plutarch, vol. I, with *Ortiz 1828 · Placerita 1842* on its last flyleaf; his passport with eleven endorsements; Spanish, French, a surveyor's eye.
   - Caleb: the limp of the Ures register; the Dodge memory of 1834 (the flag rule's seed).
   - Between them: the Jornada, Elias's confession of the shout at Santiago.
 - **What the reader already knows:** Olompali (June 1846), from the cold open. Cantúa dies there, Caleb is shot, and Elias's report leaves out why the lancers came down the grass. Chapter 5 (Gavilan, Santa Barbara) runs toward a battle the reader has seen.
-- **The open seam at the start:** 1.1.1 ends at Álamos in 1844 and the passport's last endorsement is Altar, August 1844. Canon does not say how they reach Sutter's Fort (Q3).
+- **Dramatic irony to protect:** at Sonoma (L241) Ynitia asks Elias what the settlers' stay means for Olompali. The reader has seen Olompali. Keep the exchange wholly understated: Elias's answer, and nothing after it. No Chronicler gloss, no forward glance, no second look from Elias.
+- **The open seam at the start:** 1.1.1 ends at Álamos in 1844 and the passport's last endorsement is Altar, August 1844. Canon does not say how they reach Sutter's Fort: the section opens in scene at the fort, with the road north in one concrete phrase in its opening sentences (Q3).
 
-## 4. Voices and layers
+## 5. Voices and layers
 
 | Voice | Profile (`manuscript/style/voices/`) | Rules that bind |
 |---|---|---|
@@ -111,31 +166,33 @@ Ages in each year of the span (born from `canon_facts.toml`; "c." where canon ha
 
 The opener rule, the pantry rule and the unsaid rule (PROCEDURE.md, Stage 4) apply to all three.
 
-## 5. Conventions
+## 6. Conventions
 
 Settled: US spelling in every voice; Veracruz; Paso del Norte; one name for a place or thing unless the story has a reason for a second.
 
-To settle at G1 (recommendation first):
+Settled at G1 (the author took the recommendations, with his change to San Carlos):
 
 | Thing | Recommendation | Why |
 |---|---|---|
 | The town on the bay | **Yerba Buena** until its renaming in January 1847, San Francisco after | what everyone called it in 1844–46 |
 | Sutter's place | **Sutter's Fort** in narration; New Helvetia only in documents and in Sutter's mouth | canon uses both (L227, L273); one name in the voice, the other for a reason |
-| The baptism's church | **San Carlos**, the presidio chapel; the Chronicler says once that it is not the mission at Carmel | L239 says the Royal Presidio Chapel, the outline says "San Carlos font": the same church |
+| The baptism's church | **the presidio chapel of San Carlos** once in narration, San Carlos after | L239 says the Royal Presidio Chapel, the outline "San Carlos font": the same church; four words, no footnote |
 | The two fights near Los Angeles | **Providencia** for February 1845, **Cahuenga** for the terms of January 1847 | canon's own split (L232, L278) |
 | The meeting at Santa Barbara | **the convention**; "general council" only for Bandini's proposal | L258–L262 |
 | Micheltorena's soldiers | **the convict battalion** in narration; *cholos* only in a Californio's mouth | L227; keeps a slur out of the narrator's voice |
 | Solano | **Solano** in the POV voices, **Sem-Yeto** given once by the Chronicler | how Elias hears him; canon's registry name |
 | Spanish words | in italics, as in 1.1.1 (*granos*) | continuity |
 
-## 6. Open questions
+## 7. Decided at G1 (author, 13 December 2026, 23:22)
 
-Each with a recommendation; decided at G1.
+- **Q1. May to September 1847 falls between sections.** Agreed: 1.1.2 ends on the hanging, and 1.1.3 opens with a short Chronicler passage that carries the summer. The Larkin memorandum is not half-told twice: its journey east with Kearny (May) is left to 1.1.3 or I-1, and February 1847 stays on Alvarado's sale.
+- **Q2. Caleb at La Brea.** Agreed: CR-108 §C5 and CR-111 rung R1a lose Caleb at La Brea, in the section's canon amendment (`CR-108-R4`).
+- **Q3. Álamos to Sutter's Fort.** *Changed:* no Chronicler travelogue of the route from Sonora. Chapter 1 drops straight into Sutter's Fort in scene and carries the road north in a single concrete phrase inside its opening sentences. Research finds the documented route, so that phrase is true.
+- **Q4. Registry IDs.** Agreed: Ynitia, de la Torre, Martina Castro, Gantt, McKinley, Benjamin D. Wilson, Salvador Vallejo, Prudon and Leese are registered in `CR-108-R4`. Gantt and McKinley are flagged as one-scene walk-ons at Providencia: an ID earns them no further time on the page.
+- **Q5. Facts.** Agreed: Caleb born c. 1817 and Delorme's death on 9 April 1847 enter `canon_facts.toml` through `CR-108-R4`. CR-108 §C3 and §C4 change Caleb's "[25]" in 1841 to "[24]".
+- **Q6. The *Lexington*.** *Changed:* not in 1.1.2. Sherman, Ord and Halleck do not meet Elias until June 1856. Sherman's unarmed ride up the Salinas is saved for that table, as a half-sentence of memory. James Marshall leaving with Frémont's battalion stays, in one tight phrase.
+- **Q7. `monterey-fort`.** Agreed, and *locked to L227*: in autumn 1844 Elias walks up to the fort he asked about at Veta Grande and finds crumbling earthworks and unpaid men. That pays off the thread, builds the "coming thunderstorm", and shows why he knows Micheltorena's position is hollow before he opens a ledger.
 
-- **Q1. May to September 1847 falls between sections.** The memorandum goes east with Kearny (May), Vallejo and de la Guerra sail for Washington (early summer, L293), the Mormon season at Carquinez and the powder works (L283) all lie after 9 April and before 1.1.3's October. *Recommendation:* 1.1.2 ends on the hanging as decided; 1.1.3 opens with a short Chronicler passage that carries the summer before the Mokelumne.
-- **Q2. Caleb at La Brea: a correction, not a question.** You decided on 10 December that Caleb stays with Sutter and Elias rides to La Brea alone, and the storyline has it so (L227, L230). CR-108 §C5 and CR-111 rung R1a still list Caleb at La Brea. *Recommendation:* correct both tables in the section's one canon amendment.
-- **Q3. Álamos to Sutter's Fort.** Canon is silent on the road from Sonora (August 1844) to Sutter's Fort (autumn 1844). *Recommendation:* no scene; one Chronicler paragraph or the opening sentences of chapter 1, on the route the research finds documented.
-- **Q4. Registry IDs.** By house-style rule 6, people who recur across sections or are named in a CR get IDs. Missing for those on the page here: Camilo Ynitia, de la Torre, Martina Castro, John Gantt, James McKinley, Benjamin D. Wilson, Salvador Vallejo, Victor Prudon, Jacob Leese. *Recommendation:* register them before Stage 2, so the records and the whereabouts checks can use IDs.
-- **Q5. Two facts missing from `canon_facts.toml`.** Caleb's birth (the Ures register gives him 27 in August 1844, CR-108-R1 §A4, so c. 1817; CR-108 §C3 gives him 25 in August 1841, so c. 1816) and Delorme's death (9 April 1847, L286). *Recommendation:* add both, with Caleb at c. 1817 (the register is the page's source), so the age and death checks cover them.
-- **Q6. The *Lexington* (L288).** Sherman ashore at Monterey in January 1847 is inside the span and not in Rev 4's plan. *Recommendation:* one sentence in the Chronicler's bridge, planting a `sherman-1847` thread toward June 1856 (L540); no meeting with Elias.
-- **Q7. `monterey-fort`.** 1.1.1 planted Elias's questions about Monterey's fort (Veta Grande, 1843). *Recommendation:* pay it off when he surveys Monterey's approaches for the customs house (L227) or its defence for Castro (L239).
+### The section's canon amendment, `CR-108-R4`
+
+Drafted with Stage 2 and decided at G4, under the threshold rule (PROCEDURE.md). It carries Q2, Q4 and Q5 above, and whatever Stages 2–5 add that later sections must honor.
