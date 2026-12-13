@@ -23,10 +23,8 @@ Every archival insertion must sound 100% authentic to its specific historical au
 - **Voice & Register:** Literate, biblical-rhetorical cadence mixed with street-level observation of Pacifica gunboats, coal depots, and how the Protector is perceived by ordinary islanders.
 - **Length:** 100–240 words.
 
-### `CLIOMETRIC_DATASET` (21st/22nd-Century Econometric & Forensic History)
-- **Historical Context:** Future academic monographs (2020s–2120s) using satellite LIDAR, forensic metallurgy, digitized shipping manifests, and demographic mortality models.
-- **Voice & Register:** Dry, clinical, statistically precise (`p < 0.001`, inline data series). Creates tragic irony by measuring the multi-million-life demographic shockwaves of a single intimate promise or tactical order.
-- **Length:** 80–220 words.
+### `CLIOMETRIC_DATASET` *(DEPRECATED by `CR-107` — DO NOT USE)*
+- **Status:** Superseded by `CR-107` Layer 2 (the unnamed c. 2026 Neutral Belt gentleman-historian Chronicler). Do **not** use modern academic statistics (`p < 0.001`), satellite LIDAR, or 22nd-century econometric framing in *Pacifica*. Keep historical commentary strictly in the Chronicler's classical Plutarchan and archival register (`literary_style_skill.md` §II).
 
 ---
 
@@ -35,7 +33,10 @@ Every archival block MUST be wrapped in Markdown blockquote syntax (`> `) and en
 
 ---
 
-## DISCOVERED BESPOKE VOICES BY NARRATIVE ERA (GENERATED FROM BEATS.JSON)
+## DISCOVERED BESPOKE VOICES BY NARRATIVE ERA (LEGACY PRE-`CR-066` / PRE-`CR-107` — DEPRECATED, DO NOT USE)
+
+> [!WARNING]
+> **OBSOLETE LEGACY ARCHIVE:** Everything below this line was auto-generated from the superseded pre-`CR-066` / pre-`CR-107` `beats.json` (which featured non-canonical elements such as *"Thorne's armada," "124 States," "Bering Bridge," "Aerial Cruiser Boreas,"* and *"Partition of the British Raj"*). **Do not pull names, eras, events, or documents from this section.** Use only canonical Layer 3 primary documents anchored in `master_storyline.md`, `CR-107`, and `CR-108`–`CR-112`.
 
 
 ### Era: Era I: The Continental Fracture and the Rise of the Providentor (Beats 1–30)

@@ -1,0 +1,1298 @@
+# Single source of truth for Pacifica mechanical prose linting & coverage matrix.
+# Read by tools/lint_prose.py and verified against manuscript/style/prose_audit_manual.md
+# and book-agent/skills/literary_style_skill.md by tools/tests/test_lint_prose.py.
+
+[coverage_matrix]
+# Every rule ID [S01]..[S24] in prose_audit_manual.md / literary_style_skill.md MUST map to either
+# a lint_prose.py rule (stage = "stage1") or a numbered Stage 2 check (stage = "stage2").
+S01 = { stage = "stage1", tier = "B", stage2_target = "check_8", target = "not_but_staging,not_but_two_sentence,rhetorical_no", label = "Negative parallelism & two-sentence staging" }
+S02 = { stage = "stage1", tier = "A", target = "narrative_dash", label = "Narrative dashes (em, --, en-dash, spaced hyphen; Layer 3 exempt)" }
+S03 = { stage = "stage1", tier = "A/B", stage2_target = "check_8", target = "colon_reveal,cleft_drumroll,narration_ellipsis,standalone_fragment", label = "Colon reveals, cleft drumrolls, ellipses, fragments" }
+S04 = { stage = "stage1", tier = "B", stage2_target = "check_8", target = "micro_gesture", label = "Micro-gesture emotion slop" }
+S05 = { stage = "stage1", tier = "A", target = "hedged_emotion", label = "Hedged emotions" }
+S06 = { stage = "stage1", tier = "B", stage2_target = "check_8", target = "realization_beat", label = "Realization beats" }
+S07 = { stage = "stage1", tier = "B", stage2_target = "check_8", target = "participle_tail", label = "Trailing participial & evaluative commentary tails" }
+S08 = { stage = "stage1", tier = "A/B", stage2_target = "check_8", target = "dead_idiom,banned_adverb", label = "Dead idioms, clichés, and narration adverbs" }
+S09 = { stage = "stage1", tier = "A", target = "triad_density,asyndetic_triad", label = "Forced triads (asyndetic, prepositional, colon/closing syndetic)" }
+S10 = { stage = "stage1", tier = "A/B", stage2_target = "check_8", target = "hard_jargon,context_anachronism,dated_vocabulary", label = "Off-page jargon, context anachronisms, dated vocabulary" }
+S11 = { stage = "stage1", tier = "A", target = "forward_flash", label = "Unapproved forward flashes in POV narration" }
+S12 = { stage = "stage1", tier = "A", target = "staccato_run", label = "Staccato short-sentence runs (windowed short narration runs)" }
+S13 = { stage = "stage1", tier = "A", target = "timeless_present_queue", label = "Timeless-present narration review queue" }
+S14 = { stage = "stage1", tier = "A", target = "adverbial_speech_tag", label = "Adverbial & manner speech tags adjacent to dialogue" }
+S15 = { stage = "stage1", tier = "B", stage2_target = "check_8", target = "tourist_foreign_filler", label = "Tourist foreign filler inside English dialogue" }
+S16 = { stage = "stage1", tier = "A", target = "summary_transition", label = "Temporal-span summary transition openers" }
+S17 = { stage = "stage1", tier = "A", target = "polysyndeton_run", label = "Habitual polysyndeton runs (chained 'and' items/clauses)" }
+S18 = { stage = "stage1", tier = "B", stage2_target = "check_8", target = "chronicler_tell", label = "Layer 2 Chronicler essay tells" }
+S19 = { stage = "stage1", tier = "A", target = "subtext_leak", label = "Subtext line keyword/stem/synonym leak check" }
+S20 = { stage = "stage1", tier = "A", target = "closing_table", label = "Scene closing-lines table & callback overlap" }
+S21 = { stage = "stage2", tier = "B", target = "check_1", label = "Deletion & paragraph one-line summary test" }
+S22 = { stage = "stage2", tier = "B", target = "check_2", label = "Evidentiary detail, period material, & transplant test" }
+S23 = { stage = "stage2", tier = "B", target = "check_3,check_4,check_5", label = "POV swap, anti-caricature, decision vs. posture, flat-sentence relief" }
+S24 = { stage = "stage2", tier = "B", target = "check_6,check_7", label = "Uncooperative dialogue, shared-history exposition, ending/subtext review" }
+
+[tiers]
+tier_a = [
+  "narrative_dash",
+  "narration_ellipsis",
+  "banned_adverb",
+  "staccato_run",
+  "polysyndeton_run",
+  "standalone_fragment",
+  "asyndetic_triad",
+  "triad_density",
+  "hedged_emotion",
+  "adverbial_speech_tag",
+  "dated_vocabulary",
+  "summary_transition",
+  "forward_flash",
+]
+tier_b = [
+  "not_but_staging",
+  "not_but_two_sentence",
+  "rhetorical_no",
+  "realization_beat",
+  "micro_gesture",
+  "participle_tail",
+  "colon_reveal",
+  "cleft_drumroll",
+  "dead_idiom",
+  "context_anachronism",
+  "hard_jargon",
+  "tourist_foreign_filler",
+  "chronicler_tell",
+]
+style_bans = [
+  "narrative_dash",
+  "narration_ellipsis",
+  "banned_adverb",
+  "staccato_run",
+  "polysyndeton_run",
+  "standalone_fragment",
+  "asyndetic_triad",
+  "triad_density",
+  "hedged_emotion",
+  "adverbial_speech_tag",
+  "abstract_noun_share",
+]
+
+[narration_banned_adverbs]
+severity = "error"
+terms = [
+  "suddenly",
+  "gently",
+  "quietly",
+  "fiercely",
+  "slowly",
+  "inevitably",
+  "visibly",
+  "palpably",
+  "palpable",
+  "tension-filled",
+  "echoing silence",
+  "breathless anticipation",
+  "quiet resolve",
+  "unspoken understanding",
+]
+# Unambiguous multi-word phrase variants of the listed banned adverbs/modifiers above
+phrase_variants = [
+  "all of a sudden",
+  "of a sudden",
+  "on a sudden",
+  "in a gentle manner",
+  "in a gentle way",
+  "in a gentle voice",
+  "in a gentle tone",
+  "with gentleness",
+  "in a quiet manner",
+  "in a quiet way",
+  "in a quiet voice",
+  "in a quiet tone",
+  "with quietness",
+  "in a fierce manner",
+  "in a fierce way",
+  "in a fierce tone",
+  "with fierceness",
+  "in a slow manner",
+  "in a slow way",
+  "at a slow pace",
+  "as was inevitable",
+  "with grim inevitability",
+  "with quiet inevitability",
+  "in a visible manner",
+  "in a visible way",
+  "in slow motion",
+  "filled with tension",
+  "thick with tension",
+  "heavy with tension",
+  "silence that echoed",
+  "quiet determination",
+  "with quiet intensity",
+  "with fierce intensity",
+  "with slow deliberation",
+  "with quiet determination",
+  "with fierce determination",
+  "in a fierce voice",
+]
+hits = [
+  "He walked quietly into the room.",
+  "Suddenly the door swung open.",
+  "All of a sudden the horses bolted.",
+  "He spoke in a gentle tone and laid the map flat.",
+  "The parlor was filled with tension.",
+]
+passes = [
+  "\"Go slowly,\" Castro said.",
+  "\"Speak quietly,\" she told the boy.",
+  "\"All of a sudden he turned,\" the drover said.",
+]
+
+[narration_stock_manner_adverbs]
+severity = "warn"
+terms = [
+  "softly",
+  "calmly",
+  "silently",
+  "coldly",
+  "sharply",
+  "wildly",
+  "frantically",
+  "furiously",
+  "stiffly",
+  "evenly",
+  "smoothly",
+  "cleanly",
+  "neatly",
+  "squarely",
+  "methodically",
+]
+hits = [
+  "He folded the letter neatly and tucked it into his coat.",
+  "She answered calmly while the rain beat on the sill.",
+  "Elias looked squarely at the alcalde.",
+]
+passes = [
+  "\"Speak softly,\" Castro told the boy.",
+  "<!-- layer: document -->\nThe timber was squared cleanly and neatly stacked.",
+]
+
+[hard_jargon_always]
+severity = "error"
+terms = [
+  "belbin",
+  "shaper",
+  "implementer",
+  "completer-finisher",
+  "feedback loop",
+  "incentive structure",
+  "bandwidth",
+  "process his grief",
+  "process her grief",
+  "process their grief",
+  "political capital",
+  "social capital",
+  "buy-in",
+  "win-win",
+  "zero-sum",
+  "gaslight",
+  "gaslighting",
+  "gaslit",
+  "narrative arc",
+  "double down",
+  "doubled down",
+  "doubling down",
+  "echo chamber",
+  "mindset",
+  "pushback",
+  "takeaway",
+  "takeaways",
+  "stakeholder",
+  "stakeholders",
+  "deep dive",
+  "game-changer",
+  "game changer",
+  "synergy",
+  "emotional labor",
+  "emotional labour",
+  "coping mechanism",
+]
+hits = [
+  "Elias acted like a classic Shaper in the meeting.",
+  "He needed time to process his grief.",
+  "Castro spent his political capital on the tariff vote.",
+  "They needed buy-in from the ranchers before spring.",
+  "He refused to double down on a zero-sum wager.",
+]
+passes = [
+  "Elias read the customs sheet and named the shortfall.",
+  "Castro had no friends left in the assembly.",
+]
+
+[dated_vocabulary]
+# Checked in POV and Document layers against <!-- year: YYYY --> (or --year YYYY).
+# Chronicler layer (writing in 2026) is exempt. Error before earliest_year; clean on/after.
+# Without a year marker, emits a warning so early drafts still notice pre-coinage terms.
+[[dated_vocabulary.rules]]
+term = "sufficer"
+earliest_year = 1858
+message = "'Sufficer' used before faction coinage (earliest ~1858)"
+hits = ["<!-- year: 1841 -->\nCaleb was a Sufficer at heart."]
+passes = ["<!-- year: 1862 -->\nThe Sufficer delegates held the floor."]
+
+[[dated_vocabulary.rules]]
+term = "sufficers"
+earliest_year = 1858
+message = "'Sufficers' used before faction coinage (earliest ~1858)"
+hits = ["<!-- year: 1846 -->\nThe Sufficers objected to the plan."]
+passes = ["<!-- year: 1864 -->\nThe Sufficers voted against renewal."]
+
+[[dated_vocabulary.rules]]
+term = "telegram"
+earliest_year = 1852
+message = "'telegram' coined in April 1852 (anachronistic before 1852)"
+hits = [
+  "<!-- year: 1846 -->\nA telegram arrived from Monterey.",
+  "<!-- layer: document -->\n<!-- year: 1846 -->\nI received your telegram on Tuesday.",
+]
+passes = [
+  "<!-- year: 1856 -->\nThe telegram reached Benicia before noon.",
+  "<!-- layer: chronicler -->\n<!-- year: 1846 -->\nNo telegram could have crossed the sierra in 1846.",
+]
+
+[[dated_vocabulary.rules]]
+term = "telegrams"
+earliest_year = 1852
+message = "'telegrams' coined in April 1852 (anachronistic before 1852)"
+hits = ["<!-- year: 1848 -->\nTwo telegrams lay on the desk."]
+passes = ["<!-- year: 1858 -->\nTelegrams arrived from Sacramento hourly."]
+
+[[dated_vocabulary.rules]]
+term = "telegraph"
+earliest_year = 1844
+safe_context = "\\b(station|stations|signal|signals|semaphore|harbor|harbour|hill|flag|flags|beacon|optical|arm|arms|tower|towers|hilltop|hilltops|shipping|vessels|ships|mast|masts)\\b"
+unsafe_context = "\\b(electric|wire|wires|morse|key|operator|tap|tapped|cable|poles)\\b"
+message = "'telegraph' (electric) used before 1844"
+hits = [
+  "<!-- year: 1840 -->\nWord came by telegraph from Houston.",
+  "<!-- year: 1840 -->\nThe electric telegraph station opened in April.",
+]
+passes = [
+  "<!-- year: 1855 -->\nThe telegraph wire ran down to Sacramento.",
+  "<!-- year: 1836 -->\nWithin the scope of the telegraph stations, our signals were run up.",
+]
+
+[[dated_vocabulary.rules]]
+term = "kerosene"
+earliest_year = 1854
+message = "'kerosene' coined and patented in 1854 (use whale oil, lard oil, camphene, or tallow earlier)"
+hits = ["<!-- year: 1846 -->\nHe trimmed the kerosene lamp before dusk."]
+passes = ["<!-- year: 1860 -->\nThe kerosene lantern smoked on the beam."]
+
+[[dated_vocabulary.rules]]
+term = "dynamite"
+earliest_year = 1867
+message = "'dynamite' patented by Nobel in 1867 (use black powder or blasting powder earlier)"
+hits = ["<!-- year: 1849 -->\nThey packed dynamite into the quartz seam."]
+passes = ["<!-- year: 1872 -->\nThe tunnel crew stored dynamite in the dry magazine."]
+
+[[dated_vocabulary.rules]]
+term = "barbed wire"
+earliest_year = 1867
+message = "'barbed wire' first patented in 1867 (anachronistic in 1840s-1850s)"
+hits = ["<!-- year: 1846 -->\nHe strung barbed wire along the north pasture."]
+passes = ["<!-- year: 1878 -->\nBarbed wire divided the valley floor into square lots."]
+
+[[dated_vocabulary.rules]]
+term = "typewriter"
+earliest_year = 1868
+message = "'typewriter' patented in 1868 (anachronistic before 1868)"
+hits = ["<!-- year: 1850 -->\nThe clerk sat behind a typewriter in the customs house."]
+passes = ["<!-- year: 1882 -->\nThe typewriter clattered in the outer office."]
+
+[[dated_vocabulary.rules]]
+term = "telephone"
+earliest_year = 1876
+message = "'telephone' patented in 1876 (anachronistic before 1876)"
+hits = ["<!-- year: 1865 -->\nHe waited by the telephone for news from the port."]
+passes = ["<!-- year: 1885 -->\nA telephone bell rang down the hall."]
+
+[[dated_vocabulary.rules]]
+term = "phonograph"
+earliest_year = 1877
+message = "'phonograph' invented in 1877 (anachronistic before 1877)"
+hits = ["<!-- year: 1860 -->\nA phonograph played in the parlor."]
+passes = ["<!-- year: 1888 -->\nThe phonograph cylinder hissed before the voice began."]
+
+[[dated_vocabulary.rules]]
+term = "linoleum"
+earliest_year = 1863
+message = "'linoleum' coined and patented in 1863 (anachronistic before 1863)"
+hits = ["<!-- year: 1848 -->\nHis boots scuffed the linoleum floor."]
+passes = ["<!-- year: 1875 -->\nThe hallway was laid with brown linoleum."]
+
+[[dated_vocabulary.rules]]
+term = "celluloid"
+earliest_year = 1870
+message = "'celluloid' trademarked in 1870 (anachronistic before 1870)"
+hits = ["<!-- year: 1852 -->\nHe wore a stiff celluloid collar."]
+passes = ["<!-- year: 1880 -->\nThe comb was made of pale celluloid."]
+
+[[dated_vocabulary.rules]]
+term = "bessemer"
+earliest_year = 1856
+message = "'Bessemer' steel process introduced in 1856 (anachronistic before 1856)"
+hits = ["<!-- year: 1848 -->\nThey laid Bessemer steel rails along the wharf."]
+passes = ["<!-- year: 1868 -->\nBessemer steel lowered the cost of the track."]
+
+[[dated_vocabulary.rules]]
+term = "gasoline"
+earliest_year = 1864
+message = "'gasoline' coined in 1864 (anachronistic before 1864)"
+hits = ["<!-- year: 1850 -->\nThe shed smelled of gasoline and grease."]
+passes = ["<!-- year: 1876 -->\nA tin of gasoline sat beside the stove."]
+
+[[dated_vocabulary.rules]]
+term = "nitroglycerin"
+earliest_year = 1847
+message = "'nitroglycerin' first synthesized in 1847 (anachronistic before 1847)"
+hits = ["<!-- year: 1842 -->\nThey hauled crates of nitroglycerin up the grade."]
+passes = ["<!-- year: 1866 -->\nNitroglycerin was mixed on site for the Summit Tunnel."]
+
+[[dated_vocabulary.rules]]
+term = "nitroglycerine"
+earliest_year = 1847
+message = "'nitroglycerine' first synthesized in 1847 (anachronistic before 1847)"
+hits = ["<!-- year: 1842 -->\nThey packed nitroglycerine behind the granite."]
+passes = ["<!-- year: 1866 -->\nNitroglycerine shortened the work by a season."]
+
+[[dated_vocabulary.rules]]
+term = "vulcanized"
+earliest_year = 1844
+message = "'vulcanized' rubber patented in 1844 (anachronistic before 1844)"
+hits = ["<!-- year: 1838 -->\nHe pulled on vulcanized rubber boots."]
+passes = ["<!-- year: 1852 -->\nVulcanized rubber coats kept out the coastal rain."]
+
+[[dated_vocabulary.rules]]
+term = "photograph"
+earliest_year = 1839
+message = "'photograph' coined in 1839 (anachronistic before 1839)"
+hits = ["<!-- year: 1834 -->\nShe kept a photograph of her brother in the trunk."]
+passes = ["<!-- year: 1848 -->\nA faded photograph rested beside the ledger."]
+
+[[dated_vocabulary.rules]]
+term = "photographs"
+earliest_year = 1839
+message = "'photographs' coined in 1839 (anachronistic before 1839)"
+hits = ["<!-- year: 1834 -->\nTwo photographs lay beside the Bible."]
+passes = ["<!-- year: 1848 -->\nPhotographs of the harbor hung in the parlor."]
+
+[[dated_vocabulary.rules]]
+term = "manifest destiny"
+earliest_year = 1845
+message = "'manifest destiny' coined by John O'Sullivan in July 1845 (anachronistic before 1845)"
+hits = ["<!-- year: 1841 -->\nThe senator spoke of manifest destiny on the Pacific coast."]
+passes = ["<!-- year: 1846 -->\nNewspapers in New York repeated the phrase manifest destiny."]
+
+[[dated_vocabulary.rules]]
+term = "morse code"
+earliest_year = 1844
+message = "'Morse code' introduced in 1844 (anachronistic before 1844)"
+hits = ["<!-- year: 1838 -->\nThe clerk tapped the message in Morse code."]
+passes = ["<!-- year: 1852 -->\nThe operator sent the dispatch in Morse code."]
+
+[[dated_vocabulary.rules]]
+term = "gold rush"
+earliest_year = 1849
+message = "'gold rush' entered usage in 1849 (anachronistic before 1849)"
+hits = ["<!-- year: 1844 -->\nMerchants feared a gold rush would empty the ports."]
+passes = ["<!-- year: 1852 -->\nThe gold rush had doubled the price of flour in Monterey."]
+
+[[dated_vocabulary.rules]]
+term = "forty-niner"
+earliest_year = 1849
+message = "'forty-niner' coined in 1849 (anachronistic before 1849)"
+hits = ["<!-- year: 1845 -->\nA forty-niner sat by the wharf selling picks."]
+passes = ["<!-- year: 1853 -->\nA forty-niner from Ohio rented the corner room."]
+
+[[dated_vocabulary.rules]]
+term = "forty-niners"
+earliest_year = 1849
+message = "'forty-niners' coined in 1849 (anachronistic before 1849)"
+hits = ["<!-- year: 1845 -->\nThe forty-niners crowded the road to Sacramento."]
+passes = ["<!-- year: 1854 -->\nThe forty-niners had built a dozen timber stores along the levee."]
+
+[[dated_vocabulary.rules]]
+term = "vigilante"
+earliest_year = 1851
+message = "'vigilante' entered English usage in 1851 (anachronistic before 1851)"
+hits = ["<!-- year: 1846 -->\nA vigilante committee patrolled the plaza after dusk."]
+passes = ["<!-- year: 1856 -->\nThe vigilante patrols closed the wharf before midnight."]
+
+[[dated_vocabulary.rules]]
+term = "vigilantes"
+earliest_year = 1851
+message = "'vigilantes' entered English usage in 1851 (anachronistic before 1851)"
+hits = ["<!-- year: 1846 -->\nArmed vigilantes surrounded the adobe jail."]
+passes = ["<!-- year: 1856 -->\nThe vigilantes held the courthouse steps until morning."]
+
+[[dated_vocabulary.rules]]
+term = "capitalism"
+earliest_year = 1854
+message = "'capitalism' first attested in English in 1854 (anachronistic before 1854)"
+hits = ["<!-- year: 1844 -->\nHe lectured the ranchers on the logic of capitalism."]
+passes = ["<!-- year: 1860 -->\nThe pamphlet attacked industrial capitalism in the eastern cities."]
+
+[[dated_vocabulary.rules]]
+term = "blueprint"
+earliest_year = 1861
+message = "'blueprint' dates to 1861+ (use plan, draft, or elevation earlier)"
+hits = ["<!-- year: 1848 -->\nThe engineer unrolled a blueprint of the wharf."]
+passes = ["<!-- year: 1872 -->\nThe architect laid the blueprint flat on the pine table."]
+
+[[dated_vocabulary.rules]]
+term = "blueprints"
+earliest_year = 1861
+message = "'blueprints' dates to 1861+ (use plans, drafts, or elevations earlier)"
+hits = ["<!-- year: 1848 -->\nTwo blueprints of the mill lay under the paperweight."]
+passes = ["<!-- year: 1872 -->\nThe blueprints for the bridge arrived from Sacramento."]
+
+[[dated_vocabulary.rules]]
+term = "gatling"
+earliest_year = 1862
+message = "'Gatling' gun patented in 1862 (anachronistic before 1862)"
+hits = ["<!-- year: 1848 -->\nThey mounted a Gatling gun behind the earthwork."]
+passes = ["<!-- year: 1868 -->\nThe garrison kept a Gatling gun inside the arsenal."]
+
+[[dated_vocabulary.rules]]
+term = "deadline"
+earliest_year = 1864
+message = "'deadline' originated in 1864 (anachronistic before 1864)"
+hits = ["<!-- year: 1846 -->\nThe customs clerk faced a strict deadline on the manifest."]
+passes = ["<!-- year: 1870 -->\nThe prison guard marked the deadline along the stockade."]
+
+[[dated_vocabulary.rules]]
+term = "deadlines"
+earliest_year = 1864
+message = "'deadlines' originated in 1864 (anachronistic before 1864)"
+hits = ["<!-- year: 1846 -->\nHe missed two deadlines for the tax return."]
+passes = ["<!-- year: 1870 -->\nThe paper ran on tighter deadlines once the press expanded."]
+
+[[dated_vocabulary.rules]]
+term = "pasteurized"
+earliest_year = 1864
+message = "'pasteurized' dates to Pasteur's 1864 process (anachronistic before 1864)"
+hits = ["<!-- year: 1848 -->\nThe dairy sold pasteurized milk to the garrison."]
+passes = ["<!-- year: 1880 -->\nThe vineyard shipped pasteurized wine to San Francisco."]
+
+[[dated_vocabulary.rules]]
+term = "commuter"
+earliest_year = 1865
+message = "'commuter' coined in 1865 (anachronistic before 1865)"
+hits = ["<!-- year: 1850 -->\nA morning commuter hurried toward the ferry slip."]
+passes = ["<!-- year: 1875 -->\nThe Oakland commuter train departed at seven."]
+
+[[dated_vocabulary.rules]]
+term = "commuters"
+earliest_year = 1865
+message = "'commuters' coined in 1865 (anachronistic before 1865)"
+hits = ["<!-- year: 1850 -->\nCommuters filled the boat before sunrise."]
+passes = ["<!-- year: 1875 -->\nCommuters crowded the ferry deck in the morning fog."]
+
+[[dated_vocabulary.rules]]
+term = "stetson"
+earliest_year = 1865
+safe_context = "\\b(?:Mr|Mrs|Miss|Captain|Capt|Dr|Rev|Hon)\\.?\\s+Stetson\\b"
+message = "'Stetson' hat introduced in 1865 (anachronistic before 1865)"
+hits = ["<!-- year: 1848 -->\nHe pulled a wide Stetson low over his brow."]
+passes = [
+  "<!-- year: 1875 -->\nHe set his Stetson on the counter.",
+  "<!-- year: 1840 -->\nMr. Stetson signed the shipping receipt in Boston.",
+]
+
+[[dated_vocabulary.rules]]
+term = "aeroplane"
+earliest_year = 1866
+message = "'aeroplane' coined in 1866 (anachronistic before 1866)"
+hits = ["<!-- year: 1850 -->\nHe sketched an aeroplane in the margin of his notebook."]
+passes = ["<!-- year: 1890 -->\nThe French journal published a note on the aeroplane."]
+
+[[dated_vocabulary.rules]]
+term = "carpetbagger"
+earliest_year = 1868
+message = "'carpetbagger' coined in 1868 (anachronistic before 1868)"
+hits = ["<!-- year: 1850 -->\nThe ranchers called the new judge a carpetbagger."]
+passes = ["<!-- year: 1874 -->\nThe editorial denounced the senator as a carpetbagger."]
+
+[[dated_vocabulary.rules]]
+term = "carpetbaggers"
+earliest_year = 1868
+message = "'carpetbaggers' coined in 1868 (anachronistic before 1868)"
+hits = ["<!-- year: 1850 -->\nThe local press complained of eastern carpetbaggers."]
+passes = ["<!-- year: 1874 -->\nThe speech attacked northern carpetbaggers in the legislature."]
+
+[[dated_vocabulary.rules]]
+term = "transcontinental"
+earliest_year = 1869
+message = "'transcontinental' entered general usage around 1869 (anachronistic before 1869)"
+hits = ["<!-- year: 1848 -->\nThey debated a transcontinental freight line."]
+passes = ["<!-- year: 1875 -->\nThe transcontinental rail line carried fruit east in six days."]
+
+[[dated_vocabulary.rules]]
+term = "boycott"
+earliest_year = 1880
+message = "'boycott' coined in 1880 (anachronistic before 1880)"
+hits = ["<!-- year: 1852 -->\nThe merchants organized a boycott of the customs wharf."]
+passes = ["<!-- year: 1888 -->\nThe union declared a boycott against the shipping firm."]
+
+[[dated_vocabulary.rules]]
+term = "boycotts"
+earliest_year = 1880
+message = "'boycotts' coined in 1880 (anachronistic before 1880)"
+hits = ["<!-- year: 1852 -->\nTrade boycotts slowed the harbor business."]
+passes = ["<!-- year: 1888 -->\nRepeated boycotts forced the warehouse to lower its rates."]
+
+[[dated_vocabulary.rules]]
+term = "boycotted"
+earliest_year = 1880
+message = "'boycotted' coined in 1880 (anachronistic before 1880)"
+hits = ["<!-- year: 1852 -->\nThe ranchers boycotted the new tariff auction."]
+passes = ["<!-- year: 1888 -->\nDockworkers boycotted the company's steamers all winter."]
+
+[[dated_vocabulary.rules]]
+term = "skyscraper"
+earliest_year = 1883
+safe_context = "\\b(sail|sails|mast|masts|royal|royals|skysail|skysails|spar|spars|yard|yards|rigging|ship|vessel|brig|clipper|canvas|wind|breeze|aloft|topgallant)\\b"
+message = "'skyscraper' (building) coined in 1883 (ok for 19th-century sailing-ship skysail)"
+hits = ["<!-- year: 1860 -->\nA stone skyscraper rose above the bank block."]
+passes = [
+  "<!-- year: 1892 -->\nThe new skyscraper cast a shadow across Montgomery Street.",
+  "<!-- year: 1836 -->\nThe brig carried royals and a triangular skyscraper aloft in the light breeze.",
+]
+
+[[dated_vocabulary.rules]]
+term = "skyscrapers"
+earliest_year = 1883
+safe_context = "\\b(sail|sails|mast|masts|royal|royals|skysail|skysails|spar|spars|yard|yards|rigging|ship|vessel|brig|clipper|canvas|wind|breeze|aloft|topgallant)\\b"
+message = "'skyscrapers' (buildings) coined in 1883 (ok for 19th-century sailing-ship skysails)"
+hits = ["<!-- year: 1860 -->\nBrick skyscrapers lined the avenue."]
+passes = [
+  "<!-- year: 1892 -->\nSteel skyscrapers rose behind the ferry depot.",
+  "<!-- year: 1836 -->\nClipper ships set moonrakers and skyscrapers on the mainmast.",
+]
+
+[[dated_vocabulary.rules]]
+term = "automobile"
+earliest_year = 1886
+message = "'automobile' dates to 1886 (anachronistic before 1886)"
+hits = ["<!-- year: 1860 -->\nAn automobile rattled down the dirt lane."]
+passes = ["<!-- year: 1904 -->\nAn automobile stalled beside the courthouse steps."]
+
+[[dated_vocabulary.rules]]
+term = "automobiles"
+earliest_year = 1886
+message = "'automobiles' dates to 1886 (anachronistic before 1886)"
+hits = ["<!-- year: 1860 -->\nAutomobiles frightened the mules on the road."]
+passes = ["<!-- year: 1906 -->\nTwo automobiles parked outside the hotel."]
+
+[[dated_vocabulary.rules]]
+term = "diesel"
+earliest_year = 1892
+message = "'Diesel' engine patented in 1892 (anachronistic before 1892)"
+hits = ["<!-- year: 1870 -->\nThe harbor tug smelled of diesel exhaust."]
+passes = ["<!-- year: 1910 -->\nThe freighter ran on a heavy diesel engine."]
+
+[[dated_vocabulary.rules]]
+term = "x-ray"
+earliest_year = 1895
+message = "'X-ray' discovered and named in 1895 (anachronistic before 1895)"
+hits = ["<!-- year: 1875 -->\nThe surgeon ordered an X-ray of the broken wrist."]
+passes = ["<!-- year: 1902 -->\nThe hospital installed an X-ray tube in the cellar."]
+
+[[dated_vocabulary.rules]]
+term = "x-rays"
+earliest_year = 1895
+message = "'X-rays' discovered and named in 1895 (anachronistic before 1895)"
+hits = ["<!-- year: 1875 -->\nThe doctor studied the X-rays by lamplight."]
+passes = ["<!-- year: 1902 -->\nThe X-rays showed the bullet lodged against the rib."]
+
+[[dated_vocabulary.rules]]
+term = "sabotage"
+earliest_year = 1897
+message = "'sabotage' entered political/industrial usage in 1897 (anachronistic before 1897)"
+hits = ["<!-- year: 1855 -->\nThe foreman blamed the broken sluice on sabotage."]
+passes = ["<!-- year: 1912 -->\nThe superintendent suspected sabotage at the foundry."]
+
+[[dated_vocabulary.rules]]
+term = "radio"
+earliest_year = 1898
+message = "'radio' coined in 1898 (anachronistic before 1898)"
+hits = ["<!-- year: 1870 -->\nThey heard the election returns on the radio."]
+passes = ["<!-- year: 1922 -->\nThe radio crackled on the parlor shelf."]
+
+[[dated_vocabulary.rules]]
+term = "aspirin"
+earliest_year = 1899
+message = "'aspirin' trademarked in 1899 (anachronistic before 1899)"
+hits = ["<!-- year: 1865 -->\nShe swallowed two aspirin with lukewarm water."]
+passes = ["<!-- year: 1910 -->\nHe kept a tin of aspirin inside his coat pocket."]
+
+[[dated_vocabulary.rules]]
+term = "flashlight"
+earliest_year = 1899
+safe_context = "\\b(lighthouse|beacon)\\b"
+message = "'flashlight' patented in 1899 (anachronistic before 1899)"
+hits = ["<!-- year: 1865 -->\nHe swept a flashlight beam across the cellar wall."]
+passes = ["<!-- year: 1912 -->\nThe watchman carried an electric flashlight along the pier."]
+
+[[dated_vocabulary.rules]]
+term = "flashlights"
+earliest_year = 1899
+safe_context = "\\b(lighthouse|beacon)\\b"
+message = "'flashlights' patented in 1899 (anachronistic before 1899)"
+hits = ["<!-- year: 1865 -->\nThe guards carried flashlights through the orchard."]
+passes = ["<!-- year: 1912 -->\nTwo flashlights bobbed near the warehouse gate."]
+
+[[dated_vocabulary.rules]]
+term = "geopolitics"
+earliest_year = 1899
+message = "'geopolitics' coined in 1899 (anachronistic before 1899)"
+hits = ["<!-- year: 1850 -->\nHe wrote a memorandum on Pacific geopolitics."]
+passes = ["<!-- year: 1920 -->\nThe essay examined Pacific geopolitics after the treaty."]
+
+[[dated_vocabulary.rules]]
+term = "adrenaline"
+earliest_year = 1901
+message = "'adrenaline' coined in 1901 (anachronistic before 1901)"
+hits = ["<!-- year: 1855 -->\nA rush of adrenaline steadied his aim."]
+passes = ["<!-- year: 1915 -->\nThe physician injected a small dose of adrenaline."]
+
+[[dated_vocabulary.rules]]
+term = "tarmac"
+earliest_year = 1902
+message = "'tarmac' patented in 1902 (anachronistic before 1902)"
+hits = ["<!-- year: 1870 -->\nThe wagon wheels clattered across the black tarmac."]
+passes = ["<!-- year: 1920 -->\nRain glistened across the fresh tarmac road."]
+
+[[dated_vocabulary.rules]]
+term = "airplane"
+earliest_year = 1903
+message = "'airplane' dates to 1903+ (anachronistic before 1903)"
+hits = ["<!-- year: 1880 -->\nAn airplane droned above the valley floor."]
+passes = ["<!-- year: 1918 -->\nA mail airplane banked over the salt flats."]
+
+[[dated_vocabulary.rules]]
+term = "airplanes"
+earliest_year = 1903
+message = "'airplanes' dates to 1903+ (anachronistic before 1903)"
+hits = ["<!-- year: 1880 -->\nAirplanes circled the harbor before noon."]
+passes = ["<!-- year: 1918 -->\nTwo airplanes landed on the dry pasture."]
+
+[[dated_vocabulary.rules]]
+term = "vitamin"
+earliest_year = 1912
+message = "'vitamin' coined in 1912 (anachronistic before 1912)"
+hits = ["<!-- year: 1850 -->\nThe ship's doctor blamed the scurvy on a vitamin shortage."]
+passes = ["<!-- year: 1925 -->\nThe bulletin discussed vitamin deficiency among sailors."]
+
+[[dated_vocabulary.rules]]
+term = "vitamins"
+earliest_year = 1912
+message = "'vitamins' coined in 1912 (anachronistic before 1912)"
+hits = ["<!-- year: 1850 -->\nFresh lemons supplied the vitamins the crew lacked."]
+passes = ["<!-- year: 1925 -->\nThe clinic distributed vitamins to the mill families."]
+
+[[dated_vocabulary.rules]]
+term = "stainless steel"
+earliest_year = 1913
+message = "'stainless steel' developed in 1913 (anachronistic before 1913)"
+hits = ["<!-- year: 1870 -->\nHe wiped the stainless steel blade on his sleeve."]
+passes = ["<!-- year: 1928 -->\nThe kitchen table had a stainless steel counter."]
+
+[[dated_vocabulary.rules]]
+term = "fascism"
+earliest_year = 1919
+message = "'fascism' coined in 1919 (anachronistic before 1919)"
+hits = ["<!-- year: 1860 -->\nThe pamphlet warned that military rule bordered on fascism."]
+passes = ["<!-- year: 1928 -->\nThe correspondent reported on Italian fascism from Rome."]
+
+[[dated_vocabulary.rules]]
+term = "fascist"
+earliest_year = 1919
+message = "'fascist' coined in 1919 (anachronistic before 1919)"
+hits = ["<!-- year: 1860 -->\nHe denounced the decree as a fascist measure."]
+passes = ["<!-- year: 1928 -->\nThe paper described the fascist march in Milan."]
+
+[[dated_vocabulary.rules]]
+term = "plywood"
+earliest_year = 1919
+message = "'plywood' term coined in 1919 (anachronistic before 1919)"
+hits = ["<!-- year: 1860 -->\nThey nailed sheets of plywood over the broken window."]
+passes = ["<!-- year: 1928 -->\nThe crate was built from thin birch plywood."]
+
+[[dated_vocabulary.rules]]
+term = "robot"
+earliest_year = 1920
+message = "'robot' coined in 1920 (anachronistic before 1920)"
+hits = ["<!-- year: 1880 -->\nHe moved through the drill like a tin robot."]
+passes = ["<!-- year: 1930 -->\nThe theater review discussed the mechanical robot on stage."]
+
+[[dated_vocabulary.rules]]
+term = "robots"
+earliest_year = 1920
+message = "'robots' coined in 1920 (anachronistic before 1920)"
+hits = ["<!-- year: 1880 -->\nThe clerks copied figures like obedient robots."]
+passes = ["<!-- year: 1930 -->\nThe magazine pictured factory robots in the next century."]
+
+[[dated_vocabulary.rules]]
+term = "zipper"
+earliest_year = 1923
+message = "'zipper' coined in 1923 (anachronistic before 1923)"
+hits = ["<!-- year: 1880 -->\nHe pulled the brass zipper up to his chin."]
+passes = ["<!-- year: 1930 -->\nHis canvas satchel closed with a steel zipper."]
+
+[[dated_vocabulary.rules]]
+term = "totalitarian"
+earliest_year = 1926
+message = "'totalitarian' entered English usage in 1926 (anachronistic before 1926)"
+hits = ["<!-- year: 1860 -->\nThe governor exercised a totalitarian hold over the port."]
+passes = ["<!-- year: 1934 -->\nThe professor wrote a book on totalitarian regimes in Europe."]
+
+[[dated_vocabulary.rules]]
+term = "penicillin"
+earliest_year = 1928
+message = "'penicillin' discovered and named in 1928 (anachronistic before 1928)"
+hits = ["<!-- year: 1880 -->\nThe clinic lacked penicillin for the infected leg."]
+passes = ["<!-- year: 1945 -->\nPenicillin saved half the men in the ward."]
+
+[[dated_vocabulary.rules]]
+term = "nylon"
+earliest_year = 1935
+message = "'nylon' invented in 1935 (anachronistic before 1935)"
+hits = ["<!-- year: 1880 -->\nShe tied the parcel with a length of nylon cord."]
+passes = ["<!-- year: 1942 -->\nNylon rope replaced hemp on the towlines."]
+
+[[dated_vocabulary.rules]]
+term = "radar"
+earliest_year = 1940
+message = "'radar' coined in 1940 (anachronistic before 1940)"
+hits = ["<!-- year: 1915 -->\nThe coastal watch tracked the steamer on radar."]
+passes = ["<!-- year: 1944 -->\nThe destroyer's radar picked up the convoy through the fog."]
+
+[[dated_vocabulary.rules]]
+term = "antibiotic"
+earliest_year = 1941
+message = "'antibiotic' coined in 1941 (anachronistic before 1941)"
+hits = ["<!-- year: 1890 -->\nThe doctor prescribed an antibiotic for the fever."]
+passes = ["<!-- year: 1946 -->\nThe new antibiotic cleared the infection within a week."]
+
+[[dated_vocabulary.rules]]
+term = "antibiotics"
+earliest_year = 1941
+message = "'antibiotics' coined in 1941 (anachronistic before 1941)"
+hits = ["<!-- year: 1890 -->\nWithout antibiotics, the wound grew worse overnight."]
+passes = ["<!-- year: 1946 -->\nThe hospital stocked antibiotics for the winter ward."]
+
+[[dated_vocabulary.rules]]
+term = "teenager"
+earliest_year = 1941
+message = "'teenager' coined in 1941 (anachronistic before 1941)"
+hits = ["<!-- year: 1860 -->\nA barefoot teenager held the horse outside the store."]
+passes = ["<!-- year: 1950 -->\nA teenager swept the sidewalk in front of the pharmacy."]
+
+[[dated_vocabulary.rules]]
+term = "teenagers"
+earliest_year = 1941
+message = "'teenagers' coined in 1941 (anachronistic before 1941)"
+hits = ["<!-- year: 1860 -->\nTwo teenagers leaned against the adobe wall."]
+passes = ["<!-- year: 1950 -->\nSeveral teenagers waited near the bus stop."]
+
+[dead_idioms_and_cliches]
+severity = "error"
+terms = [
+  "spoke volumes",
+  "speaks volumes",
+  "speak volumes",
+  "speaking volumes",
+  "study in contrasts",
+  "study in contrast",
+  "studies in contrast",
+  "double-edged sword",
+  "double-edged swords",
+  "two-edged sword",
+  "two-edged swords",
+  "tip of the iceberg",
+  "tips of the iceberg",
+  "quiet desperation",
+  "pregnant pause",
+  "pregnant pauses",
+  "pregnant silence",
+  "deafening silence",
+  "silence was deafening",
+  "silence grew deafening",
+  "hung heavy in the air",
+  "hang heavy in the air",
+  "hanging heavy in the air",
+  "hung thick in the air",
+  "weight of history",
+  "weight of the past",
+  "weight of centuries",
+  "gravity of the situation",
+  "gravity of the moment",
+  "architecture of power",
+  "architectures of power",
+  "currency of trust",
+  "currency of power",
+  "geometry of empire",
+  "geometry of power",
+  "middle distance",
+  "wave of emotion",
+  "wave of grief",
+  "wave of relief",
+  "wave of anger",
+  "caught his breath",
+  "caught her breath",
+  "caught their breath",
+  "caught my breath",
+  "catch his breath",
+  "catch her breath",
+  "catch their breath",
+  "catch my breath",
+  "breath he didn't know",
+  "breath she didn't know",
+  "breath they didn't know",
+  "breath he did not know",
+  "breath she did not know",
+  "breath they did not know",
+  "breath he hadn't known",
+  "breath she hadn't known",
+]
+hits = [
+  "The silence spoke volumes.",
+  "He let out a breath he didn’t know he had been holding.",
+  "His look said more than words could.",
+  "The room was thick with unspoken grievance.",
+  "The news struck him like a thunderbolt.",
+  "Waves of grief broke over him.",
+]
+passes = [
+  "Nobody answered him for a full minute.",
+]
+
+[chronicler_tells]
+severity = "warn"
+terms = [
+  "historians have long debated",
+  "scholars have long debated",
+  "scholars have debated",
+  "worth noting",
+  "worth remembering",
+  "worth observing",
+  "worth mentioning",
+  "worth bearing in mind",
+  "worth pointing out",
+  "worth recalling",
+  "worth emphasizing",
+  "worth considering",
+  "it should be noted",
+  "in many ways",
+  "complex legacy",
+  "on the one hand",
+  "on the other hand",
+  "remains a subject of debate",
+  "only time would tell",
+  "needless to say",
+  "it is tempting to",
+  "cannot be overstated",
+  "can hardly be overstated",
+  "hard to overstate",
+  "difficult to overstate",
+  "impossible to overstate",
+  "cannot be understated",
+  "cannot be exaggerated",
+  "impossible to exaggerate",
+]
+hits = [
+  "<!-- layer: chronicler -->\nHistorians have long debated Castro's motives.",
+  "<!-- layer: chronicler -->\nIt is worth noting that he left a complex legacy.",
+  "<!-- layer: chronicler -->\nThe importance of the customs house cannot be overstated.",
+  "<!-- layer: chronicler -->\nTo understand the cession, one must first examine the Mexican debt.",
+  "<!-- layer: chronicler -->\nIt is worth remembering that no ship arrived until May.",
+]
+passes = [
+  "<!-- layer: chronicler -->\nAlvarado's memoir and Castro's field book disagree on the date.",
+]
+
+[context_sensitive_anachronisms]
+[[context_sensitive_anachronisms.rules]]
+term = "optics"
+safe_context = "\\b(lens|lenses|prism|prisms|glass|light|refraction|spectroscope|telescope|spyglass|mirror|ray|rays|physics|survey|theodolite|sextant|instrument|instruments|glassmen)\\b"
+message = "modern PR 'optics' (ok for optical physics/instruments)"
+hits = ["He worried about the political optics of the arrest."]
+passes = ["Delorme's shelf held a French treatise on optics and glass prisms."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "boundaries"
+safe_context = "\\b(grant|rancho|land|tract|county|counties|border|borders|survey|surveyed|surveyor|walked|rode|marked|drawn|line|lines|estate|homeland|reserve|claim|claims|valley|river|creek|ridge|map|maps|plat|plats|territory|territories|province|provinces|treaty|treaties|article|articles|cession|republic|state|states|colony|colonies|frontier|frontiers|nation|nations|dominion|jurisdiction|district|districts|empire|empires|possession|possessions|demarcation|fix|fixed|fixing|define|defined|defining|settle|settled|settling|limits|limit|louisiana|florida|texas|california|mexico|spain|france|england|dispute|disputes|question)\\b"
+message = "modern psychological 'boundaries' (ok for land/survey/treaty boundaries)"
+hits = ["He needed to respect her personal boundaries."]
+passes = [
+  "Caleb walked the boundaries of the grant before sunrise.",
+  "Decrès fixed the boundaries of the territory according to the Third Article of the Treaty.",
+  "The American commissioners insisted upon defining the boundaries.",
+]
+
+[[context_sensitive_anachronisms.rules]]
+term = "unpack"
+safe_context = "\\b(mule|mules|pack|packs|saddle|saddles|crate|crates|trunk|trunks|wagon|wagons|bag|bags|chest|chests|gear|kit|instruments|camp|supplies|freight|load|loads)\\b"
+message = "modern cognitive 'unpack' (ok for unpacking mules/gear)"
+hits = ["They sat down to unpack the implications of the treaty."]
+passes = ["They stopped by the creek to unpack the mules."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "unpacked"
+safe_context = "\\b(mule|mules|pack|packs|saddle|saddles|crate|crates|trunk|trunks|wagon|wagons|bag|bags|chest|chests|gear|kit|instruments|camp|supplies|freight|load|loads)\\b"
+message = "modern cognitive 'unpacked' (ok for unpacking mules/gear)"
+hits = ["She unpacked his motives over supper."]
+passes = ["They unpacked the mules beside the creek."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "unpacking"
+safe_context = "\\b(mule|mules|pack|packs|saddle|saddles|crate|crates|trunk|trunks|wagon|wagons|bag|bags|chest|chests|gear|kit|instruments|camp|supplies|freight|load|loads)\\b"
+message = "modern cognitive 'unpacking' (ok for unpacking mules/gear)"
+hits = ["He spent an hour unpacking the meaning of the letter."]
+passes = ["They finished unpacking the supply crates before dark."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "calibrate"
+safe_context = "\\b(theodolite|transit|compass|barometer|chronometer|scale|scales|balance|assay|gauge|sight|sights|chain|level|instrument|instruments|sextant|thermometer|weights)\\b"
+message = "modern abstract 'calibrate' (ok for surveying/assay instruments)"
+hits = ["Elias tried to calibrate his response to Pico."]
+passes = ["Kohler paused to calibrate the assay scales."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "calibrated"
+safe_context = "\\b(theodolite|transit|compass|barometer|chronometer|scale|scales|balance|assay|gauge|sight|sights|chain|level|instrument|instruments|sextant|thermometer|weights)\\b"
+message = "modern abstract 'calibrated' (ok for surveying/assay instruments)"
+hits = ["Her tone was carefully calibrated to disarm him."]
+passes = ["The theodolite had been calibrated at Monterey."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "leverage"
+safe_context = "\\b(pry|pried|crowbar|bar|beam|timber|stone|boulder|wheel|axle|jack|fulcrum|pulley|block|tackle)\\b"
+message = "modern corporate 'leverage' (ok for mechanical leverage)"
+hits = ["Vallejo had no political leverage left in the hall."]
+passes = ["They wedged an oak beam under the axle for leverage."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "leveraged"
+safe_context = "\\b(pry|pried|crowbar|bar|beam|timber|stone|boulder|wheel|axle|jack|fulcrum|pulley|block|tackle)\\b"
+message = "modern corporate 'leveraged' (ok for mechanical leverage)"
+hits = ["He leveraged his acquaintance with the governor."]
+passes = ["They leveraged the boulder out of the wheel rut with a timber."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "leveraging"
+safe_context = "\\b(pry|pried|crowbar|bar|beam|timber|stone|boulder|wheel|axle|jack|fulcrum|pulley|block|tackle)\\b"
+message = "modern corporate 'leveraging' (ok for mechanical leverage)"
+hits = ["Castro was leveraging the debt to buy time."]
+passes = ["They were leveraging the crate onto the wagon with a crowbar."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "trauma"
+safe_context = "\\b(wound|skull|bone|fracture|hemorrhage|surgeon|surgical)\\b"
+message = "modern psychological 'trauma' (anachronistic in 19th-century prose)"
+hits = ["The fire left him with deep emotional trauma."]
+passes = ["The naval surgeon examined the skull trauma."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "traumatized"
+safe_context = "^$"
+message = "modern psychological 'traumatized' (anachronistic in 19th-century prose)"
+hits = ["The survivors were traumatized by the march."]
+passes = ["The survivors did not speak for two days."]
+
+[[context_sensitive_anachronisms.rules]]
+term = "wired"
+safe_context = "\\b(telegraph|dispatch|wire|office|key|line|station|operator|cable)\\b"
+message = "modern metaphorical 'wired' (ok for telegraph dispatches)"
+hits = ["He felt too wired to sleep before dawn."]
+passes = ["The station operator wired the manifest to Sacramento."]
+
+[micro_gestures]
+# General proximity matcher: ONLY distinctly micro-gesture state verbs (no plain physical still/worked/froze).
+body_parts = [
+  "jaw", "jaws", "jawline", "throat", "knuckle", "knuckles", "hand", "hands",
+  "finger", "fingers", "eye", "eyes", "gaze", "breath", "shoulder",
+  "shoulders", "lip", "lips", "mouth", "cheek", "cheeks", "temple", "temples",
+  "brow", "brows", "eyebrow", "eyebrows", "nostril", "nostrils", "forehead",
+  "chest", "pulse", "chin", "fist", "fists", "grip",
+]
+state_verbs = [
+  "tighten", "tightened", "tightening",
+  "clench", "clenched", "clenching",
+  "whiten", "whitened", "whitening",
+  "blanch", "blanched", "blanching",
+  "flicker", "flickered",
+  "narrow", "narrowed",
+  "harden", "hardened",
+  "stiffened", "tensed", "hitched",
+  "twitched", "twitching", "ticked",
+  "flexed", "flexing", "flared",
+  "flushed", "thinned", "pursed", "furrowed",
+]
+# Fixed phrases for common verbs (worked, still, froze, set hard, went white) that false-positive as general verbs.
+fixed_phrases = [
+  "throat worked",
+  "went still on the",
+  "hand went still",
+  "hands went still",
+  "fingers went still",
+  "fingers stilled",
+  "hand stilled",
+  "hands stilled",
+  "froze mid-sentence",
+  "froze mid-stride",
+  "froze in his tracks",
+  "froze in her tracks",
+  "jaw set hard",
+  "mouth set hard",
+  "lips set hard",
+  "jaw locked",
+  "eyes went hard",
+  "eyes went cold",
+  "eyes went flat",
+  "gaze went cold",
+  "gaze went hard",
+  "knuckles went white",
+  "knuckles had gone white",
+  "face went white",
+  "face had gone white",
+  "cheeks went white",
+  "lips went white",
+]
+hits = [
+  "His knuckles whitened around the wood.",
+  "He set the pen down with deliberate care.",
+  "His throat worked before he answered.",
+  "His hands went still on the ledger.",
+  "His mouth set hard as he read the tally.",
+  "A muscle twitched at the corner of his jaw.",
+  "He drummed his fingers on the desk and went still.",
+]
+passes = [
+  "His hands worked the knot loose in the dark.",
+  "Her eyes were still on the road.",
+  "The vaqueros' hands froze in the January wind.",
+  "He tightened his grip on the oar against the current.",
+  "Our hands were soon stiffened and numbed in the cold.",
+]
+
+[pattern_examples]
+# Regression hit/pass pairs for structural regex rules in lint_prose.py.
+[pattern_examples.not_but]
+hits = [
+  "It was not anger but arithmetic.",
+  "It was less fear than calculation.",
+  "It was never about the money. It was about trust.",
+  "It was never kindness; it was arithmetic.",
+  "It was no gift, but a debt.",
+  "Elias did not look at the ledger. He looked at the man.",
+  "Nobody looked at the map. They looked at Castro.",
+]
+passes = [
+  "He did not know the road, but Caleb did.",
+  "He did not answer. He was tired.",
+  "The creek held less water than it had in April.",
+  "We were not prepared for cold weather, but had on our thin clothes.",
+  "He did not ride to Monterey. He rode to San Jose.",
+  "In many respects the town was less civilized than when he was a boy.",
+]
+
+[pattern_examples.realization_beat]
+hits = [
+  "He realized that the treaty was a lie.",
+  "In that instant, he understood everything.",
+  "He knew then what it would cost.",
+  "It dawned on him that the ship would not come.",
+  "Elias grasped the truth of the bargain.",
+  "Only then did she understand what the letter meant.",
+]
+passes = [
+  "He understood Spanish well enough to follow the clerk.",
+  "Antonia understood that young man.",
+  "He had not realized what the priest intended.",
+  "The clerk grasped the rope and hauled it aboard.",
+]
+
+[pattern_examples.hedged_emotion]
+hits = [
+  "He felt something like relief.",
+  "There was a kind of grief in his voice.",
+  "He looked at the boy with almost tenderness.",
+  "Something akin to dread settled over the veranda.",
+  "What might have been shame crossed his face.",
+  "He felt a quiet close to relief.",
+]
+passes = [
+  "Caleb carried a kind of saddle Elias had never seen.",
+  "It looked like something like a dry wash ahead.",
+  "There was a kind of community in the valley.",
+  "The harbor lay in almost darkness.",
+]
+
+[pattern_examples.adverbial_speech_tag]
+hits = [
+  "\"Leave it,\" he said coldly.",
+  "\"Wait,\" she answered softly.",
+  "\"Sit down,\" he said, sharply.",
+  "\"No more,\" she told him urgently.",
+  "\"Stay back,\" he replied with quiet bitterness.",
+]
+passes = [
+  "\"Leave it,\" he said, and shut the book.",
+  "He spoke clearly to this effect in a letter.",
+  "I answered him civilly, and made the most of it.",
+  "\"Look at that cabin,\" said Emily.",
+]
+
+[pattern_examples.tourist_foreign_filler]
+hits = [
+  "\"Sí, señor, gracias,\" the boy called out.",
+  "\"Si, senor. There are plenty of horses,\" he said.",
+  "\"Mon dieu, what a storm,\" Delorme muttered.",
+  "\"Bueno, we ride at dawn,\" the guide said.",
+  "\"Merci, monsieur,\" she said.",
+]
+passes = [
+  "The alcalde read the decree in Spanish.",
+  "Quiroz was a gambusino from Álamos.",
+  "\"Ay, ay, sir,\" the boatswain called.",
+  "\"My compadre rode in from Sonoma,\" Castro said.",
+]
+
+[pattern_examples.summary_transition]
+hits = [
+  "Over the next few weeks, the rains slowed the wagons.",
+  "In the months that followed, trade grew brisk.",
+  "As the summer wore on, the creek dried to mud.",
+  "The weeks that followed brought no word from Monterey.",
+  "Days turned into weeks without a sail on the bay.",
+]
+passes = [
+  "By November the rains had flooded the lower ford.",
+]
+
+[pattern_examples.polysyndeton_run]
+hits = [
+  "He rode past the hills and the creek and the adobe and the corral and the pine ridge.",
+  "They crossed the ridge, and they camped in the rain, and they woke before dawn, and they rode on.",
+]
+passes = [
+  "They lay stacked at the landing like slates, and the tallow sat beside them in skins, and the whole town smelled of what it sold.",
+  "He picked out an active and intelligent sailor who had sailed north and south and knew the coast and the shoals.",
+]
+
+[pattern_examples.dash]
+hits = [
+  "The room went quiet - nobody moved.",
+  "He checked the ledger -- three lines were missing.",
+]
+passes = [
+  "They sailed between 1844 - 1846 along the coast.",
+  "He carried well-worn boots and rope-yarns.",
+]
+
+[pattern_examples.ellipsis]
+hits = [
+  "He stopped at the doorway . . . and looked back.",
+  "Nothing stirred in the yard . . .",
+]
+passes = [
+  "\"Wait . . . I hear horses,\" he said.",
+]
+
+[pattern_examples.staccato]
+hits = [
+  "The fire died. No one spoke across the long room. Darkness fell.",
+  "He stopped. The horse shifted near the gate. He listened. Nothing moved.",
+]
+passes = [
+  "Sunday, July 10th. Lat. 54° 10', long. 79° 07'. This was our position at noon. The sun was bright above the yards.",
+  "N. E. What could this mean? Some said that he was going to put into Valparaiso for the winter.",
+]
+
+[pattern_examples.fragment]
+hits = [
+  "Not today.",
+  "Cold wind. Empty streets. No lights in the windows.",
+]
+passes = [
+  "The Capataz got up.",
+  "He broke out.",
+]
+
+[pattern_examples.triad]
+hits = [
+  "He smelled dust, smoke, the dry grass.",
+  "It was a place of dust, of salt, of old iron.",
+  "He had three things left: his horse, his rifle, and his name.",
+]
+passes = [
+  "The galley, the pig-sty, the hen-coop, and a large sheep-pen were swept away.",
+  "The Hudson, the Susquehanna, the Potomac, the Roanoke, and the Santee drained the coast.",
+]
+
+[pattern_examples.forward_flash]
+hits = [
+  "It was the last time he would see the valley.",
+  "No one in Monterey knew that the brig would never return.",
+  "He did not yet know what the signature would cost.",
+  "She would later regret her silence.",
+]
+passes = [
+  "If we would learn truths by strong contrasts, we must go to sea.",
+  "Every morning he would saddle the bay and ride to the ford.",
+]
+
+[pattern_examples.participle_tail]
+hits = [
+  "He signed the paper, underscoring the fragility of the truce.",
+  "He folded the letter, a gesture that betrayed his unease.",
+  "She stood motionless, her silence a verdict on the council.",
+]
+passes = [
+  "Franklin organized the postal system of the colonies, making it self-supporting.",
+  "Jefferson rested at Monticello during August, leaving Washington July 30.",
+  "Viola coughed, turning his face away from the dust.",
+]
+
+[pattern_examples.colon_reveal]
+hits = [
+  "There was only one way to cross the pass: on foot before dawn.",
+  "It came down to this: he would sign or he would ride.",
+  "The problem was plain: the customs house had no silver.",
+]
+passes = [
+  "He supplied the answer: \"Hot soupings and frozen apples.\"",
+  "He packed what they needed: flour, salt, powder, lead, blankets, and boots.",
+]
+
+[abstract_suffix_allowlist]
+words = [
+  "administration", "ammunition", "assessment", "assignment", "battalion",
+  "basement", "business", "cities", "city", "commission", "commissions",
+  "compartment", "condition", "constitution", "convention", "conventions",
+  "corporation", "counties", "county", "darkness", "declaration", "delegation",
+  "delegations", "department", "departments", "document", "documents",
+  "encampment", "equipment", "expedition", "expeditions", "fortification",
+  "fortifications", "fortress", "garment", "garments", "government",
+  "governments", "harness", "instrument", "instruments", "irrigation",
+  "judgment", "legion", "mattress", "mention", "mission", "missions",
+  "moment", "monument", "nation", "nations", "navigation", "ornament",
+  "parchment", "parliament", "pavement", "payment", "payments", "petition",
+  "petitions", "plantation", "plantations", "population", "position",
+  "positions", "proclamation", "proclamations", "provision", "provisions",
+  "ration", "rations", "region", "regions", "regiment", "regiments",
+  "registration", "reservation", "reservations", "section", "settlement",
+  "settlements", "shipment", "shipments", "station", "stations", "tenement",
+  "testament", "treaties", "treaty", "union", "wilderness", "witness", "witnesses",
+]
