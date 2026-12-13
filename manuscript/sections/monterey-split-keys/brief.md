@@ -32,7 +32,7 @@ Stage 1 of `manuscript/PROCEDURE.md`. **Passed G1 on 13 December 2026 (23:22), w
 | L276–L278 | San Pasqual, 6 December (Andrés Pico; Carson among the beaten). Cahuenga, 13 January 1847: Frémont's exit; the standstill in writing. |
 | L281 | February 1847: Marshall leaves with Frémont's battalion (no sawmill); Larkin buys the Mariposa from Alvarado on 10 February for $3,000; Elias learns his godfather sold what he promised not to; the memorandum with Larkin goes east with Kearny's report. |
 | L286 | 19 January 1847, Taos: Bent killed. April: the court (Beaubien), the French letter, Delorme hanged 9 April beside Salazar; his January conduct never established. |
-| L288 | 26 January 1847: the *Lexington* at Monterey; Sherman, Ord and Halleck ashore unarmed; Sherman rides out along the Salinas, sees no battle. (He first meets Elias in June 1856, L540.) |
+| ~~L288~~ | **Not in 1.1.2** (Q6; §2): 26 January 1847, the *Lexington* at Monterey, Sherman, Ord and Halleck ashore unarmed. Saved for June 1856 (L540). Listed only so that no stub is taken from it. |
 
 ### The relationship spine (author, G1)
 
@@ -140,7 +140,8 @@ Ages in each year of the span (born from `canon_facts.toml`; "c." where canon ha
 | de la Torre | to register (Q4) | | | | 1846 | | Olompali's captain in 1.1.1 |
 | Martina Castro | to register (Q4) | | | 1845 | | | godmother |
 | John Gantt, James McKinley, Benjamin Wilson | to register (Q4) | | | 1845 | | | Providencia; Gantt and McKinley are one-scene walk-ons there, IDs or not |
-| Juan Bandini; Salvador Vallejo, Victor Prudon, Jacob Leese; Edward Kern; Francisco Arce; Charles Beaubien, Hipólito Salazar; James Marshall | none | | | | | | named in canon; on the page briefly or through the Chronicler |
+| Salvador Vallejo, Victor Prudon, Jacob Leese | to register (Q4) | | | | 1846 | | Sonoma prisoners; the gate, 2 August 1846 |
+| Juan Bandini; Edward Kern; Francisco Arce; Charles Beaubien, Hipólito Salazar; James Marshall | none | | | | | | named in canon; on the page briefly or through the Chronicler |
 
 **Off the page in 1.1.2:** Sherman, Ord and Halleck (the *Lexington* waits for June 1856, Q6); Jessie Frémont (I-1); Mateo Quiroz and Tumu (October 1847, 1.1.3); Abigail Merritt (1849); Victoria (1851). Henry Pruett stayed in Mexico; Lanuza stays in Mexico City.
 
@@ -188,7 +189,7 @@ Settled at G1 (the author took the recommendations, with his change to San Carlo
 - **Q1. May to September 1847 falls between sections.** Agreed: 1.1.2 ends on the hanging, and 1.1.3 opens with a short Chronicler passage that carries the summer. The Larkin memorandum is not half-told twice: its journey east with Kearny (May) is left to 1.1.3 or I-1, and February 1847 stays on Alvarado's sale.
 - **Q2. Caleb at La Brea.** Agreed: CR-108 §C5 and CR-111 rung R1a lose Caleb at La Brea, in the section's canon amendment (`CR-108-R4`).
 - **Q3. Álamos to Sutter's Fort.** *Changed:* no Chronicler travelogue of the route from Sonora. Chapter 1 drops straight into Sutter's Fort in scene and carries the road north in a single concrete phrase inside its opening sentences. Research finds the documented route, so that phrase is true.
-- **Q4. Registry IDs.** Agreed: Ynitia, de la Torre, Martina Castro, Gantt, McKinley, Benjamin D. Wilson, Salvador Vallejo, Prudon and Leese are registered in `CR-108-R4`. Gantt and McKinley are flagged as one-scene walk-ons at Providencia: an ID earns them no further time on the page.
+- **Q4. Registry IDs.** Agreed: Ynitia, de la Torre, Martina Castro, Gantt, McKinley, Benjamin D. Wilson, Salvador Vallejo, Prudon and Leese are registered in `CR-108-R4`. Until it lands, Stage 2's records name them plainly in `present`. Gantt and McKinley are flagged as one-scene walk-ons at Providencia: an ID earns them no further time on the page.
 - **Q5. Facts.** Agreed: Caleb born c. 1817 and Delorme's death on 9 April 1847 enter `canon_facts.toml` through `CR-108-R4`. CR-108 §C3 and §C4 change Caleb's "[25]" in 1841 to "[24]".
 - **Q6. The *Lexington*.** *Changed:* not in 1.1.2. Sherman, Ord and Halleck do not meet Elias until June 1856. Sherman's unarmed ride up the Salinas is saved for that table, as a half-sentence of memory. James Marshall leaving with Frémont's battalion stays, in one tight phrase.
 - **Q7. `monterey-fort`.** Agreed, and *locked to L227*: in autumn 1844 Elias walks up to the fort he asked about at Veta Grande and finds crumbling earthworks and unpaid men. That pays off the thread, builds the "coming thunderstorm", and shows why he knows Micheltorena's position is hollow before he opens a ledger.
