@@ -46,5 +46,5 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 
 ## Resume here
 
-- Branch `tooling/manuscript` pushed, PR open for the author; nothing merged.
+- Branch `tooling/manuscript` pushed, PR #107 open for the author; nothing merged.
 - Next: the author's corrections to the records, then the archive register CR and the CR-107 terminology amendment.
