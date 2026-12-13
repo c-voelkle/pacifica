@@ -18,7 +18,7 @@ present: CT-CHRONICLER
 mentioned: CT-ELIAS, CT-THORNE-FATHER, CT-THORNE-MOTHER, CT-FRENCH-MENTOR, CT-KIT-CARSON, Lallemand, Hipólito Salazar
 turn: The founder's childhood turns out to be creditors' paper, and the Colonel enters as its first witness who was not a creditor.
 synopsis: The Chronicler assembles the founder's childhood from a tax roll, a caravan ledger and Hannah's letters, notes the fires the school histories add, and guesses the boy's first Spanish was the muleteers'. He then pieces the Colonel, Achille Delorme, together from people who disliked him: Champ d'Asile, the assays, the hanging of 1847 still to come, and French lessons from Dacier's Plutarch that went badly.
-reveals: alternate history: the state the boy will found examines every child it can find
+reveals: institutions: the state the boy will found examines every child it can find
 cites: the Franklin tax roll; a St. Louis caravan ledger, 1826; Hannah Thorne's letters; the Hartford trader's journal; the Taos parish book
 note: The Chronicler's distance from his subject first shows ('The site is farmland now'). The Colonel's January 1847 and the French letter are promised 'in their place'.
 status: locked

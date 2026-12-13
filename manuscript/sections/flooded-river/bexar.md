@@ -36,7 +36,7 @@ present: CT-CHRONICLER
 mentioned: CT-ELIAS, William Fisher, Muguara, McLeod, the Comanche woman, the Tejano teamster
 turn: The reader, who saw the words in Elias's mouth, learns that no record confirms the shout and that Elias never claimed it.
 synopsis: The Texan accounts disagree who moved first; the commissioners' report has no shout; a Comanche woman says someone called in Spanish to run for the river; only a Tejano teamster, forty years on, names a tall gringo boy who shouted and dragged him behind the trough. The count follows McLeod: thirty-five Penateka and seven Texans dead, twenty-nine jailed, one man away.
-reveals: culture: by 1882 Monterey's papers hunt down witnesses to the founder's youth
+reveals: culture: Pacifica's school readers print a cleaned-up shout under the founder's name
 cites: the Texan accounts; the commissioners' report of 20 March 1840; the Comanche woman's statement to the interpreter; a Tejano teamster's account in a Monterey paper, 1882
 status: locked
 -->
@@ -51,7 +51,7 @@ where: San Antonio; a wagon yard at Gonzales; the road along the Guadalupe
 present: CT-ELIAS, the wagon boss, the man at Gonzales
 turn: Told at Gonzales that the hill captives died for the council house, Elias puts the Penateka shirt away.
 synopsis: Elias remembers nothing more of the morning and tells the wagon boss a mule raised the lump behind his ear. In April he hears at Gonzales that the captives in the hills were killed, the Lockhart girl's sister among them, told as proof you cannot treat with them, and does not answer. In August ash from burned Linnville falls on the freight string, and he puts the shirt in the bottom of his pack.
-reveals: character: Elias keeps his own part silent, even from a wagon boss who saw it
+reveals: character: Elias's first kept silence, about the blow behind his ear and about the captives' deaths
 status: locked
 -->
 

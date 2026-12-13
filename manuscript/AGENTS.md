@@ -75,7 +75,7 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | `mentioned` | optional | people the passage cites or names who are not on the page: the dead, the sources, everyone the Chronicler writes about |
 | `turn` | always | one line: what is different when the scene ends. The outline's shortest form. |
 | `synopsis` | always | two to four sentences. The same field sits on chapters, sections, movements and books, so the outline zooms the way the structure does. |
-| `reveals` | always | `category: line` — what the scene shows the reader that is new: food, culture, technology, architecture, science, economy, alternate history or character. `none: reason` marks a scene for the prune sheet. |
+| `reveals` | always | `category: line` — what the scene shows the reader that is new: food, culture, technology, architecture, science, economy, institutions, alternate history or character. `none: reason` marks a scene for the prune sheet. |
 | `cites` | Chronicler | the sources the passage renders; the Chronicler renders only what a source gives him, or says that it does not (CR-108-R1) |
 | `status` | always | `stub` → `drafted` → `reviewed` → `locked` |
 | `flashback` | optional | `yes` lets a POV scene go back in time |
@@ -86,7 +86,7 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 ### House style for records (author, 13 December 2026)
 
 1. **`turn` is one irreversible shift**, about 15–22 words (the check warns above 25), and it does not repeat the synopsis. A Chronicler scene's turn says what the passage changes for the reader: the illusion it punctures, the later file it links to, or the silence it exposes. Never merely "the sources disagree" or "the papers cannot tell".
-2. **`reveals` is one clause.** Milestones ("first appearance of the archive") and plants go in `note`. `character` is kept for a new, load-bearing trait, habit or rule not shown before, never a restatement of the plot. No two scenes in a section lean on the same reveal. Categories stay the author's eight; map the rest: law, treaties, offices and institutions → alternate history; credit, tax, prices and trade → economy; press, schools, customs and manners → culture.
+2. **`reveals` is one clause.** Milestones ("first appearance of the archive") and plants go in `note`. `character` is kept for a new, load-bearing trait, habit or rule not shown before, never a restatement of the plot. No two scenes in a section lean on the same reveal. Nine categories (the author's eight and `institutions`, added 13 December 2026, 17:58): law, treaties, courts, writs, offices and official papers → institutions; credit, tax, prices and trade → economy; press, schools, customs and manners → culture; what the divergence changes in the world's events → alternate history.
 3. **`present` and `mentioned` are kept apart** (see the table). The checks run ages and deaths on `present` only.
 4. **`where` names the Thalassia Archive only when the reading room of c. 2026 is on the page** (CR-107 R7); otherwise it lists the historical places the passage covers. The report lists those scenes as the places where the frame shows through.
 5. **`kind: bridge`** marks a genuine short transition, so the prune sheet keeps it apart from scenes to cut. A bridge may reveal `none`; any other scene that reveals nothing is flagged.

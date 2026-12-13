@@ -29,6 +29,7 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 | D7 | A visible-break rule with a defined syntax for drafters: every POV, layer or time jump formatted the same way throughout. | 14:55 |
 | D8 | The scene record as the outline, and an archive register for the Chronicler's sources. | 14:55 |
 | D9 | Six house-style rules for records: one-shift turns (Chronicler turns say what the passage changes for the reader); one-clause reveals, `character` only for new load-bearing traits, no duplicate reveals in a section, categories mapped; `present` apart from `mentioned`; the archive in `where` only when the reading room is on the page; `kind: bridge`; IDs for people in two or more sections or named in a CR, plants in `note`. | 17:38 (feedback written with Neon, read and agreed by the author) |
+| D10 | A reveal category for law and institutions; the author's refinements to 1.1.1's records, taken where they fit the prose and the rules (see notes.md). | 17:58 |
 
 ## Work done
 

@@ -33,7 +33,7 @@ FACTS = ROOT / "book-agent" / "revision" / "canon_facts.toml"
 
 STATUSES = ["stub", "drafted", "reviewed", "locked"]
 REVEAL_CATEGORIES = ["food", "culture", "technology", "architecture", "science", "economy",
-                     "alternate history", "character"]
+                     "institutions", "alternate history", "character"]
 REQUIRED = ["where", "present", "turn", "synopsis", "reveals", "status"]
 OPTIONAL = ["mentioned", "cites", "kind", "flashback", "target", "note"]
 KINDS = ["main", "vignette", "bridge"]

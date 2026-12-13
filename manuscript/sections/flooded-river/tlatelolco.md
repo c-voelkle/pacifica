@@ -61,7 +61,7 @@ present: CT-CHRONICLER
 mentioned: CT-ELIAS, CT-CALEB
 turn: Two years shrink to eleven signatures, and the reader learns of Caleb's limp, which no later record mentions.
 synopsis: Elias's passport describes him and carries eleven endorsements from Querétaro to Altar. Caleb's survives only in the Ures prefect's register, which gives him a limp that nothing later mentions. Between the signatures lie gaps the paper cannot fill.
-reveals: culture: Mexico's interior passports describe their bearer and collect each official's endorsement
+reveals: institutions: Mexico's interior passports describe their bearer and collect each official's endorsement
 cites: Elias's Mexican passport of June 1842 and its eleven endorsements; the register of foreigners at Ures, state archive, Hermosillo
 note: The Ures register is the only description of Caleb from those years.
 status: locked

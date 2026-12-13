@@ -13,7 +13,7 @@ where: The Arkansas crossing; the road east to Council Grove
 present: CT-ELIAS, CT-THORNE-FATHER, the Missouri wagon men
 turn: Reuben drowns forcing the risen ford for the note, and afterward Elias cannot make his mule cross a creek.
 synopsis: With the note due on the twentieth, Reuben counts the days again and takes the two silver mules over the risen Arkansas while the Missouri wagons wait. Two-thirds of the way over the sorrel swims, and the river takes him, a mule and the silver. Elias digs the grave in sliding sand under a board that misspells the name, and on the road east cannot make his mule cross a creek until the wagon men lead it.
-reveals: economy: a family's whole holding rests on one note falling due on one day
+reveals: character: after the river Elias cannot make himself cross even a creek
 status: locked
 -->
 
@@ -51,8 +51,8 @@ where: The Thorne place; the Merritt house near Independence
 present: CT-ELIAS, CT-THORNE-MOTHER, CT-PASTOR, CT-PASTOR-DAUGHTER, the deputy
 turn: Merritt, whose nose Elias broke, takes the Thornes in without looking at him, and Elias spends the winter on Lycurgus.
 synopsis: Elias comes up from the creek to the house burning, the deputy taking the Bible under the writ and his mother keeping the papers. Merritt comes, takes the papers and offers a room and corn for the winter, to Hannah and not to Elias. Abigail runs the house, feeds him and sews the Plutarch's leaves back; Merritt buys the Bible back at the sale; Elias reads Lycurgus: the young man who put out his eye made a friend, and the oath kept by never coming back.
-reveals: character: Elias takes two rules from Lycurgus, to make a friend of his assailant and to bind his laws and leave
-note: Abigail's 'Eli' and the sewn Plutarch return in Sacramento, 1850.
+reveals: institutions: Missouri's writ of 1837 takes even the family Bible, which Merritt buys back at the sheriff's sale
+note: Elias takes two rules from Lycurgus: make a friend of your assailant; bind your laws and leave. Abigail's 'Eli' and the sewn Plutarch return in Sacramento, 1850.
 status: locked
 -->
 
