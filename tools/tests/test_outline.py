@@ -355,6 +355,15 @@ status: stub
 {extra}-->
 """
 
+    def test_working_files_are_not_chapters(self):
+        d = build(self.STUB.format(extra="build: b\nunsaid: u\nweight: scene\n"))
+        for name in ("brief.md", "research.md", "notes.md"):
+            (d / "sections" / "sec" / name).write_text("# working file\n", encoding="utf-8")
+        (d / "sections" / "sec" / "stray.md").write_text("# not listed\n", encoding="utf-8")
+        _, _, findings = outline.load_book(d)
+        errs = [m for lvl, w, m in findings if lvl == "error"]
+        self.assertEqual(errs, ["chapter file not listed in section.toml"], errs)
+
     def test_stub_without_fields_warns_and_bad_values_fail(self):
         warns, _ = run_check(self.STUB.format(extra=""), level="warning")
         self.assertTrue(any("needs build, unsaid, weight" in w for w in warns), warns)

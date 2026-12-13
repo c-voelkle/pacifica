@@ -89,7 +89,7 @@ LAYERS.setdefault("chronicler", "chronicler")
 files = []
 for a in sys.argv[1:]:
     p = Path(a)
-    files += sorted(x for x in p.glob("*.md") if x.name != "notes.md") if p.is_dir() else [p]
+    files += sorted(x for x in p.glob("*.md") if x.name not in ("notes.md", "brief.md", "research.md", "outline.md")) if p.is_dir() else [p]
 if not files: sys.exit(__doc__)
 B = [x for f in files for x in blocks(f, LAYERS)]
 groups = {}

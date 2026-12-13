@@ -44,6 +44,8 @@ KINDS = ["main", "vignette", "bridge"]
 # manuscript/PROCEDURE.md, Stage 2: a stub carries its build, its unsaid line and its weight;
 # its chapter carries the mode (front matter).
 STUB_FIELDS = ["build", "unsaid", "weight"]
+# A section folder's working files (manuscript/PROCEDURE.md): never chapters.
+WORKING_FILES = {"notes.md", "brief.md", "research.md", "outline.md"}
 WEIGHTS = ["set-piece", "scene", "bridge"]
 MODES = ["pov", "chronicler", "mixed"]
 TURN_WORDS = 25  # house style: one shift in about 15-22 words; warn above this
@@ -416,7 +418,7 @@ def load_book(ms: Path = MS):
                     sec.chapters.append(ch)
                 listed = set(meta.get("chapters", []))
                 for p in sorted(d.glob("*.md")):
-                    if p.stem not in listed and p.name != "notes.md" and p.stem != "outline":
+                    if p.stem not in listed and p.name not in WORKING_FILES:
                         findings.append(("error", str(p), "chapter file not listed in section.toml"))
                 sections.append(sec)
     if (ms / "sections").is_dir():
