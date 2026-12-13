@@ -172,6 +172,39 @@ class Section:
     number: str = ""
     book: dict = field(default_factory=dict)
     movement: dict = field(default_factory=dict)
+    start: tuple | None = None
+    end: tuple | None = None
+
+    @property
+    def kind(self):
+        return self.meta.get("kind", "section")
+
+    @property
+    def is_interchapter(self):
+        return self.kind == "interchapter"
+
+    @property
+    def is_coda(self):
+        return self.kind == "coda"
+
+    @property
+    def is_unnumbered(self):
+        """Interchapters and the coda: units of their own that take no section or chapter number."""
+        return self.kind in ("interchapter", "coda")
+
+    @property
+    def planned(self):
+        """Planned: in the skeleton, with no chapter files yet."""
+        return not self.meta.get("chapters")
+
+    def voices(self):
+        return list(self.meta.get("voices", []))
+
+    @property
+    def label(self):
+        if self.is_interchapter:
+            return f"{self.number} {self.meta.get('title', '')}, {self.meta.get('heading', '')}"
+        return f"{self.number} {self.meta.get('title', '')}"
 
 
 def count_words(text: str) -> int:
@@ -314,29 +347,64 @@ def load_pins(ms: Path, findings: list) -> list:
     return pins
 
 
+def load_cast(ms: Path, findings: list) -> dict:
+    """CR-107's cast rules (manuscript/cast.toml): core POVs, the Five and their exception, interchapter caps."""
+    path = ms / "cast.toml"
+    if not path.exists():
+        return {}
+    data = load_toml(path, findings)
+    for x in data.get("five", {}).get("exception", []):
+        try:
+            x["_span"] = parse_when(x.get("when", ""))
+        except ValueError as e:
+            findings.append(("error", "manuscript/cast.toml", str(e)))
+    for c in data.get("core", []):
+        if c.get("until"):
+            try:
+                c["_until"] = parse_when(c["until"])[1]
+            except ValueError as e:
+                findings.append(("error", "manuscript/cast.toml", str(e)))
+    return data
+
+
 def load_book(ms: Path = MS):
     """Returns (structure, sections in reading order, findings)."""
     findings = []
     structure = load_toml(ms / "structure.toml", findings)
-    sections, placed = [], set()
+    sections, placed, inter_no = [], set(), 0
     for bi, book in enumerate(structure.get("book", []), 1):
         chap_no = 0
         for mi, mov in enumerate(book.get("movement", []), 1):
-            for si, slug in enumerate(mov.get("sections", []), 1):
+            si = 0
+            for slug in mov.get("sections", []):
                 if slug in placed:
                     findings.append(("error", "manuscript/structure.toml", f"section '{slug}' listed twice"))
                 placed.add(slug)
                 d = ms / "sections" / slug
                 meta = load_toml(d / "section.toml", findings)
-                sec = Section(slug, meta, [], f"{bi}.{mi}.{si}", book, mov)
+                if meta.get("kind") == "interchapter":
+                    inter_no += 1
+                    number = f"I-{inter_no}"
+                elif meta.get("kind") == "coda":
+                    number = "Coda"
+                else:
+                    si += 1
+                    number = f"{bi}.{mi}.{si}"
+                sec = Section(slug, meta, [], number, book, mov)
+                if meta.get("when"):
+                    try:
+                        sec.start, sec.end = parse_when(meta["when"])
+                    except ValueError as e:
+                        findings.append(("error", str(d / "section.toml"), str(e)))
                 for cslug in meta.get("chapters", []):
                     p = d / f"{cslug}.md"
                     if not p.exists():
                         findings.append(("error", str(d / "section.toml"), f"chapter '{cslug}' has no file {p.name}"))
                         continue
                     ch = parse_chapter(p, findings)
-                    chap_no += 1
-                    ch.section, ch.number = sec, chap_no
+                    if not sec.is_unnumbered:
+                        chap_no += 1
+                    ch.section, ch.number = sec, (0 if sec.is_unnumbered else chap_no)
                     for s in ch.scenes:
                         s.chapter = ch
                     sec.chapters.append(ch)
@@ -354,7 +422,7 @@ def load_book(ms: Path = MS):
 
 # ---------------------------------------------------------------- checks
 
-def check(structure, sections, findings, registry_ids=None, facts=None, voices=None, pins=None, cr_ids=None):
+def check(structure, sections, findings, registry_ids=None, facts=None, voices=None, pins=None, cr_ids=None, cast=None):
     registry_ids = registry_ids if registry_ids is not None else load_registry_ids()
     pins = pins if pins is not None else load_pins(MS, findings)
     cr_ids = cr_ids if cr_ids is not None else load_cr_ids()
@@ -372,9 +440,18 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
     places = {}
     for sec in sections:
         sp = f"manuscript/sections/{sec.slug}/section.toml"
-        for k in ("title", "synopsis", "turn", "chapters"):
+        needed = ("title", "when", "voices") if sec.planned else ("title", "synopsis", "turn", "chapters")
+        for k in needed:
             if not sec.meta.get(k):
-                E(sp, f"section.toml has no '{k}'")
+                E(sp, f"section.toml has no '{k}'" + (" (a planned section needs title, when and voices)" if sec.planned else ""))
+        if sec.kind not in ("section", "interchapter", "coda"):
+            E(sp, f"kind '{sec.kind}' is not section, interchapter or coda")
+        if sec.is_coda and [v for v in sec.voices() if v != "chronicler"]:
+            E(sp, "the coda is the Chronicler's alone")
+        if sec.is_interchapter:
+            for k in ("heading", "person"):
+                if not sec.meta.get(k):
+                    E(sp, f"an interchapter needs '{k}' (heading: its place and date; person: its one non-Core POV)")
         seen = {}
         for ch in sec.chapters:
             cp = str(ch.path.relative_to(ROOT)) if ch.path.is_relative_to(ROOT) else str(ch.path)
@@ -464,6 +541,103 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
             W(xs[0][1], f"{p} is in {len(wheres)} places on {fmt_point(day)}: " + " | ".join(sorted(wheres)))
     out += check_threads(sections)
     out += check_pins(sections, pins, registry_ids)
+    out += check_cast(sections, cast if cast is not None else load_cast(MS, out), facts, voices, registry_ids)
+    return out
+
+
+def check_cast(sections, cast, facts, voices, registry_ids):
+    """CR-107: the twelve Core POVs, no POV for any of the Five (young Logan Turner 1862–1865 excepted),
+    one non-Core POV per interchapter, the recurring caps, and no POV after a death or a set end."""
+    if not cast:
+        return []
+    out = []
+    E = lambda w, m: out.append(("error", w, m))
+    core = {c["voice"]: c for c in cast.get("core", [])}
+    five = set(cast.get("five", {}).get("members", []))
+    exceptions = cast.get("five", {}).get("exception", [])
+    caps = cast.get("interchapter_caps", {})
+    for c in core.values():
+        if c.get("person") not in registry_ids:
+            E("manuscript/cast.toml", f"core voice '{c['voice']}': {c.get('person')} is not in character_registry.json")
+    for p in five | set(caps):
+        if p not in registry_ids:
+            E("manuscript/cast.toml", f"{p} is not in character_registry.json")
+
+    def five_ok(person, start, end):
+        if person not in five:
+            return True
+        if not start:
+            return False
+        s0, s1 = _span(start, end)
+        for x in exceptions:
+            if x.get("person") == person and x.get("_span"):
+                p0, p1 = _span(*x["_span"])
+                if p0 <= s0 and s1 <= p1:
+                    return True
+        return False
+
+    def lifespan(person, start, end, where, what):
+        if not start or not person:
+            return
+        f = facts.get(person, {})
+        if f.get("died") and start[0] > f["died"]:
+            E(where, f"{what}: {person} died in {f['died']}")
+        c = next((c for c in core.values() if c.get("person") == person), None)
+        if c and c.get("_until") and _key(start) > _key(c["_until"], last=True):
+            E(where, f"{what}: {person} holds POV only until {c['until']} (cast.toml)")
+
+    counts = {}
+    for sec in sections:
+        sp = f"manuscript/sections/{sec.slug}/section.toml"
+        vs = sec.voices()
+        if sec.is_interchapter:
+            person = sec.meta.get("person", "")
+            pov = [v for v in vs if voices.get(v, {}).get("layer") != "chronicler" and v != "chronicler"]
+            if len(pov) != 1 and not sec.meta.get("montage"):
+                E(sp, f"an interchapter holds one non-Core POV (has {len(pov)}); only the montage may hold more")
+            for v in pov:
+                if v in core and not sec.meta.get("montage"):
+                    E(sp, f"interchapter voice '{v}' is a Core POV; an interchapter holds a non-Core POV (CR-107 R3)")
+            if not five_ok(person, sec.start, sec.end):
+                E(sp, f"{person} sits among the Five and holds no POV (CR-107 A4)")
+            if person.startswith("CT-"):
+                if person not in registry_ids:
+                    E(sp, f"person: {person} is not in character_registry.json")
+                counts.setdefault(person, []).append(sec)
+            lifespan(person if person.startswith("CT-") else "", sec.start, sec.end, sp, "interchapter")
+        else:
+            for v in vs:
+                if v == "chronicler":
+                    continue
+                if v not in core:
+                    E(sp, f"voice '{v}' is not one of the twelve Core POVs (CR-107 R2); a non-Core POV belongs in an interchapter")
+                    continue
+                if not five_ok(core[v].get("person"), sec.start, sec.end):
+                    E(sp, f"voice '{v}' sits among the Five and holds no POV")
+                lifespan(core[v].get("person"), sec.start, sec.end, sp, f"voice '{v}'")
+        for ch in sec.chapters:
+            cp = str(ch.path.relative_to(ROOT)) if ch.path.is_relative_to(ROOT) else str(ch.path)
+            for s in ch.scenes:
+                if s.voice == "chronicler" or voices.get(s.voice, {}).get("layer") == "chronicler":
+                    continue
+                where = f"{cp}:{s.line}"
+                if sec.is_interchapter:
+                    if vs and s.voice not in vs:
+                        E(where, f"voice '{s.voice}' is not this interchapter's ({', '.join(vs)})")
+                    person = sec.meta.get("person", "")
+                elif s.voice not in core:
+                    E(where, f"voice '{s.voice}' is not a Core POV; outside an interchapter only the twelve hold POV")
+                    continue
+                else:
+                    person = core[s.voice].get("person", "")
+                if not five_ok(person, s.start, s.end):
+                    E(where, f"{person} sits among the Five and holds no POV here")
+                lifespan(person, s.start, s.end, where, f"voice '{s.voice}'")
+    for person, secs in counts.items():
+        cap = caps.get(person, 1)
+        if len(secs) > cap:
+            E(f"manuscript/sections/{secs[-1].slug}/section.toml",
+              f"{person} has {len(secs)} interchapters ({', '.join(s.number for s in secs)}); the cap is {cap} (CR-107 R5)")
     return out
 
 
@@ -567,7 +741,13 @@ def all_scenes(sections):
 
 
 def voice_name(voices, v):
-    return voices.get(v, {}).get("name", v)
+    if v in voices:
+        return voices[v].get("name", v)
+    core = {c["voice"]: c for c in CAST.get("core", [])}
+    return core.get(v, {}).get("name", v)
+
+
+CAST = {}
 
 
 def cmd_outline(structure, sections, level, voices):
@@ -591,9 +771,19 @@ def cmd_outline(structure, sections, level, voices):
                 if not sec:
                     continue
                 words = sum(s.words for s in all_scenes([sec]))
-                print(f"#### {sec.number} {sec.meta.get('title', '')} (`{slug}`, {words:,} words)\n")
-                print(sec.meta.get("synopsis", "") + "\n")
-                print(f"**Turn:** {sec.meta.get('turn', '')}\n")
+                state = "planned" if sec.planned else f"{words:,} words"
+                pov = ", ".join(voice_name(voices, v) for v in sec.voices())
+                print(f"#### {sec.label} (`{slug}`, {state})\n")
+                if sec.is_interchapter:
+                    print(f"*Interchapter, after {sec.meta.get('outline_after', '')} in the outline* · {sec.meta.get('aspect', '')}\n")
+                else:
+                    print(f"*{sec.meta.get('span', '')}* · POV: {pov}\n")
+                if sec.meta.get("synopsis"):
+                    print(sec.meta["synopsis"] + "\n")
+                if sec.meta.get("turn"):
+                    print(f"**Turn:** {sec.meta['turn']}\n")
+                if sec.planned and sec.meta.get("plan"):
+                    print(f"**Plan:** {sec.meta['plan']}\n")
                 if depth < 3:
                     continue
                 for ch in sec.chapters:
@@ -608,8 +798,34 @@ def cmd_outline(structure, sections, level, voices):
                 print()
 
 
+def spine_gaps(structure, sections):
+    """Per book: the longest run of consecutive sections (interchapters aside) with no spine voice."""
+    out = []
+    for book in structure.get("book", []):
+        spine = set(book.get("spine", []))
+        secs = [s for s in sections if s.book is book and not s.is_unnumbered]
+        if not spine or not secs:
+            continue
+        best, run = [], []
+        for s in secs:
+            if spine & set(s.voices()):
+                run = []
+            else:
+                run = run + [s]
+                if len(run) > len(best):
+                    best = run
+        out.append((book, spine, best, len(secs)))
+    return out
+
+
 def cmd_report(structure, sections, findings, voices):
     print("# Manuscript report\n")
+    secs = [s for s in sections if not s.is_unnumbered]
+    inter = [s for s in sections if s.is_interchapter]
+    coda = [s for s in sections if s.is_coda]
+    print(f"{len(secs)} sections ({sum(not s.planned for s in secs)} written, {sum(s.planned for s in secs)} planned), "
+          f"{len(inter)} interchapters ({sum(not s.planned for s in inter)} written)"
+          + (f" and the coda ({'written' if not coda[0].planned else 'planned'})" if coda else "") + ".\n")
     print("| Section | Chapters | Scenes | " + " | ".join(STATUSES) + " | Words |")
     print("|---|---|---|" + "---|" * len(STATUSES) + "---|")
     tot = {k: 0 for k in STATUSES}
@@ -618,13 +834,13 @@ def cmd_report(structure, sections, findings, voices):
         counts = {k: sum(s.status == k for s in sc) for k in STATUSES}
         for k in STATUSES:
             tot[k] += counts[k]
-        print(f"| {sec.number} `{sec.slug}` | {len(sec.chapters)} | {len(sc)} | "
+        print(f"| {sec.number} `{sec.slug}`{' (planned)' if sec.planned else ''} | {len(sec.chapters)} | {len(sc)} | "
               + " | ".join(str(counts[k]) for k in STATUSES) + f" | {sum(s.words for s in sc):,} |")
     sc = all_scenes(sections)
     print(f"| **All** | {sum(len(s.chapters) for s in sections)} | {len(sc)} | "
           + " | ".join(str(tot[k]) for k in STATUSES) + f" | {sum(s.words for s in sc):,} |\n")
     print("## Share of words by voice\n")
-    for sec in sections:
+    for sec in (s for s in sections if not s.planned):
         w = {}
         for s in all_scenes([sec]):
             w[s.voice] = w.get(s.voice, 0) + s.words
@@ -650,6 +866,23 @@ def cmd_report(structure, sections, findings, voices):
     for s in frame:
         print(f"- `{s.chapter.section.number}/{s.chapter.slug}/{s.id}`")
     print()
+    gaps = spine_gaps(structure, sections)
+    if gaps:
+        print("## The spine on the page\n")
+        print("The longest run of sections in each book whose POVs include none of the book's spine (CR-107 A3), "
+              "from the planned voices where a section is not yet written.\n")
+        for book, spine, run, n in gaps:
+            names = ", ".join(voice_name(voices, v) for v in sorted(spine))
+            if run:
+                print(f"- {book.get('title', '')} ({names}): {len(run)} of {n} sections, "
+                      f"{run[0].number}–{run[-1].number}" if len(run) > 1 else
+                      f"- {book.get('title', '')} ({names}): 1 of {n} sections, {run[0].number}")
+            else:
+                print(f"- {book.get('title', '')} ({names}): every section has a spine POV")
+        print()
+    missing = [s for s in secs if not s.meta.get("synopsis")]
+    if missing:
+        print(f"## Synopses not yet written\n\n{len(missing)} sections: " + ", ".join(s.number for s in missing) + "\n")
     idx = threads_index(sections)
     planted = [t for t, (p, _) in idx.items() if p]
     open_ = [t for t in planted if not idx[t][1]]
@@ -681,8 +914,8 @@ def cmd_prune(sections, voices, idx=None):
           "another has not, and turns nothing, is a candidate to cut; the decision is the author's. The threads "
           "column shows what a cut would break: the scenes that pay off what this one plants, and the plant of "
           "what it pays off.\n")
-    for sec in sections:
-        print(f"## {sec.number} {sec.meta.get('title', '')} (`{sec.slug}`)\n")
+    for sec in (s for s in sections if not s.planned):
+        print(f"## {sec.label} (`{sec.slug}`)\n")
         print("| Reveals | Scene | Voice | Words | What it reveals | Turn | Threads |")
         print("|---|---|---|---|---|---|---|")
         order = ["none"] + REVEAL_CATEGORIES
@@ -785,21 +1018,26 @@ def cmd_render(structure, sections, edition, voices):
     by_slug = {s.slug: s for s in sections}
     print(f"# {structure.get('title', 'Pacifica')}\n")
     for bi, book in enumerate(structure.get("book", []), 1):
-        secs = [by_slug[x] for m in book.get("movement", []) for x in m.get("sections", []) if x in by_slug]
+        secs = [by_slug[x] for m in book.get("movement", []) for x in m.get("sections", []) if x in by_slug and not by_slug[x].planned]
         if not secs:
             continue
         print(f"# Book {ROMAN[bi - 1]}: {book.get('title', '')}\n")
         for mi, mov in enumerate(book.get("movement", []), 1):
-            msecs = [by_slug[x] for x in mov.get("sections", []) if x in by_slug]
+            msecs = [by_slug[x] for x in mov.get("sections", []) if x in by_slug and not by_slug[x].planned]
             if not msecs:
                 continue
             print(f"## Part {mi}" + (f": {mov['title']}" if mov.get("title") else "") + "\n")
             for sec in msecs:
                 if edition == "review":
-                    print(f"<!-- section {sec.number} {sec.slug}: {sec.meta.get('title', '')} -->\n")
+                    print(f"<!-- {sec.kind} {sec.number} {sec.slug}: {sec.meta.get('title', '')} -->\n")
                 for ch in sec.chapters:
-                    print(f"### Chapter {ch.number}\n")
-                    print(f"*{ch.meta.get('dateline', '')}*\n")
+                    if sec.is_coda:
+                        print(f"### {sec.meta.get('title', 'Coda')}\n")
+                    elif sec.is_interchapter:
+                        print(f"### {ch.meta.get('dateline', '') or sec.meta.get('heading', '')}\n")
+                    else:
+                        print(f"### Chapter {ch.number}\n")
+                        print(f"*{ch.meta.get('dateline', '')}*\n")
                     if ch.preamble:
                         print(ch.preamble + "\n")
                     for k, s in enumerate(ch.scenes):
@@ -837,7 +1075,8 @@ def main(argv=None):
     structure, sections, findings = load_book()
     voices = load_voices(MS)
     pins = load_pins(MS, findings)
-    findings = check(structure, sections, findings, voices=voices, pins=pins)
+    CAST.update(load_cast(MS, findings))
+    findings = check(structure, sections, findings, voices=voices, pins=pins, cast=CAST)
     idx = threads_index(sections)  # over the whole book, before any --section filter
     if getattr(args, "section", None):
         sections = [s for s in sections if s.slug == args.section]
@@ -848,7 +1087,10 @@ def main(argv=None):
         for lvl, where, msg in findings:
             print(f"{lvl.upper():7} {where}: {msg}")
         n = len(all_scenes(sections))
-        print(f"{'FAIL' if errs else 'OK'}: {len(sections)} sections, {n} scenes, "
+        ni = sum(s.is_interchapter for s in sections)
+        nc = sum(s.is_coda for s in sections)
+        print(f"{'FAIL' if errs else 'OK'}: {len(sections) - ni - nc} sections, {ni} interchapters"
+              + (", the coda" if nc else "") + f", {n} scenes, "
               f"{len(errs)} errors, {len(findings) - len(errs)} warnings")
         return 1 if errs else 0
     if args.cmd == "outline":

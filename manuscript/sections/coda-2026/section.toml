@@ -1,0 +1,11 @@
+# The Chronicler's closing, moved out of 3.3.8 by the author on 13 December 2026, 21:37. After I-41.
+kind = "coda"
+title = "The Reading Room"
+span = "c. 2026"
+when = "2026"
+voices = ["chronicler"]
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Moves the Chronicler's c. 2026 closing out of 3.3.8 so the trilogy ends cleanly in sequence: Victoria leaves the set on (3.3.8) → The Broadcast & sealed cylinders (I-41) → The Reading Room (Coda)."
+plan_source = "the author, 13 December 2026, 21:37"

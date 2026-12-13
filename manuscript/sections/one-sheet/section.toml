@@ -1,0 +1,12 @@
+# 3.2.7 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "One Sheet"
+span = "June 1927"
+when = "1927-06"
+voices = ["kashevarov"]
+pov_note = "Kashevarov"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Steveni's single sheet on Churchill's desk. **Chronicler opens Dao's file** and names all four payments. Moorgate raid; 90-day sterling collar; Dublin credit line."
+plan_source = "macro outline Rev 3 (7 December 2026)"

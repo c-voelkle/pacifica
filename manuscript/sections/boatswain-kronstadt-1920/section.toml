@@ -1,0 +1,13 @@
+# I-22 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "The *Petropavlovsk*'s boatswain's mate"
+heading = "Kronstadt, May 1920"
+when = "1920-05"
+person = "the Petropavlovsk's boatswain's mate"
+voices = ["boatswain"]
+chapters = []
+outline_after = "3.1.8"
+aspect = "Alternate history: a Russian sailor who learned Japanese as a Matsuyama prisoner; crew turning on the commissars a year early."
+plan = "Witnesses Kiyoshi's death and the hostages rising (Daniel Vance among them); buried with honours of both navies, closing the 1905 echo."
+plan_source = "macro outline Rev 3 (7 December 2026)"

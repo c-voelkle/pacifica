@@ -1,0 +1,13 @@
+# I-28 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Samuel Wilder King"
+heading = "at sea, October 1927"
+when = "1927-10"
+person = "CT-SAMUEL-WILDER-KING"
+voices = ["king"]
+chapters = []
+outline_after = "3.2.8"
+aspect = "Technology & science: arming and firing the four-tonne device from 20 miles off; closed zone & published measurements; a Hawaiian officer's hands."
+plan = "The sea demonstration from the firing position."
+plan_source = "macro outline Rev 3 (7 December 2026)"

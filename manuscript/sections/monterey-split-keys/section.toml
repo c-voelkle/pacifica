@@ -1,0 +1,12 @@
+# 1.1.2 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "Monterey and the Split Keys"
+span = "Autumn 1844 – Spring 1847"
+when = "1844-09/1847-05"
+voices = ["elias", "caleb"]
+pov_note = "Elias, Caleb"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Sutter's strongbox (unsold Frémont draft, wine) & Monterey customs house (Hartnell, de la Guerra, *\"The air before it breaks\"*); La Brea (23 Nov 1844, Castro, Pájaro ford, *\"the eighth day\"*); Providencia gulch & hill (19–20 Feb 1845, Caleb gets the answer, Elias edits Pico's fourth sentence aloud) & spring Sutter mercy; San Carlos font (Caleb stays a foreigner), Vallejo's Sonoma library (6 Nov 1845), Alvarado's 1836 table & baile, Carquinez grant; Gavilan (6–10 Mar 1846, *\"On what day does he come down?\"*, reading Carson's *Report* aloud) → Santa Barbara Convention (18–31 May 1846, Shaper overreach, split keys, Solano's compact); **cuts past Olompali (`S12`)** to 4 July Monterey civil oath (beside Sonoma's Fourth) & 2 August Gate at New Helvetia (no-parole POW exchange); Chronicler bridge through standstill, San Pasqual, Cahuenga (13 Jan 1847), Alvarado's Mariposa sale (10 Feb 1847), and Achille Delorme's hanging at Taos (9 Apr 1847)."
+plan_source = "macro outline Rev 4 (11 December 2026)"

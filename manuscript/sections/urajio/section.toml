@@ -1,0 +1,12 @@
+# 2.1.5 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "Urajio"
+span = "1898–1899"
+when = "1898/1899"
+voices = ["kiyoshi"]
+pov_note = "Kiyoshi *(enters)*"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Primorye war; Enkaishū and Urajio; Japan compensated with Russian land instead of Korea."
+plan_source = "macro outline Rev 3 (7 December 2026)"

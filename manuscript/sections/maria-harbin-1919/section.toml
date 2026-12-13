@@ -1,0 +1,13 @@
+# I-21 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Maria Grishina-Almazova"
+heading = "Harbin, winter 1919–20"
+when = "1919-12/1920-02"
+person = "CT-MARIA-GRISHINA-ALMAZOVA"
+voices = ["maria"]
+chapters = []
+outline_after = "3.1.6"
+aspect = "Culture: Harbin's émigré world on the move."
+plan = "Her choice: refuses Mikhailov and sails for Japan."
+plan_source = "macro outline Rev 3 (7 December 2026)"

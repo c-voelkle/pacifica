@@ -1,0 +1,13 @@
+# I-15 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Lydia Mercer"
+heading = "K Street, December 1906"
+when = "1906-12"
+person = "CT-LYDIA-MERCER"
+voices = ["lydia"]
+chapters = []
+outline_after = "2.2.2"
+aspect = "Economics & character: a Pacifican household keeping two books, and a woman's accounts trade test; laying the valuation page before Silas."
+plan = "The Fold (Silas surrendering his claim), seen from the person who priced it."
+plan_source = "macro outline Rev 3 (7 December 2026)"

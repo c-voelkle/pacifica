@@ -1,0 +1,13 @@
+# I-8 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Kalanimoku"
+heading = "Mōkapu, January 1877"
+when = "1877-01"
+person = "CT-LOST-SON"
+voices = ["kalanimoku"]
+chapters = []
+outline_after = "1.3.2"
+aspect = "Culture & technology: carrying the line through the surf to the *Alvarado* with Heʻeia fishers behind him; the wax cylinder of his mother's song made at the Laboratory of Light."
+plan = "Makes his death four months later cost Pacifica something tangible."
+plan_source = "macro outline Rev 4 (11 December 2026)"

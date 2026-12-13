@@ -1,0 +1,12 @@
+# 3.1.9 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Cathedral"
+span = "1920"
+when = "1920"
+voices = ["victoria"]
+pov_note = "Victoria"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Romanov burial: Victoria (81) turns from the King's representative. Dzerzhinsky's case exposes Copenhagen gold (never told to Hirohito)."
+plan_source = "macro outline Rev 3 (7 December 2026)"

@@ -1,0 +1,12 @@
+# 1.3.8 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "Donner Pass"
+span = "Oct 1887"
+when = "1887-10"
+voices = ["silas", "caleb"]
+pov_note = "Silas, Caleb *(final)*"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Abigail: *\"Soberanes must not come down from that pass.\"* Silas fires at Soberanes; Caleb dies (*\"Don't give it\"*); Harlan Tate in the hut. **POV cuts at Caleb's death.** Doc: **false dispatch only.**"
+plan_source = "macro outline Rev 3 (7 December 2026)"

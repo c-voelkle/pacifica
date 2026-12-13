@@ -1,9 +1,13 @@
-# The book's order. Books, movements and sections are listed here in reading order;
-# a section's number (1.1.1) is its position, and its folder under sections/ keeps a
-# stable slug, so moving or splitting sections never renames a folder.
-# Three books and nine movements are fixed by CR-107 (D-5, D-13); titles and synopses
-# left empty are not yet written. Sections are for planning: readers see Book, Part
-# (the movement) and Chapter.
+# The book's order. Books, movements and sections (and interchapters, numbered I-1 to I-39) are
+# listed here in reading order; a section's number (1.1.1) is its position among the movement's
+# sections, and its folder under sections/ keeps a stable slug, so moving or splitting sections never
+# renames a folder. Three books and nine movements are fixed by CR-107 (D-5, D-13); the skeleton of 65
+# sections and 39 interchapters follows the macro outline, Rev 4 (Movement 1) and Rev 3 (the rest), as
+# the author amended it on 13 December 2026, 21:37: 66 sections, 41 interchapters and the coda.
+# Sections are for planning: readers see Book, Part (the movement) and Chapter.
+#
+# Book and movement synopses: drafted from CR-107 A3 and the outline, revised by the author on
+# 13 December 2026, 21:37. `spine` is CR-107 A3's active spine, read by outline.py report.
 
 title = "Pacifica"
 
@@ -11,70 +15,199 @@ title = "Pacifica"
 id = "founding"
 title = "The Founding"
 span = "1824–1887"
-synopsis = ""
+spine = ["elias", "victoria"]
+synopsis = "Elias Thorne comes west with a borrowed Plutarch and helps found a republic on gold, consent and a partner's loyalty. He joins California to Hawaii, marries Victoria, wins the war of the West, and reaches across the Pacific to buy the Philippines on credit; Puʻuloa, the loss of their son at Hilo, and an old secret break the marriage before Elias dies in 1887. The price of founding stays unspoken: Donner Pass and the shut Southern border."
 
   [[book.movement]]
   id = "founding-1"
-  title = ""
-  synopsis = ""
-  sections = ["flooded-river"]
+  title = "The Road West, the Republic, and the Gold"
+  span = "1824–1860"
+  synopsis = "From Taos and the Jornada to California: the Republic is made at Santa Barbara and Olompali, the gold is kept silent and then opened on a register, the oath of 1851 binds the newcomers, and Elias marries Victoria."
+  sections = [
+    "flooded-river",
+    "monterey-split-keys",
+    "jessie-washington-1847",
+    "six-month-silence",
+    "flood-oath-register",
+    "abigail-sacramento-1850",
+    "two-oceans",
+    "peirce-japan-1856",
+    "hisa-edo-1858",
+  ]
 
   [[book.movement]]
   id = "founding-2"
-  title = ""
-  synopsis = ""
-  sections = []
+  title = "The War of the West and the Three-Sided Continent"
+  span = "1861–1867"
+  synopsis = "Pacifica fights the Union for five stated aims, takes no one by decree and pays for what it keeps: the war of 1861–65, the peace, the Enabling Law and the paid cession of 1867."
+  sections = [
+    "two-columns",
+    "logan-new-orleans-1862",
+    "wrong-hour",
+    "proclamation-honolulu",
+    "pruetts-watch",
+    "logan-vicksburg-1863",
+    "blind-vote",
+    "logan-mobile-1865",
+    "paid-cession",
+  ]
 
   [[book.movement]]
   id = "founding-3"
-  title = ""
-  synopsis = ""
-  sections = []
+  title = "The Ocean Road, the Broken Marriage and Donner Pass"
+  span = "1868–1887"
+  synopsis = "The ocean road to Japan, the Spanish buyout of Manila and the Puʻuloa lease, Kalanimoku lost at Hilo, Jolo and the dependency's first years, the marriage broken by Kiyoshi's secret, Julian born to Noe, Elias's death, and Donner Pass."
+  sections = [
+    "ocean-road",
+    "redemption-loan",
+    "puuloa",
+    "kalanimoku-mokapu-1877",
+    "hilo",
+    "hisa-kagoshima-1877",
+    "jolo",
+    "golden-afternoon",
+    "rizal-manila-1882",
+    "noes-bargain",
+    "three-sons",
+    "donner-pass",
+  ]
 
 [[book]]
 id = "regency"
 title = "The Regency"
 span = "1887–spring 1915"
-synopsis = ""
+spine = ["victoria", "julian"]
+synopsis = "Victoria governs as Regent through the examination state while Julian rises from a silent boy behind the Council table to Sovereign of three crowns in Honolulu, Sacramento and Manila; his personal rule breaks against July 1914 and sends her into the rain at Tokyo. The price of succession stays unspoken: Noe Ward's death in 1888 and the atomic seal of 1909."
 
   [[book.movement]]
   id = "regency-1"
-  title = ""
-  synopsis = ""
-  sections = []
+  title = "The Regent's Year and the Examination State"
+  span = "1888–1904"
+  synopsis = "Victoria builds the examination state through Noe's contested death, the Panama canal and the Bread March, while Julian watches behind the Council table, Kiyoshi takes Urajio and Kaʻiulani carries Victoria's friendship to Cixi."
+  sections = [
+    "typhoid-autumn",
+    "lock-and-lake",
+    "bread-march",
+    "bread-march-man-1894",
+    "silent-observer",
+    "rizal-hue-1896",
+    "urajio",
+    "grace-wong-pier-1899",
+    "nitobe-carquinez-1900",
+    "empress-dowagers-friend",
+    "yi-kang-carquinez-1900",
+    "david-kahale",
+  ]
 
   [[book.movement]]
   id = "regency-2"
-  title = ""
-  synopsis = ""
-  sections = []
+  title = "The Shiba Veranda, the Claims and the Act of Settlement"
+  span = "1905–1907"
+  synopsis = "Kiyoshi's victory at Petropavlovsk, Julian and Chiyo on the Shiba veranda, Kiyoshi's claim and renunciation, and the Act of Settlement that makes Julian sovereign of three crowns, carries him to Manila's Te Deum, and opens the sealed papers."
+  sections = [
+    "petropavlovsk",
+    "shiba-veranda",
+    "lydia-k-street-1906",
+    "squadron-in-the-bay",
+    "hisa-honolulu-1907",
+    "sealed-papers",
+    "rizal-manila-1907",
+  ]
 
   [[book.movement]]
   id = "regency-3"
-  title = ""
-  synopsis = ""
-  sections = []
+  title = "The Sealed Envelope, the Capitals and Tokyo 1915"
+  span = "1908–spring 1915"
+  synopsis = "The atomic seal divides mother and son; Julian learns Europe's capitals and fails in July 1914; Silas confesses Donner and dies; Victoria goes to Tokyo in the rain."
+  sections = [
+    "the-seal",
+    "peirce-challenge-1908",
+    "bosnian-loan",
+    "solo-tour",
+    "tanabe-wedding",
+    "longyu",
+    "just-1911",
+    "marked-book",
+    "the-switch",
+    "july-and-tsingtao",
+    "rain-at-chinzanso",
+  ]
 
 [[book]]
 id = "concord"
 title = "The Concord"
-span = "mid-1915–1932"
-synopsis = ""
+span = "mid-1915–1932 ↔ c. 2026"
+spine = ["julian", "victoria"]
+synopsis = "Julian's war, credit and seal carry the Concord with Japan to the Final Act of Thalassia, while Victoria renounces office and becomes its witness. The price of world order: the Altai siding of 1921, buried in the official roll, and the Petrograd ledger, which the Chronicler opens. Dao seals the copper cylinders on 1 August 1932; the Chronicler reads them c. 2026."
 
   [[book.movement]]
   id = "concord-1"
-  title = ""
-  synopsis = ""
-  sections = []
+  title = "The Two Levers, the Line and the Peace Palace"
+  span = "1916–1920"
+  synopsis = "The magnet halls, the Russian war's line and its two levers, the Omsk night, peace at The Hague, the Living Bay founded beside Victoria's capital, and Kronstadt, where Kiyoshi dies."
+  sections = [
+    "silver-halls",
+    "patton-san-miguelito-1916",
+    "two-levers",
+    "omsk-night",
+    "peace-palace",
+    "volga-bridge",
+    "hall-operator-1919",
+    "living-bay",
+    "maria-harbin-1919",
+    "the-ledgers",
+    "kronstadt",
+    "boatswain-kronstadt-1920",
+    "the-cathedral",
+  ]
 
   [[book.movement]]
   id = "concord-2"
-  title = ""
-  synopsis = ""
-  sections = []
+  title = "The Altai Siding, the Reef and the Three Prongs"
+  span = "1921–1928"
+  synopsis = "The Altai siding and Victoria's break with Julian, the reef and the smelter, the Tokyo quake, Puʻuloa returned, the one sheet on Churchill's desk and the column of water at sea."
+  sections = [
+    "second-suzhou",
+    "paz-soledad-1921",
+    "he-has-an-answer",
+    "madsen-sacramento-1922",
+    "reef-and-smelter",
+    "hargrave-chanak-1922",
+    "two-minute-broadcast",
+    "puuloa-returned",
+    "vera-huludao-1926",
+    "white-bluffs",
+    "gulf-statistician-1927",
+    "one-sheet",
+    "one-column-of-water",
+    "king-at-sea-1927",
+    "yi-kang-seoul-1927",
+    "fujiadian-merchant-1928",
+    "one-question",
+  ]
 
   [[book.movement]]
   id = "concord-3"
-  title = ""
-  synopsis = ""
-  sections = []
+  title = "The Slump, the Iron Ballast and the Last Archive"
+  span = "1929–1932 ↔ c. 2026"
+  synopsis = "The slump and the refusal to print, Jack's death on the ballast, Hayama, Waimanu, and the Final Act of 1 August 1932, when Victoria leaves the set on and Dao seals the cylinders under the broadcast; the Chronicler's coda closes the archive."
+  sections = [
+    "the-betrothal",
+    "cavalli-basel-1931",
+    "off-gold",
+    "kinau-1931",
+    "frozen-switchyard",
+    "refusal-to-print",
+    "szilard-seal-1931",
+    "buchan-victoria-1932",
+    "the-ballast",
+    "maria-tokyo-1932",
+    "hayama",
+    "dao-thalassia-1932",
+    "paz-graveside-1932",
+    "waimanu",
+    "tate-senate-1932",
+    "final-act",
+    "broadcast-1932",
+    "coda-2026",
+  ]

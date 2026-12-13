@@ -1,0 +1,13 @@
+# I-19 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "George S. Patton"
+heading = "San Miguelito, 1916"
+when = "1916-05"
+person = "CT-GEORGE-PATTON"
+voices = ["patton"]
+chapters = []
+outline_after = "3.1.1"
+aspect = "Alternate history: Pershing's expedition as a consented 90-day joint operation with Mexican liaison officers and a Gulf brigade; Patton's motorcar raid."
+plan = "Covers Mexico; plants Patton for *Pele*."
+plan_source = "macro outline Rev 3 (7 December 2026)"

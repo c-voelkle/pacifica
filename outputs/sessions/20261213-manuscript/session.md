@@ -31,6 +31,9 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 | D9 | Six house-style rules for records: one-shift turns (Chronicler turns say what the passage changes for the reader); one-clause reveals, `character` only for new load-bearing traits, no duplicate reveals in a section, categories mapped; `present` apart from `mentioned`; the archive in `where` only when the reading room is on the page; `kind: bridge`; IDs for people in two or more sections or named in a CR, plants in `note`. | 17:38 (feedback written with Neon, read and agreed by the author) |
 | D10 | A reveal category for law and institutions; the author's refinements to 1.1.1's records, taken where they fit the prose and the rules (see notes.md). | 17:58 |
 | D11 | Long-arc threads as optional record fields `plants` and `pays-off`, checked for orphans and reading order, with a ledger and a blast-radius column on the prune sheet. | 18:23 |
+| D13 | Merge PR #108 and build the book skeleton. | 19:05 |
+| D14 | The author's synopses for the books and movements; 1.3.2 The Redemption Loan (CR-029); 1.3.5 Manila and Jolo with brief Elias scenes; Rizal's interchapters of August 1882 (I-10) and December 1907 (I-18), cap 3; Victoria's POV in 3.1.6; the coda "The Reading Room" after I-41; the rail travel-paper control carried in 1.3.1. 66 sections, 41 interchapters and the coda. | 21:37 |
+| D15 | I-20 (Just) at Charleston and Maryville, summer 1911: the rump as Pacifica's dystopian mirror, with the Union's Parchman oath; I-34 (Kīnaʻu) at the Realm's London legation on 20–21 September 1931, with Kaʻiulani at Thalassia in 3.3.2 (the talks open in November, CR-084). Merge PR #109. | 21:53–22:02 |
 | D12 | Of the further tooling ideas: build now the affected-chapters lookup and whereabouts pins; CR-107's voice rules with the skeleton; the sources index waits for the archive register; no phrase scan for voids; `learns`, relics and travel times later or not at all. Whereabouts pins are a research step between outlining and drafting each scene, never seeded ahead. | 18:47, 18:55 |
 
 ## Work done
@@ -43,6 +46,8 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 
 - Evening, PR #108 (`manuscript/record-style`): D10 (`institutions`, the refinements), D11 (16 threads on 13 scenes, `outline.py threads`, the prune sheet's threads column) and D12 (`manuscript/whereabouts.toml` with three pins from CR-108-R2 and CR-112; `outline.py affected CR-…`; the check fails unknown CR IDs in `canon`). The review doc carries the refreshed records, prune sheet and thread list. 25 tests; preflight 9 of 9; reader edition byte-identical.
 
+- Night, PR #108 merged on the author's word (19:05). Branch `manuscript/skeleton`: `structure.toml` holds all 65 sections and 39 interchapters, built by script from macro outline Rev 4 (Movement 1, I-1–I-9) and Rev 3 (the rest), with titles, spans, POVs and plan text taken from the tables and checked against them; book and movement titles, spans, spines and drafted synopses. `tools/outline.py`: planned sections, interchapters (numbered I-n, no chapter number), `manuscript/cast.toml` with CR-107's rules (twelve Core POVs, the Five with young Logan's 1862–65 exception, one non-Core POV per interchapter, R5 caps, death and `until`), the spine-on-the-page report. 30 tests; preflight 9 of 9; reader edition unchanged but for the movement title.
+
 ## Open
 
 - Q1: the records' wording: the author's review gave the house style (D9); the rewritten records await his read.
@@ -53,11 +58,14 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 - Q6: people on the page without registry IDs: Ynitia, Cantúa, de la Torre and others (`tools/outline.py report`).
 
 - Q7: the author's read of the 16 thread slugs (review doc, "Threads").
+- Q8–Q10 settled by D14 (synopses, the coda, the spine: Book III's longest run is now 3, Book II's 4).
+- Q11: settled by D14 and D15. Before drafting I-20: is Mary Matthews Just alive in 1911, and where is Just that summer.
+- For the housekeeping CR, CR-107's wording: 66 sections, 41 interchapters and the coda; R5 adds Rizal (three); R3/R6 and the POV tables for 1.3.5 (Elias) and 3.1.6 (Victoria); section and break-rule terms (Q5).
 
 ## Resume here
 
-- **PR #108 open, awaiting the author's word to merge** (house style, institutions, threads, pins, affected).
-- Then the plan: the book skeleton in `structure.toml` from macro outline Rev 4 and CR-107's interchapters, with CR-107's voice rules (no voice for any of the Five, the interchapter caps) in the voice profiles, checked against CR-107's text; then 1.1.2's stubs, with its historical people's pins researched before drafting.
+- **PR #108 merged (19:05); PR #109, the skeleton, merged on the author's word (22:02).**
+- Next: 1.1.2's stubs (chapters and scene records from its plan and CR-108–CR-112), then its historical people's pins researched before drafting; `beats.json` retires once Book I is stubbed.
 
 - **PR #107 merged to `main` on the author's word (16:46).** The Project document `claude/ch-1-1-1-redraft.md` is marked as moved; the chapter's text lives only in `manuscript/sections/flooded-river/`.
 - Next: the author's corrections to the records, then the archive register CR and the CR-107 terminology amendment.

@@ -1,0 +1,13 @@
+# I-24 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Hyrum Madsen"
+heading = "Sacramento, January 1922"
+when = "1922-01"
+person = "CT-HYRUM-MADSEN"
+voices = ["madsen"]
+chapters = []
+outline_after = "3.2.2"
+aspect = "Culture: the Companies' roll of deeds read by the Coach-Sergeant."
+plan = "Public reveal of \"David Kahale\" (Yi Kang hears of it off-page, `CR-093 P-11`)."
+plan_source = "macro outline Rev 3 (7 December 2026)"

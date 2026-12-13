@@ -1,0 +1,14 @@
+# I-39 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "The broadcast"
+heading = "1 August 1932"
+when = "1932-08-01"
+person = "CT-DAO"
+voices = ["dao", "keawe", "kashevarov", "grace-wong", "cho-man-sik"]
+montage = true   # CR-107 R3: the sole multi-POV interchapter; flashes of Keawe, Kashevarov, Grace Wong, Cho Man-sik
+chapters = []
+outline_after = "in 3.3.8, before coda"
+aspect = "Technology & culture: one radio broadcast heard simultaneously across the Pacific."
+plan = "Closes the frame and ties off Grace Wong and Cho Man-sik. *(Sole multi-POV interchapter.)* Dao seals the copper cylinders + flashes of Keawe at Kāneʻohe Bay, Kashevarov at the Bank, Grace Wong in California, Cho Man-sik in Seoul"
+plan_source = "macro outline Rev 3 (7 December 2026)"

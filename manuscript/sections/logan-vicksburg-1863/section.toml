@@ -1,0 +1,13 @@
+# I-6 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Logan Turner"
+heading = "Vicksburg, 1863"
+when = "1863"
+person = "CT-LOGAN-TURNER"
+voices = ["logan"]
+chapters = []
+outline_after = "1.2.4"
+aspect = "Economics & character: enslaved machinists decide whether to leave while Logan destroys his own workshop beside Marcus Vance I."
+plan = "Moral weight; plants the Vance line."
+plan_source = "macro outline Rev 4 (11 December 2026)"

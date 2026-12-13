@@ -1,0 +1,13 @@
+# I-26 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Vera Sokolova"
+heading = "Huludao, c. 1926"
+when = "1926"
+person = "CT-VERA-SOKOLOVA"
+voices = ["vera"]
+chapters = []
+outline_after = "3.2.5"
+aspect = "Economics: the ballast port and quiet exile beside Jack."
+plan = "Makes Elena and Jack's later sacrifice matter."
+plan_source = "macro outline Rev 3 (7 December 2026)"

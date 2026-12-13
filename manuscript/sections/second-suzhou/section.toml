@@ -1,0 +1,12 @@
+# 3.2.1 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Second Suzhou"
+span = "Spring 1921"
+when = "1921-03/1921-05"
+voices = ["jack"]
+pov_note = "Jack"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Jack's safe-conduct; sappers pull the mines from the north culvert; **POV cuts at 02:00 as Martin Lee's wire finishes clicking out on the siding desk** (*before* 04:00, Yermekov's escape, Pepelyaev's ribbon, and the court-martial)."
+plan_source = "macro outline Rev 3 (7 December 2026)"

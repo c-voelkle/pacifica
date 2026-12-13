@@ -1,0 +1,13 @@
+# I-14 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Prince Yi Kang"
+heading = "Carquinez, c. 1900–1902"
+when = "1900/1902"
+person = "CT-YI-KANG"
+voices = ["yi-kang"]
+chapters = []
+outline_after = "2.1.6"
+aspect = "Culture: Carquinez as a school for Asian princes, examinations included — an older exiled prince (b. 1877) befriending a quiet teenage boy (b. 1886) who passes the Bench under another name (`CR-093 P-11`)."
+plan = "Grounds Julian's Unsan motivation; paid off in Seoul 1927 (`I-29`)."
+plan_source = "macro outline Rev 3 (7 December 2026)"

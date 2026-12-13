@@ -1,0 +1,12 @@
+# 3.2.8 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "One Column of Water"
+span = "Oct 1927"
+when = "1927-10"
+voices = ["julian"]
+pov_note = "Julian"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Sea demonstration with Chichibu; Tokyo station announced; two-part seal to 1947; Victoria tells Julian she won't live to see it end; Sibert retires (Chronicler); Tate leads Senate rejection. **First Core-POV glimpse of young Dao** (~21, newly examined junior archivist at Thalassia; or in `3.2.9`)."
+plan_source = "macro outline Rev 3 (7 December 2026)"

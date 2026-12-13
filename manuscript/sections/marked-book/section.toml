@@ -1,0 +1,12 @@
+# 2.3.6 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Marked Book"
+span = "Autumn 1912"
+when = "1912-09/1912-11"
+voices = ["silas"]
+pov_note = "Silas *(final)*"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Silas confesses Donner to Victoria and learns she has known for 25 years; gives Tate the marked book; dies that winter."
+plan_source = "macro outline Rev 3 (7 December 2026)"

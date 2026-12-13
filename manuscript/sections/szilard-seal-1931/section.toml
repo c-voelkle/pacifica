@@ -1,0 +1,13 @@
+# I-33 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Leo Szilárd"
+heading = "Council of the Seal, winter 1931–32"
+when = "1931-12/1932-02"
+person = "CT-LEO-SZILARD"
+voices = ["szilard"]
+chapters = []
+outline_after = "3.3.4"
+aspect = "Science & culture: two-key custody and an institution where dissent is sealed rather than suppressed; two-hander with King's General Staff paper."
+plan = "Dissent on Article I's third clause; recalls his sealed 1947 dissent."
+plan_source = "macro outline Rev 3 (7 December 2026)"

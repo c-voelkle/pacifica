@@ -1,4 +1,7 @@
 title = "The Flooded River and the Borrowed Plutarch"
+span = "cold open 24 June 1846; 1824–1844"
+when = "1824/1846-06"
+voices = ["elias", "caleb"]
 synopsis = """Book I opens cold at Olompali in 1846, then goes back to the boy at Taos in 1834 and follows him to Álamos in 1844: the Colonel and his Plutarch, the father drowned at the Arkansas, the Council House shout, the Jornada where he and Caleb become a pair, and the road north through Mexico that ends with California gold written on a flyleaf."""
 turn = """A boy with a borrowed book and no ground becomes a man with a partner, a trade in ground and gravel, and a direction: the Californias."""
 chapters = ["olompali", "taos", "arkansas", "bexar", "jornada", "tlatelolco"]

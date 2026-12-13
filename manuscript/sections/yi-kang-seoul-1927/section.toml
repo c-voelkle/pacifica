@@ -1,0 +1,13 @@
+# I-29 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Prince Yi Kang"
+heading = "Seoul, 1927"
+when = "1927"
+person = "CT-YI-KANG"
+voices = ["yi-kang"]
+chapters = []
+outline_after = "3.2.8"
+aspect = "Alternate history: Korea's strong crown under the 1916 Charter."
+plan = "Refuses the fourth crown; pays off Carquinez (`I-14`)."
+plan_source = "macro outline Rev 3 (7 December 2026)"

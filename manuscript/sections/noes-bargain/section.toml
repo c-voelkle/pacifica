@@ -1,0 +1,12 @@
+# 1.3.6 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "Noe's Bargain"
+span = "1886"
+when = "1886"
+voices = ["victoria"]
+pov_note = "Victoria"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "Noe Ward bears Julian (Jan 1886); *hānai* bargain; Kiyoshi's Kuroda adoption as Elias's answer to Kuroda's indiscretion."
+plan_source = "macro outline Rev 3 (7 December 2026)"

@@ -1,0 +1,12 @@
+# 2.3.7 in the macro outline. Planned: no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` is the outline's material, not canon.
+title = "The Switch"
+span = "1913"
+when = "1913"
+voices = ["victoria"]
+pov_note = "Victoria"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "1 August 1913: Victoria switches off Elias's broadcast voice. Chronicler: first atomic installation (late 1913)."
+plan_source = "macro outline Rev 3 (7 December 2026)"

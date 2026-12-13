@@ -1,0 +1,13 @@
+# I-23 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
+# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+kind = "interchapter"
+title = "Paz Dizon"
+heading = "Soledad, 1921"
+when = "1921"
+person = "CT-PAZ-DIZON"
+voices = ["paz"]
+chapters = []
+outline_after = "3.2.1"
+aspect = "Food & culture: a Filipino-Pacifican kitchen table in California (`CR-089`)."
+plan = "Splits Daniel and Jack; exposes what happened after 02:00 at the siding; Daniel's Donner silence enters Paz's indictment."
+plan_source = "macro outline Rev 3 (7 December 2026)"
