@@ -2,12 +2,12 @@
 # headed by place and date, one non-Core POV. Planned: no chapter file yet.
 kind = "interchapter"
 title = "Kīnaʻu / Fumiko"
-heading = "Thalassia or London, Sept 1931"
-when = "1931-09"
+heading = "London, the Realm's legation, 20–21 September 1931"
+when = "1931-09-20/1931-09-21"
 person = "CT-KINAU-FUMIKO"
 voices = ["kinau"]
 chapters = []
 outline_after = "3.3.2"
 aspect = "Culture: *Shōkin-jan* as the parlour language of the talks; Emergency Rate invoked the night sterling breaks gold."
-plan = "The next generation under the anti-clique ceiling (`CR-100`); puts the monetary order on the table. age 21, b. early 1910; Shōkin-jan"
-plan_source = "macro outline Rev 3 (7 December 2026)"
+plan = "The next generation under the anti-clique ceiling (`CR-100`); puts the monetary order on the table. Kīnaʻu, 21, Kaʻiulani's examined aide, is at the legation, sent ahead to prepare the London talks that open in November (CR-084); in the legation parlour the Pacifican and Japanese officers' Shōkin-jan goes to Emergency Rate the night sterling breaks gold. b. early 1910."
+plan_source = "macro outline Rev 3 (7 December 2026), placed by the author, 13 December 2026, 22:02; canon CR-084, CR-100"

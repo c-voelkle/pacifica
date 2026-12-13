@@ -2,12 +2,13 @@
 # headed by place and date, one non-Core POV. Planned: no chapter file yet.
 kind = "interchapter"
 title = "Ernest Everett Just"
-heading = "1911"
-when = "1911"
+heading = "Charleston and Maryville, South Carolina, summer 1911"
+when = "1911-06/1911-09"
 person = "CT-ERNEST-EVERETT-JUST"
 voices = ["just"]
 chapters = []
 outline_after = "2.3.5"
-aspect = "Alternate history: life under the Confederate rump state's Parchman Act."
-plan = "The talent drain as a mechanism; plants Moku o Loʻe (1922)."
-plan_source = "macro outline Rev 3 (7 December 2026)"
+aspect = "Alternate history: the rump a year after Parchman: coupons paid, schools unbuilt, convict leasing, a Pacifican clerk at the Charleston custom house; Just carries the Union's Parchman oath across the line."
+plan = "Just goes home to Maryville, the Black farming town his mother founded by James Island, inside the rump a year after the Parchman raid: a self-made community living on sufferance, the dystopian mirror of Pacifica's counties. He carries the Parchman oath signed at Howard (the Union's Federal Grants Loyalty Act of 1911, CR-048 R10–R11), suspect on both sides of the line. A Pacifican clerk at the Charleston custom house (customs co-administration under the Protocol of Richmond, CR-048 R2) is his first sight of the country whose door opens for the examined few. The tidal creeks and shore where his mother dug phosphate are the only bench he has: the talent drain as a mechanism; plants Moku o Loʻe (1922)."
+plan_source = "macro outline Rev 3 (7 December 2026), placed and re-aimed by the author, 13 December 2026, 22:02; canon CR-048"
+note = "To research before drafting (whereabouts pins): whether Mary Matthews Just is alive in 1911, and Just's movements in the summer of 1911."

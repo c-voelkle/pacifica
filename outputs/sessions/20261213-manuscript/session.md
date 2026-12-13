@@ -33,6 +33,7 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 | D11 | Long-arc threads as optional record fields `plants` and `pays-off`, checked for orphans and reading order, with a ledger and a blast-radius column on the prune sheet. | 18:23 |
 | D13 | Merge PR #108 and build the book skeleton. | 19:05 |
 | D14 | The author's synopses for the books and movements; 1.3.2 The Redemption Loan (CR-029); 1.3.5 Manila and Jolo with brief Elias scenes; Rizal's interchapters of August 1882 (I-10) and December 1907 (I-18), cap 3; Victoria's POV in 3.1.6; the coda "The Reading Room" after I-41; the rail travel-paper control carried in 1.3.1. 66 sections, 41 interchapters and the coda. | 21:37 |
+| D15 | I-20 (Just) at Charleston and Maryville, summer 1911: the rump as Pacifica's dystopian mirror, with the Union's Parchman oath; I-34 (Kīnaʻu) at the Realm's London legation on 20–21 September 1931, with Kaʻiulani at Thalassia in 3.3.2 (the talks open in November, CR-084). Merge PR #109. | 21:53–22:02 |
 | D12 | Of the further tooling ideas: build now the affected-chapters lookup and whereabouts pins; CR-107's voice rules with the skeleton; the sources index waits for the archive register; no phrase scan for voids; `learns`, relics and travel times later or not at all. Whereabouts pins are a research step between outlining and drafting each scene, never seeded ahead. | 18:47, 18:55 |
 
 ## Work done
@@ -58,12 +59,12 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 
 - Q7: the author's read of the 16 thread slugs (review doc, "Threads").
 - Q8–Q10 settled by D14 (synopses, the coda, the spine: Book III's longest run is now 3, Book II's 4).
-- Q11: I-20 (Just, 1911) has no place; I-34 (Kīnaʻu) is "Thalassia or London". The Southern border's third plant is now in 1.3.1 (D14).
+- Q11: settled by D14 and D15. Before drafting I-20: is Mary Matthews Just alive in 1911, and where is Just that summer.
 - For the housekeeping CR, CR-107's wording: 66 sections, 41 interchapters and the coda; R5 adds Rizal (three); R3/R6 and the POV tables for 1.3.5 (Elias) and 3.1.6 (Victoria); section and break-rule terms (Q5).
 
 ## Resume here
 
-- **PR #108 merged (19:05). The skeleton PR (`manuscript/skeleton`) awaits the author's word**, with Q8–Q11.
+- **PR #108 merged (19:05); PR #109, the skeleton, merged on the author's word (22:02).**
 - Next: 1.1.2's stubs (chapters and scene records from its plan and CR-108–CR-112), then its historical people's pins researched before drafting; `beats.json` retires once Book I is stubbed.
 
 - **PR #107 merged to `main` on the author's word (16:46).** The Project document `claude/ch-1-1-1-redraft.md` is marked as moved; the chapter's text lives only in `manuscript/sections/flooded-river/`.
