@@ -184,6 +184,15 @@ class Section:
         return self.kind == "interchapter"
 
     @property
+    def is_coda(self):
+        return self.kind == "coda"
+
+    @property
+    def is_unnumbered(self):
+        """Interchapters and the coda: units of their own that take no section or chapter number."""
+        return self.kind in ("interchapter", "coda")
+
+    @property
     def planned(self):
         """Planned: in the skeleton, with no chapter files yet."""
         return not self.meta.get("chapters")
@@ -376,6 +385,8 @@ def load_book(ms: Path = MS):
                 if meta.get("kind") == "interchapter":
                     inter_no += 1
                     number = f"I-{inter_no}"
+                elif meta.get("kind") == "coda":
+                    number = "Coda"
                 else:
                     si += 1
                     number = f"{bi}.{mi}.{si}"
@@ -391,9 +402,9 @@ def load_book(ms: Path = MS):
                         findings.append(("error", str(d / "section.toml"), f"chapter '{cslug}' has no file {p.name}"))
                         continue
                     ch = parse_chapter(p, findings)
-                    if not sec.is_interchapter:
+                    if not sec.is_unnumbered:
                         chap_no += 1
-                    ch.section, ch.number = sec, (0 if sec.is_interchapter else chap_no)
+                    ch.section, ch.number = sec, (0 if sec.is_unnumbered else chap_no)
                     for s in ch.scenes:
                         s.chapter = ch
                     sec.chapters.append(ch)
@@ -433,8 +444,10 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
         for k in needed:
             if not sec.meta.get(k):
                 E(sp, f"section.toml has no '{k}'" + (" (a planned section needs title, when and voices)" if sec.planned else ""))
-        if sec.kind not in ("section", "interchapter"):
-            E(sp, f"kind '{sec.kind}' is not section or interchapter")
+        if sec.kind not in ("section", "interchapter", "coda"):
+            E(sp, f"kind '{sec.kind}' is not section, interchapter or coda")
+        if sec.is_coda and [v for v in sec.voices() if v != "chronicler"]:
+            E(sp, "the coda is the Chronicler's alone")
         if sec.is_interchapter:
             for k in ("heading", "person"):
                 if not sec.meta.get(k):
@@ -790,7 +803,7 @@ def spine_gaps(structure, sections):
     out = []
     for book in structure.get("book", []):
         spine = set(book.get("spine", []))
-        secs = [s for s in sections if s.book is book and not s.is_interchapter]
+        secs = [s for s in sections if s.book is book and not s.is_unnumbered]
         if not spine or not secs:
             continue
         best, run = [], []
@@ -807,10 +820,12 @@ def spine_gaps(structure, sections):
 
 def cmd_report(structure, sections, findings, voices):
     print("# Manuscript report\n")
-    secs = [s for s in sections if not s.is_interchapter]
+    secs = [s for s in sections if not s.is_unnumbered]
     inter = [s for s in sections if s.is_interchapter]
-    print(f"{len(secs)} sections ({sum(not s.planned for s in secs)} written, {sum(s.planned for s in secs)} planned) "
-          f"and {len(inter)} interchapters ({sum(not s.planned for s in inter)} written).\n")
+    coda = [s for s in sections if s.is_coda]
+    print(f"{len(secs)} sections ({sum(not s.planned for s in secs)} written, {sum(s.planned for s in secs)} planned), "
+          f"{len(inter)} interchapters ({sum(not s.planned for s in inter)} written)"
+          + (f" and the coda ({'written' if not coda[0].planned else 'planned'})" if coda else "") + ".\n")
     print("| Section | Chapters | Scenes | " + " | ".join(STATUSES) + " | Words |")
     print("|---|---|---|" + "---|" * len(STATUSES) + "---|")
     tot = {k: 0 for k in STATUSES}
@@ -1016,7 +1031,9 @@ def cmd_render(structure, sections, edition, voices):
                 if edition == "review":
                     print(f"<!-- {sec.kind} {sec.number} {sec.slug}: {sec.meta.get('title', '')} -->\n")
                 for ch in sec.chapters:
-                    if sec.is_interchapter:
+                    if sec.is_coda:
+                        print(f"### {sec.meta.get('title', 'Coda')}\n")
+                    elif sec.is_interchapter:
                         print(f"### {ch.meta.get('dateline', '') or sec.meta.get('heading', '')}\n")
                     else:
                         print(f"### Chapter {ch.number}\n")
@@ -1071,7 +1088,9 @@ def main(argv=None):
             print(f"{lvl.upper():7} {where}: {msg}")
         n = len(all_scenes(sections))
         ni = sum(s.is_interchapter for s in sections)
-        print(f"{'FAIL' if errs else 'OK'}: {len(sections) - ni} sections, {ni} interchapters, {n} scenes, "
+        nc = sum(s.is_coda for s in sections)
+        print(f"{'FAIL' if errs else 'OK'}: {len(sections) - ni - nc} sections, {ni} interchapters"
+              + (", the coda" if nc else "") + f", {n} scenes, "
               f"{len(errs)} errors, {len(findings) - len(errs)} warnings")
         return 1 if errs else 0
     if args.cmd == "outline":

@@ -19,7 +19,8 @@ manuscript/
 - **Book → Movement → Section → Chapter → Scene.** Three books and nine movements (CR-107). A section is the planning unit of about fifty paperback pages that CR-107 and the macro outline call a "chapter" (1.1.1 is a section). Sections are not printed: readers see Book, Part (the movement) and Chapter.
 - A **chapter** is about ten pages and one file. It is the unit that is drafted, reviewed and locked.
 - A **scene** is one voice in one stretch of time. It opens with a § line. A chapter holds several.
-- An **interchapter** (CR-107 R3) is a unit of its own between sections: 800–1,500 words, headed by place and date, one non-Core POV. Its folder's `section.toml` says `kind = "interchapter"` and gives `heading` (place and date) and `person`. Interchapters are numbered I-1 to I-39 in reading order and take no section or chapter number; the reader sees the heading.
+- An **interchapter** (CR-107 R3) is a unit of its own between sections: 800–1,500 words, headed by place and date, one non-Core POV. Its folder's `section.toml` says `kind = "interchapter"` and gives `heading` (place and date) and `person`. Interchapters are numbered I-1 to I-41 in reading order and take no section or chapter number; the reader sees the heading.
+- The **coda** (`kind = "coda"`, "The Reading Room") is the Chronicler's closing at c. 2026, a unit of its own after I-41 (author, 13 December 2026, 21:37). It is his alone and takes no number.
 - Folders and files are **stable slugs**. Numbers (1.1.1, Chapter 4) come from the order in `structure.toml` and `section.toml`, so splitting or moving a section renames nothing.
 
 ## A chapter file
@@ -102,7 +103,7 @@ A **stub** is a § line and its record with no prose under it. Stubs are the out
 
 ## The skeleton
 
-`structure.toml` lists all 65 sections and 39 interchapters in reading order (from the macro outline: Rev 4 for Movement 1, Rev 3 for the rest; author, 13 December 2026, 19:05). A **planned** section or interchapter has a folder with only `section.toml` and `chapters = []`: its `title`, `span`, `when` (the § line's time format), `voices` (its POVs), and the outline's material in `plan` with `plan_source`. `plan` is planning, not canon. When a section is stubbed, its chapter files are created, `chapters` lists them, and `synopsis` and `turn` become required; `plan` may then go.
+`structure.toml` lists all 66 sections, 41 interchapters and the coda in reading order (from the macro outline: Rev 4 for Movement 1, Rev 3 for the rest, author, 13 December 2026, 19:05; amended by the author at 21:37 with 1.3.2 The Redemption Loan, Rizal's interchapters of 1882 and 1907, Victoria's POV in 3.1.6 and the coda). Where the author has changed a unit, its `plan_source` says so. A **planned** section or interchapter has a folder with only `section.toml` and `chapters = []`: its `title`, `span`, `when` (the § line's time format), `voices` (its POVs), and the outline's material in `plan` with `plan_source`. `plan` is planning, not canon. When a section is stubbed, its chapter files are created, `chapters` lists them, and `synopsis` and `turn` become required; `plan` may then go.
 
 `outline.py outline --level section` reads the whole skeleton; `report` counts planned and written units, lists the sections still without a synopsis, and shows **the spine on the page**: the longest run of sections in each book with none of the book's spine (CR-107 A3, `spine` in `structure.toml`) among its POVs.
 

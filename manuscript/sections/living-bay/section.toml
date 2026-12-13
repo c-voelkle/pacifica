@@ -3,8 +3,8 @@
 title = "The Living Bay"
 span = "1919–1920"
 when = "1919/1920"
-voices = ["keawe"]
-pov_note = "Keawe *(enters)*"
+voices = ["keawe", "victoria"]
+pov_note = "Keawe *(enters)*; Victoria shares POV at Kāneʻohe (the author, 13 December 2026, 21:37)"
 synopsis = ""
 turn = ""
 chapters = []

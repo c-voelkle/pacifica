@@ -32,6 +32,7 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 | D10 | A reveal category for law and institutions; the author's refinements to 1.1.1's records, taken where they fit the prose and the rules (see notes.md). | 17:58 |
 | D11 | Long-arc threads as optional record fields `plants` and `pays-off`, checked for orphans and reading order, with a ledger and a blast-radius column on the prune sheet. | 18:23 |
 | D13 | Merge PR #108 and build the book skeleton. | 19:05 |
+| D14 | The author's synopses for the books and movements; 1.3.2 The Redemption Loan (CR-029); 1.3.5 Manila and Jolo with brief Elias scenes; Rizal's interchapters of August 1882 (I-10) and December 1907 (I-18), cap 3; Victoria's POV in 3.1.6; the coda "The Reading Room" after I-41; the rail travel-paper control carried in 1.3.1. 66 sections, 41 interchapters and the coda. | 21:37 |
 | D12 | Of the further tooling ideas: build now the affected-chapters lookup and whereabouts pins; CR-107's voice rules with the skeleton; the sources index waits for the archive register; no phrase scan for voids; `learns`, relics and travel times later or not at all. Whereabouts pins are a research step between outlining and drafting each scene, never seeded ahead. | 18:47, 18:55 |
 
 ## Work done
@@ -56,10 +57,9 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 - Q6: people on the page without registry IDs: Ynitia, Cantúa, de la Torre and others (`tools/outline.py report`).
 
 - Q7: the author's read of the 16 thread slugs (review doc, "Threads").
-- Q8: the book and movement synopses in `structure.toml` are drafts from CR-107 A3 and the outline.
-- Q9: I-39 sits after 3.3.8; the outline puts it inside 3.3.8 before the Chronicler's coda (the coda could become a closing unit of its own).
-- Q10: the spine on the page: Book III has six sections running (3.1.3–3.1.8) with neither Julian nor Victoria as POV, Book II four (2.3.3–2.3.6).
-- Q11: Rev 4 drops the rail inspection (Rev 3's I-7), so the shut Southern border keeps two of R6's three plants (1.2.3, 2.1.1); I-18 (Just, 1911) has no place; I-32 is "Thalassia or London".
+- Q8–Q10 settled by D14 (synopses, the coda, the spine: Book III's longest run is now 3, Book II's 4).
+- Q11: I-20 (Just, 1911) has no place; I-34 (Kīnaʻu) is "Thalassia or London". The Southern border's third plant is now in 1.3.1 (D14).
+- For the housekeeping CR, CR-107's wording: 66 sections, 41 interchapters and the coda; R5 adds Rizal (three); R3/R6 and the POV tables for 1.3.5 (Elias) and 3.1.6 (Victoria); section and break-rule terms (Q5).
 
 ## Resume here
 

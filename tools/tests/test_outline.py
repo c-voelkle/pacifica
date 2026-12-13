@@ -303,6 +303,14 @@ class CastTest(unittest.TestCase):
         self.assertEqual(errs, [])
         self.assertEqual([s.number for s in secs], ["1.1.1", "I-1", "1.1.2"])
 
+    def test_the_coda(self):
+        coda = 'kind = "coda"\ntitle = "The Reading Room"\nwhen = "2026"\nvoices = ["chronicler"]\nchapters = []\n'
+        errs, secs = self.units(self.plan('["elias"]', "1850"), self.inter("CT-HISA", "1858", "hisa"), coda)
+        self.assertEqual(errs, [])
+        self.assertEqual([s.number for s in secs], ["1.1.1", "I-1", "Coda"])
+        errs, _ = self.units(coda.replace('["chronicler"]', '["elias"]'))
+        self.assertTrue(any("the Chronicler's alone" in e for e in errs), errs)
+
     def test_non_core_voice_death_and_until(self):
         errs, _ = self.units(self.plan('["soberanes"]', "1890"))
         self.assertTrue(any("not one of the twelve Core POVs" in e for e in errs), errs)

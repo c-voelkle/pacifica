@@ -1,12 +1,12 @@
 # 1.3.4 in the macro outline. Planned: no chapters yet. Write synopsis and turn
 # when the section is stubbed; `plan` is the outline's material, not canon.
-title = "Jolo"
+title = "Manila and Jolo"
 span = "1876–1879"
 when = "1876/1879"
-voices = ["silas"]
-pov_note = "Silas"
+voices = ["silas", "elias"]
+pov_note = "Silas, Elias (brief scenes in Manila)"
 synopsis = ""
 turn = ""
 chapters = []
-plan = "Manila weeks; Jolo under Armistead; Sumagaysay; Sept 1877 springs; parley where Soberanes minutes him out; Zamboanga card stake. Chronicler: Marcus I dies at Vladivostok (Feb 1878); Chemulpo (1879). Silas plays poker at Virginia City (1879)."
-plan_source = "macro outline Rev 3 (7 December 2026)"
+plan = "Brief Elias POV scenes in Manila installing Pacheco, hearing the dependency's grievance, and framing the 1878 Tausug compacts, intercut with Silas's Jolo garrison under Armistead, Soberanes minuting him out, Vladivostok/Chemulpo, and Virginia City poker."
+plan_source = "the author, 13 December 2026, 21:37, replacing macro outline Rev 3's plan; canon CR-029, CR-105"

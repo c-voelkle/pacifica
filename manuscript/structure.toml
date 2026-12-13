@@ -2,11 +2,12 @@
 # listed here in reading order; a section's number (1.1.1) is its position among the movement's
 # sections, and its folder under sections/ keeps a stable slug, so moving or splitting sections never
 # renames a folder. Three books and nine movements are fixed by CR-107 (D-5, D-13); the skeleton of 65
-# sections and 39 interchapters follows the macro outline, Rev 4 (Movement 1) and Rev 3 (the rest).
+# sections and 39 interchapters follows the macro outline, Rev 4 (Movement 1) and Rev 3 (the rest), as
+# the author amended it on 13 December 2026, 21:37: 66 sections, 41 interchapters and the coda.
 # Sections are for planning: readers see Book, Part (the movement) and Chapter.
 #
-# Book and movement synopses were drafted on 13 December 2026 from CR-107 A3 and the outline;
-# they await the author's read. `spine` is CR-107 A3's active spine, read by outline.py report.
+# Book and movement synopses: drafted from CR-107 A3 and the outline, revised by the author on
+# 13 December 2026, 21:37. `spine` is CR-107 A3's active spine, read by outline.py report.
 
 title = "Pacifica"
 
@@ -15,13 +16,13 @@ id = "founding"
 title = "The Founding"
 span = "1824–1887"
 spine = ["elias", "victoria"]
-synopsis = "Elias Thorne comes west with a borrowed Plutarch and founds a republic on gold, consent and a partner's loyalty; he wins the war of the West, joins California to Victoria's Hawaii, and dies before the pass. The price of founding stays unspoken: Donner Pass and the shut Southern border."
+synopsis = "Elias Thorne comes west with a borrowed Plutarch and helps found a republic on gold, consent and a partner's loyalty. He joins California to Hawaii, marries Victoria, wins the war of the West, and reaches across the Pacific to buy the Philippines on credit; Puʻuloa, the loss of their son at Hilo, and an old secret break the marriage before Elias dies in 1887. The price of founding stays unspoken: Donner Pass and the shut Southern border."
 
   [[book.movement]]
   id = "founding-1"
   title = "The Road West, the Republic, and the Gold"
   span = "1824–1860"
-  synopsis = "From Taos and the Jornada to California: the Republic is made at Santa Barbara and Olompali, the gold is kept silent and then registered, the oath of 1851 binds it, and Elias marries Victoria."
+  synopsis = "From Taos and the Jornada to California: the Republic is made at Santa Barbara and Olompali, the gold is kept silent and then opened on a register, the oath of 1851 binds the newcomers, and Elias marries Victoria."
   sections = [
     "flooded-river",
     "monterey-split-keys",
@@ -55,15 +56,17 @@ synopsis = "Elias Thorne comes west with a borrowed Plutarch and founds a republ
   id = "founding-3"
   title = "The Ocean Road, the Broken Marriage and Donner Pass"
   span = "1868–1887"
-  synopsis = "The ocean road to Japan and Puʻuloa, Kalanimoku lost at Hilo, the marriage broken by Kiyoshi's secret, Julian born to Noe, Elias's death, and Donner Pass."
+  synopsis = "The ocean road to Japan, the Spanish buyout of Manila and the Puʻuloa lease, Kalanimoku lost at Hilo, Jolo and the dependency's first years, the marriage broken by Kiyoshi's secret, Julian born to Noe, Elias's death, and Donner Pass."
   sections = [
     "ocean-road",
+    "redemption-loan",
     "puuloa",
     "kalanimoku-mokapu-1877",
     "hilo",
     "hisa-kagoshima-1877",
     "jolo",
     "golden-afternoon",
+    "rizal-manila-1882",
     "noes-bargain",
     "three-sons",
     "donner-pass",
@@ -74,13 +77,13 @@ id = "regency"
 title = "The Regency"
 span = "1887–spring 1915"
 spine = ["victoria", "julian"]
-synopsis = "Victoria rules as Regent through the examination state while Julian rises from a silent boy behind the Council table to Sovereign of three crowns. The price of succession stays unspoken: Noe Ward's death in 1888 and the atomic seal of 1909."
+synopsis = "Victoria governs as Regent through the examination state while Julian rises from a silent boy behind the Council table to Sovereign of three crowns in Honolulu, Sacramento and Manila; his personal rule breaks against July 1914 and sends her into the rain at Tokyo. The price of succession stays unspoken: Noe Ward's death in 1888 and the atomic seal of 1909."
 
   [[book.movement]]
   id = "regency-1"
   title = "The Regent's Year and the Examination State"
   span = "1888–1904"
-  synopsis = "Victoria builds the examination state through Noe's contested death, the canal and the Bread March, while Julian watches, Kiyoshi takes Urajio and Kaʻiulani carries Victoria's friendship to Cixi."
+  synopsis = "Victoria builds the examination state through Noe's contested death, the Panama canal and the Bread March, while Julian watches behind the Council table, Kiyoshi takes Urajio and Kaʻiulani carries Victoria's friendship to Cixi."
   sections = [
     "typhoid-autumn",
     "lock-and-lake",
@@ -100,7 +103,7 @@ synopsis = "Victoria rules as Regent through the examination state while Julian 
   id = "regency-2"
   title = "The Shiba Veranda, the Claims and the Act of Settlement"
   span = "1905–1907"
-  synopsis = "Kiyoshi's victory, Julian and Chiyo on the Shiba veranda, Kiyoshi's claim and renunciation, and the Act of Settlement that makes Julian sovereign of three crowns and opens the sealed papers."
+  synopsis = "Kiyoshi's victory at Petropavlovsk, Julian and Chiyo on the Shiba veranda, Kiyoshi's claim and renunciation, and the Act of Settlement that makes Julian sovereign of three crowns, carries him to Manila's Te Deum, and opens the sealed papers."
   sections = [
     "petropavlovsk",
     "shiba-veranda",
@@ -108,6 +111,7 @@ synopsis = "Victoria rules as Regent through the examination state while Julian 
     "squadron-in-the-bay",
     "hisa-honolulu-1907",
     "sealed-papers",
+    "rizal-manila-1907",
   ]
 
   [[book.movement]]
@@ -132,15 +136,15 @@ synopsis = "Victoria rules as Regent through the examination state while Julian 
 [[book]]
 id = "concord"
 title = "The Concord"
-span = "mid-1915–1932"
+span = "mid-1915–1932 ↔ c. 2026"
 spine = ["julian", "victoria"]
-synopsis = "Julian's war, credit and seal carry the Concord with Japan to the Final Act of Thalassia, and Victoria, elder, is its witness. The price of world order: the Altai siding of 1921, withheld, and the Petrograd ledger, which the Chronicler opens. Dao seals the copper cylinders in 1932; the Chronicler reads them c. 2026."
+synopsis = "Julian's war, credit and seal carry the Concord with Japan to the Final Act of Thalassia, while Victoria renounces office and becomes its witness. The price of world order: the Altai siding of 1921, buried in the official roll, and the Petrograd ledger, which the Chronicler opens. Dao seals the copper cylinders on 1 August 1932; the Chronicler reads them c. 2026."
 
   [[book.movement]]
   id = "concord-1"
   title = "The Two Levers, the Line and the Peace Palace"
   span = "1916–1920"
-  synopsis = "The magnet halls, the Russian war's line and its two levers, the Omsk night, the peace at The Hague, and Kronstadt, where Kiyoshi dies."
+  synopsis = "The magnet halls, the Russian war's line and its two levers, the Omsk night, peace at The Hague, the Living Bay founded beside Victoria's capital, and Kronstadt, where Kiyoshi dies."
   sections = [
     "silver-halls",
     "patton-san-miguelito-1916",
@@ -186,7 +190,7 @@ synopsis = "Julian's war, credit and seal carry the Concord with Japan to the Fi
   id = "concord-3"
   title = "The Slump, the Iron Ballast and the Last Archive"
   span = "1929–1932 ↔ c. 2026"
-  synopsis = "The slump and the refusal to print, Jack's death on the ballast, Hayama, Waimanu, and the Final Act of 1 August 1932, when Victoria leaves the set on; the Chronicler's coda."
+  synopsis = "The slump and the refusal to print, Jack's death on the ballast, Hayama, Waimanu, and the Final Act of 1 August 1932, when Victoria leaves the set on and Dao seals the cylinders under the broadcast; the Chronicler's coda closes the archive."
   sections = [
     "the-betrothal",
     "cavalli-basel-1931",
@@ -205,4 +209,5 @@ synopsis = "Julian's war, credit and seal carry the Concord with Japan to the Fi
     "tate-senate-1932",
     "final-act",
     "broadcast-1932",
+    "coda-2026",
   ]
