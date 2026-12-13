@@ -30,11 +30,11 @@ present: CT-ELIAS, CT-CASTRO, CT-ALVARADO, CT-VALLEJO, CT-SEM-YETO, Ynitia, Jaco
 mentioned: CT-CALEB
 turn: Vallejo thinks he has won the argument; Elias leaves unconvinced, having learned this man must be shown and cannot be told.
 synopsis: Elias rides in Castro's escort as his reader of English. In the plaza Castro hears the immigrants and lets them stay, and Vallejo watches the general's boy watching. Ynitia asks Elias what the settlers' stay means for Olompali, and Elias tells him a grant is as good as the government behind it. In the library Vallejo asks what a clever American wants of a country the United States will reach within five years; his answers are good ones, and he pours the wine of a man who has carried a point. A Suisun guide takes Elias home along the strait, and from the north shore he sees the south one.
-reveals: alternate history: the most pro-American man in California argues the case for the Union, and is right on most counts
-build: Enters in the plaza, the hearing already under way and Leese interpreting. Particulars: the wagons Elias counted on the road in; Ynitia's question and the one-sentence answer; the shelves the uncle and nephew were excommunicated for. Stops on the north shore, looking south across deep water.
+reveals: character: Vallejo meets him over a belief, not a fact, and takes his silence for assent
+build: Enters on Elias giving Castro the number of wagons before the Americans can answer, and Castillero looking round. Particulars: Leese interpreting the rest; Ynitia's question and the one-sentence answer; the shelf the three of them, Castro among them, were excommunicated for. Stops on the north shore, looking south across deep water.
 unsaid: what will happen at Olompali
 weight: set-piece
-target: 1000
+target: 900
 note: Dramatic irony (brief §4): the reader has seen Olompali. Elias's answer to Ynitia, and nothing after it: no gloss, no forward glance, no second look. Castro's decree has no part from Elias (CR-112 D-40). Vallejo's statehood answer is his historical speech's (CR-112 §A5). Pin: Castro at Sonoma on 6 November 1845 (whereabouts.toml).
 status: stub
 -->
@@ -45,8 +45,8 @@ where: Alvarado's house, Monterey: the table, then the dance
 present: CT-ELIAS, CT-ALVARADO, Martina Castro, CT-CASTRO, the Monterey officers of 1836, CT-CALEB, a girl with a cascarón
 mentioned: CT-VALLEJO
 turn: He insults a revolution with a true figure, and the room, laughing at him, takes him in anyway.
-synopsis: Alvarado keeps the anniversary of 1836 late, with Castro, the officers of the revolt and Vallejo's wine, and gives his godson a seat. Asked what he thinks of 1836, Elias says the Free State failed because its customs house was empty. Silence; Alvarado laughs and refills his glass. Martina makes him dance and the room makes him sing, a girl breaks a cascarón on his head, and Caleb, who said he had seen mules do it better, dances well. Alone afterwards Alvarado tells him he will never say it that way again in a Californio house, and why he keeps him.
-reveals: culture: in a Californio house the man is heard before the figure, and the dance repairs what the table broke
+synopsis: Alvarado keeps the anniversary of 1836 late, with Castro, the officers of the revolt and Vallejo's wine, and gives his godson a seat. Alvarado tells the story of the Free State and draws its two lessons: a province governed by decree over its own assembly will rise, and a foreigner who fights for you will one day fight for himself. Castro asks the godson what he thinks of 1836; Elias says the Free State failed because its customs house was empty. Silence; Alvarado laughs and refills his glass. Martina makes him dance and the room makes him sing, a girl breaks a cascarón on his head, and Caleb, who said he had seen mules do it better, dances well. Alone afterwards Alvarado tells him he will never say it that way again in a Californio house, and why he keeps him.
+reveals: culture: in a Californio house the man is heard before the figure
 build: Enters on the toast to the Estado Libre y Soberano, glasses up. Particulars: the silence after the verdict; the muleteer's steps from Taos and the freighters' verse corrected line by line; the paper from the cascarón in his hair. Stops on Alvarado's "I have enough men who agree with me", in the cold yard.
 unsaid: that Martina's dance is a rescue
 weight: set-piece
@@ -61,13 +61,13 @@ where: the Carquinez Strait; Los Angeles; Sutter's Fort
 present: CT-CHRONICLER
 mentioned: CT-ELIAS, CT-PIO-PICO, CT-CASTRO, CT-CALEB, CT-SUTTER
 turn: The governor of the south puts the north's surveyor in his debt, and the surveyor's sketch map shows he chose the water.
-synopsis: Before the year ends Pico grants Elias a rancho on the Carquinez Strait. The Chronicler reads the petition's sketch map, which is the ride home from Sonoma drawn as a survey: the site commands the water road to both great rivers. The grant is the governor's word at Providencia made good to the man who translated it, and also a southern governor putting a northern general's adviser in his debt; the Chronicler notes that Elias knew both. Caleb leaves Sutter's service and comes to the strait.
+synopsis: Before the year ends Pico grants Elias a rancho on the Carquinez Strait. The Chronicler reads the petition's sketch map, which is the ride home from Sonoma drawn as a survey: the site commands the water road to both great rivers. The grant is the governor's word at Providencia made good to the man who translated it, and also a southern governor putting a northern general's adviser in his debt; the Chronicler has no paper in which Elias says which he took it for, and says so. Caleb leaves Sutter's service and comes to the strait.
 reveals: economy: the rancho is chosen for the water road to two river valleys, not for grazing
-build: Enters on the sketch map itself, its north arrow and the strait drawn first. Particulars: the petition's date and the governor's signature; the landing marked where the grazing should be. Stops on Caleb's name in the fort's pay book, struck through.
+build: Enters on the sketch map itself, its north arrow and the strait drawn first. Particulars: the petition's date and the governor's signature; the landing marked where the grazing should be. Stops on Caleb's departure, one line in the fort's diary.
 unsaid: what Caleb gives up by leaving Sutter
 weight: bridge
 target: 250
 kind: bridge
-cites: the petition and grant of the Carquinez rancho with its sketch map; Sutter's pay book for the riflemen
+cites: the petition and grant of the Carquinez rancho with its sketch map; the New Helvetia diary (Stage 3 to confirm its entry)
 status: stub
 -->

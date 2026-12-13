@@ -16,7 +16,7 @@ turn: Elias puts Frémont's science into Spanish word for word, then tells Castr
 synopsis: Frémont calls on Larkin and asks Castro for leave to winter his sixty men inland before going on to Oregon, and Elias interprets. He knows the name before the man, from Sutter's story and the Report in Larkin's packets. Frémont is charming, fearless and quick, and answers every question about his orders with the work of science. Castro grants leave in the San Joaquin, away from the settlements; afterwards Elias tells him it will not hold.
 reveals: character: Elias reads in Frémont a man who needs a story with himself at the centre
 build: Enters mid-sentence, Elias rendering Frémont's English into Castro's Spanish. Particulars: the Report's binding on Larkin's table; an instrument case named in the American's answer. Stops on Castro asking why, and Elias's short answer.
-unsaid: that Elias envies him
+unsaid: what Frémont's orders are
 weight: bridge
 target: 350
 kind: bridge
@@ -29,7 +29,7 @@ status: stub
 where: the chaparral on the ridge facing Gavilan Peak
 present: CT-CALEB, CT-ELIAS
 mentioned: CT-FREMONT, CT-KIT-CARSON, CT-CASTRO
-turn: Elias sees someone on the parapet and stops talking; Caleb waits until evening to hear who.
+turn: Caleb learns the man Elias read to at Taos is on the hill Elias will tell Castro not to take.
 synopsis: Caleb lies a morning in the chaparral beside Elias with the glass, watching the log fort, the flag and the Americans' horses on a summit with no grass. Elias counts aloud and then goes quiet. Caleb, who reads horses and men rather than slopes, sees what the glass has shown him on Elias's face, and waits. At evening Elias says the small man on the parapet is Carson.
 reveals: character: Caleb reads Elias the way Elias reads ground
 build: Enters with the glass already passed back to Elias and the flag moving over the breastwork. Particulars: the horses cropping bare rock; the felled-oak wall chest-high; the long silence after the count. Stops on the name, said at the fire, and Caleb not asking anything more.
@@ -53,7 +53,7 @@ unsaid: that Castro was humiliated by the eighth day
 weight: scene
 target: 600
 pays-off: the-eighth-day
-note: CR-112 §A6.3–5. The mistranslated pencilled note ("refuse quarter") of CR-112 §A6.6 is left off the page (brief §2).
+note: CR-112 §A6.3–5. The mistranslated pencilled note ("refuse quarter") of CR-112 §A6.6 is left off the page (Stage 2 choice).
 status: stub
 -->
 
@@ -62,13 +62,13 @@ status: stub
 where: the Americans' first camp below Gavilan on the road east to the San Joaquin
 present: CT-ELIAS, CT-KIT-CARSON
 mentioned: CT-FREMONT, CT-FRENCH-MENTOR
-turn: Carson hears his legend from the boy who read him Theseus, and Elias reads it truthfully, praise and scalps together.
+turn: Carson owns his legend now as Elias read it, scalps included, and rides off saying nothing.
 synopsis: The Americans left by the empty road in the night; Elias waits at their first camp at first light to count them out. Carson knows him. He hands Elias the printed Report, which he has never read, and asks to be read what it says he did. Elias reads him the raid of April 1844: the horses brought back, the two scalps, Frémont's praise of the deed as among the boldest in the annals of western adventure.
 reveals: culture: a hero who cannot read asks to hear what print has made of him
-build: Enters on the cold ashes of the camp and the files counted past. Particulars: the Report's pages in Carson's hand; the passage read aloud word for word; the Taos fire behind it, unspoken. Stops on Carson riding after the column without a word on what he heard.
-unsaid: that Elias wants a legend of his own
-weight: set-piece
-target: 900
+build: Enters on the cold ashes of the camp and the files counted past. Particulars: the Report's pages in Carson's hand; the passage read aloud word for word; the Taos fire behind it, unspoken. Stops on Carson riding after the column without a word on what he heard; Frémont will tell the road as his choice and Castro's proclamation as a flight, and both will be true.
+unsaid: what Elias thinks of the two scalps
+weight: scene
+target: 750
 note: CR-110 F2/K4 (content APPROVED, D-10). The author's dark mirror: Carson asks a man of twenty-two to read him what print has made of him (G1). The passage: Report 262–263 (Stage 3). Frémont withdraws believing he chose; both sides tell the truth about the same road (L255).
 status: stub
 -->
