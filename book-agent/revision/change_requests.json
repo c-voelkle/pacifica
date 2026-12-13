@@ -8964,6 +8964,26 @@
           }
         }
       ]
+    },
+    {
+      "id": "CR-108-R2",
+      "title": "Chapter 1.1.1 after review: the sources checked, the Council House count, Carson's one winter, Olompali remembered by Caleb (1834–1846)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-13",
+      "decision_record": "CR-108-R2.md",
+      "authorization": "Author, 13 December 2026, in the claude.ai Project while chapter 1.1.1 went from the locked r5 through his style pass (r6) to r15: history corrections (11:40, 11:42); the corn (12:00); Carson's fire in the second winter (11:55) and the Chronicler's lacuna (12:00, 12:02); canon follows the chapter (12:20; open points 12:27: the Olompali kill kept and deferred, Pruett a saddler, Veracruz, Henry named once); the fresh-context review's fixes (13:31); D-25 replaced by an archive fact (13:49); Hannah's signature on the mortgage (13:53); integration and push authorized (13:59: \"I give you permission to push all the necessary changes to the repo\"). The Project's amendment sheet numbered these CR-108 D-52–D-58.",
+      "requirements": [
+        "The road home as the sources give it: quicksilver in iron flasks, three to a mule, nearly two marks lost per mark of silver at Veta Grande; the Monterey salute the right way round; at Chihuahua in 1843 no state bounty, the buyer a merchants' subscription; a silver half-real; the prefect's register at Ures; Veracruz the house spelling; Henry Pruett named once (R-7).",
+        "The Council House count as McLeod gives it: 35 dead, 29 jailed (the women who ran for the river among them), one Mexican escaped; Lockhart's fifteen; thirteen of sixteen killed; the news in April with the three returned captives (R-8).",
+        "Carson at Taos once, in the winter of 1835–36; his 1856 account leaves it out, unexplained; the seasonal round is out from Missouri in the autumn, the winter at Taos, home in the spring (R-9).",
+        "Missouri 1837: the family Bible not exempt, taken in the writ and bought back by Merritt at the sale; Hannah signed the mortgage, releasing her dower (R-10).",
+        "Olompali: Elias does not remember the one man he kills by his own hand; Caleb saw it; whether Caleb tells him is OPEN. D-25 is replaced: Elias's report is filed in the Thalassia archive with his Puʻuloa dispatches (who filed them is OPEN); D-20 stands (R-11).",
+        "Two point-of-view characters in chapter 1.1.1 (Caleb for the Jornada, Tlatelolco and Chihuahua) as a CR-107 D-13 exception to CR-108 T-9; Lanuza of Mexico City; Kenney's Fort, del Río on the page, the Mormon fires, Spurlock and Florencio reconciled (R-12).",
+        "Settled by the review: Dacier's tome I; the release on St. Anthony's day; del Río at seventy-seven; Salazar's hanging (R-13)."
+      ],
+      "open": [
+        "Whether Caleb ever tells Elias about the kill; who filed the Olompali report with the Puʻuloa dispatches; the passport's issuing authority; the text of Missouri's 1835 statute on administration (inferred, not seen)."
+      ]
     }
   ],
   "explicit_cautions": [

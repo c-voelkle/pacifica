@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 112 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 113 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -1998,6 +1998,21 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - The issuing authority of a Mexican passport in June 1842; Chihuahua's state scalp bounty in 1843; Lanuza's birth year (about 1819) and the passport's endorsement dates are PROPOSED.
+
+### CR-108-R2 — Chapter 1.1.1 after review: the sources checked, the Council House count, Carson's one winter, Olompali remembered by Caleb (1834–1846)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The road home as the sources give it: quicksilver in iron flasks, three to a mule, nearly two marks lost per mark of silver at Veta Grande; the Monterey salute the right way round; at Chihuahua in 1843 no state bounty, the buyer a merchants' subscription; a silver half-real; the prefect's register at Ures; Veracruz the house spelling; Henry Pruett named once (R-7).
+- The Council House count as McLeod gives it: 35 dead, 29 jailed (the women who ran for the river among them), one Mexican escaped; Lockhart's fifteen; thirteen of sixteen killed; the news in April with the three returned captives (R-8).
+- Carson at Taos once, in the winter of 1835–36; his 1856 account leaves it out, unexplained; the seasonal round is out from Missouri in the autumn, the winter at Taos, home in the spring (R-9).
+- Missouri 1837: the family Bible not exempt, taken in the writ and bought back by Merritt at the sale; Hannah signed the mortgage, releasing her dower (R-10).
+- Olompali: Elias does not remember the one man he kills by his own hand; Caleb saw it; whether Caleb tells him is OPEN. D-25 is replaced: Elias's report is filed in the Thalassia archive with his Puʻuloa dispatches (who filed them is OPEN); D-20 stands (R-11).
+- Two point-of-view characters in chapter 1.1.1 (Caleb for the Jornada, Tlatelolco and Chihuahua) as a CR-107 D-13 exception to CR-108 T-9; Lanuza of Mexico City; Kenney's Fort, del Río on the page, the Mormon fires, Spurlock and Florencio reconciled (R-12).
+- Settled by the review: Dacier's tome I; the release on St. Anthony's day; del Río at seventy-seven; Salazar's hanging (R-13).
+
+**Still open:**
+- Whether Caleb ever tells Elias about the kill; who filed the Olompali report with the Puʻuloa dispatches; the passport's issuing authority; the text of Missouri's 1835 statute on administration (inferred, not seen).
 
 ### Author-approved editorial safeguards
 
