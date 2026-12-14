@@ -50,3 +50,17 @@ All applied:
   - echoes thinned: the ford and the hub, the government's horses, the two "middle thirties", "said nothing"; the Californians at La Brea "two hundred or more" (Bancroft IV, p. 462: about 220); Castro says he is listening before Elias speaks.
 - Not taken: Taos as a cold drop (the reviewer saw only 1.1.1's last chapter; Taos is the book's ground from its second chapter); the mules (the Quiroz mules were the family's, not theirs); "who had seen what the question was for" (left oblique on purpose: the unsaid).
 - About 4,160 words.
+
+## Chapter 2, `providencia` (Chapter 8 in the reader's numbering): scene packets (Stage 4)
+
+New to the reader in this chapter, each with the one fact the prose must give:
+- `encino`: *FIRST APPEARANCE* Micheltorena by name (the governor, whom the reader has met only as "the governor"); *FIRST APPEARANCE* Captain John Gantt (has Sutter's riflemen; trapped the Arkansas with Carson the winter of 1831); *FIRST APPEARANCE* Encino (the rancho where the governor's army camps, some miles west of the rebels); the march south (out of the fort on 1 January with music and colours, men deserting all the way, a skirmish at Buenaventura).
+- `the-gulch`: *FIRST APPEARANCE* James McKinley (a Scots merchant of Monterey and Los Angeles) and Benjamin Wilson (an American with a rancho east of the town), both of the Los Angeles foreigners who rode with the rebels; the Los Angeles River and its dry gulch; *FIRST APPEARANCE* Pío Pico by name (governor by the assembly's vote five days before).
+- `the-hill`: Pico in person (forty-three, born at San Gabriel); *FIRST APPEARANCE* Botello (at his elbow, from the assembly).
+- `the-mercy`: *FIRST APPEARANCE* the Sobrante (the surplus lands round the fort, granted Sutter by Micheltorena on the march); the grant of 1841 (Alvarado's, the fort's own land); Abel Stearns's house (where Sutter waits on parole).
+
+Entry bridges:
+- `encino`: Caleb wintered at the fort with the riflemen, marched south with Sutter from 1 January, and is at Encino on the night of 19 February; word has come up and down the road that Elias is with Castro.
+- `the-gulch`: Elias rode back to Castro's lines before light; on the afternoon of the 20th McKinley and Wilson take him up the gulch because he was at the riflemen's fires the night before.
+- `the-hill`: from the gulch he rides straight up the slope to the governor's hill, out of range.
+- `the-mercy`: after the convenio of 22 February, at Alvarado's quarters in the town; Elias has read Sutter's captured papers for Castro. The weeks to April and Monterey are bridged in the narration.
