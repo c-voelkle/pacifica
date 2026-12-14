@@ -23,7 +23,7 @@ note: Spine: Caleb at the back of San Carlos. "The presidio chapel of San Carlos
 status: drafted
 -->
 
-The water was cold. The priest poured it over Elias's head three times, in the name of the Father and of the Son and of the Holy Ghost, and it ran down inside his collar while the Latin went on above him. He was kneeling on the tile floor of the presidio chapel of San Carlos, the one building of the presidio still standing, a long whitewashed room with the July light coming in at the door. Alvarado stood at his right hand. At his left stood Doña Martina, Alvarado's wife, a Castro of the San Pablo family across the bay, with her hand on his shoulder, where it had been since the questions began.
+The water was cold. The priest poured it over Elias's head three times, in the name of the Father and of the Son and of the Holy Ghost, and it ran down inside his collar while the Latin went on above him. He was kneeling on the tile floor of the presidio chapel of San Carlos, the one building of the presidio still standing, a long whitewashed room with the July light coming in at the door. Alvarado stood at his right hand. At his left stood Doña Martina, Alvarado's wife, a Castro of the San Pablo family in the north, with her hand on his shoulder, where it had been since the questions began.
 
 The questions had been put to him in Spanish, because he had asked for that, and he had answered them in Spanish. Did he renounce Satan, and all his works, and all his pomps? He renounced them. Did he believe in God the Father almighty, creator of heaven and earth? He believed. He heard his own voice say it in the room, level and clear, and felt the water run cold between his shoulder blades. The priest went on to the next question, and Elias answered that one too.
 
