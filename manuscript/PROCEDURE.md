@@ -67,12 +67,13 @@ Scenes are drafted in reading order, each continuing from the text before it, ne
 3. **After each scene:** `outline.py check`, `voice_check.py`, and `tools/prose_audit.py openers` (each opener beside the sentence before it, judged by eye, never a gate); then one revision pass by the drafter.
 4. **Two reviews before the author reads a chapter** (author, 14 December 2026), each by a separate reviewer in a fresh context:
    - **Pass A, canon and craft:** the Stage 5 fresh-context review (blind packet: the prose, the canon it rests on, the rules, the unsaid lines; never the drafting notes).
-   - **Pass B, the blind reader:** the reviewer gets only the reader edition (`outline.py render --edition reader`) of the previous locked chapter and of the new chapter: no brief, no canon, no records, no research. Its mandate, in five points, with verbatim quotes and a proposed fix for each finding, or a statement that it searched and found nothing:
-     1. **cold-drop names:** any person or place named without the text saying who or what they are;
+   - **Pass B, the blind reader:** the reviewer gets only the reader edition of the book so far and of the new chapter (`tools/blind_packet.py <chapter>`): no brief, no canon, no records, no research. Above about 60,000 words of text so far, the previous and current sections in full plus a name index for the rest. Its mandate, in six points, with verbatim quotes and a proposed fix for each finding, or a statement that it searched and found nothing:
+     1. **cold-drop names:** any person or place the book has never explained (a hard finding), and any it explained so long ago that a reader may need a reminder (a soft finding, with the chapter and gloss);
      2. **POV knowledge leaks:** any name, fact or trait the POV character uses before he has seen or heard it on the page;
      3. **POV anchor and pronouns:** whose point of view it is must be unmistakable in the first paragraph, and no "he" or "him" may be ambiguous;
      4. **geography and motive gaps:** any unbridged leap in place, job, travel route or reason;
-     5. **local echoes and clunky dialogue:** a detail repeated within a page, a repeated formula, a line no one would say.
+     5. **local echoes and clunky dialogue:** a detail repeated within a page, a repeated formula, a line no one would say;
+     6. **contradictions with the text so far:** any fact, date, age, number, place, object, relationship or trait that does not square with an earlier chapter, both passages quoted.
    The prompt is `manuscript/review/blind-reader.md`. Both passes' findings go into one fix list, applied before the author reads.
 5. **G3** after the first chapter only: the early check on voice, mode and register, and the live test of the method. The author's notes apply to every chapter still to come.
 6. The remaining chapters follow in order, each continuing from the last approved text, each through Pass A and Pass B before the author sees it.
