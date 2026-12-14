@@ -216,3 +216,4 @@ Pass A and Pass B on r1; one revision:
 - **The margin:** two keys "and written *civil* and *military* under them"; Alvarado's "leave a wide margin" cut (Don Pablo reads Hartnell's copy, not the fair one).
 - **"The article on the English"** became "the article on the two languages".
 - **Polish:** "Every foreign ship pays its duties at Monterey … not one real of it at San Pedro"; "his secretary Victor Prudon" (and "his brother-in-law Jacob Leese", for the same register).
+- Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 11 · Santa Barbara (r3)", https://claude.ai/artifact/GBkfmPuDkemjx84VbPjVrW (project 7af96ddf-4f7a-48c0-9cd4-dc50e60f47d7, body 520a3a5e-e612).
