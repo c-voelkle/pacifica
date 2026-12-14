@@ -147,3 +147,4 @@ Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both r
 - **Length:** about 2,850 words against 3,050.
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 9 · Sonoma (r4)", https://claude.ai/artifact/MR6kcdU4udULDQLSCgvweQ (project a5542b20-089a-42d0-a7f7-8db9af843a69, body e6b12b07-1cf7). Replies to every thread are in the r3 doc.
 - Author, 17:20: Vauban added beside Vattel; "Castro sat at a table… with the commissioner at his elbow"; in the library Elias makes the one argument, the settlers with titles from Monterey fighting for their deeds, and Vallejo, sure he has won, hears him out.
+- Author, 17:43 (edited in the r4 doc): Vallejo's victory shown, not stated: he answers none of Elias's opinions, fills the glasses, "Keep that spirit, Don Elías… The State of California will have use for it", and talks about the grapes. Books now "Plutarch, Vauban, and the Vattel".
