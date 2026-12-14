@@ -111,7 +111,7 @@ Castro was in a good humor after Sonoma. He leaned down the table and asked the 
 
 "It failed because the customs house was empty," Elias said. "Mexico never had to beat it."
 
-It was true, and he had said it at Alvarado's own table, to the men who had been there in the fog. Nobody spoke. One of the older captains stopped eating and laid his knife across his plate. Castro looked at his plate. The gray lieutenant with the bugle sat back in his chair and stared at Elias with his mouth a little open. Elias heard the fiddlers tuning in the next room and understood, a moment late, what he had done.
+It was true, and he had said it at Alvarado's own table, to the men who had been there in the fog. Nobody spoke. One of the older captains stopped eating and laid his knife across his plate. Castro looked down at the cloth. The gray lieutenant with the bugle sat back in his chair and stared at Elias with his mouth a little open. Elias heard the fiddlers tuning in the next room and understood, a moment late, what he had done.
 
 Alvarado laughed. He said it was true, every word of it, and leaned across Castro with the jug and filled his godson's glass to the brim.
 

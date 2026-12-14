@@ -136,3 +136,5 @@ Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both r
 - **The glass set down with care (a style-rule cliché):** now an older captain lays his knife across his plate, and the dance callback is to him; the last line of the song goes to the bugle lieutenant, so there is one captain.
 - **Library:** Elias's two answers given as arguments (customs paid on time buy friends in London and Paris faster than a navy; settlers who hold from Monterey defend the deeds they live on); Vallejo's prison line now shows Castro has talked, and Elias lets the exaggeration stand.
 - **Dance:** "so badly on purpose" became "made no attempt to soften them".
+- Also: "Castro looked at his plate" became "looked down at the cloth" (echo of the knife's plate); Martina "a Castro of the San Pablo family in the north" (no third "bay").
+- Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 9 · Sonoma (r3)", https://claude.ai/artifact/4z9nM7jWeGJXjNtXitMH5x (project 2046390e-28d9-4092-ab61-f9d861994b4f, body 254e99c6-127d).
