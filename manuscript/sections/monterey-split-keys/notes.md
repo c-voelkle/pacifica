@@ -163,3 +163,16 @@ Entry bridges:
 - `the-first-camp`: Elias rode out in the dark to the road east because he wanted to count them out.
 
 Inventions flagged for Pass A: the wording of the grant; Caleb's Christmas; Frémont's instrument case (a chronometer and a barometer are in the *Report*); the exchange about the day (canon, CR-112 §A6.4); Castro's line on Larkin's letter; the place where Elias waits.
+
+### Chapter 4, `gavilan`, r1 → r2 (14 December 2026)
+
+Pass A and Pass B (whole text so far) on r1; one revision:
+- **The leave (A, canon A8):** Frémont now asks in his own words (game, no inhabitants to be molested); Castro neither grants nor refuses; the thanks stand uncorrected.
+- **The first camp (A, B):** the order made consistent: the column counted past in the dark, the ashes of a midnight halt cold, Carson the man who stayed; the column makes camp again toward the river (history's second camp); Carson knows the name from Frémont; Elias came because he wanted to count them out and told nobody; he reports nothing.
+- **Motive and bridges (A, B):** Caleb goes to the strait at Elias's asking and is fetched to the ridge; Castro sent for his surveyor on the 6th; Larkin tells Elias Carson is with the men; "sixty men, not the fifty he had given Castro".
+- **The answer to "why":** "There's nobody in the San Joaquin to watch him" (A: the reveal named; B: too cryptic before).
+- **POV (B):** San Juan closes through Elias's eyes; the flag line is Elias's argument ("Elias said").
+- **Glosses (B):** Gavilan Peak; the San Joaquin as "the Tulares country over the mountains" (chapter 7's words); Godey; the Boonslick as Elias's county; "the eighth day".
+- **Formulas and facts (A, B):** "a little way off", "said good day and nothing since", "let" ×4, "sentence by sentence", the long-look endings, "the lieutenant" (Frémont a brevet captain), "two guns", "six or seven miles", "where he had called that morning"; the Report's praise quoted exactly; the slope argument run straight on.
+- **Not taken:** "It was the only time either of them spoke of it" (canon's phrase); "hold the water" (L255) left off.
+- **Length:** about 1,720 words against 1,650 (+4%).
