@@ -209,3 +209,10 @@ Pass A and Pass B on r1; one revision:
 - **Craft (A, B):** POV anchors at both scene openings; "Vallejo rode home"; "what had been agreed in the night" (Castro was not there); the "He knew" triad, the boat simile, "good hand" (×3), "the way he had said", "at the foot of the table", "since ten / at ten", the essay close on the missing record, "rumor".
 - **Length:** about 2,130 words against 2,150: floor 990, night room 660, Pentecost 480.
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 11 · Santa Barbara (r2)", https://claude.ai/artifact/LqR3hymhXGDEKNwapGUR9u (project a0a0279f-df7c-4058-8a51-e3dd09b92e2c, body 980357be-1929).
+
+### Chapter 5, r3 (14 December 2026, the author's notes of 19:24, given in chat)
+
+- **His name:** "stood nowhere in its articles, only once at the bottom of the customs schedule", so his signature on the Pentecost declaration no longer reads as a contradiction.
+- **The margin:** two keys "and written *civil* and *military* under them"; Alvarado's "leave a wide margin" cut (Don Pablo reads Hartnell's copy, not the fair one).
+- **"The article on the English"** became "the article on the two languages".
+- **Polish:** "Every foreign ship pays its duties at Monterey … not one real of it at San Pedro"; "his secretary Victor Prudon" (and "his brother-in-law Jacob Leese", for the same register).

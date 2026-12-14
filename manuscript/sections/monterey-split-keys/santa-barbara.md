@@ -5,7 +5,7 @@ turn = """The Republic is proclaimed on his scheme in another man's mouth, and h
 canon = ["CR-108", "CR-111", "CR-112"]
 mode = "mixed"
 mode_note = "Two human rooms in Elias's point of view, the floor and the night room (brief §2); the Chronicler carries the constitution and the signatures, which are paper."
-draft = "r2"
+draft = "r3"
 +++
 
 § the-floor · elias · 1846-05-21
@@ -29,13 +29,13 @@ One of the general's captains was up before the man had sat down. The dollars ca
 
 The hall was the largest room in the Casa de la Guerra, the house of Don Pablo's father, whitewashed and low, with the shutters open on the courtyard for the air. Juan Bandini of San Diego had proposed a general council in the assembly in March, and after Gavilan nobody north or south could pretend that Frémont would not come back, or that Mexico would send anything when he did. Pico had decreed it in April, to meet at Santa Barbara and decide whether California could stand as a country of its own. Alvarado had carried one change to Los Angeles: north and south were to sit in equal numbers. So thirty-two delegates sat on benches facing each other across the floor. Pío Pico presided from a table at the head with a bell he had not yet rung. Castro sat on the northern bench with his officers behind him, Vallejo a little apart, and Alvarado beside his uncle. Bandini, who sat as an assemblyman with a voice and no vote, was writing everything down. Elias had seen him once before, at Alvarado's door in Los Angeles the winter before last, with the San Fernando treaty under his arm in his own fair copy. Don Pablo de la Guerra, who had kept the customs house at Monterey when Elias clerked there, stood in the doorway of his father's hall and watched it.
 
-Elias sat at the end of the northern bench. The strait was a new district with few voters, a score of rancheros along its two shores, and Castro had wanted a man of his own for it. In his coat was a paper Hartnell had copied out for him at Monterey, what the customs house there had taken in during the year 1845 and what it had paid out, and in the margin, in his own hand, he had drawn two keys. He had the paper in his hand now, folded.
+Elias sat at the end of the northern bench. The strait was a new district with few voters, a score of rancheros along its two shores, and Castro had wanted a man of his own for it. In his coat was a paper Hartnell had copied out for him at Monterey, what the customs house there had taken in during the year 1845 and what it had paid out, and in the margin, in his own hand, he had sketched two keys and written *civil* and *military* under them. He had the paper in his hand now, folded.
 
 He had been taught the rule in a yard in Monterey, with the fog on the wall: here the man is heard before the figure. He had been in the country less than two years and naturalized for less than one, the man at the head of the room was the governor, and this was another man's house. Larkin's packets said the American squadron lay at Mazatlán, and Frémont was somewhere north on the Oregon road with his sixty rifles, and the hall had spent four days going round on the money and the English while the summer came on. In the riverbed below Los Angeles fifty men had needed one sentence. This room needed the same one, and nobody in it was going to say it.
 
 He stood up. Castro, who had heard him give sentences like this one in a mission yard, turned on the bench to look at him, and so did the captain who had spoken of the soldiers.
 
-"The general's officers are right about the money, Excellency," Elias said. "Every ship pays at Monterey. A hundred and forty thousand dollars came through that customs house last year, and not one real of it through San Pedro. Divide it by law, or by July there will be nothing to divide."
+"The general's officers are right about the money, Excellency," Elias said. "Every foreign ship pays its duties at Monterey. A hundred and forty thousand dollars came through that customs house last year, and not one real of it at San Pedro. Divide it by law, or by July there will be nothing to divide."
 
 He had given it as he gave a report to Castro, the verdict first and the figure under it, and he waited for the room to take it up, as Gantt's men had taken up Pico's word on the sand. Nobody took it up. The southern benches did not answer him and the northern benches did not cheer. Bandini's pen had stopped. Somewhere in the courtyard a woman was calling a child, and the room could hear every word she said.
 
@@ -68,7 +68,7 @@ status: drafted
 
 "He is right, of course," Alvarado said to Don Pablo. "That is the worst of it."
 
-Elias was at the end of the table with the pen, and did not raise his head. They had taken a back room of the house, with four candles and the shutters closed on the courtyard, and they had been at it since the bells rang ten. Nobody had asked him to speak and he had not tried; Alvarado had put the customs paper in front of him when they came in and told him to copy it fair, the receipts on the left and the payments on the right, and to leave a wide margin, and he had been copying it for an hour.
+Elias was at the end of the table with the pen, and did not raise his head. They had taken a back room of the house, with four candles and the shutters closed on the courtyard, and they had been at it since the bells rang ten. Nobody had asked him to speak and he had not tried; Alvarado had put the customs paper in front of him when they came in and told him to copy it fair, the receipts on the left and the payments on the right, and he had been copying it for an hour.
 
 Don Pablo sat with his coat off and the key on its cord round his neck, and Elias had seen that key at Monterey the autumn before last, lying beside his hand on the customs house desk, the key to the middle drawer that had not been locked in October. Don Pablo touched it now and then while he talked, as if to be sure it was there.
 
@@ -80,11 +80,11 @@ Toward two in the morning Don Pablo reached across for Hartnell's copy, the one 
 
 "Split the keys," he said, "or lose both houses by July."
 
-He said it to Don Pablo, in Spanish, and Don Pablo laughed and said that would do. Elias went on writing. He copied the payments for the officers of the Monterey garrison into the right-hand column with his eyes on the figures, and the two men went on to the article on the English.
+He said it to Don Pablo, in Spanish, and Don Pablo laughed and said that would do. Elias went on writing. He copied the payments for the officers of the Monterey garrison into the right-hand column with his eyes on the figures, and the two men went on to the article on the two languages.
 
 Pico came back into the hall in the morning. Alvarado rose and told the convention, in Spanish, what had been agreed in the night, and ended on the saying as if his grandmother had taught it him. A man on the southern benches repeated it to his neighbor. The room laughed, which it had not done all week, and said yes. Pico rang his bell.
 
-For the nine days left, delegates who had sought Elias out in the courtyard on the morning of the nineteenth walked past him there. Castro's officers, whose side he had taken, kept their distance, because he had cost them the room. He sat at the clerks' table and wrote schedules. When the settlement was printed, his name stood once in it, at the bottom of the customs schedule, under the receipts and the payments in his own clean hand.
+For the nine days left, delegates who had sought Elias out in the courtyard on the morning of the nineteenth walked past him there. Castro's officers, whose side he had taken, kept their distance, because he had cost them the room. He sat at the clerks' table and wrote schedules. When the settlement was printed, his name stood nowhere in its articles, only once at the bottom of the customs schedule, under the receipts and the payments in his own clean hand.
 
 § pentecost · chronicler · 1846-05-22/1846-06-14
 <!--
@@ -110,6 +110,6 @@ On the thirtieth of May the convention made a separate compact with the Suisun, 
 
 On Pentecost Sunday, the thirty-first of May, the convention proclaimed the *República de California*, and the delegates were reminded from the pulpit that morning that this was the feast on which the apostles had been heard by every nation in its own tongue. The declaration in this archive carries Pío Pico and his brother Andrés, Castro, Alvarado, de la Guerra, Hartnell and Thorne among the rest. Vallejo's name is the last on it, a little below the others, in a hand that does not hurry.
 
-Vallejo rode home to Sonoma. Early in June, Castro sent a lieutenant north for horses, and on the tenth American settlers took the herd on the Cosumnes below Sutter's, believing, on rumor, that the new Republic meant to drive out the immigrants whose stay Castro had made conditional the November before. At dawn on the fourteenth some thirty of them rode into Sonoma, whose barracks stood empty, and surrounded the house with the tower. The articles of capitulation were written out in Vallejo's sala while he gave their leaders brandy. Then they raised a flag with a bear on it, and sent him, with his brother Salvador, his secretary Prudon and his brother-in-law Leese, down the road to Sutter's Fort under guard, to be held there for Frémont.
+Vallejo rode home to Sonoma. Early in June, Castro sent a lieutenant north for horses, and on the tenth American settlers took the herd on the Cosumnes below Sutter's, believing, on rumor, that the new Republic meant to drive out the immigrants whose stay Castro had made conditional the November before. At dawn on the fourteenth some thirty of them rode into Sonoma, whose barracks stood empty, and surrounded the house with the tower. The articles of capitulation were written out in Vallejo's sala while he gave their leaders brandy. Then they raised a flag with a bear on it, and sent him, with his brother Salvador, his secretary Victor Prudon and his brother-in-law Jacob Leese, down the road to Sutter's Fort under guard, to be held there for Frémont.
 
 What happened ten days later at Olompali has been told.
