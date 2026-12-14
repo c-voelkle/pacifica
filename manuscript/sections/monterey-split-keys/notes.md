@@ -138,3 +138,10 @@ Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both r
 - **Dance:** "so badly on purpose" became "made no attempt to soften them".
 - Also: "Castro looked at his plate" became "looked down at the cloth" (echo of the knife's plate); Martina "a Castro of the San Pablo family in the north" (no third "bay").
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 9 · Sonoma (r3)", https://claude.ai/artifact/4z9nM7jWeGJXjNtXitMH5x (project 2046390e-28d9-4092-ab61-f9d861994b4f, body 254e99c6-127d).
+
+### Chapter 3, r4 (14 December 2026, the author's inline round on the r3 doc, 16:22–17:10)
+
+- **Direct edits taken:** the February callback at the font cut; Caleb's paragraph reordered (he stands at the back first; the naturalization clause and "When Elias looked round" cut); "held on to it for a while"; "the wagons"; "the Americans had come in"; "his brother-in-law Leese"; "Elias and his papers"; "and simply watched"; the commissioner unnamed throughout; "Vallejo also gave the answer to Tennessee".
+- **Threads:** the author's replacement for the plaza paragraph (Castillero unnamed, war "with the United States over Texas", "married to a Vallejo" cut; "lay on the table in front of them" for an echo of chapter 7); Alvarado placed "who had ridden north with them"; Vallejo's parting line is the author's ("My nephew tells me…"); 1836 dated at once and its two years given; food instead of wine (beef from the Alisal, a roast kid); Graham tied to the 1840 arrests of chapter 7; "He did not have to say that he meant Sutter too"; the customs argument cut from the library (Elias stops halfway), so it lands at the table; mule references cut to Caleb's one (the song is about a girl at El Paso; the steps were learned at Taos as a boy).
+- **Answered, not changed:** Vattel is canon (CR-112 §A5) and fits the law-of-nations argument; Vauban offered for the gun work if the author wants him.
+- **Length:** about 2,850 words against 3,050.
