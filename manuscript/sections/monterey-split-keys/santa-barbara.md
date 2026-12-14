@@ -68,7 +68,7 @@ status: drafted
 
 "He is right, of course," Alvarado said to Don Pablo. "That is the worst of it."
 
-Elias was at the end of the table with the pen, and did not raise his head. They had taken a back room of the house, with four candles and the shutters closed on the courtyard, and they had been at it since the bells rang ten. Nobody had asked him to speak and he had not tried, because Alvarado had put the customs paper in front of him when they came in and told him to copy it fair, the receipts on the left and the payments on the right, and to leave a wide margin, and he had been copying it for an hour.
+Elias was at the end of the table with the pen, and did not raise his head. They had taken a back room of the house, with four candles and the shutters closed on the courtyard, and they had been at it since the bells rang ten. Nobody had asked him to speak and he had not tried; Alvarado had put the customs paper in front of him when they came in and told him to copy it fair, the receipts on the left and the payments on the right, and to leave a wide margin, and he had been copying it for an hour.
 
 Don Pablo sat with his coat off and the key on its cord round his neck, and Elias had seen that key at Monterey the autumn before last, lying beside his hand on the customs house desk, the key to the middle drawer that had not been locked in October. Don Pablo touched it now and then while he talked, as if to be sure it was there.
 
