@@ -68,14 +68,14 @@ note = "Canon and history agree: Alvarado is at Sonoma and does not ride on to S
 
 [[pin]]
 person = "CT-FREMONT"
-when = "1846-01-27"
+when = "1846-01-27/1846-01-31"
 at = ["Monterey"]
 source = "Bancroft, History of California V, p. 4 n. 6 (arrival on 27 January); Sawyer, History of Santa Clara County (1922)"
 note = "Reaches Monterey on the morning of 27 January 1846; calls on General Castro with Larkin, then on the prefect Manuel Castro; a verbal permit to winter in the San Joaquin."
 
 [[pin]]
 person = "CT-THOMAS-LARKIN"
-when = "1846-01-27"
+when = "1846-01-27/1846-01-31"
 at = ["Monterey"]
 source = "Bancroft, History of California V, pp. 4–5 (received by Larkin; the interview with Castro); Sawyer (1922)"
 
@@ -108,7 +108,7 @@ source = "storyline L273; CR-108 §A4.3"
 
 [[pin]]
 person = "CT-ALVARADO"
-when = "1846-01-27"
+when = "1846-01-27/1846-01-31"
 at = ["Monterey"]
 source = "Bancroft, History of California V, p. 5 (Frémont's account repeated 'in presence of the alcalde, Colonel Alvarado, and General Castro')"
 note = "D8 (author, 14 December 2026): Alvarado is in the room at the-interpreter, silent."

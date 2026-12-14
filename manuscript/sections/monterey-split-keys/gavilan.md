@@ -8,7 +8,7 @@ mode_note = "Elias's chapter: the interpreting, the report to Castro and the mor
 draft = "stub"
 +++
 
-§ the-interpreter · elias · 1846-01-27
+§ the-interpreter · elias · 1846-01-27/1846-01-31
 <!--
 where: Monterey: Larkin's house; the general's quarters
 present: CT-ELIAS, CT-FREMONT, CT-CASTRO, CT-THOMAS-LARKIN

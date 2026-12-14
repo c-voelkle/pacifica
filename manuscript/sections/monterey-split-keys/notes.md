@@ -1,0 +1,21 @@
+# 1.1.2 Monterey and the Split Keys: notes
+
+Decisions, waivers, review rounds and the lock log. The brief (`brief.md`) records G1 and G2; `research.md` §3 records the Stage 3 decision sheet (D1–D8).
+
+## Review rounds
+
+### Chapter 1, `monterey.md`, r1 (14 December 2026)
+
+- **Drafted** in reading order, continuing from the end of 1.1.1 (`tlatelolco.md`, the quill at Álamos). After each scene: `outline.py check`, `voice_check.py`, `prose_audit.py openers`; the author's `lint_prose.py` (PR #111) run once as a hygiene pass, never a gate.
+- **Fresh-context review** (packet: the chapter, the canon it rests on, the brief's voices and gate decisions, the research for chapter 1, the locked text it continues, the Stage 4 rules, the voice profiles, `manuscript/AGENTS.md`; no drafter's notes). Verdict: close, not ready for G3 until three A items and the date slips were fixed. Applied:
+  - A1: the fort scene's "nobody said anything" contradicted the guard's talk; the Arkansas sentence now hangs on the doubled contour.
+  - A2: the ford was not seen. Elias now rides round by the coast road and crosses the lower ford of the Pájaro at dusk beside an abandoned ox-cart with the water at the hub; the rider at first light finds the cart and the water where he said.
+  - A3: the ledger line now says what went out to the battalion would not feed it (not that receipts fell short).
+  - B: the horses gone on the 15th, not the 16th; Santa Clara no longer does the day-count for the reader (the unsaid), and Elias puts the chain book away (no bystander); the fort's turn shown by his question about the road in from the Tulares; La Brea's recap opening cut; the narrator's "then or ever" prolepses cut; repeated formulas thinned; Frémont a lieutenant in 1844.
+  - C: "did not ask to be taken to Castro"; the rider wet to the stirrup; "no cavalry"; Caleb dropped from La Brea's `mentioned`; uniform colour and the launch dropped as unsourced; the cattle five head, not an invented herd.
+  - Kept against the review: the strongbox's closing image of the two matched muskets (the reviewer called it a good overrun); the fort scene's last paragraph past its stop.
+- **Length:** about 3,690 words against 3,400; the strongbox runs about 250 over. For the author at G3: keep, or trim the strongbox toward its target.
+
+### CR-108-R4, revisions 1–3 (14 December 2026)
+
+- Revision 1 was spliced by an edit script (two copies of three sections); the first review caught it. Revision 2 rebuilt the file and applied that review. Revision 3 applies a second review: D4 in the author's words, exact replacement text for L232, L237 and L248, the Taos event's lint pattern, PROPOSED labels in the body, Case A2 tested and recommended for T1, the interview's dates (27–31 January 1846; the scene and three pins widened to match).
