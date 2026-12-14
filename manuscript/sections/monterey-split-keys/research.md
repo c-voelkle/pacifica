@@ -90,7 +90,7 @@ The author decided D1–D5 on 14 December 2026 (09:57). D6, D7 and D8 were decid
 **Still open:**
 
 - **The Taos trials' calendar** (5 April) rests on the court record and Twitchell; Bancroft V is California's history and does not cover Taos. Garrard (pp. 171–172) fixes the verdict and "the following Friday".
-- **The route from Sonora to Sutter's Fort in 1844**, for the one phrase that opens chapter 1 (Q3) [V]. A keyword search of Bancroft IV (Sonora, the Gila, the Colorado, 1844) found no named party of 1844 by that road; its pioneer register was not read entry by entry. *Recommendation:* the phrase stays generic ("by the Colorado crossing and the mission road") and names no party.
+- **The route from Sonora to Sutter's Fort in 1844:** decided by the author (14 Dec, 12:28): the Colorado crossing and the whole mission road, San Diego to San José, then round the bay to the Sacramento. No named party of 1844 is cited; the chapter names none. Larkin's store at Monterey (Larkin a merchant there and U.S. consul from 1843) is where the foreigners' advice comes from.
 - **Sutter's acquittal "with all honors"** rests on his diary only; Bancroft IV does not describe a trial. Keep the phrase as Sutter's own claim, or drop it.
 - **The Sobrante grant** of February 1845: Bancroft IV gives only rancho lists [S~]. Canon (L232) suffices for the one mention.
 

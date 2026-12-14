@@ -23,3 +23,9 @@ Decisions, waivers, review rounds and the lock log. The brief (`brief.md`) recor
 ### Chapter 1, author's note at G3 (14 December 2026, 12:22)
 
 - La Brea: "One winter" becomes "Four months". Established, not added to canon: the prisoners reached Mexico City in the first week of February 1842 and were released on 13 June 1842, Santa Anna's saint's day; the locked `santiago` scene of 1.1.1 runs 1842-02 to 1842-06 (`research.md`, chapter 1 particulars).
+
+### Chapter 1, author's note on the road north (14 December 2026, 12:28)
+
+- The strongbox now opens with the whole mission road in one paragraph, in Caleb's eye: the Colorado crossing, San Diego, Los Angeles, San Fernando (Elias up a dry canyon, the Placerita of 1.1.1's quill, unnamed), Santa Barbara, Monterey, San José. No later stop in those towns is a first.
+- The reason to go on past Monterey: Larkin's store says a foreigner without a letter finds work only at Sutter's; Elias, who wants to know the rock of the snow mountains (1.1.1's turn), says he will come back to Monterey. At Sutter's he now goes "back down" to Monterey.
+- This revises G1 Q3 ("the road in one phrase") on the author's word. The strongbox is now about 1,590 words against 1,150; the chapter about 3,860 against 3,400, and the section's margin to 16,000 is about 190 words if nothing else runs over. For the author: trim the strongbox, or take the words from a later chapter.
