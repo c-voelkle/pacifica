@@ -186,3 +186,12 @@ Pass A and Pass B (whole text so far) on r1; one revision:
 - **Larkin's letter** came "that morning".
 - **Micro-lines:** "watched Castro's face go heavy" became "Castro asked nothing else"; the Report's "Boonslick county" set in italics as Frémont's phrase, and Elias's clause "which was Elias's country too".
 - Also: "Since the sixth two hundred men" (the old "Since then" now pointed at Caleb's week). Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 10 · Gavilan (r3)", https://claude.ai/artifact/BGsgnPaBgSTz6etxrCebBU (project 5332c78a-01ae-4705-9782-9448fecef67f, body decf5dc9-44f8).
+- Author, 19:12: chapter 10 approved at r3 ("probably the best one so far"); pointers to follow later. Chapter 11 begun.
+
+## Chapter 5, `santa-barbara` (Chapter 11 in the reader's numbering): scene packets (Stage 4)
+
+New to the reader: the convention (Bandini's council, thirty-two delegates, north and south in equal numbers, Pico presiding, the fourth day); the Casa de la Guerra as Don Pablo's father's house; *FIRST APPEARANCE* Juan Bandini (proposer, a voice and no vote); Elias as delegate of the strait; the two quarrels (the customs money, the English protectorate); the 1845 tally (Bancroft IV, p. 560: about $140,000 paid into the custom-house in 1845; every foreign ship entered at Monterey); the two keys (de la Guerra's key on its cord, seeded in chapter 7, becomes the split keys in the night room); the settlement, Solano's compact, the signatures and Sonoma (Chronicler).
+
+Entry bridges: `the-floor` enters on the accusations; the reason for Elias's overreach (Frémont on the Oregon road, the squadron at Mazatlán, four days of the same quarrels) and Alvarado's rule (chapter 9) are given before he stands. `the-night-room` enters on Alvarado's first sentence. `pentecost` enters on the journal.
+
+Inventions flagged for Pass A: the twenty-three voters of the strait; Elias coming down by sea; Pico's line to Don Pablo; the key laid on the table as the image of the split; the time of the morning session; Vallejo receiving the Bears in his library (canon: in his own house).
