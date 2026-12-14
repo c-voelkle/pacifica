@@ -177,3 +177,11 @@ Pass A and Pass B (whole text so far) on r1; one revision:
 - **Not taken:** "It was the only time either of them spoke of it" (canon's phrase); "hold the water" (L255) left off.
 - **Length:** about 1,720 words against 1,650 (+4%).
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 10 · Gavilan (r2)", https://claude.ai/artifact/QGe4M2itEptdUGLQXw3xoJ (project bc712eef-11e3-4e0c-a0b1-4c08eab757e9, body 83048c00-4dff).
+
+### Chapter 4, r3 (14 December 2026, the author's notes of 18:22, given in chat)
+
+- **The interpreter's last beat:** the stair moved before Elias's line ("on the stair, as Elias saw them out, Larkin told him… When Elias came back into the room he said the leave would not hold"), so Alvarado's look answers the line.
+- **Caleb's clock:** Elias sent for him in February, when the Americans came back into the Salinas valley; Caleb had been in Monterey a week by the 6th. He comes off the ridge at dark on the 9th with the fallen flagpole, which is why Elias rides out to the road east.
+- **The ashes:** the camp of the hours since midnight, broken before first light; "cold at the edges and still warm at the heart".
+- **Larkin's letter** came "that morning".
+- **Micro-lines:** "watched Castro's face go heavy" became "Castro asked nothing else"; the Report's "Boonslick county" set in italics as Frémont's phrase, and Elias's clause "which was Elias's country too".

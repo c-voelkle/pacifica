@@ -5,7 +5,7 @@ turn = """Castro trusts him more for not naming a day, and Elias reads a hero th
 canon = ["CR-066", "CR-110", "CR-111", "CR-112"]
 mode = "pov"
 mode_note = "Elias's chapter: the interpreting, the report to Castro and the morning with Carson. Caleb's ridge is cut (G2); what the glass showed opens San Juan, and Carson's face is kept for the first camp."
-draft = "r2"
+draft = "r3"
 +++
 
 § the-interpreter · elias · 1846-01-27/1846-01-31
@@ -34,11 +34,11 @@ Elias had known the name before he saw the man. Sutter had told the story at the
 
 Castro asked where he was going.
 
-To Oregon, Frémont said, when the snow was off the passes. He had been sent to find the best road from the Rocky Mountains to the Pacific, and the best road was a matter of latitude and grass and water, which he showed with his hands on the table. He had a chronometer and a barometer at Larkin's that had come over the mountains with him, and he spoke of them as other men spoke of their children. Until the passes opened he asked leave to winter his men in the valley of the San Joaquin, the Tulares country over the mountains, where there was plenty of game and no inhabitants to be molested. Elias put it into Spanish word for word. Castro asked what his orders were. Frémont said they were to survey, and talked for some time about the longitude of the mouth of the Columbia, and Elias put that into Spanish too, every degree of it, and watched Castro's face go heavy.
+To Oregon, Frémont said, when the snow was off the passes. He had been sent to find the best road from the Rocky Mountains to the Pacific, and the best road was a matter of latitude and grass and water, which he showed with his hands on the table. He had a chronometer and a barometer at Larkin's that had come over the mountains with him, and he spoke of them as other men spoke of their children. Until the passes opened he asked leave to winter his men in the valley of the San Joaquin, the Tulares country over the mountains, where there was plenty of game and no inhabitants to be molested. Elias put it into Spanish word for word. Castro asked what his orders were. Frémont said they were to survey, and talked for some time about the longitude of the mouth of the Columbia, and Elias put that into Spanish too, every degree of it, and Castro asked nothing else.
 
 The general did not tell him to go. Frémont thanked him for his leave, Elias gave the thanks as they were given, and nobody in the room corrected them.
 
-When Frémont and Larkin had gone down to Larkin's house for dinner, Elias said the leave would not hold. Larkin had told him on the stair that Carson was with the men in the hills.
+Frémont and Larkin went down to Larkin's house for dinner, and on the stair, as Elias saw them out, Larkin told him that Carson was with the men in the hills. When Elias came back into the room he said the leave would not hold.
 
 Alvarado looked up from the brazier.
 
@@ -65,7 +65,7 @@ status: drafted
 
 Elias came down off the ridge at noon with the glass still in his hand. What he had seen through it was rock: the bare top of Gavilan Peak, a breastwork of felled oak at chest height, the flag on its pole, and the Americans' horses standing on the summit with their heads down, cropping at nothing. He had left Caleb up there in the chaparral with the other glass.
 
-At San Juan the officers were already arguing for the hill. Castro had them round him in the mission yard, and the yard was full of men and horses and the guns, and through the gate the plain went up to the foot of the mountain a few miles off. Frémont had not kept to the interior. He had come back over the hills with his sixty men, not the fifty he had given Castro, and camped at Hartnell's rancho in the Salinas valley, a day's ride from Monterey, and on the fifth of March a cavalry officer had carried him Castro's order to leave the country at once. The next morning he had gone up the Gavilan instead, cut his logs and run up the flag of the United States. That day Castro had sent a lancer to Monterey for his surveyor, and Elias had sent to the strait for Caleb, who could lie still in brush longer than any man he knew. Since then two hundred men had gathered below the peak, and several of the general's officers wanted to take them up it that afternoon.
+At San Juan the officers were already arguing for the hill. Castro had them round him in the mission yard, and the yard was full of men and horses and the guns, and through the gate the plain went up to the foot of the mountain a few miles off. Frémont had not kept to the interior. He had come back over the hills with his sixty men, not the fifty he had given Castro, and camped at Hartnell's rancho in the Salinas valley, a day's ride from Monterey, and on the fifth of March a cavalry officer had carried him Castro's order to leave the country at once. The next morning he had gone up the Gavilan instead, cut his logs and run up the flag of the United States. That day Castro had sent a lancer to Monterey for his surveyor. Elias had sent to the strait for Caleb in February, when word came that the Americans were back over the hills in the Salinas valley, and Caleb, who could lie still in brush longer than any man he knew, had been in Monterey a week. Since then two hundred men had gathered below the peak, and several of the general's officers wanted to take them up it that afternoon.
 
 Elias gave his report to the general, and loud enough for them.
 
@@ -89,13 +89,13 @@ One of the officers laughed, and Castro turned and looked at him until he stoppe
 
 It was the only time either of them spoke of it. Castro held his eyes a moment more, and then went back to his officers and told them the army would parade on the plain at four, with the guns, and that nobody would ride up the Gavilan without his order. Two of them turned away from him, and he allowed it.
 
-Larkin's letter had come up from Monterey the day before, asking the general very respectfully for caution. Elias read it to him in the yard, in Spanish, with the officers listening. Castro said the American consul might keep his advice for Americans, and the two who had turned away laughed at that, and were his again. Long after they had gone to their fires, Elias could see the general from his own, still at the garden wall in the dark, with his face toward the mountain.
+Larkin's letter had come up from Monterey that morning, asking the general very respectfully for caution. Elias read it to him in the yard, in Spanish, with the officers listening. Castro said the American consul might keep his advice for Americans, and the two who had turned away laughed at that, and were his again. Long after they had gone to their fires, Elias could see the general from his own, still at the garden wall in the dark, with his face toward the mountain.
 
 § the-first-camp · elias · 1846-03-10
 <!--
 where: the Americans' first camp below Gavilan on the road east to the San Joaquin
 present: CT-ELIAS, CT-KIT-CARSON
-mentioned: CT-FREMONT, CT-FRENCH-MENTOR
+mentioned: CT-FREMONT, CT-FRENCH-MENTOR, CT-CALEB
 turn: Carson owns his legend now as Elias read it, scalps included, and rides off saying nothing.
 synopsis: The Americans left by the empty road in the night; Elias waits at their first camp at first light to count them out, and the last man at the ashes is Carson, whom he has not seen since Taos. Carson knows him. He hands Elias the printed Report, which he has never read, and asks to be read what it says he did. Elias reads him the raid of April 1844: the horses brought back, the two scalps, Frémont's praise of the deed as among the boldest in the annals of western adventure.
 reveals: culture: a hero who cannot read asks to hear what print has made of him
@@ -103,13 +103,13 @@ build: Enters on the cold ashes of the camp and the files counted past. Particul
 unsaid: what Elias thinks of the two scalps
 weight: scene
 target: 500
-note: CR-110 F2/K4 (content APPROVED, D-10). The author's dark mirror: Carson asks a man of twenty-two to read him what print has made of him (G1). The passage: Report 262–263 (Stage 3). The recognition is sudden, in the cold ashes (G2): Carson is not seen through the glass. Frémont withdraws believing he chose; both sides tell the truth about the same road (L255), which stays off this page. Ordered for consistency (Pass A, B): the column passes in the dark; the ashes are of a midnight halt; the column makes camp again toward the river (history's second camp, Bancroft V, p. 18). Carson knows the name from Frémont. The praise quoted exactly (Report, p. 263). Elias reports nothing; the scouts find the camp before noon (CR-112 §A6.7).
+note: CR-110 F2/K4 (content APPROVED, D-10). The author's dark mirror: Carson asks a man of twenty-two to read him what print has made of him (G1). The passage: Report 262–263 (Stage 3). The recognition is sudden, in the cold ashes (G2): Carson is not seen through the glass. Frémont withdraws believing he chose; both sides tell the truth about the same road (L255), which stays off this page. Ordered for consistency (Pass A, B): the column passes in the dark; the ashes are of a midnight halt; the column makes camp again toward the river (history's second camp, Bancroft V, p. 18). Carson knows the name from Frémont. The praise quoted exactly (Report, p. 263). Elias reports nothing; the scouts find the camp before noon (CR-112 §A6.7). r3 (author): Caleb comes off the ridge at dark on the 9th with the fallen flagpole (HMDB 62680), which is why Elias rides out; the ashes are of the camp broken before first light, cold at the edges and warm at the heart.
 status: drafted
 -->
 
-Elias counted them past in the dark from the oaks off the road east, sixty-two men and the pack train, by the sound of them as much as by sight. They had come down off Gavilan Peak in the night by the road Castro had left empty. He had told nobody he was going. He wanted to count them out himself.
+Caleb had come down off the ridge at dark on the second evening to say that the flagpole on the summit had blown down that afternoon and nobody had put it up again, and Elias had ridden out to the road east. He counted the Americans past in the dark from the oaks, sixty-two men and the pack train, by the sound of them as much as by sight. They had come down off Gavilan Peak in the night by the road Castro had left empty. He had told nobody he was going. He wanted to count them out himself.
 
-When the last of the train had gone by and its noise had gone on down the road toward the river, he rode down to the place where they had stopped for an hour at midnight and put his hand flat in the ashes of their fire. They were cold. One man had stayed behind at the edge of the oaks with his horse, a small man in a greasy buckskin coat with his hat pushed back, and Elias knew him before he could see his face. Carson kicked the ashes over once with his boot and looked up.
+When the last of the train had gone by and its noise had gone on down the road toward the river, he rode down to the place where they had camped for the few hours since midnight and put his hand flat in the ashes of their fire. They were cold at the edges and still warm at the heart. One man had stayed behind at the edge of the oaks with his horse, a small man in a greasy buckskin coat with his hat pushed back, and Elias knew him before he could see his face. Carson kicked the ashes over once with his boot and looked up.
 
 "The captain said Castro's man was called Thorne," he said. "Figured it for you."
 
@@ -117,7 +117,7 @@ He took Elias in, the Mexican saddle and the serape and the face, and asked noth
 
 "They tell me I'm in this. The captain gave it me at Bent's Fort last summer. I never had it read."
 
-Elias knew the place without looking for it. He opened the book on his saddle-horn to the end of April 1844, in the light that was coming now, and read it aloud as it stood. The Mexican Fuentes and the boy Pablo coming into camp with their horses stolen. Carson and Godey, another of the captain's hunters, riding after the raiders with Fuentes, and Fuentes turning back when his horse failed. The war-whoop the next afternoon, and the band of horses driven in. *Two bloody scalps, dangling from the end of Godey's gun.* A hundred miles in thirty hours. He read the praise too, all of it: *among the boldest and most disinterested which the annals of western adventure, so full of daring deeds, can present.* And the line under it, that it was Carson and Godey who did this, the former an American, born in the Boonslick county of Missouri, which was Elias's county too.
+Elias knew the place without looking for it. He opened the book on his saddle-horn to the end of April 1844, in the light that was coming now, and read it aloud as it stood. The Mexican Fuentes and the boy Pablo coming into camp with their horses stolen. Carson and Godey, another of the captain's hunters, riding after the raiders with Fuentes, and Fuentes turning back when his horse failed. The war-whoop the next afternoon, and the band of horses driven in. *Two bloody scalps, dangling from the end of Godey's gun.* A hundred miles in thirty hours. He read the praise too, all of it: *among the boldest and most disinterested which the annals of western adventure, so full of daring deeds, can present.* And the line under it, that it was Carson and Godey who did this, *the former an American, born in the Boonslick county of Missouri*, which was Elias's country too.
 
 He closed the book. Down the road toward the river he could hear axes in the oaks, where the column had stopped to make camp again.
 
