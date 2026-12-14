@@ -64,3 +64,18 @@ Entry bridges:
 - `the-gulch`: Elias rode back to Castro's lines before light; on the afternoon of the 20th McKinley and Wilson take him up the gulch because he was at the riflemen's fires the night before.
 - `the-hill`: from the gulch he rides straight up the slope to the governor's hill, out of range.
 - `the-mercy`: after the convenio of 22 February, at Alvarado's quarters in the town; Elias has read Sutter's captured papers for Castro. The weeks to April and Monterey are bridged in the narration.
+
+### Chapter 2, `providencia`, r1 → r2 (14 December 2026)
+
+Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both ran on r1; one consolidated revision:
+- **Unsaid leak (A):** "Elias had been waiting for that…" cut from the gulch.
+- **Caleb's knowledge (A, B):** Caleb comes into Los Angeles to wait on Sutter at Stearns's; Elias sees him across the plaza and does not go over; the letter now shows Sutter was *told by someone who guessed*, and only Caleb knew Elias well enough to guess.
+- **The silence formula (A):** encino ends on the hand coming off the lock, the gulch on Sutter's blue coat going on along the sand, the mercy on the letter in the Plutarch; only the hill keeps its silence.
+- **The hill (A):** the ground of the climb, Elias reckoning the cost before he drops the fourth sentence, Pico seen counting (Elias guesses the sum; no entry into Pico), the ride down under fire; "He did not stop there" and the turn-restating gloss replaced by a rifleman nudging Gantt; Pico's laugh made his own (short, through his nose); the antithesis "no league behind him … none in front" cut; Caleb's leaving merged into one moment at dusk.
+- **The bridge from chapter 7 (B):** the governor signed at Santa Teresa and did not send the battalion away, and came south in January; Elias "had never sent word" (paying off chapter 7's promise) and went south with Castro.
+- **Names (B):** Micheltorena named as general and governor; Encino placed; San Buenaventura's skirmish; Pico as governor by the assembly's vote, with Micheltorena governor "only to the men who had marched with him"; the convenio glossed; Stearns "the Massachusetts merchant of the town" (Bancroft V, p. 732); Wilson a Tennessean, eight years in New Mexico, the Jurupa rancho (Bancroft V, p. 777); McKinley a Scots trader of Monterey and Los Angeles (Bancroft V, p. 725).
+- **Knowledge and pronouns (B):** Caleb asks to see the paper (he was offered the league himself in chapter 7); "Pico had called McKinley in"; "only a governor can grant land"; Sutter comes along the sand from the government end with a young man (Bidwell, unnamed) and knows Elias.
+- **Echoes (A, B):** the slammed door, "read it twice", "and said so", the formal-Spanish formula, the second "long moment", the weather (five to three), New Helvetia in the narration, convict soldiers.
+- **Not taken:** the Miwok and Nisenan company's absence (not in the research; left unmentioned rather than invented).
+- **Canon question for R4:** L232 says the general title was signed "at Santa Barbara in December"; Bancroft IV, p. 482 dates it 22 December 1844 and names no place, and Micheltorena was in the north that month. The prose names no place.
+- **Length:** about 2,590 words against 2,350 (+10%, the author's limit for chapters 2–6). Encino runs 680 against 500, past the ±20% band, because it carries the bridge from Santa Teresa (never cut, Stage 4); the hill is 950 against 1,100, inside the band.
