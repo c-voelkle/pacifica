@@ -99,14 +99,14 @@ where: Taos
 present: CT-CHRONICLER
 mentioned: CT-FRENCH-MENTOR, CT-KIT-CARSON, CT-ELIAS, Charles Bent, Charles Beaubien
 turn: The court reads California into a Taos rising and hangs Elias's teacher; the Republic's part stays as unproven as the letter.
-synopsis: On 19 January the Taos rising kills Governor Bent in his house; Carson's wife escapes through an adobe wall. In April a court sits with Beaubien, whose son the rising killed, as a judge, and convicts the old Frenchman, a Mexican citizen, of treason against the United States on a letter in French that Beaubien reads to the court. He is hanged in the plaza on 9 April beside five other men. What he did in January is never established, and whether the example of Elias's Republic helped to hang his teacher is as unproven as the letter.
+synopsis: On 19 January the Taos rising kills Governor Bent in his house; Carson's wife escapes through an adobe wall. In April a court sits with Beaubien, whose son the rising killed, as a judge, and convicts the old Frenchman, a Mexican citizen, of treason against the United States on a letter in French that Beaubien reads to the court. He is hanged outside the Taos jail on 9 April beside five other men. What he did in January is never established, and whether the example of Elias's Republic helped to hang his teacher is as unproven as the letter.
 reveals: institutions: an occupying court tries a citizen of the occupied country for treason under a flag months old
-build: Enters on the letter as Beaubien read it to the court. Particulars: Beaubien reading it aloud; the hanging in the plaza beside five other men; the Plutarch's second volume, scattered with his library. Stops on the plaza, and on not knowing.
+build: Enters on the letter as Beaubien read it to the court. Particulars: Beaubien reading it aloud; the gallows outside the Taos jail, six men on the board; the Plutarch's second volume, scattered with his library. Stops on the field past the jail, and on not knowing.
 unsaid: what the Colonel did that January
 weight: scene
-cites: the Taos court's record of April 1847; the French letter, in a clerk's English; Lewis Garrard's account of the trials and the hangings; the Dacier Plutarch, volume II, accessioned 1931
+cites: the Taos court's record of April 1847; the French letter, in a clerk's English; Lewis Garrard's account of the morning of 9 April; the Dacier Plutarch, volume II, accessioned 1931
 target: 350
 pays-off: colonel-january, french-letter
-note: The section ends here (brief §2). The man convicted of treason beside him stays unnamed, so no reader takes him for Captain Salazar, the ear-cutter of 1.1.1's Jornada (G2 Q5); how many were hanged with him on 9 April is a Stage 3 check. The news reaches Elias that summer (L286), off this page. The Plutarch's second volume and its accession in 1931 are 1.1.1's (taos.md, `carsons-letter`; author, 12 Dec).
+note: The section ends here (brief §2). The man convicted of treason beside him stays unnamed, so no reader takes him for Captain Salazar, the ear-cutter of 1.1.1's Jornada (G2 Q5); six were hanged on 9 April (Garrard, pp. 195–198). The news reaches Elias that summer (L286), off this page. D6 (author, 14 Dec): the Colonel is tried for treason at a separate sitting Garrard did not attend; the Chronicler cites Garrard for the morning only (the wagon, the howitzer on the jail roof, the watchers on the roofs), never for the verdict, and never lets Garrard's defiant treason convict be read as the Colonel. D7: the gallows stand outside the Taos jail (Garrard, p. 195), not in the plaza; CR-108-R4 amends L286. The Plutarch's second volume and its accession in 1931 are 1.1.1's (taos.md, `carsons-letter`; author, 12 Dec).
 status: stub
 -->

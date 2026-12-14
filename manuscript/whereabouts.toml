@@ -105,3 +105,10 @@ person = "CT-SUTTER"
 when = "1846-08-02"
 at = ["Sutter's Fort"]
 source = "storyline L273; CR-108 §A4.3"
+
+[[pin]]
+person = "CT-ALVARADO"
+when = "1846-01-27"
+at = ["Monterey"]
+source = "Bancroft, History of California V, p. 5 (Frémont's account repeated 'in presence of the alcalde, Colonel Alvarado, and General Castro')"
+note = "D8 (author, 14 December 2026): Alvarado is in the room at the-interpreter, silent."
