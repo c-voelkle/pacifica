@@ -55,22 +55,34 @@ The whole section is written as stubs before any prose: chapter files holding on
 
 Scenes are drafted in reading order, each continuing from the text before it, never written cold from a summary.
 
-1. **The drafter gets:** the scene's record (with build and unsaid), the chapter's mode, the scene's particulars and fact list, the voice profile, the conventions, and the final text of the scene before it (for a section's first scene, the end of the previous section).
+1. **The drafter gets:** the scene's record (with build and unsaid), the chapter's mode, the scene's particulars and fact list, the voice profile, the conventions, and the final text of the scene before it (for a section's first scene, the end of the previous section). Right before drafting, the drafter adds two things to that packet (author, 14 December 2026):
+   - **first appearances:** every person and place in `present` and `mentioned`, and every place the prose will name, that is new *to the reader* (not just to the scene), each starred `*FIRST APPEARANCE*` with the one fact the prose must give the reader about them (who they are, what they are to the POV character);
+   - **the entry bridge:** one sentence saying how the POV character got from the end of the previous scene to the start of this one (place, time, job, motive). If the prose does not carry it, the scene opens with it.
 2. **The drafting rules:**
    - **opener rule:** a paragraph's first sentence hangs on the one before, continuing the action, referring back or starting mid-thought; it never announces what the paragraph will show and is never balanced for effect (`claude/prose-quality-pivot-findings.md`);
    - **layer rule:** the Chronicler only renders sources; sensory detail belongs to the POV scenes;
    - **pantry rule:** two to four particulars that do work in the scene, the rest left on the shelf; nothing invented that the research could have supplied;
-   - **unsaid rule:** the record's unsaid line stays unsaid. Characters' own idiom may stand inside the narration.
+   - **unsaid rule:** the record's unsaid line stays unsaid. Characters' own idiom may stand inside the narration;
+   - **target band:** a scene's `target` is soft, ±20%. Never cut a first-mention introduction, a POV anchor or a geographic transition to hit a target; a scene that must run past +20% to keep them is flagged to the author, not cut.
 3. **After each scene:** `outline.py check`, `voice_check.py`, and `tools/prose_audit.py openers` (each opener beside the sentence before it, judged by eye, never a gate); then one revision pass by the drafter.
-4. **G3** after the first chapter only: the early check on voice, mode and register, and the live test of the method. The author's notes apply to every chapter still to come.
-5. The remaining chapters follow in order, each continuing from the last approved text.
+4. **Two reviews before the author reads a chapter** (author, 14 December 2026), each by a separate reviewer in a fresh context:
+   - **Pass A, canon and craft:** the Stage 5 fresh-context review (blind packet: the prose, the canon it rests on, the rules, the unsaid lines; never the drafting notes).
+   - **Pass B, the blind reader:** the reviewer gets only the reader edition (`outline.py render --edition reader`) of the previous locked chapter and of the new chapter: no brief, no canon, no records, no research. Its mandate, in five points, with verbatim quotes and a proposed fix for each finding, or a statement that it searched and found nothing:
+     1. **cold-drop names:** any person or place named without the text saying who or what they are;
+     2. **POV knowledge leaks:** any name, fact or trait the POV character uses before he has seen or heard it on the page;
+     3. **POV anchor and pronouns:** whose point of view it is must be unmistakable in the first paragraph, and no "he" or "him" may be ambiguous;
+     4. **geography and motive gaps:** any unbridged leap in place, job, travel route or reason;
+     5. **local echoes and clunky dialogue:** a detail repeated within a page, a repeated formula, a line no one would say.
+   The prompt is `manuscript/review/blind-reader.md`. Both passes' findings go into one fix list, applied before the author reads.
+5. **G3** after the first chapter only: the early check on voice, mode and register, and the live test of the method. The author's notes apply to every chapter still to come.
+6. The remaining chapters follow in order, each continuing from the last approved text, each through Pass A and Pass B before the author sees it.
 
 ## Stage 5: checks and review
 
 1. **Scripts:** `outline.py check`, `voice_check.py` per section, `lint_canon.py`; a hygiene pass for mechanical tells (dashes, dated words) where a tool for it is at hand, never a gate.
 2. **Cross-section tics:** `tools/prose_audit.py tics` over every drafted section so far, for house formulas that only show across sections (the watch words in `style/tics.toml`, repeated four-word phrases, the short closing sentences). A new formula found here goes into `tics.toml`.
 3. **Fact audit:** every checkable statement in the prose (dates, numbers, places, objects, who was where) is traced to `research.md` or canon; anything untraced is sourced or cut.
-4. **Fresh-context review** (root `AGENTS.md`): a separate reviewer gets only the blind packet, meaning the prose, the canon passages it rests on, the rules and the unsaid lines, never the drafting notes. It covers consistency (dates, identities, knowledge, protected mysteries), literary effect (agency, motive, conflict, viewpoint, clarity) and leaks of the unsaid. Every check returns verbatim quotes with a proposed cut or change, or says it searched and found nothing.
+4. **Fresh-context review** (root `AGENTS.md`), Pass A and Pass B as in Stage 4 over the whole section before G4. Pass A: a separate reviewer gets only the blind packet, meaning the prose, the canon passages it rests on, the rules and the unsaid lines, never the drafting notes. It covers consistency (dates, identities, knowledge, protected mysteries), literary effect (agency, motive, conflict, viewpoint, clarity) and leaks of the unsaid. Every check returns verbatim quotes with a proposed cut or change, or says it searched and found nothing.
 5. **One consolidated fix list,** applied; the scripts run again.
 
 ## Stage 6: the lock

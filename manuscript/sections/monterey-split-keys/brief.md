@@ -120,7 +120,7 @@ Ages in each year of the span (born from `canon_facts.toml`; "c." where canon ha
 | Person | ID | Born | 1844 | 1845 | 1846 | 1847 | Notes |
 |---|---|---|---|---|---|---|---|
 | Elias Thorne | CT-ELIAS | c. 1824 | 20 | 21 | 22 | 23 | POV |
-| Caleb Vance | CT-CALEB | c. 1817 (not in facts, see Q5) | 27 | 28 | 29 | 30 | POV; at Sutter's Fort autumn 1844 to late 1845 |
+| Caleb Vance | CT-CALEB | c. 1816 (CR-108-R4 T1, author 14 Dec; was c. 1817 in Q5) | 28 | 29 | 30 | 31 | POV; at Sutter's Fort autumn 1844 to late 1845 |
 | José Castro | CT-CASTRO | c. 1808 | 36 | 37 | 38 | 39 | patron from La Brea; pinned at Sonoma 6 Nov 1845 |
 | Juan Bautista Alvarado | CT-ALVARADO | 1809 | 35 | 36 | 37 | 38 | godfather; sells the Mariposa 10 Feb 1847 |
 | Pío Pico | CT-PIO-PICO | 1801 | 43 | 44 | 45 | 46 | governor from Feb 1845; Carquinez grant |
@@ -205,4 +205,12 @@ Drafted with Stage 2 and decided at G4, under the threshold rule (PROCEDURE.md).
 - **Hipólito Salazar is not registered** and is not named: the Taos court has the Colonel hanged "beside five other men", so no reader takes him for Captain Salazar of the Jornada.
 - **Zero-sum rebalance:** 25 scenes become 23 and about 15,350 words; the section does not pass 16,000. The Carquinez bridge is cut (its two beats open `the-interpreter`), and so is Caleb's ridge (the glass opens `san-juan`; Carson's face is kept for the first camp). The fort is one morning, 18 November 1844; Santa Clara opens after the signing; the gulch enters late; the mercy plays only Alvarado's table; `different-doors` carries Stockton's acceptance so the gate opens in human tension.
 - **Stage 3 checks the author named:** Frémont's whereabouts on 4 July 1846 against L268's salute at Sutter's Fort; the clock from Stockton's command to the gate; where Sutter was released and so where Alvarado's table stands; whether Alvarado was at Sonoma on 6 November 1845; Bandini at the floor; the Chronicler's sources, real texts kept apart from the Republic's own papers.
+
+## 9. Decided at G3 (author, 14 December 2026, 13:22)
+
+- **Length:** the section's ceiling is about **17,000** words (was 16,000). Chapter 1 keeps r2's length (about 4,060 words, with seven introductions and the whole road north); chapters 2–6 stay within about 10% of their G2 targets, for a section of about 16,500–17,000.
+- **Method, from chapter 2 on** (`PROCEDURE.md`, Stage 4): each scene's packet lists the reader's first appearances and an entry bridge; targets are a soft band of ±20%, and no first-mention introduction, POV anchor or geographic transition is cut to meet one; every chapter gets Pass A (canon and craft) and Pass B (the blind reader, `manuscript/review/blind-reader.md`) before the author reads it.
+- **La Brea:** Elias crossing the lower ford beside the abandoned ox-cart is kept.
+- **CR-108-R4:** Caleb born c. 1816 (T1, Case A2); Bandini at the floor with a voice and no vote (A9); Castro "does not refuse him leave … and Frémont takes it for leave" (L248, R-23); D4 needs no canon change (R-26).
+- **r2 fixes:** "In August" dropped from the fort scene (the passport ends at Altar in August 1844, so Monterey falls in late summer); the clause about what boys told Castro that afternoon cut from La Brea (Elias could not know it).
 

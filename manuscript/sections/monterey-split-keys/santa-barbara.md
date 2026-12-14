@@ -19,7 +19,7 @@ build: Enters on the accusations already flying across the floor. Particulars: t
 unsaid: that he is wrong to do it
 weight: set-piece
 target: 1000
-note: The first failed proof (CR-111 H-1, H-29). The tally stays a figure in his hand, never read out as a schedule (brief §2). He has been the Carquinez district's delegate since the elections (CR-111 §A1). D2 (author, 14 Dec): Bandini sits as a San Diego delegate and the council's proposer (his motion of 2 March, CR-108 D-44), no longer Pico's secretary; he copied out the San Fernando treaty in 1845, so he has seen Elias once before. Registry ID to come with CR-108-R4 (named in CR-108).
+note: The first failed proof (CR-111 H-1, H-29). The tally stays a figure in his hand, never read out as a schedule (brief §2). He has been the Carquinez district's delegate since the elections (CR-111 §A1). D2 (author, 14 Dec; his seat settled at G3, CR-108-R4 A9): Bandini sits as a San Diego assemblyman with a voice and no vote, the council's proposer (his motion of 2 March, CR-108 D-44), no longer Pico's secretary; he copied out the San Fernando treaty in 1845, so he has seen Elias once before. Registry ID to come with CR-108-R4 (named in CR-108).
 status: stub
 -->
 
