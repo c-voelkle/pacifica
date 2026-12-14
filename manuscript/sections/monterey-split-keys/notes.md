@@ -279,3 +279,4 @@ Pass A and Pass B on r1; one revision:
 - Chapter 6: the author's last edit in the r4 doc, "Caleb knew enough of it for the day of the month", is in the repo text.
 - CR-108-R4 revision 6: the A5 rule approved as written; every drafter-PROPOSED item approved (the ten IDs and their descriptions, McKinley of L232 and L484 one man, the serape, the Leese and release readings) (R-29); L232's "at Santa Barbara" dropped, new A12 (R-31); A6 folded in now on Cleland, *Pathfinders* (1929), Appendix, page to confirm (R-32); the OPEN items stay open (R-30); the 1.1.1 edit approved (R-28).
 - Remaining before the lock: the author's pointers on chapters 10 and 11 (15 December), then the whole-section Pass A and Pass B and the G4 doc.
+- Author, 23:36: the gate's authority settled: four of de la Torre's lancers as escort, the seven in Elias's hands by Castro's order, Caleb "had asked to come along, and Elias had let him."
