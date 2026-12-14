@@ -64,7 +64,7 @@ status: drafted
 
 The alcalde's register of oaths for July 1846 lies in this archive beside a letter written at Sutter's Fort on the fifth by a man in Frémont's following. He describes the salute his company fired at noon on the Fourth for the independence of the United States. Caleb Vance's name stands first in the register under the same date. I set the two entries side by side and add only that the two friends, a year apart, became Californians by different doors: one knelt and was not sure, the other would not kneel and was.
 
-While the ink dried in both papers, two foreign navies entered Monterey Bay expecting Mexico and found a six-week-old republic instead. Commodore Sloat arrived in the *Savannah* with orders for a Mexican war, remembered Commodore Jones's mistake of 1842, kept his guns in sight, and wrote to Washington. The British offered no more shelter. Pío Pico sounded out the captain of HMS *Juno* on the second, careful not to cross the convention's bar against a protectorate, and pressed Admiral Seymour when the *Collingwood* anchored on the sixteenth, only to learn that London had already ruled a protectorate out of the question. Without a patron, Monterey dealt with Commodore Stockton when he relieved an ailing Sloat in the last week of July. His ships could buy provisions in Californian ports if he seized none, and as the bargain's first test an order went up the Sacramento to trade Vallejo's party for the seven Olompali Bears.
+While the ink dried in both papers, two foreign navies entered Monterey Bay expecting Mexico and found a six-week-old republic instead. Commodore Sloat arrived in the *Savannah* with orders for a Mexican war, remembered Commodore Jones's mistake of 1842, kept his guns in sight, and wrote to Washington. The British offered no more shelter. Pío Pico sounded out the captain of HMS *Juno* on the second, and pressed Admiral Seymour when the *Collingwood* anchored on the sixteenth, only to learn that London had already ruled a protectorate out of the question. Without a patron, Monterey dealt with Commodore Stockton when he relieved an ailing Sloat in the last week of July. His ships could buy provisions in Californian ports if he seized none, and as the bargain's first test an order went up the Sacramento to trade Vallejo's party for the seven Olompali Bears.
 
 § the-gate · elias · 1846-08-02
 <!--
@@ -121,13 +121,12 @@ mentioned: CT-ELIAS, CT-CASTRO, CT-ANDRES-PICO, CT-KIT-CARSON, CT-KEARNY, CT-FRE
 turn: The critics' charge dies at San Pasqual by Andrés Pico's lances, not by any answer of Elias's.
 synopsis: From August to January every week without a battle keeps the ports Californian and the customs collected, and at home it looks like feeding the enemy: the families of the Olompali dead and the younger officers of Castro's staff say so, and Elias, who cannot answer without giving the plan away, takes it in silence for five months. Andrés Pico's lancers beat Kearny at San Pasqual, Carson among the beaten; at Cahuenga on 13 January Frémont signs to get his battalion out, and the amnesty the Olompali families never forgive. A month later Frémont marches out by the southern road, and a carpenter of Sutter's goes with him.
 reveals: alternate history: the war is decided by Californio lances, and the standstill holds in writing until Washington answers
-build: Enters on a petition from the Olompali families. Particulars: the lance at San Pasqual; the terms at Cahuenga. Stops on Frémont marching out by the southern road. (r4, author: Marshall and the sawmill cut from the page; the plant `no-sawmill` waits on the author, see notes.)
+build: Enters on a petition from the Olompali families. Particulars: the lance at San Pasqual; the terms at Cahuenga. Stops on Frémont marching out by the southern road. (r4, author, 23:01: Marshall and the sawmill stay off the page; "Sutter began no sawmill" would be metacommentary on our timeline, and without the discovery the Chronicler would not name Marshall. Canon L281 is unchanged as event.)
 unsaid: what the five months cost Elias
 weight: bridge
 target: 250
 kind: bridge
 cites: the Olompali families' complaints (Stage 3 to find the paper); Andrés Pico's report of San Pasqual; the articles signed at Cahuenga, 13 January 1847; the battalion's roll
-plants: no-sawmill
 note: Marshall in one tight phrase (Q6); it sets up 1.1.3. No Larkin memorandum, no Lexington (brief §2, Q1, Q6).
 status: drafted
 -->
@@ -159,7 +158,7 @@ Elias was going down the table with the jug when the joke landed, and the whole 
 
 It was February, a week after Alvarado had signed the deed on the fourteenth, and the table was the one in Monterey where Elias had sat at the foot the November before last. The guests were men of the town, a merchant or two, an officer, Hartnell at the far end. They had heard already, most of them, and they wanted to hear Alvarado tell it.
 
-He told it well. Before Frémont marched out of the country he had left three thousand dollars with Larkin to buy him land near San José against the day he came back. All the good farms near San José were spoken for, and Alvarado had said, as a kindness to an old friend, that he had ten leagues in the foothills of the Sierra he could let go, a little far from San José, a little far from anywhere, with Indians on it and a river nobody had measured, no good for cattle and too far from the coast to sell hides. Larkin had bought it. Frémont had marched out down the southern road without ever knowing what he owned.
+He told it well. Before Frémont marched out of the country he had left three thousand dollars with Larkin to buy him land near San José against the day he came back. All the good farms near San José were spoken for, and Alvarado had said, as a kindness to an old friend, that he had ten leagues in the foothills of the Sierra he could let go, a little far from San José, a little far from anywhere, with Indians on it and a river nobody had measured, no good for cattle and too far from the coast to sell hides. Larkin had bought it, and the captain was already past San Diego before anybody could tell him where his cow was going to graze.
 
 The table laughed again. Elias filled the merchant's glass, and the officer's, and came to his godfather's.
 
