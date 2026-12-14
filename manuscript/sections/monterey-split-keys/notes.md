@@ -208,3 +208,4 @@ Pass A and Pass B on r1; one revision:
 - **Voters (A):** "a score of rancheros", Castro's man for a new district (no workmen of Caleb's: the Native franchise is OPEN).
 - **Craft (A, B):** POV anchors at both scene openings; "Vallejo rode home"; "what had been agreed in the night" (Castro was not there); the "He knew" triad, the boat simile, "good hand" (×3), "the way he had said", "at the foot of the table", "since ten / at ten", the essay close on the missing record, "rumor".
 - **Length:** about 2,130 words against 2,150: floor 990, night room 660, Pentecost 480.
+- Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 11 · Santa Barbara (r2)", https://claude.ai/artifact/LqR3hymhXGDEKNwapGUR9u (project a0a0279f-df7c-4058-8a51-e3dd09b92e2c, body 980357be-1929).
