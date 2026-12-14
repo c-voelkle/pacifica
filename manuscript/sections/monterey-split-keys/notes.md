@@ -195,3 +195,16 @@ New to the reader: the convention (Bandini's council, thirty-two delegates, nort
 Entry bridges: `the-floor` enters on the accusations; the reason for Elias's overreach (Frémont on the Oregon road, the squadron at Mazatlán, four days of the same quarrels) and Alvarado's rule (chapter 9) are given before he stands. `the-night-room` enters on Alvarado's first sentence. `pentecost` enters on the journal.
 
 Inventions flagged for Pass A: the twenty-three voters of the strait; Elias coming down by sea; Pico's line to Don Pablo; the key laid on the table as the image of the split; the time of the morning session; Vallejo receiving the Bears in his library (canon: in his own house).
+
+### Chapter 5, `santa-barbara`, r1 → r2 (14 December 2026)
+
+Pass A and Pass B on r1; one revision:
+- **The split keys are Elias's (A, must):** two keys drawn in the margin of Hartnell's copy, and the floor sentence ends "Divide it by law, or by July there will be nothing to divide"; in the night Don Pablo reads the margin before laying down his own key. Nobody says whose idea it was.
+- **Why the convention (A, B):** one paragraph: Bandini's motion, Gavilan, Pico's decree, the equal benches, to decide whether California could stand as a country. The Republic proclaimed by name at Pentecost.
+- **Vallejo (A, B):** his terms in full (languages, civil citizenship with religious liberty, jury, habeas corpus, commerce with Washington); annexation is what he cannot have, which is why he signs last and reluctant (and squares chapter 9).
+- **The logic of the floor (B):** the captain now makes the money argument, the southern answer is the English; the English vice-consul set up; the squadron "in Larkin's packets"; San Pedro as the south's landing implied by "every ship pays at Monterey".
+- **Contradictions fixed (B):** the rule taught "in a yard"; Pico's blank look "in a riverbed"; "as Gantt's men had taken up Pico's word"; Providencia unnamed ("the riverbed below Los Angeles"); the compact "made by the convention the day before there was a Republic"; Sonoma's barracks "empty"; Vallejo "in his sala" (Bancroft V, p. 112).
+- **Glosses (B):** Don Pablo; Andrés Pico; the Cosumnes "below Sutter's"; Solano came down in Vallejo's company; the tolls on Elias's own crossing written to the Suisun.
+- **Voters (A):** "a score of rancheros", Castro's man for a new district (no workmen of Caleb's: the Native franchise is OPEN).
+- **Craft (A, B):** POV anchors at both scene openings; "Vallejo rode home"; "what had been agreed in the night" (Castro was not there); the "He knew" triad, the boat simile, "good hand" (×3), "the way he had said", "at the foot of the table", "since ten / at ten", the essay close on the missing record, "rumor".
+- **Length:** about 2,130 words against 2,150: floor 990, night room 660, Pentecost 480.
