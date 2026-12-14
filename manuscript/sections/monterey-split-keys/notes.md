@@ -266,3 +266,10 @@ Pass A and Pass B on r1; one revision:
 - Pronoun after the cut of "Beaubien could.": "Beaubien had come to New Mexico…" (the "He" had nobody to point to).
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 12 · The Gate (r4)", https://claude.ai/artifact/FvoTJefQF6wY9wkjANGzRj (project 78e2fd32-64a6-4c6e-a1cd-c9f1b3f27be6, body 8590ad67-0ca0). Replies to every thread are in the r3 doc.
 - **Answered (author, 23:01):** (1) Marshall and "no sawmill" stay off the page: metacommentary on our timeline, and without the discovery the Chronicler would not name Marshall. The `no-sawmill` plant is removed from `five-months`; canon L281 stands as event, unspoken. (2) The convention's bar against a protectorate is cut from the July paragraph ("sounded out the captain of HMS *Juno* on the second, and pressed Admiral Seymour…"). (3) The Mariposa: "Larkin had bought it, and the captain was already past San Diego before anybody could tell him where his cow was going to graze." Chapter 12 closed at r4.
+
+### Chapter 6, r5 (14 December 2026, the author's round of 23:08–23:14 on the r4 doc)
+
+- Direct edits taken: "as he nodded to his own officers"; Elias's signature ("The letters were clean and even … nothing in it looked like the smoke under the apple trees").
+- `different-doors` opens on the author's two sentences (the salute at noon, a hundred and eighty miles up the Sacramento; "two claims to the same country dated to the hour"); canon's two-doors line kept after a semicolon, flagged in the thread.
+- `five-months` first paragraph is the author's text (Castro's reply "polite and empty"; the squadron waiting on Monterey's beef and water).
+- Asked in chat: on whose authority Caleb brings the seven up from the landing (answered in chat; a clause proposed).

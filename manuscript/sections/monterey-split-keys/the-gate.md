@@ -5,7 +5,7 @@ turn = """The apprenticeship ends: Elias has bought the Republic its standstill,
 canon = ["CR-028", "CR-066", "CR-097", "CR-108", "CR-110", "CR-111", "CR-112"]
 mode = "mixed"
 mode_note = "Caleb's oath is his, and Elias carries the gate and the Mariposa; the Chronicler compresses Sloat, the Juno, Seymour, Stockton, San Pasqual and Cahuenga (brief §2), and closes Delorme at Taos, where nobody in the book is present."
-draft = "r4"
+draft = "r5"
 +++
 
 § the-oath · caleb · 1846-07-04
@@ -29,7 +29,7 @@ For ten days Caleb had waited for him to say something about the last twenty yar
 
 Two nights out from Monterey, over a cold fire, Elias had spoken of the report he had written for Castro, where he had stood on the shelf and where de la Torre's lancers had come round the house, and stopped there. Caleb had watched him across the coals. At first he had thought Elias was only keeping quiet about those twenty yards, as men kept quiet after a bad day. Then Elias had reached for his tin cup with a steady hand and started talking about the tide at Carquinez, and Caleb had not been so sure. In the dim light of the embers he looked like a man who was leaving nothing out because there was nothing there. In the morning, riding through the fog, Caleb could not tell the one from the other, and did not ask.
 
-The alcalde's office at Monterey was a small cool room off the plaza that smelled of ink and old tallow, with a crucifix on the plaster and a big book open on the table. The alcalde was a stout man in a black coat who had been told they were coming and did not like it, by his face. Castro was there already, standing by the window in his uniform, and he nodded to Caleb once, the way he nodded to his own officers.
+The alcalde's office at Monterey was a small cool room off the plaza that smelled of ink and old tallow, with a crucifix on the plaster and a big book open on the table. The alcalde was a stout man in a black coat who had been told they were coming and did not like it, by his face. Castro was there already, standing by the window in his uniform, and he nodded to Caleb once, as he nodded to his own officers.
 
 Elias laid a paper on the table. It was the clause the executive council at Monterey had passed at the end of June, printed in both languages, one above the other. The alcalde read the Spanish, and then he read the English, slowly, moving his lips, to see whether it said the same thing. Any foreigner resident in the country who had borne arms for the Republic in the present year might take the civil oath at once, before any alcalde, and be a citizen from that hour.
 
@@ -39,7 +39,7 @@ Elias laid a paper on the table. It was the clause the executive council at Mont
 
 The alcalde dipped his pen, wrote *4 de julio de 1846* at the head of the fresh page and three lines of Spanish beneath it, and turned the book round. Caleb knew enough for the day of the month. The alcalde read the oath off a card in an English he had clearly learned from the card. Caleb swore to bear true allegiance to the Republic of California and to keep its laws. Nobody asked him to kneel, or what church he went to, and there was no water anywhere about. He had stood at the back of San Carlos the summer before with his hat in his hand and told Elias at the door that one of them had better stay a foreigner. That had been with water and Latin and a priest. This was a card and a book, and he had paid for it at Olompali already.
 
-He signed slowly, as he did everything with a pen. The sling caught on the edge of the table, and he had to stop and lift the arm clear with his good hand, and the alcalde waited with his eyes on the ceiling. Then Castro came from the window and signed as a witness, a big quick signature with a flourish under it, and Elias signed beside him. Caleb stood over the three names together on the page for a moment. His was the worst written of the three, and it was there.
+He signed slowly, as he did everything with a pen. The sling caught on the edge of the table, and he had to stop and lift the arm clear with his good hand, and the alcalde waited with his eyes on the ceiling. Then Castro came from the window and signed as a witness, a big quick signature with a flourish under it, and Elias signed beside him. The letters were clean and even. In the flat light from the window it was just Elias's hand, the one that drew maps and held a cup, and nothing in it looked like the smoke under the apple trees. Caleb stood over the three names together on the page for a moment. His was the worst written of the three, and it was there.
 
 The alcalde sanded it and closed the book.
 
@@ -53,7 +53,7 @@ mentioned: CT-CALEB, CT-ELIAS, CT-FREMONT, CT-PIO-PICO, CT-SLOAT, CT-SEYMOUR, CT
 turn: Britain's refusal tells the Republic, not two months old on 16 July, that it will have no patron.
 synopsis: The same day as the oath, at Sutter's Fort, Frémont's men fire a salute for American independence; the Chronicler records that the two friends became Californians by different doors, one knelt and was not sure, the other would not kneel and was. He then compresses July: Pico's four hours aboard HMS Juno on the 2nd, Sloat's arrival and his caution, Seymour's refusal of a protectorate on the 16th, Stockton taking over from an ailing Sloat in the last week of the month. Stockton accepts Monterey's terms, his ships provisioned in Californian ports and none seized, and sends the order up the river for the Sonoma prisoners.
 reveals: alternate history: an American commodore finds the ports belong to a republic, not to Mexico, and refers it to Washington
-build: Enters on the alcalde's register beside a report of the salute at Sutter's Fort. Particulars: the two dates of 4 July set side by side; Seymour's instruction to observe the Americans. Stops on Stockton's order going up the river.
+build: Enters on the salute at Sutter's Fort at noon on the Fourth, then the register beside the letter (author, 23:14). Particulars: the two dates of 4 July set side by side; Seymour's instruction to observe the Americans. Stops on Stockton's order going up the river.
 unsaid: which door was better
 weight: bridge
 target: 250
@@ -62,7 +62,7 @@ cites: the Monterey alcalde's register of oaths, July 1846; an account of the sa
 status: drafted
 -->
 
-The alcalde's register of oaths for July 1846 lies in this archive beside a letter written at Sutter's Fort on the fifth by a man in Frémont's following. He describes the salute his company fired at noon on the Fourth for the independence of the United States. Caleb Vance's name stands first in the register under the same date. I set the two entries side by side and add only that the two friends, a year apart, became Californians by different doors: one knelt and was not sure, the other would not kneel and was.
+At noon on that same Fourth of July, a hundred and eighty miles up the Sacramento, Frémont's company fired a salute at Sutter's Fort for the independence of the United States. The letter written there the next morning lies in this archive beside Monterey's oath register, two claims to the same country dated to the hour; Caleb Vance's name stands first in the register, and I add only that the two friends, a year apart, became Californians by different doors: one knelt and was not sure, the other would not kneel and was.
 
 While the ink dried in both papers, two foreign navies entered Monterey Bay expecting Mexico and found a six-week-old republic instead. Commodore Sloat arrived in the *Savannah* with orders for a Mexican war, remembered Commodore Jones's mistake of 1842, kept his guns in sight, and wrote to Washington. The British offered no more shelter. Pío Pico sounded out the captain of HMS *Juno* on the second, and pressed Admiral Seymour when the *Collingwood* anchored on the sixteenth, only to learn that London had already ruled a protectorate out of the question. Without a patron, Monterey dealt with Commodore Stockton when he relieved an ailing Sloat in the last week of July. His ships could buy provisions in Californian ports if he seized none, and as the bargain's first test an order went up the Sacramento to trade Vallejo's party for the seven Olompali Bears.
 
@@ -131,7 +131,7 @@ note: Marshall in one tight phrase (Q6); it sets up 1.1.3. No Larkin memorandum,
 status: drafted
 -->
 
-The petition of the families of the Olompali dead, dated Monterey, 20 August 1846, asks the general to explain why the men who killed the alférez Manuel Cantúa were given back to Frémont. It is in this archive, with the general's reply, which explains nothing. From August to January every week without a battle kept the ports Californian and the customs collected, and the commodore's supply depended on Monterey's leave, but Elias could not say so, because anything said in Monterey reached the flagship within a day. For five months the families and the younger officers of Castro's staff said that Elias was feeding the enemy, and Elias let them.
+The petition of the Olompali families, dated Monterey, 20 August 1846, asks why the men who killed Manuel Cantúa were handed back to Frémont. Castro's reply lies beside it in this archive, polite and empty, because the real answer could not be written down. Every quiet week kept the ports Californian and the customs house open while the American squadron waited on Monterey's beef and water, and anything said aloud in town reached the flagship in the bay before dusk. For five months the families and Castro's younger officers said Elias was feeding the enemy, and he let them.
 
 The war ended in the south. On the sixth of December, at San Pasqual, Andrés Pico's lancers broke an American cavalry column coming in from Santa Fe under General Kearny, with Kit Carson guiding it. Cut off without support, Frémont signed terms with Andrés Pico at Cahuenga on the thirteenth of January to take his battalion out of the country. The articles gave the Bear Flag men an amnesty the Olompali families never forgave, and a month later Frémont marched out by the southern road.
 
