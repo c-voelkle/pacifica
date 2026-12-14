@@ -264,3 +264,4 @@ Pass A and Pass B on r1; one revision:
 - **Asked in the threads, open:** (1) the `no-sawmill` plant for 1.1.3, now off the page: bring Marshall back somewhere, or leave it to 1.1.3? (2) The convention's bar against a protectorate is new canon; plant it in chapter 11's settlement? (3) "marched out … by the southern road" twice in two pages.
 - Records: `five-months` and `the-taos-court` stops updated; the Mariposa's date in the record now 14 February.
 - Pronoun after the cut of "Beaubien could.": "Beaubien had come to New Mexico…" (the "He" had nobody to point to).
+- Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 12 · The Gate (r4)", https://claude.ai/artifact/FvoTJefQF6wY9wkjANGzRj (project 78e2fd32-64a6-4c6e-a1cd-c9f1b3f27be6, body 8590ad67-0ca0). Replies to every thread are in the r3 doc.
