@@ -217,3 +217,12 @@ Pass A and Pass B on r1; one revision:
 - **"The article on the English"** became "the article on the two languages".
 - **Polish:** "Every foreign ship pays its duties at Monterey … not one real of it at San Pedro"; "his secretary Victor Prudon" (and "his brother-in-law Jacob Leese", for the same register).
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 11 · Santa Barbara (r3)", https://claude.ai/artifact/GBkfmPuDkemjx84VbPjVrW (project 7af96ddf-4f7a-48c0-9cd4-dc50e60f47d7, body 520a3a5e-e612).
+- Author, 19:42: chapter 11 closed at r3. Chapter 12 begun.
+
+## Chapter 6, `the-gate` (Chapter 12 in the reader's numbering): scene packets (Stage 4)
+
+New to the reader: the executive council's service clause (a foreigner who bore arms for the Republic may swear at once); the alcalde (unnamed); Sloat, HMS *Juno*, Seymour and the *Collingwood*, Stockton (Chronicler, one clause each); Edward Kern (Frémont's man over the prisoners); the seven Olompali prisoners (held at Carquinez, known from the cold open); Kearny and San Pasqual, Cahuenga, James Marshall (Chronicler); the Mariposa grant (Micheltorena to Alvarado, 1844, ten leagues, the undertaking not to sell); Beaubien, Houghton, George Bent and Maxwell at the Taos court (Chronicler); Garrard (cited for the morning only, D6).
+
+Entry bridges: `the-oath` from Olompali (the sling; cold open) to Monterey; `different-doors` on the register; `the-gate` on the seven in a file from Carquinez (the standstill already carried by the bridge); `five-months` on the Olompali families' petition; `the-mariposa` on Elias pouring at the table (how he knows the undertaking: he put his godfather's papers in order in the autumn); `the-taos-court` on the letter read by Beaubien.
+
+Inventions flagged for Pass A: the oath's wording in English read badly by the alcalde; Kern's parole paper refused at the gate; Sutter's vaquero; the families' petition; Elias putting Alvarado's papers in order; the guests at the table.
