@@ -5,7 +5,7 @@ turn = """The apprenticeship ends: Elias has bought the Republic its standstill,
 canon = ["CR-028", "CR-066", "CR-097", "CR-108", "CR-110", "CR-111", "CR-112"]
 mode = "mixed"
 mode_note = "Caleb's oath is his, and Elias carries the gate and the Mariposa; the Chronicler compresses Sloat, the Juno, Seymour, Stockton, San Pasqual and Cahuenga (brief §2), and closes Delorme at Taos, where nobody in the book is present."
-draft = "r3"
+draft = "r4"
 +++
 
 § the-oath · caleb · 1846-07-04
@@ -23,11 +23,13 @@ note: Spine: Caleb's arm in a sling at the 4 July oath; Castro witnesses it. The
 status: drafted
 -->
 
-The shoulder took every step of the road from the strait. Caleb rode with the arm strapped across his chest in a sling Elias had cut from a flour sack, and by the third day he had learned to let the horse walk on the downgrades and to brace his feet in the stirrups when it trotted, and none of it helped. The ball had gone through the thick of the muscle on top of the shoulder at Olompali and out at the back of the blade. One of Ynitia's women had dressed it there and told him, through Elias, that he was lucky. Caleb had said he would have to take her word for it.
+The shoulder took every step of the road from the strait. Caleb rode with the arm strapped across his chest in a sling Elias had cut from a flour sack, and by the third day he had learned to let the horse walk on the downgrades and brace his feet in the stirrups when it trotted, and none of it helped. Elias rode beside him at a walk all the way and did not ask how it was. He was good about that.
 
-Elias rode beside him all the way and did not ask how it was. He was good about that.
+For ten days Caleb had waited for him to say something about the last twenty yards above the apple trees. On the open grass, after the ball took Caleb in the shoulder and put him on one knee, he had watched Elias go past him into the smoke. Every lancer who came down that hill ducked when the Bears fired out of the orchard. Elias had not ducked. He had gone straight into the smoke at a run with a look on his face Caleb had never seen in five years, not at Bexar and not on the Jornada, and at the edge of the trees a man in a linen shirt had stepped out loading a rifle. Elias had not slowed. He had put the pistol nearly against the side of the man's head and fired, and gone on into the orchard without looking down.
 
-The alcalde's office at Monterey was a whitewashed room off the plaza with a table in it, a crucifix on the wall and a big book open on the table. The alcalde was a stout man in a black coat who had been told they were coming and did not like it, by his face. Castro was there already, standing by the window in his uniform, and he nodded to Caleb once, the way he nodded to his own officers.
+Two nights out from Monterey, over a cold fire, Elias had spoken of the report he had written for Castro, where he had stood on the shelf and where de la Torre's lancers had come round the house, and stopped there. Caleb had watched him across the coals. At first he had thought Elias was only keeping quiet about those twenty yards, as men kept quiet after a bad day. Then Elias had reached for his tin cup with a steady hand and started talking about the tide at Carquinez, and Caleb had not been so sure. In the dim light of the embers he looked like a man who was leaving nothing out because there was nothing there. In the morning, riding through the fog, Caleb could not tell the one from the other, and did not ask.
+
+The alcalde's office at Monterey was a small cool room off the plaza that smelled of ink and old tallow, with a crucifix on the plaster and a big book open on the table. The alcalde was a stout man in a black coat who had been told they were coming and did not like it, by his face. Castro was there already, standing by the window in his uniform, and he nodded to Caleb once, the way he nodded to his own officers.
 
 Elias laid a paper on the table. It was the clause the executive council at Monterey had passed at the end of June, printed in both languages, one above the other. The alcalde read the Spanish, and then he read the English, slowly, moving his lips, to see whether it said the same thing. Any foreigner resident in the country who had borne arms for the Republic in the present year might take the civil oath at once, before any alcalde, and be a citizen from that hour.
 
@@ -35,13 +37,13 @@ Elias laid a paper on the table. It was the clause the executive council at Mont
 
 "Yes," Elias said.
 
-The alcalde turned the book round. He had the oath written out on a card, and he read it to Caleb in an English he had plainly learned from the card. Caleb swore to bear true allegiance to the Republic of California and to keep its laws. Nobody asked him to kneel, or what church he went to, and there was no water anywhere about. He had stood at the back of San Carlos the summer before with his hat in his hand and told Elias at the door that one of them had better stay a foreigner. That had been with water and Latin and a priest. This was a card and a book, and he had paid for it at Olompali already.
+The alcalde dipped his pen, wrote *4 de julio de 1846* at the head of the fresh page and three lines of Spanish beneath it, and turned the book round. Caleb knew enough for the day of the month. The alcalde read the oath off a card in an English he had clearly learned from the card. Caleb swore to bear true allegiance to the Republic of California and to keep its laws. Nobody asked him to kneel, or what church he went to, and there was no water anywhere about. He had stood at the back of San Carlos the summer before with his hat in his hand and told Elias at the door that one of them had better stay a foreigner. That had been with water and Latin and a priest. This was a card and a book, and he had paid for it at Olompali already.
 
 He signed slowly, as he did everything with a pen. The sling caught on the edge of the table, and he had to stop and lift the arm clear with his good hand, and the alcalde waited with his eyes on the ceiling. Then Castro came from the window and signed as a witness, a big quick signature with a flourish under it, and Elias signed beside him. Caleb stood over the three names together on the page for a moment. His was the worst written of the three, and it was there.
 
 The alcalde sanded it and closed the book.
 
-Outside the sun was on the plaza and a cart was going by with hides. Caleb stood in the door of the office and found he was still holding his hat. He put it on with his good hand, keeping the other still.
+Outside the sun was on the plaza and a cart was going by with hides. Elias paused on the step and looked down the street toward the customs house, already on to the next thing. Caleb stood in the door of the office and found he was still holding his hat. He put it on with his good hand, keeping the other still.
 
 § different-doors · chronicler · 1846-07-02/1846-07-31
 <!--
@@ -62,7 +64,7 @@ status: drafted
 
 The alcalde's register of oaths for July 1846 lies in this archive beside a letter written at Sutter's Fort on the fifth by a man in Frémont's following. He describes the salute his company fired at noon on the Fourth for the independence of the United States. Caleb Vance's name stands first in the register under the same date. I set the two entries side by side and add only that the two friends, a year apart, became Californians by different doors: one knelt and was not sure, the other would not kneel and was.
 
-July went quickly. On the second, Pío Pico spent four hours aboard HMS *Juno*, asking her captain for help and stopping short of a protectorate. Commodore Sloat came into Monterey Bay in the *Savannah* with orders written for a war against Mexico, and found a government telling him that its ports were no longer Mexico's. He remembered Commodore Jones, who had seized Monterey in 1842 by mistake and had to give it back. He kept his guns in sight and wrote to Washington. On the sixteenth the British admiral, Seymour, came in aboard the *Collingwood*, and Pico asked him for protection. Seymour's only instruction on California was to observe the Americans, and London had already called a protectorate entirely out of the question; he declined, and the Republic, not two months old, learned that it would have no patron. In the last week of the month Commodore Stockton took over from an ailing Sloat. He accepted Monterey's terms, that his ships might buy provisions in Californian ports and seize none, and he sent an order up the river for the prisoners at Sutter's Fort. Frémont would give them up for the seven Bears taken at Olompali and not for fewer.
+While the ink dried in both papers, two foreign navies entered Monterey Bay expecting Mexico and found a six-week-old republic instead. Commodore Sloat arrived in the *Savannah* with orders for a Mexican war, remembered Commodore Jones's mistake of 1842, kept his guns in sight, and wrote to Washington. The British offered no more shelter. Pío Pico sounded out the captain of HMS *Juno* on the second, careful not to cross the convention's bar against a protectorate, and pressed Admiral Seymour when the *Collingwood* anchored on the sixteenth, only to learn that London had already ruled a protectorate out of the question. Without a patron, Monterey dealt with Commodore Stockton when he relieved an ailing Sloat in the last week of July. His ships could buy provisions in Californian ports if he seized none, and as the bargain's first test an order went up the Sacramento to trade Vallejo's party for the seven Olompali Bears.
 
 § the-gate · elias · 1846-08-02
 <!--
@@ -105,9 +107,9 @@ Kern folded the parole in half and put it in his coat. Then he walked down past 
 
 Elias went in through the gate to the bench. Salvador Vallejo got up first, and then Prudon, and then Leese, who said in English that he was obliged to him, and Elias said that he was welcome. Vallejo got up last. He looked at Elias for a moment, the same look he had worn across his library table at Sonoma, and then he walked past him to the gate without a word, with his hands at his sides, and Elias let him go by.
 
-At the gate the two files passed each other, the four going out and the seven going in. Nobody spoke. One of the seven, a man with a bandaged hand, stared at Caleb as he passed him, and Caleb stared back until he was through the gate.
+At the gate the two files passed each other in silence, the four going out and the seven going in. One of the seven, a man with a bandaged hand, checked his step as he came abreast of Elias and stared straight into his face until he was inside the wall. Elias met his eyes and could not place him. Beside the gatepost, Caleb watched the man go past, then glanced briefly at Elias.
 
-Sutter took his hand off the post. He said to Elias in French, under his breath, that Frémont would not forgive him for the letters, and Elias said he knew. Sutter said it had been worth it, and went back into his fort.
+Sutter took his hand off the post. He said in French, under his breath, that Frémont would not forgive him for the letters, and Elias said he knew. Sutter said it had been worth it, and went back into his fort.
 
 Sutter's vaquero had horses waiting below the gate. Vallejo mounted without help. He sat a moment in the saddle, looking back once at the gate, and at Elias in it, and then he turned the horse's head west, toward Sonoma, where Frémont's men had taken his horses and his cattle and the stores out of his house, and rode.
 
@@ -119,7 +121,7 @@ mentioned: CT-ELIAS, CT-CASTRO, CT-ANDRES-PICO, CT-KIT-CARSON, CT-KEARNY, CT-FRE
 turn: The critics' charge dies at San Pasqual by Andrés Pico's lances, not by any answer of Elias's.
 synopsis: From August to January every week without a battle keeps the ports Californian and the customs collected, and at home it looks like feeding the enemy: the families of the Olompali dead and the younger officers of Castro's staff say so, and Elias, who cannot answer without giving the plan away, takes it in silence for five months. Andrés Pico's lancers beat Kearny at San Pasqual, Carson among the beaten; at Cahuenga on 13 January Frémont signs to get his battalion out, and the amnesty the Olompali families never forgive. A month later Frémont marches out by the southern road, and a carpenter of Sutter's goes with him.
 reveals: alternate history: the war is decided by Californio lances, and the standstill holds in writing until Washington answers
-build: Enters on a petition from the Olompali families. Particulars: the lance at San Pasqual; the terms at Cahuenga; Marshall's name in the battalion's roll. Stops on Sutter's fort with no sawmill begun.
+build: Enters on a petition from the Olompali families. Particulars: the lance at San Pasqual; the terms at Cahuenga. Stops on Frémont marching out by the southern road. (r4, author: Marshall and the sawmill cut from the page; the plant `no-sawmill` waits on the author, see notes.)
 unsaid: what the five months cost Elias
 weight: bridge
 target: 250
@@ -132,7 +134,7 @@ status: drafted
 
 The petition of the families of the Olompali dead, dated Monterey, 20 August 1846, asks the general to explain why the men who killed the alférez Manuel Cantúa were given back to Frémont. It is in this archive, with the general's reply, which explains nothing. From August to January every week without a battle kept the ports Californian and the customs collected, and the commodore's supply depended on Monterey's leave, but Elias could not say so, because anything said in Monterey reached the flagship within a day. For five months the families and the younger officers of Castro's staff said that Elias was feeding the enemy, and Elias let them.
 
-The answer came from the south. On 6 December, at San Pasqual, the lancers of Pico's brother Andrés met General Kearny's dragoons, come overland from Santa Fe to take a country Washington still believed was Mexico's, and beat them; Kit Carson, who was guiding Kearny, was among the beaten. On 13 January, at Cahuenga, Frémont, cut off and acting on his own authority, signed terms with Andrés Pico to get his battalion out of the country. The Bear Flag men among them received an amnesty that the Olompali families never forgave. A month later Frémont marched out by the southern road. On the battalion's roll, among the men who went with him, is a carpenter of Sutter's named James Marshall, and that year Sutter began no sawmill.
+The war ended in the south. On the sixth of December, at San Pasqual, Andrés Pico's lancers broke an American cavalry column coming in from Santa Fe under General Kearny, with Kit Carson guiding it. Cut off without support, Frémont signed terms with Andrés Pico at Cahuenga on the thirteenth of January to take his battalion out of the country. The articles gave the Bear Flag men an amnesty the Olompali families never forgave, and a month later Frémont marched out by the southern road.
 
 § the-mariposa · elias · 1847-02
 <!--
@@ -142,7 +144,7 @@ mentioned: CT-THOMAS-LARKIN, CT-FREMONT
 turn: Elias hears his godfather laugh about selling what he undertook never to sell, and says nothing.
 synopsis: Alvarado tells the sale of the Mariposa as a joke at the loser's expense: Larkin came with $3,000 of Frémont's money, meant for land near San José, and went away with ten leagues in the foothills that a governor gave Alvarado in 1844 on his undertaking never to sell. The table laughs. Elias, who knows what the grantee undertook, laughs with them and does not look at his godfather.
 reveals: character: Alvarado breaks an undertaking lightly when creditors press, and makes a joke of it
-build: Enters on Elias pouring for the table as the joke lands, the table already laughing. Particulars: the $3,000 named; the deed's date, 10 February; Elias's glass refilled by the man who sold it. Stops on Elias still laughing a beat after the others.
+build: Enters on Elias pouring for the table as the joke lands, the table already laughing. Particulars: the $3,000 named; the deed's date, 14 February (Miller; R4 A11); Elias's glass refilled by the man who sold it. Stops on Elias still laughing a beat after the others.
 unsaid: that Alvarado broke his word
 weight: scene
 target: 450
@@ -157,11 +159,11 @@ Elias was going down the table with the jug when the joke landed, and the whole 
 
 It was February, a week after Alvarado had signed the deed on the fourteenth, and the table was the one in Monterey where Elias had sat at the foot the November before last. The guests were men of the town, a merchant or two, an officer, Hartnell at the far end. They had heard already, most of them, and they wanted to hear Alvarado tell it.
 
-He told it well. Larkin had come to the house with the money in a bag and Frémont's letter in his pocket, and had looked at the farms near San José, and they were all spoken for; and Alvarado had said, as a kindness to an old friend, that he had ten leagues in the foothills of the Sierra that he could let go, a little far from San José, a little far from anywhere, with the Indians on it who had always been on it and a river nobody had measured. Larkin had bought it. The captain, who had wanted a cow and a view, now owned the Mariposa, and had marched out of the country before anybody could tell him.
+He told it well. Before Frémont marched out of the country he had left three thousand dollars with Larkin to buy him land near San José against the day he came back. All the good farms near San José were spoken for, and Alvarado had said, as a kindness to an old friend, that he had ten leagues in the foothills of the Sierra he could let go, a little far from San José, a little far from anywhere, with Indians on it and a river nobody had measured, no good for cattle and too far from the coast to sell hides. Larkin had bought it. Frémont had marched out down the southern road without ever knowing what he owned.
 
 The table laughed again. Elias filled the merchant's glass, and the officer's, and came to his godfather's.
 
-He knew the Mariposa. In the autumn Alvarado had given him a chest of papers to put in order against the creditors, and the grant had been in it, with the old governor Micheltorena's signature and the date in 1844, ten square leagues, and under them, in a clerk's hand, the grantee's undertaking that he would never sell or alienate it. Elias had gone through it twice, as he went through everything, and folded it back into its cover and put it with the others.
+He knew the Mariposa. In the autumn Alvarado had given him a chest of papers to put in order against his creditors, and the grant had been in it, ten square leagues under a written undertaking never to sell or alienate it. For five months Elias had held his tongue in Monterey while the Olompali families cursed him for letting Frémont's men go, and Andrés Pico's lancers had bled at San Pasqual to get the captain out of California. Now his godfather had handed the man ten square leagues of the Republic for three thousand dollars to quiet his creditors, giving Frémont a deed and a reason to come back, and had sold it without once riding up to see what lay in those hills or the river he had let go.
 
 Alvarado took the jug out of his hand and filled Elias's glass himself, to the brim, as he had done once before at this table.
 
@@ -177,7 +179,7 @@ mentioned: CT-FRENCH-MENTOR, CT-KIT-CARSON, CT-ELIAS, Charles Bent, Charles Beau
 turn: The court reads California into a Taos rising and hangs Elias's teacher; the Republic's part stays as unproven as the letter.
 synopsis: On 19 January the Taos rising kills Governor Bent in his house; Carson's wife escapes through an adobe wall. In April a court sits with Beaubien, whose son the rising killed, as a judge, and convicts the old Frenchman, a Mexican citizen, of treason against the United States on a letter in French that Beaubien reads to the court. He is hanged outside the Taos jail on 9 April beside five other men. What he did in January is never established, and whether the example of Elias's Republic helped to hang his teacher is as unproven as the letter.
 reveals: institutions: an occupying court tries a citizen of the occupied country for treason under a flag months old
-build: Enters on the letter as Beaubien read it to the court. Particulars: Beaubien reading it aloud; the gallows outside the Taos jail, six men on the board; the Plutarch's second volume, scattered with his library. Stops on the field past the jail, and on not knowing.
+build: Enters on the letter as Beaubien read it to the court. Particulars: Beaubien reading it aloud; the gallows outside the Taos jail, six men on the board; the Plutarch's second volume, scattered with his library. Stops on the Colonel's Plutarch on the archivist's table and on not knowing (r4, author: the last sentence on the gallows and the fields cut; the Colonel named Achille Delorme at the verdict).
 unsaid: what the Colonel did that January
 weight: scene
 cites: the Taos court's record of April 1847; the French letter, in a clerk's English; Lewis Garrard's account of the morning of 9 April; the Dacier Plutarch, volume II, accessioned 1931
@@ -187,10 +189,10 @@ note: The section ends here (brief §2). The man convicted of treason beside him
 status: drafted
 -->
 
-The letter Charles Beaubien read to the court at Taos in April 1847 was in French, and nobody else on the bench could read it. Beaubien could. He had come to New Mexico from Canada as a young man, and in the January rising against the American occupation the rebels had killed his son Narciso in the governor's house, where the young man was hidden under straw in a stable trough. The governor himself, Charles Bent, had been killed in the same house on the nineteenth, while the women and children broke out through an adobe wall into the next yard, Kit Carson's wife among them. The other judge was the dead governor's friend. The governor's brother was foreman of the jury, and Lucien Maxwell, who rode with Carson and had married Beaubien's daughter, sat on it.
+The letter Charles Beaubien read to the court at Taos in April 1847 was in French, and nobody else on the bench could read it. He had come to New Mexico from Canada as a young man, and in the January rising against the American occupation the rebels had killed his son Narciso in the governor's house, where the young man was hidden under straw in a stable trough. The governor himself, Charles Bent, had been killed in the same house on the nineteenth, while the women and children broke out through an adobe wall into the next yard, Kit Carson's wife among them. The other judge was the dead governor's friend. The governor's brother was foreman of the jury, and Lucien Maxwell, who rode with Carson and had married Beaubien's daughter, sat on it.
 
-They convicted the Colonel, a Mexican citizen, of treason against the United States under a flag some months old, on a letter that Beaubien read aloud and gave the meaning of. The clerk's English of it is in this archive. I have read it many times, and it will bear the court's meaning and several others. Lewis Garrard, the young man from Cincinnati whose account of that spring is the best we have, was not at the sitting and does not record it.
+They convicted one Achille Delorme, a Mexican citizen, of treason against the United States under a flag some months old, on a letter that Beaubien read aloud and gave the meaning of. The clerk's English of it is in this archive. I have read it many times, and it will bear the court's meaning and several others. Lewis Garrard, the young man from Cincinnati whose account of that spring is the best we have, was not at the sitting and does not record it.
 
-The Colonel was hanged outside the Taos jail on 9 April, beside five other men, and Garrard, who was there that morning, describes the wagon with a board across its back, the six men standing on it, the howitzer on the flat roof of the jail trained on the gallows, and the women and children watching from the roofs nearby. He does not name the six, and I cannot say which of them was the Colonel.
+Delorme was hanged outside the Taos jail on 9 April, beside five other men, and Garrard, who was there that morning, describes the wagon with a board across its back, the six men standing on it, the howitzer on the flat roof of the jail trained on the gallows, and the women and children watching from the roofs nearby. He does not name the six, and I cannot say which of them was the Colonel.
 
-The Colonel's books were scattered after the hanging, and one volume of his Plutarch is on the table in front of me. What he did that January has never been established, and whether the example of a republic on the Pacific helped to hang the man who taught its founder French is as unproven as the letter. The jail was the last house of the town, and the gallows stood a hundred and fifty yards beyond it, out toward the fields.
+His books were scattered after the hanging, and one volume of his Plutarch is on the table in front of me. What he did that January has never been established, and whether the example of a republic on the Pacific helped to hang the man who once taught its founder is as unproven as the letter.
