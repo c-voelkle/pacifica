@@ -250,3 +250,9 @@ Pass A and Pass B on r1; one revision:
 - **Taos:** "They convicted the Colonel, a Mexican citizen, of treason against the United States under a flag some months old", so the closing "the man who taught its founder French" is the only time the link is made.
 - **Chapter 11's ending (the author's text):** the Bear Flag at Sonoma told in one paragraph (the flag's star and bear on Vallejo's own staff), closing ten days later on the Bears camped behind the orchard wall at Olompali eating Ynitia's wheat while twelve dismounted lancers climb the wash through the laurel above them. It hands the reader back to the cold open (olompali.md: the twelve, the wash, the laurel, the orchard wall, the wheat). "What happened ten days later at Olompali has been told" and the Cosumnes horses are gone. Applied to `pentecost` and its record.
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 12 · The Gate (r3)", https://claude.ai/artifact/FA7wtoFVWM87JQJRRNaGHz (project 72a5ea82-f43c-4f28-b9f6-9deae4940aed, body 90ff54e0-1661). Chapter 11's new ending also written into its r3 doc in place.
+
+### The author's answers of 20:04 (14 December 2026)
+
+- **1.1.1, chapter 2:** "hanged in the plaza at Taos" became "hanged outside the Taos jail" in `flooded-river/taos.md`.
+- **The Mariposa deed:** 14 February 1847, Miller's date (p. 127). Chapter 12 reads "on the fourteenth"; the brief, research.md and the record follow; CR-108-R4 revision 5 adds A11 (L281 amended; CR-110 F7, D-11 and CR-112 §A7.2 read as amended) and R-27.
+- **The gallows:** the jail and the gallows both stand at the edge of the town ("close enough"); research.md (D7 and the Taos list) and CR-108-R4 A4 now say so, with R-28. Chapter 12's last sentence already reads that way.

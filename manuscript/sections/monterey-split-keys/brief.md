@@ -122,7 +122,7 @@ Ages in each year of the span (born from `canon_facts.toml`; "c." where canon ha
 | Elias Thorne | CT-ELIAS | c. 1824 | 20 | 21 | 22 | 23 | POV |
 | Caleb Vance | CT-CALEB | c. 1816 (CR-108-R4 T1, author 14 Dec; was c. 1817 in Q5) | 28 | 29 | 30 | 31 | POV; at Sutter's Fort autumn 1844 to late 1845 |
 | José Castro | CT-CASTRO | c. 1808 | 36 | 37 | 38 | 39 | patron from La Brea; pinned at Sonoma 6 Nov 1845 |
-| Juan Bautista Alvarado | CT-ALVARADO | 1809 | 35 | 36 | 37 | 38 | godfather; sells the Mariposa 10 Feb 1847 |
+| Juan Bautista Alvarado | CT-ALVARADO | 1809 | 35 | 36 | 37 | 38 | godfather; sells the Mariposa 14 Feb 1847 (Miller; CR-108-R4 A11) |
 | Pío Pico | CT-PIO-PICO | 1801 | 43 | 44 | 45 | 46 | governor from Feb 1845; Carquinez grant |
 | Andrés Pico | CT-ANDRES-PICO | 1810 | | | 36 | 37 | San Pasqual, Cahuenga (Chronicler) |
 | Mariano G. Vallejo | CT-VALLEJO | 1807 | | 38 | 39 | 40 | Sonoma library; taken 14 June 1846; the gate |

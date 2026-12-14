@@ -147,7 +147,7 @@ unsaid: that Alvarado broke his word
 weight: scene
 target: 450
 plants: mariposa-deed
-note: The personal close of his Californio apprenticeship (brief §2); the dark mirror of Alvarado refilling his glass needs room to land (G2). Frémont comes back in 1849 with the deed (L291). r2: the deed dated the tenth as canon and historical_background.md have it; Miller, p. 127, gives 14 February 1847 (to settle at G4).
+note: The personal close of his Californio apprenticeship (brief §2); the dark mirror of Alvarado refilling his glass needs room to land (G2). Frémont comes back in 1849 with the deed (L291). r2–r3: the deed dated 14 February 1847, Miller's date (p. 127), at the author's word (14 Dec, 20:04); CR-108-R4 A11 amends canon's 10 February.
 status: drafted
 -->
 
@@ -155,7 +155,7 @@ Elias was going down the table with the jug when the joke landed, and the whole 
 
 "Three thousand dollars," Alvarado said. "Of the captain's money. For a little farm near San José, where the captain could keep a cow and look at the hills." He spread his hands. "And Larkin is an honest man, so he comes to me."
 
-It was February, a week after Alvarado had signed the deed on the tenth, and the table was the one in Monterey where Elias had sat at the foot the November before last. The guests were men of the town, a merchant or two, an officer, Hartnell at the far end. They had heard already, most of them, and they wanted to hear Alvarado tell it.
+It was February, a week after Alvarado had signed the deed on the fourteenth, and the table was the one in Monterey where Elias had sat at the foot the November before last. The guests were men of the town, a merchant or two, an officer, Hartnell at the far end. They had heard already, most of them, and they wanted to hear Alvarado tell it.
 
 He told it well. Larkin had come to the house with the money in a bag and Frémont's letter in his pocket, and had looked at the farms near San José, and they were all spoken for; and Alvarado had said, as a kindness to an old friend, that he had ten leagues in the foothills of the Sierra that he could let go, a little far from San José, a little far from anywhere, with the Indians on it who had always been on it and a river nobody had measured. Larkin had bought it. The captain, who had wanted a cow and a view, now owned the Mariposa, and had marched out of the country before anybody could tell him.
 

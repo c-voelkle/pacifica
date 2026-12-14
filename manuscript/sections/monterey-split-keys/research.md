@@ -77,7 +77,7 @@ The author decided D1–D5 on 14 December 2026 (09:57). D6, D7 and D8 were decid
 - **D5. Decided and confirmed: Seymour at Monterey on 16 July 1846.** Sloat's report of 31 July gives the *Collingwood*'s arrival on the 16th and departure on the 23rd (Bancroft V, pp. 213–214 n.); the 23rd is her sailing day. Canon (L270) stands, and the Chronicler may name the day.
 
 - **D6. Decided (Case A): the Taos verdict against Garrard.** Garrard watched the trial and gives "five for murder, one for treason" (pp. 171–172). Canon convicts the Colonel of treason and hangs him beside Salazar, who was history's treason convict (L286), with six hanged in all (G2). The Chronicler cites Garrard, so the two cannot both stand on the page. *Case A (adapt to canon):* the Chronicler cites Garrard for the morning only (the wagon, the howitzer, the roofs) and takes the verdict from the court's record; the Colonel was tried at a separate sitting Garrard did not attend, and one of Garrard's five murder convictions is history's and not canon's. *Case B (amend canon):* the Colonel is convicted of murder on the French letter, as an accessory, and Salazar remains the one for treason; L286's "of treason against the United States" changes, and so does `the-taos-court`'s `reveals`. *Recommendation:* Case A. The treason charge is the point of the scene ("a Mexican citizen under a flag some months old"), and a separate sitting costs canon nothing.
-- **D7. Decided: the gallows outside the Taos jail.** Canon and the stub hang the Colonel "in the plaza" (L286). Garrard puts the gallows a hundred and fifty yards from the jail, at the edge of town with no houses between it and the fields (p. 195). The author's wording: "hanged outside the Taos jail" in L286, through CR-108-R4; applied to the stub. The plaza appears nowhere else in canon's account.
+- **D7. Decided: the gallows outside the Taos jail.** Canon and the stub hang the Colonel "in the plaza" (L286). Garrard puts the jail at the edge of town with no houses between it and the fields, and the gallows a hundred and fifty yards from it (p. 195); the book treats both as standing at the edge of the town (author, 14 Dec 2026, 20:04). The author's wording: "hanged outside the Taos jail" in L286, through CR-108-R4; applied to the stub. The plaza appears nowhere else in canon's account.
 
 - **D8. Decided (Case B): Alvarado at Frémont's interview, silent.** Bancroft V says Frémont's account was "repeated at a personal interview … in presence of the alcalde, Colonel Alvarado, and General Castro" (p. 5). The stub has Frémont, Castro, Larkin and Elias. *Case A:* keep the stub; Alvarado is not on the page. *Case B:* add Alvarado to `present`, silent, which puts Elias's godfather in the room when Elias tells Castro the leave will not hold. *Recommendation:* Case B, without lines; one look from Alvarado is enough. Needs a pin (Alvarado, 1846-01-27, at Monterey).
 
@@ -272,7 +272,7 @@ The author decided D1–D5 on 14 December 2026 (09:57). D6, D7 and D8 were decid
 - Cahuenga, 13 January 1847: drawn up in English and Spanish at the rancho of Cahuenga and signed next morning by Frémont and Andrés Pico (Bancroft V, p. 404) [S]; an article added on the 16th released the officers from their paroles (militarymuseum.org, "Cahuenga") [S~].
 
 **`the-mariposa` (scene).**
-- Larkin bought Las Mariposas from Alvarado for Frémont on 10 February 1847 for $3,000 (historical_background.md, "Frémont, anchors"; Miller, p. 190 n. 6; Bancroft V, p. 448: "in February … through Larkin had purchased the Mariposas estate from Alvarado for $3,000") [S].
+- Larkin bought Las Mariposas from Alvarado for Frémont on 14 February 1847 for $3,000 (Miller, p. 127, the date the author chose on 14 December 2026, 20:04; canon and CR-110 had 10 February, from *Frémont v. United States*, now amended by CR-108-R4 A11; historical_background.md, "Frémont, anchors"; Miller, p. 190 n. 6; Bancroft V, p. 448: "in February … through Larkin had purchased the Mariposas estate from Alvarado for $3,000") [S].
 - Micheltorena granted it to Alvarado in February 1844: ten square leagues in the Sierra foothills near Yosemite, later measured as 44,386 acres (Miller, pp. 100, 127) [S]. Alvarado sold it pressed by creditors, Mellus and Howard among them (Miller, p. 127) [S].
 
 **`the-taos-court` (scene).**
@@ -283,7 +283,7 @@ The author decided D1–D5 on 14 December 2026 (09:57). D6, D7 and D8 were decid
   "Beside five other men" is exact in count; the charges are D6's question.
 - The trials began on 5 April before Judges Beaubien and Houghton; Beaubien's son Narciso had been killed on 19 January (court record cited at core.ac.uk; Wikipedia, "Taos Revolt") [S]. Garrard: court at nine o'clock, Beaubien and Houghton on the bench, Blair prosecuting, a jury of Mexicans and Americans; the verdict "five for murder, one for treason"; sentence to hang "on the following Friday—hangman's day" (Garrard, pp. 171–172) [S]. 9 April 1847 was a Friday [S, computed].
 - The hanging (Garrard, pp. 195–198) [S]:
-  - a scaffold of two posts and a crossbeam a hundred and fifty yards from the jail, at the edge of town; eighteen soldiers as guard, eight mountaineers as rear guard;
+  - a scaffold of two posts and a crossbeam a hundred and fifty yards from the jail, which stood at the edge of town (both at the edge of town for the book's purpose, author 20:04); eighteen soldiers as guard, eight mountaineers as rear guard;
   - the condemned stood on a board across the back of a government wagon, two at each end and two in the middle;
   - a mountain howitzer loaded on the flat jail roof, trained on the gallows, a man holding a lighted match;
   - the roofs covered with women and children; no men near, a few watching from afar;
@@ -320,7 +320,7 @@ Each item is checked against §5. Unmarked items are [S] or [C].
 | The gate, 2 August 1846 | |
 | San Pasqual, 6 December 1846 | |
 | Cahuenga, 13 January 1847 | |
-| The Mariposa, 10 February 1847, $3,000 | |
+| The Mariposa, 14 February 1847 (Miller), $3,000 | |
 | Bent killed, 19 January 1847 | |
 | The court sits, 5 April 1847 | |
 | The hanging, 9 April 1847 (a Friday), six men | [D6, D7] |
