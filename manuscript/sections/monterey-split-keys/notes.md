@@ -176,3 +176,4 @@ Pass A and Pass B (whole text so far) on r1; one revision:
 - **Formulas and facts (A, B):** "a little way off", "said good day and nothing since", "let" ×4, "sentence by sentence", the long-look endings, "the lieutenant" (Frémont a brevet captain), "two guns", "six or seven miles", "where he had called that morning"; the Report's praise quoted exactly; the slope argument run straight on.
 - **Not taken:** "It was the only time either of them spoke of it" (canon's phrase); "hold the water" (L255) left off.
 - **Length:** about 1,720 words against 1,650 (+4%).
+- Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 10 · Gavilan (r2)", https://claude.ai/artifact/QGe4M2itEptdUGLQXw3xoJ (project bc712eef-11e3-4e0c-a0b1-4c08eab757e9, body 83048c00-4dff).
