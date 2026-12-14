@@ -5,7 +5,7 @@ turn = """Elias learns he can find the sentence armed men are waiting for, and C
 canon = ["CR-108", "CR-111", "CR-112"]
 mode = "pov"
 mode_note = "The eve belongs to Caleb, who is among the riflemen and can ask them what a stranger cannot; the gulch and the hill are Elias's, as is the mercy, which only he can reckon."
-draft = "r2"
+draft = "r3"
 +++
 
 § encino · caleb · 1845-02-19
@@ -26,11 +26,11 @@ status: drafted
 
 Caleb saw him first, a shape coming in past the pickets with a rifleman on either side of it, and knew it was Elias by the walk before he could see the face. It was cold at Encino that night. The rancho lay in the valley over the hills from Los Angeles, and General Micheltorena's army was spread all over it in the dark, the convict battalion at their fires and the three guns parked by the house. The riflemen kept their own fires a little way off from everybody, as they had since the fort.
 
-The governor had signed at Santa Teresa in December and then not sent the battalion away, and in January he had come south after the rebels with Sutter's riflemen behind him. They had marched out of the fort on the first of the month with music and the colors flying, Sutter in front on his best horse, and lost men every week since: some at Santa Barbara, more after the skirmish at the mission of San Buenaventura. There were fewer than fifty left now, under Captain Gantt, who commanded them for Sutter. Elias had never sent word where he was. He had not needed to. Everybody knew by Christmas that the surveyor from the Monterey customs house had gone over to Castro and south with him. Caleb did not ask who had sent him over tonight. Probably nobody had.
+The governor had signed at Santa Teresa in December and then not sent the battalion away, and in January he had come south after the rebels with Sutter's riflemen behind him. They had marched out of the fort on the first of the month with music and the colors flying, Sutter in front on his best horse, and lost men every week since, some at Santa Barbara, more after the skirmish at the mission of San Buenaventura. There were fewer than fifty left now, under Captain Gantt, who commanded them for Sutter. Elias had never sent word where he was. He had not needed to. Everybody knew by Christmas that the surveyor from the Monterey customs house had gone over to Castro and south with him. Caleb did not ask who had sent him over tonight. Probably nobody had.
 
 "This one's mine," Caleb said to the pickets, and they let go of Elias's arms.
 
-He brought him to Gantt's fire. Gantt was a long gray man who had trapped the Arkansas in his time, and Caleb told him this was the boy who used to read to Kit Carson at Taos. Gantt looked at Elias over the fire. He said he had wintered on the Arkansas with Carson in thirty-one, the winter the Crows ran off nine of their horses in the snow, and that Carson could not read a word then either. He let the boy sit down.
+He brought him to Gantt's fire. Gantt was a long gray man who had trapped the Arkansas in his time, and Caleb told him this was the boy who used to read to Kit Carson at Taos. Gantt looked at Elias over the fire. He said he had wintered on the Arkansas with Carson in thirty-one, the winter the Crows ran off nine of their horses in the snow, and that Carson could not read a word then either. He let Elias sit down.
 
 The men at Gantt's fire gave Elias the weather. It had been cold, and was colder now, and would rain or it would not. One of them had a rifle across his knees and kept his hand on the lock the whole time Elias sat there. Elias made no speech. He sat and listened to the weather, and Caleb watched him fail at it and was not sorry.
 
@@ -63,17 +63,17 @@ status: drafted
 
 "Neither our duty nor our interest," Wilson said, and Elias, a pace behind him on the sand, watched the riflemen's faces take it while a ball went over high and came down somewhere behind them with a thump he felt in his boots.
 
-The guns had been at it since noon from both ends of the gulch, the dry bed of the Los Angeles River where the riflemen lay up under the banks, and the only thing they had killed was a horse that had lost its head to a ball. Everybody on the sand had heard about the horse. Gantt and four or five of the older men had come out a little way along it to meet the three of them. Wilson did the talking. He was a Tennessean who had trapped and traded out of New Mexico for eight years before he came over, and had the Jurupa rancho now, east of the town, and he made his case the way a man walks a horse he does not want to lame. James McKinley, the Scots trader who had a store in Monterey and did his business here, stood beside him with his hands behind his back. They had brought Elias because he had sat at the riflemen's fires the night before and they had not. Caleb was down among the men under the bank and did not come out.
+The guns had been at it since noon from both ends of the gulch, the dry bed of the Los Angeles River where the riflemen lay up under the banks, and the only thing they had killed was a horse that had lost its head to a ball. Everybody on the sand had heard about the horse. Gantt and four or five of the older men had come out a little way along it to meet the three of them. Wilson did the talking. He was a Tennessean who had trapped and traded out of New Mexico for eight years before he came over, and had the Jurupa rancho now, east of the town, and he made his case slowly, a step at a time, as if the ground might give. James McKinley, the Scots trader who had a store in Monterey and did his business here, stood beside him with his hands behind his back. They had brought Elias because he had sat at the riflemen's fires the night before and they had not. Caleb was down among the men under the bank and did not come out.
 
-Gantt heard Wilson out. He said it was true enough. Then he said that what the men were afraid of was the land: they had been promised land, and if they walked off the field they walked off the list too.
+Gantt heard Wilson out. He said it was true enough. Then he said that what the men were afraid of was the land. They had been promised land, and if they walked off the field they walked off the list too.
 
 McKinley started to answer, and stopped, and looked at Wilson.
 
 "It isn't ours to answer," Elias said. "It has to come from the governor. From Pico."
 
-The assembly at Los Angeles had voted Pío Pico governor five days before. Micheltorena was governor now only to the men who had marched with him. McKinley's face shut at the name. Elias had heard about it in the lines before they came up: Pico had called McKinley in that morning, with another of the foreigners, and told them in front of his officers to stop parleying with the enemy. McKinley would not go up that hill again today, and Wilson's Spanish was a trader's.
+The assembly at Los Angeles had voted Pío Pico governor five days before. Micheltorena was governor now only to the men who had marched with him. McKinley's face shut at the name. Elias had heard in the lines before they came up that Pico had called McKinley in that morning, with another of the foreigners, and told them in front of his officers to stop parleying with the enemy. McKinley would not go up that hill again today, and Wilson's Spanish was a trader's.
 
-Elias turned his horse toward the slope. Along the sand from the government end, at a trot, came Sutter in his blue coat with a young man beside him, riding in to find out, Elias supposed, why his men were not doing what he told them. They passed a few yards apart. Sutter knew him; it was in his face, the boy from the gate who had turned down a lieutenancy in the autumn. Elias touched his hat and did not stop. Behind him the blue coat went on along the sand toward the bank where the riflemen were getting to their feet.
+Elias turned his horse toward the slope. Along the sand from the government end, at a trot, came Sutter in his blue coat with a young man beside him, riding in to find out, Elias supposed, why his men were not doing what he told them. They passed a few yards apart. Sutter knew him; the look on his face went straight back to the gate in September. Elias touched his hat and did not stop. Behind him the blue coat went on along the sand toward the bank where the riflemen were getting to their feet.
 
 § the-hill · elias · 1845-02-20
 <!--
@@ -94,7 +94,7 @@ status: drafted
 
 The last two hundred yards he went on foot, leading the horse, with his hat in his hand. The slope was sand and loose gravel with sage in it, and the horse's hooves slid at every third step. A man riding fast up from the enemy's end of the gulch was a deserter or a messenger, and either kind could be shot by a nervous officer before he said which. Behind him the guns went on, and where the balls came down in the riverbed the sand jumped and smoked and settled.
 
-Pío Pico was on the top with three officers and a secretary named Botello, out of range, and no troop. Elias knew of him what everyone in the lines knew: forty-three, born poor at San Gabriel, without schooling, head of the assembly, and a governor with no soldiers of his own on the field that day. He was a heavy man with a broad face, and he watched Elias come the last few yards without moving. Elias gave his name. Then he said what he was, since someone would tell Pico anyway: he rode with Colonel Castro's staff and drew his maps.
+Pío Pico was on the top with three officers and a secretary named Botello, out of range, and no troop. Elias knew of him what everyone in the lines knew: forty-three, born poor at San Gabriel, without schooling, head of the assembly, and a governor with no soldiers of his own on the field that day. He was a heavy man with a broad face, and he watched Elias come the last few yards without moving. Elias gave his name. Then he said what he was, since someone would tell Pico anyway. He rode with Colonel Castro's staff and drew his maps.
 
 Botello leaned to the governor's ear and said, loud enough to be heard, that his excellency had already told the foreigners once today to keep away from the enemy.
 
@@ -116,11 +116,11 @@ The governor went down himself. They rode down the slope together with two of th
 
 Then, warming to it, Pico went on into a fourth thing: friendship, and land for every honest man who came after them into the country.
 
-Elias did not put it into English. He knew what it cost before he did it. The officers had heard the governor rebuke two foreigners that morning, and here was a third, Castro's man, about to correct the governor in front of them, and Pico could have him taken off the field for less. He turned in the saddle and said in Spanish, aloud, "I have left that out, señor. They will hold you to every word I give them."
+Elias did not put it into English. The officers had heard the governor rebuke two foreigners that morning, and here was a third, Castro's man, about to correct the governor in front of them, and Pico could have him taken off the field for less. He turned in the saddle and said in Spanish, aloud, "I have left that out, señor. They will hold you to every word I give them."
 
 The officers looked at Pico. Pico looked at Elias with no expression at all for as long as it took a gun at the north end to fire and the ball to come down. Then he laughed, once, short, through his nose, and told him to finish. A rifleman beside Gantt nudged him with an elbow and said something that made Gantt's mouth move. Gantt said that was all they asked. The men bowed, some of them, the way they had seen it done, and promised to fire on nobody, and went down the gulch to their horses.
 
-Word came up the gulch that Sutter had been taken by Castro's men on his way back. Pico rode up the hill again with Botello, and said something to him on the way that made Botello laugh, and Elias did not hear what it was.
+Word came up the gulch that Sutter had been taken by Castro's men on his way back. Pico rode up the hill again with Botello, and on the way said something to him that made Botello laugh.
 
 At dusk he was on the bank above the gulch with his horse. The riflemen were leaving by the San Fernando road, away from both armies, in a long loose file with the last of the light on their backs. Caleb was near the end of it. He pulled up where the road went over the rise and turned in the saddle, and for a while the two of them looked at each other across the gulch with the smoke lying in it. Neither of them called out. Then Caleb turned his horse after the others.
 
@@ -152,4 +152,4 @@ Alvarado heard him to the end. Then he took his feet off the chair.
 
 Elias did. Sutter went home on his parole with his offices and the grant of forty-one, and was at the fort by the first of April, and Castro was thanked for it in letters from people Castro had never met. Elias went north with Castro's staff to Monterey.
 
-In April a letter came for him there from Sutter's Fort. It was in a clerk's hand he did not know, with Sutter's signature large at the bottom, and it thanked Mr. Thorne, in three languages by turns, for what he had said at Los Angeles on Captain Sutter's behalf, which the captain would never forget. Elias read it through. Nobody had told Sutter that. Somebody had guessed it, and there was one man at Stearns's door who knew Elias well enough to guess. He folded the letter once and put it inside the back cover of the Plutarch, against the flyleaf with the two placers on it.
+In April a letter came for him there from Sutter's Fort. It was in a clerk's hand he did not know, with Sutter's signature large at the bottom, and it thanked Mr. Thorne, in three languages by turns, for what he had said at Los Angeles on Captain Sutter's behalf, which the captain would never forget. Elias read it through. Neither Alvarado nor Castro had told him. Someone at Stearns's door had known Elias well enough to guess, and had told Sutter. He folded the letter once and put it inside the back cover of the Plutarch, against the flyleaf with the two placers on it.

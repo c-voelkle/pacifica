@@ -1,6 +1,6 @@
 # Pass B: the blind reader
 
-The second of the two reviews every chapter gets before the author reads it (`PROCEDURE.md`, Stage 4). Author's design, 14 December 2026; the packet widened to the whole text so far the same day (13:39).
+The second of the two reviews every chapter gets before the author reads it (`PROCEDURE.md`, Stage 4). Author's design, 14 December 2026; the packet widened to the whole text so far the same day (13:39); head-hopping and "the boy" added to points 2 and 3 (13:52).
 
 ## The packet
 
@@ -22,8 +22,8 @@ Nothing else: no `brief.md`, no canon, no scene records, no research, no draftin
 > 1. **Cold-drop names**, in two kinds:
 >    - **never explained:** a person or place named in the new chapter that the book has never said who or what it is, or what it is to the point-of-view character;
 >    - **explained long ago:** a name the book did explain, but more than a chapter or two back, where a reader may need a half-line reminder. Give the chapter where it was explained and the gloss it gave.
-> 2. **POV knowledge leaks.** Any name, fact or trait the point-of-view character uses before he has seen it or heard it on the page.
-> 3. **POV anchor and pronouns.** Whose point of view each scene is in must be unmistakable in its first paragraph. Flag any "he", "him" or "his" that could point to two people.
+> 2. **POV knowledge leaks and head-hopping.** Any name, fact or trait the point-of-view character uses before he has seen it or heard it on the page; and any moment the narration reports what a character who is not the point of view remembers, thinks or feels, beyond what the point-of-view character could see in a face or hear said.
+> 3. **POV anchor, pronouns and naming.** Whose point of view each scene is in must be unmistakable in its first paragraph. Flag any "he", "him" or "his" that could point to two people. Flag every "the boy" for Elias in narration once the story has passed the march to Paso del Norte (late 1841): from then on the narration calls him Elias. In dialogue, and in what a character is reported as saying, another character may still call him a boy.
 > 4. **Geography and motive gaps.** Any unbridged leap in place, time, job, travel route or reason: where a reader would ask "how did he get here?" or "why is he doing this?"
 > 5. **Local echoes and clunky dialogue.** A detail or phrase repeated within a page or two, a repeated formula across the chapter or from the text so far, and any line of dialogue nobody would say aloud.
 > 6. **Contradictions with the text so far.** Any fact, date, age, number, place, object, relationship or trait in the new chapter that does not square with what the book has already said. Quote both passages.

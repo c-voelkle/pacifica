@@ -79,3 +79,9 @@ Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both r
 - **Not taken:** the Miwok and Nisenan company's absence (not in the research; left unmentioned rather than invented).
 - **Canon question for R4:** L232 says the general title was signed "at Santa Barbara in December"; Bancroft IV, p. 482 dates it 22 December 1844 and names no place, and Micheltorena was in the north that month. The prose names no place.
 - **Length:** about 2,590 words against 2,350 (+10%, the author's limit for chapters 2–6). Encino runs 680 against 500, past the ±20% band, because it carries the bridge from Santa Teresa (never cut, Stage 4); the hill is 950 against 1,100, inside the band.
+
+### Chapter 2, r3 (14 December 2026, the author's notes of 13:52)
+
+- Applied: "He let Elias sit down"; Sutter's recognition kept to his face ("went straight back to the gate in September"); the letter, "Neither Alvarado nor Castro had told him. Someone at Stearns's door had known Elias well enough to guess, and had told Sutter."; Wilson's "the way a man walks a horse" replaced; "He knew what it cost before he did it" cut.
+- First cumulative tic run (both tools, chapters 1–2): the house formula "Elias did not hear" (three scenes across 1.1.1 and 1.1.2) cut from the hill; colons in chapter 2 brought from 3.5 to about 2 per 1,000 (pov ceiling 2.5). Watch for later chapters: "and Elias did not", "a little way off", "he did not know", "and did not look".
+- Pass B's prompt gains head-hopping (point 2) and "the boy" for Elias in narration after Paso del Norte (point 3); Stage 4 gains the cumulative tic run after each chapter.
