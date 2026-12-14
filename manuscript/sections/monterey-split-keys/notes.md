@@ -226,3 +226,18 @@ New to the reader: the executive council's service clause (a foreigner who bore 
 Entry bridges: `the-oath` from Olompali (the sling; cold open) to Monterey; `different-doors` on the register; `the-gate` on the seven in a file from Carquinez (the standstill already carried by the bridge); `five-months` on the Olompali families' petition; `the-mariposa` on Elias pouring at the table (how he knows the undertaking: he put his godfather's papers in order in the autumn); `the-taos-court` on the letter read by Beaubien.
 
 Inventions flagged for Pass A: the oath's wording in English read badly by the alcalde; Kern's parole paper refused at the gate; Sutter's vaquero; the families' petition; Elias putting Alvarado's papers in order; the guests at the table.
+
+### Chapter 6, `the-gate`, r1 → r2 (14 December 2026)
+
+Pass A and Pass B on r1; one revision:
+- **Contradictions with the text so far (A, B):** Caleb's wound as the cold open has it; the two friends "a year apart" by different doors; Castro's nod no longer pretends not to know Caleb.
+- **Caleb's reason (B):** the chapter 9 refusal answered in his own terms: no water, no kneeling, and he has paid for it at Olompali.
+- **The gate (A, B):** Elias's POV from the first sentence; Castro sent him up the river with Stockton's letter; Sutter's smuggled letter (canon) carried in Elias's coat and the cause of "Frémont would not forgive him for the letters"; Sutter names Kern; "Don Guadalupe" for Vallejo (in chapters 7–11 "the general" is Castro), who hears "Don Guadalupe signs nothing"; Frémont's four-for-seven set up in `different-doors`; Kern's thoughts and Vallejo's judgement removed; "the men who took him out of his own house" for "a rebel" in the dialogue (Kern is a United States officer); "rancheros of the strait"; echoes ("foot of the slope", "up the slope", "the sum", "a draughtsman, not a soldier", "tall").
+- **The Taos court (A, must):** the Colonel named and linked to Elias; his hanging stated in canon's words; Garrard's geography corrected (the jail the last house of the town, the gallows 150 yards beyond it, toward the fields; roofs "nearby"); "since 1832" cut; Narciso "the young man" (in 1.1.1 "the boy" is Elias); the rising placed "against the American occupation"; Maxwell as Beaubien's son-in-law (Garrard, p. 123); the antithesis on the letter recast.
+- **Bridges and glosses (B):** the council named (the executive council at Monterey); Seymour "the British admiral"; Sloat in the *Savannah*; "the seven Bears taken at Olompali"; "the alférez Manuel Cantúa"; "Pico's brother Andrés"; "the old governor Micheltorena"; the deed "on the tenth".
+- **Canon wording (A):** "that year Sutter began no sawmill"; "never forgave"; "half an hour" at San Pasqual cut (unsourced).
+- **Left for G4:**
+  1. 1.1.1's Taos Chronicler (chapter 2) says the Colonel "was hanged in the plaza at Taos", against D7's "outside the Taos jail" (CR-108-R4 A4). The fix belongs to 1.1.1's text at integration.
+  2. The Mariposa deed: canon and historical_background.md say 10 February 1847; Miller, p. 127, says 14 February; Bancroft V, p. 448, says only February. To settle with the author.
+  3. research.md and CR-108-R4 A4's gloss put the gallows itself "at the edge of town with no houses between it and the fields"; in Garrard (p. 195) that is the jail. Correct both at G4.
+- **Length:** about 2,670 words against 2,750.
