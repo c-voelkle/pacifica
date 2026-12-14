@@ -38,3 +38,15 @@ All applied:
 - La Brea: the pickets say Castro is expected that night, so Elias can name him; "He did not ask…" cut; the vaquero's dripping hat dropped, Castro keeps his.
 - Santa Clara: "the way a man shows a horse" becomes a plain simile.
 - Length: the chapter is about 4,060 words against 3,400. The author asked whether the targets were set too low; see the session record.
+
+### Chapter 1, r3 (14 December 2026, after the author's notes of 13:22)
+
+- The author's two fixes: "In August" dropped (the passport ends at Altar in August 1844); the clause on what boys told Castro that afternoon cut.
+- First run of **Pass B, the blind reader** (`manuscript/review/blind-reader.md`; packet: the reader editions of 1.1.1's last chapter and this one, nothing else). Applied:
+  - names explained at first mention: 1840 (forty-odd foreigners in irons to San Blas), Fort Ross, New Helvetia, the Tulares, the Salinas valley, the Carmel river, Alvarado (governor until two years before);
+  - knowledge leaks closed: de la Torre named by the boys; Elias tells him he is the customs house's surveyor; he knows Castro by the lancers getting to their feet; the carriage seen, not its passenger;
+  - pronouns: Caleb named in the first sentence; "read to Carson"; "Elias had felt"; "Castro brought his surveyor";
+  - motive: on the hill Elias notes there are no riflemen from Sutter's in the column ("those would come later, if they came, and Caleb with them") and why the column must fail (the ledgers, five head, the empty ranchos);
+  - echoes thinned: the ford and the hub, the government's horses, the two "middle thirties", "said nothing"; the Californians at La Brea "two hundred or more" (Bancroft IV, p. 462: about 220); Castro says he is listening before Elias speaks.
+- Not taken: Taos as a cold drop (the reviewer saw only 1.1.1's last chapter; Taos is the book's ground from its second chapter); the mules (the Quiroz mules were the family's, not theirs); "who had seen what the question was for" (left oblique on purpose: the unsaid).
+- About 4,160 words.
