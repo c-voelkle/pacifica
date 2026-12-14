@@ -33,7 +33,7 @@ note = "The third winter. Carson is on Powder River until April 1837. His one vi
 person = "CT-CASTRO"
 when = "1845-11-06"
 at = ["Sonoma"]
-source = "Bancroft, History of California IV, as cited in the CR-112 outline, C4"
+source = "Bancroft, History of California IV, pp. 606–607 (Castro's decree dated Sonoma, 6 November 1845)"
 note = "On his tour of the north with Castillero, Castro hears the immigrants of the Sonoma and Napa valleys and lets them stay."
 
 # --- 1.1.2 Monterey and the Split Keys (Stage 3, 14 December 2026) ---------------------------
@@ -63,8 +63,8 @@ note = "Named interim governor by the assembly on 15 February 1845, five days be
 person = "CT-ALVARADO"
 when = "1845-11-06"
 at = ["Sonoma"]
-source = "storyline L241 ('with his godfather in the party')"
-note = "Canon. History names only Castro and the commissioner Castillero on the tour; Alvarado's presence is the alternate history's."
+source = "storyline L241 ('with his godfather in the party'); Bancroft IV p. 607 n. (New Helvetia diary, 3 Nov.: Castro and Alvarado at Sonoma); Rosenus pp. 75-76"
+note = "Canon and history agree: Alvarado is at Sonoma and does not ride on to Sutter's Fort on 11 November."
 
 [[pin]]
 person = "CT-FREMONT"

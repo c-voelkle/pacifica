@@ -69,7 +69,7 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 
 ## Resume here
 
-- **1.1.2 passed G2 (D18) and is in Stage 3.** `research.md` v1 and ten pins in `whereabouts.toml` are committed; the decision sheet holds D1 (the mercy at Los Angeles), D2 (Bandini at the floor), D3 (Pico's historical phrases on the hill), D4 (the 18 November proclamation's wording), D5 (Seymour's date). Gaps before G3: Bancroft IV–V page numbers and the *Report*'s Carson sentence (archive.org is unreachable from the workspace), the route from Sonora, Gantt and Carson. Then `CR-108-R4` and Stage 4 (chapter 1).
+- **1.1.2 passed G2 (D18) and is in Stage 3; `research.md` v2 is committed**, checked page by page against the books the author uploaded (Bancroft IV, the *Report*, Miller, Rosenus, Salomon, Garrard, Carson). D4 is resolved (Bancroft IV, p. 461). The sheet for the author: D1 (the mercy at Abel Stearns's house, Los Angeles, where history lodges the paroled Sutter), D2 (Bandini at the floor), D3 (Pico's historical phrases), D5 (Seymour's day), D6 (Garrard's "one for treason" against canon's two treason convictions; recommended: a separate sitting), D7 (Garrard's gallows past the jail, not the plaza; recommended: amend L286 in CR-108-R4). Still open: Bancroft V (1846–47 dates), the route from Sonora (the phrase stays generic). Then `CR-108-R4` and Stage 4 (chapter 1).
 - PR #110 (procedure, brief) and the author's PR #111 (`lint_prose.py`, `lint_book_tics.py`, `stage2_harness.py`) are open with no overlapping files. Whichever merges second points `PROCEDURE.md` Stage 5 at the author's tools in place of `prose_audit.py`'s tic report.
 
 - **PR #108 merged (19:05); PR #109, the skeleton, merged on the author's word (22:02).**
