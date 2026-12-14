@@ -33,8 +33,8 @@ reveals: culture: a room must be able to say yes without losing face
 build: Enters on the candles and Alvarado's first sentence to de la Guerra, Elias already at the table's foot with the pen. Particulars: the schedule copied fair while the two men bargain over him; the proverb spoken in the morning to the hall. Stops on Elias's name standing only on the customs schedule.
 unsaid: that the idea was his
 weight: scene
-target: 600
-note: Spine: Alvarado rescues his split keys in the night room (G1). No apportionment, committee drafting or Board charter on the page (brief §2).
+target: 750
+note: Spine: Alvarado rescues his split keys in the night room (G1). Room for both the quiet night humiliation and the morning the proverb lands (G2). No apportionment, committee drafting or Board charter on the page (brief §2).
 status: stub
 -->
 

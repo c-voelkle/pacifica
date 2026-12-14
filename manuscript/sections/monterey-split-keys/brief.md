@@ -99,7 +99,7 @@ At 14,000 to 16,000 words there is room for about seven or eight unhurried set p
 
 ### Caleb's share
 
-Caleb is the lens against drawing-room exposition. He likes Sutter, sits at the fire with Gantt's riflemen, sees what men are actually afraid of, and does not care about decrees. **Stage 2 gives him three or four scenes of his own**, from among:
+Caleb is the lens against drawing-room exposition. He likes Sutter, sits at the fire with Gantt's riflemen, sees what men are actually afraid of, and does not care about decrees. **Stage 2 gives him three or four scenes of his own** (G2: three, the strongbox, Encino and the oath), from among:
 - taking service at Sutter's Fort;
 - the eve at Encino;
 - telling Sutter who spoke for him, or Gavilan from the ridge;
@@ -197,3 +197,12 @@ Settled at G1 (the author took the recommendations, with his change to San Carlo
 ### The section's canon amendment, `CR-108-R4`
 
 Drafted with Stage 2 and decided at G4, under the threshold rule (PROCEDURE.md). It carries Q2, Q4 and Q5 above, and whatever Stages 2–5 add that later sections must honor.
+
+## 8. Decided at G2 (author, 14 December 2026, 08:46)
+
+- **Seven set pieces:** the strongbox, La Brea, the hill, the library, the 1836 table, the floor, the gate. Carson's first camp stays a taut scene of 500 words; Carson does not recur much later.
+- **The font** in Elias's point of view, Caleb at the back; **Caleb telling Sutter** shown only by Sutter's letter; **the "refuse quarter" note** left off the page.
+- **Hipólito Salazar is not registered** and is not named: the Taos court has the Colonel hanged "beside five other men", so no reader takes him for Captain Salazar of the Jornada.
+- **Zero-sum rebalance:** 25 scenes become 23 and about 15,350 words; the section does not pass 16,000. The Carquinez bridge is cut (its two beats open `the-interpreter`), and so is Caleb's ridge (the glass opens `san-juan`; Carson's face is kept for the first camp). The fort is one morning, 18 November 1844; Santa Clara opens after the signing; the gulch enters late; the mercy plays only Alvarado's table; `different-doors` carries Stockton's acceptance so the gate opens in human tension.
+- **Stage 3 checks the author named:** Frémont's whereabouts on 4 July 1846 against L268's salute at Sutter's Fort; the clock from Stockton's command to the gate; where Sutter was released and so where Alvarado's table stands; whether Alvarado was at Sonoma on 6 November 1845; Bandini at the floor; the Chronicler's sources, real texts kept apart from the Republic's own papers.
+

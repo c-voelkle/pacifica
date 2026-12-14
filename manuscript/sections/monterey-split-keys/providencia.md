@@ -19,7 +19,7 @@ reveals: character: Caleb gets men to say what they want by asking nothing for h
 build: Enters on Elias's shape coming in past the pickets, seen by Caleb. Particulars: the cold, the guns parked, a rifle across a man's knees; the question asked sideways over a pot; Elias's "I hold nothing either". Stops with Elias gone back into the dark and the men not talking about the weather any more.
 unsaid: that Caleb's own league is gone if this works
 weight: scene
-target: 700
+target: 500
 note: Storyline L232 (Caleb among the riflemen since the winter) over CR-112 §A4.1, which had him ride in with Elias. Gantt knows Elias as the boy who read to Carson (Gantt's company, 1831–34, Stage 3 to confirm).
 status: stub
 -->
@@ -28,14 +28,14 @@ status: stub
 <!--
 where: the dry gulch of the Los Angeles River under long-range cannon, and the governor's hill out of range above it
 present: CT-ELIAS, James McKinley, Benjamin Wilson, John Gantt, the riflemen, CT-SUTTER
-turn: Gantt grants the argument and names the land; Elias sees the answer is not theirs to give, and rides for the governor.
-synopsis: Elias goes up the creek bed under the guns with McKinley and Wilson of the Los Angeles foreigners' company. Wilson makes the case that it is neither the riflemen's duty nor their interest to fight for Micheltorena; Gantt grants it and says the men fear for their land. Only a governor can answer that, and McKinley, rebuked by Pico that morning for parleying, cannot go. Elias turns his horse up the gulch as Sutter rides down it to learn why his men are not obeying, and neither speaks.
+turn: Gantt names the land; Elias sees the answer is not theirs to give, and rides for the governor.
+synopsis: Wilson has finished his case when the scene opens: it is neither the riflemen's duty nor their interest to fight for Micheltorena. Gantt grants it and names the land. Only a governor can answer that, and McKinley's face tightens at Pico's name; he was rebuked that morning for parleying. Elias turns his horse up the slope as Sutter rides down it to learn why his men are not obeying, and neither speaks.
 reveals: economy: men will fight for a paper title and will stop for a better one
-build: Enters in the creek bed with the cannonade overhead and sand in the air. Particulars: Wilson's case and Gantt's answer, the land named; McKinley's face at the governor's name. Stops on Elias riding out as Sutter rides in.
+build: Enters late, Wilson's last sentence hanging in the sand and the cannonade overhead, so the land fear from Encino is not explained twice. Particulars: Gantt naming the land; McKinley's face at the governor's name. Stops on Elias riding out as Sutter rides in.
 unsaid: that he already knew what Gantt would say
 weight: scene
-target: 700
-note: CR-112 §A4 scene 1; the argument is Wilson's (L234). McKinley is a one-scene walk-on (Q4).
+target: 400
+note: CR-112 §A4 scene 1; the argument is Wilson's (L234), heard only at its end (G2). McKinley is a walk-on (Q4).
 status: stub
 -->
 
@@ -50,7 +50,7 @@ reveals: institutions: the colonization law grants land to citizens only, and a 
 build: Enters on the last two hundred yards of the slope, Elias on foot with his hat in his hand. Particulars: Botello's warning at the governor's elbow; the fourth sentence dropped in front of the officers; Caleb mounting with the riflemen. Stops on Caleb's look across the gulch at dusk, and neither of them speaking.
 unsaid: that he has found out he can do this
 weight: set-piece
-target: 1000
+target: 1100
 plants: the-fourth-sentence
 note: CR-112 §A4 scene 2 in Elias's POV only (Pico is not a POV: CR-107). "One of the most fateful" (author, 9 Dec): Pico sees a foreigner of Castro's who hands the day to the governor, has the law right, asks for nothing and names the cost. Pico's last words answer this scene (CR-112 §A7.4).
 status: stub
@@ -58,16 +58,16 @@ status: stub
 
 § the-mercy · elias · 1845-03/1845-04
 <!--
-where: Monterey: Alvarado's house; Castro's quarters
-present: CT-ELIAS, CT-ALVARADO, CT-CASTRO
-mentioned: CT-SUTTER, CT-CALEB
+where: Alvarado's table
+present: CT-ELIAS, CT-ALVARADO
+mentioned: CT-SUTTER, CT-CASTRO, CT-CALEB
 turn: Sutter goes home on Elias's reckoning under Castro's name; then a letter shows Sutter knows the truth from Caleb.
-synopsis: Elias has read Sutter's captured papers for Castro, the Sobrante among them. Castro wants Sutter's Fort, and Alvarado, who granted it in 1841 and whom Sutter has just fought, wants him humbled. Elias says confirm the grant of 1841, leave the Sobrante unconfirmed and let him go: a grateful debtor on the Sacramento costs nothing, a garrison costs pay there is none of. Alvarado tells him his arithmetic is right and to let Castro believe the mercy was his, and he does. A letter of thanks from the fort finds him at the customs house; only one man could have told Sutter.
+synopsis: Elias has read Sutter's captured papers for Castro, the Sobrante among them. At Alvarado's table he gives his reckoning: confirm the grant of 1841, leave the Sobrante unconfirmed and let him go, because a grateful debtor on the Sacramento costs nothing and a garrison costs pay there is none of. Alvarado, who granted the fort and whom Sutter has just fought, tells him his arithmetic is right and to let Castro believe the mercy was his. Weeks later a letter of thanks from the fort finds him; only one man could have told Sutter.
 reveals: character: Alvarado teaches him to give credit away and keep the debt
-build: Enters at Alvarado's table, Elias giving his reckoning to Alvarado alone; Alvarado's sentence; then Castro's quarters, where Elias asks the questions that let Castro arrive at the release and announce it. Particulars: the soldiers' arrears as men at a door, never as a figure; Alvarado's sentence about the mercy; Sutter's letter, weeks later, in a hand Elias does not know. Stops on the letter folded into the Plutarch.
+build: Enters at Alvarado's table, mid-reckoning, the two of them alone. Particulars: the soldiers' arrears as men at a door, never as a figure; Alvarado's sentence about the mercy; Sutter's letter, weeks later, in a hand Elias does not know. Stops on the letter folded into the Plutarch.
 unsaid: that Caleb undid Alvarado's lesson for Elias's sake
 weight: scene
-target: 500
-note: The customs split (L237) stays off the page as a schedule (brief §2); the stakes are physical. Caleb's telling Sutter (L237) is shown by its result, so the chapter keeps one Caleb scene. The weeks between the release and the letter are bridged in the narration, not cut.
+target: 350
+note: Alvarado's table only (G2): Castro's quarters stay off the page, so Castro keeps his dignity. The customs split (L237) stays off the page as a schedule (brief §2). Caleb's telling Sutter (L237) is shown by its result (G2 Q3). The weeks to the letter are bridged in the narration. Where the table stands (Monterey, or Los Angeles where Sutter was released) is a Stage 3 question.
 status: stub
 -->

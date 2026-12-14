@@ -29,12 +29,12 @@ where: Monterey Bay; Sutter's Fort
 present: CT-CHRONICLER
 mentioned: CT-CALEB, CT-ELIAS, CT-FREMONT, CT-PIO-PICO, CT-SLOAT, CT-SEYMOUR, CT-STOCKTON
 turn: Britain's refusal tells the Republic, not two months old on 16 July, that it will have no patron.
-synopsis: The same day as the oath, at Sutter's Fort, Frémont's men fire a salute for American independence; the Chronicler records that the two friends became Californians by different doors, one knelt and was not sure, the other would not kneel and was. He then compresses July: Pico's four hours aboard HMS Juno on the 2nd, Sloat's arrival and his caution, Seymour's refusal of a protectorate on the 16th, Stockton taking over from an ailing Sloat in the last week of the month.
+synopsis: The same day as the oath, at Sutter's Fort, Frémont's men fire a salute for American independence; the Chronicler records that the two friends became Californians by different doors, one knelt and was not sure, the other would not kneel and was. He then compresses July: Pico's four hours aboard HMS Juno on the 2nd, Sloat's arrival and his caution, Seymour's refusal of a protectorate on the 16th, Stockton taking over from an ailing Sloat in the last week of the month. Stockton accepts Monterey's terms, his ships provisioned in Californian ports and none seized, and sends the order up the river for the Sonoma prisoners.
 reveals: alternate history: an American commodore finds the ports belong to a republic, not to Mexico, and refers it to Washington
-build: Enters on the alcalde's register beside a report of the salute at Sutter's Fort. Particulars: the two dates of 4 July set side by side; Seymour's instruction to observe the Americans. Stops on Stockton taking charge.
+build: Enters on the alcalde's register beside a report of the salute at Sutter's Fort. Particulars: the two dates of 4 July set side by side; Seymour's instruction to observe the Americans. Stops on Stockton's order going up the river.
 unsaid: which door was better
 weight: bridge
-target: 400
+target: 250
 kind: bridge
 cites: the Monterey alcalde's register of oaths, July 1846; an account of the salute at Sutter's Fort; Sloat's dispatches; Seymour's reply to Pico
 status: stub
@@ -46,14 +46,14 @@ where: the gate of Sutter's Fort
 present: CT-ELIAS, CT-CALEB, CT-SUTTER, Edward Kern, CT-VALLEJO, Salvador Vallejo, Victor Prudon, Jacob Leese, the seven Olompali prisoners
 mentioned: CT-FREMONT, CT-STOCKTON
 turn: Four men walk out and seven walk in, no word given to a rebel; Vallejo rides home owing the clerk he talked down to.
-synopsis: Elias has opened the standstill with Stockton at Monterey (American ships may provision in Californian ports, not seize them) and made the Sonoma prisoners its first test; Stockton needs the ports, so the order goes up the river. At the gate, with Sutter standing surety for both sides, Elias makes the exchange without parole and at Frémont's own count: Vallejo, his brother, Prudon and Leese walk out, and the seven Bear Flag men taken at Olompali walk back into Frémont's lines. Vallejo keeps his dignity and owes it to Elias. Sutter, who passed Vallejo's letters out under Kern's nose, has lost Frémont for good.
+synopsis: At the gate, with Sutter standing surety for both sides, Elias makes the exchange without parole and at Frémont's own count: Vallejo, his brother, Prudon and Leese walk out, and the seven Bear Flag men taken at Olompali walk back into Frémont's lines. Vallejo keeps his dignity and owes it to Elias. Sutter, who passed Vallejo's letters out under Kern's nose, has lost Frémont for good.
 reveals: institutions: a general of the Republic gives no parole to a rebel, and the exchange is counted as between nations
 build: Enters with the seven brought up from Carquinez in a file, Caleb at their head. Particulars: Kern with the list; Sutter's hand on the gatepost; Vallejo's silence as he passes Elias. Stops on Vallejo mounted, looking back once, and riding for a stripped Sonoma.
 unsaid: that Cantúa's killers are among the seven
 weight: set-piece
 target: 900
 plants: vallejo-debt
-note: CR-108 §A4.3. Frémont is named, not present; where he is on 2 August is a Stage 3 pin. Spine: Sutter loses Frémont; Vallejo owes the clerk he talked down to.
+note: CR-108 §A4.3. The standstill and Stockton's order are carried by `different-doors` (G2), so the gate opens in human tension. Frémont is named, not present; where he is on 2 August is a Stage 3 pin. Spine: Sutter loses Frémont; Vallejo owes the clerk he talked down to.
 status: stub
 -->
 
@@ -68,7 +68,7 @@ reveals: alternate history: the war is decided by Californio lances, and the sta
 build: Enters on a petition from the Olompali families. Particulars: the lance at San Pasqual; the terms at Cahuenga; Marshall's name in the battalion's roll. Stops on Sutter's fort with no sawmill begun.
 unsaid: what the five months cost Elias
 weight: bridge
-target: 350
+target: 250
 kind: bridge
 cites: the Olompali families' complaints (Stage 3 to find the paper); Andrés Pico's report of San Pasqual; the articles signed at Cahuenga, 13 January 1847; the battalion's roll
 plants: no-sawmill
@@ -87,9 +87,9 @@ reveals: character: Alvarado breaks an undertaking lightly when creditors press,
 build: Enters on Elias pouring for the table as the joke lands, the table already laughing. Particulars: the $3,000 named; the deed's date, 10 February; Elias's glass refilled by the man who sold it. Stops on Elias still laughing a beat after the others.
 unsaid: that Alvarado broke his word
 weight: scene
-target: 350
+target: 450
 plants: mariposa-deed
-note: The personal close of his Californio apprenticeship (brief §2). Frémont comes back in 1849 with the deed (L291).
+note: The personal close of his Californio apprenticeship (brief §2); the dark mirror of Alvarado refilling his glass needs room to land (G2). Frémont comes back in 1849 with the deed (L291).
 status: stub
 -->
 
@@ -97,16 +97,16 @@ status: stub
 <!--
 where: Taos
 present: CT-CHRONICLER
-mentioned: CT-FRENCH-MENTOR, CT-KIT-CARSON, CT-ELIAS, Charles Bent, Charles Beaubien, Hipólito Salazar
+mentioned: CT-FRENCH-MENTOR, CT-KIT-CARSON, CT-ELIAS, Charles Bent, Charles Beaubien
 turn: The court reads California into a Taos rising and hangs Elias's teacher; the Republic's part stays as unproven as the letter.
-synopsis: On 19 January the Taos rising kills Governor Bent in his house; Carson's wife escapes through an adobe wall. In April a court sits with Beaubien, whose son the rising killed, as a judge, and convicts the old Frenchman, a Mexican citizen, of treason against the United States on a letter in French that Beaubien reads to the court. He is hanged in the plaza on 9 April beside Salazar. What he did in January is never established, and whether the example of Elias's Republic helped to hang his teacher is as unproven as the letter.
+synopsis: On 19 January the Taos rising kills Governor Bent in his house; Carson's wife escapes through an adobe wall. In April a court sits with Beaubien, whose son the rising killed, as a judge, and convicts the old Frenchman, a Mexican citizen, of treason against the United States on a letter in French that Beaubien reads to the court. He is hanged in the plaza on 9 April beside five other men. What he did in January is never established, and whether the example of Elias's Republic helped to hang his teacher is as unproven as the letter.
 reveals: institutions: an occupying court tries a citizen of the occupied country for treason under a flag months old
-build: Enters on the letter as Beaubien read it to the court. Particulars: Beaubien reading it aloud; the hanging beside Salazar in the plaza; the Plutarch's second volume, scattered with his library. Stops on the plaza, and on not knowing.
+build: Enters on the letter as Beaubien read it to the court. Particulars: Beaubien reading it aloud; the hanging in the plaza beside five other men; the Plutarch's second volume, scattered with his library. Stops on the plaza, and on not knowing.
 unsaid: what the Colonel did that January
 weight: scene
 cites: the Taos court's record of April 1847; the French letter, in a clerk's English; Lewis Garrard's account of the trials and the hangings; the Dacier Plutarch, volume II, accessioned 1931
-target: 400
+target: 350
 pays-off: colonel-january, french-letter
-note: The section ends here (brief §2). The news reaches Elias that summer (L286), off this page. The Plutarch's second volume and its accession in 1931 are 1.1.1's (taos.md, `carsons-letter`; author, 12 Dec).
+note: The section ends here (brief §2). The man convicted of treason beside him stays unnamed, so no reader takes him for Captain Salazar, the ear-cutter of 1.1.1's Jornada (G2 Q5); how many were hanged with him on 9 April is a Stage 3 check. The news reaches Elias that summer (L286), off this page. The Plutarch's second volume and its accession in 1931 are 1.1.1's (taos.md, `carsons-letter`; author, 12 Dec).
 status: stub
 -->
