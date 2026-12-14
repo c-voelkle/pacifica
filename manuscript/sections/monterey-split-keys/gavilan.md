@@ -8,7 +8,7 @@ mode_note = "Elias's chapter: the interpreting, the report to Castro and the mor
 draft = "stub"
 +++
 
-§ the-interpreter · elias · 1846-01
+§ the-interpreter · elias · 1846-01-27
 <!--
 where: Monterey: Larkin's house; the general's quarters
 present: CT-ELIAS, CT-FREMONT, CT-CASTRO, CT-THOMAS-LARKIN
@@ -20,7 +20,7 @@ build: Enters on the two-sentence handover from chapter 3 (the grant, Caleb on t
 unsaid: what Frémont's orders are
 weight: scene
 target: 550
-note: Carries what the cut `carquinez` bridge held (G2): Pico's hook sharpens Santa Barbara. Larkin and Frémont first appear on the page here (author, 10 Dec: introduce at first mention). Exact day of Frémont's call is a Stage 3 question (late January 1846).
+note: Carries what the cut `carquinez` bridge held (G2): Pico's hook sharpens Santa Barbara. Larkin and Frémont first appear on the page here (author, 10 Dec: introduce at first mention). Frémont reached Monterey on the morning of 27 January 1846 and called on the general with Larkin (research.md).
 status: stub
 -->
 
