@@ -241,3 +241,4 @@ Pass A and Pass B on r1; one revision:
   2. The Mariposa deed: canon and historical_background.md say 10 February 1847; Miller, p. 127, says 14 February; Bancroft V, p. 448, says only February. To settle with the author.
   3. research.md and CR-108-R4 A4's gloss put the gallows itself "at the edge of town with no houses between it and the fields"; in Garrard (p. 195) that is the jail. Correct both at G4.
 - **Length:** about 2,670 words against 2,750.
+- Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 12 · The Gate (r2)", https://claude.ai/artifact/Npg1TF2t4oatDAiRvQ5KJV (project b0b7e890-e8fc-485e-9e51-d802fc11992e, body 9d67d7ad-bbeb).
