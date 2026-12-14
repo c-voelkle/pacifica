@@ -98,3 +98,4 @@ Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both r
 - R4 A6 needs no change: both phrases, no one disturbs them, titles once citizens.
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 8 · Providencia (r4)", https://claude.ai/artifact/TKkcUCNPoqAQao8bWr95dq (project d52bde9c-e7ca-4e8b-9315-dd4352b98b58, body 1f8b4e69-6f7f). Replies to every thread are in the r3 doc.
 - Author, 15:24: "Behind him" restored (the preceding sentence is the general's); the beard dropped (Pico clean-shaven); "Americans shooting Americans" stays.
+- Author, 15:36: seam trims in `the-mercy` (convenio gloss, the Sobrante's grant clause, "on his parole" twice). Chapter 8 closed at r4.
