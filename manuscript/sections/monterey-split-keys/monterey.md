@@ -141,7 +141,7 @@ Every American at Larkin's store had told Elias about the ships: 1840, the arres
 
 "Where is your Spanish from?" Castro said.
 
-"Santiago Tlatelolco, my colonel. One winter."
+"Santiago Tlatelolco, my colonel. Four months."
 
 Castro looked at him a moment longer than he had before. If he knew anything about the prison at Tlatelolco, he did not say it.
 

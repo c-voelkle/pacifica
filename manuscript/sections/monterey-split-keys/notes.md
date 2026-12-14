@@ -19,3 +19,7 @@ Decisions, waivers, review rounds and the lock log. The brief (`brief.md`) recor
 ### CR-108-R4, revisions 1–3 (14 December 2026)
 
 - Revision 1 was spliced by an edit script (two copies of three sections); the first review caught it. Revision 2 rebuilt the file and applied that review. Revision 3 applies a second review: D4 in the author's words, exact replacement text for L232, L237 and L248, the Taos event's lint pattern, PROPOSED labels in the body, Case A2 tested and recommended for T1, the interview's dates (27–31 January 1846; the scene and three pins widened to match).
+
+### Chapter 1, author's note at G3 (14 December 2026, 12:22)
+
+- La Brea: "One winter" becomes "Four months". Established, not added to canon: the prisoners reached Mexico City in the first week of February 1842 and were released on 13 June 1842, Santa Anna's saint's day; the locked `santiago` scene of 1.1.1 runs 1842-02 to 1842-06 (`research.md`, chapter 1 particulars).
