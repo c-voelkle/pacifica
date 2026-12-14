@@ -5,7 +5,7 @@ turn = """Elias trades being right early for a patron, and Caleb is on the other
 canon = ["CR-108", "CR-110", "CR-111", "CR-112"]
 mode = "pov"
 mode_note = "Caleb opens at the fort, where his warmth for Sutter is the point and Elias's coolness is seen from outside; Elias carries Monterey and La Brea, where the count is his. No Chronicler: the section drops straight into scene (Q3)."
-draft = "r1"
+draft = "r2"
 +++
 
 § the-strongbox · caleb · 1844-09
