@@ -77,6 +77,7 @@ Scenes are drafted in reading order, each continuing from the text before it, ne
    The prompt is `manuscript/review/blind-reader.md`. Both passes' findings go into one fix list, applied before the author reads.
 5. **G3** after the first chapter only: the early check on voice, mode and register, and the live test of the method. The author's notes apply to every chapter still to come.
 6. The remaining chapters follow in order, each continuing from the last approved text, each through Pass A and Pass B before the author sees it.
+7. **The author reads in a Claude Doc** (author, 14 December 2026). Each chapter goes to him as a Claude Doc holding its reader edition (title: `Pacifica <section> · Chapter <N> · <title> (r<X>)`), so he can comment inline as he reads. When he says he is done, the drafter lists every comment thread on the doc (`query` of utterances under its body), applies them in one revision, replies in each thread with what was changed or why not, and records the doc's link and the round in `notes.md`. A new revision goes into a new doc; the old one keeps its comments as the record of that round.
 
 ## Stage 5: checks and review
 
@@ -88,6 +89,6 @@ Scenes are drafted in reading order, each continuing from the text before it, ne
 
 ## Stage 6: the lock
 
-1. **G4:** the author reads the reader edition (`outline.py render --edition reader --section <slug>`), records in a second tab, and gives decisions in one sheet: accept, reject or change, point by point. The aim is one round of fixes, two at most.
+1. **G4:** the author reads the reader edition (`outline.py render --edition reader --section <slug>`) in a Claude Doc (Stage 4, item 7), records in a second tab, and gives decisions in one sheet: accept, reject or change, point by point. The aim is one round of fixes, two at most.
 2. **The lock:** `locked` in each chapter's front matter, the log in `notes.md`.
 3. **Canon follows the chapter, above a threshold.** A canon amendment is filed only when the section introduces a fact, date, name or object that later sections must honor, as one amendment for the section, approved with the lock. Particulars local to one scene stay in the manuscript and `notes.md`.
