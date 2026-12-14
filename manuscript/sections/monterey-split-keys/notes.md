@@ -148,3 +148,18 @@ Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both r
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 9 · Sonoma (r4)", https://claude.ai/artifact/MR6kcdU4udULDQLSCgvweQ (project a5542b20-089a-42d0-a7f7-8db9af843a69, body e6b12b07-1cf7). Replies to every thread are in the r3 doc.
 - Author, 17:20: Vauban added beside Vattel; "Castro sat at a table… with the commissioner at his elbow"; in the library Elias makes the one argument, the settlers with titles from Monterey fighting for their deeds, and Vallejo, sure he has won, hears him out.
 - Author, 17:43 (edited in the r4 doc): Vallejo's victory shown, not stated: he answers none of Elias's opinions, fills the glasses, "Keep that spirit, Don Elías… The State of California will have use for it", and talks about the grapes. Books now "Plutarch, Vauban, and the Vattel".
+- Author, 17:44: chapter 9 closed at r4.
+
+## Chapter 4, `gavilan` (Chapter 10 in the reader's numbering): scene packets (Stage 4)
+
+New to the reader, each with the fact the prose must give:
+- `the-interpreter`: the Carquinez grant (Pico's, from Los Angeles; Castro reads it); Caleb leaving Sutter's pay to build on it; *FIRST APPEARANCE on the page* Thomas Larkin in person (the biggest store in Monterey and the United States consul; the reader knows his store and porch from chapter 7); *FIRST APPEARANCE* Frémont in person (the reader knows him from Sutter's story in chapter 7: the officer, the draft, Carson his guide); the *Report* (Elias read it in Larkin's packets); Alvarado silent in the room (D8).
+- `san-juan`: the turn from January to March (Frémont did not keep to the interior; camped at Hartnell's rancho in the Salinas valley; Castro's order of 5 March; the log fort and the flag on the Gavilan on the 6th); San Juan Bautista as Castro's camp below the peak (the mission is known from chapter 9's bugles); Caleb on the ridge with Elias (mentioned); Larkin's letter.
+- `the-first-camp`: Carson (known from chapters 1–3 and 7–8: the Taos fire, the reading); Godey and Fuentes named only inside the passage; the Boonslick (Franklin, chapter 1's tax roll).
+
+Entry bridges:
+- `the-interpreter`: the two-sentence handover (the grant; Caleb on the strait), then mid-sentence in the interview.
+- `san-juan`: two lines off the ridge, with the January-to-March turn carried in one paragraph after the officers start.
+- `the-first-camp`: Elias rode out in the dark to the road east because he wanted to count them out.
+
+Inventions flagged for Pass A: the wording of the grant; Caleb's Christmas; Frémont's instrument case (a chronometer and a barometer are in the *Report*); the exchange about the day (canon, CR-112 §A6.4); Castro's line on Larkin's letter; the place where Elias waits.
