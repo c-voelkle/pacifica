@@ -127,3 +127,12 @@ Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both r
 - **Not taken:** Ynitia's answer keeps canon's wording though it echoes Encino's (CR-112 §A5; Ynitia did not hear Encino); "title the day they became citizens" kept at the font as a deliberate callback.
 - **Length:** about 2,890 words against 3,050 (−5%): font 600, library 1,250, table 1,045 (−13%).
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 9 · Sonoma (r2)", https://claude.ai/artifact/16ivQfP8cDKZnrdfJLs6KZ (project 00cc8db0-b3b6-40df-b867-e577f3ca2408, body a6d6234d-aeb4).
+
+### Chapter 3, r3 (14 December 2026, the author's notes of 15:57, given in chat)
+
+- **Two bays:** Elias drew Monterey Bay for Castro; the land he wants is on the Carquinez strait "at the head of San Francisco Bay".
+- **Route:** the wagons were counted along the Sonoma valley, not the Napa, so the strait is new to him on the ride home.
+- **The unsaid kept unsaid:** "could not tell whether what had answered was faith…" cut; the rite stays physical ("felt the water run cold between his shoulder blades"); the water in the opening sentence no longer runs "along his back" (echo).
+- **The glass set down with care (a style-rule cliché):** now an older captain lays his knife across his plate, and the dance callback is to him; the last line of the song goes to the bugle lieutenant, so there is one captain.
+- **Library:** Elias's two answers given as arguments (customs paid on time buy friends in London and Paris faster than a navy; settlers who hold from Monterey defend the deeds they live on); Vallejo's prison line now shows Castro has talked, and Elias lets the exaggeration stand.
+- **Dance:** "so badly on purpose" became "made no attempt to soften them".
