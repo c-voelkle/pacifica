@@ -99,3 +99,30 @@ Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both r
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 8 · Providencia (r4)", https://claude.ai/artifact/TKkcUCNPoqAQao8bWr95dq (project d52bde9c-e7ca-4e8b-9315-dd4352b98b58, body 1f8b4e69-6f7f). Replies to every thread are in the r3 doc.
 - Author, 15:24: "Behind him" restored (the preceding sentence is the general's); the beard dropped (Pico clean-shaven); "Americans shooting Americans" stays.
 - Author, 15:36: seam trims in `the-mercy` (convenio gloss, the Sobrante's grant clause, "on his parole" twice). Chapter 8 closed at r4.
+
+## Chapter 3, `sonoma` (Chapter 9 in the reader's numbering): scene packets (Stage 4)
+
+New to the reader in this chapter, each with the one fact the prose must give:
+- `the-font`: *FIRST APPEARANCE* Martina Castro (Alvarado's wife, the godmother); the presidio chapel of San Carlos (once in full, then San Carlos); the law (a foreigner is naturalized and holds land through the font); Elias's work since April (Castro's surveyor of the bay's defences).
+- `the-library`: *FIRST APPEARANCE* Vallejo (Don Guadalupe, who holds the frontier north of the bay; Alvarado's uncle, two years older); *FIRST APPEARANCE* Jacob Leese (Vallejo's brother-in-law, interpreting); *FIRST APPEARANCE* Andrés Castillero (the commissioner from Mexico, the reason Castro must be seen to be strict); *FIRST APPEARANCE* the three Americans for the immigrants of the Sonoma and Napa valleys; *FIRST APPEARANCE* Solano/Sem-Yeto (the Suisun chief, Vallejo's ally) and a Suisun guide; Ynitia (known from the cold open; placed as headman of Olompali, his grant won with Vallejo's help); the shelf (books off the *Leonor*, the three excommunicated by Father Durán); the Carquinez Strait and its south shore.
+- `the-1836-table`: the rising of November 1836 (the centralist laws, the fog, the one cannonball, Graham's riflemen, Gutiérrez marching out, the Free State declared); the Monterey officers of 1836; the wedding that week (the cascarón's reason).
+
+Entry bridges:
+- `the-font`: from the April letter at Monterey; Elias has drawn the bay for Castro since the spring; Pico's sentence at the gulch (title when they are citizens) is the door he takes; Caleb is down from the fort on Sutter's business with Larkin.
+- `the-library`: the tour of the north in early November with Castro, Castillero and Alvarado; Elias rides as the reader of English; Castro goes on to Sutter's Fort with Leese, and Elias asks to go home by the strait.
+- `the-1836-table`: home from the tour; the table kept late, in the last third of November; Caleb in Monterey that week on Sutter's business.
+
+Inventions flagged for Pass A: the number of wagons (Elias's count); the priest unnamed; the day of the baptism (a Sunday in July); the freighters' verse (described, not quoted); the wedding in the house.
+
+### Chapter 3, `sonoma`, r1 → r2 (14 December 2026)
+
+Pass A (canon and craft) and Pass B (blind reader, the whole text so far) both ran on r1; one consolidated revision:
+- **Bridges (A, B):** the tour of the north and Elias's place in it (reader of English) now open `the-library`; Caleb's coming to the font is bridged by Elias's first letter to him (June), over the silence at the end of chapter 8; Alvarado placed in the plaza.
+- **Motive (A, B):** the Carquinez land planted at the font (what he wants, and why a citizen); the strait named; Elias rides home by it to see the land; Vallejo's grant runs to the north shore, so "neighbor" lands.
+- **The verdict (B):** the Free State's end in 1838 glossed in the toast's narration, so "It failed" means something; Elias's second sentence now "Mexico never had to beat it."
+- **Contradictions with the text so far (A, B):** Graham to San Blas (ch. 7), Sutter marched in January (ch. 8), the freighters' verse on the Chihuahua road (ch. 5), the Spanish not "learned from Missourians" (ch. 2); Castro comandante general since the convenio (art. 8, Bancroft IV, p. 510), so "the general" is earned.
+- **Glosses (B):** Isaac Graham, the governor Gutiérrez, the ship *Leonor*, José Castro, Father Durán, Larkin the American merchant, Martina as a Castro of San Pablo, Solano as chief of the Suisun, Tennessee "like their president", Vattel's source.
+- **POV and pronouns (A, B):** "anointed Elias"; Caleb's refusal said aloud at the door, not reported from inside him; Caleb seen when Elias looks round; Vallejo's view of Elias and "who had heard young men argue" cut; the bugle lieutenant pointed out by Alvarado; "Elias's own countrymen"; "the wagons" participle; the table opens on Elias.
+- **Closes and formulas (A):** the turn restated after the library argument cut; "Now it was his turn" and "the law of the country had no other door" cut; "like a man closing a sale", "with the air of a man", "the way men laugh", "as one man asks another", "the way they wanted it told", "the voice he used" (a fourth use, B) all gone; the decree's antithesis recast; "for a long time" replaced; "neighbor", "around".
+- **Not taken:** Ynitia's answer keeps canon's wording though it echoes Encino's (CR-112 §A5; Ynitia did not hear Encino); "title the day they became citizens" kept at the font as a deliberate callback.
+- **Length:** about 2,890 words against 3,050 (−5%): font 600, library 1,250, table 1,045 (−13%).
