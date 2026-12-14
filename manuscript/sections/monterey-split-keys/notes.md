@@ -185,3 +185,4 @@ Pass A and Pass B (whole text so far) on r1; one revision:
 - **The ashes:** the camp of the hours since midnight, broken before first light; "cold at the edges and still warm at the heart".
 - **Larkin's letter** came "that morning".
 - **Micro-lines:** "watched Castro's face go heavy" became "Castro asked nothing else"; the Report's "Boonslick county" set in italics as Frémont's phrase, and Elias's clause "which was Elias's country too".
+- Also: "Since the sixth two hundred men" (the old "Since then" now pointed at Caleb's week). Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 10 · Gavilan (r3)", https://claude.ai/artifact/BGsgnPaBgSTz6etxrCebBU (project 5332c78a-01ae-4705-9782-9448fecef67f, body decf5dc9-44f8).
