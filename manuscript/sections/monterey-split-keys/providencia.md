@@ -94,7 +94,7 @@ status: drafted
 
 The last two hundred yards he went on foot, leading the horse, with his hat in his hand. The slope was sand and loose gravel with sage in it, and the horse's hooves slid at every third step. A man riding fast up from the enemy's end of the gulch was a deserter or a messenger, and either kind could be shot by a nervous officer before he said which. Behind him the guns went on, and where the balls came down in the riverbed the sand jumped and smoked and settled.
 
-Pío Pico was on the top, out of range of the guns, with three officers and a secretary named Botello and nobody else. Elias knew of him what Castro's officers said at their fires: born poor at San Gabriel, without schooling, head of the assembly, and a governor with no soldiers of his own on the field that day. He was a heavy man with a broad face and a bushy beard, and he watched Elias come the last few yards without moving. Elias gave his name. Then he said what he was, since someone would tell Pico anyway. He rode with Colonel Castro's staff and drew his maps.
+Pío Pico was on the top, out of range of the guns, with three officers and a secretary named Botello and nobody else. Elias knew of him what Castro's officers said at their fires: born poor at San Gabriel, without schooling, head of the assembly, and a governor with no soldiers of his own on the field that day. He was a heavy man with a broad face, and he watched Elias come the last few yards without moving. Elias gave his name. Then he said what he was, since someone would tell Pico anyway. He rode with Colonel Castro's staff and drew his maps.
 
 Botello leaned to the governor's ear and said, loud enough to be heard, that his excellency had already told the foreigners once today to keep away from the enemy.
 
@@ -126,7 +126,7 @@ At dusk Elias was on the bank above the gulch with his horse. The riflemen were 
 
 With Sutter's riflemen gone from the riverbed, General Micheltorena had only his convict battalion left to fight with, and next morning, from Castro's lines, Elias saw a white flag stand at his front. On the twenty-second of February he signed the *convenio* of San Fernando, agreeing to give up the governorship and take the battalion away by sea. The general marched down to San Pedro with music and flying colors, as the riflemen had left the fort seven weeks before.
 
-Behind the general, California fell into two halves. Pío Pico kept the civil governorship in Los Angeles without an army, while José Castro held the military command at Monterey, with Alvarado at the customs house. Between them sat Captain Sutter, taken on the sand as he rode back from the gulch and held on his parole in Los Angeles, while his fort and the Sobrante grant Micheltorena had signed for him on the march waited on the pleasure of the men he had fought.
+Behind him, California fell into two halves. Pío Pico kept the civil governorship in Los Angeles without an army, while José Castro held the military command at Monterey, with Alvarado at the customs house. Between them sat Captain Sutter, taken on the sand as he rode back from the gulch and held on his parole in Los Angeles, while his fort and the Sobrante grant Micheltorena had signed for him on the march waited on the pleasure of the men he had fought.
 
 § the-mercy · elias · 1845-02-23/1845-04
 <!--
