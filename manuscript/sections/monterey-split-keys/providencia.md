@@ -45,20 +45,20 @@ where: the dry gulch of the Los Angeles River under long-range cannon, and the g
 present: CT-ELIAS, CT-PIO-PICO, José Botello, CT-CALEB, John Gantt, the riflemen
 mentioned: CT-SUTTER, CT-CASTRO
 turn: The governor takes correction from his interpreter before his officers, and the riflemen believe the three sentences they hear.
-synopsis: Elias leads his horse up the slope hat in hand to Pío Pico, governor by the assembly's vote five days before, who rebuked two men that morning for parleying. He gives four sentences in formal Spanish: the day is the governor's, because it is about land; the law grants to citizens; tell them they keep what they hold and have title when they are citizens; you will have to keep it. Pico comes down in person and speaks, and Elias renders him and leaves out a generous fourth sentence, aloud. The riflemen leave before night, and Caleb rides off with them, his league given up with theirs. Sutter has been taken. That night Elias tells no one anything, and Caleb, who saw the afternoon, says nothing either.
+synopsis: Elias leads his horse up the slope hat in hand to Pío Pico, governor by the assembly's vote five days before, who rebuked two men that morning for parleying. He gives four sentences in formal Spanish: the day is the governor's, because it is about land; the law grants to citizens; tell them they keep what they hold and have title when they are citizens; you will have to keep it. Pico comes down in person and speaks: the deeds are not worth the paper they are written on, and he gives his word of honor as a gentleman. Elias renders him and leaves out a generous fourth sentence, aloud. The riflemen leave before night, and Caleb rides off with them, his league given up with theirs. Sutter has been taken. That night Elias tells no one anything, and Caleb, who saw the afternoon, says nothing either.
 reveals: institutions: the colonization law grants land to citizens only, and a governor's word makes the promise good
 build: Enters on the last two hundred yards of the slope, Elias on foot with his hat in his hand. Particulars: Botello's warning at the governor's elbow; the fourth sentence dropped in front of the officers; Caleb mounting with the riflemen. Stops on Caleb's look across the gulch at dusk, and neither of them speaking.
 unsaid: that he has found out he can do this
 weight: set-piece
 target: 1100
 plants: the-fourth-sentence
-note: CR-112 §A4 scene 2 in Elias's POV only (Pico is not a POV: CR-107). "One of the most fateful" (author, 9 Dec): Pico sees a foreigner of Castro's who hands the day to the governor, has the law right, asks for nothing and names the cost. Pico's last words answer this scene (CR-112 §A7.4).
+note: CR-112 §A4 scene 2 in Elias's POV only (Pico is not a POV: CR-107). "One of the most fateful" (author, 9 Dec): Pico sees a foreigner of Castro's who hands the day to the governor, has the law right, asks for nothing and names the cost. Pico's last words answer this scene (CR-112 §A7.4). D3 (author, 14 Dec): Elias supplies the law and the cost; Pico speaks them in Wilson's two recorded phrases, "not worth the paper they are written on" and "my word of honor as a gentleman" (Wilson, 1877); the dropped fourth sentence is Pico's own generosity.
 status: stub
 -->
 
-§ the-mercy · elias · 1845-03/1845-04
+§ the-mercy · elias · 1845-02-23/1845-04
 <!--
-where: Alvarado's table
+where: Alvarado's quarters at the Pueblo de Los Angeles; the letter at Monterey
 present: CT-ELIAS, CT-ALVARADO
 mentioned: CT-SUTTER, CT-CASTRO, CT-CALEB
 turn: Sutter goes home on Elias's reckoning under Castro's name; then a letter shows Sutter knows the truth from Caleb.
@@ -68,6 +68,6 @@ build: Enters at Alvarado's table, mid-reckoning, the two of them alone. Particu
 unsaid: that Caleb undid Alvarado's lesson for Elias's sake
 weight: scene
 target: 350
-note: Alvarado's table only (G2): Castro's quarters stay off the page, so Castro keeps his dignity. The customs split (L237) stays off the page as a schedule (brief §2). Caleb's telling Sutter (L237) is shown by its result (G2 Q3). The weeks to the letter are bridged in the narration. Where the table stands (Monterey, or Los Angeles where Sutter was released) is a Stage 3 question.
+note: Alvarado's table only (G2): Castro's quarters stay off the page, so Castro keeps his dignity. The customs split (L237) stays off the page as a schedule (brief §2). Caleb's telling Sutter (L237) is shown by its result (G2 Q3). The weeks to the letter are bridged in the narration. D1 (author, 14 Dec): Alvarado's quarters at Los Angeles in the last days of February 1845, after the convenio of the 22nd, so the chapter stays in Los Angeles from `encino` to here; the letter catches up with Elias at Monterey in April, after Sutter is home on 1 April. History lodges the paroled Sutter at Abel Stearns's house in the town (Bancroft IV, p. 508).
 status: stub
 -->

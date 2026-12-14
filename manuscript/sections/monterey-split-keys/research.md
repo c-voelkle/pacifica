@@ -1,6 +1,6 @@
 # 1.1.2 Monterey and the Split Keys: research
 
-Stage 3 of `manuscript/PROCEDURE.md`, started 14 December 2026 after G2; v2 the same day, checked against the books the author supplied. This file governs historical particulars and whereabouts; `brief.md` governs canon. It is a **pantry, not a checklist**: the drafter takes the two to four particulars a scene needs and leaves the rest on the shelf. Pins are in `manuscript/whereabouts.toml` (ten added for this section).
+Stage 3 of `manuscript/PROCEDURE.md`, started 14 December 2026 after G2; v2 and v3 the same day, checked against the books the author supplied. This file governs historical particulars and whereabouts; `brief.md` governs canon. It is a **pantry, not a checklist**: the drafter takes the two to four particulars a scene needs and leaves the rest on the shelf. Pins are in `manuscript/whereabouts.toml` (ten added for this section).
 
 **How to read the marks**
 
@@ -38,12 +38,12 @@ Stage 3 of `manuscript/PROCEDURE.md`, started 14 December 2026 after G2; v2 the 
 - Garrard, *Wah-to-yah and the Taos Trail* (1850; the Oklahoma edition);
 - Carson, *Kit Carson's Own Story of His Life*, ed. Grant (1926).
 
-Bancroft V (1846–48) was not among them, so the 1846–47 items still rest on v1's sources (§4).
+**v3 (14 December 2026, later).** The author supplied Bancroft, *History of California* V (1846–48), as *Works* XXII (1886), in a transcription with printed page headings, and gave his calls on D1–D5 (§3). The 1846–47 items are now checked against it.
 
 ## 1. The author's G2 checks
 
-1. **The salute of 4 July 1846 (L268).** *History:* Frémont was at Sonoma on 4 July, saluted the Bear Flaggers, and formed the California Battalion there on the 5th (militarymuseum.org, "Frémont"; Bancroft V). *Canon:* L268 has Frémont's men fire the salute "at Sutter's Fort, where Olompali drove them". In this timeline Olompali was the Bear Flaggers' defeat, so the fallback to the fort is the alternate history, not a silent clash. **Recommendation:** keep canon. `different-doors` cites only an in-world account of the salute, never a real one that puts it at Sonoma. No pin, since Frémont is not on the page.
-2. **The clock from Stockton to the gate.** *History:* Stockton arrived at Monterey in the *Congress* on 15 July, took over the shore command on 23 July (when he also recognized Frémont's battalion), and Sloat sailed for home on 29 July (USNA *Cyane* note; Stockton's own report). Historically Vallejo was released on 2 August after orders reached the fort on 1 August (CR-108 *Hist.*). *Canon:* "the last week of July" (L273). **Result:** the clock works. A standstill agreed between 23 and 28 July, and a courier relaying horses over about 180 miles in two or three days, reach the gate by 2 August. `different-doors` should say "the last week of July" and name no day.
+1. **The salute of 4 July 1846 (L268).** *History:* Frémont was at Sonoma on 4 July, saluted the Bear Flaggers, and formed the California Battalion there on the 5th (militarymuseum.org, "Frémont"); Frémont's own words: "We reached Sonoma again on the evening of July 4th" (Bancroft V, pp. 92, 179). *Canon:* L268 has Frémont's men fire the salute "at Sutter's Fort, where Olompali drove them". In this timeline Olompali was the Bear Flaggers' defeat, so the fallback to the fort is the alternate history, not a silent clash. **Recommendation:** keep canon. `different-doors` cites only an in-world account of the salute, never a real one that puts it at Sonoma. No pin, since Frémont is not on the page.
+2. **The clock from Stockton to the gate.** *History:* Stockton arrived at Monterey in the *Congress* from Honolulu on 15 July (Bancroft V, pp. 232, 251); on 23 July Sloat made him commander of all forces on land, and the same day Stockton took Frémont's men into service as a battalion of volunteers (p. 253). On **27 July** Stockton sent the order to release Vallejo and his brother-in-law Julio Carrillo, and the order for the others followed a few days later; all had to sign a parole. Vallejo and Carrillo went free on or about 1 August, Vallejo "in very feeble health"; Salvador Vallejo, Prudon and Leese stayed a week longer, to 8 August (Bancroft V, pp. 298–299). The release paper is dated 2 August (Rosenus, p. 166). *Canon:* "the last week of July" (L273). **Result:** the clock works, and history's own order went out in canon's week. A standstill agreed between 23 and 28 July reaches the gate by 2 August. `different-doors` may say "the last week of July".
 3. **Where Sutter was released (`the-mercy`).** *History:* riding back from asking McKinley's men why they would not fight, Sutter and Bidwell were captured, taken before Castro, "kindly received" by him and Alvarado, held briefly at the Cahuenga rancho, then sent on parole to Los Angeles with Rowland as surety, "where they were lodged at the house of Abel Stearns" (Bancroft IV, p. 508). Bancroft suspects the capture was half arranged, an honourable way out of Micheltorena's cause (p. 508). From Los Angeles Sutter wrote in French advising surrender (p. 508 n.). The new government acquitted him "with all honors" and he kept his offices; he was home on 1 April 1845 (Sutter's diary). Neither CR-108 nor CR-112 fixes a place for Alvarado's table. **Recommendation:** Los Angeles, at Abel Stearns's house, where history lodges Sutter, in the days after the convenio of 22 February 1845. Stearns married into the Bandini family (Salomon, p. 35), which ties the room to D2. The letter of thanks reaches Elias at Monterey in April (§3, D1).
 4. **Alvarado at Sonoma on 6 November 1845.** *History:* in November Castro, Andrés Castillero "and perhaps Prefect Manuel Castro" toured the north to count the foreigners. At Sonoma Elliott, Gibbs and Lewis answered for the immigrants of the Sonoma and Napa valleys, with **Leese as interpreter**; they had no passports, having been bound for Oregon. Castro's decree, dated Sonoma 6 November, let them stay "provisionally" on bonds under Vallejo's eye, with three months to apply for a licence (Bancroft IV, pp. 606–607). The New Helvetia diary has news on 3 November of "Castro and Alvarado" at Sonoma, and on 11 November the party reaches the fort with Leese and Prudon, "but not Alvarado nor Manuel Castro" (Bancroft IV, p. 607 n.); Rosenus has Alvarado at Sonoma and not riding on (pp. 75–76). The escort was fifteen or sixteen men (Rosenus, p. 75; Bancroft, p. 613 n.). At the fort Sutter ran up the Mexican colours and fired seven guns (Rosenus, p. 76) and refused the offer of $100,000 or the mission of San José (Bancroft IV, p. 613). *Canon:* L241 puts Alvarado in the party. **Result:** canon and history agree; the pin stands on a source now. Alvarado stays at Sonoma when Castro rides on, which is also how Elias can leave the party there and ride home along the strait.
 5. **Bandini at `the-floor`.** *History:* Bandini is said to have been secretary of the commission that drew the San Fernando treaty, and on 24 February 1845 he circulated it as Pico's government secretary (Bancroft IV, pp. 509 n., 511). He was elected to the assembly in October 1845, with Abel Stearns among its substitutes (Salomon, pp. 76–77). He had resigned the secretaryship that summer for his San Diego mines (*Journal of San Diego History*, "Juan Bandini"). He was the principal author of the older "Bandini Plan" for a general assembly. Dana saw him at the Santa Barbara fandango of 1836, the best dancer in the room (ch. XXVII). *Canon:* L258, "Bandini's council". **Recommendation:** Bandini is present at the floor as a San Diego member and the council's proposer. Add him to `present` (§3, D2). He is also the man who wrote the treaty out at the hill, so Elias has met him once before the floor.
@@ -60,7 +60,7 @@ Bancroft V (1846–48) was not among them, so the 1846–47 items still rest on 
 | Sutter | the mercy, late Feb. 1845 | on parole at Abel Stearns's house, Los Angeles [S, Bancroft IV, p. 508] | none yet; pin once D1 is decided |
 | Sutter | Jan.–Mar. 1845 | away from the fort [S, diary] | pinned (not at the fort) |
 | Alvarado | the library, 6 Nov. 1845 | Sonoma [C, L241; S, Bancroft IV, p. 607 n.; Rosenus, pp. 75–76] | pinned |
-| Frémont, Larkin | the interpreter, 27 Jan. 1846 | Monterey [S, Sawyer; Bancroft V] | pinned; the scene is now dated 27 January |
+| Frémont, Larkin | the interpreter, 27 Jan. 1846 | Monterey [S, Bancroft V, p. 4 n. 6: "Arrival on Jan. 27th"; Sawyer] | pinned |
 | Carson | the first camp, 10 Mar. 1846 | Frémont's camp below Gavilan [S, HMDB; C, L255] | pinned |
 | Castro | the oath, 4 July 1846 | Monterey [C, L268] | pinned (history differs) |
 | Vallejo, Sutter | the gate, 2 Aug. 1846 | Sutter's Fort [S; C, L273] | pinned |
@@ -68,22 +68,28 @@ Bancroft V (1846–48) was not among them, so the 1846–47 items still rest on 
 
 ## 3. Decisions for the author (one short sheet)
 
-- **D1. Alvarado's table in `the-mercy`: Abel Stearns's house at Los Angeles, late February 1845.** History lodges the paroled Sutter there (Bancroft IV, p. 508), and Alvarado and the new government were in the town. Stearns is Bandini's son-in-law. *Recommendation:* yes; set `where` to "Abel Stearns's house at the Pueblo de Los Angeles", put Stearns in `mentioned` (or `present` as host, without lines), date the scene 1845-02-23/1845-03 with the letter in April, and pin Sutter there.
-- **D2. Bandini at `the-floor`,** as the council's proposer and a San Diego member of the assembly (Salomon, pp. 76–77). *Recommendation:* yes.
-- **D3. Pico's words on the hill.** History gives Pico two sentences that canon's scene can use as his own: the riflemen's deeds are "not worth the paper they are written on" unless they are citizens, and their quiet possession will get title on "my word of honor as a gentleman" (Wilson, 1877). Bancroft has McKinley and Wilson bring the riflemen up the creek bed, Gantt answer that the men feared for their lands, and Pico come in person (pp. 506–507); Salomon has Pico refuse Micheltorena's request to cease fire (p. 75). Canon gives Elias four sentences for Pico and has Pico speak. *Recommendation:* Elias supplies the law (citizens only) and the cost; Pico speaks it in these two historical phrases, which makes the hill truer and keeps the scene Pico's. The dropped "fourth sentence" stays Pico's own generosity, not history's.
-- **D4. Resolved.** Micheltorena's proclamation of 18 November 1844 says that foreigners who joined the rebels "would be put to death without quarter", with pardon for any who gave themselves up within eight days (Bancroft IV, p. 461). Canon's "threatening foreigners with death" (L227) is exact. The eight days are a particular the scene can use. No decision needed.
-- **D5. Seymour's arrival.** Canon says 16 July 1846 (L270). One source gives the *Collingwood* at Monterey on 23 July (Wikipedia, "Battle of Monterey"). Bancroft V, which would settle it, was not among the uploaded books. *Recommendation:* keep 16 July in canon; the Chronicler names "the second half of July", not the day, until Bancroft V (or Seymour's dispatch) is checked.
+The author decided D1–D5 on 14 December 2026 (09:57). D6, D7 and D8 wait for him.
+
+- **D1. Decided: Alvarado's quarters at the Pueblo de Los Angeles, late February 1845; the letter in April.** Chapter 2 stays in Los Angeles from `encino` to `the-mercy`, and the letter catches up with Elias at Monterey after Sutter is home on 1 April. Applied to the stub (`where`, `when` 1845-02-23/1845-04, note). History lodges the paroled Sutter at Abel Stearns's house in the town (Bancroft IV, p. 508): a particular, if the drafter wants one, for where Sutter is while the two men decide.
+- **D2. Decided: Bandini at `the-floor`,** as the council's proposer and a San Diego delegate, after his resignation as Pico's secretary in the summer of 1845. Applied to `present`. Named in CR-108, so he gets a registry ID with CR-108-R4.
+- **D3. Decided: Pico speaks Wilson's two phrases on the hill**, "not worth the paper they are written on" and "my word of honor as a gentleman"; Elias supplies the law and the cost; the dropped fourth sentence is Pico's own generosity. Applied to the stub. Bancroft has McKinley and Wilson bring the riflemen up the creek bed, Gantt answer that the men feared for their lands, and Pico come in person (pp. 506–507); Salomon has Pico refuse Micheltorena's request to cease fire (p. 75).
+- **D4. Decided: the proclamation threatens any foreigner who joins the rebels with death.** That is the text (Bancroft IV, p. 461: death "without quarter", pardon within eight days) and canon's own wording (L227: "the proclamation that threatens any foreigner who joins it with death"); v1 misquoted canon, and only the stub's synopsis needed the fix. The author's beat goes in the stub's note: Hartnell posts it and tells the foreign clerk to keep his head down at his desk, and four days later Elias rides out to La Brea anyway.
+- **D5. Decided and confirmed: Seymour at Monterey on 16 July 1846.** Sloat's report of 31 July gives the *Collingwood*'s arrival on the 16th and departure on the 23rd (Bancroft V, pp. 213–214 n.); the 23rd is her sailing day. Canon (L270) stands, and the Chronicler may name the day.
 
 - **D6. The Taos verdict against Garrard.** Garrard watched the trial and gives "five for murder, one for treason" (pp. 171–172). Canon convicts the Colonel of treason and hangs him beside Salazar, who was history's treason convict (L286), with six hanged in all (G2). The Chronicler cites Garrard, so the two cannot both stand on the page. *Case A (adapt to canon):* the Chronicler cites Garrard for the morning only (the wagon, the howitzer, the roofs) and takes the verdict from the court's record; the Colonel was tried at a separate sitting Garrard did not attend, and one of Garrard's five murder convictions is history's and not canon's. *Case B (amend canon):* the Colonel is convicted of murder on the French letter, as an accessory, and Salazar remains the one for treason; L286's "of treason against the United States" changes, and so does `the-taos-court`'s `reveals`. *Recommendation:* Case A. The treason charge is the point of the scene ("a Mexican citizen under a flag some months old"), and a separate sitting costs canon nothing.
 - **D7. The plaza.** Canon and the stub hang the Colonel "in the plaza" (L286). Garrard puts the gallows a hundred and fifty yards from the jail, at the edge of town with no houses between it and the fields (p. 195). *Recommendation:* amend in CR-108-R4: "hanged at Taos" in L286, and the stub's particulars read "the gallows in the field beyond the jail". The plaza appears nowhere else in canon's account.
 
+- **D8 (new, for the author): Alvarado at Frémont's interview.** Bancroft V says Frémont's account was "repeated at a personal interview … in presence of the alcalde, Colonel Alvarado, and General Castro" (p. 5). The stub has Frémont, Castro, Larkin and Elias. *Case A:* keep the stub; Alvarado is not on the page. *Case B:* add Alvarado to `present`, silent, which puts Elias's godfather in the room when Elias tells Castro the leave will not hold. *Recommendation:* Case B, without lines; one look from Alvarado is enough. Needs a pin (Alvarado, 1846-01-27, at Monterey).
+
 ## 4. Gaps to close before G3
+
+**Closed in v3:** Bancroft V's pages for Frémont's arrival, Gavilan, the *Collingwood*, Stockton's clock, the release, Cahuenga and the Mariposa (D5 confirmed).
 
 **Closed in v2:** Bancroft IV's pages for the rising, Santa Teresa, Providencia and the tour; the *Report*'s sentence on Carson and Godey; the proclamation (D4); Gantt and Carson; Sutter's venue; Alvarado at Sonoma.
 
 **Still open:**
 
-- **Bancroft V (1846–48)**, not uploaded: Seymour's day (D5); Frémont's call of 27 January 1846 (v1 rests on Sawyer); Stockton's dates; the Taos trials' calendar (v1 rests on Twitchell and the court record). None blocks chapter 1. Needed before chapters 4 and 6 are drafted, or the drafter states only week and month.
+- **The Taos trials' calendar** (5 April) rests on the court record and Twitchell; Bancroft V is California's history and does not cover Taos. Garrard (pp. 171–172) fixes the verdict and "the following Friday".
 - **The route from Sonora to Sutter's Fort in 1844**, for the one phrase that opens chapter 1 (Q3) [V]. A keyword search of Bancroft IV (Sonora, the Gila, the Colorado, 1844) found no named party of 1844 by that road; its pioneer register was not read entry by entry. *Recommendation:* the phrase stays generic ("by the Colorado crossing and the mission road") and names no party.
 - **Sutter's acquittal "with all honors"** rests on his diary only; Bancroft IV does not describe a trial. Keep the phrase as Sutter's own claim, or drop it.
 - **The Sobrante grant** of February 1845: Bancroft IV gives only rancho lists [S~]. Canon (L232) suffices for the one mention.
@@ -211,17 +217,23 @@ Bancroft V (1846–48) was not among them, so the 1846–47 items still rest on 
 ### Chapter 4, `gavilan`
 
 **`the-interpreter` (scene, 27 January 1846).**
-- Frémont reached Monterey on the morning of 27 January, called on General Castro with Larkin and then on the prefect Manuel Castro, gave the same account to each, and got a verbal permit (Sawyer, *History of Santa Clara County*, 1922) [S~].
-- Permission to winter in the San Joaquin, away from the settlements, "about sixty well-armed men" (sfmuseum.org, "Frémont") [S~].
+- Frémont left Yerba Buena with Leidesdorff on 24 January, spent the three nights at the ranchos of Francisco Sánchez, Antonio Suñol and Joaquín Gómez, and arrived on 27 January (Bancroft V, p. 4 n. 6) [S].
+- He told Larkin, and through him the prefect Manuel Castro, that he had left fifty hired men, "not soldiers", on the frontier and had come for clothing and money for animals; the same account "at a personal interview … in presence of the alcalde, Colonel Alvarado, and General Castro" (pp. 4–5) [S]. He did not in fact know where his company was (p. 4 n. 7) [S]. Unsaid material for the scene.
+- The prefect's written inquiry is dated 29 January, the blotter showing 28 changed to 29 (p. 5 n. 8) [S].
+- The leave was tacit: Castro did not order him to quit, and so let him stay away from the settlements; the story that Castro gave his word of honour and blustered about a Mexican officer's word is "pure invention" (pp. 5–6) [S]. Frémont's own version: leave to winter "in the valley of the S. Joaquin, … where there was plenty of game, … and no inhabitants to be molested" (p. 5 n. 9) [S]. The scene's "Castro grants leave" should be a leave given by not refusing, which is exactly why it will not hold.
 - He had come from Sutter's Fort (10 December) by Yerba Buena (Sutter's diary; Sawyer) [S].
 
 **`san-juan` (scene).**
 - The log breastwork and the flag raised on 6 March; the summit; Castro's force growing below at San Juan Bautista (HMDB markers; State Parks) [S].
-- Larkin wrote to the consul at Mazatlán on 9 March asking for a sloop of war, fearing bloodshed at the peak (militarymuseum.org, "The Gabilán Peak Campaign") [S~].
+- On 6 March, the day the log fort went up, Castro marched to join his force (Bancroft V, p. 11) [S]; he gathered about two hundred men at San Juan (p. 15) [S].
+- On 9 March Larkin wrote to John Parrott at Mazatlán and to any American man-of-war there, asking for a ship "with the least possible delay" (p. 13 and n.) [S].
+- Frémont's pencilled note, brought down by the courier Prudencio Espinosa at 8 p.m. on the 9th: "from the heights we are able to see troops—with the glass—mustering at St John's and preparing cannon"; "we will fight to extremity and refuse quarter" (p. 14) [S]. Both sides watched each other through glasses.
+- **Hartnell translated "refuse quarter" as *sin dar cuartel*, "will not give quarter"**, and Larkin asked on 19 March for the governor's copy to be corrected to "will not accept quarter" (p. 14 n. 29) [S]. An interpreter's error with a war in it, for a scene about an interpreter.
+- The courier told Larkin a man had pointed to a tree and said "There's your life", and put Frémont's men at 62 (p. 15 n. 30) [S].
 - The flagpole blew down on the afternoon of 9 March, and Frémont broke camp that night (HMDB marker 62680) [S]. Elias's glass would see the pole fall.
 
 **`the-first-camp` (scene, 10 March 1846).**
-- In the night of 9–10 March the party withdrew and at first camped only three miles away, then went over Pacheco Pass (San Benito County history, sanbenito.com) [S~]. That is where Elias waits.
+- The camp was abandoned in the night of 9–10 March; Castro's scouts found it before noon on the 10th, and later that day that Frémont had moved east and fortified another camp, deserted in its turn next morning (Bancroft V, pp. 17–18) [S]. Castro wrote on the evening of the 10th that Frémont had crossed a small river "and was then about three miles distant" (p. 18 n. 34) [S]. That is where Elias waits.
 - The *Report*'s passage (Frémont, *Report*, pp. 261–263) [S]:
   - 24–26 April 1844: Andreas Fuentes and the boy Pablo Hernández come in; Carson and Godey ride after the raiders with Fuentes, who turns back;
   - they return with "two bloody scalps, dangling from the end of Godey's gun"; an arrow passed through Godey's shirt collar; fifteen horses recovered; about a hundred miles in thirty hours;
@@ -244,19 +256,21 @@ Bancroft V (1846–48) was not among them, so the 1846–47 items still rest on 
 
 **`the-oath` (scene).** The alcalde's register is in-world [C]. Monterey's alcalde under the Republic is not named in canon. *Recommendation:* leave him unnamed.
 
-**`different-doors` (bridge).** See checks 1–2 and D5.
+**`different-doors` (bridge).** See checks 1–2 and D5. Seymour at Monterey 16–23 July; he and Sloat "exchanged the customary courtesies", took a set of spars from the Americans and sailed for the Sandwich Islands (Bancroft V, p. 213) [S]. Bancroft finds "little … known of the Collingwood's trip, except the date of her arrival" (p. 213 n. 25) [S]: room for canon's refusal of a protectorate.
 
 **`the-gate` (set piece).**
 - Kern commanded Sutter's Fort and the prisoners because Frémont distrusted Sutter (CR-108 *Hist.*, Solano Articles) [S~].
-- Vallejo released on 2 August 1846 (Huntington Library item, "M. G. Vallejo's release from Fort Sutter, August 2nd, 1846") [S].
+- Vallejo released on 2 August 1846 (Huntington Library item, "M. G. Vallejo's release from Fort Sutter, August 2nd, 1846") [S]. The paper made him swear never to take up arms against the United States "upon penalty of death"; John Murphy brought Stockton's orders on 1 August, and Sutter witnessed the signature (Rosenus, p. 166) [S]. Canon's exchange "without parole" is the exact inversion of history's paper.
+- History released the prisoners in two batches, Vallejo and Julio Carrillo first, the others a week later (Bancroft V, pp. 298–299) [S]; canon's gate releases the four together and has no Julio Carrillo. That is the alternate history; the drafter does not mention Carrillo.
+- Larkin had sent John Murphy to the Sacramento to learn the prisoners' fate, for $100 payable by Vallejo (p. 298 n. 10) [S].
 - Sonoma and Rancho Petaluma stripped of horses, cattle and stores during his captivity (CR-108 *Hist.*) [S~]. That is the "stripped Sonoma" he rides home to.
 
 **`five-months` (bridge).**
 - San Pasqual, 6 December 1846 (a half-hour fight east of San Diego) [S].
-- Cahuenga, 13 January 1847: signed at the rancho at the north end of Cahuenga Pass; an article added on the 16th released the officers from their paroles (militarymuseum.org, "Cahuenga") [S~].
+- Cahuenga, 13 January 1847: drawn up in English and Spanish at the rancho of Cahuenga and signed next morning by Frémont and Andrés Pico (Bancroft V, p. 404) [S]; an article added on the 16th released the officers from their paroles (militarymuseum.org, "Cahuenga") [S~].
 
 **`the-mariposa` (scene).**
-- Larkin bought Las Mariposas from Alvarado for Frémont on 10 February 1847 for $3,000 (historical_background.md, "Frémont, anchors"; Miller, p. 190 n. 6, gives February 1847 and $3,000) [S].
+- Larkin bought Las Mariposas from Alvarado for Frémont on 10 February 1847 for $3,000 (historical_background.md, "Frémont, anchors"; Miller, p. 190 n. 6; Bancroft V, p. 448: "in February … through Larkin had purchased the Mariposas estate from Alvarado for $3,000") [S].
 - Micheltorena granted it to Alvarado in February 1844: ten square leagues in the Sierra foothills near Yosemite, later measured as 44,386 acres (Miller, pp. 100, 127) [S]. Alvarado sold it pressed by creditors, Mellus and Howard among them (Miller, p. 127) [S].
 
 **`the-taos-court` (scene).**
@@ -299,7 +313,7 @@ Each item is checked against §5. Unmarked items are [S] or [C].
 | The convention opens 18 May; the floor on 21 May; Pentecost 31 May 1846 | |
 | The Bear Flag, 14 June 1846 | |
 | The oath, 4 July 1846 | |
-| Seymour at Monterey, 16 July 1846 | [C; D5] |
+| Seymour at Monterey, 16 July 1846 | [S, Bancroft V pp. 213–214] |
 | Stockton in charge, the last week of July 1846 | |
 | The gate, 2 August 1846 | |
 | San Pasqual, 6 December 1846 | |

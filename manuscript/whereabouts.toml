@@ -70,14 +70,14 @@ note = "Canon and history agree: Alvarado is at Sonoma and does not ride on to S
 person = "CT-FREMONT"
 when = "1846-01-27"
 at = ["Monterey"]
-source = "Sawyer, History of Santa Clara County (1922), ch. on Frémont; Bancroft, History of California V, ch. I"
+source = "Bancroft, History of California V, p. 4 n. 6 (arrival on 27 January); Sawyer, History of Santa Clara County (1922)"
 note = "Reaches Monterey on the morning of 27 January 1846; calls on General Castro with Larkin, then on the prefect Manuel Castro; a verbal permit to winter in the San Joaquin."
 
 [[pin]]
 person = "CT-THOMAS-LARKIN"
 when = "1846-01-27"
 at = ["Monterey"]
-source = "Sawyer, History of Santa Clara County (1922); Bancroft V, ch. I"
+source = "Bancroft, History of California V, pp. 4–5 (received by Larkin; the interview with Castro); Sawyer (1922)"
 
 [[pin]]
 person = "CT-KIT-CARSON"

@@ -11,7 +11,7 @@ draft = "stub"
 § the-floor · elias · 1846-05-21
 <!--
 where: the convention's hall at the Casa de la Guerra, Santa Barbara
-present: CT-ELIAS, CT-PIO-PICO, CT-CASTRO, CT-ALVARADO, CT-VALLEJO, CT-PABLO-DE-LA-GUERRA, Castro's officers, Pico's rancheros
+present: CT-ELIAS, CT-PIO-PICO, CT-CASTRO, CT-ALVARADO, CT-VALLEJO, CT-PABLO-DE-LA-GUERRA, Juan Bandini, Castro's officers, Pico's rancheros
 turn: Pico walks out of the convention rather than be pressed by a foreigner, and the room blames the foreigner.
 synopsis: Castro's officers and Pico's rancheros are trading accusations over the customs and a British protectorate. Elias knowingly sets aside Alvarado's rule and presses the governor with the Monterey tally: southern revenue cannot pay an army, and Castro's officers are right about the money. He gives the chamber a sentence for soldiers, the verdict first, short, with a figure in it, and it meets silence. He says it again, louder. Alvarado's hand is on his sleeve before Pico stands, and walks out.
 reveals: character: knowing the rule, he breaks it when he is sure of the figure
@@ -19,7 +19,7 @@ build: Enters on the accusations already flying across the floor. Particulars: t
 unsaid: that he is wrong to do it
 weight: set-piece
 target: 1000
-note: The first failed proof (CR-111 H-1, H-29). The tally stays a figure in his hand, never read out as a schedule (brief §2). He has been the Carquinez district's delegate since the elections (CR-111 §A1).
+note: The first failed proof (CR-111 H-1, H-29). The tally stays a figure in his hand, never read out as a schedule (brief §2). He has been the Carquinez district's delegate since the elections (CR-111 §A1). D2 (author, 14 Dec): Bandini sits as a San Diego delegate and the council's proposer (his motion of 2 March, CR-108 D-44), no longer Pico's secretary; he copied out the San Fernando treaty in 1845, so he has seen Elias once before. Registry ID to come with CR-108-R4 (named in CR-108).
 status: stub
 -->
 
