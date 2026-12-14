@@ -5,7 +5,7 @@ turn = """The apprenticeship ends: Elias has bought the Republic its standstill,
 canon = ["CR-028", "CR-066", "CR-097", "CR-108", "CR-110", "CR-111", "CR-112"]
 mode = "mixed"
 mode_note = "Caleb's oath is his, and Elias carries the gate and the Mariposa; the Chronicler compresses Sloat, the Juno, Seymour, Stockton, San Pasqual and Cahuenga (brief §2), and closes Delorme at Taos, where nobody in the book is present."
-draft = "r2"
+draft = "r3"
 +++
 
 § the-oath · caleb · 1846-07-04
@@ -41,7 +41,7 @@ He signed slowly, as he did everything with a pen. The sling caught on the edge 
 
 The alcalde sanded it and closed the book.
 
-Outside the sun was on the plaza and a cart was going by with hides. Caleb stood in the door of the office and found he was still holding his hat. He put it on, carefully, with his good hand.
+Outside the sun was on the plaza and a cart was going by with hides. Caleb stood in the door of the office and found he was still holding his hat. He put it on with his good hand, keeping the other still.
 
 § different-doors · chronicler · 1846-07-02/1846-07-31
 <!--
@@ -95,19 +95,19 @@ Kern held out the paper. It was a parole, in English and a poor Spanish, for Don
 
 Kern said those were Captain Frémont's orders. He said it civilly, with his eyes on the seven below the gate. Elias supposed nobody had told him what to do if a commodore's letter came up the river behind the prisoners he had been ordered to keep.
 
-"Captain Frémont asked four for seven," Elias said. "He agreed to it, and the commodore holds him to it."
+"Captain Frémont named the count, four for seven," Elias said. "The commodore's letter drops the parole."
 
-He gave Kern Stockton's letter, and Kern read it through with his lips pressed together, and read it again, and glanced at Sutter, who was looking at the gatepost.
+He gave Kern Stockton's letter, and Kern read it through, and read it again, and glanced at Sutter, who was looking at the gatepost.
 
 "No general of the Republic gives his word to the men who took him out of his own house," Elias said. "Count them, Mr. Kern."
 
 Kern folded the parole in half and put it in his coat. Then he walked down past Caleb and counted the seven aloud, touching each man on the shoulder as he counted, as if they were stock, and when he came to seven he said it again.
 
-Elias went in through the gate to the bench. Salvador Vallejo got up first, and then Prudon, and then Leese, who said in English that he was obliged to him, and Elias said that he was welcome. Vallejo got up last. He looked at Elias for a moment, the young man he had heard out in his library at Sonoma and not troubled to answer, and then he walked past him to the gate without a word, with his hands at his sides, and Elias let him go by.
+Elias went in through the gate to the bench. Salvador Vallejo got up first, and then Prudon, and then Leese, who said in English that he was obliged to him, and Elias said that he was welcome. Vallejo got up last. He looked at Elias for a moment, the same look he had worn across his library table at Sonoma, and then he walked past him to the gate without a word, with his hands at his sides, and Elias let him go by.
 
 At the gate the two files passed each other, the four going out and the seven going in. Nobody spoke. One of the seven, a man with a bandaged hand, stared at Caleb as he passed him, and Caleb stared back until he was through the gate.
 
-Sutter took his hand off the post. He said to Elias, quietly, in French, that Frémont would not forgive him for the letters, and Elias said he knew. Sutter said it had been worth it, and went back into his fort.
+Sutter took his hand off the post. He said to Elias in French, under his breath, that Frémont would not forgive him for the letters, and Elias said he knew. Sutter said it had been worth it, and went back into his fort.
 
 Sutter's vaquero had horses waiting below the gate. Vallejo mounted without help. He sat a moment in the saddle, looking back once at the gate, and at Elias in it, and then he turned the horse's head west, toward Sonoma, where Frémont's men had taken his horses and his cattle and the stores out of his house, and rode.
 
@@ -189,7 +189,7 @@ status: drafted
 
 The letter Charles Beaubien read to the court at Taos in April 1847 was in French, and nobody else on the bench could read it. Beaubien could. He had come to New Mexico from Canada as a young man, and in the January rising against the American occupation the rebels had killed his son Narciso in the governor's house, where the young man was hidden under straw in a stable trough. The governor himself, Charles Bent, had been killed in the same house on the nineteenth, while the women and children broke out through an adobe wall into the next yard, Kit Carson's wife among them. The other judge was the dead governor's friend. The governor's brother was foreman of the jury, and Lucien Maxwell, who rode with Carson and had married Beaubien's daughter, sat on it.
 
-They convicted the Colonel, the old Frenchman who had taught Elias his French by the fire at Taos, of treason against the United States: a Mexican citizen, under a flag some months old, on a letter that Beaubien read aloud and gave the meaning of. The clerk's English of it is in this archive. I have read it many times, and it will bear the court's meaning and several others. Lewis Garrard, the young man from Cincinnati whose account of that spring is the best we have, was not at the sitting and does not record it.
+They convicted the Colonel, a Mexican citizen, of treason against the United States under a flag some months old, on a letter that Beaubien read aloud and gave the meaning of. The clerk's English of it is in this archive. I have read it many times, and it will bear the court's meaning and several others. Lewis Garrard, the young man from Cincinnati whose account of that spring is the best we have, was not at the sitting and does not record it.
 
 The Colonel was hanged outside the Taos jail on 9 April, beside five other men, and Garrard, who was there that morning, describes the wagon with a board across its back, the six men standing on it, the howitzer on the flat roof of the jail trained on the gallows, and the women and children watching from the roofs nearby. He does not name the six, and I cannot say which of them was the Colonel.
 

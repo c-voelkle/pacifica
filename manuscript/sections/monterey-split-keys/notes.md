@@ -242,3 +242,10 @@ Pass A and Pass B on r1; one revision:
   3. research.md and CR-108-R4 A4's gloss put the gallows itself "at the edge of town with no houses between it and the fields"; in Garrard (p. 195) that is the jail. Correct both at G4.
 - **Length:** about 2,670 words against 2,750.
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 12 · The Gate (r2)", https://claude.ai/artifact/Npg1TF2t4oatDAiRvQ5KJV (project b0b7e890-e8fc-485e-9e51-d802fc11992e, body 9d67d7ad-bbeb).
+
+### Chapter 6, r3, and chapter 5's ending (14 December 2026, the author's notes of 19:58)
+
+- **The gate:** "Captain Frémont named the count, four for seven. The commodore's letter drops the parole." (Kern's parole is Frémont's order, overridden by Stockton's letter.) Vallejo's look is now Elias's view of him: "the same look he had worn across his library table at Sonoma". Kern "read it through, and read it again"; Sutter speaks "in French, under his breath".
+- **The oath:** "He put it on with his good hand, keeping the other still."
+- **Taos:** "They convicted the Colonel, a Mexican citizen, of treason against the United States under a flag some months old", so the closing "the man who taught its founder French" is the only time the link is made.
+- **Chapter 11's ending (the author's text):** the Bear Flag at Sonoma told in one paragraph (the flag's star and bear on Vallejo's own staff), closing ten days later on the Bears camped behind the orchard wall at Olompali eating Ynitia's wheat while twelve dismounted lancers climb the wash through the laurel above them. It hands the reader back to the cold open (olompali.md: the twelve, the wash, the laurel, the orchard wall, the wheat). "What happened ten days later at Olompali has been told" and the Cosumnes horses are gone. Applied to `pentecost` and its record.

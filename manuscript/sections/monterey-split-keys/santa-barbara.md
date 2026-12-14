@@ -88,13 +88,13 @@ For the nine days left, delegates who had sought Elias out in the courtyard on t
 
 § pentecost · chronicler · 1846-05-22/1846-06-14
 <!--
-where: Santa Barbara; Sonoma
+where: Santa Barbara; Sonoma; Olompali (the last sentence)
 present: CT-CHRONICLER
 mentioned: CT-ELIAS, CT-PIO-PICO, CT-CASTRO, CT-ALVARADO, CT-VALLEJO, CT-SEM-YETO, CT-PABLO-DE-LA-GUERRA, CT-WILLIAM-HARTNELL, CT-ANDRES-PICO, CT-FREMONT, Salvador Vallejo, Victor Prudon, Jacob Leese
 turn: The Republic exists on paper for two weeks before armed men take its most reluctant signer from his own house.
-synopsis: The Chronicler gives the settlement in one page: Pico civil president, Castro's statutory share audited by a bilingual board, Monterey the first capital, English and Spanish equal, citizenship by civil allegiance. On 30 May Solano treats with the Republic in his own name, in a compact Elias drafts, over his patron's head; on Pentecost Sunday, 31 May, the declaration is signed, Vallejo last. On 14 June settlers who believe the Republic means to expel them take Vallejo at Sonoma with his brother, Prudon and Leese, and raise the Bear Flag. What happened at Olompali ten days later has been told.
+synopsis: The Chronicler gives the settlement in one page: Pico civil president, Castro's statutory share audited by a bilingual board, Monterey the first capital, English and Spanish equal, citizenship by civil allegiance. On 30 May Solano treats with the Republic in his own name, in a compact Elias drafts, over his patron's head; on Pentecost Sunday, 31 May, the declaration is signed, Vallejo last. On 14 June settlers who believe the Republic means to expel them take Vallejo at Sonoma with his brother, Prudon and Leese, and raise the Bear Flag. Ten days later the Bears camp at Olompali while the lancers climb the wash above them, which is where the cold open began.
 reveals: institutions: a declaration gives two languages equal standing and rests citizenship on allegiance, not conversion
-build: Enters on the declaration's sheet and the order of its signatures. Particulars: Vallejo's signature last; Solano's mark on a separate compact; the date of Pentecost. Stops on the four prisoners on the road to Sutter's Fort, and the cut past Olompali.
+build: Enters on the declaration's sheet and the order of its signatures. Particulars: Vallejo's signature last; Solano's mark on a separate compact; the date of Pentecost. Stops on the Bear Flag at Sonoma and, ten days later, the lancers climbing the wash above the Bears at Olompali, which hands the reader back to the cold open (author, 19:58).
 unsaid: that Solano's compact is why Ynitia's men will stand at Olompali
 weight: bridge
 target: 400
@@ -110,6 +110,4 @@ On the thirtieth of May the convention made a separate compact with the Suisun, 
 
 On Pentecost Sunday, the thirty-first of May, the convention proclaimed the *República de California*, and the delegates were reminded from the pulpit that morning that this was the feast on which the apostles had been heard by every nation in its own tongue. The declaration in this archive carries Pío Pico and his brother Andrés, Castro, Alvarado, de la Guerra, Hartnell and Thorne among the rest. Vallejo's name is the last on it, a little below the others, in a hand that does not hurry.
 
-Vallejo rode home to Sonoma. Early in June, Castro sent a lieutenant north for horses, and on the tenth American settlers took the herd on the Cosumnes below Sutter's, believing, on rumor, that the new Republic meant to drive out the immigrants whose stay Castro had made conditional the November before. At dawn on the fourteenth some thirty of them rode into Sonoma, whose barracks stood empty, and surrounded the house with the tower. The articles of capitulation were written out in Vallejo's sala while he gave their leaders brandy. Then they raised a flag with a bear on it, and sent him, with his brother Salvador, his secretary Victor Prudon and his brother-in-law Jacob Leese, down the road to Sutter's Fort under guard, to be held there for Frémont.
-
-What happened ten days later at Olompali has been told.
+Vallejo rode home to Sonoma. Fourteen days after Pentecost, on rumor that the new Republic meant to expel the Americans whose stay Castro had allowed in November, some thirty settlers rode into his plaza at dawn and surrounded the house with the tower. The articles of capitulation were written out in his sala while he served their leaders brandy. Before they marched him down to Sutter's Fort for Frémont, with his brother Salvador, his secretary Victor Prudon and his brother-in-law Leese, they ran a strip of white cloth up his staff with a red star in the corner and a bear painted under it. Ten days later a detachment of them camped behind the orchard wall at Olompali, eating Camilo Ynitia's wheat, while twelve dismounted lancers climbed the wash through the laurel above their backs.
