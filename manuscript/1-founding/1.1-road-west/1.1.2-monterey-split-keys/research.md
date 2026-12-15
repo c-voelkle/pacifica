@@ -329,4 +329,4 @@ Each item is checked against §5. Unmarked items are [S] or [C].
 
 - **The Monterey customs of 1845:** "The total revenue paid into the custom-house in 1845 was about $140,000", about $14,000 of it in expenses (Bancroft IV, p. 560) [S]. Chapter 11's "a hundred and forty thousand dollars came through that customs house last year". For 1844, $75,625 (p. 432).
 - **Castro on 6 March 1846:** he marched from Monterey to join his force the day the log fort went up (Bancroft V, p. 11) [S]; chapter 10 has him ride out and leave word for his surveyor (G4 fix F15).
-- **Frémont in February 1846:** in the Santa Clara valley; marched 1 March; camped at Hartnell's rancho (Alisal) on the 3rd (Bancroft V, p. 5) [S].
+- **Frémont in February 1846:** in the Santa Clara valley; marched 1 March; camped at Hartnell's rancho (Alisal) on the 3rd (Bancroft V, ch. 1, page to confirm) [S].
