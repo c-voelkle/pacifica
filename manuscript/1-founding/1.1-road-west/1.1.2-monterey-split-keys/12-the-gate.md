@@ -148,7 +148,7 @@ unsaid: that Alvarado broke his word
 weight: scene
 target: 450
 plants: mariposa-deed
-note: The personal close of his Californio apprenticeship (brief §2); the dark mirror of Alvarado refilling his glass needs room to land (G2). Frémont comes back in 1849 with the deed (L291). r2–r3: the deed dated 14 February 1847, Miller's date (p. 127), at the author's word (14 Dec, 20:04); CR-108-R4 A11 amends canon's 10 February.
+note: The personal close of his Californio apprenticeship (brief §2); the dark mirror of Alvarado refilling his glass needs room to land (G2). Frémont comes back in 1849 with the deed (L291). G4 (author, 15 Dec): the outrage is the sale to Frémont, a foothold in the Republic as men saw it in 1847, not the broken word to a governor Alvarado had deposed; the line "giving Frémont a deed and a reason to come back" stays. The unsaid is the broken word, which the author rates small. r2–r3: the deed dated 14 February 1847, Miller's date (p. 127), at the author's word (14 Dec, 20:04); CR-108-R4 A11 amends canon's 10 February.
 status: drafted
 -->
 
