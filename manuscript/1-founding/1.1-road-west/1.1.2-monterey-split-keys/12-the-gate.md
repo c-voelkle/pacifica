@@ -5,7 +5,8 @@ turn = """The apprenticeship ends: Elias has bought the Republic its standstill,
 canon = ["CR-028", "CR-066", "CR-097", "CR-108", "CR-110", "CR-111", "CR-112"]
 mode = "mixed"
 mode_note = "Caleb's oath is his, and Elias carries the gate and the Mariposa; the Chronicler compresses Sloat, the Juno, Seymour, Stockton, San Pasqual and Cahuenga (brief §2), and closes Delorme at Taos, where nobody in the book is present."
-draft = "r5"
+draft = "r6"
+locked = 2026-12-15
 +++
 
 § the-oath · caleb · 1846-07-04
@@ -20,7 +21,7 @@ unsaid: Cantúa
 weight: scene
 target: 550
 note: Spine: Caleb's arm in a sling at the 4 July oath; Castro witnesses it. The Chronicler's line on the two doors comes in the next scene. r2: the wound as the cold open has it (01-olompali.md); dressed by one of Ynitia's women (no padre at San Rafael asserted); the reversal of chapter 9 given in Caleb's terms (he has paid for it at Olompali; no water, no kneeling).
-status: drafted
+status: locked
 -->
 
 The shoulder took every step of the road from the strait. Caleb rode with the arm strapped across his chest in a sling Elias had cut from a flour sack, and by the third day he had learned to let the horse walk on the downgrades and brace his feet in the stirrups when it trotted, and none of it helped. Elias rode beside him at a walk all the way and did not ask how it was. He was good about that.
@@ -59,7 +60,7 @@ weight: bridge
 target: 250
 kind: bridge
 cites: the Monterey alcalde's register of oaths, July 1846; an account of the salute at Sutter's Fort; Sloat's dispatches; Seymour's reply to Pico
-status: drafted
+status: locked
 -->
 
 At noon on that same Fourth of July, a hundred and eighty miles away on the Sacramento, Frémont's company fired a salute at Sutter's Fort for the independence of the United States. The letter written there the next morning lies in this archive beside Monterey's oath register, two claims to the same country a day apart; Caleb Vance's name stands first in the register, and I add only that the two friends, a year apart, became Californians by different doors: one knelt and was not sure, the other would not kneel and was.
@@ -80,7 +81,7 @@ weight: set-piece
 target: 900
 plants: vallejo-debt
 note: CR-108 §A4.3. The standstill and Stockton's order are carried by `different-doors` (G2), so the gate opens in human tension. Frémont is named, not present; where he is on 2 August is a Stage 3 pin. Spine: Sutter loses Frémont; Vallejo owes the clerk he talked down to. r2: Elias's POV from the first sentence; Castro sent him with Stockton's letter and Vallejo's smuggled letter (Sutter's letters, canon); Sutter names Kern; Vallejo hears "Don Guadalupe signs nothing"; the parole paper and its terms from history (Rosenus, p. 166), refused. r5 (author, 23:36): the escort is four of de la Torre's lancers; the seven are the Republic's prisoners, put in Elias's hands by Castro's order; Caleb asked to come along (his reason unsaid).
-status: drafted
+status: locked
 -->
 
 Elias watched Caleb bring the seven Bears taken at Olompali up from the landing in a file, on foot, with their hands free and four of de la Torre's lancers riding behind them with their lances upright. The seven were the Republic's prisoners, and Castro's order had put them in Elias's hands for the exchange; Caleb had asked to come along, and Elias had let him. Caleb walked at their head with his arm still in the sling and his eyes on the gate. The seven had been held at Carquinez for five weeks, and two of them still had the bandages from Olompali, and all of them had the look, coming up the rise, of men who expected to be fed.
@@ -128,7 +129,7 @@ target: 250
 kind: bridge
 cites: the Olompali families' complaints (Stage 3 to find the paper); Andrés Pico's report of San Pasqual; the articles signed at Cahuenga, 13 January 1847; the battalion's roll
 note: Marshall in one tight phrase (Q6); it sets up 1.1.3. No Larkin memorandum, no Lexington (brief §2, Q1, Q6).
-status: drafted
+status: locked
 -->
 
 The petition of the Olompali families, dated Monterey, 20 August 1846, asks why the men taken at Olompali were handed back to Frémont. Castro's reply lies beside it in this archive, polite and empty, because the real answer could not be written down. Every quiet week kept the ports Californian and the customs house open while the American squadron waited on Monterey's beef and water, and anything said aloud in town reached the flagship in the bay before dusk. For five months the families and Castro's younger officers said Elias was feeding the enemy, and he let them.
@@ -149,7 +150,7 @@ weight: scene
 target: 450
 plants: mariposa-deed
 note: The personal close of his Californio apprenticeship (brief §2); the dark mirror of Alvarado refilling his glass needs room to land (G2). Frémont comes back in 1849 with the deed (L291). G4 (author, 15 Dec): the outrage is the sale to Frémont, a foothold in the Republic as men saw it in 1847, not the broken word to a governor Alvarado had deposed; the line "giving Frémont a deed and a reason to come back" stays. The unsaid is the broken word, which the author rates small. r2–r3: the deed dated 14 February 1847, Miller's date (p. 127), at the author's word (14 Dec, 20:04); CR-108-R4 A11 amends canon's 10 February.
-status: drafted
+status: locked
 -->
 
 Elias was going down the table with the jug when the joke landed, and the whole table was laughing before he had reached the end of it.
@@ -185,7 +186,7 @@ cites: the Taos court's record of April 1847; the French letter, in a clerk's En
 target: 350
 pays-off: colonel-january, french-letter
 note: The section ends here (brief §2). The man convicted of treason beside him stays unnamed, so no reader takes him for Captain Salazar, the ear-cutter of 1.1.1's Jornada (G2 Q5); six were hanged on 9 April (Garrard, pp. 195–198). The news reaches Elias that summer (L286), off this page. D6 (author, 14 Dec): the Colonel is tried for treason at a separate sitting Garrard did not attend; the Chronicler cites Garrard for the morning only (the wagon, the howitzer on the jail roof, the watchers on the roofs), never for the verdict, and never lets Garrard's defiant treason convict be read as the Colonel. D7: the gallows stand outside the Taos jail (Garrard, p. 195), not in the plaza; CR-108-R4 amends L286. The Plutarch's second volume and its accession in 1931 are 1.1.1's (02-taos.md, `carsons-letter`; author, 12 Dec). r2: the Colonel named and his hanging stated in canon's words (outside the Taos jail, 9 April, beside five other men); Garrard's geography corrected (the jail the last house of the town, the gallows 150 yards beyond it; roofs "nearby", p. 196); Maxwell Beaubien's son-in-law (Garrard, p. 123); "since 1832" cut; Narciso "the young man".
-status: drafted
+status: locked
 -->
 
 The letter Charles Beaubien read to the court at Taos in April 1847 was in French, and nobody else on the bench could read it. Beaubien had come to New Mexico from Canada as a young man, and in the January rising against the American occupation the rebels had killed his son Narciso in the governor's house, where the young man was hidden under straw in a stable trough. The governor himself, Charles Bent, had been killed in the same house on the nineteenth, while the women and children broke out through an adobe wall into the next yard, Kit Carson's wife among them. The other judge was the dead governor's friend. The governor's brother was foreman of the jury, and Lucien Maxwell, who rode with Carson and had married Beaubien's daughter, sat on it.

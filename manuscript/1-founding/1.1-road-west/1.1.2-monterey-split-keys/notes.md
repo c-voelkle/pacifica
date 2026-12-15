@@ -318,3 +318,10 @@ Author: the slug-only layout was "impossible to find anything in". Folders now f
 - **Decisions D1–D6:** all approved as recommended: CR-108-R4 revision 8 (R-33 to R-38; A14 to A18).
 - **For 1.1.3's brief:** Marshall enters there on his own ground (A14).
 - Chapter files now carry the G4 text; outline check 0/0, voice_check 0 OUT, lint_canon clean; 16,760 words.
+
+## Lock (15 December 2026)
+
+- **Author, 14:42:** "Yes, you can go ahead and lock and integrate."
+- **Locked:** the six chapters at their G4 text, each one revision up (07 r4, 08 r5, 09 r5, 10 r6, 11 r5, 12 r6), `locked = 2026-12-15`, every scene `status: locked`; 23 scenes, 16,760 words.
+- **CR-108-R4 integrated** (revision 8): storyline L232, L237, L245, L248, L255, L260, L264, L281, L286 with coverage comments; the register entry with its thirteen fact changes (`cr_facts.py apply`); ten registry and bible entries and five notes (499 identities); Caleb's dossier born c. 1816; `historical_background.md` (Pico's phrases, Sutter's parole, Frémont in January–March 1846, the customs of 1845, the Mariposa deed, the Taos rule); `AGENTS.md`.
+- **Handed to 1.1.3:** Marshall enters there (A14); the open items of R-30 and Cleland's page.

@@ -5,7 +5,8 @@ turn = """He belongs to a Californio house now, and learns that here a true figu
 canon = ["CR-108", "CR-111", "CR-112"]
 mode = "pov"
 mode_note = "Elias carries the font, the library and the table, the three rooms where belonging costs him. The Carquinez grant and Caleb's change of service open chapter 4 in two sentences (G2)."
-draft = "r4"
+draft = "r5"
+locked = 2026-12-15
 +++
 
 § the-font · elias · 1845-06/1845-08
@@ -20,7 +21,7 @@ unsaid: whether Elias believes
 weight: scene
 target: 600
 note: Spine: Caleb at the back of San Carlos. "The presidio chapel of San Carlos" once in narration, then San Carlos (brief §6). The exact day of the baptism is a Stage 3 question; canon says mid-1845. Martina is glossed as a Castro of San Pablo (Miller: her mother's Rancho San Pablo) so she is not taken for the general's kin. Castro comandante general from the convenio, art. 8 (Bancroft IV, p. 510). Caleb's coming is bridged by Elias's first letter (r2, Pass B). The priest records the godparents (Pass A).
-status: drafted
+status: locked
 -->
 
 The water was cold. The priest poured it over Elias's head three times, in the name of the Father and of the Son and of the Holy Ghost, and it ran down inside his collar while the Latin went on above him. He was kneeling on the tile floor of the presidio chapel of San Carlos, the one building of the presidio still standing, a long whitewashed room with the July light coming in at the door. Alvarado stood at his right hand. At his left stood Doña Martina, Alvarado's wife, a Castro of the San Pablo family in the north, with her hand on his shoulder, where it had been since the questions began.
@@ -50,7 +51,7 @@ unsaid: what will happen at Olompali
 weight: set-piece
 target: 1250
 note: Dramatic irony (brief §4): the reader has seen Olompali. Elias's answer to Ynitia, and nothing after it: no gloss, no forward glance, no second look. Castro's decree has no part from Elias (CR-112 D-40). Vallejo's statehood answer is his historical speech's (CR-112 §A5). Pin: Castro at Sonoma on 6 November 1845 (whereabouts.toml). Castro goes on to Sutter's Fort with Castillero, fifteen men and Leese (Bancroft IV, p. 607 n.). Elias's reason for the strait is the land he means to ask for (CR-112 §A5); Vallejo's Soscol grant runs to the north shore. The wagon count (eleven) is invented. Vattel borrowed at the customs house (invented, light).
-status: drafted
+status: locked
 -->
 
 "How many wagons?" Castro said, and Elias said, "Eleven," before any of the three Americans had opened his mouth.
@@ -96,7 +97,7 @@ unsaid: that Martina's dance is a rescue
 weight: set-piece
 target: 1200
 note: H-24, "very important" (author, 9 Dec): the hard word first, then the fiddlers. This is the second lesson, not a repeat of Sonoma's (CR-108 §A2.5): there he was argued with, here he is corrected on his manners. Closes chapter 3 on Alvarado's line in the cold yard (G2). The rising as Miller, pp. 48–50, and Tays; the Free State's end in 1838 is glossed in the narration so the verdict lands (Pass B). The wedding in the house (a goddaughter of Martina's) is the drafter's choice for the cascarón.
-status: drafted
+status: locked
 -->
 
 Elias sat at the foot of the table, where a godson belonged, when Alvarado stood up and said, "To the Free and Sovereign State," and the glasses went up all down both sides.

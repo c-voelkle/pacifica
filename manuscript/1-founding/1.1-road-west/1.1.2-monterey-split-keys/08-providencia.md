@@ -5,7 +5,8 @@ turn = """Elias learns he can find the sentence armed men are waiting for, and C
 canon = ["CR-108", "CR-111", "CR-112"]
 mode = "pov"
 mode_note = "The eve belongs to Caleb, who is among the riflemen and can ask them what a stranger cannot; the gulch and the hill are Elias's, as is the mercy, which only he can reckon."
-draft = "r4"
+draft = "r5"
+locked = 2026-12-15
 +++
 
 § encino · caleb · 1845-02-19
@@ -21,7 +22,7 @@ unsaid: that Caleb's own league is gone if this works
 weight: scene
 target: 500
 note: Storyline L232 (Caleb among the riflemen since the winter) over CR-112 §A4.1, which had him ride in with Elias. Gantt knows Elias as the boy who read to Carson (Gantt's company, 1831–34, Stage 3 to confirm).
-status: drafted
+status: locked
 -->
 
 Caleb saw him first, a shape coming in past the pickets with a rifleman on either side of it, and knew it was Elias by the walk before he could see the face. It was cold at the Encino that night. The Encino was a rancho of the San Fernando mission, in the valley over the hills from Los Angeles, and the Mexican army of the governor, General Micheltorena, was spread all over it in the dark, the convict battalion at their fires and the three guns parked by the house. The riflemen kept their own fires apart from everybody, as they had since the fort.
@@ -58,7 +59,7 @@ unsaid: that he already knew what Gantt would say
 weight: scene
 target: 400
 note: CR-112 §A4 scene 1; the argument is Wilson's (L234), heard only at its end (G2). McKinley is a walk-on (Q4). Wilson and McKinley came as representatives of the town's foreign company, posted in the same gulch about a mile below (Bancroft IV, p. 506); the white flag is the author's addition (r3 round, 14 Dec).
-status: drafted
+status: locked
 -->
 
 "Neither our duty nor our interest," Benjamin Wilson said, and Elias, a pace behind him on the sand, watched the riflemen's faces take it while a ball went over high and came down somewhere behind them with a thump he felt in his boots.
@@ -89,7 +90,7 @@ weight: set-piece
 target: 1100
 plants: the-fourth-sentence
 note: CR-112 §A4 scene 2 in Elias's POV only (Pico is not a POV: CR-107). "One of the most fateful" (author, 9 Dec): Pico sees a foreigner of Castro's who hands the day to the governor, has the law right, asks for nothing and names the cost. Pico's last words answer this scene (CR-112 §A7.4). D3 (author, 14 Dec): Elias supplies the law and the cost; Pico speaks them in Wilson's two recorded phrases, "not worth the paper they are written on" and "my word of honor as a gentleman" (Wilson, 1877); the dropped fourth sentence is Pico's own generosity. Pico's speech and the fourth-sentence exchange are the author's text (r3 round, 14 Dec), as is the closing summary of the convenio and the split, in Elias's POV drawn back, without sources on the page.
-status: drafted
+status: locked
 -->
 
 The last two hundred yards Elias went on foot, leading the horse, with his hat in his hand. The slope was sand and loose gravel with sage in it, and the horse's hooves slid at every third step. A man riding fast up from the enemy's end of the gulch was a deserter or a messenger, and either kind could be shot by a nervous officer before he said which. Behind him the guns went on, and where the balls came down in the riverbed the sand jumped and smoked and settled.
@@ -141,7 +142,7 @@ unsaid: that Caleb undid Alvarado's lesson for Elias's sake
 weight: scene
 target: 350
 note: Alvarado's table only (G2): Castro's quarters stay off the page, so Castro keeps his dignity. The customs split (L237) stays off the page as a schedule (brief §2). Caleb's telling Sutter (L237) is shown by its result (G2 Q3). The weeks to the letter are bridged in the narration. D1 (author, 14 Dec): Alvarado's quarters at Los Angeles in the last days of February 1845, after the convenio of the 22nd, so the chapter stays in Los Angeles from `encino` to here; the letter catches up with Elias at Monterey in April, after Sutter is home on 1 April. History lodges the paroled Sutter at Abel Stearns's house in the town (Bancroft IV, p. 508).
-status: drafted
+status: locked
 -->
 
 "Confirm the grant of forty-one," Elias said, "and leave the Sobrante as it is, unconfirmed, and let him go."

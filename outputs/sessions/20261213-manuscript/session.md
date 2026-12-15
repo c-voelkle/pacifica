@@ -80,3 +80,6 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 
 ### 15 Dec — layout in reading order
 Author asked for numbered, nested folders (chose: nested by book and movement; chapter files by reader number). `outline.py layout [--apply]` added; 120 git moves; tools, CI, AGENTS.md, PROCEDURE.md and path references updated. Checks: outline 0/0, lint_canon clean, 40 tests, voice 0 OUT, preflight 9/9. Next: Andi's pointers on ch10–11, then the whole-section Pass A/B and G4.
+
+### 15 Dec — G4, the lock and CR-108-R4 integrated
+Stage 5: Pass A (11 MUST, 41 SHOULD) and Pass B over the whole section; 57 fixes laid as suggestions in the G4 doc (https://claude.ai/artifact/7e4GvNm2kNvb9eZoDGZkNH) with a decision sheet (D1–D6) and the records tab. The author decided every suggestion and approved D1–D6 (14:34), then authorized the lock and integration (14:42). Section 1.1.2 locked at 16,760 words (07 r4, 08 r5, 09 r5, 10 r6, 11 r5, 12 r6). CR-108-R4 revision 8 integrated: storyline, register entry and facts, ten registry IDs (499), historical background, AGENTS.md. Preflight --integration 9/9. Next: section 1.1.3 (brief: Marshall enters there); PR #110 waits for the author's merge.

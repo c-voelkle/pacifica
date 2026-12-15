@@ -5,7 +5,8 @@ turn = """Elias trades being right early for a patron, and Caleb is on the other
 canon = ["CR-108", "CR-110", "CR-111", "CR-112"]
 mode = "pov"
 mode_note = "Caleb opens at the fort, where his warmth for Sutter is the point and Elias's coolness is seen from outside; Elias carries Monterey and La Brea, where the count is his. No Chronicler: the section drops straight into scene (Q3)."
-draft = "r3"
+draft = "r4"
+locked = 2026-12-15
 +++
 
 § the-strongbox · caleb · 1844-09
@@ -20,7 +21,7 @@ unsaid: that Caleb is hurt Elias will not stay
 weight: set-piece
 target: 1150
 note: The road (author, 14 Dec): the two have already passed through San Diego, Los Angeles, Santa Barbara, Monterey and San José, so no later stop there is a first. They go on past Monterey because Larkin's store says a foreigner without a letter finds work only at Sutter's, and because Elias wants to see the rock of the snow mountains (1.1.1's turn: "toward the coast past Monterey and the gravels north of it"); he says he will come back to Monterey. San Fernando's canyon is the Placerita of 1.1.1's quill, unnamed here. CR-110 F1/K3, in Caleb's sight: Elias asks Sutter one question about Carson, and Caleb watches what the answer does to him. Sutter is an ally in the making (author, 8 Dec), drawn warmly through Caleb.
-status: drafted
+status: locked
 -->
 
 Caleb and Elias came into the Californias that summer by the Colorado crossing, with one horse between them, and went up the mission road the whole length of the country, riding him turn and turn about. The desert took the flesh off the horse and most of their money. At San Diego there was hardly anybody. Caleb liked Los Angeles. It had vineyards, and dogs in every yard that came out to see the horse. At San Fernando Elias went up a dry canyon behind the mission for most of a day and came back with nothing to say about it. At Santa Barbara the mission stood up white over the sea and a padre fed them. At Monterey the governor's soldiers sat about the plaza in rags and looked at the horse in a way Caleb did not care for, and Elias stood a long time in the road looking up at the fort on the hill. The Americans at Larkin's store told them there was no work in the town for a foreigner without a letter. Every foreigner who wanted work went up to Captain Sutter on the Sacramento, they said, and Sutter took them all. Elias said he would come back to Monterey. Then he asked the storekeeper what the rock was in the snow mountains east of Sutter's, and the storekeeper did not know, and the next morning they went on round the bay by San José.
@@ -87,7 +88,7 @@ weight: scene
 target: 750
 pays-off: monterey-fort
 note: One morning, not five weeks told in order (G2): the survey, the rain of the 15th and the stolen poultry come in as what he already knows. Never use the word "founding" (G1, the author's "coming thunderstorm": the image once, then the weather carries it). The customs arithmetic shows only as consequence (brief §2): no tariff schedule, no split. The proclamation (D4, author 14 Dec): death for foreigners who join the rebels, pardon within eight days (Bancroft IV, p. 461); Micheltorena is courting foreign riflemen at the same time. Hartnell posts it and tells the foreign clerk to keep his head down at his desk; four days later Elias rides out to La Brea anyway.
-status: drafted
+status: locked
 -->
 
 The rain of the fifteenth of November was still standing in the ditch below the gun platform on the morning of the eighteenth, a long brown slot of water with the sky lying in it, and in two places the wall had slid down into it where the adobe facing had come away from the earth behind. Elias had come up before light, as he had most mornings for three weeks. Since October he had been drawing for the customs house, at so much a plat, the landing and the anchorage and the roads in from the Salinas valley; Hartnell had taken him on, the Englishman who was first officer of the customs and its interpreter, after watching him draw the bay once from the beach. The castillo was the one point from which the whole anchorage could be seen at once. Below him the water was flat and the color of pewter. Two hide ships lay off the landing with their yards squared.
@@ -122,7 +123,7 @@ weight: set-piece
 target: 1200
 plants: the-eighth-day
 note: CR-112 §A3 as amended by the author: Caleb is not at La Brea (10 Dec); Elias rides alone. "The eighth day" is wrong (the governor signs on the tenth), the first thing Castro keeps back. Castro's first line and the Tlatelolco exchange are CR-112's samples, not canon text.
-status: drafted
+status: locked
 -->
 
 The column came out of Monterey on the afternoon of the twenty-second, and Elias counted it from the hill above the Salinas road with his back against a pine and the chain book open on his knee. It came by fours. He counted files, not men, and made a stroke for every fifth file, and when the tail had gone by under him he had thirty-seven files and a few men walking loose at the end who might have been servants or might have been sick. A hundred and fifty, near enough. Nobody was mounted but two or three officers. The governor's carriage went by with the leather curtains down. There were no riflemen from Sutter's in the column; those would come later, if they came, and Caleb with them. There were three guns, two field pieces and an old iron gun with a mule team that did not like it, and behind the guns some soldiers drove a few head of cattle, which he counted too: five head, and one of them lame. The ledgers had told him in October that the battalion could not be fed from Monterey. Five head would feed it four days up the road, and the ranchos ahead of it were empty.
@@ -169,7 +170,7 @@ unsaid: that Elias was wrong
 weight: scene
 target: 300
 note: Storyline L230 puts Santa Clara "a few days" after the signing; CR-112 §A2 dated it about 27 November. The storyline governs (G2). Spine: Alvarado, the amused patron at Santa Clara.
-status: drafted
+status: locked
 -->
 
 Castro had told his officers on the seventh night, with Elias at the edge of the fire to answer for it, that the governor's letter would come in the morning. It did not come that morning, or the next, and he sat his horse on the hill above the dry lake both days and did not speak of it, and his officers left him alone. The governor signed at Santa Teresa on the first of December, promising to ship the battalion out, after two days of quiet rain.

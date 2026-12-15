@@ -5,7 +5,8 @@ turn = """The Republic is proclaimed on his scheme in another man's mouth, and h
 canon = ["CR-108", "CR-111", "CR-112"]
 mode = "mixed"
 mode_note = "Two human rooms in Elias's point of view, the floor and the night room (brief §2); the Chronicler carries the constitution and the signatures, which are paper."
-draft = "r4"
+draft = "r5"
+locked = 2026-12-15
 +++
 
 § the-floor · elias · 1846-05-21
@@ -20,7 +21,7 @@ unsaid: that he is wrong to do it
 weight: set-piece
 target: 1000
 note: The first failed proof (CR-111 H-1, H-29). The tally stays a figure in his hand, never read out as a schedule (brief §2). He has been the Carquinez district's delegate since the elections (CR-111 §A1). D2 (author, 14 Dec; his seat settled at G3, CR-108-R4 A9): Bandini sits as a San Diego assemblyman with a voice and no vote, the council's proposer (his motion of 2 March, CR-108 D-44), no longer Pico's secretary; he copied out the San Fernando treaty in 1845, so he has seen Elias once before. Registry ID to come with CR-108-R4 (named in CR-108). r2: the split is Elias's on the page (two keys drawn in the margin of Hartnell's copy; "Divide it by law, or by July there will be nothing to divide"), so the night room takes his idea without saying so (Pass A). The convention's cause given in one paragraph (L258). The strait's voters: a score of rancheros, Castro's man for a new district. Bandini's recognition kept (D2). 1845 revenue about $140,000, Monterey the only port of entry (Bancroft IV, pp. 375, 560). r4 (author): the ranchero drawn; the floor answers Elias with a southern port and he shouts it down (CR-108-R4 A13); his margin holds a box with two locks marked civil and military.
-status: drafted
+status: locked
 -->
 
 Elias heard the ranchero from Los Angeles get to his feet before he saw him, a large man with bushy white whiskers and a tight velvet waistcoat, whose bench creaked whenever he rose to say his last word. "The customs of Monterey," the man said, "go into the general's strongbox as dollars and come out as boots for his officers."
@@ -67,7 +68,7 @@ unsaid: that the idea was his
 weight: scene
 target: 750
 note: Spine: Alvarado rescues his split keys in the night room (G1). Room for both the quiet night humiliation and the morning the proverb lands (G2). No apportionment, committee drafting or Board charter on the page (brief §2). r2: Don Pablo reads the keys in Elias's margin before laying his own key down; "both houses" are Pico's and Castro's; Alvarado gives the proverb to the hall "as if his grandmother had taught it him". r4 (author): Don Pablo answers the southern port (two treasuries, two countries) and reads the box with two locks; the proverb is "Two keys, or a stranger takes the house" (CR-108-R4 A13).
-status: drafted
+status: locked
 -->
 
 "He is right, of course," Alvarado said to Don Pablo. "That is the worst of it."
@@ -107,7 +108,7 @@ target: 400
 kind: bridge
 cites: the declaration of 31 May 1846 with its signatures; the compact with the Suisun of 30 May 1846; the convention's journal; the articles of capitulation signed at Sonoma on 14 June 1846
 note: Cuts past Olompali (S12), which the cold open told. Vallejo's grievance over Solano's compact (CR-108 §A3.4). The Chronicler gives Solano's name Sem-Yeto here, once (brief §6). r2: the Republic proclaimed by name; Vallejo's terms in full (canon) and annexation as what he could not have, which is why he is reluctant; the compact made by the convention the day before the Republic, and the tolls written to the Suisun on Elias's own crossing; the capitulation in Vallejo's sala (Bancroft V, p. 112).
-status: drafted
+status: locked
 -->
 
 The settlement fills nine pages of the convention's journal, and I give it here in one. Pío Pico was to be civil president of a republic and José Castro commander of its army at Monterey, the army to be paid out of a share of the customs fixed by statute, and a board of three, sitting in both languages, to audit the box with the two keys. Monterey was to be the first capital, while Los Angeles kept a court, the winter sitting of the legislature and the civil administration of the south. English and Spanish were to stand equal in the laws and the courts, and citizenship was to rest on an oath of allegiance on terms the legislature would set, regardless of religion, with a jury and habeas corpus to protect him. Those were Vallejo's terms, and he had them all, with a friendship of commerce with Washington. What he could not have was a door left open to annexation.

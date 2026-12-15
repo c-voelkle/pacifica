@@ -5,7 +5,8 @@ turn = """Castro trusts him more for not naming a day, and Elias reads a hero th
 canon = ["CR-066", "CR-110", "CR-111", "CR-112"]
 mode = "pov"
 mode_note = "Elias's chapter: the interpreting, the report to Castro and the morning with Carson. Caleb's ridge is cut (G2); what the glass showed opens San Juan, and Carson's face is kept for the first camp."
-draft = "r5"
+draft = "r6"
+locked = 2026-12-15
 +++
 
 § the-interpreter · elias · 1846-01-27/1846-01-31
@@ -21,7 +22,7 @@ unsaid: what Frémont's orders are
 weight: scene
 target: 550
 note: Carries what the cut `carquinez` bridge held (G2): Pico's hook sharpens Santa Barbara. Larkin and Frémont first appear on the page here (author, 10 Dec: introduce at first mention). Frémont reached Monterey on the morning of 27 January 1846 and called on the general with Larkin (research.md). The leave is asked in Frémont's own words (Bancroft V, p. 5 n. 9) and not refused (A8). Frémont is "the captain" (brevet captain by 1845). Caleb goes to the strait at Elias's asking (Pass B). Larkin tells Elias Carson is with the men (sets up the first camp).
-status: drafted
+status: locked
 -->
 
 The grant came up from Los Angeles before Christmas in Pico's own hand: the south shore of the Carquinez strait, for Don Elías Thorne, citizen. Castro read it through at his table in Monterey and handed it back to his surveyor without a word. Elias had written to the fort to ask Caleb to come, and in January Caleb took his pay from Sutter and went down the river to build on the strait, boats first.
@@ -62,7 +63,7 @@ weight: scene
 target: 600
 pays-off: the-eighth-day
 note: CR-112 §A6.3–5. The mistranslated pencilled note ("refuse quarter") of CR-112 §A6.6 is left off the page (Stage 2 choice). Castro sent for his surveyor on the 6th (CR-112 §A6.1); Elias fetched Caleb from the strait. Larkin's caution letter is of 6 March (Bancroft V, p. 15); the conference proposal of the 10th is left out. Elias reads the letter to Castro. The scene closes through Elias's eyes, not Castro's (Pass B). r4 (author): the turn paragraph runs in order (February summons, Hartnell's at the start of March, the order of the 5th, the fort and the summons on the 6th, Elias and Caleb riding in on the evening of the 7th); Caleb's week in Monterey dropped. Bancroft V: Frémont was in the Santa Clara valley in February, marched 1 March and camped at Hartnell's on the 3rd. Elias reports among the officers so they hear it (shown, not told). The first two sentences of the turn joined for the Elias long-sentence band. r5 (author): Elias reports to Castro "there in the midst of them"; the noon of the 8th named in the turn; "and were his again" cut; the officers' laughter left without a gloss.
-status: drafted
+status: locked
 -->
 
 Elias came down off the ridge at noon with the glass still in his hand. From the chaparral, where he had left Caleb with the other glass, he had seen the whole bare top of Gavilan Peak, a breastwork of felled oak, chest high, the flag on its pole, and the Americans' horses standing on the rock with their heads down, cropping at nothing.
@@ -108,7 +109,7 @@ unsaid: what Elias thinks of the two scalps
 weight: scene
 target: 500
 note: CR-110 F2/K4 (content APPROVED, D-10). The author's dark mirror: Carson asks a man of twenty-two to read him what print has made of him (G1). The passage: Report 262–263 (Stage 3). The recognition is sudden, in the cold ashes (G2): Carson is not seen through the glass. Frémont withdraws believing he chose; both sides tell the truth about the same road (L255), which stays off this page. Ordered for consistency (Pass A, B): the column passes in the dark; the ashes are of a midnight halt; the column makes camp again toward the river (history's second camp, Bancroft V, p. 18). Carson knows the name from Frémont. The praise quoted exactly (Report, p. 263). Elias reports nothing; the scouts find the camp before noon (CR-112 §A6.7). r3 (author): Caleb comes off the ridge at dark on the 9th with the fallen flagpole (HMDB 62680), which is why Elias rides out; the ashes are of the camp broken before first light, cold at the edges and warm at the heart.
-status: drafted
+status: locked
 -->
 
 On the second evening, the ninth of March, Caleb came down from the ridge at dark and told Elias that the flagpole on the summit had blown down that afternoon and nobody had put it up again. Elias rode out to the road east without telling anybody. He wanted to count the Americans out himself.
