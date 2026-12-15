@@ -304,3 +304,10 @@ Author: the slug-only layout was "impossible to find anything in". Folders now f
 - **Two slips fixed in the doc and the file:** "reminded from the pulpit that morning" (the phrase stood twice); Don Pablo's key laid "beside it" (the box), not "beside them".
 - **Canon:** CR-108-R4 revision 7, A13 and R-33: L260's floor and proverb as the author wrote them; the storyline wording is the drafter's and waits for the author's word.
 - Reading copy stays the r3 doc (https://claude.ai/artifact/GBkfmPuDkemjx84VbPjVrW), now matching r4.
+
+## Stage 5 and G4 (15 December 2026)
+
+- **Scripts:** outline check 0/0; voice_check 0 OUT; lint_canon clean; `prose_audit tics` and the author's `lint_book_tics.py` run over the six chapters (the cross-scene repeats went to the reviewers as `hygiene-tics.md`).
+- **Pass A** (fresh context; packet: the reader edition of 1.1.1 and 1.1.2, canon L220–L292, CR-108-R4, the brief, research.md, the scenes with their unsaid lines, the rules, the tic report; no notes): 11 MUST, 41 SHOULD. **Pass B** (blind reader; 1.1.1 as the text so far, the six chapters): six categories, about thirty findings. Reports: `outputs/sessions/20261213-manuscript/g4-pass-a.md`, `g4-pass-b.md`.
+- **One fix list, 57 text fixes** (`g4_fixes.py` in the same folder), checked against a patched copy (voice_check 0 OUT), and **laid as suggestions** in the G4 doc rather than written into the chapters, so the author accepts or rejects each in place; six non-text decisions (D1–D6) and the findings not taken are in the doc's Decision sheet tab. The chapter files stay at their last author-approved revisions until the author decides.
+- **G4 doc:** "Pacifica 1.1.2 · G4 · Monterey and the Split Keys", https://claude.ai/artifact/7e4GvNm2kNvb9eZoDGZkNH (project 35c35e92-990a-43ba-ac2e-5b70b03beace; Section body 6adb319b-2214, Decision sheet body ddd53186-74ba, Records body 38ba7506-0a2c).
