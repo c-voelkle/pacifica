@@ -9158,6 +9158,26 @@
           }
         }
       ]
+    },
+    {
+      "id": "CR-108-R5",
+      "title": "Section 1.1.1: Cantúa the rescuer, the run from Merritt's house, the Republic's flag and the section's G4 corrections (1824–1846)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-15",
+      "decision_record": "CR-108-R5.md",
+      "authorization": "Author, 15 December 2026, at G4 of section 1.1.1 in the claude.ai Project: D1 (22:22), D2 (22:45, 22:54), D6 and D7 agreed on the decision sheet; relock (23:02); integration and PR authorized 23:06 (\"yes integrate and open pr\").",
+      "requirements": [
+        "Olompali: Caleb is hit on the open grass and Cantúa drags him to the corral wall, hit twice, and dies there; the Roll of Deeds sets the deed beside his name (A1, R-39).",
+        "Ynitia leads the climb up the wash on his own ground (A2, R-40).",
+        "The Republic flies Alvarado's red star on white of 1836, sewn new at Santa Barbara for Pentecost; the Bears copy it, name in English only (A3, R-41).",
+        "No official source puts the boy at the Jackson County fires; a private life of the founder printed in 1889 does (A4, R-42).",
+        "The Colonel tells Elias of the Ortiz gold; Elias is in Missouri every summer (A5, R-43).",
+        "Reuben's debt is signed in paper while the settlers' term of the Specie Circular lasts (A6, R-44).",
+        "Abigail calls him Eli and sews the Plutarch's leaves back (A7, R-45).",
+        "Elias runs off from Merritt's house in April 1838; two unconfirmed years; a freight bill at San Antonio in the winter of 1840; fifteen at the Council House (A8, R-46)."
+      ],
+      "open": [],
+      "facts": []
     }
   ],
   "explicit_cautions": [
