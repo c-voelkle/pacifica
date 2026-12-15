@@ -1,0 +1,250 @@
+# Paragraph openers: 1.1.1
+
+Each opener beside the sentence before it. Judge: does it hang on, or stand alone and announce?
+
+## olompali / the-slope (elias)
+
+- **scene opens** ↳ The wash was steeper than it had looked from the fence.
+- …He counted them, and got twelve each time, and began again.
+  ↳ The first man out would be Ynitia.
+- …De la Torre and his twenty waited below, out of sight behind the adobe, for the firing.
+  ↳ There was no picket.
+- …It was as he had told de la Torre, and he felt a quick hard pleasure in it.
+  ↳ Ynitia put his men out on the shelf to the right without a word.
+- …Elias put his cheek to the carbine and found the red handkerchief and moved a little off it, to the ribs, and fired.
+  ↳ After that he could see nothing.
+- …He stood up on the shelf and went down the grass.
+  ↳ He had not ordered the lancers to follow him, and afterward it was the one thing he was certain of.
+- …en, and of the smoke under them, and then of being among them with his pistol in his hand and no recollection of the last part of the slope.
+  ↳ Then the horsemen came round the west corner of the house.
+- …That part was as he had said it would be.
+  ↳ He found Caleb at the corner of the lower corral, sitting against the fieldstone with his legs out in front of him and Cantúa lying across them.
+- …Caleb said that he had left the escopeta in a root up on the shelf and somebody ought to fetch it, because it was not his.
+  ↳ They laid the dead in the shade of the adobe, four lancers in their blue jackets and Ynitia's two on tule mats a little apart.
+- …The petticoat lay in the orchard where they had dropped it, and nobody had picked it up.
+  ↳ De la Torre came across the yard with his hat in his hand.
+
+## olompali / roll-of-deeds (chronicler)
+
+- **scene opens** ↳ *Alférez* Manuel Cantúa was buried the next morning under the oaks at San Rafael.
+
+## taos / the-colonel (chronicler)
+
+- **scene opens** ↳ The paper begins with a line in the tax roll of Franklin, in Howard County, Missouri.
+- …no school register, no baptism, no doctor's bill, which is an odd start for a man whose state would later examine every child it could find.
+  ↳ The women's papers are better, though not by much.
+- …iving letters is a muleteer's and not a schoolroom's, and because a boy set to watch mules learns first the words in which mules are cursed.
+  ↳ By 1833 the beaver trade was failing, as everyone in the mountains had said it would and nobody had prepared for.
+- …There, for the first time, the boy acquires a witness who was not a creditor.
+  ↳ That witness has to be pieced together from people who disliked him.
+- …The trader's journal reached this archive in a box of Santa Fe invoices.
+  ↳ The parish book at Taos records the Colonel's return to the sacraments in 1832, and he became a Mexican citizen the same year.
+- …I do not expect to settle either.
+  ↳ What the Colonel was paid survives only in the boy's later and unkind version: two mules a winter and the salt pork, to keep Reuben's son out of the cantinas.
+- …The cantinas were the least of it.
+  ↳ The boy was ten that first winter and eleven the next, tall for his age and, by every account but his mother's, hard to manage.
+
+## taos / the-pueblo (elias)
+
+- **scene opens** ↳ <!-- placement waiver: the 61-word opener of the next paragraph is the author's choice (12 Dec 2026, 23:45) -->
+- …<!-- placement waiver: the 61-word opener of the next paragraph is the author's choice (12 Dec 2026, 23:45) -->
+  ↳ With a corner of his sash the Colonel wiped the oil off his brass dividers, one point and then the other, keeping his eyes on the metal, while across the table Elias hammered through Theseus, sounding every last consonant out of his Missouri mouth in a French that the Colonel said tasted of the river, of gravel, of the bottom of the river.
+- …from the corner and said that they would go and look at the pueblo instead, since the boy evidently meant to be a soldier and not a scholar.
+  ↳ There was snow on the Sangre de Cristo and the ruts were frozen hard enough to ring under the stick.
+- …Elias said that was a question for the quartermaster.
+  ↳ The Colonel laughed, not kindly.
+- …Vauban, he said, would not have waited.
+  ↳ Elias could not see what any of it had to do with the pueblo, and said so.
+- …tead that this was perfectly true, and that Elias might try feeding two of them through a Texas summer before he decided what they were for.
+  ↳ They went on up the hill in no good temper with each other, the old man leaning on his stick and stopping more often than he would admit, Elias ahead and kicking at the snow.
+
+## taos / carsons-letter (chronicler)
+
+- **scene opens** ↳ Of the second winter there is one account, of the evenings in Reuben's house, written down eleven years later in another woman's hand.
+- …I give the passage about the winter at Taos as she copied it.
+  ↳ Jessie Frémont corrected Carson's grammar in some places and left it alone in others.
+- …The letter puts Carson at the fire, his own account leaves the fire out, and nothing I have found says why.
+  ↳ The book itself is not here.
+- …How it got from Taos to Santa Fe in the eighty-four years between, I have not been able to learn.
+  ↳ By the boy's own later account, the Colonel judged that his French had gone that second winter from gravel to sand.
+
+## taos / the-silent-camp (elias)
+
+- **scene opens** ↳ In April Elias helped swing the kegs up onto the packsaddles at the mill, and every one of them had Turley's mark burned into the head, a T in a ring.
+- …re coming in thick, and his father said that at the Arkansas posts a robe the Cheyenne had sold for a pint would fetch six dollars in goods.
+  ↳ Four days east of Bent's post the string passed a camp of twenty lodges in a bend of the river, early in the morning.
+- …His father rode back along the string without looking at the lodges and told him to keep his mules in the south track.
+  ↳ Elias looked anyway.
+- …Beside the dead fire a keg lay staved in, its hoops sprung, and on the head of it was a T in a ring.
+  ↳ Two miles back they had met a trader's cart going west with twenty robes under the canvas, and his father had passed the time of day with the driver.
+
+## taos / third-winter (chronicler)
+
+- **scene opens** ↳ They were in Independence by the end of May, where the corn was already up.
+
+## arkansas / the-crossing (elias)
+
+- **scene opens** ↳ His father had been counting days since the Cimarron, and at the crossing of the Arkansas he counted them again.
+- …The men who owned them sat in the shade of the wagon beds and were in no hurry about it.
+  ↳ Nobody said anything to Reuben.
+- …He held the pack mare and waited to be told.
+  ↳ Reuben came back up the bank and said they would cross.
+- …ce at the wagon men, who looked back at him and said nothing, and then he rode off the bank with the two mules behind him tied head to tail.
+  ↳ For a while it went as he had said.
+- …He went perhaps a quarter of a mile before the willows stopped him, and by then the river was going by as if nothing had been put into it.
+  ↳ The wagon men found Reuben on the third morning, two miles down, on the inside of a bend where the drift had piled against a sandbar, with the sorrel a little way off and one of the mules.
+- …On the fourth day they crossed at the ford with the water barely to the stirrups.
+  ↳ They took Elias east with them as far as Independence, with the mare and the two mules that were left.
+
+## arkansas / three-fires (chronicler)
+
+- **scene opens** ↳ Reuben's note survives, the one that sent him into the river, in the outfitter's papers rather than the family's.
+- …he sheriff came out to the Thorne place with a writ for the land, the stock and the goods, and while it was being executed the house burned.
+  ↳ That is where the sources part, and each witness had a reason for his answer.
+
+## arkansas / merritts-room (elias)
+
+- **scene opens** ↳ Elias came up from the creek that afternoon with an armful of wood and saw the smoke before he saw the house.
+- …She kept the papers.
+  ↳ When the roof came in, a spring wagon came down the lane through the smoke and stopped at the fence, and the Reverend Silas Merritt got down from it in his black coat.
+- …Standing at the fence with the smoke going over, he did not know whether he was sorry now.
+  ↳ Merritt did not look at him.
+- …Hannah looked at him, and then at her son, and set her foot on the iron step and climbed up.
+  ↳ That winter Hannah sat at the parlor window with her knitting in her lap and did not knit, and Merritt's daughter ran the house.
+- …ame back into the house under Merritt's arm, from the sheriff's sale, and he put it on the parlor table without saying what it had cost him.
+  ↳ Elias read.
+
+## arkansas / deathbed (chronicler)
+
+- **scene opens** ↳ Abigail Merritt's papers, the same that give the third account of the fire, also record that her father told her on his deathbed, years later, to marry the boy he had taken in.
+
+## bexar / council-house (elias)
+
+- **scene opens** ↳ The Penateka boy wanted the bay gelding's cinch thrown in.
+- … sinew at the shoulder seam, looking for the fault that a trader as pleased with himself as that must have left in it, and did not find one.
+  ↳ It was a fair-day sort of morning.
+- …He had rubbed his thumb along his fingers when he said it.
+  ↳ Then two soldiers brought a girl out across the plaza toward the stone house where the talk was, and the noise at the corral stopped.
+- …He stood there with the shirt over his arm and wanted it.
+  ↳ He was still standing there when the soldiers came out of the barracks yard on the south side of the plaza in two files, with their muskets at the trail.
+- …The door was still open.
+  ↳ He went across to the nearest officer, a lieutenant not much older than the wagon boss's son.
+- …Then he told him to get back to his wagons, and turned away.
+  ↳ Inside the room somebody was speaking Comanche, and then the interpreter's Spanish came over it, sentence by sentence, slow, like a man reading out a bill of sale.
+
+## bexar / whose-voice (chronicler)
+
+- **scene opens** ↳ What I cannot settle is when the shout came, and from the papers alone I cannot settle whose voice it was.
+- …Elias left no account of that morning at all.
+  ↳ Sixty-five Penateka came into San Antonio that morning.
+
+## bexar / linnville-ash (elias)
+
+- **scene opens** ↳ He did not remember the rest of that morning.
+- …Elias did not answer him.
+  ↳ In August the freight string came east along the Guadalupe with hides.
+
+## jornada / camp-resolution (elias)
+
+- **scene opens** ↳ In the spring of 1841 the wagon boss sold his string at Austin, and Elias, who was seventeen by then and owed nobody anything but a Frenchman at Taos a book, signed on with the expedition that President Lamar was sending to Santa Fe.
+- …Navarro had not.
+  ↳ By the last week of August there was no Red.
+- …He stood turning the gravel over in his palm and doing the sum again, because he did not like the answer, and got the same answer.
+  ↳ Caleb Vance was sitting on his heels by a wagon with a broken wheel, mending a hame strap with an awl.
+- …ns, fill everything that would hold water, and go up the caprock tonight, northwest, and march every night until they struck the cart roads.
+  ↳ Caleb looked along the creek at the men lying under the wagon sheets out of the sun: clerks from Austin, merchants with their trade goods, a Galveston man being sick beside an empty barrel.
+- …Caleb said it was split already, and went off with the strap still in his hand to find his teamsters.
+  ↳ Within the hour Elias heard his own road come back to him from a man filling canteens at the wagon next to his.
+
+## jornada / the-jornada (caleb)
+
+- **scene opens** ↳ The riders had found water in September, and New Mexicans the same week, and the New Mexicans were soldiers.
+- …Caleb alone had caught its glint as it dropped into the boy's boot.
+  ↳ At Valverde, a mule belonging to the Mexican army kicked Caleb's knee, which struck him as about the last injustice they had left to do him.
+- …Pruett had dropped back with him.
+  ↳ Golpin went at sundown.
+- …Caleb looked away from it and found Pruett gone white to the mouth.
+  ↳ He counted steps after that.
+- …They went on.
+  ↳ Salazar halted at dark to rest the horses.
+- …the boy broke one of the ears of corn in three, and took the canteen back, and corked what was left, and put it inside his coat for morning.
+  ↳ At ten they were on the road again.
+- …It was the first warm thing since Socorro.
+  ↳ Near daylight a man named Griffith gave out.
+- …Then he looked off at the mountain a while, and made two marks on his paper, and called them both present.
+  ↳ The same corporal fell in beside the boy at the noon halt on the last day, coming down off the desert toward the cottonwoods at Paso del Norte.
+- …Caleb wiped his mouth.
+  ↳ "Elias, pass the broth," he said.
+- …"Elias, pass the broth," he said.
+  ↳ Elias pushed the mug across the dirt.
+
+## tlatelolco / santiago (caleb)
+
+- **scene opens** ↳ Elias talked in his sleep that winter, and it was always Spanish.
+- …Telling somebody to wait, over and over, low, the way a man talks to a horse that has a foot tangled in a picket rope.
+  ↳ They had come into the city in February with the smallpox among them.
+- …He listened for it all the same.
+  ↳ It was May before Elias told him.
+- …It might have been his.
+  ↳ Caleb lay and thought about that, and then he told Elias about the summer of thirty-four, because it was the nearest thing he had.
+- …Caleb lay and thought about that, and then he told Elias about the summer of thirty-four, because it was the nearest thing he had.
+  ↳ He had been eighteen and a private of dragoons.
+- …Nobody asked for a cent.
+  ↳ "And then they let us go home," Caleb said.
+- …"And then they let us go home," Caleb said.
+  ↳ Elias asked had the Colonel kept his pistols on, in the town.
+- …On Elias's other side Pruett snored, the way he had all through it.
+  ↳ Santa Anna let them go on his saint's day in June.
+
+## tlatelolco / del-rio (elias)
+
+- **scene opens** ↳ Corporal Lanuza had promised Elias the old man on the road above Socorro, and again all winter through the grille at Santiago.
+- …He looked at the shirt, which was too big, and at Elias in it, and let them both by.
+  ↳ The building was the largest Elias had ever been inside, and it was sinking.
+- …Elias stood at the foot of the great stair among the columns and looked up it, and supposed he would never be in a room that cost more.
+  ↳ Don Andrés Manuel del Río kept a room off the upper gallery with a stove going in June.
+- …The old man said that was what they called it at Zimapán too, *plomo pardo*, and that it was not wrong, only not all.
+  ↳ He took the stone back and lit a spirit lamp.
+- …Then he asked Lanuza whether the Texans had been fed properly at Santiago, and seemed after that to forget they were in the room.
+  ↳ Lanuza told the rest on the stair going down.
+
+## tlatelolco / the-passport (chronicler)
+
+- **scene opens** ↳ The passport that carried Elias Thorne out of Mexico City in the last week of June 1842 is in the Thalassia Archive, folded in eight and worn soft along the folds.
+- …ril 1843, Chihuahua in July, Ures in November and Álamos in January 1844, and they end at Altar, the last town before the desert, in August.
+  ↳ Caleb Vance's passport has not survived.
+- …It is the only description of him from those years that I have found, and he probably never knew it existed.
+  ↳ Between the endorsements lie the gaps, seven months at Zacatecas and more than six at Álamos, and a stretch of the Sierra that no official saw fit to record.
+
+## tlatelolco / veta-grande (elias)
+
+- **scene opens** ↳ The quicksilver came up from the coast in iron flasks, three to a mule, and at the reduction works below Veta Grande it was Elias's job to weigh it in.
+- …cup, and they were called *azogados*, and at the noon meal the younger men held the cup for them without breaking off what they were saying.
+  ↳ In January a string came up from Tepic with English cloth off a ship at San Blas.
+- …Elias asked again later, when the mescal had gone round, and Florencio still did not know, and wanted to know why the boy cared.
+  ↳ The administrator at the works had a map of New Spain from the old king's time, rolled up in the office behind the scales.
+
+## tlatelolco / hair-buyer (caleb)
+
+- **scene opens** ↳ There was a man in the plaza at Chihuahua buying hair.
+- …On a cord strung across the arches, up out of reach of the dogs, hung what the man had bought already.
+  ↳ The man looked at Caleb's rifle and spoke.
+- …That was true, and Caleb had heard it in every fonda since Durango.
+  ↳ Caleb looked at the cord.
+- …Caleb looked at the cord.
+  ↳ "Ask him how he tells an Apache's hair from a Mexican's," he said.
+- …"Ask him how he tells an Apache's hair from a Mexican's," he said.
+  ↳ Elias asked him.
+- …n laughed and answered short, and Caleb was walking back across the plaza to the mules before Elias could turn round to put it into English.
+  ↳ They had meant to stay the week, and they were out of town by noon on the west road, toward the mountains.
+
+## tlatelolco / the-quill (elias)
+
+- **scene opens** ↳ On the third night after Mateo Quiroz came down out of the hills, he took a goose quill out of his sash and pulled the wax from the end of it with his teeth.
+- …a little heap of dust and three flakes the size of a fingernail paring, and in the firelight it was a duller yellow than Elias had expected.
+  ↳ It came from the Californias.
+- …Mateo had come home by way of every placer in Sonora and found nothing in any of them as good, and had a quill to show for two years.
+  ↳ Elias asked him what the gravel had looked like.
+- …The talk went off to a placer near Arizpe that a cousin's wife's brother swore by.
+  ↳ The Colonel had told him once about the gravels of the Ortiz, south of Santa Fe, that men had been washing with horn spoons since twenty-eight.
+
