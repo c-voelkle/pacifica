@@ -47,7 +47,7 @@ def sentences(par):
 
 
 def drafted(sections, names):
-    secs = [s for s in sections if not s.planned and (not names or s.slug in names)]
+    secs = [s for s in sections if not s.planned and (not names or s.slug in names or s.number in names)]
     return [(sec, ch, sc) for sec in secs for ch in sec.chapters for sc in ch.scenes if sc.prose.strip()]
 
 

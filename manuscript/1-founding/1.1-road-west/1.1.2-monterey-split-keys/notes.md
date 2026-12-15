@@ -4,9 +4,9 @@ Decisions, waivers, review rounds and the lock log. The brief (`brief.md`) recor
 
 ## Review rounds
 
-### Chapter 1, `monterey.md`, r1 (14 December 2026)
+### Chapter 1, `07-monterey.md`, r1 (14 December 2026)
 
-- **Drafted** in reading order, continuing from the end of 1.1.1 (`tlatelolco.md`, the quill at Álamos). After each scene: `outline.py check`, `voice_check.py`, `prose_audit.py openers`; the author's `lint_prose.py` (PR #111) run once as a hygiene pass, never a gate.
+- **Drafted** in reading order, continuing from the end of 1.1.1 (`06-tlatelolco.md`, the quill at Álamos). After each scene: `outline.py check`, `voice_check.py`, `prose_audit.py openers`; the author's `lint_prose.py` (PR #111) run once as a hygiene pass, never a gate.
 - **Fresh-context review** (packet: the chapter, the canon it rests on, the brief's voices and gate decisions, the research for chapter 1, the locked text it continues, the Stage 4 rules, the voice profiles, `manuscript/AGENTS.md`; no drafter's notes). Verdict: close, not ready for G3 until three A items and the date slips were fixed. Applied:
   - A1: the fort scene's "nobody said anything" contradicted the guard's talk; the Arkansas sentence now hangs on the doubled contour.
   - A2: the ford was not seen. Elias now rides round by the coast road and crosses the lower ford of the Pájaro at dusk beside an abandoned ox-cart with the water at the hub; the rider at first light finds the cart and the water where he said.
@@ -248,12 +248,12 @@ Pass A and Pass B on r1; one revision:
 - **The gate:** "Captain Frémont named the count, four for seven. The commodore's letter drops the parole." (Kern's parole is Frémont's order, overridden by Stockton's letter.) Vallejo's look is now Elias's view of him: "the same look he had worn across his library table at Sonoma". Kern "read it through, and read it again"; Sutter speaks "in French, under his breath".
 - **The oath:** "He put it on with his good hand, keeping the other still."
 - **Taos:** "They convicted the Colonel, a Mexican citizen, of treason against the United States under a flag some months old", so the closing "the man who taught its founder French" is the only time the link is made.
-- **Chapter 11's ending (the author's text):** the Bear Flag at Sonoma told in one paragraph (the flag's star and bear on Vallejo's own staff), closing ten days later on the Bears camped behind the orchard wall at Olompali eating Ynitia's wheat while twelve dismounted lancers climb the wash through the laurel above them. It hands the reader back to the cold open (olompali.md: the twelve, the wash, the laurel, the orchard wall, the wheat). "What happened ten days later at Olompali has been told" and the Cosumnes horses are gone. Applied to `pentecost` and its record.
+- **Chapter 11's ending (the author's text):** the Bear Flag at Sonoma told in one paragraph (the flag's star and bear on Vallejo's own staff), closing ten days later on the Bears camped behind the orchard wall at Olompali eating Ynitia's wheat while twelve dismounted lancers climb the wash through the laurel above them. It hands the reader back to the cold open (01-olompali.md: the twelve, the wash, the laurel, the orchard wall, the wheat). "What happened ten days later at Olompali has been told" and the Cosumnes horses are gone. Applied to `pentecost` and its record.
 - Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 12 · The Gate (r3)", https://claude.ai/artifact/FA7wtoFVWM87JQJRRNaGHz (project 72a5ea82-f43c-4f28-b9f6-9deae4940aed, body 90ff54e0-1661). Chapter 11's new ending also written into its r3 doc in place.
 
 ### The author's answers of 20:04 (14 December 2026)
 
-- **1.1.1, chapter 2:** "hanged in the plaza at Taos" became "hanged outside the Taos jail" in `flooded-river/taos.md`.
+- **1.1.1, chapter 2:** "hanged in the plaza at Taos" became "hanged outside the Taos jail" in `1.1.1-flooded-river/02-taos.md`.
 - **The Mariposa deed:** 14 February 1847, Miller's date (p. 127). Chapter 12 reads "on the fourteenth"; the brief, research.md and the record follow; CR-108-R4 revision 5 adds A11 (L281 amended; CR-110 F7, D-11 and CR-112 §A7.2 read as amended) and R-27.
 - **The gallows:** the jail and the gallows both stand at the edge of the town ("close enough"); research.md (D7 and the Taos list) and CR-108-R4 A4 now say so, with R-28. Chapter 12's last sentence already reads that way.
 
@@ -280,3 +280,7 @@ Pass A and Pass B on r1; one revision:
 - CR-108-R4 revision 6: the A5 rule approved as written; every drafter-PROPOSED item approved (the ten IDs and their descriptions, McKinley of L232 and L484 one man, the serape, the Leese and release readings) (R-29); L232's "at Santa Barbara" dropped, new A12 (R-31); A6 folded in now on Cleland, *Pathfinders* (1929), Appendix, page to confirm (R-32); the OPEN items stay open (R-30); the 1.1.1 edit approved (R-28).
 - Remaining before the lock: the author's pointers on chapters 10 and 11 (15 December), then the whole-section Pass A and Pass B and the G4 doc.
 - Author, 23:36: the gate's authority settled: four of de la Torre's lancers as escort, the seven in Elias's hands by Castro's order, Caleb "had asked to come along, and Elias had let him."
+
+## Layout (15 December 2026)
+
+Author: the slug-only layout was "impossible to find anything in". Folders now follow reading order: `manuscript/<n>-<book>/<n.n>-<movement>/<number>-<slug>/`, interchapters as `<preceding section><letter>-I<n>-<slug>`, the coda keeps its slug. Chapter files carry the reader chapter number: `07-monterey.md` … `12-the-gate.md`. Slugs stay the identities in `structure.toml`; `python3 tools/outline.py layout --apply` renames after any outline change, and `check` warns when a name is out of date. `--section` takes a slug or a number (`--section 1.1.2`).

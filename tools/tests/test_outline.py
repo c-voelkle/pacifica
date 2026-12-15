@@ -423,3 +423,54 @@ class ManuscriptTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LayoutTest(unittest.TestCase):
+    """Folders in reading order (author, 15 December 2026): plan, apply, load from the new layout."""
+    STRUCT = """title = "Test"
+[[book]]
+id = "b"
+title = "B"
+synopsis = "A book."
+  [[book.movement]]
+  id = "m"
+  folder = "road"
+  synopsis = "A movement."
+  sections = ["first", "inter", "second", "inter-two", "inter-three"]
+"""
+
+    def make(self):
+        d = Path(tempfile.mkdtemp())
+        (d / "structure.toml").write_text(self.STRUCT, encoding="utf-8")
+        metas = {"first": SECTION, "second": SECTION.replace('"one"', '"two"'),
+                 "inter": 'kind = "interchapter"\ntitle = "I"\n', "inter-two": 'kind = "interchapter"\ntitle = "J"\n',
+                 "inter-three": 'kind = "interchapter"\ntitle = "K"\n'}
+        for slug, meta in metas.items():
+            (d / "sections" / slug).mkdir(parents=True)
+            (d / "sections" / slug / "section.toml").write_text(meta, encoding="utf-8")
+        (d / "sections" / "first" / "one.md").write_text(FRONT + GOOD, encoding="utf-8")
+        (d / "sections" / "second" / "two.md").write_text(FRONT + GOOD, encoding="utf-8")
+        return d
+
+    def test_plan(self):
+        d = self.make()
+        structure, sections, findings = outline.load_book(d)
+        plan = {sec.slug: (folder, files) for sec, folder, files in outline.layout_plan(structure, sections)}
+        self.assertEqual(plan["first"], ("1-b/1.1-road/1.1.1-first", {"one": "01-one.md"}))
+        self.assertEqual(plan["inter"][0], "1-b/1.1-road/1.1.1a-I1-inter")
+        self.assertEqual(plan["second"], ("1-b/1.1-road/1.1.2-second", {"two": "02-two.md"}))
+        self.assertEqual(plan["inter-two"][0], "1-b/1.1-road/1.1.2a-I2-inter-two")
+        self.assertEqual(plan["inter-three"][0], "1-b/1.1-road/1.1.2b-I3-inter-three")
+        self.assertTrue(any("folder out of order" in m for _, _, m in findings))
+
+    def test_apply_and_reload(self):
+        d = self.make()
+        structure, sections, findings = outline.load_book(d)
+        with contextlib.redirect_stdout(io.StringIO()):
+            outline.cmd_layout(structure, sections, True, d)
+        self.assertTrue((d / "1-b/1.1-road/1.1.2-second/02-two.md").exists())
+        self.assertFalse((d / "sections").exists())
+        structure, sections, findings = outline.load_book(d)
+        self.assertEqual([f for f in findings if f[0] != "info"], [])
+        self.assertEqual([c.slug for s in sections for c in s.chapters], ["one", "two"])
+        self.assertEqual(sections[2].toml_path.endswith("1.1.2-second/section.toml"), True)

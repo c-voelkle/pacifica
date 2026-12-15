@@ -6,9 +6,9 @@ Six stages and four gates. At a gate the author decides the stage before it, so 
 
 | Stage | Output | Gate |
 |---|---|---|
-| 1. The brief | `sections/<slug>/brief.md` | G1: the author reads the brief and decides its open questions |
+| 1. The brief | `<section folder>/brief.md` | G1: the author reads the brief and decides its open questions |
 | 2. Scene records | chapter files in stubs | G2: the author approves, cuts or moves scenes |
-| 3. Research | `sections/<slug>/research.md`, pins in `whereabouts.toml` | none, unless a canon conflict needs the author |
+| 3. Research | `<section folder>/research.md`, pins in `whereabouts.toml` | none, unless a canon conflict needs the author |
 | 4. Drafting | prose, chapter by chapter | G3: the author reads chapter 1 before the rest is drafted |
 | 5. Checks and review | one consolidated fix list, applied | none |
 | 6. The lock | `locked` in the chapters, `notes.md`, any canon amendment | G4: the author reads the whole section |

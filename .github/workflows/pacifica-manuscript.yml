@@ -28,7 +28,8 @@ jobs:
         run: python3 book-agent/revision/lint_canon.py
       - name: Each voice against its profile, section by section
         run: |
-          for d in manuscript/sections/*/; do
+          for t in $(find manuscript -name section.toml | sort); do
+            d="$(dirname "$t")/"
             files=$(ls "$d"*.md 2>/dev/null | grep -Ev '/(notes|brief|research|outline)\.md$' || true)
             [ -z "$files" ] && continue   # a planned section: no chapter files yet
             echo "== $d"

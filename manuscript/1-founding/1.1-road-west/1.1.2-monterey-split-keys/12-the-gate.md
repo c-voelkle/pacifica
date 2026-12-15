@@ -19,7 +19,7 @@ build: Enters on the sling and the ride, the shoulder jolting at every step; at 
 unsaid: Cantúa
 weight: scene
 target: 550
-note: Spine: Caleb's arm in a sling at the 4 July oath; Castro witnesses it. The Chronicler's line on the two doors comes in the next scene. r2: the wound as the cold open has it (olompali.md); dressed by one of Ynitia's women (no padre at San Rafael asserted); the reversal of chapter 9 given in Caleb's terms (he has paid for it at Olompali; no water, no kneeling).
+note: Spine: Caleb's arm in a sling at the 4 July oath; Castro witnesses it. The Chronicler's line on the two doors comes in the next scene. r2: the wound as the cold open has it (01-olompali.md); dressed by one of Ynitia's women (no padre at San Rafael asserted); the reversal of chapter 9 given in Caleb's terms (he has paid for it at Olompali; no water, no kneeling).
 status: drafted
 -->
 
@@ -184,7 +184,7 @@ weight: scene
 cites: the Taos court's record of April 1847; the French letter, in a clerk's English; Lewis Garrard's account of the morning of 9 April; the Dacier Plutarch, volume II, accessioned 1931
 target: 350
 pays-off: colonel-january, french-letter
-note: The section ends here (brief §2). The man convicted of treason beside him stays unnamed, so no reader takes him for Captain Salazar, the ear-cutter of 1.1.1's Jornada (G2 Q5); six were hanged on 9 April (Garrard, pp. 195–198). The news reaches Elias that summer (L286), off this page. D6 (author, 14 Dec): the Colonel is tried for treason at a separate sitting Garrard did not attend; the Chronicler cites Garrard for the morning only (the wagon, the howitzer on the jail roof, the watchers on the roofs), never for the verdict, and never lets Garrard's defiant treason convict be read as the Colonel. D7: the gallows stand outside the Taos jail (Garrard, p. 195), not in the plaza; CR-108-R4 amends L286. The Plutarch's second volume and its accession in 1931 are 1.1.1's (taos.md, `carsons-letter`; author, 12 Dec). r2: the Colonel named and his hanging stated in canon's words (outside the Taos jail, 9 April, beside five other men); Garrard's geography corrected (the jail the last house of the town, the gallows 150 yards beyond it; roofs "nearby", p. 196); Maxwell Beaubien's son-in-law (Garrard, p. 123); "since 1832" cut; Narciso "the young man".
+note: The section ends here (brief §2). The man convicted of treason beside him stays unnamed, so no reader takes him for Captain Salazar, the ear-cutter of 1.1.1's Jornada (G2 Q5); six were hanged on 9 April (Garrard, pp. 195–198). The news reaches Elias that summer (L286), off this page. D6 (author, 14 Dec): the Colonel is tried for treason at a separate sitting Garrard did not attend; the Chronicler cites Garrard for the morning only (the wagon, the howitzer on the jail roof, the watchers on the roofs), never for the verdict, and never lets Garrard's defiant treason convict be read as the Colonel. D7: the gallows stand outside the Taos jail (Garrard, p. 195), not in the plaza; CR-108-R4 amends L286. The Plutarch's second volume and its accession in 1931 are 1.1.1's (02-taos.md, `carsons-letter`; author, 12 Dec). r2: the Colonel named and his hanging stated in canon's words (outside the Taos jail, 9 April, beside five other men); Garrard's geography corrected (the jail the last house of the town, the gallows 150 yards beyond it; roofs "nearby", p. 196); Maxwell Beaubien's son-in-law (Garrard, p. 123); "since 1832" cut; Narciso "the young man".
 status: drafted
 -->
 

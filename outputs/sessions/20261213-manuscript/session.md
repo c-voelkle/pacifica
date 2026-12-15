@@ -51,7 +51,7 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 
 - Night, PR #108 merged on the author's word (19:05). Branch `manuscript/skeleton`: `structure.toml` holds all 65 sections and 39 interchapters, built by script from macro outline Rev 4 (Movement 1, I-1–I-9) and Rev 3 (the rest), with titles, spans, POVs and plan text taken from the tables and checked against them; book and movement titles, spans, spines and drafted synopses. `tools/outline.py`: planned sections, interchapters (numbered I-n, no chapter number), `manuscript/cast.toml` with CR-107's rules (twelve Core POVs, the Five with young Logan's 1862–65 exception, one non-Core POV per interchapter, R5 caps, death and `until`), the spine-on-the-page report. 30 tests; preflight 9 of 9; reader edition unchanged but for the movement title.
 
-- Late, branch `manuscript/procedure`: `manuscript/PROCEDURE.md`; the record fields `build`, `unsaid`, `weight` and the chapter `mode`; `tools/prose_audit.py` (openers, tics) with `manuscript/style/tics.toml`, standing in for `lint_book_tics.py`/`lint_prose.py`, which are not in the repo; working files (`brief.md`, `research.md`, `notes.md`) excluded from the chapter scans; `manuscript/sections/monterey-split-keys/brief.md`, Stage 1 of 1.1.2, for G1.
+- Late, branch `manuscript/procedure`: `manuscript/PROCEDURE.md`; the record fields `build`, `unsaid`, `weight` and the chapter `mode`; `tools/prose_audit.py` (openers, tics) with `manuscript/style/tics.toml`, standing in for `lint_book_tics.py`/`lint_prose.py`, which are not in the repo; working files (`brief.md`, `research.md`, `notes.md`) excluded from the chapter scans; `manuscript/1-founding/1.1-road-west/1.1.2-monterey-split-keys/brief.md`, Stage 1 of 1.1.2, for G1.
 
 ## Open
 
@@ -75,5 +75,8 @@ independence: same-agent (design, build and checks); no fresh-context review of 
 - **PR #108 merged (19:05); PR #109, the skeleton, merged on the author's word (22:02).**
 - Next: 1.1.2's stubs (chapters and scene records from its plan and CR-108–CR-112), then its historical people's pins researched before drafting; `beats.json` retires once Book I is stubbed.
 
-- **PR #107 merged to `main` on the author's word (16:46).** The Project document `claude/ch-1-1-1-redraft.md` is marked as moved; the chapter's text lives only in `manuscript/sections/flooded-river/`.
+- **PR #107 merged to `main` on the author's word (16:46).** The Project document `claude/ch-1-1-1-redraft.md` is marked as moved; the chapter's text lives only in `manuscript/1-founding/1.1-road-west/1.1.1-flooded-river/`.
 - Next: the author's corrections to the records, then the archive register CR and the CR-107 terminology amendment.
+
+### 15 Dec — layout in reading order
+Author asked for numbered, nested folders (chose: nested by book and movement; chapter files by reader number). `outline.py layout [--apply]` added; 120 git moves; tools, CI, AGENTS.md, PROCEDURE.md and path references updated. Checks: outline 0/0, lint_canon clean, 40 tests, voice 0 OUT, preflight 9/9. Next: Andi's pointers on ch10–11, then the whole-section Pass A/B and G4.

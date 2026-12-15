@@ -1,9 +1,12 @@
-# The book's order. Books, movements and sections (and interchapters, numbered I-1 to I-39) are
+# The book's order. Books, movements and sections (and interchapters, numbered I-1 to I-41) are
 # listed here in reading order; a section's number (1.1.1) is its position among the movement's
-# sections, and its folder under sections/ keeps a stable slug, so moving or splitting sections never
-# renames a folder. Three books and nine movements are fixed by CR-107 (D-5, D-13); the skeleton of 65
-# sections and 39 interchapters follows the macro outline, Rev 4 (Movement 1) and Rev 3 (the rest), as
-# the author amended it on 13 December 2026, 21:37: 66 sections, 41 interchapters and the coda.
+# sections. The slug is a unit's identity here. Its folder follows reading order (author, 15 December
+# 2026): manuscript/<n>-<book>/<n.n>-<movement folder>/<number>-<slug>/, with interchapters after the
+# section they follow ("1.1.2a-I1-jessie-washington-1847") and chapter files numbered as the reader
+# numbers them ("07-monterey.md"). When units move, `python3 tools/outline.py layout --apply` renames
+# folders and files to match. Three books and nine movements are fixed by CR-107 (D-5, D-13); the
+# skeleton of 66 sections, 41 interchapters and the coda follows the macro outline, Rev 4 (Movement 1)
+# and Rev 3 (the rest), as the author amended it on 13 December 2026, 21:37.
 # Sections are for planning: readers see Book, Part (the movement) and Chapter.
 #
 # Book and movement synopses: drafted from CR-107 A3 and the outline, revised by the author on
@@ -20,6 +23,7 @@ synopsis = "Elias Thorne comes west with a borrowed Plutarch and helps found a r
 
   [[book.movement]]
   id = "founding-1"
+  folder = "road-west"
   title = "The Road West, the Republic, and the Gold"
   span = "1824–1860"
   synopsis = "From Taos and the Jornada to California: the Republic is made at Santa Barbara and Olompali, the gold is kept silent and then opened on a register, the oath of 1851 binds the newcomers, and Elias marries Victoria."
@@ -37,6 +41,7 @@ synopsis = "Elias Thorne comes west with a borrowed Plutarch and helps found a r
 
   [[book.movement]]
   id = "founding-2"
+  folder = "war-of-the-west"
   title = "The War of the West and the Three-Sided Continent"
   span = "1861–1867"
   synopsis = "Pacifica fights the Union for five stated aims, takes no one by decree and pays for what it keeps: the war of 1861–65, the peace, the Enabling Law and the paid cession of 1867."
@@ -54,6 +59,7 @@ synopsis = "Elias Thorne comes west with a borrowed Plutarch and helps found a r
 
   [[book.movement]]
   id = "founding-3"
+  folder = "ocean-road"
   title = "The Ocean Road, the Broken Marriage and Donner Pass"
   span = "1868–1887"
   synopsis = "The ocean road to Japan, the Spanish buyout of Manila and the Puʻuloa lease, Kalanimoku lost at Hilo, Jolo and the dependency's first years, the marriage broken by Kiyoshi's secret, Julian born to Noe, Elias's death, and Donner Pass."
@@ -81,6 +87,7 @@ synopsis = "Victoria governs as Regent through the examination state while Julia
 
   [[book.movement]]
   id = "regency-1"
+  folder = "regents-year"
   title = "The Regent's Year and the Examination State"
   span = "1888–1904"
   synopsis = "Victoria builds the examination state through Noe's contested death, the Panama canal and the Bread March, while Julian watches behind the Council table, Kiyoshi takes Urajio and Kaʻiulani carries Victoria's friendship to Cixi."
@@ -101,6 +108,7 @@ synopsis = "Victoria governs as Regent through the examination state while Julia
 
   [[book.movement]]
   id = "regency-2"
+  folder = "shiba-veranda"
   title = "The Shiba Veranda, the Claims and the Act of Settlement"
   span = "1905–1907"
   synopsis = "Kiyoshi's victory at Petropavlovsk, Julian and Chiyo on the Shiba veranda, Kiyoshi's claim and renunciation, and the Act of Settlement that makes Julian sovereign of three crowns, carries him to Manila's Te Deum, and opens the sealed papers."
@@ -116,6 +124,7 @@ synopsis = "Victoria governs as Regent through the examination state while Julia
 
   [[book.movement]]
   id = "regency-3"
+  folder = "sealed-envelope"
   title = "The Sealed Envelope, the Capitals and Tokyo 1915"
   span = "1908–spring 1915"
   synopsis = "The atomic seal divides mother and son; Julian learns Europe's capitals and fails in July 1914; Silas confesses Donner and dies; Victoria goes to Tokyo in the rain."
@@ -142,6 +151,7 @@ synopsis = "Julian's war, credit and seal carry the Concord with Japan to the Fi
 
   [[book.movement]]
   id = "concord-1"
+  folder = "two-levers"
   title = "The Two Levers, the Line and the Peace Palace"
   span = "1916–1920"
   synopsis = "The magnet halls, the Russian war's line and its two levers, the Omsk night, peace at The Hague, the Living Bay founded beside Victoria's capital, and Kronstadt, where Kiyoshi dies."
@@ -163,6 +173,7 @@ synopsis = "Julian's war, credit and seal carry the Concord with Japan to the Fi
 
   [[book.movement]]
   id = "concord-2"
+  folder = "altai-siding"
   title = "The Altai Siding, the Reef and the Three Prongs"
   span = "1921–1928"
   synopsis = "The Altai siding and Victoria's break with Julian, the reef and the smelter, the Tokyo quake, Puʻuloa returned, the one sheet on Churchill's desk and the column of water at sea."
@@ -188,6 +199,7 @@ synopsis = "Julian's war, credit and seal carry the Concord with Japan to the Fi
 
   [[book.movement]]
   id = "concord-3"
+  folder = "the-slump"
   title = "The Slump, the Iron Ballast and the Last Archive"
   span = "1929–1932 ↔ c. 2026"
   synopsis = "The slump and the refusal to print, Jack's death on the ballast, Hayama, Waimanu, and the Final Act of 1 August 1932, when Victoria leaves the set on and Dao seals the cylinders under the broadcast; the Chronicler's coda closes the archive."

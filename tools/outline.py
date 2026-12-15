@@ -23,6 +23,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import subprocess
 import sys
 import tomllib
 from dataclasses import dataclass, field
@@ -182,6 +183,16 @@ class Section:
     movement: dict = field(default_factory=dict)
     start: tuple | None = None
     end: tuple | None = None
+    dir: Path | None = None
+    folder: str = ""  # the canonical folder path under manuscript/, from the layout rule
+
+    @property
+    def toml_path(self):
+        d = self.dir if self.dir is not None else MS / self.folder
+        try:
+            return str(d.relative_to(ROOT) / "section.toml")
+        except ValueError:
+            return str(d / "section.toml")
 
     @property
     def kind(self):
@@ -375,11 +386,85 @@ def load_cast(ms: Path, findings: list) -> dict:
     return data
 
 
+# ---------------------------------------------------------------- layout
+#
+# Folders follow reading order (author, 15 December 2026): manuscript/<book>/<movement>/<section>/,
+# e.g. manuscript/1-founding/1.1-road-west/1.1.2-monterey-split-keys/07-monterey.md. A section's
+# folder is "<number>-<slug>"; an interchapter's is "<number of the section it follows><a, b…>-I<n>-<slug>";
+# the coda keeps its slug. Chapter files carry the reader's chapter number ("07-monterey.md"); an
+# interchapter's or the coda's file keeps its slug. The slug stays the unit's identity in
+# structure.toml; numbers change when units move, and `outline.py layout --apply` renames the folders
+# and files to match (git mv). Folders are found by the slug at the end of their name, so a folder
+# that is out of date still loads, with a warning.
+
+PREFIX = re.compile(r"^(?:\d+(?:\.\d+)*[a-z]?-)?(?:I\d+-)?")
+
+
+def strip_prefix(name: str) -> str:
+    return PREFIX.sub("", name, count=1)
+
+
+def slugify(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def section_dirs(ms: Path) -> dict:
+    """Every folder under manuscript/ holding a section.toml, by its slug."""
+    found = {}
+    for t in sorted(ms.rglob("section.toml")):
+        found.setdefault(strip_prefix(t.parent.name), []).append(t.parent)
+    return found
+
+
+def chapter_file(d: Path, cslug: str):
+    exact = d / f"{cslug}.md"
+    if exact.exists():
+        return exact
+    hits = sorted(p for p in d.glob("*.md") if p.stem != cslug and strip_prefix(p.stem) == cslug)
+    return hits[0] if hits else None
+
+
+def layout_plan(structure: dict, sections: list) -> list:
+    """(section, canonical folder, {chapter: canonical file name}) for every unit, in reading order."""
+    plan, last_section, letter = [], {}, {}
+    widths = {}
+    for sec in sections:
+        if not sec.is_unnumbered:
+            key = sec.number.rsplit(".", 1)[0]
+            widths[key] = max(widths.get(key, 1), len(sec.number.rsplit(".", 1)[1]))
+    for sec in sections:
+        bi = sec.number.split(".")[0] if not sec.is_unnumbered else None
+        book_i = next(i for i, b in enumerate(structure.get("book", []), 1) if b is sec.book)
+        mov_i = next(i for i, m in enumerate(sec.book.get("movement", []), 1) if m is sec.movement)
+        book_dir = f"{book_i}-{sec.book.get('folder') or slugify(sec.book.get('id', 'book'))}"
+        mov_dir = f"{book_i}.{mov_i}-{sec.movement.get('folder') or slugify(sec.movement.get('id', 'movement'))}"
+        mkey = (book_i, mov_i)
+        if sec.is_coda:
+            name = sec.slug
+        elif sec.is_interchapter:
+            base = last_section.get(mkey, f"{book_i}.{mov_i}.0")
+            n = letter.get(base, 0)
+            letter[base] = n + 1
+            name = f"{base}{chr(ord('a') + n)}-{sec.number.replace('-', '')}-{sec.slug}"
+        else:
+            head, tail = sec.number.rsplit(".", 1)
+            num = f"{head}.{tail.zfill(widths[head])}"
+            last_section[mkey] = num
+            name = f"{num}-{sec.slug}"
+        files = {}
+        width = max(2, len(str(max([c.number for c in sec.chapters] or [0]))))
+        for ch in sec.chapters:
+            files[ch.slug] = f"{ch.number:0{width}d}-{ch.slug}.md" if ch.number else f"{ch.slug}.md"
+        plan.append((sec, f"{book_dir}/{mov_dir}/{name}", files))
+    return plan
+
+
 def load_book(ms: Path = MS):
     """Returns (structure, sections in reading order, findings)."""
     findings = []
     structure = load_toml(ms / "structure.toml", findings)
     sections, placed, inter_no = [], set(), 0
+    dirs = section_dirs(ms)
     for bi, book in enumerate(structure.get("book", []), 1):
         chap_no = 0
         for mi, mov in enumerate(book.get("movement", []), 1):
@@ -388,7 +473,11 @@ def load_book(ms: Path = MS):
                 if slug in placed:
                     findings.append(("error", "manuscript/structure.toml", f"section '{slug}' listed twice"))
                 placed.add(slug)
-                d = ms / "sections" / slug
+                hits = dirs.get(slug, [])
+                if len(hits) > 1:
+                    findings.append(("error", "manuscript/structure.toml",
+                                     f"section '{slug}' has {len(hits)} folders: {', '.join(str(h.relative_to(ms)) for h in hits)}"))
+                d = hits[0] if hits else ms / "sections" / slug
                 meta = load_toml(d / "section.toml", findings)
                 if meta.get("kind") == "interchapter":
                     inter_no += 1
@@ -398,18 +487,19 @@ def load_book(ms: Path = MS):
                 else:
                     si += 1
                     number = f"{bi}.{mi}.{si}"
-                sec = Section(slug, meta, [], number, book, mov)
+                sec = Section(slug, meta, [], number, book, mov, dir=d)
                 if meta.get("when"):
                     try:
                         sec.start, sec.end = parse_when(meta["when"])
                     except ValueError as e:
                         findings.append(("error", str(d / "section.toml"), str(e)))
                 for cslug in meta.get("chapters", []):
-                    p = d / f"{cslug}.md"
-                    if not p.exists():
-                        findings.append(("error", str(d / "section.toml"), f"chapter '{cslug}' has no file {p.name}"))
+                    p = chapter_file(d, cslug)
+                    if p is None:
+                        findings.append(("error", str(d / "section.toml"), f"chapter '{cslug}' has no file {cslug}.md"))
                         continue
                     ch = parse_chapter(p, findings)
+                    ch.slug = cslug
                     if not sec.is_unnumbered:
                         chap_no += 1
                     ch.section, ch.number = sec, (0 if sec.is_unnumbered else chap_no)
@@ -418,13 +508,21 @@ def load_book(ms: Path = MS):
                     sec.chapters.append(ch)
                 listed = set(meta.get("chapters", []))
                 for p in sorted(d.glob("*.md")):
-                    if p.stem not in listed and p.name not in WORKING_FILES:
+                    if strip_prefix(p.stem) not in listed and p.stem not in listed and p.name not in WORKING_FILES:
                         findings.append(("error", str(p), "chapter file not listed in section.toml"))
                 sections.append(sec)
-    if (ms / "sections").is_dir():
-        for d in sorted((ms / "sections").iterdir()):
-            if d.is_dir() and d.name not in placed:
+    for slug, hits in dirs.items():
+        if slug not in placed:
+            for d in hits:
                 findings.append(("warning", str(d), "section folder not placed in structure.toml"))
+    for sec, folder, files in layout_plan(structure, sections):
+        sec.folder = folder
+        if sec.dir is not None and sec.dir.exists() and sec.dir != ms / folder:
+            findings.append(("warning", str(sec.dir), f"folder out of order: should be {folder} (outline.py layout --apply)"))
+        elif sec.dir is not None and sec.dir.exists():
+            for ch in sec.chapters:
+                if ch.path.name != files[ch.slug]:
+                    findings.append(("warning", str(ch.path), f"file should be named {files[ch.slug]} (outline.py layout --apply)"))
     return structure, sections, findings
 
 
@@ -447,7 +545,7 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
                 W("manuscript/structure.toml", f"movement '{mov.get('id')}' has sections but no synopsis yet")
     places = {}
     for sec in sections:
-        sp = f"manuscript/sections/{sec.slug}/section.toml"
+        sp = sec.toml_path
         needed = ("title", "when", "voices") if sec.planned else ("title", "synopsis", "turn", "chapters")
         for k in needed:
             if not sec.meta.get(k):
@@ -612,7 +710,7 @@ def check_cast(sections, cast, facts, voices, registry_ids):
 
     counts = {}
     for sec in sections:
-        sp = f"manuscript/sections/{sec.slug}/section.toml"
+        sp = sec.toml_path
         vs = sec.voices()
         if sec.is_interchapter:
             person = sec.meta.get("person", "")
@@ -660,7 +758,7 @@ def check_cast(sections, cast, facts, voices, registry_ids):
     for person, secs in counts.items():
         cap = caps.get(person, 1)
         if len(secs) > cap:
-            E(f"manuscript/sections/{secs[-1].slug}/section.toml",
+            E(secs[-1].toml_path,
               f"{person} has {len(secs)} interchapters ({', '.join(s.number for s in secs)}); the cap is {cap} (CR-107 R5)")
     return out
 
@@ -1079,6 +1177,38 @@ def cmd_render(structure, sections, edition, voices):
                             print(f"*(stub)* {s.record.get('synopsis', '')}\n")
 
 
+def cmd_layout(structure, sections, apply: bool, ms: Path = MS):
+    """Rename folders and chapter files to the layout rule, with git mv. Prints the moves."""
+    moves = []
+    for sec, folder, files in layout_plan(structure, sections):
+        if sec.dir is None or not sec.dir.exists():
+            continue
+        target = ms / folder
+        for ch in sec.chapters:
+            if ch.path.name != files[ch.slug]:
+                moves.append((ch.path, ch.path.with_name(files[ch.slug])))
+        if sec.dir != target:
+            moves.append((sec.dir, target))
+    for src, dst in moves:
+        print(f"{src.relative_to(ms)}  ->  {dst.relative_to(ms)}")
+    if not moves:
+        print("layout: every folder and file already in order")
+        return 0
+    if not apply:
+        print(f"layout: {len(moves)} moves; run with --apply to make them (git mv)")
+        return 0
+    for src, dst in moves:
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        r = subprocess.run(["git", "mv", str(src), str(dst)], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode != 0:
+            src.rename(dst)
+    for d in sorted((p for p in ms.rglob("*") if p.is_dir()), key=lambda p: -len(p.parts)):
+        if not any(d.iterdir()):
+            d.rmdir()
+    print(f"layout: {len(moves)} moves made")
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -1087,11 +1217,13 @@ def main(argv=None):
     o.add_argument("--level", default="chapter", choices=["book", "movement", "section", "chapter", "scene"])
     for name in ("outline", "report", "prune", "timeline", "render", "threads"):
         p = o if name == "outline" else sub.add_parser(name)
-        p.add_argument("--section", help="only this section's slug")
+        p.add_argument("--section", help="only this section (its slug or its number, e.g. 1.1.2)")
         if name == "render":
             p.add_argument("--edition", default="reader", choices=["reader", "review"])
     c = sub.add_parser("characters")
     c.add_argument("ids", nargs="*")
+    lay = sub.add_parser("layout", help="rename folders and chapter files to reading order")
+    lay.add_argument("--apply", action="store_true")
     a = sub.add_parser("affected")
     a.add_argument("crs", nargs="+", metavar="CR-ID")
     args = ap.parse_args(argv)
@@ -1103,7 +1235,7 @@ def main(argv=None):
     findings = check(structure, sections, findings, voices=voices, pins=pins, cast=CAST)
     idx = threads_index(sections)  # over the whole book, before any --section filter
     if getattr(args, "section", None):
-        sections = [s for s in sections if s.slug == args.section]
+        sections = [s for s in sections if args.section in (s.slug, s.number)]
         if not sections:
             ap.error(f"no section '{args.section}' in structure.toml")
     if args.cmd == "check":
@@ -1117,6 +1249,8 @@ def main(argv=None):
               + (", the coda" if nc else "") + f", {n} scenes, "
               f"{len(errs)} errors, {len(findings) - len(errs)} warnings")
         return 1 if errs else 0
+    if args.cmd == "layout":
+        return cmd_layout(structure, sections, args.apply)
     if args.cmd == "outline":
         cmd_outline(structure, sections, args.level, voices)
     elif args.cmd == "report":
