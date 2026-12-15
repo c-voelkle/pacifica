@@ -1,0 +1,16 @@
+# Jessie Benton Frémont in the point-of-view layer: I-1 (Washington, June 1847),
+# the pilot for first-person interchapters (author, 15 December 2026, 23:22).
+# PROPOSED with the I-1 brief; the targets are provisional until calibrated
+# against her own prose (brief Q8). Read by book-agent/revision/voice_check.py.
+name = "Jessie Benton Frémont"
+layer = "pov"
+person = "first"
+character = "CT-JESSIE-FREMONT"
+profile = """First person, past tense, told from inside the days it covers: no listener, no knowledge after the heading's date. A copyist's and editor's ear: she hears how a sentence is built and what a man means against what he says. The parlour is a political instrument and her father's house her office; she knows prose makes men famous because she has done it. Affection for her father, with irony she does not spend aloud; fear for her husband held under the sentences. She records what she does, not why. None of the Chronicler's essay cadence and none of his archival words."""
+
+[targets]
+"sent_len_mean" = [15, 21]
+"share_sent_over_40w_%" = [3, 8]
+"share_sent_under_8w_%" = [12, 25]
+"semicolons_per_1k" = [0, 4]
+"which_per_1k" = [0, 4]

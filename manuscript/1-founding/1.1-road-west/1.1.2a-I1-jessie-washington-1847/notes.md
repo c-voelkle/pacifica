@@ -1,0 +1,17 @@
+# I-1 Jessie Benton Frémont, Washington, June 1847: notes
+
+Decisions, waivers, review rounds and the lock log for this interchapter (`manuscript/PROCEDURE.md`, scaled).
+
+## Decisions before the brief (15 December 2026)
+
+- **Procedure** (author, 23:07–23:22): I-1 goes through the section procedure, scaled to one scene: brief and record at one gate (G1), research, draft with checks and a fresh-context review, then one reading and the lock (G3/G4 together). I-1 is drafted after 1.1.3's G2 and before 1.1.3's chapter 13 (1.1.3 brief, Q17).
+- **First person, the pilot** (author, 23:22): "I agree on the two rules and the decision to pilot it with Jessie first - it may not work equally well for all interchapters so there should be allowance for exceptions as well."
+  1. The narrator speaks from inside the time, never after it: past tense, as from the same days, no stated listener, no knowledge beyond the heading's date.
+  2. An interchapter is not a document unless its brief says so; by default the Chronicler does not hold it.
+  - Exceptions allowed: a later brief may choose close third person or a document form and says why.
+- **Jessie's voice file:** `style/voices/jessie.toml`, proposed with the brief; targets provisional until calibrated against her own prose (brief Q8).
+
+## Stage 1 (15 December 2026)
+
+- Read for it: CR-110 §A0.7, §A3.1, D-14–D-39; L286, L288, L291; CR-108 §A4.2 and D-22; 1.1.1 `02-taos.md` (`carsons-letter`, locked: the letter's Taos passage is fixed text); 1.1.2 `10-gavilan.md` and `12-the-gate.md` (Carson knew Elias at Gavilan; the Colonel hanged outside the Taos jail beside five other men).
+- Found: CR-110 §A3.1.1 still says "in the Taos plaza … beside Hipólito Salazar"; CR-108-R4 and the locked 1.1.2 supersede it (brief §3).
