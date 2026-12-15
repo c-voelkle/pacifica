@@ -5,7 +5,7 @@ turn = """Castro trusts him more for not naming a day, and Elias reads a hero th
 canon = ["CR-066", "CR-110", "CR-111", "CR-112"]
 mode = "pov"
 mode_note = "Elias's chapter: the interpreting, the report to Castro and the morning with Carson. Caleb's ridge is cut (G2); what the glass showed opens San Juan, and Carson's face is kept for the first camp."
-draft = "r3"
+draft = "r4"
 +++
 
 § the-interpreter · elias · 1846-01-27/1846-01-31
@@ -59,15 +59,15 @@ unsaid: that Castro was humiliated by the eighth day
 weight: scene
 target: 600
 pays-off: the-eighth-day
-note: CR-112 §A6.3–5. The mistranslated pencilled note ("refuse quarter") of CR-112 §A6.6 is left off the page (Stage 2 choice). Castro sent for his surveyor on the 6th (CR-112 §A6.1); Elias fetched Caleb from the strait. Larkin's caution letter is of 6 March (Bancroft V, p. 15); the conference proposal of the 10th is left out. Elias reads the letter to Castro. The scene closes through Elias's eyes, not Castro's (Pass B).
+note: CR-112 §A6.3–5. The mistranslated pencilled note ("refuse quarter") of CR-112 §A6.6 is left off the page (Stage 2 choice). Castro sent for his surveyor on the 6th (CR-112 §A6.1); Elias fetched Caleb from the strait. Larkin's caution letter is of 6 March (Bancroft V, p. 15); the conference proposal of the 10th is left out. Elias reads the letter to Castro. The scene closes through Elias's eyes, not Castro's (Pass B). r4 (author): the turn paragraph runs in order (February summons, Hartnell's at the start of March, the order of the 5th, the fort and the summons on the 6th, Elias and Caleb riding in on the evening of the 7th); Caleb's week in Monterey dropped. Bancroft V: Frémont was in the Santa Clara valley in February, marched 1 March and camped at Hartnell's on the 3rd. Elias reports among the officers so they hear it (shown, not told). The first two sentences of the turn joined for the Elias long-sentence band.
 status: drafted
 -->
 
 Elias came down off the ridge at noon with the glass still in his hand. What he had seen through it was rock: the bare top of Gavilan Peak, a breastwork of felled oak at chest height, the flag on its pole, and the Americans' horses standing on the summit with their heads down, cropping at nothing. He had left Caleb up there in the chaparral with the other glass.
 
-At San Juan the officers were already arguing for the hill. Castro had them round him in the mission yard, and the yard was full of men and horses and the guns, and through the gate the plain went up to the foot of the mountain a few miles off. Frémont had not kept to the interior. He had come back over the hills with his sixty men, not the fifty he had given Castro, and camped at Hartnell's rancho in the Salinas valley, a day's ride from Monterey, and on the fifth of March a cavalry officer had carried him Castro's order to leave the country at once. The next morning he had gone up the Gavilan instead, cut his logs and run up the flag of the United States. That day Castro had sent a lancer to Monterey for his surveyor. Elias had sent to the strait for Caleb in February, when word came that the Americans were back over the hills in the Salinas valley, and Caleb, who could lie still in brush longer than any man he knew, had been in Monterey a week. Since the sixth two hundred men had gathered below the peak, and several of the general's officers wanted to take them up it that afternoon.
+At San Juan the officers were already arguing for the hill. Castro had them round him in the mission yard, and the yard was full of men and horses and the guns, and through the gate the plain went up to the foot of the mountain a few miles off. Frémont had not kept to the interior, and in February, as soon as word came that the Americans were back over the hills, Elias sent to the strait for Caleb, who could lie still in brush longer than any man he knew. At the start of March Frémont camped with his sixty men, not the fifty he had given Castro, at Hartnell's rancho in the Salinas valley, a day's ride from Monterey, and on the fifth a cavalry officer carried him Castro's order to leave the country at once. The next morning he went up the Gavilan instead, cut his logs and ran up the flag of the United States, and that day Castro sent to Monterey for his surveyor. When Elias rode in with Caleb the next evening, two hundred men were already camped below the peak, and now several of the general's officers wanted to take them up it that afternoon.
 
-Elias gave his report to the general, and loud enough for them.
+Elias gave his report to the general right where he stood among his officers.
 
 "Do not go up to him, General. He has to come down."
 

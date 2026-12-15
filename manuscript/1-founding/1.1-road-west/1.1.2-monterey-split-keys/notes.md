@@ -284,3 +284,10 @@ Pass A and Pass B on r1; one revision:
 ## Layout (15 December 2026)
 
 Author: the slug-only layout was "impossible to find anything in". Folders now follow reading order: `manuscript/<n>-<book>/<n.n>-<movement>/<number>-<slug>/`, interchapters as `<preceding section><letter>-I<n>-<slug>`, the coda keeps its slug. Chapter files carry the reader chapter number: `07-monterey.md` … `12-the-gate.md`. Slugs stay the identities in `structure.toml`; `python3 tools/outline.py layout --apply` renames after any outline change, and `check` warns when a name is out of date. `--section` takes a slug or a number (`--section 1.1.2`).
+
+### Chapter 4, `gavilan`, r3 → r4 (15 December 2026)
+
+- **The turn paragraph, in order (author: "this sequence isn't really clear"):** February (word the Americans are back over the hills; Elias sends for Caleb), the start of March (Hartnell's rancho), the order of the 5th, the fort and Castro's summons on the 6th, Elias riding in with Caleb the next evening; the paragraph closes on the officers it opens with. Caleb's week in Monterey and "Since the sixth" are gone; "his surveyor" now can only mean Castro's. Checked: Bancroft V has Frémont in the Santa Clara valley in February, marching on 1 March and at Hartnell's (Alisal) on the 3rd, so the February news no longer says Salinas.
+- **Shown, not told (author):** "Elias gave his report to the general right where he stood among his officers." (was "and loud enough for them").
+- **Voice band:** "Frémont had not kept to the interior, and in February, as soon as word came that…" joins the turn's first two sentences (Elias over-40 share was 7.9%, band 8–12).
+- Closed by the author ("Ch 10 is done"). Reading copy: Claude Doc "Pacifica 1.1.2 · Chapter 10 · Gavilan (r4)", https://claude.ai/artifact/HrWPob1E5gJ39eKyXgU5ik (project 887bc708-1d07-47c6-8748-0c9fb102d66d, body 44063c4f-a6d5).
