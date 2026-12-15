@@ -24,7 +24,7 @@ note: Carries what the cut `carquinez` bridge held (G2): Pico's hook sharpens Sa
 status: drafted
 -->
 
-The grant came up from Los Angeles before Christmas in Pico's own hand: the south shore of the Carquinez strait, for Don Elías Thorne, citizen. Castro read it twice at his table in Monterey and handed it back to his surveyor without a word. Elias had written to the fort to ask Caleb to come, and in January Caleb took his pay from Sutter and went down the river to build on the strait, boats first.
+The grant came up from Los Angeles before Christmas in Pico's own hand: the south shore of the Carquinez strait, for Don Elías Thorne, citizen. Castro read it through at his table in Monterey and handed it back to his surveyor without a word. Elias had written to the fort to ask Caleb to come, and in January Caleb took his pay from Sutter and went down the river to build on the strait, boats first.
 
 "The captain says he left his men on the frontier," Elias said, "fifty of them, hired men and not soldiers, and he has come in only for clothing and for money to buy animals."
 
@@ -69,7 +69,7 @@ Elias came down off the ridge at noon with the glass still in his hand. From the
 
 At San Juan Bautista the officers were already arguing for the hill. Castro had them round him in the mission yard, among the men and horses and the guns, and through the gate Elias could see the plain running up to the foot of the mountain a few miles off.
 
-Frémont had not kept to the interior, and in February, as soon as word came that the Americans were back over the hills, Elias sent to the strait for Caleb, who could lie still in brush longer than any man he knew. At the start of March Frémont camped with sixty men, not the fifty he had given Castro, at Hartnell's rancho in the Salinas valley, a day's ride from Monterey, and on the fifth a cavalry officer carried him Castro's order to leave the country at once. Next morning Frémont went up the Gavilan instead, cut his logs and ran up the flag of the United States, and that day Castro sent to Monterey for his surveyor. By the time Elias rode in with Caleb on the evening of the seventh, two hundred men were already camped below the peak, and now, at noon the next day, several of Castro's officers wanted to take them up it that afternoon.
+Frémont had not kept to the interior, and in February, as soon as word came that the Americans were back over the hills, Elias sent to the strait for Caleb, who could lie still in brush longer than any man he knew. At the start of March Frémont camped with sixty men, not the fifty he had given Castro, at Hartnell's rancho in the Salinas valley, a day's ride from Monterey, and on the fifth a cavalry officer carried him Castro's order to leave the country at once. Next morning Frémont went up the Gavilan instead, cut his logs and ran up the flag of the United States, and that day Castro rode out of Monterey to join his men, leaving word for his surveyor to follow. By the time Elias rode in with Caleb on the evening of the seventh, two hundred men were already camped below the peak, and now, at noon the next day, several of Castro's officers wanted to take them up it that afternoon.
 
 Elias gave his report to Castro there in the midst of them.
 
@@ -113,7 +113,7 @@ status: drafted
 
 On the second evening, the ninth of March, Caleb came down from the ridge at dark and told Elias that the flagpole on the summit had blown down that afternoon and nobody had put it up again. Elias rode out to the road east without telling anybody. He wanted to count the Americans out himself.
 
-They came down off Gavilan Peak in the night by the road Castro had left empty, and from the oaks Elias counted them past in the dark, sixty-two men and the pack train, by the sound of them as much as by sight.
+They came down off Gavilan Peak after midnight by the road Castro had left empty and halted a few hours in the oaks below it, and in the last of the dark Elias counted them out of that camp, sixty-two men and the pack train, by the sound of them as much as by sight.
 
 When the last of the train had gone by and its noise had gone on down the road toward the river, he rode down to the place where they had camped for the few hours since midnight, got down and put his hand flat in the ashes of their fire. They were cold at the edges and still warm at the heart.
 

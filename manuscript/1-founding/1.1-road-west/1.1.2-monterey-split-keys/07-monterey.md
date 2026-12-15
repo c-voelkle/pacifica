@@ -53,7 +53,7 @@ Elias said he had known him at Taos.
 
 Sutter was delighted. The lieutenant could not have crossed without Carson, he said, the lieutenant was writing it all down for the government, there was nobody in the mountains like him. He talked about Carson like family.
 
-Caleb had heard of Carson before, from Elias, in Mexico: how Elias used to read to Carson by the fire at Taos, because Carson could not read. Now Elias sat with his glass and listened to Sutter tell him who Carson was. His face did nothing. After a while he put the glass down and did not pick it up again, and he asked Sutter nothing else that night, about Carson or anything.
+Caleb had heard of Carson before, from Elias, in Mexico: how Elias used to read to Carson by the fire at Taos, because Carson could not read. Now Elias held his glass and listened to Sutter tell him who Carson was. His face did nothing. After a while he put the glass down and did not pick it up again, and he asked Sutter nothing else that night, about Carson or anything.
 
 In the morning Sutter offered them both a place. The governor at Monterey wanted a company of riflemen raised among the foreigners, and Sutter was raising it; he had only lately come back from seeing the governor about it. There was pay, regular, in silver, and a league of land on the Sacramento or the Feather for every man who served, under a title the governor would sign. He wanted the old soldier, he said, and he could use a young man who wrote two languages, who would be a sergeant inside a month.
 
@@ -92,13 +92,13 @@ status: drafted
 
 The rain of the fifteenth of November was still standing in the ditch below the gun platform on the morning of the eighteenth, a long brown slot of water with the sky lying in it, and in two places the wall had slid down into it where the adobe facing had come away from the earth behind. Elias had come up before light, as he had most mornings for three weeks. Since October he had been drawing for the customs house, at so much a plat, the landing and the anchorage and the roads in from the Salinas valley; Hartnell had taken him on, the Englishman who was first officer of the customs and its interpreter, after watching him draw the bay once from the beach. The castillo was the one point from which the whole anchorage could be seen at once. Below him the water was flat and the color of pewter. Two hide ships lay off the landing with their yards squared.
 
-At Veta Grande he had asked the arriero twice how many guns the fort at Monterey had, and Florencio had not known. Elias knew now. Three would fire, and a fourth, the long brass piece on the seaward face, would fire once if its carriage held, and he doubted it would; he could push a thumbnail into the wood of the trail. The rest sat on carriages gone gray and soft where they stood. One had lost a wheel and been propped level on a stone by somebody who had cared about it once. The garrison was a dozen artillerymen who were owed their pay and said so to anyone. One of them was asleep against the brass gun with his hat over his face, and did not wake when Elias went past him and down.
+At Veta Grande he had asked the *arriero* twice how many guns the fort at Monterey had, and Florencio had not known. Elias knew now. Three would fire, and a fourth, the long brass piece on the seaward face, would fire once if its carriage held, and he doubted it would; he could push a thumbnail into the wood of the trail. The rest sat on carriages gone gray and soft where they stood. One had lost a wheel and been propped level on a stone by somebody who had cared about it once. The garrison was a dozen artillerymen who were owed their pay and said so to anyone. One of them was asleep against the brass gun with his hat over his face, and did not wake when Elias went past him and down.
 
 The road into town went by the barracks of the convict battalion. Coming through with Caleb on the way north, he had seen the battalion only as men sitting in the plaza in their rags. Living below them was another thing. In October the women at the doors along that road had counted their hens aloud every morning before they did anything else, looking down the street toward the barracks while they did it. They had given it up. There were not enough hens left to be worth the counting, since the battalion fished for poultry over the walls with a grain of corn on a line. He went down past Larkin's store. The American traders of the town sat on its porch in the mornings and talked about 1840 as if it were last week, the year the government put forty-odd foreigners in irons and shipped them to San Blas. Below it was the landing, where the hides were stacked as high as a man, stiff as boards, and the lower town smelled of them.
 
 He drew at a table under the window of the customs house, and the ledgers lay open on the next table all day, in a clerk's Spanish that nobody supposed a surveyor would read. He knew what came in at that door from the ships, which was nearly all the government had, and what went out of it to the battalion, and that what went out to the battalion would not feed it; the town's hen-roosts made up the difference. On the morning of the fifteenth there had not been a government horse left between the Carmel river and the Salinas. The guard had talked about it all day without saying who had taken them. When they talked about the rising they said it had no head until Colonel Castro came in from the Tulares, the tule country over the mountains, and half of them said he would not come, because he was the governor's friend. Elias had asked one of them, as if it were a surveyor's question, which road a man would take in from the Tulares, and the guard had said the San Juan road and laughed. Then Elias had gone back to his plat and found he had drawn the same contour twice.
 
-Don Pablo de la Guerra was at his desk already, writing, and did not look up. He had the customs house that year, while the administrator sat in the congress in Mexico, and Hartnell was married to his sister. The middle drawer of his desk was locked. It had not been locked in October, and the key was on a cord round his neck and lay on the page beside his hand while he wrote.
+Don Pablo de la Guerra was at his desk already, writing, with his head down. He had the customs house that year, while the administrator sat in the congress in Mexico, and Hartnell was married to his sister. The middle drawer of his desk was locked. It had not been locked in October, and the key was on a cord round his neck and lay on the page beside his hand while he wrote.
 
 Elias had felt that kind of quiet once before, on the Arkansas in the hour before weather, when the mules stopped grazing and stood with their tails to where it would come from and the sky had not yet done anything at all. A drover brought six steers down past the window for the barracks, and the clerk at the next table wrote them in.
 
@@ -137,11 +137,11 @@ Castro came after midnight. Elias knew who it was by the way the lancers got to 
 
 "The governor shoots the foreigners who come to me," he said. "I only put them on ships."
 
-Every American at Larkin's store had told Elias about the ships: 1840, the arrests, the irons, San Blas. He stood up, and the serape fell off him, and the vaquero took it back.
+Elias knew about the ships. He stood up, and the serape fell off him, and the vaquero took it back.
 
 "Where is your Spanish from?" Castro said.
 
-"Santiago Tlatelolco, my colonel. Four months."
+"Santiago Tlatelolco, colonel. Four months."
 
 Castro looked at him a moment longer than he had before. If he knew anything about the prison at Tlatelolco, he kept it. He said he was listening.
 
@@ -153,9 +153,9 @@ Elias did not apologize. He gave the count, the thirty-seven files and the men a
 
 "Seven days from Monterey," he said. "On the eighth day he will write to you."
 
-Castro did not answer. He turned and spoke to de la Torre, and a rider went out of the firelight toward the ford at a trot, splashing, and did not look back. Castro went away to his own fire. Elias sat down again between the two lancers, and the vaquero gave him the serape back. One of the lancers got up and sat down again on his other side, nearer.
+Castro did not answer. He turned and spoke to de la Torre, and a rider went out of the firelight toward the ford at a trot, splashing. Castro went away to his own fire. Elias sat down again between the two lancers, and the vaquero gave him the serape back. One of the lancers got up and sat down again on his other side, nearer.
 
-The rider came in at first light. He had been in the river to the stirrup and he was blue with cold. He told Castro there was a cart standing in the ford with the water at its hubs, as the surveyor had said, and the river still rising. Castro heard him out and said nothing about the ford. He told de la Torre to have the surveyor's horse brought.
+The rider came in at first light. He had been in the river to the stirrup and he was blue with cold. He told Castro there was a cart standing in the ford with the water at its hubs, as the surveyor had said, and the river still rising. Castro heard him out. He told de la Torre to have the surveyor's horse brought.
 
 § santa-clara · elias · 1844-12
 <!--
@@ -172,7 +172,7 @@ note: Storyline L230 puts Santa Clara "a few days" after the signing; CR-112 §A
 status: drafted
 -->
 
-Castro had told his officers on the seventh night, with Elias standing at the edge of the fire, that the governor's letter would come in the morning. It did not come that morning, or the next, and he sat his horse on the hill above the dry lake both days and did not speak of it, and his officers left him alone. The governor signed at Santa Teresa on the first of December, after two days of quiet rain.
+Castro had told his officers on the seventh night, with Elias at the edge of the fire to answer for it, that the governor's letter would come in the morning. It did not come that morning, or the next, and he sat his horse on the hill above the dry lake both days and did not speak of it, and his officers left him alone. The governor signed at Santa Teresa on the first of December, promising to ship the battalion out, after two days of quiet rain.
 
 A few days later at Santa Clara, in the mission yard, Castro brought his surveyor to Juan Bautista Alvarado, who had been governor himself until two years before, and showed him off like something he had bought cheap and was not yet sure of. Alvarado was sitting on a bench against the church wall in the sun with his coat open, a big soft-handed man of about Castro's age, and he looked Elias over without getting up.
 
