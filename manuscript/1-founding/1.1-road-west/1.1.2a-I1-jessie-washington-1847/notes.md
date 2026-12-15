@@ -17,3 +17,4 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - Found: CR-110 §A3.1.1 still says "in the Taos plaza … beside Hipólito Salazar"; CR-108-R4 and the locked 1.1.2 supersede it (brief §3).
 - Brief: `brief.md`, ten open questions; branch `manuscript/I-1-brief`, PR #114.
 - G1 doc: "Pacifica I-1 · G1 · Jessie Benton Frémont, Washington, June 1847", https://claude.ai/artifact/RiJFtUXsnAHqu2vJg9hf8H (project c81f750c-302d-4a84-8f0b-f9075d094ede, body ba82ade6-2f26).
+- 15 December, 23:35: the author's notes on the interchapter's challenges folded into the brief: what the house can know in June 1847 (§3), the one-evening-one-desk hinge (Q2), when Jessie connects the boy to Thorne (Q3), the locked paragraph passing obliquely (Q4), the materials of her motive (Q5), the channel for "renegade dragoon" (Q10), the sources on his computer for Stage 3 (Q11). The Larkin memorandum's arrival is told in I-1, so 1.1.3 need not tell it.

@@ -12,7 +12,7 @@ The six stages and four gates, folded for a single scene (author, 15 December 20
 |---|---|---|
 | 1–2. Brief and record | this file, with the scene record (§6) and the voice file `style/voices/jessie.toml` | **G1**: the author decides the open questions, the record and the voice |
 | 3. Research | `research.md`: Carson's itinerary pinned, the house, the poem, what Jessie knew that month | none, unless a canon conflict |
-| 4–5. Draft, checks, review | the chapter file; `outline.py check`, `voice_check.py`, `lint_canon.py`; a fresh-context review | none |
+| 4–5. Draft, checks, review | the chapter file; `outline.py check`, `voice_check.py`, `lint_canon.py`; review passes A (consistency) and B (literary effect) by a fresh-context reviewer | none |
 | 6. Reading and lock | a reading copy as a Claude Doc | **G3/G4**: the author reads once and locks |
 
 ## 2. What the interchapter does
@@ -20,7 +20,7 @@ The six stages and four gates, folded for a single scene (author, 15 December 20
 CR-110 §A0.7 gives it three jobs the reader cannot get anywhere else:
 
 1. **Provenance.** The founder's Taos childhood survives in the enemy's archive, in the legend's author's hand, from an illiterate man's dictation. The interchapter ends on the copy going into the letter-book. The Taos chapter (1.1.1, `carsons-letter`) gains its source after the fact.
-2. **The Union's 1847 from inside.** In Benton's house the reader watches the counter-story being made in the same months as the Republic: the wronged hero, Frémont's letters, the "renegade dragoon", and in Benton's mouth the Trist surrender before there is a treaty to name it.
+2. **The Union's 1847 from inside.** In Benton's house the reader watches the counter-story being made in the same months as the Republic: the wronged hero, Frémont's letters, the "renegade dragoon", and Benton's anger at a peace made on paper. It is built only from what had reached Washington by early June (§3, "What the house can know").
 3. **Power without office, before Victoria.** Jessie governs through prose and through her father's and her husband's names. She is the first woman in the book who shapes events. Neither woman is ever compared to the other on the page.
 
 **The turn (proposed):** the hand that has spent the afternoon writing the case against California spends the evening writing a Californian's grief, and copies it, and keeps it.
@@ -38,6 +38,15 @@ The Chronicler has already quoted this letter (1.1.1, `02-taos.md`, scene `carso
 
 From 1.1.2 (locked): the Colonel is **Achille Delorme**, hanged **outside the Taos jail on 9 April 1847 beside five other men** (CR-108-R4 amends CR-110 §A3.1.1, which still says "in the Taos plaza … beside Hipólito Salazar"); Beaubien read the French letter to the court; Narciso Beaubien died under straw in a stable trough; Maxwell sat on the jury. At Gavilan in March 1846 Carson knew Elias at the cold ashes and had him read the printed Report aloud (`10-gavilan.md`).
 
+### What the house can know in June 1847
+
+Nothing from after the heading's date (rule 1), and nothing that had not reached Washington by early June (author's notes, 15 December, 23:35):
+- **Kearny's report** (April) and, travelling with it, **the memorandum Elias drafted with Larkin** of what the Republic could offer Washington (L281). This is how the name Thorne is known in Washington, and I-1 tells its arrival once (1.1.2 brief Q1), so 1.1.3 need not.
+- **Polk's "suspension"** of the Pacific operations and **Trist**, a State Department clerk, sent out in April to make peace on paper (L288). Benton is angry at a paper surrender of California, in his own words of June 1847, with no slogan of 1848.
+- **Frémont's private letters**, just carried in by Carson with an ailing Ned Beale (CR-110 §A3.1.2). They, or Kearny's report, are the only channel by which the house knows of Olompali and of Caleb (Q10).
+- **Not yet:** Frémont's arrest (August, at Leavenworth) and his arrival (September); Vallejo (end of summer); Trist's treaty (February 1848); Benton's break with Polk (after the conviction of January 1848); the court-martial's Gillespie papers. None of these appears.
+- **Gavilan in Frémont's version only.** Jessie knows her husband's account, in which he withdrew by his own choice (1.1.2, L255). She cannot know what the reader saw at the cold ashes.
+
 ### CR-110 and the storyline
 
 | Source | What it fixes |
@@ -49,6 +58,7 @@ From 1.1.2 (locked): the Colonel is **Achille Delorme**, hanged **outside the Ta
 | CR-110 §A3.1.5 (D-15) | The trough: Narciso Beaubien and Pablo Jaramillo, Josefa's brother, found under straw in the Bent stable and killed. It comes into the letter through Josefa's account; nobody points out the echo of the Council House. |
 | CR-110 §A3.1.6 (D-14, D-31) | Jessie copies the letter the evening it is dictated and **keeps the original**: Carson goes home to Taos, not to the Republic, which is now a foreign country; there is no post from New Mexico to Monterey. (The envoy who will carry it, Vallejo, reaches Washington at the end of the summer; Jessie cannot know him yet, §4 rule 1.) |
 | CR-110 §A0.7 (D-39) | Her motive stays for the reader to guess. She copies everything and uses nothing of this, though the letter tells her that the Republic's leading young man was the pupil of a Frenchman just hanged for treason against the United States (Q5). |
+| L281 | Elias and Larkin draft a memorandum of what the Republic could offer Washington; it travels east with Kearny's report. |
 | L286 | Carson reaches Taos after the hanging; Maxwell shows him the grave; in June Jessie copies the letter and keeps the original for a surer carrier. |
 | L288 | Kearny's report reached Washington in April 1847; Polk's "suspension"; Trist sent out with instructions still claiming Upper California. |
 | L291; CR-108 §A4.2, D-22 | Benton's side calls Caleb "a renegade dragoon who shot Americans at Olompali". I-1 plants the phrase (macro outline); the court-martial says it in the winter and Sonora jeers it in 1850 (1.1.4). |
@@ -77,10 +87,10 @@ The voice file `style/voices/jessie.toml` (proposed, with this brief):
 |---|---|---|---|
 | Jessie Benton Frémont | CT-JESSIE-FREMONT | 23 (born 31 May 1824) | the narrator |
 | Kit Carson | CT-KIT-CARSON | 37 (born December 1809) | present |
-| Thomas Hart Benton | CT-THOMAS-HART-BENTON | 65 | present, briefly (Q6) |
+| Thomas Hart Benton | CT-THOMAS-HART-BENTON | 65 | present at the start of the evening (Q2, Q6) |
 | John C. Frémont | CT-FREMONT | 34 | absent: on the road; his letters are in the house |
 | Edward F. Beale | CT-EDWARD-BEALE | 25 | mentioned at most (Q6) |
-| Elias Thorne | CT-ELIAS | 23 | absent; named in the letter (Q3) |
+| Elias Thorne | CT-ELIAS | 23, Jessie's own age (never said) | absent; a name on the memorandum, then Carson's boy (Q3) |
 | Caleb Vance | CT-CALEB | 31 | absent; "the renegade dragoon" |
 | Achille Delorme, "the Colonel" | CT-FRENCH-MENTOR | dead | the letter's subject |
 | Josefa Carson, Lucien Maxwell, Charles Beaubien | none / none / none | | mentioned in the letter |
@@ -95,11 +105,11 @@ where: Senator Benton's house, Washington
 present: CT-JESSIE-FREMONT, CT-KIT-CARSON, CT-THOMAS-HART-BENTON
 mentioned: CT-FREMONT, CT-ELIAS, CT-CALEB, CT-FRENCH-MENTOR, Josefa Carson, Lucien Maxwell, Charles Beaubien, Ned Beale
 turn: The hand that wrote the case against California all afternoon writes a Californian's grief at night, copies it, and keeps it.
-synopsis: Carson asks Jessie to read him Mazeppa and paces the parlour through the old hetman's revenge. Then he asks her to write for him instead: a letter to Reuben Thorne's boy in California about the Colonel's hanging, with no revenge in it. That evening she copies it into her letter-book, beside the day's other work for her father, and keeps the original, since there is no post from Taos to Monterey.
+synopsis: At her father's desk Jessie finishes taking down his memorandum from Frémont's letters, renegade dragoon and all, and Benton leaves the papers and goes out. Carson, who has stayed, asks her to read him Mazeppa and paces through the old hetman's revenge, then stops her and asks her to write for him instead: a letter to Reuben Thorne's boy, whom she knows by now as the Thorne of the Monterey memorandum, about the Colonel's hanging, with no revenge in it. When he has gone up she copies it into her letter-book before closing the desk, and keeps the original, since there is no post from Taos to Monterey.
 reveals: culture: the founder's childhood survives in the letter-book of the house that is writing the case against his Republic
 weight: set-piece
 target: 1300
-build: Enters on Mazeppa in Jessie's hands, Carson on his feet, the poem's revenge line. Particulars: Frémont's letters from California on her father's table, and the phrase "renegade dragoon" already in her hand that day; Carson's dictation, with one correction of hers we see and one we don't; the letter-book and the lamp. Stops on the copy, or on the original going into a drawer with nobody to carry it.
+build: One evening at one desk. Enters as Benton finishes dictating and the last phrase, "renegade dragoon", dries in her hand; he leaves the papers and goes out. Particulars: Frémont's letters and Kearny's report on the desk; Mazeppa, Carson on his feet; the name Carson gives for the cover; the letter-book and the lamp. Stops on the copy, or on the original going into a drawer with nobody to carry it.
 unsaid: what the letter would be worth to her husband's defence
 pays-off: carsons-letter
 plants: renegade-dragoon, vengeance-given-up
@@ -118,15 +128,15 @@ Each with a recommendation.
 
 **Q1. The telling moment.** Rule 1 puts Jessie inside the time. *Recommended:* told from the night of the dictation, ending as she closes the letter-book. Carson's leaving and the drawer can be her intention ("I will keep it until somebody goes to California by sea"), not her hindsight.
 
-**Q2. The afternoon's other writing.** CR-110 wants the counter-story made in the house. *Recommended:* one paragraph before the poem. Jessie has spent the day writing out her father's memorandum from Frémont's letters that Carson carried. "Renegade dragoon" is Benton's phrase in her own hand, and Carson, who was not at Olompali, says nothing about it. The same hand writes both papers on the same day. Benton's "Trist will give it away" is one line, no more.
+**Q2. The hinge: one evening at one desk** (author's notes, 23:35). Six jobs in 1,300 words read like an agenda if they get equal time. *Recommended:* one continuous June evening in one workspace. Benton finishes dictating his memorandum, built from Frémont's letters and Kearny's report, with "renegade dragoon" the last phrase in her hand; he is angry once at a peace on paper (Polk's suspension, Trist) and goes out, leaving the papers. Carson, who sat through it and was not at Olompali, says nothing about it, stays, and asks for *Mazeppa*. He stops her and dictates. After he goes up she copies his letter into the letter-book before she closes the desk. Benton's politics and her craft share the ink, the drafts and the book.
 
-**Q3. Elias in Jessie's mind.** She has read his name, if at all, in her husband's letters as an adversary's clerk. Carson tells her that the boy once read him her Report, aloud, at Gavilan. *Recommended:* one exchange. She learns that the enemy's young man has read her prose aloud to her husband's guide. It touches the author's vanity and her alarm at once, and she draws no conclusion on the page. It must not tell what happened at Gavilan (the road down stays off every page; 1.1.2).
+**Q3. When she connects the boy to Thorne.** She knows the name from the memorandum that came with Kearny's report and from her husband's letters (the man who made the exchange at Sutter's Fort without parole). *Recommended:* the click happens in the room, when Carson gives her the name for the cover: the Monterey Thorne is Carson's Missouri boy from a Taos fire. It turns transcription into a live turn, and she records it without a conclusion. Optional, one exchange at most: Carson says the boy once read him her Report aloud, at Gavilan. That touches the author's vanity and her alarm at once; it must not tell what happened there, and she knows Gavilan only in her husband's version. That they are the same age is never said.
 
-**Q4. Her corrections.** The Chronicler "cannot tell which she thought more like him". *Recommended:* the reader sees her correct one thing ("you was" left alone, perhaps, and something else smoothed). She never states a rule, so the Chronicler's sentence in 1.1.1 stays true for him and becomes irony for the reader.
+**Q4. The locked paragraph and her corrections.** The reader has read the Taos paragraph verbatim in 1.1.1; repeating it as a block would be stiff, and changing a comma would break canon (author's notes). *Recommended:* the page dramatizes what 1.1.1 did not quote: Taos, Maxwell and the grave, the French letter Beaubien read, the trough, "a man tied to a horse". The Plutarch paragraph passes obliquely under her pen, as a few of its words, while she decides which of Carson's usages to mend and which to leave ("you was" left alone, perhaps). She never states a rule, so the Chronicler's "I cannot tell which she thought more like him" stays true for him and becomes irony for the reader.
 
-**Q5. The motive in the first person.** D-39 keeps her motive for the reader to guess, and a first-person narrator is inside her own head. *Recommended:* she records what she does, not why. She notices once that the hanged man was the young Californian's teacher, the way she notices everything, and turns to the copy. The `unsaid` is what the letter would be worth to the defence; the reviewer checks for leaks. If the pilot cannot hold this, the fallback is close third person for I-1, and that is the pilot's finding.
+**Q5. The motive in the first person.** D-39 keeps her motive for the reader to guess, and a first-person narrator is inside her own head. *Recommended:* she records what she does, not why, and the reader is given the materials of a motive without its statement: copying every letter written at that desk is her habit; leaving Carson's voice half-mended is a writer's instinct (she made him famous and will not spoil how he sounds); Carson trusted her with it; and a private paper of this kind is either beneath her father's fight or worth more in her own drawer. She notices once that the hanged man was the young Californian's teacher, the way she notices everything, and turns to the copy. The `unsaid` is what the letter would be worth to the defence; the reviewer checks for leaks. If the pilot cannot hold this, the fallback is close third person for I-1, and that is the pilot's finding.
 
-**Q6. Who else is on the page.** *Recommended:* Carson and Jessie, with Benton in and out once (the Trist line, the memorandum taken from her). Beale is ill upstairs or elsewhere, a mention at most. The family is a sound in the house.
+**Q6. Who else is on the page.** *Recommended:* Benton at the start of the evening only (Q2); then Carson and Jessie. Beale is ill upstairs, a mention at most. The family is a sound in the house.
 
 **Q7. The heading.** The reader sees place and date. With a first-person narrator, the name must also show, so her "I" is never taken for the Chronicler's. *Recommended:* "Jessie Benton Frémont · Washington, June 1847". Stage 3 fixes the day, but the heading keeps the month.
 
@@ -134,7 +144,11 @@ Each with a recommendation.
 
 **Q9. The whole letter.** The reader will meet parts of it in 1.1.1 (fixed), here, in 1.1.3 (Elias reads it), and again in 1862. *Recommended:* Stage 3 writes the full text of the letter once, in `research.md`, built around the fixed Taos passage and the *Mazeppa* line. Every later scene quotes from that one text. Only parts of it appear on this page.
 
-**Q10. When the pilot becomes a rule.** *Recommended:* record the decision in this section's `notes.md` now. After I-1 is locked, a short amendment to CR-107 (R3) and `cast.toml` adds the first-person default with its two rules and allowed exceptions. Each later interchapter brief then says which form it takes.
+**Q10. How the house knows of Caleb.** "Renegade dragoon who shot Americans at Olompali" needs a channel, or it reads as telepathy. Candidates: Frémont's letters, from the seven Olompali Bears Caleb held for five weeks and walked back at the gate, or from Sutter's men who knew him in 1844–45; or Kearny's report, since Kearny had commanded the 1st Dragoons. *Recommended:* Frémont's letters, with Stage 3 checking Caleb's regiment and years so that the phrase rests on something a Bear could have said. The phrase is Benton's coinage from it; Jessie writes it down.
+
+**Q11. The sources on your computer.** Stage 3 needs Inskeep's *Imperfect Union*, Sides's *Blood and Thunder* and Thompson's *Edward F. Beale* (in `Research/02 American West, Southwest and Native Nations/`): Benton's C Street house, Elizabeth Benton's health, Carson's stay and the *Mazeppa* evening, Beale's state, Washington's heat and press that June. *Recommended:* at Stage 3 this session asks for read-only access to that folder through the desktop app; Inskeep's quotations from her letters also help calibrate the voice (Q8).
+
+**Q12. When the pilot becomes a rule.** *Recommended:* record the decision in this section's `notes.md` now. After I-1 is locked, a short amendment to CR-107 (R3) and `cast.toml` adds the first-person default with its two rules and allowed exceptions. Each later interchapter brief then says which form it takes.
 
 ## 8. Decided at G1
 
