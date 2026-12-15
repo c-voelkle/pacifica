@@ -1,5 +1,7 @@
 # The manuscript: instructions for drafters
 
+Every section is built by the six stages and four gates of [`PROCEDURE.md`](PROCEDURE.md); this file holds the rules they refer to.
+
 This folder holds the novel's text. Canon (what is true in Pacifica) lives in `book-agent/revision/`; the models live in `finance/`, `population/`, `energy/` and `commitments/`. The manuscript reads canon and never the reverse: anything a draft invents that later chapters must honor goes back into canon through a CR or an amendment, and is never read out of the prose as canon.
 
 ## Layout
@@ -9,11 +11,19 @@ manuscript/
   structure.toml            books → movements → sections, in reading order
   cast.toml                 CR-107's cast rules: the twelve Core POVs, the Five, interchapter caps
   whereabouts.toml          pins: where a person has to be, or cannot be, and on whose authority
+  PROCEDURE.md              how a section is built: six stages, four gates
   style/voices/<voice>.toml one file per voice: its layer, profile and measured targets
-  sections/<slug>/
-    section.toml            title, span, when, voices, synopsis, turn, chapter order (and plan, while planned)
-    notes.md                decisions, waivers, review rounds, the lock log
-    <chapter>.md            one file per chapter
+  style/tics.toml           watch words for the cross-section tic report
+  1-founding/                            a book: <n>-<book>
+    1.1-road-west/                       a movement: <n.n>-<folder in structure.toml>
+      1.1.2-monterey-split-keys/         a section: <number>-<slug>
+        section.toml                     title, span, when, voices, synopsis, turn, chapter order (and plan, while planned)
+        brief.md                         Stage 1: canon, cast, voices, conventions, open questions
+        research.md                      Stage 3: sourced particulars and whereabouts, a pantry for the drafter
+        notes.md                         decisions, waivers, review rounds, the lock log
+        07-monterey.md                   one file per chapter, numbered as the reader numbers it
+      1.1.2a-I1-jessie-washington-1847/  an interchapter, after the section it follows
+  3-concord/3.3-the-slump/coda-2026/     the coda keeps its slug
 ```
 
 - **Book → Movement → Section → Chapter → Scene.** Three books and nine movements (CR-107). A section is the planning unit of about fifty paperback pages that CR-107 and the macro outline call a "chapter" (1.1.1 is a section). Sections are not printed: readers see Book, Part (the movement) and Chapter.
@@ -21,7 +31,7 @@ manuscript/
 - A **scene** is one voice in one stretch of time. It opens with a § line. A chapter holds several.
 - An **interchapter** (CR-107 R3) is a unit of its own between sections: 800–1,500 words, headed by place and date, one non-Core POV. Its folder's `section.toml` says `kind = "interchapter"` and gives `heading` (place and date) and `person`. Interchapters are numbered I-1 to I-41 in reading order and take no section or chapter number; the reader sees the heading.
 - The **coda** (`kind = "coda"`, "The Reading Room") is the Chronicler's closing at c. 2026, a unit of its own after I-41 (author, 13 December 2026, 21:37). It is his alone and takes no number.
-- Folders and files are **stable slugs**. Numbers (1.1.1, Chapter 4) come from the order in `structure.toml` and `section.toml`, so splitting or moving a section renames nothing.
+- **Folders follow reading order** (author, 15 December 2026). The slug is a unit's identity in `structure.toml` and `section.toml`; numbers (1.1.1, I-1, Chapter 7) come from the order there, and the folders and chapter files carry them so a listing reads in book order. When units move or chapters are added, `python3 tools/outline.py layout` shows the renames and `--apply` makes them with `git mv`; `outline.py check` warns while a name is out of date. `--section` in every command takes the slug or the number (`--section 1.1.2`).
 
 ## A chapter file
 
@@ -31,6 +41,8 @@ dateline = "Main Plaza, San Antonio de Béxar, Republic of Texas · 19 March 184
 synopsis = """Two to four sentences."""
 turn = """What is different at the end of the chapter."""
 canon = ["CR-108", "CR-108-R2"]     # the CRs the chapter relies on
+mode = "mixed"                      # pov, chronicler or mixed (PROCEDURE.md, Stage 2)
+mode_note = "Why this mode."
 draft = "r18"                       # the author's draft label
 locked = 2026-12-13                 # only when the author has locked it
 +++
@@ -87,7 +99,10 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | `note` | optional | what a thread is and where it is meant to pay off, first appearances, anything that is not the turn or the reveal |
 | `plants` | optional | slugs of long-arc threads this scene starts (`flag-rule, big-bar-gold`); each thread is planted once |
 | `pays-off` | optional | slugs of threads this scene pays off, inverts or settles; the plant must come earlier in reading order |
-| `target` | optional | a word target for a stub |
+| `target` | optional | a word target for a stub; soft, ±20% (PROCEDURE.md, Stage 4) |
+| `build` | stubs | where the scene enters, its two or three concrete particulars, and where it stops (PROCEDURE.md, Stage 2) |
+| `unsaid` | stubs | the one thing the scene must never state aloud; the reviewer checks for leaks |
+| `weight` | stubs | `set-piece`, `scene` or `bridge`: how deep the research goes |
 
 ### House style for records (author, 13 December 2026)
 
@@ -142,9 +157,10 @@ Each chapter's front matter lists the CRs it rests on in `canon`; the check fail
 
 ```
 python3 tools/outline.py check                                   # structure, records, people, time order
-python3 book-agent/revision/voice_check.py manuscript/sections/<slug>   # each voice against its profile
+python3 book-agent/revision/voice_check.py <section folder>   # each voice against its profile
 python3 book-agent/revision/lint_canon.py                         # dates, ages and IDs against canon (chapters included)
 ```
 
 - Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `affected CR-…`, `timeline`, `characters CT-…` (scenes and pins), and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- Prose diagnostics, never gates: `tools/prose_audit.py openers --section <slug>` (each paragraph's opener beside the sentence before it) and `tools/prose_audit.py tics` (cross-section house formulas).
 - A CR that changes a fact (`cr_facts.py preview`) now also lists the chapter passages that still state the old value.

@@ -13,12 +13,12 @@
     "historical_person_in_alternate_history means the person is historical but their actions in Pacifica are fictional unless separately verified."
   ],
   "stats": {
-    "canonical_dossiers": 489,
+    "canonical_dossiers": 499,
     "legacy_profiles": 250,
     "legacy_profiles_cross_referenced": 71,
     "legacy_profiles_still_unmapped": 179,
     "retired_identities": 6,
-    "active_or_provisional_identities": 468
+    "active_or_provisional_identities": 478
   },
   "people": [
     {
@@ -348,7 +348,7 @@
       "tier": "principal_or_developed",
       "identity_state": "canonical_person_with_legacy_discrepancies",
       "story_bible_section": "CT-CALEB",
-      "narrative_profile": "**Status:** Core relationship approved; ending retained provisionally. **Born:** early nineteenth century, exact year unresolved. **Death:** Autumn 1887 Donner Pass standoff, with no civil war under CR-016. CR-022 resolves the shooter: Silas aims at Soberanes and Caleb dies in his place.\n\nAn experienced former American soldier and frontiersman, Caleb survives the 1841 Texan Santa Fe Expedition and imprisonment in Mexico alongside teenage Elias. Their friendship begins with shared hunger, uncertainty and mutual rescue. Caleb understands camp survival, horsemanship, artillery and the reliability of real people under hardship; Elias sees wider geometries of state and war. Each has knowledge the other lacks.\n\nCaleb is among the few men permitted to call Elias by his first name, joke at his expense or tell him he is mistaken. Over decades he becomes a commander and eventually an aged guardian of the founder's memory, but he never experiences the young man simply as a monument. At the Donner Pass standoff he saves Soberanes, an unrelated commander, and loses his life. The sacrifice is for a person and institution beyond his family; it ends the crisis without a campaign.\n\n**Voice:** Informal and often rude; economy of observation rooted in rations, weather, tools, boots, injuries and personal loyalties. His voice may soften privately. Avoid making dialect a performance of illiteracy.\n\n**Open:** Family relationship to Marcus I—brother or uncle/older kinsman—and the exact generational tree. The *rise_to_power.md* proposal that Marcus I is Caleb's younger brother is the working option, but original profiles contradict it. Their kinship must be explicitly fixed before all the Vance dossiers are considered final.\n\n\n**CR-022:** He alone knows Abigail’s pregnancy in 1851, brings Elias to her Texas door in 1863, and dies keeping the peace at Donner. His last words, “Don’t give it”, sustain the public lie.\n\n**CR-061 and CR-067 (APPROVED 15 November 2026, local labels retained):** Brigadier general commanding the Department of the Rio Grande from 1862, reporting to the Protector through the General Staff. His standing order is that a chief who comes in under a flag goes home under one. He goes with Elias to Texas in January–February 1863, leaving Joseph West in command, and on his return offers Canby evacuation with arms and colours; Fort Craig marches out in April 1863.\n\n**CR-091 & CR-092 (APPROVED 29 November 2026):** Kinship locked: Marcus Vance I (`CT-MARCUS-I`) is Caleb's younger, childless brother. Born c.1816. Marries bilingual *Sonorense*/southern-Californio frontier woman **Soledad Escobar** (`CT-SOLEDAD-ESCOBAR`) in 1856–57 after meeting her during 1854–56 border patrols; raises their son **Daniel Vance** (`CT-VANCE-SURVEYOR`, born c.1858) bilingual on their California valley homestead under California's 1852 public land register, grounding the living Vance lineage in the Pacific Companies and **Sufficer × Field** honour rather than the General Staff. Grandfather of **Jack Vance** (`CT-MARCUS-III`). His Olompali service and January 1863 Mangas Coloradas safe-conduct order anchor the moral code betrayed at the Altai siding in 1921.\n\n**APPROVED — CR-105:** Comes up after the firing at Mesilla in July 1862—where Henry Pruett, commissary of the Texan rear guard, rides out ahead of his wagons under no flag with his requisition in hand and falls in the first volley fired by Edward Eyre's column—and in 1863 tells Abigail in San Antonio what Eyre's men told him, with eleven-year-old Silas in the room; when the boy asks whether his father could see the officer's face across the road, Caleb answers that at that distance he could.\n\n**CR-108–112 integration (APPROVED 9–11 December 2026; integrated 11 December 2026 on `integration/cr-108-112`):** The Santa Fe expedition and the Jornada (his knee; \"leave me, son\"); at Paso del Norte he first calls the boy Elias. Stays with Sutter in 1844 because he likes him, and takes the riflemen's post Elias declines; leaves Sutter to join Elias at Carquinez. Stands at the back at the font in 1845 and will not kneel. Olompali (the sling); the first man naturalized under the service clause, before the alcalde at Monterey on 4 July 1846; Benton's \"renegade dragoon\". At Big Bar he hears Tumu's condition, holds one claim in his own name and asks to stand level with Quiroz (a quarter). Licence commissioner for the southern district: Sonora, 1850, the two entries read side by side. Commands the licence commissioners' mounted police from 1851; keeps Abigail's secret, and Pruett's. His letter of July 1856: the men on those rolls will remember that they were called. Carries the Mokelumne clause into the peaces of 1865–66. Last meeting with Elias at Santa Barbara in 1886: he swore to California in 1846 and will not watch it become a map of counties. Dies at Donner Pass in October 1887 (CR-022).\n\n**CR-108-R1 (APPROVED 12 December 2026):** a private of the 1st Dragoons on the Dodge–Leavenworth expedition at eighteen (1834, *hist.* expedition): the fever on the Washita, the Wichita town, the two girls bought back from the Osages, the white boy handed over for nothing. At Valverde a mule of the escort kicks his knee. At Tlatelolco he answers Elias's telling of the Council House with that summer (\"And then they let us go home\") in place of a maxim. From Paso del Norte on, his own narration calls the boy Elias. At the release he hands back his ship's paper after Elias does. The register of foreigners at Ures (November 1843) gives him twenty-seven years, a tall stature and a limp on the right leg, which nothing written later mentions. At Chihuahua in 1843 he walks away from a private scalp company before its buyer's answer is translated.\n\n**CR-108-R2 (APPROVED 13 December 2026):** A second point-of-view character in chapter 1.1.1 (the Jornada; Tlatelolco and Chihuahua), with his own voice profile; in his narration Elias is \"the boy\" until Caleb says his name at Paso del Norte. At Olompali he is on the open grass with the orchard in front of him and sees Elias kill a man at a few paces before he himself is hit; Elias does not remember it, and Caleb does. Whether he ever tells Elias is OPEN. The Ures register is the prefect's. At Chihuahua the buyer he walks away from buys for a merchants' subscription, the state having stopped paying.",
+      "narrative_profile": "**Status:** Core relationship approved; ending retained provisionally. **Born:** c. 1816 (CR-091; CR-108-R4 T1). **Death:** Autumn 1887 Donner Pass standoff, with no civil war under CR-016. CR-022 resolves the shooter: Silas aims at Soberanes and Caleb dies in his place.\n\nAn experienced former American soldier and frontiersman, Caleb survives the 1841 Texan Santa Fe Expedition and imprisonment in Mexico alongside teenage Elias. Their friendship begins with shared hunger, uncertainty and mutual rescue. Caleb understands camp survival, horsemanship, artillery and the reliability of real people under hardship; Elias sees wider geometries of state and war. Each has knowledge the other lacks.\n\nCaleb is among the few men permitted to call Elias by his first name, joke at his expense or tell him he is mistaken. Over decades he becomes a commander and eventually an aged guardian of the founder's memory, but he never experiences the young man simply as a monument. At the Donner Pass standoff he saves Soberanes, an unrelated commander, and loses his life. The sacrifice is for a person and institution beyond his family; it ends the crisis without a campaign.\n\n**Voice:** Informal and often rude; economy of observation rooted in rations, weather, tools, boots, injuries and personal loyalties. His voice may soften privately. Avoid making dialect a performance of illiteracy.\n\n**Open:** Family relationship to Marcus I—brother or uncle/older kinsman—and the exact generational tree. The *rise_to_power.md* proposal that Marcus I is Caleb's younger brother is the working option, but original profiles contradict it. Their kinship must be explicitly fixed before all the Vance dossiers are considered final.\n\n\n**CR-022:** He alone knows Abigail’s pregnancy in 1851, brings Elias to her Texas door in 1863, and dies keeping the peace at Donner. His last words, “Don’t give it”, sustain the public lie.\n\n**CR-061 and CR-067 (APPROVED 15 November 2026, local labels retained):** Brigadier general commanding the Department of the Rio Grande from 1862, reporting to the Protector through the General Staff. His standing order is that a chief who comes in under a flag goes home under one. He goes with Elias to Texas in January–February 1863, leaving Joseph West in command, and on his return offers Canby evacuation with arms and colours; Fort Craig marches out in April 1863.\n\n**CR-091 & CR-092 (APPROVED 29 November 2026):** Kinship locked: Marcus Vance I (`CT-MARCUS-I`) is Caleb's younger, childless brother. Born c.1816. Marries bilingual *Sonorense*/southern-Californio frontier woman **Soledad Escobar** (`CT-SOLEDAD-ESCOBAR`) in 1856–57 after meeting her during 1854–56 border patrols; raises their son **Daniel Vance** (`CT-VANCE-SURVEYOR`, born c.1858) bilingual on their California valley homestead under California's 1852 public land register, grounding the living Vance lineage in the Pacific Companies and **Sufficer × Field** honour rather than the General Staff. Grandfather of **Jack Vance** (`CT-MARCUS-III`). His Olompali service and January 1863 Mangas Coloradas safe-conduct order anchor the moral code betrayed at the Altai siding in 1921.\n\n**APPROVED — CR-105:** Comes up after the firing at Mesilla in July 1862—where Henry Pruett, commissary of the Texan rear guard, rides out ahead of his wagons under no flag with his requisition in hand and falls in the first volley fired by Edward Eyre's column—and in 1863 tells Abigail in San Antonio what Eyre's men told him, with eleven-year-old Silas in the room; when the boy asks whether his father could see the officer's face across the road, Caleb answers that at that distance he could.\n\n**CR-108–112 integration (APPROVED 9–11 December 2026; integrated 11 December 2026 on `integration/cr-108-112`):** The Santa Fe expedition and the Jornada (his knee; \"leave me, son\"); at Paso del Norte he first calls the boy Elias. Stays with Sutter in 1844 because he likes him, and takes the riflemen's post Elias declines; leaves Sutter to join Elias at Carquinez. Stands at the back at the font in 1845 and will not kneel. Olompali (the sling); the first man naturalized under the service clause, before the alcalde at Monterey on 4 July 1846; Benton's \"renegade dragoon\". At Big Bar he hears Tumu's condition, holds one claim in his own name and asks to stand level with Quiroz (a quarter). Licence commissioner for the southern district: Sonora, 1850, the two entries read side by side. Commands the licence commissioners' mounted police from 1851; keeps Abigail's secret, and Pruett's. His letter of July 1856: the men on those rolls will remember that they were called. Carries the Mokelumne clause into the peaces of 1865–66. Last meeting with Elias at Santa Barbara in 1886: he swore to California in 1846 and will not watch it become a map of counties. Dies at Donner Pass in October 1887 (CR-022).\n\n**CR-108-R1 (APPROVED 12 December 2026):** a private of the 1st Dragoons on the Dodge–Leavenworth expedition at eighteen (1834, *hist.* expedition): the fever on the Washita, the Wichita town, the two girls bought back from the Osages, the white boy handed over for nothing. At Valverde a mule of the escort kicks his knee. At Tlatelolco he answers Elias's telling of the Council House with that summer (\"And then they let us go home\") in place of a maxim. From Paso del Norte on, his own narration calls the boy Elias. At the release he hands back his ship's paper after Elias does. The register of foreigners at Ures (November 1843) gives him twenty-seven years, a tall stature and a limp on the right leg, which nothing written later mentions. At Chihuahua in 1843 he walks away from a private scalp company before its buyer's answer is translated.\n\n**CR-108-R2 (APPROVED 13 December 2026):** A second point-of-view character in chapter 1.1.1 (the Jornada; Tlatelolco and Chihuahua), with his own voice profile; in his narration Elias is \"the boy\" until Caleb says his name at Paso del Norte. At Olompali he is on the open grass with the orchard in front of him and sees Elias kill a man at a few paces before he himself is hit; Elias does not remember it, and Caleb does. Whether he ever tells Elias is OPEN. The Ures register is the prefect's. At Chihuahua the buyer he walks away from buys for a merchants' subscription, the state having stopped paying.\n\n**CR-108-R4 (integrated 15 December 2026):** born c. 1816 (T1, Case A2); not on the road to La Brea in November 1844 (he is at Sutter's Fort with the riflemen); leaves Sutter's service in January 1846 for the Carquinez strait; first to swear the oath at Monterey on 4 July 1846.",
       "links": [
         {
           "relationship": "friend",
@@ -389,7 +389,8 @@
         "CR-091",
         "CR-092",
         "CR-105",
-        "CR-108-R1"
+        "CR-108-R1",
+        "CR-108-R4"
       ]
     },
     {
@@ -977,7 +978,7 @@
       "tier": "principal_or_developed",
       "identity_state": "approved_backstory_named_CR097",
       "story_bible_section": "CT-FRENCH-MENTOR",
-      "narrative_profile": "**Status:** Backstory APPROVED (CR-066, 8 November 2026), details local labels retained; name Achille Delorme (CR-097).\n\nFormer participant in Napoleon's military world whose apparent colonelcy is disputed by the neighbours and never settled by the Chronicler. In 1818 he was among the exiles of Champ d'Asile, the Bonapartist colony on the Trinity in Spanish Texas, and watched a frontier state fail without recognition, supply or friends. He drifted by Louisiana and St Louis to Taos, took Mexican citizenship and went back to the sacraments. Summers he assays at the Ortiz gold diggings south of Santa Fe; winters he lives at Taos, where Reuben Thorne pays him to keep the boy out of the cantinas. He carries Vauban, Jomini, maps, engineering texts and Dacier's French Plutarch, and teaches Elias French, surveying, Vauban on Taos Pueblo, Jomini on the Santa Fe Trail, strata against the Missouri crinoids, and how to recognise and assay gold. In the spring of 1837 he lends the boy the first volume of his Plutarch and never sees him again. In April 1847 a court at Taos convicts him of treason against the United States on a French letter that Judge Beaubien reads to it, and he is hanged in the plaza on 9 April 1847 beside Hipólito Salazar. His own history of imperial triumph and collapse is a living contradiction Elias only gradually understands. He gives no warning that comes true. Lucien Maxwell, who rides with Carson, sits on the jury. **Deliberately unresolved:** his actual rank and service; what he did in January 1847.\n\n**CR-108-R1 (APPROVED 12 December 2026):** Champ d'Asile had two generals, Charles Lallemand in command and Antoine Rigaud second (*hist.*); the Colonel tells the boy of two generals who would not dig. The lesson on the Taos ledge is told from Elias's point of view in ch. 1.1.1, and the Chronicler gives only what sources record of the Colonel.",
+      "narrative_profile": "**Status:** Backstory APPROVED (CR-066, 8 November 2026), details local labels retained; name Achille Delorme (CR-097).\n\nFormer participant in Napoleon's military world whose apparent colonelcy is disputed by the neighbours and never settled by the Chronicler. In 1818 he was among the exiles of Champ d'Asile, the Bonapartist colony on the Trinity in Spanish Texas, and watched a frontier state fail without recognition, supply or friends. He drifted by Louisiana and St Louis to Taos, took Mexican citizenship and went back to the sacraments. Summers he assays at the Ortiz gold diggings south of Santa Fe; winters he lives at Taos, where Reuben Thorne pays him to keep the boy out of the cantinas. He carries Vauban, Jomini, maps, engineering texts and Dacier's French Plutarch, and teaches Elias French, surveying, Vauban on Taos Pueblo, Jomini on the Santa Fe Trail, strata against the Missouri crinoids, and how to recognise and assay gold. In the spring of 1837 he lends the boy the first volume of his Plutarch and never sees him again. In April 1847 a court at Taos convicts him of treason against the United States on a French letter that Judge Beaubien reads to it, and he is hanged in the plaza on 9 April 1847 beside Hipólito Salazar. His own history of imperial triumph and collapse is a living contradiction Elias only gradually understands. He gives no warning that comes true. Lucien Maxwell, who rides with Carson, sits on the jury. **Deliberately unresolved:** his actual rank and service; what he did in January 1847.\n\n**CR-108-R1 (APPROVED 12 December 2026):** Champ d'Asile had two generals, Charles Lallemand in command and Antoine Rigaud second (*hist.*); the Colonel tells the boy of two generals who would not dig. The lesson on the Taos ledge is told from Elias's point of view in ch. 1.1.1, and the Chronicler gives only what sources record of the Colonel.\n\n**CR-108-R4 (integrated 15 December 2026):** dies on 9 April 1847, hanged outside the Taos jail beside Hipólito Salazar and four others; tried for treason at a separate sitting Garrard did not attend; the Chronicler cites Garrard for the morning only, and cannot say which of the six was the Colonel.",
       "links": [
         {
           "relationship": "mentor",
@@ -988,7 +989,8 @@
       "legacy_conflicts": [],
       "source_authority": [
         "CR-097",
-        "CR-108-R1"
+        "CR-108-R1",
+        "CR-108-R4"
       ]
     },
     {
@@ -1034,7 +1036,7 @@
       "tier": "supporting",
       "identity_state": "documented",
       "story_bible_section": "CT-ALVARADO",
-      "narrative_profile": "Former 1836 autonomy leader, veteran statesman and Elias's baptismal godfather. He provides constitutional legitimacy and a way for Elias to become Californian while retaining a distinct concern for Californio authority. The bilingual settlement and recognition of vested rights offer a bargain with English-speaking residents, whose growing numbers also threaten the local networks he protects. **Motivation:** Protect political self-rule and local elite networks from distant capitals. **Voice:** A lawyer-politician reasoning from precedent, legal standing and the dangers of a premature crisis.\n\n**PROPOSED — CR-028:** Travels with Elias to Peña y Peña's government at Querétaro after Mexico City's fall. The December 1847 recognition and debt bargain gives his constitutional work an external counterpart. It is distinct from Vallejo's Washington mission and Hartnell's London task; none of these fictional negotiations is an actual Mexican treaty.\n\n**CR-108–112 integration (APPROVED 9–11 December 2026; integrated 11 December 2026 on `integration/cr-108-112`):** Elias's godfather (1845) and the man of the 1836 table. Sells Las Mariposas to Larkin for Frémont in February 1847, against his undertaking. *El Padrino*, 1848–55: sponsor to half the newcomers, his name on his compadres' notes. Councillor of State 1852–55. Ruined in the panic of February 1855 by his godson's rule (the endorsers' list), after three years in which Elias said nothing; McKinley forecloses on the Monterey house and he goes to San Pablo. A guest at Monterey at the Chancellor's nomination in 1856. In May 1861 he speaks against the Protectorship at Sacramento in Solon's line and asks that California's assent lapse unless the Protector asks again in person; refused, he writes his godson the one letter. His son Valentin dies in June 1861; he dies at San Pablo in January 1862, at fifty-two, forbidding anyone to send for Elias; buried from St Mary's, Oakland. Leaves an unfinished memoir of 1836–52, which Vallejo holds; he does not dictate a history in 1876 (`canon_facts.toml` guard). The confederal gunboat *Alvarado* is named for him.",
+      "narrative_profile": "Former 1836 autonomy leader, veteran statesman and Elias's baptismal godfather. He provides constitutional legitimacy and a way for Elias to become Californian while retaining a distinct concern for Californio authority. The bilingual settlement and recognition of vested rights offer a bargain with English-speaking residents, whose growing numbers also threaten the local networks he protects. **Motivation:** Protect political self-rule and local elite networks from distant capitals. **Voice:** A lawyer-politician reasoning from precedent, legal standing and the dangers of a premature crisis.\n\n**CR-108-R4 (integrated 15 December 2026):** at his quarters in Los Angeles in the last days of February 1845 Elias advises confirming Sutter's grant of 1841; present and silent at Frémont's call on Castro in late January 1846; at the convention he gives the room the proverb \"two keys or a stranger takes the house\".\n\n**PROPOSED — CR-028:** Travels with Elias to Peña y Peña's government at Querétaro after Mexico City's fall. The December 1847 recognition and debt bargain gives his constitutional work an external counterpart. It is distinct from Vallejo's Washington mission and Hartnell's London task; none of these fictional negotiations is an actual Mexican treaty.\n\n**CR-108–112 integration (APPROVED 9–11 December 2026; integrated 11 December 2026 on `integration/cr-108-112`):** Elias's godfather (1845) and the man of the 1836 table. Sells Las Mariposas to Larkin for Frémont in February 1847, against his undertaking. *El Padrino*, 1848–55: sponsor to half the newcomers, his name on his compadres' notes. Councillor of State 1852–55. Ruined in the panic of February 1855 by his godson's rule (the endorsers' list), after three years in which Elias said nothing; McKinley forecloses on the Monterey house and he goes to San Pablo. A guest at Monterey at the Chancellor's nomination in 1856. In May 1861 he speaks against the Protectorship at Sacramento in Solon's line and asks that California's assent lapse unless the Protector asks again in person; refused, he writes his godson the one letter. His son Valentin dies in June 1861; he dies at San Pablo in January 1862, at fifty-two, forbidding anyone to send for Elias; buried from St Mary's, Oakland. Leaves an unfinished memoir of 1836–52, which Vallejo holds; he does not dictate a history in 1876 (`canon_facts.toml` guard). The confederal gunboat *Alvarado* is named for him.",
       "links": [
         {
           "relationship": "proposed_recognition_negotiator_with",
@@ -1044,7 +1046,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "Author-supplied master storyline 2026-10-23; CR-028–CR-031 and current MODEL plan, with local labels preserved"
+        "Author-supplied master storyline 2026-10-23; CR-028–CR-031 and current MODEL plan, with local labels preserved",
+        "CR-108-R4"
       ]
     },
     {
@@ -1069,12 +1072,13 @@
       "tier": "supporting",
       "identity_state": "documented",
       "story_bible_section": "CT-PIO-PICO",
-      "narrative_profile": "Southern Californio power broker, provisional president of the May 1846 republic. His willingness to bargain for recognition and trade can conflict with Castro's military priorities. **Voice:** Family, land, regional political agreements, the survival of his government.\n\n**PROPOSED — CR-028:** As president he requests British protection and Seymour refuses it. He is among those told of the secret October 1847 find, receives the confidential 1848 report with the Council of State and supports official silence pending the treaty exchange and mining decree. Neither British protection nor early public gold confirmation is established.\n\n**CR-108–112 integration (APPROVED 9–11 December 2026; integrated 11 December 2026 on `integration/cr-108-112`):** First President, 1846–50; leaves office with a rich south and tells his rancheros that a treasurer with no region is safer than a rival with one. A private man and the south's patron after 1850. Builds the Pico House in 1869–70 and loses it; carries Andrés's debts and buries him in 1876. The conveyance rule of 1852 keeps the lenders from passing off his deeds: he keeps El Ranchito and half of Santa Margarita. Dictates his narrative in 1877, sealed for the archive. At Santa Barbara in June 1886 he forgives Elias aloud, the only one of the four who does. Dies at Los Angeles in September 1894, at ninety-three, the last signer of 1846.",
+      "narrative_profile": "Southern Californio power broker, provisional president of the May 1846 republic. His willingness to bargain for recognition and trade can conflict with Castro's military priorities. **Voice:** Family, land, regional political agreements, the survival of his government.\n\n**CR-108-R4 (integrated 15 December 2026):** on the hill at Providencia he tells the riflemen Micheltorena's titles are not worth the paper they are written on, and gives his word of honor as a gentleman (Wilson's dictation of 1877).\n\n**PROPOSED — CR-028:** As president he requests British protection and Seymour refuses it. He is among those told of the secret October 1847 find, receives the confidential 1848 report with the Council of State and supports official silence pending the treaty exchange and mining decree. Neither British protection nor early public gold confirmation is established.\n\n**CR-108–112 integration (APPROVED 9–11 December 2026; integrated 11 December 2026 on `integration/cr-108-112`):** First President, 1846–50; leaves office with a rich south and tells his rancheros that a treasurer with no region is safer than a rival with one. A private man and the south's patron after 1850. Builds the Pico House in 1869–70 and loses it; carries Andrés's debts and buries him in 1876. The conveyance rule of 1852 keeps the lenders from passing off his deeds: he keeps El Ranchito and half of Santa Margarita. Dictates his narrative in 1877, sealed for the archive. At Santa Barbara in June 1886 he forgives Elias aloud, the only one of the four who does. Dies at Los Angeles in September 1894, at ninety-three, the last signer of 1846.",
       "links": [],
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "Author-supplied master storyline 2026-10-23; CR-028–CR-031 and current MODEL plan, with local labels preserved"
+        "Author-supplied master storyline 2026-10-23; CR-028–CR-031 and current MODEL plan, with local labels preserved",
+        "CR-108-R4"
       ]
     },
     {
@@ -1160,11 +1164,13 @@
       "tier": "supporting",
       "identity_state": "documented",
       "story_bible_section": "CT-FREMONT",
-      "narrative_profile": "Capable American explorer, officer and recurring political antagonist, confronted first at Gavilan Peak and then by the Bear Flag uprising. His actions and Elias's defensive responses should be independently intelligible.\n\n**CR-065 (APPROVED 15 November 2026, local labels retained):** In 1864 he stands as the radicals' candidate and withdraws to keep McClellan out.\n\n**CR-108–112 integration (APPROVED 9–11 December 2026; integrated 11 December 2026 on `integration/cr-108-112`):** Gavilan (1846), Cahuenga, the arrest at Fort Leavenworth and the court-martial. Larkin buys Las Mariposas from Alvarado for him in February 1847. Recovers in Carson's house at Taos in January 1849, enters by the Gila with Sonoran miners and never files a first paper: a landlord on his own goldfield, confirmed in 1852 in the surface only. The Republican nominee of 1856 (\"Thorne's tenant\"), beaten by Buchanan. Commands the Western Department from July 1861, frees Missouri's rebels' slaves by proclamation on 30 August, is removed in November; the Treasury holds his rents in escrow and pays them at the peace. The dead railroad charter of 1866–73 and the Paris sentence of 1873. No Arizona to govern. The *Memoirs* of 1887. Restored to the rank of major general with a pension in April 1890, for the Missouri proclamation; dies in New York in July 1890.",
+      "narrative_profile": "Capable American explorer, officer and recurring political antagonist, confronted first at Gavilan Peak and then by the Bear Flag uprising. His actions and Elias's defensive responses should be independently intelligible.\n\n**CR-108-R4 (integrated 15 December 2026):** calls on Castro at Monterey in the last days of January 1846 with Alvarado in the room; Castro does not refuse him leave to winter in the San Joaquin, and he takes it for leave.\n\n**CR-065 (APPROVED 15 November 2026, local labels retained):** In 1864 he stands as the radicals' candidate and withdraws to keep McClellan out.\n\n**CR-108–112 integration (APPROVED 9–11 December 2026; integrated 11 December 2026 on `integration/cr-108-112`):** Gavilan (1846), Cahuenga, the arrest at Fort Leavenworth and the court-martial. Larkin buys Las Mariposas from Alvarado for him in February 1847. Recovers in Carson's house at Taos in January 1849, enters by the Gila with Sonoran miners and never files a first paper: a landlord on his own goldfield, confirmed in 1852 in the surface only. The Republican nominee of 1856 (\"Thorne's tenant\"), beaten by Buchanan. Commands the Western Department from July 1861, frees Missouri's rebels' slaves by proclamation on 30 August, is removed in November; the Treasury holds his rents in escrow and pays them at the peace. The dead railroad charter of 1866–73 and the Paris sentence of 1873. No Arizona to govern. The *Memoirs* of 1887. Restored to the rank of major general with a pension in April 1890, for the Missouri proclamation; dies in New York in July 1890.",
       "links": [],
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
-      "source_authority": []
+      "source_authority": [
+        "CR-108-R4"
+      ]
     },
     {
       "id": "CT-JESSIE-FREMONT",
@@ -9923,9 +9929,242 @@
         "CR-108",
         "CR-108-R1"
       ]
+    },
+    {
+      "id": "CT-CAMILO-YNITIA",
+      "display_name": "Camilo Ynitia, headman of the Coast Miwok of Olompali",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-CAMILO-YNITIA",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. Coast Miwok headman and grantee of Rancho Olompali (1843), one of Vallejo's allies at Sonoma. In 1845 he asks Elias at Sonoma what it means for Olompali that the Americans will stay (\"A grant is as good as the government that stands behind it\"). On 23 June 1846 he decides for the Republic; his men hold their own ground beside the lancers at Olompali on the 24th, and two of them die.",
+      "links": [
+        {
+          "relationship": "ally of",
+          "to": "CT-VALLEJO"
+        },
+        {
+          "relationship": "fights beside",
+          "to": "CT-ELIAS"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-074",
+        "CR-108",
+        "CR-108-R4"
+      ]
+    },
+    {
+      "id": "CT-JOAQUIN-DE-LA-TORRE",
+      "display_name": "Joaquín de la Torre, Californio officer",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-JOAQUIN-DE-LA-TORRE",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. Californio cavalry officer. At La Brea in November 1844 he takes Elias in at his fire; in 1846 he commands the Republic's lancers at Olompali and gives Elias the flank; at the exchange of 2 August 1846 four of his lancers ride behind the seven Bears to Sutter's gate.",
+      "links": [
+        {
+          "relationship": "commands beside",
+          "to": "CT-ELIAS"
+        },
+        {
+          "relationship": "officer of",
+          "to": "CT-CASTRO"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108",
+        "CR-112",
+        "CR-108-R4"
+      ]
+    },
+    {
+      "id": "CT-MARTINA-CASTRO",
+      "display_name": "Martina Castro, Alvarado's wife",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-MARTINA-CASTRO",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. Alvarado's wife (married August 1839), a Castro of the San Pablo family, and Elias's godmother at the font of San Carlos in June 1845; she makes him dance after his speech at Alvarado's table.",
+      "links": [
+        {
+          "relationship": "wife of",
+          "to": "CT-ALVARADO"
+        },
+        {
+          "relationship": "godmother of",
+          "to": "CT-ELIAS"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108",
+        "CR-112",
+        "CR-108-R4"
+      ]
+    },
+    {
+      "id": "CT-JOHN-GANTT",
+      "display_name": "Captain John Gantt, of Sutter's riflemen",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-JOHN-GANTT",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. Trapper of the Arkansas (with Carson, the winter of 1831) who commands Sutter's riflemen for Micheltorena in 1845. At Providencia he hears Wilson and McKinley out at the gulch, and takes Pico's word on the sand.",
+      "links": [
+        {
+          "relationship": "commands for",
+          "to": "CT-SUTTER"
+        },
+        {
+          "relationship": "hears",
+          "to": "CT-PIO-PICO"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108",
+        "CR-108-R4"
+      ]
+    },
+    {
+      "id": "CT-JAMES-MCKINLEY",
+      "display_name": "James McKinley, Scottish merchant of Monterey and Los Angeles",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-JAMES-MCKINLEY",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. Scots trader with a store at Monterey and business at Los Angeles; with Wilson he goes to the riflemen's gulch at Providencia in February 1845. The same man forecloses on the Monterey house later in canon (L484).",
+      "links": [
+        {
+          "relationship": "goes to the gulch with",
+          "to": "CT-BENJAMIN-WILSON"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108",
+        "CR-108-R4"
+      ]
+    },
+    {
+      "id": "CT-BENJAMIN-WILSON",
+      "display_name": "Benjamin Davis Wilson, of the Los Angeles foreigners' company",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-BENJAMIN-WILSON",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. Tennessean, eight years in New Mexico, of the Jurupa rancho; leads the Los Angeles foreigners to the riflemen's gulch at Providencia (\"neither our duty nor our interest\"). His dictation of 1877 is the source of Pico's words on the hill.",
+      "links": [
+        {
+          "relationship": "goes to the gulch with",
+          "to": "CT-JAMES-MCKINLEY"
+        },
+        {
+          "relationship": "records the words of",
+          "to": "CT-PIO-PICO"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108",
+        "CR-108-R4"
+      ]
+    },
+    {
+      "id": "CT-SALVADOR-VALLEJO",
+      "display_name": "Salvador Vallejo, Vallejo's brother",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-SALVADOR-VALLEJO",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. Mariano Vallejo's brother (born 1814). Taken with him at Sonoma on 14 June 1846, held at Sutter's Fort, and walks out at the exchange of 2 August 1846.",
+      "links": [
+        {
+          "relationship": "brother of",
+          "to": "CT-VALLEJO"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108",
+        "CR-108-R4"
+      ]
+    },
+    {
+      "id": "CT-VICTOR-PRUDON",
+      "display_name": "Victor Prudon, Vallejo's secretary",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-VICTOR-PRUDON",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. Vallejo's French-born secretary at Sonoma. Taken with him on 14 June 1846, held at Sutter's Fort, and walks out at the exchange of 2 August 1846.",
+      "links": [
+        {
+          "relationship": "secretary of",
+          "to": "CT-VALLEJO"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108",
+        "CR-108-R4"
+      ]
+    },
+    {
+      "id": "CT-JACOB-LEESE",
+      "display_name": "Jacob Leese, Vallejo's brother-in-law",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-JACOB-LEESE",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. American merchant of Sonoma (born 1809), married into the Vallejo family. Interprets for the immigrants at Castro's hearing at Sonoma in November 1845; taken with Vallejo on 14 June 1846 and walks out at the exchange of 2 August 1846.",
+      "links": [
+        {
+          "relationship": "brother-in-law of",
+          "to": "CT-VALLEJO"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108",
+        "CR-108-R4"
+      ]
+    },
+    {
+      "id": "CT-JUAN-BANDINI",
+      "display_name": "Juan Bandini, San Diego assemblyman",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "minor",
+      "identity_state": "approved_alternate_role",
+      "story_bible_section": "CT-JUAN-BANDINI",
+      "narrative_profile": "Historical person in alternate history; CR-108-R4, APPROVED 13–15 December 2026 (G1 Q4, D2), integrated 15 December 2026 with section 1.1.2. San Diego assemblyman who proposes the general council in March 1846; he wrote the San Fernando treaty out in his own fair copy in February 1845. At the convention in the Casa de la Guerra he sits with a voice and no vote and writes everything down.",
+      "links": [
+        {
+          "relationship": "proposes the council of",
+          "to": "CT-PIO-PICO"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108",
+        "CR-108-R4"
+      ]
     }
   ],
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-15",
   "character_revision": {
     "request": "CR-108-R1",
     "source": "CR-108-R1 and the author's locks and review rounds of 12 December 2026 for ch. 1.1.1; integrated on integration/cr-108-rev21",
@@ -11052,6 +11291,31 @@
         "CT-HENRY-PRUETT"
       ],
       "limits": "Book I founding (1841–1887) and the deaths of the founding generation to 1902. Quiroz and Tumu named; Abigail recast as the private life; Soberanes's origin revised; Sherman's 1847, 1856 and 1857 settled."
+    },
+    {
+      "request": "CR-108-R4",
+      "source": "CR-108-R4 and the author's gates G1–G4 for section 1.1.2 (13–15 December 2026); integrated 15 December 2026 on manuscript/procedure",
+      "status": "approved_integrated",
+      "updated_ids": [
+        "CT-CALEB",
+        "CT-FRENCH-MENTOR",
+        "CT-ALVARADO",
+        "CT-PIO-PICO",
+        "CT-FREMONT"
+      ],
+      "new_ids": [
+        "CT-CAMILO-YNITIA",
+        "CT-JOAQUIN-DE-LA-TORRE",
+        "CT-MARTINA-CASTRO",
+        "CT-JOHN-GANTT",
+        "CT-JAMES-MCKINLEY",
+        "CT-BENJAMIN-WILSON",
+        "CT-SALVADOR-VALLEJO",
+        "CT-VICTOR-PRUDON",
+        "CT-JACOB-LEESE",
+        "CT-JUAN-BANDINI"
+      ],
+      "limits": "Section 1.1.2 (1844–1847): La Brea without Caleb, Providencia, the font, Sonoma, Gavilan, the convention, the oath, the gate, the Mariposa and the Taos court."
     }
   ],
   "institutional_groups": [

@@ -33,5 +33,82 @@ note = "The third winter. Carson is on Powder River until April 1837. His one vi
 person = "CT-CASTRO"
 when = "1845-11-06"
 at = ["Sonoma"]
-source = "Bancroft, History of California IV, as cited in the CR-112 outline, C4"
+source = "Bancroft, History of California IV, pp. 606–607 (Castro's decree dated Sonoma, 6 November 1845)"
 note = "On his tour of the north with Castillero, Castro hears the immigrants of the Sonoma and Napa valleys and lets them stay."
+
+# --- 1.1.2 Monterey and the Split Keys (Stage 3, 14 December 2026) ---------------------------
+
+[[pin]]
+person = "CT-SUTTER"
+when = "1845-01-02/1845-03-31"
+not_at = ["Sutter's Fort"]
+source = "Sutter's New Helvetia diary, entries of 1 January and 1 April 1845 (sfmuseum.org, 'Sutter's Diary')"
+note = "Marches south with Micheltorena on 1 January 1845 'with Music and flying Colors'; back at the fort by 1 April. The mercy's letter cannot come from the fort before April."
+
+[[pin]]
+person = "CT-SUTTER"
+when = "1845-02-20"
+at = ["Los Angeles River"]
+source = "B. D. Wilson's dictation of 1877 (Cleland, Pathfinders, 1929); Bidwell's account; storyline L232"
+note = "Taken prisoner as he rides back from the gulch (L232); historically brought to Castro at the Cahuenga adobe."
+
+[[pin]]
+person = "CT-PIO-PICO"
+when = "1845-02-20"
+at = ["Los Angeles River"]
+source = "B. D. Wilson's dictation of 1877 (Cleland, Pathfinders, 1929); storyline L232"
+note = "Named interim governor by the assembly on 15 February 1845, five days before (L232)."
+
+[[pin]]
+person = "CT-ALVARADO"
+when = "1845-11-06"
+at = ["Sonoma"]
+source = "storyline L241 ('with his godfather in the party'); Bancroft IV p. 607 n. (New Helvetia diary, 3 Nov.: Castro and Alvarado at Sonoma); Rosenus pp. 75-76"
+note = "Canon and history agree: Alvarado is at Sonoma and does not ride on to Sutter's Fort on 11 November."
+
+[[pin]]
+person = "CT-FREMONT"
+when = "1846-01-27/1846-01-31"
+at = ["Monterey"]
+source = "Bancroft, History of California V, p. 4 n. 6 (arrival on 27 January); Sawyer, History of Santa Clara County (1922)"
+note = "Reaches Monterey on the morning of 27 January 1846; calls on General Castro with Larkin, then on the prefect Manuel Castro; a verbal permit to winter in the San Joaquin."
+
+[[pin]]
+person = "CT-THOMAS-LARKIN"
+when = "1846-01-27/1846-01-31"
+at = ["Monterey"]
+source = "Bancroft, History of California V, pp. 4–5 (received by Larkin; the interview with Castro); Sawyer (1922)"
+
+[[pin]]
+person = "CT-KIT-CARSON"
+when = "1846-03-06/1846-03-10"
+at = ["Gavilan"]
+source = "CR-110 F2/K4; storyline L255; HMDB marker 'Fremont Peak' (flagpole down 9 March, camp broken that night)"
+note = "With Frémont on Gavilan Peak from 6 March; the party leaves in the night of the 9th and first camps about three miles off (San Benito County history)."
+
+[[pin]]
+person = "CT-CASTRO"
+when = "1846-07-04"
+at = ["Monterey"]
+source = "storyline L268"
+note = "Canon: witness to Caleb's oath. Historically Castro was at San Juan and Santa Clara that week."
+
+[[pin]]
+person = "CT-VALLEJO"
+when = "1846-06-16/1846-08-02"
+at = ["Sutter's Fort"]
+source = "storyline L264, L273; CR-108 §A4.3; Huntington Library, 'M. G. Vallejo's release from Fort Sutter, August 2nd, 1846'"
+note = "Held at Sutter's Fort under Kern from mid-June; released at the gate on 2 August."
+
+[[pin]]
+person = "CT-SUTTER"
+when = "1846-08-02"
+at = ["Sutter's Fort"]
+source = "storyline L273; CR-108 §A4.3"
+
+[[pin]]
+person = "CT-ALVARADO"
+when = "1846-01-27/1846-01-31"
+at = ["Monterey"]
+source = "Bancroft, History of California V, p. 5 (Frémont's account repeated 'in presence of the alcalde, Colonel Alvarado, and General Castro')"
+note = "D8 (author, 14 December 2026): Alvarado is in the room at the-interpreter, silent."
