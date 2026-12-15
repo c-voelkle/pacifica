@@ -15,3 +15,5 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 
 - Read for it: CR-110 §A0.7, §A3.1, D-14–D-39; L286, L288, L291; CR-108 §A4.2 and D-22; 1.1.1 `02-taos.md` (`carsons-letter`, locked: the letter's Taos passage is fixed text); 1.1.2 `10-gavilan.md` and `12-the-gate.md` (Carson knew Elias at Gavilan; the Colonel hanged outside the Taos jail beside five other men).
 - Found: CR-110 §A3.1.1 still says "in the Taos plaza … beside Hipólito Salazar"; CR-108-R4 and the locked 1.1.2 supersede it (brief §3).
+- Brief: `brief.md`, ten open questions; branch `manuscript/I-1-brief`, PR #114.
+- G1 doc: "Pacifica I-1 · G1 · Jessie Benton Frémont, Washington, June 1847", https://claude.ai/artifact/RiJFtUXsnAHqu2vJg9hf8H (project c81f750c-302d-4a84-8f0b-f9075d094ede, body ba82ade6-2f26).
