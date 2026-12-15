@@ -2,7 +2,7 @@
 """Voice-profile check for chapter drafts with layer and point-of-view markers.
 
 Usage: python3 book-agent/revision/voice_check.py PATH [PATH ...]
-  PATH is a chapter file or a folder of them (manuscript/sections/<slug>/); every voice is
+  PATH is a chapter file or a folder of them (a section folder, e.g. manuscript/1-founding/1.1-road-west/1.1.2-monterey-split-keys/); every voice is
   measured over all the files given together.
 
 Reads the scene lines of the manuscript (`§ slug · voice · when`, see manuscript/AGENTS.md),
@@ -89,7 +89,7 @@ LAYERS.setdefault("chronicler", "chronicler")
 files = []
 for a in sys.argv[1:]:
     p = Path(a)
-    files += sorted(x for x in p.glob("*.md") if x.name != "notes.md") if p.is_dir() else [p]
+    files += sorted(x for x in p.glob("*.md") if x.name not in ("notes.md", "brief.md", "research.md", "outline.md")) if p.is_dir() else [p]
 if not files: sys.exit(__doc__)
 B = [x for f in files for x in blocks(f, LAYERS)]
 groups = {}

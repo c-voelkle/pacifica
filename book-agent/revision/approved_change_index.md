@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 114 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 115 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2023,6 +2023,25 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - The Llano: twelve days on the Wichita taken for the Red; the true Red reached on 20 August and followed to the caprock; at Camp Resolution Elias reads the gravel and argues for the caprock and the New Mexicans' cart roads; Caleb's remedy is taken and McLeod's resolution divides the column; amends CR-108-R2 R-12 on Kenney's Fort (R-14).
 - The Martin reward restored to Caleb's Dodge memory on the page; no canon change (R-14).
 - Relock at r18 (author, 16:16): the Council House dead are 'thirteen of them'; the two Colorados are 'neither of them the Red' (R-14).
+
+### CR-108-R4 — Section 1.1.2: Caleb off the road to La Brea, ten registry IDs, the Taos gallows and the section's decisions (1844–1847)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Caleb is not on the road to La Brea; CR-108 §A2.1 and item 5, CR-111 R1a and CR-112 §A3 read without him (A1, R-15).
+- Ten registry IDs: Ynitia, de la Torre, Martina Castro, Gantt, McKinley (one man, the Monterey merchant), Benjamin D. Wilson, Salvador Vallejo, Prudon, Leese and Bandini (A2, R-16, R-29).
+- The Colonel dies on 9 April 1847, hanged outside the Taos jail beside Hipólito Salazar and four others; tried for treason at a separate sitting; the Chronicler cites Garrard for the morning only (A3–A5, R-17–R-19, R-28).
+- Pico on the hill: Micheltorena's titles are not worth the paper they are written on; his word of honor as a gentleman; source Wilson's dictation, Cleland, Pathfinders (1929), Appendix, page to confirm (A6, R-20, R-32).
+- Alvarado's table at Los Angeles in the last days of February 1845; Sutter's letter of thanks finds Elias at Monterey in April (A7, R-21).
+- Frémont's call of late January 1846 with Alvarado present and silent; Castro does not refuse leave and Frémont takes it for leave (A8, R-22, R-23).
+- Bandini at the floor with a voice and no vote (A9, R-24); Caleb born c. 1816 (T1, R-25); D4 needs no canon change (A10, R-26).
+- The Mariposa deed dated 14 February 1847 (A11, R-27); the general title signed in December, place unnamed (A12, R-31).
+- The floor: a southern ranchero answers with a port of the south's own and Elias shouts him down; the proverb 'two keys or a stranger takes the house' (A13, R-33).
+- Marshall off the page in 1.1.2; L281's sentence stands as history and 1.1.3 introduces him (A14, R-34).
+- The Customs and Defence Board of three (A15, R-35); Carson first seen at the first camp (A16, R-36); Caleb leaves Sutter in January 1846 (A17, R-37); the shot at Olompali at point-blank range (A18, R-38).
+
+**Still open:**
+- Birth and death years of the new people other than Leese and Salvador Vallejo; the fate of history's fifth Taos murder convict; the page of Cleland's appendix.
 
 ### Author-approved editorial safeguards
 

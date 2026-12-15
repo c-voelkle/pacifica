@@ -750,8 +750,8 @@ source = "CR-066"
 [[event]]
 id = "colonel-hanged-taos"
 year = 1847
-patterns = ['''hanged in the plaza on 9 April (?P<year>1[89]\d\d)''', '''hanged for treason at Taos on 9 April (?P<year>1[89]\d\d)''']
-source = "CR-066"
+patterns = ['''hanged outside the Taos jail on 9 April (?P<year>1[89]\d\d)''', '''hanged for treason at Taos on 9 April (?P<year>1[89]\d\d)''']
+source = "CR-066; CR-108-R4"
 
 [[event]]
 id = "carson-1826-caravan"
@@ -3209,3 +3209,71 @@ aliases = ["Teodoro Lanuza", "Corporal Lanuza", "Lanuza"]
 born = 1819
 born_approx = true
 source = "CR-108-R1"
+
+[[person]]
+id = "CT-CALEB"
+aliases = ["Caleb Vance"]
+born = 1816
+born_approx = true
+died = 1887
+died_month = "October"
+source = "CR-091; CR-108-R1; CR-108-R4 T1"
+
+[[person]]
+id = "CT-FRENCH-MENTOR"
+aliases = ["Achille Delorme"]
+died = 1847
+died_month = "April"
+source = "CR-066; CR-097; CR-108-R4 (hanged at Taos, 9 April 1847)"
+
+[[person]]
+id = "CT-CAMILO-YNITIA"
+aliases = ["Camilo Ynitia"]
+source = "CR-108-R4"
+
+[[person]]
+id = "CT-JOAQUIN-DE-LA-TORRE"
+aliases = ["Joaquín de la Torre"]
+source = "CR-108-R4"
+
+[[person]]
+id = "CT-MARTINA-CASTRO"
+aliases = ["Martina Castro"]
+source = "CR-108-R4"
+
+[[person]]
+id = "CT-JOHN-GANTT"
+aliases = ["John Gantt"]
+source = "CR-108-R4"
+
+[[person]]
+id = "CT-JAMES-MCKINLEY"
+aliases = ["James McKinley"]
+source = "CR-108-R4"
+
+[[person]]
+id = "CT-BENJAMIN-WILSON"
+aliases = ["Benjamin Wilson", "Benjamin D. Wilson"]
+source = "CR-108-R4"
+
+[[person]]
+id = "CT-SALVADOR-VALLEJO"
+aliases = ["Salvador Vallejo"]
+born = 1814
+source = "CR-108-R4; Bancroft V, p. 759"
+
+[[person]]
+id = "CT-VICTOR-PRUDON"
+aliases = ["Victor Prudon"]
+source = "CR-108-R4"
+
+[[person]]
+id = "CT-JACOB-LEESE"
+aliases = ["Jacob Leese"]
+born = 1809
+source = "CR-108-R4; Bancroft IV, p. 710"
+
+[[person]]
+id = "CT-JUAN-BANDINI"
+aliases = ["Juan Bandini"]
+source = "CR-108-R4"

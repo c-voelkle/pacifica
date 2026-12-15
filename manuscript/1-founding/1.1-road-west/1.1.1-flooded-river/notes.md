@@ -8,12 +8,12 @@ Drafted, reviewed and locked in the claude.ai Project as one document, `claude/c
 
 | Project document | Here | Scenes |
 |---|---|---|
-| Scene 1 (Olompali) | `olompali.md` | 2 |
-| Scene 2 (Taos) | `taos.md` | 5 |
-| Scene 3 (the Arkansas, Independence) | `arkansas.md` | 4 |
-| Scene 4 (Béxar) | `bexar.md` | 3 |
-| Scene 5 (the Llano, the Jornada) | `jornada.md` | 2 |
-| Scene 6 (Tlatelolco to Álamos) | `tlatelolco.md` | 6 |
+| Scene 1 (Olompali) | `01-olompali.md` | 2 |
+| Scene 2 (Taos) | `02-taos.md` | 5 |
+| Scene 3 (the Arkansas, Independence) | `03-arkansas.md` | 4 |
+| Scene 4 (Béxar) | `04-bexar.md` | 3 |
+| Scene 5 (the Llano, the Jornada) | `05-jornada.md` | 2 |
+| Scene 6 (Tlatelolco to Álamos) | `06-tlatelolco.md` | 6 |
 
 Canon decided while the chapter was written is in `CR-108-R1`, `CR-108-R2` and `CR-108-R3` (`book-agent/revision/`); the Project's amendment sheet is `claude/CR-108-revision-21-amendment.md`.
 

@@ -342,6 +342,61 @@ class CastTest(unittest.TestCase):
         self.assertTrue(any("not a Core POV" in e for e in errs), errs)
 
 
+class ProcedureFieldTest(unittest.TestCase):
+    """PROCEDURE.md Stage 2: stubs carry build, unsaid and weight; chapters in stubs carry mode."""
+    STUB = """§ plan · elias · 1844-11
+<!--
+where: La Brea
+present: CT-ELIAS
+turn: t
+synopsis: s
+reveals: culture: c
+status: stub
+{extra}-->
+"""
+
+    def test_working_files_are_not_chapters(self):
+        d = build(self.STUB.format(extra="build: b\nunsaid: u\nweight: scene\n"))
+        for name in ("brief.md", "research.md", "notes.md"):
+            (d / "sections" / "sec" / name).write_text("# working file\n", encoding="utf-8")
+        (d / "sections" / "sec" / "stray.md").write_text("# not listed\n", encoding="utf-8")
+        _, _, findings = outline.load_book(d)
+        errs = [m for lvl, w, m in findings if lvl == "error"]
+        self.assertEqual(errs, ["chapter file not listed in section.toml"], errs)
+
+    def test_stub_without_fields_warns_and_bad_values_fail(self):
+        warns, _ = run_check(self.STUB.format(extra=""), level="warning")
+        self.assertTrue(any("needs build, unsaid, weight" in w for w in warns), warns)
+        self.assertTrue(any("needs its mode" in w for w in warns), warns)
+        errs, _ = run_check(self.STUB.format(extra="build: b\nunsaid: u\nweight: huge\n"))
+        self.assertTrue(any("weight 'huge'" in e for e in errs), errs)
+        front = FRONT.replace('turn = "t"', 'turn = "t"\nmode = "epic"')
+        errs, _ = run_check(self.STUB.format(extra="build: b\nunsaid: u\nweight: scene\n"), front=front)
+        self.assertTrue(any("mode 'epic'" in e for e in errs), errs)
+
+    def test_complete_stub_is_clean(self):
+        front = FRONT.replace('turn = "t"', 'turn = "t"\nmode = "pov"\nmode_note = "Elias alone."')
+        body = self.STUB.format(extra="build: b\nunsaid: u\nweight: set-piece\n")
+        errs, _ = run_check(body, front=front)
+        self.assertEqual(errs, [])
+        warns, _ = run_check(body, front=front, level="warning")
+        self.assertFalse([w for w in warns if "PROCEDURE" in w or "mode" in w], warns)
+
+
+class ProseAuditTest(unittest.TestCase):
+    def test_openers_and_tics_on_a_small_section(self):
+        import prose_audit
+        body = GOOD.replace("His", "His father counted the days. The note was due.\n\nAnd the river rose. He counted again.")
+        structure, sections, findings = outline.load_book(build(body))
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            prose_audit.cmd_openers(sections, "sec", None)
+            prose_audit.cmd_tics(sections, [])
+        out = buf.getvalue()
+        self.assertIn("↳ And the river rose.", out)
+        self.assertIn("Cross-section tics", out)
+
+
 class RenderTest(unittest.TestCase):
     def test_reader_edition_draws_breaks_and_hides_records(self):
         d = build(GOOD)
@@ -368,3 +423,54 @@ class ManuscriptTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LayoutTest(unittest.TestCase):
+    """Folders in reading order (author, 15 December 2026): plan, apply, load from the new layout."""
+    STRUCT = """title = "Test"
+[[book]]
+id = "b"
+title = "B"
+synopsis = "A book."
+  [[book.movement]]
+  id = "m"
+  folder = "road"
+  synopsis = "A movement."
+  sections = ["first", "inter", "second", "inter-two", "inter-three"]
+"""
+
+    def make(self):
+        d = Path(tempfile.mkdtemp())
+        (d / "structure.toml").write_text(self.STRUCT, encoding="utf-8")
+        metas = {"first": SECTION, "second": SECTION.replace('"one"', '"two"'),
+                 "inter": 'kind = "interchapter"\ntitle = "I"\n', "inter-two": 'kind = "interchapter"\ntitle = "J"\n',
+                 "inter-three": 'kind = "interchapter"\ntitle = "K"\n'}
+        for slug, meta in metas.items():
+            (d / "sections" / slug).mkdir(parents=True)
+            (d / "sections" / slug / "section.toml").write_text(meta, encoding="utf-8")
+        (d / "sections" / "first" / "one.md").write_text(FRONT + GOOD, encoding="utf-8")
+        (d / "sections" / "second" / "two.md").write_text(FRONT + GOOD, encoding="utf-8")
+        return d
+
+    def test_plan(self):
+        d = self.make()
+        structure, sections, findings = outline.load_book(d)
+        plan = {sec.slug: (folder, files) for sec, folder, files in outline.layout_plan(structure, sections)}
+        self.assertEqual(plan["first"], ("1-b/1.1-road/1.1.1-first", {"one": "01-one.md"}))
+        self.assertEqual(plan["inter"][0], "1-b/1.1-road/1.1.1a-I1-inter")
+        self.assertEqual(plan["second"], ("1-b/1.1-road/1.1.2-second", {"two": "02-two.md"}))
+        self.assertEqual(plan["inter-two"][0], "1-b/1.1-road/1.1.2a-I2-inter-two")
+        self.assertEqual(plan["inter-three"][0], "1-b/1.1-road/1.1.2b-I3-inter-three")
+        self.assertTrue(any("folder out of order" in m for _, _, m in findings))
+
+    def test_apply_and_reload(self):
+        d = self.make()
+        structure, sections, findings = outline.load_book(d)
+        with contextlib.redirect_stdout(io.StringIO()):
+            outline.cmd_layout(structure, sections, True, d)
+        self.assertTrue((d / "1-b/1.1-road/1.1.2-second/02-two.md").exists())
+        self.assertFalse((d / "sections").exists())
+        structure, sections, findings = outline.load_book(d)
+        self.assertEqual([f for f in findings if f[0] != "info"], [])
+        self.assertEqual([c.slug for s in sections for c in s.chapters], ["one", "two"])
+        self.assertEqual(sections[2].toml_path.endswith("1.1.2-second/section.toml"), True)

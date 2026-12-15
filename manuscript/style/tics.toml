@@ -1,0 +1,15 @@
+# Watch words for tools/prose_audit.py tics: house formulas that recur across sections.
+# Seeded with the words the author named on 13 December 2026 (sum, ledger, counted); add a word
+# here when a review finds a new formula. `pattern` is a regular expression inside word boundaries.
+
+[[watch]]
+name = "sum"
+pattern = "sums?"
+
+[[watch]]
+name = "ledger"
+pattern = "ledgers?"
+
+[[watch]]
+name = "count"
+pattern = "count(?:s|ed|ing)?"
