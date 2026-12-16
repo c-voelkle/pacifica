@@ -61,7 +61,7 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 
 **R9. The examination that fails the sergeant (`the-window`; L331). Decided (author, 18:12): as recommended.** Mitchell gives the test an assayer would actually set: a **check piece** of known fineness, assayed and reported in carats [S: Mitchell, pp. 460–461]. *Recommended:* Kohler hands every candidate the same check, a piece of standard gold (22 carats) cut from his own bar; the sergeant reports it **"half a carat better"**, because he boiled the cornet once in the weaker acid and left silver in it (the surcharge, p. 457). He erred the friendly way, in the miner's favour, and the Republic would have paid gold prices for silver; Kohler fails him for it, and the failed sheet carries the two figures in Kohler's hand. *Alternative:* he pulls the cupel out at the brightening and the bead spits, so his report is light (p. 369); an error against the miner, less interesting. *Not recommended:* the salted sample (a fraud test, not a skill test; it makes the sergeant a dupe, not a hurried man).
 
-**R10. The road home from Querétaro (proposed, 16 December 2026, 19:19; for the author's decision).** The author asked whether a return with real danger and a forced change of plans is historically plausible. It is. The chain, link by link:
+**R10. The road home from Querétaro. Decided (author, 16 December 2026, 19:44): approved as a ~750-word kinetic evasion scene (`navidad`) in chapter 14.** The author asked whether a return with real danger and a forced change of plans is historically plausible. It is. The chain, link by link:
 
 | Link | Finding | Mark |
 |---|---|---|
@@ -75,12 +75,13 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 
 **The timeline that results.** Convention signed in the second half of December; leave Querétaro about 27 December; Guadalajara about 3 January (through quickly, the peace government's safe-conduct a liability there); Colima about 9–10 January; **ten days waiting** for the brig's window (the second half of January); 17/18 January the raid; 19 January the news and the commandant; across the Cihuatlán river into Jalisco and down to the empty bay, about 22–23 January; aboard about 24–25 January; Monterey **about the first week of March** (estimate). Elias is home for the spring gravels with Caleb and the sealing in April (L304, L309); at sea when Trist signs on 2 February.
 
-**What the research changes in the proposal.**
-- The wait at Colima is long (about ten days), so the tension builds before the news comes; the scene can enter late, on the rider.
-- Navidad is outside the commandant's jurisdiction and nearly empty. That gives the commandant his way out without breaking his orders: what two foreigners do across the river is Jalisco's affair, and Jalisco's general is two hundred miles away. Elias's true answer about the packet (recognition, and the pledge never to join the United States) is what makes him willing to look away.
-- The jefe político is a week in office; the drafter may use a new man's caution or leave him off the page. The commandant stays unnamed (no registry ID).
+**Decided shape (`navidad`, ~750 words, 19:44).**
+- **Two-jawed vice, zero desk debate:** Guadalajara is the hunter—Jalisco's *"guerra total"* hardliners recognize former Governor Alvarado riding south with an American and a Querétaro courier pouch, and send riders down the Zapotlán road. Ahead, Chatard's *Whiton* has just spiked the guns at Manzanillo (17/18 January), forcing their neutral brig to its fallback 23 miles north at empty Navidad, **across the Cihuatlán river inside Jalisco**.
+- **The Colima commandant** answers to Peña y Peña's peace government (federal territory since Aug 1846), so he does not hunt them; he delivers a three-sentence warning (~150 words) on the night of 19 January that he cannot hold the river line past dawn. The new jefe político stays off the page; the commandant stays unnamed (no registry ID).
+- **Pure nocturnal motion:** night ride past the grim trees of the Colima road (*ahorcados*) with Alvarado steady beside Elias; fording the Cihuatlán into hostile Jalisco; waiting above Navidad's ruined colonial shipyard for thirty seconds staring at a dark hull off the point—neutral brig or *Whiton*—until two shuttered blinks from the rail send them wading out with the waxed packet held dry. No shootout, no melodrama.
+- **Budget rebalance:** +750w (`navidad`) offset by −200w (`queretaro`, 1600 → 1400), −200w (`the-seal`, 1800 → 1600), and −100w (`the-opening-managed`, 600 → 500) = +250w net (~15,855 words total across 19 scenes).
 
-**Still invented** [V]: the brig and its master's fallback; the commandant's exact orders; the *Whiton*'s movements after Manzanillo; the voyage length.
+**Still invented** [V]: the brig and its master's fallback; the Guadalajara patrol; the *Whiton*'s movements after Manzanillo; the voyage length.
 
 ## 3. Gaps (closed at the end of Stage 3, 18:12)
 
@@ -129,6 +130,13 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 - Alvarado pressed by creditors in 1847 [C, CR-112 D-39].
 - Peña y Peña: a jurist, President of the Supreme Court, against the war as minister in 1845; convinced the war could not go on for want of funds [S~].
 - The convention's terms to fight on (the Le Carré pass): Stage 4 picks one real term from the canon convention (the Church's property, or the customs security) [C, L293].
+
+#### `navidad` (Elias, January 1848; R10)
+- Colima (federal territory since Aug 1846; commandant answers to Peña y Peña) and Guadalajara (Jalisco's "guerra total" coalition; commanding general watching the coast) [S~: R10 table].
+- Chatard's raid on Manzanillo in the hired bark *Whiton*, 17 or 18 January 1848, spiking the three presidio guns [S~: Smith, n. 27].
+- The Colima road: grim local tradition of *ahorcados* hanged from trees along the road in the war years [S~: Ciudad Guzmán local history].
+- Navidad: 23 nautical miles north of Manzanillo across the Cihuatlán river in Jalisco; nearly empty since the old colonial shipyard closed; Cihuatlán village inland [S~: R10 table].
+- The waxed treaty packet and the Colonel's Plutarch carried together; Elias at sea when Trist signs Guadalupe Hidalgo on 2 February [C; R10].
 
 #### `london-and-washington` (Chronicler, January–May 1848; bridge)
 - Pantry, for irony only: Hartnell's own rancho lay on the south bank of the Cosumnes, beside the San Juan de los Moquelumnes grant, at the edge of the gold country his clause covers [S: Bancroft VI, p. 12 and n. 19].

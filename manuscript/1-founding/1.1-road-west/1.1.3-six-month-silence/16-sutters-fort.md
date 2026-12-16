@@ -36,7 +36,7 @@ build: Enters on the decree's text. Particulars: the appointment in a line; Hart
 unsaid: that the silence deceived anyone
 weight: bridge
 kind: bridge
-target: 600
+target: 500
 pays-off: hartnells-clause
 note: G1 housekeeping: Elias's appointment (L322, late 1848) is told here because chapter 16 has no Elias scene. Q14: Hartnell's "used" is one sentence from his own letters, the echo of the first time Elias used him (CR-112, the beef figure). Q16: L314's PROPOSED passage approved for the section through CR-108-R7. The bondholders' "foresight" is a half-sentence if at all. Historian's pass (author, 17:01): the mail clock: dispatches from Monterey took ninety to a hundred and ten days to Washington in 1848, so Polk's message of 5 December answers the summer, never the October decree; the irony is that Washington is still reading summer's rumors when the register is already in force.
 status: stub

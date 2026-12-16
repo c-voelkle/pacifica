@@ -108,3 +108,7 @@ Pantry items placed in the stubs:
 - Hartnell's Cosumnes rancho, a half-clause in `the-opening-managed`.
 
 Stage 3 has no gate (PROCEDURE.md); the research sheet's "before G3" was a mislabel, now corrected. Next: Stage 4, chapter 13, then G3 on that chapter.
+
+## R10 added (`navidad`), 16 December 2026, 19:44 (the author)
+
+Approved R10 as a ~750-word kinetic evasion scene (`§ navidad`) in chapter 14 between `queretaro` and `london-and-washington`: Guadalajara's *guerra total* riders coming down the Zapotlán road after recognizing Alvarado, Chatard's *Whiton* spiking Manzanillo's guns on 17/18 January, the Colima commandant giving a three-sentence warning (no desk negotiation, jefe político off the page), night ride across the Cihuatlán river into Jalisco, and boarding the neutral brig at dawn in the empty bay of Navidad after staring down a dark hull off the point. Offset by −200w on `queretaro` (1600 → 1400), −200w on `the-seal` (1800 → 1600), and −100w on `the-opening-managed` (600 → 500): nineteen scenes, about 15,855 words in targets (~1,145 words of Stage 4 margin under the 17,000 ceiling).
