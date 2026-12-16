@@ -9,13 +9,13 @@ mode_note = "The window and the street are Elias's; between them the Chronicler 
 
 § the-window · elias · 1849-10
 <!--
-where: the State Assay Office at San Francisco, the counter and the street outside
+where: the State Assay Office at San Francisco: the open teller window and the street outside
 present: CT-ELIAS, CT-FREDERICK-KOHLER, the Olompali sergeant, the queue
 mentioned: CT-CASTRO
 turn: Elias backs Kohler's rule against a comrade, and a Sonoran in the queue names the man who weighs even his friends.
 synopsis: The queue outside the State Assay Office is packed and irritable, Americans furious at sixteen-dollar dust and four-dollar licenses beside Sonoran gambusinos. Inside, the failed sheet already lies on Kohler's counter: the sergeant of lancers who followed Elias down the slope at Olompali sat the examination that morning and missed it, and Kohler, a proud New York jeweller, will not countersign. The sergeant walks up with easy warmth, sure Elias will wave the sheet aside, and Elias does not. He storms out into the mud telling anyone that he rode down the hill and still cannot buy a stool at a scale, and a Sonoran at the head of the line weighs a freshly stamped ingot in his palm, looks after him and says el Ensayador.
 reveals: institutions: whoever signs a weight for the Republic is examined first, and the first examination fails a veteran of its founding
-build: Enters loud and wet, after the examination is over: coal smoke, mud to the ankles, shouting in English and Spanish, the furnaces glowing behind glass, and the failed sheet (two weights off, or a salted sample missed; Stage 3 gives the test) on Kohler's counter. Particulars: Kohler's signature withheld, his pride in it; the sergeant's easy warmth and the stool he assumes; the stamped ingot warm in the Sonoran's palm. No hush and no slow-clap: the name is muttered, wry, half respect and half dry awe at a man who weighs his own friends (L331, "for the man who weighs everyone"). Stops on the name, heard through the glass.
+build: Enters loud and wet, after the examination is over: coal smoke, mud to the ankles, shouting in English and Spanish, the furnaces glowing behind glass, and the failed sheet (two weights off, or a salted sample missed; Stage 3 gives the test) on Kohler's counter. Particulars: Kohler's signature withheld, his pride in it; the sergeant's easy warmth and the stool he assumes; the stamped ingot warm in the Sonoran's palm. No hush and no slow-clap: the name is muttered, wry, half respect and half dry awe at a man who weighs his own friends (L331, "for the man who weighs everyone"). Stops on the name, heard at the sill. Historian's pass (author, 17:01): the window is an open pass-through at the counter, the chapter's title; Elias stands at the sill as the stamped ingot passes warm into the Sonoran's palm two feet away and hears the name directly. The sergeant vents in Spanish on his way out, so the head of the line catches every word.
 unsaid: the slope
 weight: set-piece
 target: 1600

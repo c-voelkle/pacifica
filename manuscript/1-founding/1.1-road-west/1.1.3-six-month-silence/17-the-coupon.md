@@ -29,14 +29,14 @@ where: the treasury office at Monterey
 present: CT-ELIAS, the bondholders' agent
 mentioned: CT-CASTRO, CT-WILLIAM-HARTNELL, CT-SONORAN-MINER
 turn: Elias's own half of the claims stands behind the Republic's first cash coupon to London, his pages to go first.
-synopsis: An hour later Elias comes back from the presidio with the empty strongbox tally, and the bondholders' agent is waiting with the ledger open at 1 July and objects that emptying the treasury six weeks before the first cash coupon puts it at risk. Elias takes his certified Mokelumne claim pages from the desk drawer, sets Quiroz's quarter, which he holds in trust, visibly aside, and lays his own half under the agent's hand: if the customs and the bullion fall short, his pages go first.
+synopsis: An hour later Elias comes back from the presidio with the empty strongbox tally, and the bondholders' agent is waiting with the ledger open at 1 July and objects that emptying the treasury six weeks before the first cash coupon puts it at risk. Elias lays his own interest in the registered claims under the agent's hand, the district book's titles, entered in October with their April priority: if the customs and the bullion fall short, his pages go first. The private deed that shows Quiroz's quarter stays in the drawer, and the agent never sees it.
 reveals: economy: the Director pledges his own registered claims behind the Republic's first cash coupon to London
-build: Enters on the tally and the agent already in the room, the ledger open at July. The agent is a dry, unblinking City man who has read Hartnell's clause and knows how it was worked. Particulars: the agent's figures against the date; the certified claim pages, copies from the sealed registry, Quiroz's quarter laid to one side; the agent's nib pausing over the date of entry, spring 1848, four months before the decree. "Entered before the decree, Mr. Thorne." "They were. Are they good for July?" No lecture, no shock. Stops on the receipt written, and the fact filed away.
+build: Enters on the tally and the agent already in the room, the ledger open at July. The agent is a dry, unblinking City man who has read Hartnell's clause and knows how it was worked. Particulars: the agent's figures against the date; the certified copies from the public district book, where the four titles went in October 1848 carrying their April priority (the confidential report stays sealed until 1850); the deed left in the drawer, which the reader knows is Quiroz's trust; the agent's nib pausing over the priority date. "Entered in April, Mr. Thorne. Six months before the decree." "They were. Are they good for July?" No lecture, no shock. Stops on the receipt written, and the fact filed away.
 unsaid: that the Director now holds what he refused Castro
 weight: scene
 target: 550
 plants: coupon-pledge
-note: G2 split of Q13. The first time the hairline shows: the Director of Mines holds claims. The agent seeing pages from the sealed registry links to the state-secrets charge of 1850 (L309; 1.1.4). Quiroz's quarter is in trust (L307) and is not pledged. The pledge returned uncalled is the gazette's one line (chapter 18). Le Carré pass (author, 16:45): The agent notices the date; whether he is a source for the state-secrets charge of spring 1850 (L309, brought by "Elias's enemies at home") is for 1.1.4's brief to decide; here he only files it away.
+note: G2 split of Q13. The first time the hairline shows: the Director of Mines holds claims. The agent seeing pages from the sealed registry links to the state-secrets charge of 1850 (L309; 1.1.4). Quiroz's quarter is in trust (L307) and is not pledged. The pledge returned uncalled is the gazette's one line (chapter 18). Le Carré pass (author, 16:45): The agent notices the date; whether he is a source for the state-secrets charge of spring 1850 (L309, brought by "Elias's enemies at home") is for 1.1.4's brief to decide; here he only files it away. Historian's pass (author, 17:01): the partnership with a Sonoran is exposed only in spring 1850, when Elias puts Quiroz's paper before the committee (L353), so the agent must not see the deed.
 status: stub
 -->
 
@@ -61,13 +61,13 @@ status: stub
 
 § quirozs-paper · caleb · 1849-07
 <!--
-where: a placer camp of the southern mines
+where: the bar on the Mokelumne, crowded and dug up in 1849
 present: CT-CALEB, CT-SONORAN-MINER
 mentioned: CT-ELIAS
 turn: Quiroz names the pledge kept by half, once, with the paper in his hand, and Caleb lets it stand unanswered.
 synopsis: Quiroz holds up his license paper to Caleb: he pays two dollars, six months on the landing register, and his seasonal kinsmen from Sonora pay four. He reads it as his pledge kept by half and says so once. Caleb, who asked to stand level with him, has no answer that is his to give.
 reveals: character: Quiroz keeps accounts of promises as he keeps them of gold, by the half
-build: Enters at Quiroz's claim, the cradle rocking, the paper taken out of an oilcloth. Particulars: the two figures printed in two languages; Quiroz's thumb on the four, his kinsmen's rate, not his; Caleb's quarter-share in the same ground. Caleb's silence carries the ache of the distance: the boy he rode the Jornada with is a Director in Monterey whose word arrives on printed paper, and Caleb is still in the gravel with Quiroz (author, G2; it sets up their meeting in 1.1.4). Stops on the paper folded away.
+build: Enters at Quiroz's claim, the cradle rocking, the paper taken out of an oilcloth. Particulars: the two figures printed in two languages; Quiroz's thumb on the four, his kinsmen's rate, not his; Caleb's quarter-share in the same ground. Caleb's silence carries the ache of the distance: the boy he rode the Jornada with is a Director in Monterey whose word arrives on printed paper, and Caleb is still in the gravel with Quiroz (author, G2; it sets up their meeting in 1.1.4). Stops on the paper folded away. Historian's pass (author, 17:01): the same bar as chapter 13, now noisy with Quiroz's kinsmen, who walked north from Sonora in the spring once the decree opened the gravels; the canyon dug up as Tumu feared. That is why his thumb is on their four-dollar rate.
 unsaid: a verdict on Elias's word
 weight: scene
 target: 700
@@ -79,7 +79,7 @@ status: stub
 
 § lots-ride · elias · 1849-09/1849-10
 <!--
-where: the Sierra foothills east of San Francisco
+where: the Contra Costa hills toward Mount Diablo, across the bay from San Francisco
 present: CT-ELIAS, CT-LOT, CT-ALEXANDER
 mentioned: Admiral Tromelin, CT-KAMEHAMEHA-III
 turn: Elias rides for joy beside a prince who wants nothing from him, and learns what one frigate does to a kingdom.
@@ -90,6 +90,6 @@ unsaid: that Hawaii needs California as a friend
 weight: scene
 target: 600
 plants: lot-friendship
-note: Author's trim (15:52), about 550 words: Elias and Lot; Alexander rides, unnamed beyond "his brother" and silent (L405, "Elias rides with them"); Judd stays in San Francisco. CR-111 rule 9: the stretch in which he is liked as well as right. Stage 3 dates the princes' passage (autumn 1849) and Tromelin's sack (August 1849). Plants Hawaii for 1.1.4–1.1.5. Lot is eighteen (born 11 December 1830). Tromelin is named in CR-094 and has no registry ID: a mention here, with the ID owed through CR-108-R7 if the prose names him.
+note: Author's trim (15:52), about 550 words: Elias and Lot; Alexander rides, unnamed beyond "his brother" and silent (L405, "Elias rides with them"); Judd stays in San Francisco. CR-111 rule 9: the stretch in which he is liked as well as right. Stage 3 dates the princes' passage (autumn 1849) and Tromelin's sack (August 1849). Plants Hawaii for 1.1.4–1.1.5. Lot is eighteen (born 11 December 1830). Tromelin is named in CR-094 and has no registry ID: a mention here, with the ID owed through CR-108-R7 if the prose names him. Historian's pass (author, 17:01): L405's "the foothills" are the Coast Range hills behind Carquinez, a boat crossing from San Francisco, rough open horse country beside Elias's own boatyard; the Sierra is a multi-day journey.
 status: stub
 -->

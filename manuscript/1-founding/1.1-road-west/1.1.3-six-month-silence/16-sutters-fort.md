@@ -28,16 +28,16 @@ status: stub
 where: Monterey; San Francisco; Washington
 present: CT-CHRONICLER
 mentioned: CT-ELIAS, CT-WILLIAM-HARTNELL, CT-JAMES-POLK, the harbor master, the American squadron's deserters
-turn: The reader learns the President of the United States announced the gold as a neighbor's, after its law was already in force.
-synopsis: Since June the government had called the reports promising gravels under survey; in October it confirms them, and the decree opens the gravels to anyone who registers a claim and pays the royalty. Elias is named Director of Mines. Hartnell, home from London, learns what his clause on mines and minerals covered and writes in one letter that he was used. In December Polk tells Congress there is gold in the Republic of California, the harbor master is registering every ship and passenger, and sailors desert the American squadron for the diggings, the Buchanan–Vallejo Convention's first quarrel.
+turn: Polk announces a neighbor's gold on summer's rumors, while the Republic's law is already in force.
+synopsis: Since June the government had called the reports promising gravels under survey; in October it confirms them, and the decree opens the gravels to anyone who registers a claim and pays the royalty. Elias is named Director of Mines. Hartnell, home from London by Panama, learns what his clause on mines and minerals covered and writes in one letter that he was used. In December Polk tells Congress there is gold in the Republic of California, on Larkin's and the squadron's summer dispatches, which took a hundred days to reach him; the decree cannot have, and by then the harbor master is registering every ship and passenger and sailors are deserting the American squadron for the diggings.
 reveals: alternate history: Polk's December message announces gold in the Republic of California, not in American territory
-cites: the mining decree of October 1848; the Republic's notice of the Director's appointment; Hartnell's letter of autumn 1848; Polk's annual message of December 1848; the San Francisco harbor register; the squadron's correspondence on deserters
+cites: the mining decree of October 1848; the Republic's notice of the Director's appointment; Hartnell's letter of autumn 1848; Larkin's dispatches of July and August 1848; Polk's annual message of December 1848; the San Francisco harbor register; the squadron's correspondence on deserters
 build: Enters on the decree's text. Particulars: the appointment in a line; Hartnell's sentence from his own letter, the only quotation; Polk's sentence beside it. Stops on the register's first page or the deserters, the first quarrel under the convention.
 unsaid: that the silence deceived anyone
 weight: bridge
 kind: bridge
 target: 600
 pays-off: hartnells-clause
-note: G1 housekeeping: Elias's appointment (L322, late 1848) is told here because chapter 16 has no Elias scene. Q14: Hartnell's "used" is one sentence from his own letters, the echo of the first time Elias used him (CR-112, the beef figure). Q16: L314's PROPOSED passage approved for the section through CR-108-R7. The bondholders' "foresight" is a half-sentence if at all.
+note: G1 housekeeping: Elias's appointment (L322, late 1848) is told here because chapter 16 has no Elias scene. Q14: Hartnell's "used" is one sentence from his own letters, the echo of the first time Elias used him (CR-112, the beef figure). Q16: L314's PROPOSED passage approved for the section through CR-108-R7. The bondholders' "foresight" is a half-sentence if at all. Historian's pass (author, 17:01): the mail clock: dispatches from Monterey took ninety to a hundred and ten days to Washington in 1848, so Polk's message of 5 December answers the summer, never the October decree; the irony is that Washington is still reading summer's rumors when the register is already in force.
 status: stub
 -->
