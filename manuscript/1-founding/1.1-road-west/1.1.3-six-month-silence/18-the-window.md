@@ -2,7 +2,7 @@
 dateline = "San Francisco and Sacramento · autumn to December 1849"
 synopsis = """In the packed queue outside the State Assay Office the Sonorans give the Director a name, after Kohler refuses to countersign for a sergeant who followed Elias down the slope at Olompali, the sergeant fails the examination, and Elias does not wave the paper aside. The gazette's first number prints the Republic's accounts and its miners' names, and the government moves upriver. On a cold street in Sacramento a woman steps into his path and calls him by the oldest name he has."""
 turn = """The stamp is trusted because a comrade failed, and a stranger's crowd and an old friend give Elias his two names."""
-canon = ["CR-034", "CR-097", "CR-108", "CR-109", "CR-111"]
+canon = ["CR-022", "CR-034", "CR-071", "CR-097", "CR-108", "CR-109", "CR-111"]
 mode = "mixed"
 mode_note = "The window and the street are Elias's; between them the Chronicler gives the gazette and the move to Sacramento, the record that carries Elias's name to Abigail."
 +++
@@ -29,8 +29,8 @@ status: stub
 where: San Francisco; the Tuolumne camps; the road to Sacramento
 present: CT-CHRONICLER
 mentioned: CT-ELIAS, the Tuolumne miners' meeting
-turn: The reader sees the Republic print its accounts and its miners' names, and no word of the man the camps are making a legend of.
-synopsis: The Mines office prints its first quarterly gazette in English and Spanish, each county's receipts and spending and the names of the men who filed, under a Tuolumne meeting's resolution printed at the head of the list. One line reports the Director's pledge returned uncalled. The camps put an earlier man's coat on him, each crowd its own, and he corrects none of them; in December the government moves to Sacramento.
+turn: The Republic prints its accounts, its miners' names and the Director's, and no portrait of the camps' legend.
+synopsis: The Mines office prints its first quarterly gazette in English and Spanish, each county's receipts and spending and the names of the men who filed, under a Tuolumne meeting's resolution printed at the head of the list, with the Director's name among the officers. One line reports the Director's pledge returned uncalled. The camps put an earlier man's coat on him, each crowd its own, and he corrects none of them; in December the government moves to Sacramento.
 reveals: culture: the Republic prints its accounts and its miners' names in two languages, under different front pages, and no portrait
 cites: the gazette's first number, English and Spanish; the Tuolumne resolution; the Assembly's act of removal to Sacramento
 build: Enters on the first number's two front pages. Particulars: the resolution; the one line on the pledge. Ends on the move upriver, short.
@@ -38,6 +38,8 @@ unsaid: the legend
 weight: bridge
 kind: bridge
 target: 180
+pays-off: coupon-pledge
+plants: first-number
 note: Author's trim: about 180 words; Brigham Young's coin and the war-damages act off the page. L325, L334, L341. The gazette prints no account of Olompali, Providencia or the find beyond the record.
 status: stub
 -->
@@ -47,14 +49,14 @@ status: stub
 where: a street by a boarding-house in Sacramento
 present: CT-ELIAS, CT-PASTOR-DAUGHTER
 mentioned: CT-PASTOR
-turn: The one person who calls him Eli steps into his path, and the Assayer stands in the street laughing like a boy.
+turn: Elias has one street in the Republic where he is Eli and not the Director.
 synopsis: At river dusk in December, lanterns just lit, the Director walks home alone along the street where he lodges, and a woman of twenty-seven steps off the boardwalk into his path and says, in the voice of a girl accusing a boy, "You broke my father's nose." He knows her before he has worked out how. She calls him Eli, which nobody has in twelve years, and he stands in the street laughing.
 reveals: character: there is one person before whom Elias is not the Director, and he laughs like a boy
 build: Enters cold and quiet against the window's noise: the river, the lanterns, his steps. Particulars: her bonnet or shawl; the line; "Eli". Stops on the laugh.
 unsaid: what she wants of him
 weight: scene
 target: 650
-pays-off: lycurgus-friend
+pays-off: lycurgus-friend, first-number
 note: G1 Q11, the last beat. L345: she read his name in the gazette's first number, found where he lodged and waited; she does not go to his office. The Sundays stay in 1.1.4; 1.1.4's plan drops the line from the flood. merritts-wish waits for 1.1.4. Stage 3 decides where he lodges and when the mission arrives (overland, papers at Sutter's Fort in September).
 status: stub
 -->
