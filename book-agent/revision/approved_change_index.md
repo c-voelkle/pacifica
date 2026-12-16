@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 116 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 117 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2042,6 +2042,19 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - Birth and death years of the new people other than Leese and Salvador Vallejo; the fate of history's fifth Taos murder convict; the page of Cleland's appendix.
+
+### CR-108-R5 — Section 1.1.1: Cantúa the rescuer, the run from Merritt's house, the Republic's flag and the section's G4 corrections (1824–1846)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Olompali: Caleb is hit on the open grass and Cantúa drags him to the corral wall, hit twice, and dies there; the Roll of Deeds sets the deed beside his name (A1, R-39).
+- Ynitia leads the climb up the wash on his own ground (A2, R-40).
+- The Republic flies Alvarado's red star on white of 1836, sewn new at Santa Barbara for Pentecost; the Bears copy it, name in English only (A3, R-41).
+- No official source puts the boy at the Jackson County fires; a private life of the founder printed in 1889 does (A4, R-42).
+- The Colonel tells Elias of the Ortiz gold; Elias is in Missouri every summer (A5, R-43).
+- Reuben's debt is signed in paper while the settlers' term of the Specie Circular lasts (A6, R-44).
+- Abigail calls him Eli and sews the Plutarch's leaves back (A7, R-45).
+- Elias runs off from Merritt's house in April 1838; two unconfirmed years; a freight bill at San Antonio in the winter of 1840; fifteen at the Council House (A8, R-46).
 
 ### CR-108-R6 — Interchapter I-1: the renegade dragoon's road to Washington, the first-person interchapter, and Jessie's evening (1846–1847)
 

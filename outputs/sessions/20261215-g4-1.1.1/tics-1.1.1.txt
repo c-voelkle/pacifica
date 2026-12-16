@@ -1,0 +1,74 @@
+# Cross-section tics
+
+13,513 words in 22 scenes across 1.1.1.
+
+## Watch words per 1,000 words
+
+| Section | Voice | Words | sum | ledger | count |
+|---|---|---|---|---|---|
+| 1.1.1 | caleb | 2,382 | 0.0 | 0.0 | 1.7 |
+| 1.1.1 | chronicler | 2,895 | 0.0 | 1.0 | 0.0 |
+| 1.1.1 | elias | 8,236 | 0.5 | 0.0 | 0.5 |
+
+## Four-word phrases in more than one scene
+
+- "and elias did not": 3 times in 3 scenes (1.1.1/arkansas/the-crossing, 1.1.1/bexar/council-house, 1.1.1/olompali/the-slope)
+- "a little way off": 3 times in 3 scenes (1.1.1/arkansas/the-crossing, 1.1.1/jornada/the-jornada, 1.1.1/taos/the-silent-camp)
+- "the old man said": 3 times in 2 scenes (1.1.1/taos/the-pueblo, 1.1.1/tlatelolco/del-rio)
+- "the old man asked": 3 times in 2 scenes (1.1.1/taos/the-pueblo, 1.1.1/tlatelolco/del-rio)
+- "he did not know": 3 times in 2 scenes (1.1.1/arkansas/merritts-room, 1.1.1/tlatelolco/santiago)
+- "stood in the street": 3 times in 2 scenes (1.1.1/bexar/council-house, 1.1.1/tlatelolco/santiago)
+- "told him to get": 3 times in 2 scenes (1.1.1/bexar/council-house, 1.1.1/jornada/the-jornada)
+- "he was thinking about": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/olompali/the-slope)
+- "he meant to do": 2 times in 2 scenes (1.1.1/olompali/the-slope, 1.1.1/tlatelolco/santiago)
+- "them elias did not": 2 times in 2 scenes (1.1.1/bexar/linnville-ash, 1.1.1/olompali/the-slope)
+- "elias did not hear": 2 times in 2 scenes (1.1.1/bexar/council-house, 1.1.1/olompali/the-slope)
+- "through the smoke and": 2 times in 2 scenes (1.1.1/arkansas/merritts-room, 1.1.1/olompali/the-slope)
+- "had said it would": 2 times in 2 scenes (1.1.1/olompali/the-slope, 1.1.1/taos/the-colonel)
+- "in front of him": 2 times in 2 scenes (1.1.1/arkansas/merritts-room, 1.1.1/olompali/the-slope)
+- "front of him and": 2 times in 2 scenes (1.1.1/arkansas/merritts-room, 1.1.1/olompali/the-slope)
+- "and did not get": 2 times in 2 scenes (1.1.1/olompali/the-slope, 1.1.1/taos/the-pueblo)
+- "on the chihuahua road": 2 times in 2 scenes (1.1.1/bexar/council-house, 1.1.1/taos/the-colonel)
+- "for the first time": 2 times in 2 scenes (1.1.1/jornada/the-jornada, 1.1.1/taos/the-colonel)
+- "about the age of": 2 times in 2 scenes (1.1.1/arkansas/merritts-room, 1.1.1/taos/the-colonel)
+- "all the way down": 2 times in 2 scenes (1.1.1/jornada/the-jornada, 1.1.1/taos/the-pueblo)
+- "on the far side": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/taos/carsons-letter)
+- "and told him to": 2 times in 2 scenes (1.1.1/bexar/linnville-ash, 1.1.1/taos/the-silent-camp)
+- "and did not know": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/tlatelolco/del-rio)
+- "did not know whether": 2 times in 2 scenes (1.1.1/arkansas/merritts-room, 1.1.1/arkansas/the-crossing)
+- "water and come back": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/jornada/camp-resolution)
+- "and come back for": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/jornada/camp-resolution)
+- "come back for the": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/jornada/camp-resolution)
+- "back for the rest": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/jornada/camp-resolution)
+- "at him and said": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/tlatelolco/the-quill)
+- "on the fourth day": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/bexar/linnville-ash)
+- "could not make it": 2 times in 2 scenes (1.1.1/arkansas/the-crossing, 1.1.1/tlatelolco/santiago)
+- "a few weeks after": 2 times in 2 scenes (1.1.1/arkansas/three-fires, 1.1.1/jornada/the-jornada)
+- "looked at him and": 2 times in 2 scenes (1.1.1/arkansas/merritts-room, 1.1.1/tlatelolco/the-quill)
+- "of the council house": 2 times in 2 scenes (1.1.1/bexar/council-house, 1.1.1/bexar/linnville-ash)
+- "he told him to": 2 times in 2 scenes (1.1.1/bexar/council-house, 1.1.1/jornada/the-jornada)
+- "whose voice it was": 2 times in 2 scenes (1.1.1/bexar/whose-voice, 1.1.1/tlatelolco/santiago)
+- "and every man who": 2 times in 2 scenes (1.1.1/bexar/whose-voice, 1.1.1/tlatelolco/santiago)
+- "and the lockhart girl's": 2 times in 2 scenes (1.1.1/bexar/linnville-ash, 1.1.1/tlatelolco/santiago)
+- "the last week of": 2 times in 2 scenes (1.1.1/jornada/camp-resolution, 1.1.1/tlatelolco/the-passport)
+- "came back with a": 2 times in 2 scenes (1.1.1/jornada/camp-resolution, 1.1.1/jornada/the-jornada)
+
+## Short closing sentences (seven words or fewer): 15
+
+Most frequent last words: him (3), either (1), it (1), waited (1), out (1), papers (1), open (1), not (1), on (1), mouth (1)
+
+- `1.1.1/taos/the-colonel`: I do not expect to settle either.
+- `1.1.1/taos/the-colonel`: The cantinas were the least of it.
+- `1.1.1/taos/the-pueblo`: Vauban, he said, would not have waited.
+- `1.1.1/taos/the-silent-camp`: It had not washed out.
+- `1.1.1/arkansas/merritts-room`: She kept the papers.
+- `1.1.1/bexar/council-house`: The door was still open.
+- `1.1.1/bexar/linnville-ash`: Elias did not answer him.
+- `1.1.1/jornada/camp-resolution`: Navarro had not.
+- `1.1.1/jornada/the-jornada`: Pruett had dropped back with him.
+- `1.1.1/jornada/the-jornada`: They went on.
+- `1.1.1/jornada/the-jornada`: Caleb wiped his mouth.
+- `1.1.1/tlatelolco/santiago`: He listened for it all the same.
+- `1.1.1/tlatelolco/santiago`: It might have been his.
+- `1.1.1/tlatelolco/santiago`: Nobody asked for a cent.
+- `1.1.1/tlatelolco/hair-buyer`: Caleb let him.
