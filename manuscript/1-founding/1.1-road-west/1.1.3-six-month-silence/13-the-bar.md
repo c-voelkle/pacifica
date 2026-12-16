@@ -1,0 +1,61 @@
++++
+dateline = "The Mokelumne and Carquinez · October 1847"
+synopsis = """On a bar of the Mokelumne a Sonoran will not show the upper pocket until Elias writes two promises down, and a Miwok guide names his price to Caleb, who two nights before learned what Elias has kept since Álamos. At Carquinez, behind bolted shutters, Elias proves the gold by the Colonel's craft, signs the partners' deed and refuses Castro a share on a rule that binds the President too. Washington, meanwhile, bargains over a country it thinks it knows."""
+turn = """The richest strike in North America has four finders, a deed and a rule, and the Republic has a secret to keep."""
+canon = ["CR-028", "CR-097", "CR-108", "CR-108-R6", "CR-109", "CR-111", "CR-112"]
+mode = "mixed"
+mode_note = "The bar is Caleb's (the people and the conditions are spoken to him) and the deed Elias's (the assay, the rule and the hairline); the Chronicler gives Washington's summer of 1847 afterwards, as irony the reader holds against the find."
++++
+
+§ the-bar · caleb · 1847-10
+<!--
+where: a bar of the Mokelumne in the Sierra foothills
+present: CT-CALEB, CT-ELIAS, CT-SONORAN-MINER, CT-MIWOK-GUIDE
+mentioned: CT-FRENCH-MENTOR
+turn: Coarse gold is in the pan, Quiroz holds Elias's written promise, and Tumu has named his price to Caleb.
+synopsis: Elias squats at a flat boulder writing two promises in Spanish while a lean Sonoran stranger refuses to point up the iron-stained bench until he signs, and a Miwok guide watches from the bank. Caleb, three paces back, is still hot from two nights before, when Elias opened the Plutarch's back flyleaf and said he had been after this since Álamos. Quiroz opens the upper pocket and the pan comes up coarse; Tumu takes no share and speaks his condition to Caleb, not Elias. At the fire, while Elias weighs ounces with the orchard's stillness, Caleb asks Tumu how many men this will bring up the canyon.
+reveals: institutions: under the Ordinances of 1783 a Mexican cannot register a mine in the Republic, so a share inside a citizen's registration is his only way to hold one
+build: Enters cold on the boulder: the creased sheet, Elias's pencil, Quiroz's hand flat on the paper until both terms are written (a quarter; Elias's pledge against any punitive tax on Sonoran and Mexican miners). Particulars: the iron-stained bench above the bar; the first pan coming up coarse; Tumu on the bank, the condition said in Spanish to Caleb because Caleb does not push. The flyleaf (Ortiz 1828 · Placerita 1842) is Caleb's memory in four to six kinetic sentences, never a pluperfect flashback that freezes the boulder (G1 guardrail). Stops at the fire on Caleb's question, Tumu's answer or none, Elias's scale still moving.
+unsaid: Caleb's hurt at three years of not being told
+weight: set-piece
+target: 1300
+plants: tumu-condition, quiroz-pledge
+pays-off: big-bar-gold
+note: Opens the section in media res (G1 Q1). The bar is "the bar" in Caleb's voice; Upper Big Bar is the Chronicler's, once, later (brief §7). Quiroz is "Quiroz" to Caleb, who meets him here as a stranger (1.1.1's Álamos scene is Elias's). Tumu first appearance: Northern Sierra Miwok of the Mokelumne and Cosumnes country, brother of a hereditary headman; never merged with Ynitia's Coast Miwok. Tumu takes no share because a share would make him a partner in digging up his own country (L307). The Colonel's hanging reached Elias that summer as bare word (L286); the confession comes "raw from" it. tumu-condition pays off February 1851 (1.1.4); quiroz-pledge pays off by half with the license paper (chapter 17). Caleb calls him Elias.
+status: stub
+-->
+
+§ the-deed · elias · 1847-10
+<!--
+where: the assay room and yard at Carquinez
+present: CT-ELIAS, CT-CALEB, CT-SONORAN-MINER, CT-CASTRO, the Battalion men
+mentioned: CT-FRENCH-MENTOR, CT-PIO-PICO, CT-ALVARADO
+turn: Elias refuses Castro on a rule that binds the President too, and leaves to sell Mexico a peace before anyone talks.
+synopsis: The last of the Battalion men walk out of the Carquinez yard with their season's pay, and Elias watches the money go east. Behind bolted shutters he proves the gold by the discipline the Colonel taught him at Taos, and the thrill of it is his. Caleb refuses the third and asks to stand level with Quiroz; the deed is signed, a half and two quarters. Castro walks in for a share for his unpaid soldiers, is refused on a rule that no officer of the executive will hold one, Elias's own to stand in a surveyor's name, hears the hairline in it, tests it and lets it stand.
+reveals: character: Elias's first rule of office, made before he holds one: no officer of the executive holds a share, his own included
+build: Enters on the yard, three or four sentences of image with no dialogue: the Battalion men going out of the gate with their pay, the money already spoken for in the east (L283). Then the shutters bolted; particulars: the furnace, the acid and the cupel as the Colonel taught him (Stage 3 gives the method), the fineness read off the button; the deed on the bench, Caleb's "level with him"; Castro's spurs on the floor and the arrears in his mouth. Stops on Elias seeing that one word to the American squadron before Mexico signs ends the Republic, and leaving for Monterey and Querétaro.
+unsaid: that the rule is made for a future Elias will occupy
+weight: set-piece
+target: 1200
+plants: the-hairline
+note: G1 Q1, Q2, Q5; the Colonel's first gesture of Act I (brief §1). The Battalion's rule is never stated; Castro's coin in 1849 enacts it (chapter 17). Elias leaves for Monterey to brief Pico and take Alvarado, then by sea for Querétaro (Stage 3 sets the voyage; L293 "They leave Monterey in haste"). The seven: the four finders, Pico, Castro, Alvarado; Quiroz's kinsmen not told. Castro bears no grudge (author, 9 Dec). The patronage of 1844 ends here (L307). the-hairline pays off when Elias holds executive office.
+status: stub
+-->
+
+§ the-bridge · chronicler · 1847-04/1847-09
+<!--
+where: Washington; Fort Leavenworth; the Salt Lake road
+present: CT-CHRONICLER
+mentioned: CT-JAMES-POLK, CT-NICHOLAS-TRIST, CT-FREMONT, CT-VALLEJO, CT-PABLO-DE-LA-GUERRA, CT-JAMES-BUCHANAN, the Battalion
+turn: The reader learns Washington bargained all summer over California's future while not one of them knew what lay under the Mokelumne.
+synopsis: While Elias dug, Polk had suspended judgment on the Republic and sent Trist south with instructions still claiming Upper California at the peace table; Frémont had been arrested at Fort Leavenworth; Vallejo and de la Guerra, by Panama, had got Buchanan to initial a conditional text in September. The Battalion men took their road to the Salt Lake. Nobody in Washington knew what lay under the Mokelumne, and nobody who knew was in Washington.
+reveals: alternate history: Buchanan initials a conditional text with an independent California's envoys while Trist's instructions still claim it
+cites: Polk's diary, 1847; Trist's instructions of April 1847; the order for Frémont's arrest, August 1847; the initialed text of September 1847 in the convention's file; the Battalion's muster-out
+build: Enters on Polk's diary for the spring (the "suspension"), then Trist's instructions; Frémont's arrest in one sentence; Vallejo and de la Guerra in Buchanan's office; the Battalion on its road east in a clause. Stops on the irony, held and not pointed.
+unsaid: that Washington would have taken California had it known
+weight: bridge
+kind: bridge
+target: 300
+note: G1 Q1 (3). Hartnell stays out (he sails only after Querétaro, chapter 14). Kearny's report and the Larkin memorandum are I-1's and are not told again. Pablo de la Guerra and Vallejo are not told of the gold (L293).
+status: stub
+-->
