@@ -59,3 +59,7 @@ Six points on the stubs (applied the same day):
 5. `sutters-fort`: hurt, recognition, wry forgiveness. Note added: Sutter's recognition is of what he sees in October 1848, never a gloss on another history; the Sacramento squatter fight of August 1850 (L363) is still ahead.
 6. `the-deed`: Elias's laugh at the button stays; Caleb's refusal of the third is dry, quiet and firm. `london-and-washington` cut to ~575 words in five drumbeats, ending on Polk's diary; the spring return moves into the seal's opening.
 Targets now about 14,905 words in seventeen scenes.
+
+## The author's Le Carré pass, 16 December 2026, 16:45
+
+Six moves at no extra length, written into the stubs' `build` and `note` fields the same day: Querétaro (Peña y Peña probes the too-ready principal; Elias fights a secondary clause on its merits, so the cover is emphasis, never a false word, L293); the seal (Elias not curious enough about Larkin's valley letter, a half-beat late; Larkin half-suspects and lets the exchange go ahead; Caleb sent out by the side door); two papers (Vallejo's refusal dry and fair; his own reason for refusing the stand stays canon's, no American party fight, L293; the grief came by a covert channel); the coupon (the agent notes the date of entry, spring 1848; whether he feeds the 1850 charge is 1.1.4's to decide, since L309 has it brought by Elias's enemies at home); Lot's ride and the Sacramento street (the armor first, then it drops). Canon checks: Alvarado pressed by creditors in 1847 (CR-112 D-39); Elias 23 at Querétaro, 25 in May 1849.

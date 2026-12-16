@@ -52,7 +52,7 @@ mentioned: CT-PASTOR
 turn: Elias has one street in the Republic where he is Eli and not the Director.
 synopsis: At river dusk in December, lanterns just lit, the Director walks home alone along the street where he lodges, and a woman of twenty-seven steps off the boardwalk into his path and says, in the voice of a girl accusing a boy, "You broke my father's nose." He knows her before he has worked out how. She calls him Eli, which nobody has in twelve years, and he stands in the street laughing.
 reveals: character: there is one person before whom Elias is not the Director, and he laughs like a boy
-build: Enters cold and quiet against the window's noise: the river, the lanterns, his steps. Particulars: her bonnet or shawl; the line; "Eli". Stops on the laugh.
+build: Enters cold and quiet against the window's noise: the river, the lanterns, his steps. The armor first: a woman stepping into his path reads to him as a petitioner, and he has the Director's answer ready. Then the line, and it slips past the reflex. Particulars: her bonnet or shawl; the line; "Eli". Stops on the laugh.
 unsaid: what she wants of him
 weight: scene
 target: 650

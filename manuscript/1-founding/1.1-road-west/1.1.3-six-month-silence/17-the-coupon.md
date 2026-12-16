@@ -31,12 +31,12 @@ mentioned: CT-CASTRO, CT-WILLIAM-HARTNELL, CT-SONORAN-MINER
 turn: Elias's own half of the claims stands behind the Republic's first cash coupon to London, his pages to go first.
 synopsis: An hour later Elias comes back from the presidio with the empty strongbox tally, and the bondholders' agent is waiting with the ledger open at 1 July and objects that emptying the treasury six weeks before the first cash coupon puts it at risk. Elias takes his certified Mokelumne claim pages from the desk drawer, sets Quiroz's quarter, which he holds in trust, visibly aside, and lays his own half under the agent's hand: if the customs and the bullion fall short, his pages go first.
 reveals: economy: the Director pledges his own registered claims behind the Republic's first cash coupon to London
-build: Enters on the tally and the agent already in the room, the ledger open at July. Particulars: the agent's figures against the date; the claim pages, copies from the sealed registry, Quiroz's quarter laid to one side; the agent's hand on the rest. Stops on the receipt written.
+build: Enters on the tally and the agent already in the room, the ledger open at July. The agent is a dry, unblinking City man who has read Hartnell's clause and knows how it was worked. Particulars: the agent's figures against the date; the certified claim pages, copies from the sealed registry, Quiroz's quarter laid to one side; the agent's nib pausing over the date of entry, spring 1848, four months before the decree. "Entered before the decree, Mr. Thorne." "They were. Are they good for July?" No lecture, no shock. Stops on the receipt written, and the fact filed away.
 unsaid: that the Director now holds what he refused Castro
 weight: scene
 target: 550
 plants: coupon-pledge
-note: G2 split of Q13. The first time the hairline shows: the Director of Mines holds claims. The agent seeing pages from the sealed registry links to the state-secrets charge of 1850 (L309; 1.1.4). Quiroz's quarter is in trust (L307) and is not pledged. The pledge returned uncalled is the gazette's one line (chapter 18).
+note: G2 split of Q13. The first time the hairline shows: the Director of Mines holds claims. The agent seeing pages from the sealed registry links to the state-secrets charge of 1850 (L309; 1.1.4). Quiroz's quarter is in trust (L307) and is not pledged. The pledge returned uncalled is the gazette's one line (chapter 18). Le Carré pass (author, 16:45): The agent notices the date; whether he is a source for the state-secrets charge of spring 1850 (L309, brought by "Elias's enemies at home") is for 1.1.4's brief to decide; here he only files it away.
 status: stub
 -->
 
@@ -85,7 +85,7 @@ mentioned: Admiral Tromelin, CT-KAMEHAMEHA-III
 turn: Elias rides for joy beside a prince who wants nothing from him, and learns what one frigate does to a kingdom.
 synopsis: Elias rides into the foothills with the Hawaiian princes on their way east, and Lot, eighteen, who loves horses and hard country and wants nothing from the Director, rides beside him while his brother keeps ahead. On the ride Lot tells what France has just done at Honolulu: the fort dismantled, the government buildings ransacked, his uncle the king's yacht sailed off to Tahiti under a French crew. Elias takes the point the princes do not have to make.
 reveals: alternate history: France sacks Honolulu Fort while it pledges never to take California or Hawaii
-build: Enters at a gallop or a hard climb, Elias laughing at something. Particulars: Lot's seat on a horse; the country opening; the yacht in Lot's telling. Stops on the ridge, or on the point taken and not said.
+build: Enters at a gallop or a hard climb. For the first stretch Elias reflexively hunts for Lot's angle, waiting for the ask (a harbor, a loan, an assay concession, a favor), because nobody has ridden beside the Director in a year without wanting a signature; only when Lot races him up a ridge and asks for nothing does his shoulder drop, and he laughs. Particulars: Lot's seat on a horse; the country opening; the yacht in Lot's telling, which lands on Elias not as Pacific policy but as something done to the one uncalculating friend he has found. Stops on the ridge, the point taken and not said.
 unsaid: that Hawaii needs California as a friend
 weight: scene
 target: 600
