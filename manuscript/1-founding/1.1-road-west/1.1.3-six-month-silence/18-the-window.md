@@ -1,11 +1,28 @@
 +++
-dateline = "San Francisco and Sacramento · autumn to December 1849"
-synopsis = """In the packed queue outside the State Assay Office the Sonorans give the Director a name, after Kohler refuses to countersign for a sergeant who followed Elias down the slope at Olompali, the sergeant fails the examination, and Elias does not wave the paper aside. The gazette's first number prints the Republic's accounts and its miners' names, and the government moves upriver. On a cold street in Sacramento a woman steps into his path and calls him by the oldest name he has."""
+dateline = "The Contra Costa hills, San Francisco and Sacramento · autumn to December 1849"
+synopsis = """A Hawaiian prince who wants nothing from him rides into the hills with Elias and tells him what France did at Honolulu. In the packed queue outside the State Assay Office the Sonorans give the Director a name, after Kohler refuses to countersign for a sergeant who followed Elias down the slope at Olompali, the sergeant fails the examination, and Elias does not wave the paper aside. The gazette's first number prints the Republic's accounts and its miners' names, and the government moves upriver. On a cold street in Sacramento a woman steps into his path and calls him by the oldest name he has."""
 turn = """The stamp is trusted because a comrade failed, and a stranger's crowd and an old friend give Elias his two names."""
-canon = ["CR-022", "CR-034", "CR-071", "CR-097", "CR-108", "CR-109", "CR-111"]
+canon = ["CR-022", "CR-034", "CR-071", "CR-094", "CR-097", "CR-108", "CR-109", "CR-111"]
 mode = "mixed"
-mode_note = "The window and the street are Elias's; between them the Chronicler gives the gazette and the move to Sacramento, the record that carries Elias's name to Abigail."
+mode_note = "The ride, the window and the street are Elias's; between them the Chronicler gives the gazette and the move to Sacramento, the record that carries Elias's name to Abigail."
 +++
+
+§ lots-ride · elias · 1849-10
+<!--
+where: the Contra Costa hills toward Mount Diablo, across the bay from San Francisco
+present: CT-ELIAS, CT-LOT, CT-ALEXANDER
+mentioned: Admiral Tromelin, CT-KAMEHAMEHA-III
+turn: Elias rides for joy beside a prince who wants nothing from him, and learns what one frigate does to a kingdom.
+synopsis: Elias rides into the foothills with the Hawaiian princes on their way east, and Lot, eighteen, who loves horses and hard country and wants nothing from the Director, rides beside him while his brother keeps ahead. On the ride Lot tells what France has just done at Honolulu: the fort dismantled, the government buildings ransacked, his uncle the king's yacht sailed off to Tahiti under a French crew. Elias takes the point the princes do not have to make.
+reveals: alternate history: France sacks Honolulu Fort while it pledges never to take California or Hawaii
+build: Enters at a gallop or a hard climb. For the first stretch Elias reflexively hunts for Lot's angle, waiting for the ask (a harbor, a loan, an assay concession, a favor), because nobody has ridden beside the Director in a year without wanting a signature; only when Lot races him up a ridge and asks for nothing does his shoulder drop, and he laughs. Particulars: Lot's seat on a horse; the country opening; the yacht in Lot's telling, which lands on Elias not as Pacific policy but as something done to the one uncalculating friend he has found. Stops on the ridge, the point taken and not said.
+unsaid: that Hawaii needs California as a friend
+weight: scene
+target: 600
+plants: lot-friendship
+note: Author's trim (15:52), about 550 words: Elias and Lot; Alexander rides, unnamed beyond "his brother" and silent (L405, "Elias rides with them"); Judd stays in San Francisco. CR-111 rule 9: the stretch in which he is liked as well as right. Stage 3 dates the princes' passage (autumn 1849) and Tromelin's sack (August 1849). Plants Hawaii for 1.1.4–1.1.5. Lot is eighteen (born 11 December 1830). Tromelin is named in CR-094 and has no registry ID: a mention here, with the ID owed through CR-108-R7 if the prose names him. Historian's pass (author, 17:01): L405's "the foothills" are the Coast Range hills behind Carquinez, a boat crossing from San Francisco, rough open horse country beside Elias's own boatyard; the Sierra is a multi-day journey. Author, 17:15: moved to open chapter 18, after the Tuolumne closes chapter 17.
+status: stub
+-->
 
 § the-window · elias · 1849-10
 <!--
@@ -28,9 +45,9 @@ status: stub
 <!--
 where: San Francisco; the Tuolumne camps; the road to Sacramento
 present: CT-CHRONICLER
-mentioned: CT-ELIAS, the Tuolumne miners' meeting
+mentioned: CT-ELIAS, the Tuolumne motion-maker
 turn: The Republic prints its accounts, its miners' names and the Director's, and no portrait of the camps' legend.
-synopsis: The Mines office prints its first quarterly gazette in English and Spanish, each county's receipts and spending and the names of the men who filed, under a Tuolumne meeting's resolution printed at the head of the list, with the Director's name among the officers. One line reports the Director's pledge returned uncalled. The camps put an earlier man's coat on him, each crowd its own, and he corrects none of them; in December the government moves to Sacramento.
+synopsis: The Mines office prints its first quarterly gazette in English and Spanish, each county's receipts and spending and the names of the men who filed, under the Tuolumne resolution Elias took on the creek flat, printed at the head of the list, with the Director's name among the officers. One line reports the Director's pledge returned uncalled. The camps put an earlier man's coat on him, each crowd its own, and he corrects none of them; in December the government moves to Sacramento.
 reveals: culture: the Republic prints its accounts and its miners' names in two languages, under different front pages, and no portrait
 cites: the gazette's first number, English and Spanish; the Tuolumne resolution; the Assembly's act of removal to Sacramento
 build: Enters on the first number's two front pages. Particulars: the resolution; the one line on the pledge. Ends on the move upriver, short.
@@ -38,7 +55,7 @@ unsaid: the legend
 weight: bridge
 kind: bridge
 target: 180
-pays-off: coupon-pledge
+pays-off: coupon-pledge, tuolumne-motion
 plants: first-number
 note: Author's trim: about 180 words; Brigham Young's coin and the war-damages act off the page. L325, L334, L341. The gazette prints no account of Olompali, Providencia or the find beyond the record.
 status: stub
