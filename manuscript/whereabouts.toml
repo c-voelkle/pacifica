@@ -142,3 +142,64 @@ when = "1846-08-02"
 not_at = ["Sutter's Fort"]
 source = "12-the-gate.md (1.1.2, locked): 'Mr. Kern commands here, for the captain'"
 note = "Not at the gate; he hears of the Olompali prisoners' story second-hand (I-1 brief, Q10)."
+
+# --- 1.1.3 The Six-Month Silence and the Assayer (Stage 3, 16 December 2026) -------------------
+
+[[pin]]
+person = "CT-ALVARADO"
+when = "1847-12"
+at = ["Querétaro"]
+source = "master_storyline L293 (CR-028, CR-097): Alvarado and Elias reach Querétaro after the fall of the capital; the Convention of Querétaro, December 1847"
+
+[[pin]]
+person = "CT-PENA-Y-PENA"
+when = "1847-12"
+at = ["Querétaro"]
+source = "archontology.org, Peña y Peña and Anaya: Minister of Relations under the interim President Anaya at Querétaro, 12–13 November 1847 – 8 January 1848"
+note = "He is the foreign minister of the Querétaro scene (brief Q6; Stage 2 review)."
+
+[[pin]]
+person = "CT-PIO-PICO"
+when = "1848-06"
+at = ["Monterey"]
+source = "master_storyline L297, L304 (CR-028, CR-097): the President receives the spring report and the Assembly ratifies at Monterey in June"
+note = "History differs (Pico in Sonora, 1846–48); canon governs."
+
+[[pin]]
+person = "CT-THOMAS-LARKIN"
+when = "1848-06"
+at = ["Monterey"]
+source = "master_storyline L297 (CR-028): Larkin brings the ratified convention to Monterey in June as the first American chargé d'affaires"
+note = "History has him at San Francisco on 1 June 1848 writing to Buchanan; canon governs."
+
+[[pin]]
+person = "CT-SUTTER"
+when = "1848-10"
+at = ["Sutter's Fort"]
+source = "master_storyline L314 (CR-108, CR-109): Sutter's Fort becomes the northern license station under contract"
+
+[[pin]]
+person = "CT-CASTRO"
+when = "1849-05"
+at = ["Monterey"]
+source = "master_storyline L325 (CR-109): Castro's soldiers' arrears paid in coin at the Monterey presidio in the spring of 1849"
+
+[[pin]]
+person = "CT-FREDERICK-KOHLER"
+when = "1849-01/1849-05"
+not_at = ["San Francisco"]
+source = "master_storyline L331 (CR-109): Kohler lands in the summer of 1849"
+
+[[pin]]
+person = "CT-LOT"
+when = "1849-10"
+at = ["San Francisco"]
+source = "Lot Kapuāiwa to Bates, San Francisco, 10 October 1849 (Hawaiian Mission Houses, Ali'i letters); master_storyline L405 (CR-094)"
+note = "Left Honolulu with Judd and Alexander on 11 September 1849. The ride is in the Contra Costa hills across the bay; the scene's where names San Francisco."
+
+[[pin]]
+person = "CT-ALEXANDER"
+when = "1849-10"
+at = ["San Francisco"]
+source = "Lot Kapuāiwa to Bates, San Francisco, 10 October 1849; The Journal of Prince Alexander Liholiho (ed. Adler, 1967); master_storyline L405"
+

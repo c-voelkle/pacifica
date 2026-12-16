@@ -75,3 +75,7 @@ Q21 approved (CR-108-R7 amends L304 to "President Pico, with Castro and Alvarado
 ## G2 passed, 16 December 2026, 17:21 (the author)
 
 Two nits first: chapter 17's `canon` drops CR-094 (it went to chapter 18 with `lots-ride`) and its dateline reads May to September 1849; the Tuolumne's build stops on the motion-maker spelling his own name out letter by letter for Elias's pencil. G2 closed on eighteen scenes, about 15,605 words in targets. Stage 3 begun.
+
+## Stage 3, 16 December 2026 (v1)
+
+`research.md` written: whereabouts (nine pins added to `whereabouts.toml`: Alvarado and Peña y Peña at Querétaro, December 1847; Pico and Larkin at Monterey, June 1848; Sutter at the fort, October 1848; Castro at Monterey, May 1849; Kohler not at San Francisco before summer 1849; Lot and Alexander at San Francisco, October 1849); a decisions sheet R1–R8 (the road to Querétaro by San Blas; Hartnell by Tampico and the Royal Mail packet; the Battalion's winter road south; the American Camp on Woods Creek for the Tuolumne; Clay Street for the Assay Office; Isaac Owen off the page; Monterey's government house unnamed; Polk's mail); five gaps before G3; particulars by scene; a fact list. Marks: [S] sourced, [S~] secondary or web, to confirm in print, [C] canon, [V] unverified.
