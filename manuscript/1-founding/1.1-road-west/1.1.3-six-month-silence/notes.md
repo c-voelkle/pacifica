@@ -170,3 +170,24 @@ Applied:
 The bridge's sentence-length shares are still outside the Chronicler band at 11 sentences (one long, three short). This is noise at that length; nothing was padded.
 
 G3 doc (r2): [Pacifica 1.1.3 · Chapter 13 · The Bar (r2)](https://claude.ai/artifact/LKXmcDx8sBwoRfwti8hLEB). r1 keeps its doc as the record of that round.
+
+## The author's first-scene note, 16 December 2026, 22:31 (r3)
+
+The author read `the-bar` in r2 and made three cuts in the doc, kept in the repo:
+- "Nobody had asked him closer."
+- "Quiroz did not dig where Caleb would have dug."
+- "or an American"
+
+His note: the gold comes too easy. They should have been camping for days, tired out, with Caleb and Elias hard at work and blistered from panning, no jerked beef left, and the find coming from Elias's Fitzcarraldo-like determination. The signing with Quiroz should feel like a distant memory by the time they find the gold.
+
+Rewritten as r3 (the-bar 1,410 → about 2,140 words; target 1,300 → 2,100). The cold open, the anchors, the flyleaf memory, Tumu's condition, the fire and the ending are kept. The new middle:
+- **Quiroz's first bowl:** only fine color. It is the right gravel, but the gold is down on the rock.
+- **Six days on the lip:** carrying down to the river and panning. The mules can't keep their feet loaded. Caleb's hands open by the second evening. The beef gives out on the fourth day; beans, then Tumu's acorn bread from his brother's people (Levy, *Handbook* 8: acorns in late fall).
+- **Quiroz advises quitting** on the sixth day, politely, hat in hands.
+- **Elias walks the bench** with his compass and stakes the inside of the old river's turn against the hill. This pays off big-bar-gold: the gold waits on the old bench.
+- **Three days in the pit:** through red gravel and gray clay, bailing with the coffee pot, Elias in the water to the knees. "Fools were the only people who had ever found anything."
+- **The find:** the iron rings on slate standing on edge, and the cracks give the coarse gold. Quiroz puts his hand to his shirt where the paper is, and Caleb had forgotten the paper.
+
+Checks: outline 0/0, canon lint clean, Caleb's voice in band. The section's targets now come to about 16,700 against the 17,000 ceiling.
+
+Doc (r3): [Pacifica 1.1.3 · Chapter 13 · The Bar (r3)](https://claude.ai/artifact/1x3Mt5zyuL8JCseyntdWqM). The deed and the bridge are unchanged from r2.
