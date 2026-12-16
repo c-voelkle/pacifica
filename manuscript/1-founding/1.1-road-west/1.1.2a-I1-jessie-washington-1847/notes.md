@@ -51,3 +51,4 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **For the author:** "Lilly" (her spelling) against "Lily" in the cast and the book so far.
 - **Reading copy:** the same doc updated to r3 (rev 2), https://claude.ai/artifact/3nwuVAcyyvkr2KRWyHL2F2.
 - **10:38, the author:** "I think she stays. Lilly is fine. Q13 is approved." Applied: whereabouts note, brief §8, research §2; Q13 note on the gate's record (prose unchanged); "Lilly" in the brief, research and profile.
+- **10:48, the author:** to a contemporary reader "Mr. Frémont" does not read as her husband. Kept her usage (178 times in her letters to Lizzie Lee; "my husband" none) and tied the name to the marriage twice: "the motto Mr. Frémont and I have kept since we were married" (P1); Lilly asks Carson "about her papa, whom she has not seen in two years" (Frémont left in June 1845). Voice all OK; doc at rev 4.
