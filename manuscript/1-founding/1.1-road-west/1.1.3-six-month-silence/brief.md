@@ -4,7 +4,7 @@ Stage 1 of `manuscript/PROCEDURE.md`. **Waiting for G1** (revised after the auth
 
 Sections §1–§2 marked *proposed* are the drafter's reading of the section, offered for the author to keep, change or replace at G1, as he did for 1.1.2 (its spine, arc, triage, Caleb's share and ending were his G1 additions). §8 holds the open questions, each with a recommendation.
 
-**Span:** about September 1847 to December 1849 (the skeleton says October 1847 to November 1849; Q2 and Q11). **POV:** Elias and Caleb, with the Chronicler. **Length:** about 15,000 to 16,500 words in six chapters (reader chapters 13–18), with 1.1.2's ceiling of 17,000. **Seams:** I-1 (Jessie Frémont, Washington, June 1847) comes before; 1.1.4 (the flood of January 1850) after.
+**Span:** October 1847 to December 1849 (the skeleton says October 1847 to November 1849; Q1, Q2 and Q11). **POV:** Elias and Caleb, with the Chronicler. **Length:** about 16,000 words in six chapters, two acts of three (reader chapters 13–18), with 1.1.2's ceiling of 17,000. **Seams:** I-1 (Jessie Frémont, Washington, June 1847) comes before; 1.1.4 (the flood of January 1850) after.
 
 ## 1. What the section is about *(revised after the author's G1 notes, 16 December 2026, 15:01)*
 
