@@ -72,17 +72,41 @@ Notes for the author:
 - **Corrections we see and don't** (Q4): "you was", "he done", "them that were" left; spelling and the run-on sense of dictation mended. The page shows her leave "you was" and mend one other thing; she states no rule.
 - **The cover** (Q3): "Elias Thorne, Monterey, Upper California". Carson gives her the name for it; that is the click.
 
-## 5. The voice, calibrated (brief Q8)
+## 5. The voice, calibrated (brief Q8; recalibrated 16 December 2026)
 
-Measured on Jessie's own words as Inskeep quotes them (letters of 1843–1847 to Adelaide Talbot, to her husband, to Polk, to Lizzie Lee; her later recollection of Westport), with the quotations from John, Polk and Lily removed: 13 passages, about 800 words, 47 sentences. A small sample, so the figures are directional.
+**Sources, now in the Research folder** (`02 American West, Southwest and Native Nations`, from the author, 16 December): Herr and Spence, *The Letters of Jessie Benton Frémont* (1993); *The Will and the Way Stories* (1891); *Far-West Sketches* (1890); *A Year of American Travel* (1878). *Souvenirs of My Time* (1887) is still missing.
 
-| Measure | Her letters | Proposed target (brief) | Adjusted |
-|---|---|---|---|
-| Mean sentence | about 18 words | 15–21 | 15–21 (kept) |
-| Over 40 words | about 6% | 3–8% | 3–8% (kept) |
-| Under 8 words | about 21% | 12–25% | 12–25% (kept) |
-| Semicolons per 1,000 | about 1 | 0–4 | 0–3 |
-| "which" per 1,000 | about 6 | 0–4 | 0–6 |
-| Dashes per 1,000 | about 8 | none | noted, not a target |
+**Why the first calibration failed.** It measured about 800 words of letters as Inskeep quotes them, with a sentence splitter that broke on "Mr.". It set the sentences too short, and it measured only five numbers, none of which touches how her sentences are built. r1 and r2 met those numbers in the house's plain "and … and" narration, which is not hers.
 
-What the samples add to the profile: the dash as her habit of turning a sentence ("so you see dear Mrs. Talbot I can say nothing to comfort you—but only repeat—patience patience"); quick self-mockery that undercuts her own complaint ("I have written you a raven's letter"); "Mr. Frémont" and "Father"; a public coyness that knows exactly what it is asking for (the patronage letter to Polk). The ampersand is a letter-writer's and stays in what she copies, not in her narration. Better calibration would need *Souvenirs of My Time* or *A Year of American Travel*, which are not in the Research folder.
+**The corpus.** Her letters 1843–1856, extracted from Herr and Spence without the editors' notes (about 16,400 words); within it the eight letters of 1846–47 (to Frémont, Larkin, Polk twice, Torrey, Lizzie Lee, Beale; about 3,300 words), which are the nearest to June 1847. The interchapter speaks from inside the days it tells, so the letters are the model, not the memoirs of 1878–91, which look back and are written for print.
+
+| Measure (voice_check) | Letters 1843–56 | 1846–47 | r2 | Target (r3) |
+|---|---|---|---|---|
+| Mean sentence | 22.5 | 22.9 | 17.9 | 18–24 (dialogue lowers it) |
+| Over 40 words | 12.7% | 14.6% | 6.5% | 8–15% |
+| Under 8 words | 18.7% | 18.8% | 22.6% | 12–25% |
+| Dashes per 1,000 | 8.2 | 5.4 | 0.9 | 4–10 |
+| "and" + "&" per 1,000 | 32.2 | 29.7 | 44.2 | 24–36 |
+| "but" per 1,000 | 8.2 | 8.8 | 0.9 | 5–12 |
+| "for" per 1,000 | 14.8 | 19.1 | 5.4 | 10–20 |
+| Semicolons per 1,000 | 0.9 | 2.4 | 0 | 0–3 |
+| "which" per 1,000 | 3.3 | 3.6 | 1.8 | 1–6 |
+
+The four new measures are now in `voice_check.py` (dashes, and, but, for) and in `style/voices/jessie.toml`. The difference they catch: she reasons and concedes ("for", "but", "although … yet", "still"), where r2 strung clauses on "and".
+
+**Her moves, from the letters** (short examples; the full profile is in `jessie.toml`):
+- The dash turns to a second thought or a sting: "He says he is 'fat stout & all the time in a good humour'—and has not been sick an hour" (Talbot, 1843).
+- Feeling named, then qualified or mocked: "I have written you a raven's letter in place of the comfort I mean to administer" (Lee, April 1847); "like many a better & wiser person I fell before its force" (Talbot, 1844); "I am so unreasonable I constantly want to hear more".
+- Other people's words folded in: "Father says…", "Mr. Webster says…", "Mr. Westcott says patronage is only used for bribery" (to Polk, February 1847).
+- Officials judged in a word or a clause: "Capt. Stockton's letters are vexatious—because they require more assistance from Mr. Frémont" (Torrey, March 1847); "the Department … with a view to the praise of Congress for their economy".
+- Frank about the heart, silent about the plan; the editors call it "diversionary rhetoric of compliance". This is the line for the unsaid: she may say what she feels, never what a paper is worth.
+- French and allusion: *le bon temps viendra*, the motto of Frémont's letters (to JCF, June 1846); *selon les règles*; Rachel weeping for her children.
+- Lily's sayings reported ("papa's lepote").
+
+**Her own telling of the evening** (*The Will and the Way Stories*, 1891, pp. 38–42; written forty-four years later, so a check on facts and on Carson's words, not a model for her narration):
+- Carson "brought up to the library an illustrated Byron which had attracted him among the books in the parlor below." This reconciles CR-110 §A3.1.3 (the parlour) with the library: the book comes up from the parlour; the reading is in the library.
+- "It made him too full of excitement to read it patiently." He is stirred, not suspicious; he "kindled to fury over the wild-horse episode".
+- His words, as she gives them: "Read it out to me—you will read it quicker than I can! It looks like In'dian-work—they're devils enough for just such work as that." Pass A's cut of "devils enough" (as unsourced) was wrong: it is in her account. Restored in r3.
+- At the lines: "That's so, that's so! He knows how a man feels! That's the way I felt." Then the Blackfeet, who "destroyed my caches and carried off all my furs and skins… I had to wait for the right men to help punish the thieves. Then my time came, and we left mourning in their tribe."
+- She misquotes Byron from memory ("The patient hate, and vigil long"); in 1847 she reads from the book, so r3 keeps the 1819 text ("patient search").
+- The weeks of waiting at the State Department, and Carson coming back from it: "He is such a fair-looking gentleman—who would think he is not to be trusted!" r3 uses this for the danger the unsaid line needs, in place of r2's invented gloss on Polk.

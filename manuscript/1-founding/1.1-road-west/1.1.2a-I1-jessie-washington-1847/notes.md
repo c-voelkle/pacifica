@@ -40,3 +40,12 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Not taken:** Pass A C6 (the second winter is 1835–36, so "eleven years" agrees with 1.1.1's "eleven years later"); L7 (the Vance misattribution stays unremarked; that is the Q10 design).
 - **Raised for the author:** C5, Jessie's departure with Carson for St. Louis on 15 June (Inskeep) against CR-110 A3.1.6 (Carson goes home to Taos; Jessie in Washington that winter).
 - **Reading copy (G3/G4):** "Pacifica 1.1.2a · Interchapter I-1 · The Letter-Book (r2)", https://claude.ai/artifact/3nwuVAcyyvkr2KRWyHL2F2 (project 169c9555-3d30-43a7-8b1e-874d37ef3689).
+
+## Voice recalibration, r3 (16 December 2026)
+
+- **09:50, the author:** "The prose still reads a bit generic. Did you calibrate the drafter to any of Jessie's autobiographical or epistolary work?" Answer: no; numbers only, from 800 words quoted in Inskeep.
+- **09:59, the author** sent Herr & Spence, *The Letters* (1993), *The Will and the Way Stories* (1891), *Far-West Sketches* (1890), *A Year of American Travel* (1878); saved to Research/02. Asked for "an authentic sounding calibration of Jessie's voice for the telling of this evening".
+- **Recalibration:** research.md §5 rewritten; `jessie.toml` rewritten on 16,400 words of her letters (targets and the corpus figures); `voice_check.py` gains dashes, and, but, for per 1,000.
+- **r3 drafted** in her letter voice, then given to a fresh reviewer with her letters of 1843–47 and the 1891 account (score 5/10: "Penelope Fitzgerald playing Jessie"). Applied: indignation for her husband in place of irony; anger at the President's civility; fragments and one-line beats folded into her sentences; Carson on fire at the Blackfeet (1891: "kindled to fury"), not deadpan; Carson's speech normalized in her narration ("I came", "taught him"; dialect stays only in what she leaves in the letter: *you was*); fewer verbatim 1891 lines; *le bon temps viendra* as their motto, not a sign-off; "Lilly" as she spells it. Kept against the reviewer: the 1819 Byron text (the book is open); the Department line stays in direct speech but reworded.
+- **Checks:** voice all nine OK; outline, lint_canon clean; 1,504 words (target 1,300, +16%).
+- **For the author:** "Lilly" (her spelling) against "Lily" in the cast and the book so far.

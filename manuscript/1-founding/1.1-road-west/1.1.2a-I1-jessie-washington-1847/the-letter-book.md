@@ -5,14 +5,14 @@ turn = """The hand that wrote the case against California all evening writes Car
 canon = ["CR-108", "CR-108-R4", "CR-110"]
 mode = "pov"
 mode_note = "First person, the pilot for interchapters (brief §4): told from inside the evening, no listener, no knowledge after June 1847; not a document the Chronicler holds."
-draft = "r2"
+draft = "r3"
 +++
 
 § the-letter-book · jessie · 1847-06
 <!--
 where: Senator Benton's house on C Street, Washington
 present: CT-JESSIE-FREMONT, CT-KIT-CARSON
-mentioned: CT-THOMAS-HART-BENTON, CT-FREMONT, CT-ELIAS, CT-CALEB, CT-FRENCH-MENTOR, CT-THOMAS-LARKIN, CT-JAMES-POLK, CT-KEARNY, CT-CASTRO, CT-THORNE-FATHER, Josefa Carson, Pablo Jaramillo, Narciso Beaubien, Lucien Maxwell, Charles Beaubien, Lily Frémont, Edward Kern
+mentioned: CT-THOMAS-HART-BENTON, CT-FREMONT, CT-ELIAS, CT-CALEB, CT-FRENCH-MENTOR, CT-THOMAS-LARKIN, CT-JAMES-POLK, CT-KEARNY, CT-CASTRO, CT-THORNE-FATHER, Josefa Carson, Pablo Jaramillo, Narciso Beaubien, Lucien Maxwell, Charles Beaubien, Lilly Frémont, Edward Kern
 turn: The hand that wrote the case against California all evening writes Carson's grief for a Californian, copies it into the same book, and keeps it.
 synopsis: In her father's absence Jessie has written his case against California into a letter to St. Louis, "renegade dragoon" and all, when Carson asks her to read him Mazeppa and walks the library through the old hetman's revenge. He stops her and dictates a letter to Reuben Thorne's boy about the Colonel's hanging, with no revenge in it, and she learns that the boy is the Thorne of the Monterey paper. She keeps the original in the desk and copies it into her letter-book under the letter to St. Louis.
 reveals: culture: the founder's childhood survives in the letter-book of the house that is writing the case against his Republic
@@ -26,44 +26,46 @@ note: First person, the pilot (brief §4). Benton in St. Louis (F1); the counter
 status: drafted
 -->
 
-The sand was still drying on the fourth page to Father when Mr. Carson, at the big table behind me, stopped turning the leaves of the Byron. Father is in St. Louis until the Senate sits again. He had asked me to send him everything in my husband's letters to me from California that a man could use, and there was a good deal, and none of it cheerful. The President, when I took Mr. Carson to him on Monday, had been kind to me and had told me nothing. The worst of it was not even Mr. Frémont's own. His battalion had a story from the men the Californians took at a ranch called Olompali and kept five weeks, about an American with them named Vance, a man who had been a dragoon, who brought them in at the end and who had fired on Americans with the rest. I made it shorter for Father. Renegade dragoon. He likes a phrase he can carry onto the floor of the Senate.
+I had written four pages to Father this evening and was sanding the last when Mr. Carson, who had been turning over the Byron at the big table behind me all the while, left off turning the leaves. Father is in St. Louis until the Senate sits again. He had asked me for everything in my husband's letters from California that could be of use to him, and that was nearly everything, for there was hardly a page in them that did not tell of some fresh injustice done him by men who were glad enough of him last summer—and in the last of them, as if to spite the rest, our old motto, *le bon temps viendra*. The President received Mr. Carson and me on Monday and was very pleasant, talking of everything in the world except Mr. Frémont, so that we came away with our hands full of civility and nothing else in them. I do not know which provoked me more, his kindness or my own dullness in not seeing what it meant until I was on the stairs. Mr. Carson came back from the Department the next day quite troubled, saying, "Such a fair-looking gentleman—how is a man to tell he can't be trusted?" and that went to Father too, though not in those words. But the worst of all did not come from Mr. Frémont himself but from his men. They had it from the prisoners the Californians took at a ranch called Olompali and kept five weeks that there was an American among their captors, a man named Vance, and a dragoon once, if you please, who had fired on his own countrymen with the rest and then brought the prisoners in at the end. It was a great deal too long for Father, so I gave it him in two words, a renegade dragoon, for he likes a phrase he can carry onto the floor of the Senate, and it would be a poor sort of daughter who could not furnish him one.
 
-Mr. Carson had the book open at the plate of Mazeppa's ride, the young man stripped and bound along the horse's back and the wolves coming behind.
+Mr. Carson had brought the book up from the parlor after dinner, and it lay open at the plate of Mazeppa, the young man stripped and bound along the horse's back, the horse running mad across a plain with the wolves behind and only the stars to see by.
 
-"It looks like Blackfoot," he said, without looking up.
+"It looks like Indian work," he said. "They're devils enough for just such work as that."
 
-He bent over the verses and moved his lips a while, as if he could read them if he chose, and then he brought the book to the desk and pushed it across to me. "You read it to me. You can do it so much faster."
+He tried the verses for himself, but he was too stirred to go at them patiently, so that before he was down the first page he brought the book to the desk and pushed it across to me. "You read it to me—you'll go a good deal quicker than I can."
 
-I read, and he got up and walked, to the wall and round again, and I had to lift my voice for him at the far end. I have read Byron to Father and to my friends and to a good many gentlemen who wished to be thought to have read him already, and none of them listened as he did, as though the poem might be lying to him and he meant to catch it at it. He stopped by the window at *the patient search and vigil long / Of him who treasures up a wrong*.
+So I read it out, and gave him all the voice I had, for there is no use reading Byron any other way. He could not sit for it. He walked to the bookcases and back while I read, but at the wild ride he could not keep still at all. I have read Byron to Father and to a good many gentlemen who wished to be thought to have read him already, but never to any one who listened as he did, with his whole heart, as though it were his own story and not a poem at all. At *the patient search and vigil long / Of him who treasures up a wrong* he stopped by the window.
 
-"Now that's so!" he said. "That's the word—he knows how it is!"
+"That's so, that's so!" he said. "He knows how a man feels!"
 
-He told me then about some Blackfeet who had stolen a season's beaver from him when he was young, and how it was three years before he and his partners could get back to thank them. "But our time came, and we left mourning in their tribe." He said it in the voice he had used since he came about the price of hackney carriages. I had not heard him say anything like it before, and I looked at the page rather than at him.
+Then it all came out, standing there, all on fire as he told it: the Blackfeet who had broken up his caches when he was young and carried off every fur and skin he had. "I came back. I thanked them for their conduct. But I had to wait—I had to wait for the right men to help me punish them. Then my time came, and we left mourning in their tribe." I confess it made me cold, for I had known him only as the gentlest creature in the house, who carries Lilly up the stairs on his shoulder, so that I looked at the page rather than at him.
 
-I had found my place again when he said, "That's enough of him, ma'am," and drew a chair to the other side of the desk, which he seldom does, and asked whether I would write something for him.
+I had found my place again when he said, "That's enough of him, ma'am," and drew a chair to the other side of the desk—which he never does, for he would rather stand in a room than sit in it—and asked whether I would write something for him.
 
-I took a clean sheet from under the pages for St. Louis and left a space at the head of it. He was quiet so long that I thought he had changed his mind.
+I took a clean sheet from under the pages for St. Louis and left a space at the head of it. He was so long about beginning that I thought he had thought better of it.
 
-"I come home by Taos in April," he said at last, "and was ten days there. They'd hung the Colonel on the ninth."
+"I came home by Taos in April," he said at last, "and was ten days there. They'd hanged the Colonel on the ninth."
 
-I wrote it, and he went on with stops, and in the stops I could hear my Lily turn over in the room above. They had hanged six men outside the jail. Maxwell had taken him to the place where they put this one, and there was no stone yet. A letter in French had been read at the court and Beaubien had told the jury what was in it. Mr. Carson did not know what was in it and had not asked. "Put down that I won't tell how it was with him in January," he said. "I wasn't there, and them that were don't agree."
+I put it down. He went on with long stops between, in which I could hear Lilly turn over in the room above. They had hanged six men outside the jail. Maxwell had taken him to the place where they put this one, and there was no stone yet. A letter in French had been read at the court, and Beaubien had told the jury what was in it; Mr. Carson did not know what was in it and had not asked. "Put down that I won't say how it was with him in January," he said. "I wasn't there, and I won't tell what I didn't see."
 
-I put that down as he said it, and how his wife, Josefa, had gone through the wall of the Governor's house with the other women, and how they had found her brother Pablo and Narciso Beaubien under the straw in the stable trough and killed them there. He went back eleven years then, to a winter at Taos and a boy reading aloud by his father's fire out of a French book, about a young man and a road to Athens. I left *you was* as it came and wrote *asked* where he said *ast*.
+Then how his wife, Josefa, had got out through the wall of the Governor's house with the other women that night, and how they had found her brother Pablo and young Narciso Beaubien under the straw in the stable trough and killed them there. I am ashamed to say I wrote that part faster than the rest, for I could not bear to be long about it, and I thought of Lilly overhead and could hardly keep my hand steady. Then he went back eleven years, to a winter at Taos and a boy reading aloud by his father's fire out of a French book, about a young man and a road to Athens, but that went slowly, for he wanted it as he had it. I let *you was* stand, but *ast* I could not bear, and made it *asked*.
 
 "Who is it to?" I said, when he stopped.
 
 "Reuben Thorne's boy, Elias. He's at Monterey."
 
-I wrote *Elias* in the space at the head. I had the name already. It was on the paper Mr. Larkin had sent east in the spring with General Kearny's report, the paper of what the Californians would give the United States if the United States would let them alone, drawn up with Mr. Larkin by one Elias Thorne, for their Republic. It was in Mr. Frémont's letters too, as Castro's clerk, the one who came up the river to Sutter's Fort with a commodore's letter in his coat and would not let Mr. Kern have his parole. I had pictured a man of Father's age with a pen behind his ear.
+I wrote *Elias* in the space at the head. The name I knew very well, though I had never thought to hear it spoken in this house. It was on the paper Mr. Larkin sent east in the spring with General Kearny's report—the paper of what the Californians would give the United States if the United States would let them alone—drawn up with Mr. Larkin by one Elias Thorne, for their Republic. It was in Mr. Frémont's letters too, as Castro's clerk, the one who came up the river to Sutter's Fort with a commodore's letter in his coat and would not let Mr. Kern have his parole. I had always fancied him a dry old man of Father's age with a pen behind his ear, and now he must be young, which vexes me a little, for I like to be right about people.
 
-"The Colonel learned him his French out of that book," Mr. Carson said.
+"The Colonel taught him his French out of that book," Mr. Carson said.
 
-I did not write that down.
+That I did not put in the letter, for it seemed said to himself and not to Elias.
 
-"Elias read me the Report once," he said. "The one with me in it. At Gavilan, the morning we pulled out." Mr. Frémont's letter about Gavilan said nothing of it.
+"Elias read me the Report once," he said, "at Gavilan, the morning we left—where it tells about me."
+
+Mr. Frémont had written me pages about Gavilan, the flag and the camp and the Californians watching from below, and never a word of this, though he tells me everything, or I had thought so.
 
 "Put down that she read me a piece about a man tied to a horse," Mr. Carson said, "and I had her stop."
 
-So I wrote myself into his letter as *she*, which is a thing the Reports have taught me to do without minding. He was sorry about the Colonel, he said, who had always been good to him, and good to the boy. He was going home to Taos and not to California, it being another country now, and the letter was to go however I could send it. I said that I would keep it until somebody was going out by sea. He took the pen from me and made his name at the bottom, *C. Carson*, slowly, the way he does, and said good night, and went up.
+So I wrote myself into his letter as *she*, which the Reports have long since taught me to do without minding. "He was always good to me," he said, "and he was good to the boy." He was going home to Taos and not to California, it being another country now, and the letter was to go however I could send it. I said that I would keep it until somebody was going out by sea, and he was satisfied with that, for he has more faith in my arrangements than I have. He took the pen from me and made his name at the bottom, *C. Carson*, slowly, the way he does, said good night, and went up.
 
-When he had gone I wrote *Elias Thorne, Monterey, Upper California* on the outside in my best hand and put it in the left-hand drawer of the desk. Then I copied it into my letter-book, under the letter for St. Louis, as I copy everything that leaves this house in my hand.
+When he had gone I wrote *Elias Thorne, Monterey, Upper California* on the outside in my best hand and put it in the left-hand drawer of the desk. Then I copied it into my letter-book, under the letter for St. Louis, as I copy everything that goes out of this house in my hand.

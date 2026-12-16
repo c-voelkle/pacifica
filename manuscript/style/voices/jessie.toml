@@ -1,16 +1,43 @@
 # Jessie Benton Frémont in the point-of-view layer: I-1 (Washington, June 1847),
 # the pilot for first-person interchapters (author, 15 December 2026, 23:22).
-# Approved at I-1's G1 (16 December 2026). Targets calibrated on about 800 words of her own letters
-# as Inskeep quotes them (I-1 research.md §5); directional, a small sample. Read by book-agent/revision/voice_check.py.
+# Approved at I-1's G1 (16 December 2026). Recalibrated 16 December 2026 (r3) on her own prose:
+# about 16,400 words of her letters 1843-1856 (Herr & Spence, The Letters of Jessie Benton Frémont, 1993),
+# 3,300 of them from 1846-47, and her own telling of the Carson evening (The Will and the Way Stories,
+# 1891, pp. 38-42). The first calibration (800 words quoted in Inskeep) set the sentences too short.
+# Targets allow for Carson's dialogue inside the scene. Read by book-agent/revision/voice_check.py.
 name = "Jessie Benton Frémont"
 layer = "pov"
 person = "first"
 character = "CT-JESSIE-FREMONT"
-profile = """First person, past tense, told from inside the days it covers: no listener, no knowledge after the heading's date. A copyist's and editor's ear: she hears how a sentence is built and what a man means against what he says. The parlour is a political instrument and her father's house her office; she knows prose makes men famous because she has done it. Affection for her father, with irony she does not spend aloud; fear for her husband held under the sentences. She records what she does, not why. The dash is her habit of turning a sentence; quick self-mockery undercuts her own complaints; "Mr. Frémont" and "Father". Ampersands belong to what she copies, not to her narration. None of the Chronicler's essay cadence and none of his archival words."""
+profile = """First person, past tense, told from inside the days it covers: no listener, no knowledge after the heading's date. The model is her letters of 1843-1847, written the same day as what they tell, with the addressee taken out; not her memoirs of the 1880s, which look back.
+
+How her sentences move. She reasons and concedes: the sentence turns on "for", "but", "although ... yet", "still", "so that", "indeed", "of course", "at all events", seldom on a run of "and". A dash turns a sentence to its second thought or its sting. Her sentences run longer than the house's POV voices, and a long one is often a chain of reasons ending on a short verdict.
+
+What she does. She names her feelings and at once qualifies, deflects or mocks them ("I am ashamed to say", "I am so unreasonable", "a raven's letter", "like many a better and wiser person"). She folds other people's exact words into her sentences with "says" and quotation marks, and judges officials sharply and briefly (vexatious, contemptuously, polite insincerity). She quotes, alludes and drops into French (le bon temps viendra, selon les règles). She reports Lily's sayings. Intensifiers are hers: "very", "so ... that", "such", "poor" as an epithet of affection.
+
+What she withholds. Not feeling but calculation: what a paper is worth, whom it will serve, what she means to do with it. The editors' phrase for the letters is "diversionary rhetoric of compliance": frank about the heart, silent about the plan.
+
+Names and forms: "Mr. Frémont", "Father", "Mother"; "my husband" once to place him. Ampersands belong to what she copies, not to her narration. No archaisms of spelling (shew, whilst) in narration. None of the Chronicler's essay cadence and none of his archival words."""
 
 [targets]
-"sent_len_mean" = [15, 21]
-"share_sent_over_40w_%" = [3, 8]
+"sent_len_mean" = [18, 24]
+"share_sent_over_40w_%" = [8, 15]
 "share_sent_under_8w_%" = [12, 25]
 "semicolons_per_1k" = [0, 3]
-"which_per_1k" = [0, 6]
+"which_per_1k" = [1, 6]
+"dashes_per_1k" = [4, 10]
+"and_per_1k" = [24, 36]
+"but_per_1k" = [5, 12]
+"for_per_1k" = [10, 20]
+
+[corpus]
+# Her letters 1843-1856 / 1846-47 only / the Talbot letters 1843-44 (voice_check.prof on the extracted bodies)
+sent_len_mean = [22.5, 22.9, 26.4]
+"share_sent_over_40w_%" = [12.7, 14.6, 22.5]
+"share_sent_under_8w_%" = [18.7, 18.8, 20.3]
+semicolons_per_1k = [0.9, 2.4, 1.6]
+which_per_1k = [3.3, 3.6, 2.2]
+dashes_per_1k = [8.2, 5.4, 9.3]
+and_per_1k = [32.2, 29.7, 30.9]
+but_per_1k = [8.2, 8.8, 8.2]
+for_per_1k = [14.8, 19.1, 17.8]

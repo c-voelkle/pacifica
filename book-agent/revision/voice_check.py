@@ -64,7 +64,9 @@ def prof(paras):
         "share_sent_under_8w_%": round(100 * sum(x < 8 for x in L) / len(L), 1),
         "which_per_1k": r(r"\bwhich\b"), "semicolons_per_1k": round(1000 * t.count(";") / n, 1),
         "seemed_perhaps_per_1k": r(r"\b(seemed|seem|seems|perhaps|as if|as though)\b"),
-        "elias_words_per_1k": r(r"\b(sum|sums|judgment|judgement|reckoning|drainage|calculation|deduce|inference)\b")}
+        "elias_words_per_1k": r(r"\b(sum|sums|judgment|judgement|reckoning|drainage|calculation|deduce|inference)\b"),
+        "dashes_per_1k": round(1000 * t.count("\u2014") / n, 1), "and_per_1k": r(r"\band\b|&"),
+        "but_per_1k": r(r"\bbut\b"), "for_per_1k": r(r"\bfor\b")}
 def placement(paras):
     iss = []
     for p in paras:
