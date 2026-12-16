@@ -31,3 +31,9 @@ Five flourishes: paper moving from sealed to published as the unspoken spine; th
 Approved as recommended: Q6, Q8, Q9, Q12, Q14 (in chapter 16), Q15, Q16.
 
 Applied the same day. Q13 recorded as the one causal scene, with two scenes as the fallback. §9a gains two points: Querétaro 1842 was the passport's first endorsement on the road north, not his exit from Mexico (Elias c. 1824, so 23 at Querétaro); option B still has Vallejo told before the decree, as L300 requires. Chapter plan now about 16,600 words with four Chronicler bridges.
+
+## The author's trim, 16 December 2026, 15:52
+
+A "kill your darlings" pass for drafting margin (16,600 planned against 17,000): Hartnell's "used" to one sentence in ch. 16's bridge; Frémont at Taos fused with the 1849 statutes into one bridge, ch. 17 opening hot on the coupon; the Battalion out of the deed scene; Lot's ride to ~550 words with Alexander and Judd off the page; Marshall, Broderick, Young's coin and the war-damages act cut from 1.1.3; ch. 15 scene 1 one room and one tension, the Padrino beat two lines or cut; the paper motif an instinct, not a checklist. Target ~14,900.
+
+Applied the same day with three canon adjustments (brief §9a 7–9): the Battalion stays as a three-to-four-sentence image at the deed scene's opening, because L283 has Elias watch the money go east and take his rule from it; Alexander rides with Elias and Lot, unnamed and silent, because L405 has Elias ride "with them" (Judd stays in town); Marshall's cut needs CR-108-R7 to lift R4 A14. The Padrino beat kept as a two-line gesture (the spine promises it). The spring return to the gravels moved to a clause in ch. 14's bridge. Plan: ~15,100 words.
