@@ -47,7 +47,7 @@ The one text every later scene quotes from. The Taos paragraph is **locked** (1.
 >
 > I am writing this by the hand of Mrs. Frémont, as you know I cannot do it myself.
 >
-> I came home by Taos in April & was there ten days. They had hung the Colonel on the ninth, outside the jail, & five more with him. Maxwell took me to where they put him. There is no stone yet. I left money with the padre at Ranchos to see him marked.†
+> I came east by Taos in April & was there ten days. They had hung the Colonel on the ninth, outside the jail, & five more with him. Maxwell took me to where they put him. There is no stone yet. I left money with the padre at Ranchos to see him marked.†
 >
 > There was a letter in French that they read at the court, & Beaubien told the jury what was in it. I do not know what was in it & I did not ask. I will not tell you how it was with him in January, for I was not there & them that were do not agree.
 >
