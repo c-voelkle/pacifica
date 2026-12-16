@@ -18,7 +18,7 @@ reveals: institutions: whoever signs a weight for the Republic is examined first
 build: Enters loud and wet: coal smoke, mud to the ankles, shouting in English and Spanish, the furnaces glowing behind glass. Particulars: Kohler's signature withheld, his pride in it; the sergeant's easy warmth and the stool he assumes; the examination sheet; the stamped ingot passing out of the window. Stops on the name, said in the queue, heard through the glass.
 unsaid: the slope
 weight: set-piece
-target: 1500
+target: 1600
 plants: the-assayer
 note: G1 Q20 (2). L331: the examination is Kohler's; Elias backs it against his instinct and does not like it, owning it only later. slope-silence holds: nobody names the slope, the reader may feel it. No office of the Republic uses the name. the-assayer pays off with the Committee's handbills of 1856. Broderick off the page (at most "a New York friend" of Kohler's). The figures stay in someone's hand. Stage 3 dates the Office's opening and the queue.
 status: stub

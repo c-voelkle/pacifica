@@ -18,7 +18,7 @@ reveals: institutions: the Republic records the find in a sealed executive regis
 build: Enters on the wax: Pico's seal pressed, the cabinet locked, the key in Pico's pocket. Particulars: Alvarado's letter taken from the courier in two lines; Larkin's dispatch case and his courtesy; a rumor in the room (a man from the foothills at the door, or a question Larkin almost asks; Stage 2 review to choose one). The Assembly's vote, taken at once. Stops with Larkin on the plaza, the cabinet still locked behind Elias.
 unsaid: the gold
 weight: set-piece
-target: 1600
+target: 1700
 plants: sealed-registry
 note: G1 Q19 (one room and one tension, author's trim 15:52) and the Padrino beat (CR-112 §A7.2.2, two lines). L297: no minister tells Larkin anything false; the gold is confirmed only in October. Larkin knew Elias since 1844 (1.1.2) and told him in January 1846 that Carson was with Frémont (CR-108-R4 A16). sealed-registry pays off with the state-secrets charge of spring 1850 (L309; 1.1.4). Stage 3 pins Larkin's landing date and where the Assembly sits.
 status: stub

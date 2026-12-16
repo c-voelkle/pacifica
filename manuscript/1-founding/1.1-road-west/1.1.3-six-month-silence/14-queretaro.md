@@ -18,7 +18,7 @@ reveals: economy: California buys Mexico's recognition by assuming about three m
 build: Enters with the convention's draft on the table and the defeated government's need for money and a word other than surrender in the room. Particulars: the clerk's stamp and seal as in 1842, now on the other side of the table; the minister's question about security; Elias's sentence; Alvarado's hand flat on his knee. The pledge never to join the United States or cede territory is read aloud as a term. Stops on the signatures, or on Alvarado's look at the door.
 unsaid: the Mariposa
 weight: set-piece
-target: 1500
+target: 1600
 note: G1 Q6, the mirror of 1842 without a flashback (1.1.1, 06-tlatelolco.md, the-passport). Elias is twenty-three. Whether Peña y Peña is on the page is Stage 3's; the minister is named by Stage 3 (whereabouts pins for both). The convention also guarantees Mexican citizens' and the Church's property (L293). The road there and back is the Chronicler's.
 status: stub
 -->
