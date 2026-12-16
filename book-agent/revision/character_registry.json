@@ -1179,7 +1179,7 @@
       "tier": "supporting",
       "identity_state": "approved_alternate_role",
       "story_bible_section": "CT-JESSIE-FREMONT",
-      "narrative_profile": "Historical person in alternate history (1824–1902, *hist.*); CR-110, APPROVED 9 December 2026, integrated 11 December 2026 on `integration/cr-108-112`. Senator Benton's daughter and Frémont's wife. In June 1847, in her father's house in Washington, Kit Carson asks her to write for him, and she writes his letter about the boy, copying it that evening into her letter-book; that winter she gives the original to Vallejo, whom she asks to testify for her husband. Her pen makes the wronged hero of 1848 and the candidate of 1856. In September 1861 Lincoln receives her at midnight. After 1873 she keeps the family on her writing in New York. In 1891, ill in the New York winters, she goes west with her daughter to Los Angeles, where the Realm's magazines pay better and her name as a writer has outlived her husband's politics; the house is bought by a subscription among the American-born women of the city's clubs and her readers. Jessie dies there in December 1902, a foreigner in the country her husband failed to take. Her papers, with the letter-book and her copy of Carson's letter, pass to a California library and the Chronicler's archive.",
+      "narrative_profile": "Historical person in alternate history (1824–1902, *hist.*); CR-110, APPROVED 9 December 2026, integrated 11 December 2026 on `integration/cr-108-112`. Senator Benton's daughter and Frémont's wife. In June 1847, in her father's house in Washington, Kit Carson asks her to write for him, and she writes his letter about the boy, copying it that evening into her letter-book; that winter she gives the original to Vallejo, whom she asks to testify for her husband. Her pen makes the wronged hero of 1848 and the candidate of 1856. In September 1861 Lincoln receives her at midnight. After 1873 she keeps the family on her writing in New York. In 1891, ill in the New York winters, she goes west with her daughter to Los Angeles, where the Realm's magazines pay better and her name as a writer has outlived her husband's politics; the house is bought by a subscription among the American-born women of the city's clubs and her readers. Jessie dies there in December 1902, a foreigner in the country her husband failed to take. Her papers, with the letter-book and her copy of Carson's letter, pass to a California library and the Chronicler's archive.\n\n**CR-108-R6 (integrated 16 December 2026):** narrator of interchapter I-1 (Washington, June 1847), the first-person pilot. Her voice is her letters of 1843–47, not her memoirs: she reasons and concedes on \"for\" and \"but\", turns a sentence on a dash, names a feeling and at once qualifies or mocks it, folds others' words into her own, judges officials in a word, and says \"Mr. Frémont\" and \"Father\"; frank about the heart, silent about the plan (`manuscript/style/voices/jessie.toml`). Benton is in St. Louis; \"renegade dragoon\" is her phrase for him; she stays in Washington when Carson leaves on 15 June; her daughter is \"Lilly\".",
       "links": [
         {
           "relationship": "wife of",
@@ -1197,7 +1197,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-110"
+        "CR-110",
+        "CR-108-R6"
       ]
     },
     {

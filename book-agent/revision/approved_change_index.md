@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 115 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 116 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2042,6 +2042,18 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - Birth and death years of the new people other than Leese and Salvador Vallejo; the fate of history's fifth Taos murder convict; the page of Cleland's appendix.
+
+### CR-108-R6 — Interchapter I-1: the renegade dragoon's road to Washington, the first-person interchapter, and Jessie's evening (1846–1847)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- How 'renegade dragoon' reaches Caleb's name: the prisoner's oath inside the wall at Sutter's Fort, Sutter's men naming Vance, Frémont having it from them and writing it east, Jessie's compression in June 1847; a hidden note under L291 (A1).
+- Interchapters are told in the first person by default under two rules, with exceptions by brief; voice profiles calibrated on the person's own writing (A2; CR-107 note; cast.toml header).
+- I-1's length (about 1,650 words) an exception to CR-107's 800–1,500 range (A3).
+- Jessie's evening as the locked prose has it, and the author's decisions beside it: Benton in St. Louis, 8–14 June 1847, the library, Carson at Taos after the hanging, the copy before the drawer, Jessie in Washington after 15 June, 'Lilly' (A4; L286 note).
+- CR-110's three 'parlour's read 'the library' (T1 Case B); CR-110 §A3.1 item 1 corrected to the jail (CR-108-R4).
+- voice_check.py measures dashes, and, but and for per 1,000 words (A6).
+- Carson's letter's reference text in I-1 research.md §4, in the order and particulars of the locked prose; no marker at Ranchos (A5).
 
 ### Author-approved editorial safeguards
 
