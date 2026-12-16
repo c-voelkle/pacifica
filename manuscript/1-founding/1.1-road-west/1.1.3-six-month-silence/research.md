@@ -1,6 +1,6 @@
 # 1.1.3 The Six-Month Silence and the Assayer: research
 
-Stage 3 of `manuscript/PROCEDURE.md`, begun 16 December 2026 after G2 (17:21); v2 the same evening, checked against the books the author supplied (Bancroft VI, Taylor's *Eldorado*, the Larkin Papers VII, Polk's diary, Alexander Liholiho's journal, Tyler's Battalion history, the *Handbook of North American Indians* 8). This file governs historical particulars and whereabouts; `brief.md` governs canon. It is a **pantry, not a checklist**: the drafter takes the two to four particulars a scene needs and leaves the rest on the shelf. Pins are in `manuscript/whereabouts.toml` (nine added for this section).
+Stage 3 of `manuscript/PROCEDURE.md`, begun 16 December 2026 after G2 (17:21); v2 the same evening, checked against the books the author supplied (Bancroft VI, Taylor's *Eldorado*, the Larkin Papers VII, Polk's diary, Alexander Liholiho's journal, Tyler's Battalion history, the *Handbook of North American Indians* 8); v3 adds Mitchell's *Manual of Practical Assaying* for the window scene. This file governs historical particulars and whereabouts; `brief.md` governs canon. It is a **pantry, not a checklist**: the drafter takes the two to four particulars a scene needs and leaves the rest on the shelf. Pins are in `manuscript/whereabouts.toml` (nine added for this section).
 
 **How to read the marks**
 
@@ -17,7 +17,7 @@ Stage 3 of `manuscript/PROCEDURE.md`, begun 16 December 2026 after G2 (17:21); v
   - Polk, *The Diary of a President*, ed. Nevins (1929) (checked), and the Fourth Annual Message, 5 December 1848;
   - the record of Frémont's court-martial (Senate Ex. Doc. 33, 30th Cong., 1st Sess., 1848), and Frémont's *Defence* (January 1848);
   - Hammond, ed., *The Larkin Papers* VII (1960) (checked: Larkin to Buchanan, San Francisco, 1 June 1848, endorsed "Rec'd. 13 Sept. 48"; Monterey, 28 June 1848, p. 301; his June letters, pp. 289–301);
-  - J. Mitchell, *Manual of Practical Assaying* (London, 1846), for cupellation and parting (**not yet checked**: the file supplied under this title contains a World Bank working paper of 1980; a correct copy is needed);
+  - J. Mitchell, *Manual of Practical Assaying* (London, 1846; checked in the second edition, 1854): the balance and weights, pp. 67–76; cupellation, pp. 367–370; the assay of gold, ch. XXI, pp. 446–463. The methods are the French Mint's of the 1830s (Vauquelin, D'Arcet, Chaudet, Gay-Lussac) and stand for 1849; the second edition's California asides (p. 73, p. 450) are of 1854 and stay out of the prose;
   - *The Journal of Prince Alexander Liholiho* (ed. Adler, 1967) (checked: chronology, pp. xv–xvi; the San Francisco entries, pp. 3–8);
   - Tyler, *A Concise History of the Mormon Battalion* (1881) (checked: ch. XLI, the men who returned to California to work the winter of 1847–48);
   - Levy, "Eastern Miwok", *Handbook of North American Indians* 8 (1978), pp. 398–413 (checked);
@@ -41,7 +41,7 @@ Stage 3 of `manuscript/PROCEDURE.md`, begun 16 December 2026 after G2 (17:21); v
 
 Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-maker (fictional or canon-only; no outside constraint).
 
-## 2. Decisions for the author (one short sheet)
+## 2. Decisions for the author (one short sheet; R9 added in v3)
 
 **R1. The road to Querétaro (canon L293, L307).** The deed is late October 1847 at Carquinez. The American squadron takes Mazatlán on 11 November 1847, blockades San Blas from November and takes its fort on 11 January 1848 [S~: Pacific Coast campaign, Mexican–American War]. *Recommended:* Elias and Alvarado (with Hartnell) leave Monterey in the first days of November on a neutral brig for San Blas, ahead of the close blockade, and ride inland by Tepic and Guadalajara to Querétaro (about 600 miles, three weeks by horse), arriving early December; the convention is signed in the second half of December. The voyage is Chronicler compression; no scene needs it on the page. *Alternative:* land at Manzanillo for Colima and Guadalajara if San Blas reads too exposed.
 
@@ -59,6 +59,8 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 
 **R8. Polk's mail (Q16, `the-opening-managed`).** History: Polk's message of 5 December 1848 rests on the summer's dispatches ("the officer commanding our forces in California visited the mineral district in July last"); Larkin's dispatch of 1 June 1848 is endorsed "Rec'd. 13 Sept. 48", 104 days [S: Larkin Papers VII]. Lieutenant Loeser, carrying Mason's report and the gold in a tea caddy of 230 ounces [S: Bancroft VI], left Monterey in August by Payta and Jamaica [S: newspaper report of his arrival, reprinted 16 December 1848]; his arrival in Washington, often given as 7 December, is to confirm [S~]. [S: Polk, Fourth Annual Message, 5 December 1848.] In the Republic there is no American governor; the sources are Larkin's July–August dispatches and the squadron's. Consistent with the stubs; nothing to decide.
 
+**R9. The examination that fails the sergeant (`the-window`; L331).** Mitchell gives the test an assayer would actually set: a **check piece** of known fineness, assayed and reported in carats [S: Mitchell, pp. 460–461]. *Recommended:* Kohler hands every candidate the same check, a piece of standard gold (22 carats) cut from his own bar; the sergeant reports it **"half a carat better"**, because he boiled the cornet once in the weaker acid and left silver in it (the surcharge, p. 457). He erred the friendly way, in the miner's favour, and the Republic would have paid gold prices for silver; Kohler fails him for it, and the failed sheet carries the two figures in Kohler's hand. *Alternative:* he pulls the cupel out at the brightening and the bead spits, so his report is light (p. 369); an error against the miner, less interesting. *Not recommended:* the salted sample (a fraud test, not a skill test; it makes the sergeant a dupe, not a hurried man).
+
 ## 3. Gaps to close before G3
 
 1. Vallejo's landing (June–October 1848): no source can fix an invented voyage; the author chooses a month for `two-papers` (recommended: August, a Panama passage of the spring).
@@ -66,7 +68,7 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 3. ~~Hunt's winter ride south~~: closed by Tyler (R3 revised).
 4. ~~The princes' departure~~: closed (2 November 1849, Adler).
 5. ~~Upper Big Bar's ground~~: closed by Taylor, ch. IX (below).
-6. **New:** Mitchell's *Manual* (the file supplied holds another text); until a correct copy comes, the assay steps stay [S~].
+6. ~~Mitchell's *Manual*~~: closed (v3; the second edition, 1854, supplied by the author). The examination's test is now R9.
 
 ## 4. Particulars, by scene
 
@@ -86,8 +88,8 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 
 #### `the-deed` (Elias, late October 1847; set piece)
 - The Battalion men leaving the yard with their pay; the money "spoken for in the east" [C, L283]. Their road: they winter in the valley and cross in the spring (R3, Tyler).
-- The assay (the Colonel's discipline): weigh the sample; wrap it in lead with silver (inquartation, about three parts silver to one of gold) and melt it on a bone-ash **cupel** in the muffle until the lead soaks away and the bead **flashes**; flatten and roll the button, boil it in **nitric acid** to part the silver, anneal the gold and weigh again; fineness by the difference [S~: Mitchell, *Manual of Practical Assaying*, 1846]. Fineness stated in carats (24 pure) [S: Kohler's ingots read "CARAT 21 1/2"].
-- The touchstone and needles for a quick reading before the fire [S~].
+- The assay (the Colonel's discipline): weigh the sample; melt it with lead and about three parts of silver to one of gold (inquartation) on a bone-ash **cupel** in the muffle until the lead soaks away and the bead **brightens**; flatten and roll the button into a **cornet**, boil it twice in **nitric acid** to part the silver, anneal the gold and weigh again [S: Mitchell, pp. 367–370, 455–457, 460–461]. Fineness stated in carats (24 pure) [S: Mitchell, p. 459; Kohler's ingots read "CARAT 21 1/2"]. Details under `the-window`.
+- The touchstone and needles for a quick reading before the fire [S: Mitchell, pp. 453–454, 456].
 - The deed: four claims, a half and two quarters [C, L307]; registration three in Elias's name and one in Caleb's (author, 17:15).
 - Castro's arrears, the rule, the hairline [C, L307].
 
@@ -179,7 +181,30 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 - The stamp's form, from Kohler's ingots of 1850: the assayer's name and office, value in dollars and cents, weight in pennyweights (DWt.), fineness in carats ("F.D. KOHLER, STATE ASSAYER, CAL, 1850 $45.34 DWt. 49 ¾ CARAT 21 1/2"); a fee of one per cent of the stamped value [S: Kagin; Garrett ch. 11].
 - The rains of 1849 began in the autumn and turned the streets to mud [S~].
 - Dust at $16 for gold worth $18 [C, L331]. History: dust went in the mines in 1848 for $6 to $12 an ounce; the Philadelphia Mint found the first deposit "worth some cents over $18 an ounce" (8 December 1848); Loeser's specimens were bought "at $10 an ounce"; in 1849 the state's first governor proposed taxes received in gold "at sixteen dollars per ounce" [S: Bancroft VI, ch. VI and ch. on the state government].
-- The examination: a salted sample or two weights off [stub; Stage 3 gives the method from Mitchell].
+- The examination: see R9 (a check piece of known fineness, reported half a carat better because the parting was hurried).
+
+##### The assay, from Mitchell (a pantry for this scene; the prose takes two or three images and no sequence)
+
+What the queue can see, hear and smell through the window, behind the counter:
+- **The muffle.** A clay oven inside the furnace; the cupels, small bone-ash cups, sit on its floor. It is ready when the inside is "reddish white"; when the heat is right the cupel glows red and the metal in it is "very luminous and clear" [S: Mitchell, pp. 368–370].
+- **The lead fume.** As the lead burns off, a vapour rises from the cupels and fills the muffle; a ring-shaped stain spreads across the cupel from the metal to the rim as it drinks the litharge. Too cold, and the smoke is thick and heavy and falls back into the muffle; too hot, and it is scarcely visible and races up to the arch [S: pp. 369–370]. The furnace smells of hot lead and coal [V: smell not in Mitchell].
+- **The brightening** (the period's word; also "figuration" or "coruscation"). Bright patches in rainbow colours chase over the molten bead toward the rim; at the end the bead seems to spin on its axis and shows every colour of the rainbow at once, then all at once stops, goes dull and still, and a moment later takes the look of the pure metal [S: pp. 369, 452]. Gold can take a harder fire than silver at that moment; "the gold is but the purer" [S: p. 452]. Pulled out too soon, a bead can spit grains, which are lost [S: p. 369].
+- **The cornet.** The bead is hammered flat on an anvil, annealed, rolled thin in a little flatting-mill, annealed again, and rolled round a pen-quill or glass rod into a spiral, the cornet [S: pp. 456, 461]. It is boiled in a glass parting flask, first in weaker nitric acid, then twice in stronger, about ten minutes a boil; the flask is filled with water and turned over with a thumb on its mouth so the cornet drops whole into a small crucible [S: p. 461]. Fresh from the acid it is brittle and dull red; annealed, it shrinks and takes a metallic lustre, firm enough to weigh [S: pp. 456–457]. Red-brown fumes rise from the flask as the silver dissolves [V: general chemistry, not in Mitchell].
+- **The balance.** Three in a proper office: a bullion balance for the bar, a rough balance for ore and fluxes, and the true assay balance in its glass case, which carries about 100 grains and must turn with a thousandth of a grain; it is kept where no current of air reaches it [S: pp. 67–68, 76]. *The image the scene may want:* the teller window stands open on the street, while the balance that settles every argument works in a sealed glass case where a breath would spoil it.
+- **The touchstone.** The quick reading, done at the counter: a streak of the metal on the black stone, touched with a feather dipped in acid; the copper goes green and the gold stays; the streak is matched against touch-needles of known fineness [S: pp. 453–454, 456]. This is the window's instrument; the furnace is the back room's.
+
+What happens behind, in the order the drafter may compress (never laid out step by step on the page):
+- The sample is tiny: the "assay pound" is about 12 grains, and gold is reported in carats, each carat in four assay grains, each grain in eighths, 768 possible reports [S: pp. 74–75].
+- To find the gold, the assayer first adds silver, about three parts to one of gold, because acid cannot reach silver locked inside gold; then he dissolves the silver away [S: pp. 455–456, 460]. (A thematic gift: the office has to put in before it can take out. The drafter may use it once or not at all.)
+- Lead in proportion: an alloy of 900 thousandths wants about 10 parts of lead, one of 800 about 16 [S: p. 453, table].
+- The report is spoken against the standard: a cornet that outweighs the 22-carat weight by a carat weight is "one carat better"; one that falls short, "one carat worse" [S: p. 461]. The idiom is the assayer's own and can go in Kohler's mouth or on the sergeant's failed sheet.
+- The surcharge: hurried or weak acid leaves a little silver in the cornet, so the gold weighs heavier than it is; the cure is the second and third boil in stronger acid [S: p. 457].
+- A full gold assay takes the better part of an hour or more from fire to balance, the parting alone twenty minutes or so [S: p. 457, Chaudet's 20–23 minutes for the parting; V for the whole].
+
+California's dust, for the figures in someone's hand:
+- Analyses of California gold give about 87 to 90 per cent gold, 7 to 12 per cent silver, a trace of copper and iron, some sand [S: Mitchell, p. 450, citing Henry and Teschemacher]. That is about 21 carats, the fineness on Kohler's ingots (21½) [S: Kagin].
+- At the Mint's $20.67 for an ounce of fine gold, dust of that fineness is worth $18 to $18.67 an ounce, which is why the Mint found the first deposit "some cents over $18" and why $16 an ounce leaves the miner about one dollar in eight short [S~: the Mint price of 1834; arithmetic run 16 Dec 2026].
+- Kohler's ingot of 1850 ($45.34, 49¾ DWt., 21½ carats) works out at about 1.6 per cent under Mint parity ($46.06), close to the one per cent fee and the silver left uncounted [S: Kagin; arithmetic; V for the reason].
 
 #### `the-gazette` (Chronicler, November–December 1849; bridge)
 - The first number, English and Spanish [C, L334]; the government's removal to Sacramento in December [C, L341].
@@ -207,6 +232,9 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 | Licenses | $2 resident (six months on the register), $4 newcomer and seasonal | [C] |
 | Royalty | 5 per cent | [C] |
 | Dust | $16 an ounce, gold worth $18 (history: $6–12 in the mines, 1848; Mint, just over $18) | [C; S] |
+| California dust, fineness | about 87–90 per cent gold, 7–12 per cent silver; about 21 carats | [S: Mitchell, p. 450] |
+| Mint price of fine gold | $20.67 an ounce | [S~] |
+| Gold report | carats, assay grains and eighths; "one carat better / worse" | [S: Mitchell, pp. 75, 461] |
 | Vote for the men of 1849 | from 1851 | [C] |
 | Tromelin at Honolulu | 22 Aug – 5 Sep 1849 | [S] |
 | Princes leave Honolulu; in San Francisco | 11 Sep 1849; 3 Oct – 2 Nov 1849 | [S] |
