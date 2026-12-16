@@ -2053,9 +2053,7 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Jessie's evening as the locked prose has it, and the author's decisions beside it: Benton in St. Louis, 8–14 June 1847, the library, Carson at Taos after the hanging, the copy before the drawer, Jessie in Washington after 15 June, 'Lilly' (A4; L286 note).
 - CR-110's three 'parlour's read 'the library' (T1 Case B); CR-110 §A3.1 item 1 corrected to the jail (CR-108-R4).
 - voice_check.py measures dashes, and, but and for per 1,000 words (A6).
-
-**Still open:**
-- D-5: Carson's letter's reference text in I-1 research.md §4 (pending the author's word).
+- Carson's letter's reference text in I-1 research.md §4, in the order and particulars of the locked prose; no marker at Ranchos (A5).
 
 ### Author-approved editorial safeguards
 

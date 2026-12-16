@@ -39,7 +39,7 @@ Carson's road east (Sides, ch. 29; it agrees with CR-110 §A3.1.2): the Gila roa
 
 ## 4. The letter, full text (brief Q9)
 
-The one text every later scene quotes from, in the order and with the particulars of the locked prose (I-1 r3, 16 December 2026). The Taos paragraph is **locked** (1.1.1, `02-taos.md`, scene `carsons-letter`, verbatim, r20 on PR #113 unchanged). Everything else is drafted here for the author; the particular marked † goes beyond canon and is a proposal (CR-108-R6 D-5). Jessie's hand: some of Carson's usage mended, some left; ampersands as in her copy.
+The one text every later scene quotes from, in the order and with the particulars of the locked prose (I-1 r3, 16 December 2026). The Taos paragraph is **locked** (1.1.1, `02-taos.md`, scene `carsons-letter`, verbatim, r20 on PR #113 unchanged). Everything else was approved by the author as the reference text (CR-108-R6 D-5, 16 December 2026, 13:41). Jessie's hand: some of Carson's usage mended, some left; ampersands as in her copy.
 
 > Washington City, June 1847
 >
@@ -59,7 +59,7 @@ The one text every later scene quotes from, in the order and with the particular
 >
 > I am sorry for it. He was always good to me, & he was good to you.
 >
-> She read me a piece about a man tied to a horse, & I had her stop.†
+> She read me a piece about a man tied to a horse, & I had her stop.
 >
 > I am going home to Taos & not to California, it being another country now, so this goes to you how Mrs. Frémont can send it.
 >
@@ -67,8 +67,8 @@ The one text every later scene quotes from, in the order and with the particular
 > C. Carson
 
 Notes for the author:
-- **D-22's sentence** is "she read me a piece about a man tied to a horse". In Carson's mouth, with Jessie writing, it begins "She" with a capital; the canon wording is kept word for word. "& I had her stop" (†) is the only gesture toward the poem's revenge, and it turns away from it.
-- **The marker at Ranchos** (†) ties to the Dacier volume, which a Santa Fe bookseller said he had "from a family at Ranchos de Taos" (1.1.1). Cut it if it invents too much; "There is no stone yet" can stand alone.
+- **D-22's sentence** is "she read me a piece about a man tied to a horse". In Carson's mouth, with Jessie writing, it begins "She" with a capital; the canon wording is kept word for word. "& I had her stop" is the only gesture toward the poem's revenge, and it turns away from it.
+- **The marker at Ranchos** was cut (CR-108-R6 D-5): "There is no stone yet" stands alone.
 - **Josefa's escape through the wall** is history (the women dug through an adobe wall into the next house). Canon (D-15) has the trough through her account and no comment on the echo.
 - **No side on January**, nothing of Martínez, nothing of what the French letter said (D-7, D-30).
 - **Corrections we see and don't** (Q4): "you was", "he done", "them that were" left; spelling and the run-on sense of dictation mended. The page shows her leave "you was" and mend one other thing; she states no rule.

@@ -79,4 +79,5 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 
 ## Resume here
 
-D-5 (Carson's letter's reference text, research.md §4) waits on the author. Then rename 1.1.3's amendment to CR-108-R7 (branch manuscript/1.1.3-brief and its G1 doc); 1.1.3's G1 (18 questions) is next.
+D-5 approved (13:41). Next: rename 1.1.3's amendment to CR-108-R7 (branch manuscript/1.1.3-brief and its G1 doc); 1.1.3's G1 (18 questions) is next.
+- **13:41, the author:** "The letter works for me." D-5 approved; the stale Ranchos note and the † marks removed from research.md §4.
