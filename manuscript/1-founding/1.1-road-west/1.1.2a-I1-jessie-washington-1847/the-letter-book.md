@@ -48,11 +48,15 @@ I had found my place again when he said, "That's enough of him, ma'am," and drew
 
 I took a clean sheet from under the pages for St. Louis and left a space at the head of it. He was so long about beginning that I thought he had thought better of it.
 
-"I came home by Taos in April," he said at last, "and was ten days there. They'd hanged the Colonel on the ninth."
+"I came home by Taos in April," he said at last, "and was ten days there."
 
-I put it down. He went on with long stops between, in which I could hear Lilly turn over in the room above. They had hanged six men outside the jail. Maxwell had taken him to the place where they put this one, and there was no stone yet. A letter in French had been read at the court, and Beaubien had told the jury what was in it; Mr. Carson did not know what was in it and had not asked. "Put down that I won't say how it was with him in January," he said. "I wasn't there, and I won't tell what I didn't see."
+I put it down. He went on with long stops between, in which I could hear Lilly turn over in the room above. His wife, Josefa, had been in the Governor's house the night they killed him, and had got out through the wall with the other women, and the rebels had found her brother Pablo and young Narciso Beaubien under the straw in the stable trough and killed them there. I was ashamed of it afterwards, but I wrote that part faster than the rest, for I could not bear to be long about it, and I thought of Lilly overhead and could hardly keep my hand steady.
 
-Then how his wife, Josefa, had got out through the wall of the Governor's house with the other women that night, and how they had found her brother Pablo and young Narciso Beaubien under the straw in the stable trough and killed them there. I was ashamed of it afterwards, but I wrote that part faster than the rest, for I could not bear to be long about it, and I thought of Lilly overhead and could hardly keep my hand steady. Then he went back eleven years, to a winter at Taos and a boy reading aloud by his father's fire out of a French book, about a young man and a road to Athens, but that went slowly, for he wanted it as he had it. I let *you was* stand, but *ast* I could not bear, and made it *asked*.
+"They hanged the Colonel on the ninth," he said, "and five more with him, outside the jail."
+
+Maxwell had taken him to the place where they put this one, and there was no stone yet. A letter in French had been read at the court, and Beaubien had told the jury what was in it; Mr. Carson did not know what was in it and had not asked. "Put down that I won't say how it was with him in January," he said. "I wasn't there, and I won't tell what I didn't see." I waited with my pen lifted for the rest of it—the right men, and his time coming—for I had heard it from him not an hour before at the window, and over a few beaver skins; but it never came.
+
+Then he went back eleven years, to a winter at Taos and a boy reading aloud by his father's fire out of a French book, about a young man and a road to Athens, but that went slowly, for he wanted it as he had it. I let *you was* stand, but *ast* I could not bear, and made it *asked*.
 
 "Who is it to?" I said, when he stopped.
 
