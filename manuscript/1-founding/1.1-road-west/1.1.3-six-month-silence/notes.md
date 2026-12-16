@@ -155,3 +155,18 @@ The author's clarifications:
 - **Rejected:** Pass A's "take Caleb out of Álamos" (locked 1.1.1 governs).
 - **Left:** the bridge's sentence-length shares sit just outside the Chronicler band; at 13 sentences one sentence moves a share by about eight points.
 - **G3 doc (r1):** [Pacifica 1.1.3 · Chapter 13 · The Bar (r1)](https://claude.ai/artifact/4AXURn93AjNjscuFSqfuk1). Awaiting the author's read.
+
+## The author's five fixes to chapter 13, 16 December 2026, 20:48 (r2)
+
+Applied:
+1. The cupellation furnace moved out of the powder works to the brick shop beside the boat shed, well clear of the powder house. The bone ash, lead, acid and scale still come from the works.
+2. "Bolted the shutters for the last fire" (the furnace was going for four days). Castro now knocks, and Caleb draws the bar before he comes in.
+3. Lead fume "pale", not brown. The red-brown smoke stays with the acid.
+4. The bridge's Battalion paragraph is cut; "to the Salt Lake" goes into the-deed's opening. The bridge record is updated to match (where, mentioned, synopsis, cites, build).
+5. The last sentence is tightened: "From Monterey it would be Querétaro, where the government had fled, with Alvarado beside him, and a signature on paper before anyone at the consul's table heard a word."
+   - No dash (the POV layer carries none).
+   - "a signature", not "a treaty": the instrument is the convention, and "Mexico" already stands twice in the two sentences before.
+
+The bridge's sentence-length shares are still outside the Chronicler band at 11 sentences (one long, three short). This is noise at that length; nothing was padded.
+
+G3 doc (r2): [Pacifica 1.1.3 · Chapter 13 · The Bar (r2)](https://claude.ai/artifact/LKXmcDx8sBwoRfwti8hLEB). r1 keeps its doc as the record of that round.
