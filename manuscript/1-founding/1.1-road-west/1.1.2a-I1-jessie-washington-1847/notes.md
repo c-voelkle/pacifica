@@ -77,3 +77,4 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 ## Resume here
 
 CR-108-R6 awaits the author's approval and integration (L291 note, L286 comment, CR-110 parlour→library, CR-107 note, cast.toml note, historical_background). Then rename 1.1.3's amendment to CR-108-R7 (branch manuscript/1.1.3-brief, its G1 doc), and 1.1.3's G1 (18 questions) is next.
+- **CR-108-R6 revision 2:** a fresh-context review applied (A1 now matches the gate: Elias had charge, Caleb led the file, the bandaged man speaks inside the wall; Olompali basis L264; step 3 through Frémont's lines; Sonora 1850 cited, L359; A2's default and voice-profile rule PROPOSED; A4 split into prose-established and author-decided, with the six hanged, Gavilan, the winter of 1835–36, the unnamed State Department man; CR-110's third "parlour"; L286's fire reconciled with 1.1.1). Preflight clean.
