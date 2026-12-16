@@ -1,27 +1,42 @@
 +++
 dateline = "Monterey, Las Mariposas, the southern mines and the Sierra foothills · May to autumn 1849"
-synopsis = """Elias pays Castro's soldiers their arrears out of the winter's only free royalties and, when the bondholders' agent objects that the till is empty six weeks before the first cash coupon, pledges his own claims behind it. The Republic writes its laws of citizenship and mining, and Frémont comes back to a goldfield where he is only the landlord. Quiroz holds up his license paper to Caleb: the pledge kept by half. In the autumn a Hawaiian prince rides into the foothills with Elias and tells him what France did at Honolulu."""
+synopsis = """Elias pays Castro's soldiers their arrears out of the winter's only free royalties and, when the bondholders' agent objects an hour later that the till is empty six weeks before the first cash coupon, pledges his own half of the claims behind it. The Republic writes its laws of citizenship and mining, and Frémont comes back to a goldfield where he is only the landlord. Quiroz holds up his license paper to Caleb: the pledge kept by half. In the autumn a Hawaiian prince rides into the foothills with Elias and tells him what France did at Honolulu."""
 turn = """Elias's own pages stand behind the Republic's word, the law is written, and a small kingdom has shown him what weakness costs."""
 canon = ["CR-028", "CR-094", "CR-097", "CR-108", "CR-109", "CR-110", "CR-111"]
 mode = "mixed"
 mode_note = "The coupon and the ride are Elias's, Quiroz's paper Caleb's (the man who asked to stand level with him); the Chronicler carries the statutes and Frémont's return, which explain each other."
 +++
 
-§ the-coupon · elias · 1849-05
+§ the-arrears · elias · 1849-05
 <!--
-where: the presidio and the treasury office at Monterey
-present: CT-ELIAS, CT-CASTRO, the bondholders' agent, Castro's lancers
-mentioned: CT-WILLIAM-HARTNELL
-turn: Castro's men are paid in coin, and Elias's own half of the claims goes first if the first cash coupon falls short.
-synopsis: Elias spends the winter's royalties, the only months when the treasury owes London no cash, on Castro's soldiers, whose arrears are counted out in coin at the presidio while Castro watches, gives no thanks and bears no grudge. The same week the bondholders' agent objects that emptying the treasury six weeks before 1 July puts the first cash coupon at risk. Elias lays his own registered half on the desk, not Quiroz's quarter, which he holds in trust: if the customs and the bullion fall short, his pages go first.
-reveals: economy: the Director pledges his own registered claims behind the Republic's first cash coupon to London
-build: Enters on the coin on the presidio table, counted by squad. The agent is at the presidio for the count, so the scene stays in one place. Particulars: Castro at the wall, saying nothing; the agent's figures against the date; the claim papers, copies from the sealed registry, laid flat. Stops on the pages under the agent's hand.
+where: the presidio yard at Monterey
+present: CT-ELIAS, CT-CASTRO, Castro's lancers, the paymaster
+turn: Castro's soldiers are paid their arrears in coin from the Republic's first free money, and the patronage of 1844 closes.
+synopsis: The winter's royalties, the only months when the treasury owes London no cash, are counted out in coin on a plank table in the presidio yard to Castro's soldiers, squad by squad. Castro leans against the adobe wall and watches, gives no thanks and bears no grudge. He did not expect the first free money to go to his men.
+reveals: economy: the Republic's first free money goes to soldiers' arrears, paid in coin
+build: Enters on the coin on the plank table, counted by squad. Particulars: the paymaster's roll; the lancers' hands; Castro at the wall, saying nothing. Stark and still; it stops on Castro straightening off the wall, or the last name called.
 unsaid: the Battalion's rule
 weight: scene
-target: 850
+target: 300
 pays-off: battalion-rule
+note: G2 (author, 16:30): Q13 split into two linked beats of one afternoon, with a visible break; Castro's dignity gets its own stillness, with no bondholders' agent in the yard. The rule drawn from the Battalion's wages (L283) is enacted, never stated (L325). Castro bears no grudge (author, 9 Dec); he serves the Republic that paid them.
+status: stub
+-->
+
+§ the-coupon · elias · 1849-05
+<!--
+where: the treasury office at Monterey
+present: CT-ELIAS, the bondholders' agent
+mentioned: CT-CASTRO, CT-WILLIAM-HARTNELL, CT-SONORAN-MINER
+turn: Elias's own half of the claims stands behind the Republic's first cash coupon to London, his pages to go first.
+synopsis: An hour later Elias comes back from the presidio with the empty strongbox tally, and the bondholders' agent is waiting with the ledger open at 1 July and objects that emptying the treasury six weeks before the first cash coupon puts it at risk. Elias takes his certified Mokelumne claim pages from the desk drawer, sets Quiroz's quarter, which he holds in trust, visibly aside, and lays his own half under the agent's hand: if the customs and the bullion fall short, his pages go first.
+reveals: economy: the Director pledges his own registered claims behind the Republic's first cash coupon to London
+build: Enters on the tally and the agent already in the room, the ledger open at July. Particulars: the agent's figures against the date; the claim pages, copies from the sealed registry, Quiroz's quarter laid to one side; the agent's hand on the rest. Stops on the receipt written.
+unsaid: that the Director now holds what he refused Castro
+weight: scene
+target: 550
 plants: coupon-pledge
-note: G1 Q13, one causal scene in one week and one place (fallback: two scenes with a visible break if Stage 3 cannot put the agent at Monterey). The rule drawn from the Battalion's wages (L283) is enacted, never stated (L325). The pledge returned uncalled is the gazette's one line (chapter 18). Castro bears no grudge (author, 9 Dec). The first time the hairline shows: the Director of Mines holds claims. The agent seeing pages from the sealed registry links to the state-secrets charge of 1850 (L309; 1.1.4). Quiroz's quarter is in trust (L307) and is not pledged.
+note: G2 split of Q13. The first time the hairline shows: the Director of Mines holds claims. The agent seeing pages from the sealed registry links to the state-secrets charge of 1850 (L309; 1.1.4). Quiroz's quarter is in trust (L307) and is not pledged. The pledge returned uncalled is the gazette's one line (chapter 18).
 status: stub
 -->
 
@@ -52,7 +67,7 @@ mentioned: CT-ELIAS
 turn: Quiroz names the pledge kept by half, once, with the paper in his hand, and Caleb lets it stand unanswered.
 synopsis: Quiroz holds up his license paper to Caleb: he pays two dollars, six months on the landing register, and his seasonal kinsmen from Sonora pay four. He reads it as his pledge kept by half and says so once. Caleb, who asked to stand level with him, has no answer that is his to give.
 reveals: character: Quiroz keeps accounts of promises as he keeps them of gold, by the half
-build: Enters at Quiroz's claim, the cradle rocking, the paper taken out of an oilcloth. Particulars: the two figures printed in two languages; Quiroz's thumb on the four, his kinsmen's rate, not his; Caleb's quarter-share in the same ground. Stops on the paper folded away.
+build: Enters at Quiroz's claim, the cradle rocking, the paper taken out of an oilcloth. Particulars: the two figures printed in two languages; Quiroz's thumb on the four, his kinsmen's rate, not his; Caleb's quarter-share in the same ground. Caleb's silence carries the ache of the distance: the boy he rode the Jornada with is a Director in Monterey whose word arrives on printed paper, and Caleb is still in the gravel with Quiroz (author, G2; it sets up their meeting in 1.1.4). Stops on the paper folded away.
 unsaid: a verdict on Elias's word
 weight: scene
 target: 700
