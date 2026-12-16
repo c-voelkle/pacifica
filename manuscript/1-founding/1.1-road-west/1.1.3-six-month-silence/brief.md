@@ -149,7 +149,7 @@ Ages in each year of the span (born from `canon_facts.toml`; "c." where canon ha
 |---|---|---|---|---|---|---|
 | Elias Thorne | CT-ELIAS | c. 1824 | 23 | 24 | 25 | POV |
 | Caleb Vance | CT-CALEB | c. 1816 | 31 | 32 | 33 | POV; naturalized 4 July 1846 |
-| Mateo Quiroz | CT-SONORAN-MINER | c. 1808 | 39 | 40 | 41 | new to Caleb on the page (1.1.1's Álamos scene is Elias's alone) |
+| Mateo Quiroz | CT-SONORAN-MINER | c. 1808 | 39 | 40 | 41 | a face Caleb half remembers: 1.1.1 puts Caleb in the Quiroz yards at Álamos in 1844, asleep before the talk of the quill |
 | Tumu | CT-MIWOK-GUIDE | c. 1814 | 33 | 34 | 35 | first appearance; never merged with Ynitia's Coast Miwok |
 | José Castro | CT-CASTRO | c. 1808 | 39 | 40 | 41 | refused (Oct 1847); men paid (spring 1849) |
 | Juan Bautista Alvarado | CT-ALVARADO | 1809 | 38 | 39 | 40 | envoy to Querétaro; *el Padrino* from 1848 |
@@ -220,7 +220,7 @@ To settle at G1 (recommendations):
 |---|---|---|
 | The bar | **"the bar"** in the POV voices of 1847–48; **Upper Big Bar** once from the Chronicler, as the name the miners of 1849 gave it | nobody had named it in October 1847 (Stage 3 to confirm); canon's name (L307) arrives with the men who named it |
 | The guide | **Tumu** in every voice; *Tomás de Mokelumne* once, from the Chronicler, as the valley's Spanish lists have him | how he is spoken to; canon's other name (L307) |
-| The Sonoran | **Mateo** in Elias's voice (they met at Álamos, 1.1.1), **Quiroz** in Caleb's and the Chronicler's | separates the voices; Caleb meets a stranger |
+| The Sonoran | **Mateo** in Elias's voice (they met at Álamos, 1.1.1), **Quiroz** in Caleb's and the Chronicler's | separates the voices; Caleb knew him only as one of the Quiroz cousins |
 | Gold, worked | **ingot** for the office's stamped metal; **bar** only for a river bar | "bar" would mean two things in one paragraph |
 | License | **license** in prose (US spelling), though canon writes *licence* | the US-spelling rule; quoting canon is not the prose |
 | The Battalion | **the Battalion**; "Mormon" once to identify it; the men's own word **Saints** in their mouths | how the men named themselves; one name in narration |
