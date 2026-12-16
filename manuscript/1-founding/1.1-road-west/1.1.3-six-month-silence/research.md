@@ -77,8 +77,8 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 
 **Decided shape (`navidad`, ~750 words, 19:44).**
 - **Two-jawed vice, zero desk debate:** Guadalajara is the hunter—Jalisco's *"guerra total"* hardliners recognize former Governor Alvarado riding south with an American and a Querétaro courier pouch, and send riders down the Zapotlán road. Ahead, Chatard's *Whiton* has just spiked the guns at Manzanillo (17/18 January), forcing their neutral brig to its fallback 23 miles north at empty Navidad, **across the Cihuatlán river inside Jalisco**.
-- **The Colima commandant** answers to Peña y Peña's peace government (federal territory since Aug 1846), so he does not hunt them; he delivers a three-sentence warning (~150 words) on the night of 19 January that he cannot hold the river line past dawn. The new jefe político stays off the page; the commandant stays unnamed (no registry ID).
-- **Pure nocturnal motion:** night ride past the grim trees of the Colima road (*ahorcados*) with Alvarado steady beside Elias; fording the Cihuatlán into hostile Jalisco; waiting above Navidad's ruined colonial shipyard for thirty seconds staring at a dark hull off the point—neutral brig or *Whiton*—until two shuttered blinks from the rail send them wading out with the waxed packet held dry. No shootout, no melodrama.
+- **The Colima commandant** answers to Peña y Peña's peace government (federal territory since Aug 1846), so he does not hunt them; he delivers a three-sentence warning (~150 words) on the night of 19 January: he can keep the riders on the Zapotlán road until dawn and no longer. The new jefe político stays off the page; the commandant stays unnamed (no registry ID).
+- **Pure nocturnal motion:** two nights' ride west to the coast with a day lying up (Colima–Navidad is about 100 km in a straight line); the hanged men of the Colima–Zapotlán road, which they came down in early January, recalled in the dark, not passed; Alvarado steady beside Elias; fording the low Cihuatlán into hostile Jalisco; waiting above Navidad's empty beach for thirty seconds staring at a dark hull off the point—neutral brig or *Whiton*—until two shuttered blinks from the rail send them wading out with the waxed packet held dry. No shootout, no melodrama.
 - **Budget rebalance:** +750w (`navidad`) offset by −200w (`queretaro`, 1600 → 1400), −200w (`the-seal`, 1800 → 1600), and −100w (`the-opening-managed`, 600 → 500) = +250w net (~15,855 words total across 19 scenes).
 
 **Still invented** [V]: the brig and its master's fallback; the Guadalajara patrol; the *Whiton*'s movements after Manzanillo; the voyage length.
@@ -134,9 +134,11 @@ Not pinned: Elias, Caleb, Quiroz, Tumu, the sergeant, the agent, the motion-make
 #### `navidad` (Elias, January 1848; R10)
 - Colima (federal territory since Aug 1846; commandant answers to Peña y Peña) and Guadalajara (Jalisco's "guerra total" coalition; commanding general watching the coast) [S~: R10 table].
 - Chatard's raid on Manzanillo in the hired bark *Whiton*, 17 or 18 January 1848, spiking the three presidio guns [S~: Smith, n. 27].
-- The Colima road: grim local tradition of *ahorcados* hanged from trees along the road in the war years [S~: Ciudad Guzmán local history].
-- Navidad: 23 nautical miles north of Manzanillo across the Cihuatlán river in Jalisco; nearly empty since the old colonial shipyard closed; Cihuatlán village inland [S~: R10 table].
-- The waxed treaty packet and the Colonel's Plutarch carried together; Elias at sea when Trist signs Guadalupe Hidalgo on 2 February [C; R10].
+- The Colima road (Colima–Zapotlán–Guadalajara, the road they came down): grim local tradition of *ahorcados* hanged from trees along it in the war years, cut down and buried by the arrieros [S~: Ciudad Guzmán local history]. Recalled on the ride west, not passed.
+- The ride: Colima to Navidad about 100 km in a straight line, more by the hills; two nights with a day lying up [arithmetic, 20:09].
+- The Cihuatlán in January: dry season, the river low, a ford that could be waded [S~: climate; V for the ford].
+- Navidad: 23 nautical miles north of Manzanillo across the Cihuatlán river in Jalisco; nearly empty since the shipyard closed in the sixteenth century; no ruins to show; Cihuatlán village inland [S~: R10 table]. Local history mentions a large cross the shipwrights' officers set up; whether it stood in 1848 is unknown [V].
+- The signed convention in waxed cloth and the Colonel's Plutarch carried together ("the convention", never "the treaty"); Elias at sea when Trist signs Guadalupe Hidalgo on 2 February [C; R10].
 
 #### `london-and-washington` (Chronicler, January–May 1848; bridge)
 - Pantry, for irony only: Hartnell's own rancho lay on the south bank of the Cosumnes, beside the San Juan de los Moquelumnes grant, at the edge of the gold country his clause covers [S: Bancroft VI, p. 12 and n. 19].

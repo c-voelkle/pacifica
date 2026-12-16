@@ -112,3 +112,21 @@ Stage 3 has no gate (PROCEDURE.md); the research sheet's "before G3" was a misla
 ## R10 added (`navidad`), 16 December 2026, 19:44 (the author)
 
 Approved R10 as a ~750-word kinetic evasion scene (`§ navidad`) in chapter 14 between `queretaro` and `london-and-washington`: Guadalajara's *guerra total* riders coming down the Zapotlán road after recognizing Alvarado, Chatard's *Whiton* spiking Manzanillo's guns on 17/18 January, the Colima commandant giving a three-sentence warning (no desk negotiation, jefe político off the page), night ride across the Cihuatlán river into Jalisco, and boarding the neutral brig at dawn in the empty bay of Navidad after staring down a dark hull off the point. River micro-beat (19:51, refined 19:54): before crossing the Cihuatlán, Elias checks at the dark moving water (echoing `03-arkansas.md`, Reuben's drowning); Alvarado recognizes the fear of the river and heartens him with one understated line hinting he knows what a river took from Elias (father unnamed), then takes the water first. Offset by −200w on `queretaro` (1600 → 1400), −200w on `the-seal` (1800 → 1600), and −100w on `the-opening-managed` (600 → 500): nineteen scenes, about 15,855 words in targets (~1,145 words of Stage 4 margin under the 17,000 ceiling).
+
+## `navidad` fixes, 16 December 2026, 20:09 (the author)
+
+Applied from the drafter's review (19:58):
+- The ride is two nights with a day lying up; Colima to Navidad is about 100 km in a straight line.
+- The hanged men of the Colima–Zapotlán road come as memory on the ride west.
+- The commandant keeps the riders on the Zapotlán road until dawn, not "the river line".
+- "The convention", never "the treaty".
+- The chapter synopsis's "ten days later" is corrected.
+- A 21-word turn.
+- The empty beach, not a ruined shipyard.
+- The brig's fallback is known to Elias alone.
+
+The author's clarifications:
+- Whether Alvarado knows about Reuben is not known and not said.
+- Elias's fear is never made explicit at the river: everything is visual language from his point of view, which is unreliable in that moment.
+- He can swim, though not strongly or with skill.
+- Recalling the hanged men is likely in that situation.
