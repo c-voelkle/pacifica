@@ -248,7 +248,7 @@ Each with a recommendation. The author decides them at G1; nothing open goes int
 
 ### The section's canon amendment, `CR-108-R5`
 
-Drafted with Stage 2 and decided at G4, under the threshold rule (PROCEDURE.md). It carries Q15 and Q16 above, any registry IDs the cast needs (Gerrit Judd, Lucien Maxwell, if named), and whatever Stages 2–5 add that later sections must honor.
+Drafted with Stage 2 and decided at G4, under the threshold rule (PROCEDURE.md). It carries Q15 and Q16 above, the sequence by which "renegade dragoon" came to Caleb's name (I-1 brief, Q10, decided 16 December 2026; a note under L291), any registry IDs the cast needs (Gerrit Judd, Lucien Maxwell, if named), and whatever Stages 2–5 add that later sections must honor.
 
 ## 9. Decided at G1
 
