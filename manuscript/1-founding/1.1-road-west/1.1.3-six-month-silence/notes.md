@@ -23,3 +23,11 @@ The author read the brief as treating the section "way too calmly", like "an ele
 Opening pitch: in media res at the bar (Caleb), the assay room and deed (Elias), then a ~300-word Chronicler bridge as dramatic irony.
 
 Applied to brief.md the same day: §1 rewritten, Elias's arc, Caleb's share, the ending, a chapter plan, Q1–Q5, Q7, Q10, Q11, Q13, Q18 revised, Q19 (Monterey, June 1848) and Q20 (1849 loud) added, §9 and §9a (four canon adjustments: Hartnell out of the October bridge; no "historical Coloma" gloss; the 100,000/15,000 framing is the brief's, not the book's; deserters in October 1848 to Stage 3).
+
+## G1 decisions from the author, 16 December 2026, 15:35
+
+Five fixes: (1) the sealed registry (L304, L307, L309) had fallen out of the plan; it now opens chapter 15, the report to Pico and the Council of State fresh and the claims sealed while Larkin sits across the table; (2) Q7 is option B: chapter 15 in two scenes, the June set piece and Vallejo's late-summer visit (letter read alone, folded into the Plutarch, the answer written), about 3,000 words; (3) three Chronicler bridges restored: Hartnell's twelve months of capitalized interest and the 1 July 1849 coupon (L293) in chapter 14, the 1849 statutes (L320, L322) in 17, the gazette's first number and the move to Sacramento (L325, L334, L341) in 18; (4) Q13 not across an unbridged jump: either two scenes or one causal scene (arrears paid, the agent objects, Elias lays down his claims); (5) technical locks: Q4 inside the bar scene with Caleb's recollection kept to 4–6 kinetic sentences; Q1's departure by Monterey; Alvarado's Padrino beat in chapter 15.
+Five flourishes: paper moving from sealed to published as the unspoken spine; the Colonel's two gestures bookending Act I; Querétaro as the mirror of 1842; the sergeant's warmth and Kohler's pride at the window; the sensory cut from the window to Abigail.
+Approved as recommended: Q6, Q8, Q9, Q12, Q14 (in chapter 16), Q15, Q16.
+
+Applied the same day. Q13 recorded as the one causal scene, with two scenes as the fallback. §9a gains two points: Querétaro 1842 was the passport's first endorsement on the road north, not his exit from Mexico (Elias c. 1824, so 23 at Querétaro); option B still has Vallejo told before the decree, as L300 requires. Chapter plan now about 16,600 words with four Chronicler bridges.
