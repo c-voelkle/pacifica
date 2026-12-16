@@ -1,6 +1,6 @@
 # 1.1.3 The Six-Month Silence and the Assayer: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`. **G1 passed 16 December 2026, 15:59; G2 passed 17:21** (the author; §9). The Stage 2 stubs govern; Stage 3 (research.md) under way. This file governs canon, cast, voices and conventions for the section; historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L307`) are `book-agent/revision/master_storyline.md` as of 15 December 2026, after CR-108-R4's integration.
+Stage 1 of `manuscript/PROCEDURE.md`. **G1 passed 16 December 2026, 15:59; G2 passed 17:21** (the author; §9). The Stage 2 stubs govern; Stage 3 (research.md) closed 18:12 with the author's decisions R1–R9. Next: Stage 4, chapter 13, then G3. This file governs canon, cast, voices and conventions for the section; historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L307`) are `book-agent/revision/master_storyline.md` as of 15 December 2026, after CR-108-R4's integration.
 
 Sections §1–§2 marked *proposed* are the drafter's reading of the section, offered for the author to keep, change or replace at G1, as he did for 1.1.2 (its spine, arc, triage, Caleb's share and ending were his G1 additions). §8 holds the open questions, each with a recommendation.
 

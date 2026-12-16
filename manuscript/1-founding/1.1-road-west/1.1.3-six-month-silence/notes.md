@@ -85,3 +85,26 @@ Two nits first: chapter 17's `canon` drops CR-094 (it went to chapter 18 with `l
 v2 (17:44): research.md checked against the books the author supplied (Taylor's *Eldorado*, Bancroft VI, Larkin Papers VII, Polk's diary, Adler's edition of Alexander Liholiho's journal, Tyler, *Handbook* 8). R3 revised after Tyler: the Carquinez Battalion men winter in the valley and cross in the spring; the bridge stub aligned. Gaps closed: the Battalion's road, the princes' dates, Upper Big Bar's ground. The file supplied as Mitchell's *Manual* held a World Bank paper.
 
 v3 (17:57): the author supplied Mitchell's *Manual of Practical Assaying* (2nd ed., 1854) and asked for detail on the process in the window scene, "as long as you don't make it into a manual". Added to research.md: a pantry for `the-window` (the muffle, the lead fume, the brightening, the cornet, the balance in its glass case, the touchstone; the carat report, "one carat better"; the surcharge; California dust at about 21 carats and the arithmetic behind $16 against $18); R9, the examination (a check piece of standard gold reported "half a carat better" from a hurried parting); fact-list rows. The stub's build and note now name the test and cap the process at three images, no sequence. Gap 6 closed. Open for G3: Vallejo's landing month; the January 1848 packet stays [S~].
+
+## Stage 3 closed, 16 December 2026, 18:12 (the author)
+
+The author decided the research sheet (research.md §2):
+- **R1:** by Manzanillo, Colima and Guadalajara, not San Blas. A brig leaving in early November raises San Blas as the blockade closes. The prose names no port.
+- **R2:** approved; London early March, on the route's 38-day transit.
+- **R3:** no unsourced carriers. The pay is "spoken for in the east" and the deed says nothing of its road; the men winter in the valley. For the record: Hunt's November 1847 party rode south from Salt Lake for cattle, not east.
+- **R4:** approved, with the grievance sharpened. Newcomers pay $4 without a vote, while the Sonorans of 1848 up the creek pay $2 for six months on the register. This seeds L353's $20 demand.
+- **R5, R6 and R8:** approved.
+- **R7:** the executive in the upper rooms of the cuartel. 1.1.2 places no executive room; the alcalde's office stays the alcalde's.
+- **R9:** approved. Images for the window: the brightening, the balance in its glass case against the open window, and the touchstone, with "half a carat better".
+
+Three traps closed:
+- Monterey stays quiet in June 1848: no bare shelves; Schallenberger's tin cups are history's town.
+- Carquinez's assay is a workshop's (bench iron, pesos, apothecary's scale, powder-works acid) against the 1849 office's flatting-mill and glass-cased balance.
+- Vallejo lands in August 1848; Lot's ride is mid-October 1849, after Judd's rules of the 14th; the window is late October or early November, after the first rains.
+
+Pantry items placed in the stubs:
+- Larkin's deafness ("my want of hearing", Larkin Papers VII, p. 292) in `the-seal`.
+- The open window against the sealed balance in `the-window`.
+- Hartnell's Cosumnes rancho, a half-clause in `the-opening-managed`.
+
+Stage 3 has no gate (PROCEDURE.md); the research sheet's "before G3" was a mislabel, now corrected. Next: Stage 4, chapter 13, then G3 on that chapter.

@@ -20,11 +20,11 @@ unsaid: that Hawaii needs California as a friend
 weight: scene
 target: 600
 plants: lot-friendship
-note: Author's trim (15:52), about 550 words: Elias and Lot; Alexander rides, unnamed beyond "his brother" and silent (L405, "Elias rides with them"); Judd stays in San Francisco. CR-111 rule 9: the stretch in which he is liked as well as right. Stage 3 dates the princes' passage (autumn 1849) and Tromelin's sack (August 1849). Plants Hawaii for 1.1.4–1.1.5. Lot is eighteen (born 11 December 1830). Tromelin is named in CR-094 and has no registry ID: a mention here, with the ID owed through CR-108-R7 if the prose names him. Historian's pass (author, 17:01): L405's "the foothills" are the Coast Range hills behind Carquinez, a boat crossing from San Francisco, rough open horse country beside Elias's own boatyard; the Sierra is a multi-day journey. Author, 17:15: moved to open chapter 18, after the Tuolumne closes chapter 17.
+note: Author's trim (15:52), about 550 words: Elias and Lot; Alexander rides, unnamed beyond "his brother" and silent (L405, "Elias rides with them"); Judd stays in San Francisco. CR-111 rule 9: the stretch in which he is liked as well as right. Mid-October 1849, after Judd's rules of 14 October and before the rains: dry hills, gold grass, dust (author, 18:12; Adler). Tromelin's sack: 22 August – 5 September 1849. Plants Hawaii for 1.1.4–1.1.5. Lot is eighteen (born 11 December 1830). Tromelin is named in CR-094 and has no registry ID: a mention here, with the ID owed through CR-108-R7 if the prose names him. Historian's pass (author, 17:01): L405's "the foothills" are the Coast Range hills behind Carquinez, a boat crossing from San Francisco, rough open horse country beside Elias's own boatyard; the Sierra is a multi-day journey. Author, 17:15: moved to open chapter 18, after the Tuolumne closes chapter 17.
 status: stub
 -->
 
-§ the-window · elias · 1849-10
+§ the-window · elias · 1849-10/1849-11
 <!--
 where: the State Assay Office at San Francisco: the open teller window and the street outside
 present: CT-ELIAS, CT-FREDERICK-KOHLER, the Olompali sergeant, the queue
@@ -37,7 +37,7 @@ unsaid: the slope
 weight: set-piece
 target: 1600
 plants: the-assayer
-note: G1 Q20 (2). L331: the examination is Kohler's; Elias backs it against his instinct and does not like it, owning it only later. slope-silence holds: nobody names the slope, the reader may feel it. No office of the Republic uses the name. the-assayer pays off with the Committee's handbills of 1856. Broderick off the page (at most "a New York friend" of Kohler's). The figures stay in someone's hand. Stage 3 dates the Office's opening and the queue. The trade on the page, never the method (author, 17:57: detail welcome, no manual): at most three images from research.md's Mitchell pantry, for instance the muffle's red glow and the lead fume behind the counter, the assay balance working in its sealed glass case while the window stands open to the street, the touchstone streak at the counter; no step-by-step; "half a carat better" is the scene's one piece of jargon, and the reader understands it from the sergeant's face.
+note: G1 Q20 (2). L331: the examination is Kohler's; Elias backs it against his instinct and does not like it, owning it only later. slope-silence holds: nobody names the slope, the reader may feel it. No office of the Republic uses the name. the-assayer pays off with the Committee's handbills of 1856. Broderick off the page (at most "a New York friend" of Kohler's). The figures stay in someone's hand. Late October or early November 1849: the first rains have broken, mud to the ankle (author, 18:12). The trade on the page, never the method (author, 17:57: detail welcome, no manual): the author's unit (18:12): the brightening seen through the doorway behind the counter, the assay balance working in its sealed glass case while the window stands open to the street, the touchstone streak at the counter, or whatever else works in the scene; no step-by-step; "half a carat better" is the scene's one piece of jargon, and the reader understands it from the sergeant's face.
 status: stub
 -->
 
