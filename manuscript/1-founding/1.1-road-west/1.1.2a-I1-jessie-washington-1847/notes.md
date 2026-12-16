@@ -30,3 +30,9 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **G1, 08:16:** "I approve all the recommendations for q1- q12. You can proceed to the research stage and I give you read access." Q13 open.
 - **Stage 3:** read-only access to `Documents/Pacifica/Research` granted; Sides and Inskeep read for June 1847. `research.md` written: findings F1 (Benton in St. Louis), F2 (the evening between 8 and 14 June), F3 (mother in St. Louis); four pins in `whereabouts.toml`; the letter's full text around the locked Taos paragraph, two particulars marked as proposals; the voice calibrated on about 800 words of her letters (`which` raised to 6, semicolons lowered to 3).
 - **Amendment name:** 1.1.1's G4 round (PR #113) has taken `CR-108-R5`; 1.1.3's amendment becomes `CR-108-R6`.
+
+## Stage 4 (16 December 2026)
+
+- **08:28:** the author approved research findings F1–F3. The two † particulars of the letter's full text (the marker at Ranchos; "& I had her stop") were not separately decided: the page uses "I had her stop" (it is the approved build: Carson stops her) and leaves the Ranchos marker off the page.
+- **r1 drafted:** `the-letter-book.md`, one scene, about 1,190 words, first person. Checks: `outline.py check` clean; `voice_check.py` all five targets in band after one revision (short sentences 33%→22%, long 9%→7.5%); `lint_canon.py` clean; `lint_book_tics.py` flagged "letter" and "read" (inherent; two "letter"s cut). Fact audit: every checkable statement traced to research.md §2–§3 or to 1.1.2 (12-the-gate.md, 10-gavilan.md).
+- **Reviews:** Pass A (canon and craft, blind packet) and Pass B (blind reader, the reader edition so far) sent to fresh-context reviewers.
