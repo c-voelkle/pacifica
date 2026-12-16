@@ -50,3 +50,4 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Checks:** voice all nine OK; outline, lint_canon clean; 1,504 words (target 1,300, +16%).
 - **For the author:** "Lilly" (her spelling) against "Lily" in the cast and the book so far.
 - **Reading copy:** the same doc updated to r3 (rev 2), https://claude.ai/artifact/3nwuVAcyyvkr2KRWyHL2F2.
+- **10:38, the author:** "I think she stays. Lilly is fine. Q13 is approved." Applied: whereabouts note, brief §8, research §2; Q13 note on the gate's record (prose unchanged); "Lilly" in the brief, research and profile.

@@ -1,6 +1,6 @@
 # I-1 Jessie Benton Frémont, Washington, June 1847: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter (author, 15 December 2026, 23:22). **G1 decided** (author, 16 December 2026, 08:16: Q1–Q12 as recommended; Q13 open). Stage 3 research in `research.md` found three facts that change Q2 and Q6 (§8). Line numbers (`L286`) are `book-agent/revision/master_storyline.md` as of 15 December 2026.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter (author, 15 December 2026, 23:22). **G1 decided** (author, 16 December 2026, 08:16: Q1–Q12 as recommended; Q13 as recommended, 10:38). Stage 3 research in `research.md` found three facts that change Q2 and Q6 (§8). Line numbers (`L286`) are `book-agent/revision/master_storyline.md` as of 15 December 2026.
 
 **The unit:** one scene, 800–1,500 words (CR-107 R3), one non-Core POV, headed by place and date; placed after 1.1.2 and before 1.1.3. **The pilot:** I-1 is the first interchapter told in the first person (§4). **Length:** about 1,300 words, ceiling 1,500. **Weight:** set piece (CR-110 §C3: the reading of *Mazeppa*, the dictation, the copy into the letter-book).
 
@@ -95,7 +95,7 @@ The voice file `style/voices/jessie.toml` (proposed, with this brief):
 | Achille Delorme, "the Colonel" | CT-FRENCH-MENTOR | dead | the letter's subject |
 | Josefa Carson, Lucien Maxwell, Charles Beaubien | none / none / none | | mentioned in the letter |
 
-Jessie's household (her daughter Lily, four, and the servants) is at most a sound in another room; her mother is with Benton in St. Louis (research F3). Polk, Kearny, Trist and Buchanan are names in Benton's mouth.
+Jessie's household (her daughter Lilly, four, and the servants) is at most a sound in another room; her mother is with Benton in St. Louis (research F3). Polk, Kearny, Trist and Buchanan are names in Benton's mouth.
 
 ## 6. The scene record (proposed; G1 stands in for G2)
 
@@ -166,7 +166,9 @@ Nobody keeps a silence and nobody lies; an honest misreading travels, and Elias'
 
 **16 December 2026, 08:16:** "I approve all the recommendations for q1- q12." Q10 was decided earlier the same morning (the camp-talk sequence). Q13 (a `note` on the gate's locked record) stays open.
 
+**16 December 2026, 10:38:** "I think she stays. Lilly is fine. Q13 is approved." Q13: the note is on the gate's record (`12-the-gate.md`, the-gate), prose unchanged. Jessie stays in Washington when Carson leaves on 15 June (Pass A C5; canon departs from Inskeep). Her daughter is "Lilly", as she spells it.
+
 **Research findings that change two decisions** (research.md §1), for the author's word before drafting:
 - **F1.** Benton was in St. Louis, not in Washington, in May and June 1847. Q2 and Q6 recommended him at the desk at the start of the evening. *Recommended amendment:* the evening is Jessie's alone; the counter-story is her own letter to her father about Frémont's letters, with "renegade dragoon" her phrase; Benton is present only as the addressee and, at most, a line from his letter from St. Louis.
 - **F2.** The dictation falls on an evening between 8 and 14 June, after Polk's evasion of 7 June; the heading stays "June 1847". The *Union*'s profile of Carson (15 June), which may be hers, can be on the desk.
-- **F3.** Her mother was in St. Louis with Benton; the house holds Jessie, Lily and the servants (cast note corrected).
+- **F3.** Her mother was in St. Louis with Benton; the house holds Jessie, Lilly and the servants (cast note corrected).

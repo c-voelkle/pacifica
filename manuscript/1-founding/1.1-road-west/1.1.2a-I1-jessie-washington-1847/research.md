@@ -10,7 +10,7 @@ Stage 3 (16 December 2026). A pantry for the drafter: sourced particulars, where
 
 **F2. The date.** Carson reached Washington late in May (Sides: by night train, Jessie at the station) or mid-May (Inskeep: days after the illumination of 8 May); he left on 15 June (*Washington Union*, 15 June 1847). Polk saw Jessie and Carson on 7 June at midday and evaded her; after nightfall he saw Carson alone (Polk, *Diary*, 7 June 1847, via Inskeep; Sides's "June 14" is wrong against the diary). *Recommended:* the dictation is an evening between 8 and 14 June, after Polk's evasion, when Jessie knows her husband is in danger; the heading stays "June 1847". The *Union*'s profile of Carson ("modest as he is brave"), which her friend Lizzie Lee thought she wrote, appeared on 15 June: it can be on the desk that week, a third paper in the same hand.
 
-**F3. Her mother was not in the house.** Elizabeth Benton, an invalid since her stroke of 1842 (Sides; the brief had 1844), was with Benton in St. Louis. The household in Washington is Jessie, Lily (four) and the servants; Beale's mother's house is nearby, where Carson spent some nights sleeping on the veranda because the bed was too soft (Sides, ch. 30). Brief §5 is corrected to match.
+**F3. Her mother was not in the house.** Elizabeth Benton, an invalid since her stroke of 1842 (Sides; the brief had 1844), was with Benton in St. Louis. The household in Washington is Jessie, Lilly (four) and the servants; Beale's mother's house is nearby, where Carson spent some nights sleeping on the veranda because the bed was too soft (Sides, ch. 30). Brief §5 is corrected to match.
 
 Two smaller points, recorded and not needing a decision:
 - **In history Polk commissioned Carson a lieutenant of Mounted Riflemen and sent him back to California with dispatches** (Sides; Inskeep). In canon he goes home to Taos, because California is a foreign republic under the standstill (CR-110 §A3.1.6). The scene says nothing of either; Jessie's intention for the original (Q1) needs only that he is going to Taos.
@@ -21,7 +21,7 @@ Two smaller points, recorded and not needing a decision:
 | Person | Window | Pin | Source |
 |---|---|---|---|
 | CT-KIT-CARSON | 1847-06-01 to 1847-06-14 | at Washington | Polk, *Diary*, 7 June 1847 (Inskeep); *Washington Union*, 15 June 1847 (departure) |
-| CT-JESSIE-FREMONT | 1847-06-01 to 1847-06-14 | at Washington | the same; she left with Carson on 15 June for St. Louis (Inskeep) |
+| CT-JESSIE-FREMONT | 1847-06-01 to 1847-06-14 | at Washington | the same; she stays when Carson leaves on 15 June (author, 16 December; Inskeep has her go with him to St. Louis) |
 | CT-THOMAS-HART-BENTON | 1847-05 to 1847-06 | not at Washington | Sides, ch. 29 (at home in St. Louis that May); Inskeep (absent when Carson arrived) |
 | CT-FREMONT | 1846-08-02 | not at Sutter's Fort | 12-the-gate.md ("Mr. Kern commands here, for the captain"); the brief's Q10 sequence |
 
@@ -101,7 +101,7 @@ The four new measures are now in `voice_check.py` (dashes, and, but, for) and in
 - Officials judged in a word or a clause: "Capt. Stockton's letters are vexatious—because they require more assistance from Mr. Frémont" (Torrey, March 1847); "the Department … with a view to the praise of Congress for their economy".
 - Frank about the heart, silent about the plan; the editors call it "diversionary rhetoric of compliance". This is the line for the unsaid: she may say what she feels, never what a paper is worth.
 - French and allusion: *le bon temps viendra*, the motto of Frémont's letters (to JCF, June 1846); *selon les règles*; Rachel weeping for her children.
-- Lily's sayings reported ("papa's lepote").
+- Lilly's sayings reported ("papa's lepote").
 
 **Her own telling of the evening** (*The Will and the Way Stories*, 1891, pp. 38–42; written forty-four years later, so a check on facts and on Carson's words, not a model for her narration):
 - Carson "brought up to the library an illustrated Byron which had attracted him among the books in the parlor below." This reconciles CR-110 §A3.1.3 (the parlour) with the library: the book comes up from the parlour; the reading is in the library.
