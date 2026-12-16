@@ -9158,6 +9158,26 @@
           }
         }
       ]
+    },
+    {
+      "id": "CR-108-R6",
+      "title": "Interchapter I-1: the renegade dragoon's road to Washington, the first-person interchapter, and Jessie's evening (1846–1847)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-16",
+      "decision_record": "CR-108-R6.md",
+      "authorization": "Author, 15–16 December 2026, at the gates of interchapter I-1 in the claude.ai Project: the first-person pilot and its two rules (15 Dec); brief Q10 (16 Dec, morning); F1–F3 (08:28); 'I think she stays. Lilly is fine. Q13 is approved.' (10:38); G4 decisions 1–8 (12:41); the final edits (13:22); D-2 ('I think D2 works well as the default for interchapters, although there may still be exceptions'), D-6 and T1 Case B (13:31). D-5 pending.",
+      "requirements": [
+        "How 'renegade dragoon' reaches Caleb's name: the prisoner's oath inside the wall at Sutter's Fort, Sutter's men naming Vance, Frémont having it from them and writing it east, Jessie's compression in June 1847; a hidden note under L291 (A1).",
+        "Interchapters are told in the first person by default under two rules, with exceptions by brief; voice profiles calibrated on the person's own writing (A2; CR-107 note; cast.toml header).",
+        "I-1's length (about 1,650 words) an exception to CR-107's 800–1,500 range (A3).",
+        "Jessie's evening as the locked prose has it, and the author's decisions beside it: Benton in St. Louis, 8–14 June 1847, the library, Carson at Taos after the hanging, the copy before the drawer, Jessie in Washington after 15 June, 'Lilly' (A4; L286 note).",
+        "CR-110's three 'parlour's read 'the library' (T1 Case B); CR-110 §A3.1 item 1 corrected to the jail (CR-108-R4).",
+        "voice_check.py measures dashes, and, but and for per 1,000 words (A6)."
+      ],
+      "open": [
+        "D-5: Carson's letter's reference text in I-1 research.md §4 (pending the author's word)."
+      ],
+      "facts": []
     }
   ],
   "explicit_cautions": [
