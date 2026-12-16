@@ -167,13 +167,13 @@ Ages in each year of the span (born from `canon_facts.toml`; "c." where canon ha
 - **What they carry at the end of 1.1.2:**
   - Elias: the Colonel's Plutarch, vol. I, with *Ortiz 1828 · Placerita 1842* on its back flyleaf, which Caleb has not seen (L222); Carquinez with its boatyard and powder works; Alvarado's chest of papers, which he put in order (so he knows the Mariposa's undertaking); five months of silent abuse after the gate; the report on Olompali that leaves out the slope.
   - Caleb: the civil oath of 4 July 1846; the Olompali wound; the limp of the Ures register; ten days of waiting for Elias to speak of the last twenty yards above the apple trees, and Elias stopping short (12-the-gate.md); the gate, where he asked to come along.
-- **What the reader already knows:** Olompali, the slope and Cantúa's death; the Mariposa sold to Frémont; Pico's fourth sentence; the split keys; the Colonel hanged and the letter; and from I-1, Carson's grief dictated in Benton's parlor. The reader knows the letter's content before Elias does.
+- **What the reader already knows:** Olompali, the slope and Cantúa's death; the Mariposa sold to Frémont; Pico's fourth sentence; the split keys; the Colonel hanged and the letter; and from I-1, Carson's grief dictated in Benton's library. The reader knows the letter's content before Elias does.
 - **Dramatic irony to protect:**
   - Alvarado sold Frémont the surface over the goldfield eight months before the find, and he is one of the three told. Nobody says it (CR-112 §A7.2.1: "Nobody needs to say what he has sold, or to whom").
   - Vallejo argued in the library in 1845 for the United States; in 1848 he negotiates California's independence from it without knowing what is under its ground.
   - The letter's words are I-1's: 1.1.3 does not quote them again beyond a phrase Elias reads (Q7).
-- **The open seam at the start:** 1.1.2 ends at Taos on 9 April 1847, I-1 in Washington in June. Canon leaves Elias's summer of 1847 (the Battalion's season, the Taos news, the decision to look) to this section (1.1.2 G1 Q1: the Larkin memorandum's journey east with Kearny is told here or in I-1, once).
-- **I-1 before 1.1.3's drafting.** Stage 4 drafts each scene from the final text before it; 1.1.3's first scene follows I-1. I-1 has no chapter yet (Q17).
+- **The open seam at the start:** 1.1.2 ends at Taos on 9 April 1847, I-1 in Washington in June. Canon leaves Elias's summer of 1847 (the Battalion's season, the Taos news, the decision to look) to this section (1.1.2 G1 Q1: the Larkin memorandum's journey east with Kearny is told once; I-1 has now told it, so 1.1.3 does not).
+- **I-1 before 1.1.3's drafting.** Stage 4 drafts each scene from the final text before it; 1.1.3's first scene follows I-1, which is locked (16 December 2026, r3, `the-letter-book.md`; Q17 settled by events).
 
 ## 6. Voices and layers
 
@@ -210,7 +210,7 @@ To settle at G1 (recommendations):
 
 Each with a recommendation. The author decides them at G1; nothing open goes into Stage 2.
 
-**Q1. The opening.** 1.1.2's G1 (Q1) agreed that 1.1.3 opens with a short Chronicler passage carrying the summer of 1847. Since then the author has preferred openings in scene (1.1.2 Q3; the cold open of Book I). *Recommended:* open in scene, Elias at Carquinez paying the Battalion men (Q2), with the Taos news already in him; the summer's diplomacy (Kearny's report and the Larkin memorandum east, Polk's suspension, the envoys sailing by Panama, Frémont's arrest in August) follows as a short Chronicler scene, told once.
+**Q1. The opening.** 1.1.2's G1 (Q1) agreed that 1.1.3 opens with a short Chronicler passage carrying the summer of 1847. Since then the author has preferred openings in scene (1.1.2 Q3; the cold open of Book I). *Recommended:* open in scene, Elias at Carquinez paying the Battalion men (Q2), with the Taos news already in him; the summer's diplomacy (Polk's suspension, the envoys sailing by Panama, Frémont's arrest in August) follows as a short Chronicler scene, told once; Kearny's report and the Larkin memorandum are I-1's and are not told again (updated 16 December 2026 after I-1's lock).
 
 **Q2. The Battalion's wage day, and the span's start.** Canon gives the Battalion "a season" at Carquinez (L283) and the rule Elias draws from it; the skeleton's span starts in October, the find's month. *Recommended:* the wage day is a scene (about 600–900 words, Elias's POV, possibly the section's first), dated by Stage 3 to the end of the Battalion men's season, which moves the span's start to September 1847. Elias asks one man why the money goes east and hears about the families on the plains (CR-108 §A5.3). The rule is never stated in the scene (`unsaid`); the arrears of 1849 show it.
 
@@ -240,15 +240,15 @@ Each with a recommendation. The author decides them at G1; nothing open goes int
 
 **Q15. Alvarado's office in October 1847.** L293 calls the three told "the three men of the executive"; CR-112 §A7.2 has Alvarado holding no paid post until the Querétaro mission. *Recommended:* he is told as the envoy who must sign at Querétaro; the section's amendment changes L293's "the three men of the executive" to "the three men of the government", with no other effect.
 
-**Q16. Two PROPOSED passages in the span.** L314 (the managed opening: the October decree, Polk's December message, the harbor register, the deserters) and L328 (the assay room at Carquinez, the State Assay Office at San Francisco, the examination from 1849) are PROPOSED (CR-034), and CR-109's approved scenes stand on them. *Recommended:* approve both for this section through its canon amendment (`CR-108-R6`), so the drafter may state them.
+**Q16. Two PROPOSED passages in the span.** L314 (the managed opening: the October decree, Polk's December message, the harbor register, the deserters) and L328 (the assay room at Carquinez, the State Assay Office at San Francisco, the examination from 1849) are PROPOSED (CR-034), and CR-109's approved scenes stand on them. *Recommended:* approve both for this section through its canon amendment (`CR-108-R7`), so the drafter may state them.
 
-**Q17. I-1 first.** *Recommended:* I-1 (Jessie, June 1847) gets its own small brief and is drafted after 1.1.3's G2 and before 1.1.3's chapter 13, so that the letter's words are fixed before the chapter that brings the original home, and 1.1.3's first scene continues from I-1's last.
+**Q17. I-1 first.** *Settled by events:* I-1 was briefed, drafted and locked on 16 December 2026, before this G1. *As first recommended:* I-1 (Jessie, June 1847) gets its own small brief and is drafted after 1.1.3's G2 and before 1.1.3's chapter 13, so that the letter's words are fixed before the chapter that brings the original home, and 1.1.3's first scene continues from I-1's last.
 
 **Q18. Length and set pieces.** *Recommended:* about 16,000 words, ceiling 17,000; at most eight set pieces, chosen at G2 from: the wage day, the bar, the deed, Querétaro, Vallejo's papers, the license station at Sutter's Fort, the window (Kohler and the sergeant), Lot's ride.
 
-### The section's canon amendment, `CR-108-R6`
+### The section's canon amendment, `CR-108-R7`
 
-Drafted with Stage 2 and decided at G4, under the threshold rule (PROCEDURE.md). It carries Q15 and Q16 above, the sequence by which "renegade dragoon" came to Caleb's name (I-1 brief, Q10, decided 16 December 2026; a note under L291), any registry IDs the cast needs (Gerrit Judd, Lucien Maxwell, if named), and whatever Stages 2–5 add that later sections must honor.
+Drafted with Stage 2 and decided at G4, under the threshold rule (PROCEDURE.md). It carries Q15 and Q16 above (the sequence by which "renegade dragoon" came to Caleb's name is already canon: `CR-108-R6`, I-1's amendment, integrated 16 December 2026), any registry IDs the cast needs (Gerrit Judd, Lucien Maxwell, if named), and whatever Stages 2–5 add that later sections must honor.
 
 ## 9. Decided at G1
 

@@ -10,3 +10,4 @@ Decisions, waivers, review rounds and the lock log for this section (`manuscript
 - **Brief:** `brief.md`, 18 open questions; §1–§2 (premise, spine, arc, triage, Caleb's share, ending) are proposals for G1. Branch `manuscript/1.1.3-brief`, PR #112.
 - **G1 doc:** "Pacifica 1.1.3 · G1 · The Six-Month Silence and the Assayer", https://claude.ai/artifact/BtygSAMzZaAr6qqCW7q6He (project 583d3fc4-b570-4b7c-ab02-e2b527ed9939, body e593b1b2-3dcc).
 - 16 December 2026: the section's amendment is renamed `CR-108-R6`; `CR-108-R5` is 1.1.1's (PR #113).
+- 16 December 2026, 14:05: I-1 locked first and took `CR-108-R6` (its amendment, integrated; PR #114 merged), so this section's amendment is `CR-108-R7`. The renegade-dragoon chain left this amendment: it is in R6 (a note under L291, the prisoner's oath, Sutter's men naming Vance, Frémont having it from them).
