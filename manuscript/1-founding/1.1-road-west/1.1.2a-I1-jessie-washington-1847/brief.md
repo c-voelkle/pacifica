@@ -1,6 +1,6 @@
 # I-1 Jessie Benton Frémont, Washington, June 1847: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter (author, 15 December 2026, 23:22). **Waiting for G1.** Line numbers (`L286`) are `book-agent/revision/master_storyline.md` as of 15 December 2026.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter (author, 15 December 2026, 23:22). **G1 decided** (author, 16 December 2026, 08:16: Q1–Q12 as recommended; Q13 open). Stage 3 research in `research.md` found three facts that change Q2 and Q6 (§8). Line numbers (`L286`) are `book-agent/revision/master_storyline.md` as of 15 December 2026.
 
 **The unit:** one scene, 800–1,500 words (CR-107 R3), one non-Core POV, headed by place and date; placed after 1.1.2 and before 1.1.3. **The pilot:** I-1 is the first interchapter told in the first person (§4). **Length:** about 1,300 words, ceiling 1,500. **Weight:** set piece (CR-110 §C3: the reading of *Mazeppa*, the dictation, the copy into the letter-book).
 
@@ -33,8 +33,8 @@ The Chronicler has already quoted this letter (1.1.1, `02-taos.md`, scene `carso
 - Dictated **in June 1847, in Washington**, "to tell him how the Colonel had died"; Jessie took it down and **copied it into her letter-book the same evening**.
 - Jessie "had lately made Carson famous in her husband's Report".
 - **The Taos passage is fixed verbatim**, as Jessie's copy gives it ("You will mind the winter you read us the French book at your Pa's fire … as he was the one that owned the book"), Spurlock and the bull included. If the dictation shows any of it, it shows those words.
-- "Jessie Frémont corrected his grammar in some places and left it alone in others. I cannot tell which she thought more like him." The Chronicler cannot tell; the reader may see her hand at work, but she never states a rule (Q4).
-- "The original went west and was buried with the founder. Her copy came to this archive with her papers."
+- "Jessie Frémont corrected Carson's grammar in some places and left it alone in others. I cannot tell which she thought more like him." The Chronicler cannot tell; the reader may see her hand at work, but she never states a rule (Q4).
+- "The original went west. Her copy came to this archive with her papers." (1.1.1 r20, PR #113; earlier r18 added "and was buried with the founder".)
 
 From 1.1.2 (locked): the Colonel is **Achille Delorme**, hanged **outside the Taos jail on 9 April 1847 beside five other men** (CR-108-R4 amends CR-110 §A3.1.1, which still says "in the Taos plaza … beside Hipólito Salazar"); Beaubien read the French letter to the court; Narciso Beaubien died under straw in a stable trough; Maxwell sat on the jury. At Gavilan in March 1846 Carson knew Elias at the cold ashes and had him read the printed Report aloud (`10-gavilan.md`).
 
@@ -95,7 +95,7 @@ The voice file `style/voices/jessie.toml` (proposed, with this brief):
 | Achille Delorme, "the Colonel" | CT-FRENCH-MENTOR | dead | the letter's subject |
 | Josefa Carson, Lucien Maxwell, Charles Beaubien | none / none / none | | mentioned in the letter |
 
-Jessie's household (her mother, invalid since 1844; her daughter Lily, four; her siblings) are at most a sound in another room. Polk, Kearny, Trist and Buchanan are names in Benton's mouth.
+Jessie's household (her daughter Lily, four, and the servants) is at most a sound in another room; her mother is with Benton in St. Louis (research F3). Polk, Kearny, Trist and Buchanan are names in Benton's mouth.
 
 ## 6. The scene record (proposed; G1 stands in for G2)
 
@@ -154,7 +154,7 @@ Each with a recommendation.
 Nobody keeps a silence and nobody lies; an honest misreading travels, and Elias's shot is carried to Caleb's name.
 - **On the page in I-1:** only Frémont's version reaches the house; the mixup is never explained. The reader who saw the stare and Caleb at the head of the file can see it.
 - **Later:** whether and when Caleb or Elias learns how the charge came to Caleb is for a later brief (Sonora, 1850, is the natural place).
-- **Canon:** the sequence goes into canon with the next amendment (1.1.3's `CR-108-R5`, or I-1's own if I-1 locks first), as a note under L291.
+- **Canon:** the sequence goes into canon with the next amendment (1.1.3's `CR-108-R6`, or I-1's own if I-1 locks first; `CR-108-R5` is 1.1.1's, PR #113), as a note under L291.
 
 **Q13. Where `renegade-dragoon` is planted.** *Recommended:* the thread stays planted here, where the phrase is first written; the gate's record gains a `note` (not a plant, and no change to its prose) that the stare is where the misattribution begins.
 
@@ -164,4 +164,9 @@ Nobody keeps a silence and nobody lies; an honest misreading travels, and Elias'
 
 ## 8. Decided at G1
 
-*(empty until the author's answers)*
+**16 December 2026, 08:16:** "I approve all the recommendations for q1- q12." Q10 was decided earlier the same morning (the camp-talk sequence). Q13 (a `note` on the gate's locked record) stays open.
+
+**Research findings that change two decisions** (research.md §1), for the author's word before drafting:
+- **F1.** Benton was in St. Louis, not in Washington, in May and June 1847. Q2 and Q6 recommended him at the desk at the start of the evening. *Recommended amendment:* the evening is Jessie's alone; the counter-story is her own letter to her father about Frémont's letters, with "renegade dragoon" her phrase; Benton is present only as the addressee and, at most, a line from his letter from St. Louis.
+- **F2.** The dictation falls on an evening between 8 and 14 June, after Polk's evasion of 7 June; the heading stays "June 1847". The *Union*'s profile of Carson (15 June), which may be hers, can be on the desk.
+- **F3.** Her mother was in St. Louis with Benton; the house holds Jessie, Lily and the servants (cast note corrected).

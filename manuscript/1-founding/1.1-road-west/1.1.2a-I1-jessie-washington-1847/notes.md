@@ -24,3 +24,9 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - 16 December, 07:27: the follow-up question cannot carry a description the witness could deny ("the tall one with the sling?"); it is a question about who brought them in, answered with a name. Step 2 of the Q10 sequence reworded.
 - 16 December, 07:28: the question is asked later by Sutter's people, not in the witness's presence. Step 2 reworded.
 - 16 December, 07:30: the author: someone can even confirm "the tall one with the sling" as Vance later, just not with the witness. Step 2 says so.
+
+## G1 and Stage 3 (16 December 2026)
+
+- **G1, 08:16:** "I approve all the recommendations for q1- q12. You can proceed to the research stage and I give you read access." Q13 open.
+- **Stage 3:** read-only access to `Documents/Pacifica/Research` granted; Sides and Inskeep read for June 1847. `research.md` written: findings F1 (Benton in St. Louis), F2 (the evening between 8 and 14 June), F3 (mother in St. Louis); four pins in `whereabouts.toml`; the letter's full text around the locked Taos paragraph, two particulars marked as proposals; the voice calibrated on about 800 words of her letters (`which` raised to 6, semicolons lowered to 3).
+- **Amendment name:** 1.1.1's G4 round (PR #113) has taken `CR-108-R5`; 1.1.3's amendment becomes `CR-108-R6`.
