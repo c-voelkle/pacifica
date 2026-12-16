@@ -1,12 +1,15 @@
 # I-1 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
-# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+# headed by place and date, one non-Core POV. Brief passed G1 on 16 December 2026 (08:16; research
+# findings F1–F3 approved 08:28); drafted r1 the same day, the first-person pilot (brief §4); locked 16 December 2026 at r3 (1,623 words; CR-108-R6).
 kind = "interchapter"
 title = "Jessie Benton Frémont"
 heading = "Washington, June 1847"
 when = "1847-06"
 person = "CT-JESSIE-FREMONT"
 voices = ["jessie"]
-chapters = []
+chapters = ["the-letter-book"]
+synopsis = """In her father's absence Jessie has written his case against California, "renegade dragoon" and all, when Carson asks her to read him Mazeppa, then dictates a letter of plain grief to Reuben Thorne's boy about the Colonel's hanging. She learns the boy is the Thorne of the Monterey paper, copies the letter into her letter-book and keeps the original."""
+turn = """The founder's Taos childhood passes into the enemy's archive, in the hand that is writing the case against his Republic."""
 outline_after = "1.1.2"
 aspect = "Politics & archive: Senator Benton's parlour in 1847 — the Union's counter-story being written in prose while Carson paces to Byron's *Mazeppa* and dictates his letter of grief."
 plan = "Provenance of the founder's Taos childhood (fair copy in the enemy's letter-book); plants *\"renegade dragoon\"* and power without office before Victoria; pays off in `1.1.3` when Vallejo brings the letter home. replaces 1871–72 rail inspection per `CR-110` T-3 Case B"

@@ -7,6 +7,10 @@
 # interchapter_caps    figures who recur across interchapters (R5); anyone else has one.
 #
 # A voice is also closed by the person's death in canon_facts.toml.
+#
+# Interchapters are told in the first person by their non-Core narrator by default, from inside
+# the time, never after it; an interchapter is not a document unless its brief says so; a brief
+# may make an exception (CR-108-R6 A2; I-1 the pilot, locked 16 December 2026).
 
 [[core]]
 voice = "elias"

@@ -112,3 +112,33 @@ when = "1846-01-27/1846-01-31"
 at = ["Monterey"]
 source = "Bancroft, History of California V, p. 5 (Frémont's account repeated 'in presence of the alcalde, Colonel Alvarado, and General Castro')"
 note = "D8 (author, 14 December 2026): Alvarado is in the room at the-interpreter, silent."
+
+# --- I-1 Jessie Benton Frémont, Washington, June 1847 (Stage 3, 16 December 2026) -------------
+
+[[pin]]
+person = "CT-KIT-CARSON"
+when = "1847-06-01/1847-06-14"
+at = ["Washington"]
+source = "Polk, Diary, 7 June 1847 (Quaife III, 52; via Inskeep, Imperfect Union); Washington Union, 15 June 1847 (departure that day); Sides, Blood and Thunder, ch. 30"
+note = "Arrived late in May (Sides) or mid-May (Inskeep); stayed at Benton's house on C Street most of three weeks, some nights at Beale's mother's house."
+
+[[pin]]
+person = "CT-JESSIE-FREMONT"
+when = "1847-06-01/1847-06-14"
+at = ["Washington"]
+source = "Polk, Diary, 7 June 1847 (via Inskeep); Inskeep, Imperfect Union, ch. 'Jessie, 1846–1847'"
+note = "Takes Carson to Polk on 7 June; stays in Washington when he leaves on 15 June (author, 16 December 2026: canon departs from Inskeep, who has her travel with him to St. Louis)."
+
+[[pin]]
+person = "CT-THOMAS-HART-BENTON"
+when = "1847-05/1847-06"
+not_at = ["Washington"]
+source = "Sides, Blood and Thunder, ch. 29 (at home in St. Louis that May; meets Carson there); Inskeep, Imperfect Union (absent when Carson reached Washington; Jessie opens Frémont's letter)"
+note = "Congress not sitting. Elizabeth Benton, an invalid, is with him in St. Louis."
+
+[[pin]]
+person = "CT-FREMONT"
+when = "1846-08-02"
+not_at = ["Sutter's Fort"]
+source = "12-the-gate.md (1.1.2, locked): 'Mr. Kern commands here, for the captain'"
+note = "Not at the gate; he hears of the Olompali prisoners' story second-hand (I-1 brief, Q10)."
