@@ -22,7 +22,7 @@ target: 1300
 plants: tumu-condition, quiroz-pledge
 pays-off: big-bar-gold
 note: Opens the section in media res (G1 Q1). The bar is "the bar" in Caleb's voice; Upper Big Bar is the Chronicler's, once, later (brief §7). Quiroz is "Quiroz" to Caleb, who half remembers him: 06-tlatelolco.md (`the-quill`, locked) puts Caleb in the Quiroz yards at Álamos in 1844, gone to bed before the talk of the quill, so Quiroz is a face from there, not a stranger (corrected at Pass A, 16 Dec). Tumu first appearance: Northern Sierra Miwok of the Mokelumne and Cosumnes country, brother of a hereditary headman; never merged with Ynitia's Coast Miwok. Tumu takes no share because a share would make him a partner in digging up his own country (L307). The Colonel's hanging reached Elias that summer as bare word (L286); the confession comes "raw from" it. tumu-condition pays off February 1851 (1.1.4); quiroz-pledge pays off by half with the license paper (chapter 17). Caleb calls him Elias.
-status: drafted
+status: reviewed
 -->
 
 Quiroz kept his hand on the paper. Elias wrote around it, squatting at the flat boulder with a stub of pencil, and the Sonoran's hand lay across the foot of the sheet with the fingers spread, like a man holding a hide down in a wind. Caleb stood three paces back on the gravel. Nobody had asked him closer.
@@ -39,7 +39,7 @@ Tumu watched the two of them from the bank, on his heels under a buckeye that ha
 
 Elias read the second term aloud, slowly, and signed it. Quiroz listened with his head on one side. Then he took the pencil and wrote his name under Elias's, folded the sheet in four and put it inside his shirt. His hand came off the rock. He stood up and started for the bench without looking around, and Caleb picked up the pan and went after him.
 
-He had carried things for Elias for six years. Two nights back, on the river below the first canyon, Elias had taken the Plutarch out of its oilskin by the fire and opened it at the back. Caleb had seen that book in Elias's saddlebags for six years and never once seen the back of it. There were two lines in pencil on the last page, small, with years after them. Elias put his finger under the second and said Placerita, and then Álamos, and Caleb saw the quill again and the cousin by the mesquite fire. Then Elias said he had been after this since Álamos, and that the Colonel was dead, hanged at Taos, which they had both known since a trader came over from New Mexico in July, and he said it all in the one breath. Caleb got up and saw to the horses, though they did not need it.
+He had carried things for Elias for six years. Two nights back, on the river below the first canyon, Elias had taken the Plutarch out of its oilskin by the fire and opened it at the back. Caleb had seen that book in his saddlebags all that time and never once seen the back of it. There were two lines in pencil on the last page, small, with years after them. Elias put his finger under the second and said Placerita, and then Álamos, and Caleb saw the quill again and the cousin by the mesquite fire. Then Elias said he had been after this since Álamos, and that the Colonel was dead, hanged at Taos, which they had both known since a trader came over from New Mexico in July, and he said it all in the one breath. Caleb got up and saw to the horses, though they did not need it.
 
 Quiroz did not dig where Caleb would have dug. He went along under the red bank to a place where the old gravel came down onto the rock in a kind of lip, knelt, and began to pick at it with a short iron pointed at both ends, quick and neat. He filled his wooden bowl with what came out, red dirt and round stones with white quartz broken through them, and carried it down to the water himself. Caleb came behind with the empty pan.
 
@@ -81,7 +81,7 @@ weight: set-piece
 target: 1200
 plants: the-hairline, battalion-rule
 note: G1 Q1, Q2, Q5; the Colonel's first gesture of Act I (brief §1). The Battalion's rule is never stated; Castro's coin in 1849 enacts it (chapter 17). Elias leaves for Monterey to brief Pico and take Alvarado, then by sea for Querétaro (Stage 3 sets the voyage; L293 "They leave Monterey in haste"). The seven: the four finders, Pico, Castro, Alvarado; Quiroz's kinsmen not told. Castro bears no grudge (author, 9 Dec). The patronage of 1844 ends here (L307). the-hairline pays off when Elias holds executive office. Historian's pass (author, 17:01): the deed stays late October (L307). The road to Querétaro runs by sea to Manzanillo and inland by Colima and Guadalajara, clear of the squadron at Mazatlán and San Blas (research R1, decided 18:12); the prose names no landing port. Hartnell goes south with the mission, not told, carrying Elias's sealed instructions as the Republic's finance envoy, and waits for the signed text. Author, 17:15: Veracruz is under American occupation from March 1847 to mid-1848, as is Mexico City; the British Royal Mail packet still calls off Veracruz (Isla de Sacrificios) and at Tampico under British neutrality, and Hartnell, English-born and travelling for a neutral republic, plausibly reaches it under British legation or consular cover. Research R2 (decided 18:12): by San Luis Potosí to Tampico and the January packet, London early March. The Battalion men winter in the valley; their pay is "spoken for in the east" and the scene says nothing of how it travels (R3).
-status: drafted
+status: reviewed
 -->
 
 The last of the Battalion men went out of the yard at Carquinez on the morning Elias bolted the shutters, with their bedrolls on their backs and their season's pay inside their shirts, walking east along the strait toward the valley, where they meant to winter and go on over the mountains to their own people in the spring. They were Americans of the Mormon Battalion, let go by the American army under the Cahuenga terms and hired at Carquinez in April, and since then they had built him a boat shed and the long wall of the new powder house he was adding to the works beside the yard. Most of what he had paid them was spoken for already. Their church had undertaken to keep their families through the winter in the camps on the Missouri. The men knew the figure to the dollar and went out of the gate as though they had been paid in full. He watched them as far as the bend of the road.
@@ -143,7 +143,7 @@ weight: bridge
 kind: bridge
 target: 300
 note: G1 Q1 (3). Hartnell stays out (he sails only after Querétaro, chapter 14). Kearny's report and the Larkin memorandum are I-1's and are not told again. Pablo de la Guerra and Vallejo are not told of the gold (L293).
-status: drafted
+status: reviewed
 -->
 
 Polk's diary for April 1847 has the suspension as a matter of ships and regiments. That same month his envoy Nicholas Trist, chief clerk of the State Department, went south to General Scott's army in Mexico with instructions that still asked for Upper California at the peace table, and the President expected the table to give him what he had just declined to take on the coast. In August General Kearny had Frémont arrested at Fort Leavenworth, on the road home, and sent on to Washington for trial.

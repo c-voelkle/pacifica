@@ -130,3 +130,28 @@ The author's clarifications:
 - Elias's fear is never made explicit at the river: everything is visual language from his point of view, which is unreliable in that moment.
 - He can swim, though not strongly or with skill.
 - Recalling the hanged men is likely in that situation.
+
+## Stage 4, chapter 13 drafted and reviewed, 16 December 2026, 20:13 to 20:55
+
+- **Drafted** in reading order from I-1's last page: `the-bar` (Caleb, about 1,410 words), `the-deed` (Elias, about 1,210), `the-bridge` (Chronicler, about 265). Per-scene checks ran after each scene: `outline.py check`, `voice_check.py`, `prose_audit.py openers`; after the chapter, `prose_audit.py tics` and `lint_book_tics.py --layer pov`. There was one revision pass by the drafter.
+- **Continuity found while drafting:**
+  - 06-tlatelolco.md (`the-quill`, locked) puts Caleb in the Quiroz yards at Álamos in 1844, so Quiroz is a face Caleb half remembers, not a stranger.
+  - The record's note and the brief's cast table and conventions were corrected to match.
+- **Pass A** (canon and craft, fresh context, a blind packet with no drafting notes) and **Pass B** (the blind reader, `blind_packet.py 13`) were consolidated into one fix list and applied.
+  - The deed's shares: a third to Caleb, a quarter to Mateo, the rest to Elias; then a quarter to Caleb and a half where "the rest" stood.
+  - The assay was cut to four particulars: the peso cut with tin shears, *l'éclair*, the red-brown smoke, the chalk figures.
+  - Point of view: "Quiroz said he knew…" replaces the reported Sonoran experience.
+  - Caleb's Spanish shown as limited.
+  - The Colonel's news "since a trader came over from New Mexico in July".
+  - Placerita, and then Álamos, at the flyleaf.
+  - Querétaro glossed.
+  - The Battalion "let go … under the Cahuenga terms and hired at Carquinez".
+  - The new powder house introduced.
+  - An American sloop, not a storeship (L288 sends the *Lexington* to La Paz).
+  - "I am no officer of the executive."
+  - "Not you, General. Not Don Pío."
+  - Openers, echoes and similes revised.
+  - The bridge: Don Guadalupe Vallejo, Pablo de la Guerra glossed, the Washington papers, the Carquinez pay book, no aphoristic close.
+- **Rejected:** Pass A's "take Caleb out of Álamos" (locked 1.1.1 governs).
+- **Left:** the bridge's sentence-length shares sit just outside the Chronicler band; at 13 sentences one sentence moves a share by about eight points.
+- **G3 doc (r1):** [Pacifica 1.1.3 · Chapter 13 · The Bar (r1)](https://claude.ai/artifact/4AXURn93AjNjscuFSqfuk1). Awaiting the author's read.
