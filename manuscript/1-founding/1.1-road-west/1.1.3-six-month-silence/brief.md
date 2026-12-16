@@ -240,13 +240,13 @@ Each with a recommendation. The author decides them at G1; nothing open goes int
 
 **Q15. Alvarado's office in October 1847.** L293 calls the three told "the three men of the executive"; CR-112 §A7.2 has Alvarado holding no paid post until the Querétaro mission. *Recommended:* he is told as the envoy who must sign at Querétaro; the section's amendment changes L293's "the three men of the executive" to "the three men of the government", with no other effect.
 
-**Q16. Two PROPOSED passages in the span.** L314 (the managed opening: the October decree, Polk's December message, the harbor register, the deserters) and L328 (the assay room at Carquinez, the State Assay Office at San Francisco, the examination from 1849) are PROPOSED (CR-034), and CR-109's approved scenes stand on them. *Recommended:* approve both for this section through its canon amendment (`CR-108-R5`), so the drafter may state them.
+**Q16. Two PROPOSED passages in the span.** L314 (the managed opening: the October decree, Polk's December message, the harbor register, the deserters) and L328 (the assay room at Carquinez, the State Assay Office at San Francisco, the examination from 1849) are PROPOSED (CR-034), and CR-109's approved scenes stand on them. *Recommended:* approve both for this section through its canon amendment (`CR-108-R6`), so the drafter may state them.
 
 **Q17. I-1 first.** *Recommended:* I-1 (Jessie, June 1847) gets its own small brief and is drafted after 1.1.3's G2 and before 1.1.3's chapter 13, so that the letter's words are fixed before the chapter that brings the original home, and 1.1.3's first scene continues from I-1's last.
 
 **Q18. Length and set pieces.** *Recommended:* about 16,000 words, ceiling 17,000; at most eight set pieces, chosen at G2 from: the wage day, the bar, the deed, Querétaro, Vallejo's papers, the license station at Sutter's Fort, the window (Kohler and the sergeant), Lot's ride.
 
-### The section's canon amendment, `CR-108-R5`
+### The section's canon amendment, `CR-108-R6`
 
 Drafted with Stage 2 and decided at G4, under the threshold rule (PROCEDURE.md). It carries Q15 and Q16 above, the sequence by which "renegade dragoon" came to Caleb's name (I-1 brief, Q10, decided 16 December 2026; a note under L291), any registry IDs the cast needs (Gerrit Judd, Lucien Maxwell, if named), and whatever Stages 2–5 add that later sections must honor.
 
