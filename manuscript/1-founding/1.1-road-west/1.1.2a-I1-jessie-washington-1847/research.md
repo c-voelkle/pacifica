@@ -39,7 +39,7 @@ Carson's road east (Sides, ch. 29; it agrees with CR-110 §A3.1.2): the Gila roa
 
 ## 4. The letter, full text (brief Q9)
 
-The one text every later scene quotes from. The Taos paragraph is **locked** (1.1.1, `02-taos.md`, scene `carsons-letter`, verbatim, r20 on PR #113 unchanged). Everything else is drafted here for the author; the particulars marked † go beyond canon and are proposals. Jessie's hand: some of Carson's usage mended, some left; ampersands as in her copy.
+The one text every later scene quotes from, in the order and with the particulars of the locked prose (I-1 r3, 16 December 2026). The Taos paragraph is **locked** (1.1.1, `02-taos.md`, scene `carsons-letter`, verbatim, r20 on PR #113 unchanged). Everything else is drafted here for the author; the particular marked † goes beyond canon and is a proposal (CR-108-R6 D-5). Jessie's hand: some of Carson's usage mended, some left; ampersands as in her copy.
 
 > Washington City, June 1847
 >
@@ -47,11 +47,13 @@ The one text every later scene quotes from. The Taos paragraph is **locked** (1.
 >
 > I am writing this by the hand of Mrs. Frémont, as you know I cannot do it myself.
 >
-> I came east by Taos in April & was there ten days. They had hung the Colonel on the ninth, outside the jail, & five more with him. Maxwell took me to where they put him. There is no stone yet. I left money with the padre at Ranchos to see him marked.†
+> I came east by Taos in April & was there ten days.
 >
-> There was a letter in French that they read at the court, & Beaubien told the jury what was in it. I do not know what was in it & I did not ask. I will not tell you how it was with him in January, for I was not there & them that were do not agree.
+> Josefa was in Governor Bent's house the morning they killed him & got out through the wall with the women. Pablo, her brother, & young Narciso Beaubien hid under the straw in the trough at the stable, & they found them there & killed them both.
 >
-> Josefa was in the Governor's house the night they killed him & got out through the wall with the women. Narciso Beaubien & Pablo, her brother, hid under the straw in the trough at the stable, & they found them there & killed them both.
+> They had hung the Colonel on the ninth before I got in, outside the jail, & five more with him. Lucien Maxwell showed me which was his grave. There is no stone yet.
+>
+> There was a letter in French that they read at the court, & Beaubien told the jury what was in it. I do not know what was in it & I did not ask. I will not say how it was with him in January. I was not there & I will not tell what I did not see.
 >
 > You will mind the winter you read us the French book at your Pa's fire, you putting it into American as you went, & I asked you for the one about the young man that would not go by the boat but walked the road to Athens & cleaned it out, the robbers on it, & did to each of them what he done to other folks. You read it to us four times or five & never said you was tired of it tho I knew you wanted the Spartan. Spurlock wanted the bull. I have thought of that road a good deal since, there being a road I know of where nobody has done the like, & I thought of it again when they told me about the Colonel, as he was the one that owned the book.
 >
