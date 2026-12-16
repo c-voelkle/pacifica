@@ -1,8 +1,8 @@
 +++
-dateline = "Monterey, Las Mariposas and the southern mines · May to October 1849"
+dateline = "Monterey, Las Mariposas and the southern mines · May to September 1849"
 synopsis = """Elias pays Castro's soldiers their arrears out of the winter's only free royalties and, when the bondholders' agent objects an hour later that the till is empty six weeks before the first cash coupon, pledges his own half of the claims behind it. The Republic writes its laws of citizenship and mining, and Frémont comes back to a goldfield where he is only the landlord. Quiroz holds up his license paper to Caleb: the pledge kept by half. On the Tuolumne a camp of Americans who cannot vote yet shouts taxation without a vote, and Elias lays out their receipts and takes their motion to print their names."""
 turn = """Elias's own pages stand behind the Republic's word, the law is written, and the Americans who cannot vote yet are promised their names in print."""
-canon = ["CR-028", "CR-094", "CR-097", "CR-108", "CR-109", "CR-110", "CR-111"]
+canon = ["CR-028", "CR-097", "CR-108", "CR-109", "CR-110", "CR-111"]
 mode = "mixed"
 mode_note = "The arrears, the coupon and the Tuolumne are Elias's, Quiroz's paper Caleb's (the man who asked to stand level with him); the Chronicler carries the statutes and Frémont's return, which explain each other."
 +++
@@ -85,7 +85,7 @@ mentioned: the State Assay Office, the county board
 turn: Americans who cannot vote until 1851 get their names in print, and Elias takes their motion as the Republic's own.
 synopsis: Elias rides into a rowdy American camp on the Tuolumne where the men are shouting taxation without a vote. He does not lecture: he lays out the county's license receipts, the half spent in the county and on what, and the date their vote comes under the Naturalization Act. A sharp-tongued miner stands up and moves that if the Republic prints what it took from them it can print who they are, and Elias says yes on the spot and promises the resolution at the head of the first list.
 reveals: economy: half of each county's license receipts is earmarked for that county, and the Director shows the receipts to the men who paid them
-build: Enters on the flat already loud, a stump or a barrel for a table, the men's skepticism before his horse is tied. Tough and dry, not triumphant: no cheering crowd. The men still resent two years' wait for the vote and test the twenty-five-year-old Director's nerve; he neither blusters nor panders. Particulars: the receipts laid out on the stump, weighted with a stone; the date of the first vote said once; the motion-maker, one memorable physical detail and a plain voice, no archetype, a man who wants a receipt and his name spelled right. Stops on Elias's yes, and the motion-maker asking how his name will be spelled.
+build: Enters on the flat already loud, a stump or a barrel for a table, the men's skepticism before his horse is tied. Tough and dry, not triumphant: no cheering crowd. The men still resent two years' wait for the vote and test the twenty-five-year-old Director's nerve; he neither blusters nor panders. Particulars: the receipts laid out on the stump, weighted with a stone; the date of the first vote said once; the motion-maker, one memorable physical detail and a plain voice, no archetype, a man who wants a receipt and his name spelled right. Stops on Elias's yes, and the motion-maker leaning over the stump to spell his own name out letter by letter for Elias's pencil.
 unsaid: that the names are a bargain for their loyalty
 weight: scene
 target: 700

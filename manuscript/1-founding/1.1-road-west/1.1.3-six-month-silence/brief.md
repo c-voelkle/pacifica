@@ -1,6 +1,6 @@
 # 1.1.3 The Six-Month Silence and the Assayer: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`. **G1 passed 16 December 2026, 15:59** (the author; §9). Stage 2 stubs govern from here. This file governs canon, cast, voices and conventions for the section; historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L307`) are `book-agent/revision/master_storyline.md` as of 15 December 2026, after CR-108-R4's integration.
+Stage 1 of `manuscript/PROCEDURE.md`. **G1 passed 16 December 2026, 15:59; G2 passed 17:21** (the author; §9). The Stage 2 stubs govern; Stage 3 (research.md) under way. This file governs canon, cast, voices and conventions for the section; historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L307`) are `book-agent/revision/master_storyline.md` as of 15 December 2026, after CR-108-R4's integration.
 
 Sections §1–§2 marked *proposed* are the drafter's reading of the section, offered for the author to keep, change or replace at G1, as he did for 1.1.2 (its spine, arc, triage, Caleb's share and ending were his G1 additions). §8 holds the open questions, each with a recommendation.
 
@@ -302,6 +302,8 @@ Drafted with Stage 2 and decided at G4, under the threshold rule (PROCEDURE.md).
 **16 December 2026, 17:01, the author's historian's pass** (in full in `notes.md`), six leaks plugged in the stubs: Hartnell's calendar (with the mission to Veracruz, the January packet, London in March–April, home by Panama in the autumn; §9a 1); Polk's December message answers Larkin's and the squadron's summer dispatches, never the October decree, which cannot reach him in time (Q16, chapter 16's bridge); the registry is sealed in April, so the six months of L309 run April to October, and June's wax is an addendum (Q19); the agent reads certified copies from the public district book, where the titles went in October with their April priority, and Quiroz's deed stays in the drawer, since the partnership is exposed only in spring 1850 (L353; Q13); Lot's ride is in the Contra Costa hills toward Mount Diablo (Q10); the valley letter's rumor comes from washings by Sonorans or vaqueros, not from the seven; the cold open anchors Quiroz and Tumu in a phrase each; Quiroz's paper is on the same bar, crowded with his kinsmen; the window is an open teller's sill and the sergeant vents in Spanish (Q20).
 
 **16 December 2026, 17:15, the author** (in full in `notes.md`): Q21 approved; a new scene, the Tuolumne, closes chapter 17 (Q22), and Lot's ride opens chapter 18; two precision points for Stage 3 (Veracruz under American occupation, so Hartnell reaches the British packet at Sacrificios or Tampico under British cover; in the coupon, two of the three claims in Elias's name carry his half and are pledged, and the third, Quiroz's quarter in trust, stays in the drawer with the deed). The author asks to see the stubs once more before G2 closes.
+
+**G2 passed, 16 December 2026, 17:21** (the author), after two header nits in chapter 17 (CR-094 moves with Lot's ride to chapter 18; the dateline reads May to September 1849) and one phrasing in the Tuolumne's build (the motion-maker spells his own name out for Elias's pencil). Eighteen scenes, about 15,600 words. Stage 3 follows.
 
 ### 9a. Where the notes meet canon
 

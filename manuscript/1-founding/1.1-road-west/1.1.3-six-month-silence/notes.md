@@ -71,3 +71,7 @@ Six leaks, applied to the stubs the same day: (1) Hartnell's calendar: south wit
 ## The author, 16 December 2026, 17:15
 
 Q21 approved (CR-108-R7 amends L304 to "President Pico, with Castro and Alvarado"). New scene `the-tuolumne` (Elias, autumn 1849, ~700 words) closes chapter 17 (brief Q22; L320, L322, L334); `lots-ride` moved to open chapter 18. Precision points: Veracruz under American occupation (Hartnell to the British packet at Sacrificios or Tampico under British cover; Stage 3 confirms); the coupon's claims are four, three in Elias's name and one in Caleb's, two of Elias's pledged for his half and the third (Quiroz's trust quarter) left in the drawer with the deed. Eighteen scenes, about 15,605 words in targets. The author asked to see the stubs again before G2 closes.
+
+## G2 passed, 16 December 2026, 17:21 (the author)
+
+Two nits first: chapter 17's `canon` drops CR-094 (it went to chapter 18 with `lots-ride`) and its dateline reads May to September 1849; the Tuolumne's build stops on the motion-maker spelling his own name out letter by letter for Elias's pencil. G2 closed on eighteen scenes, about 15,605 words in targets. Stage 3 begun.
