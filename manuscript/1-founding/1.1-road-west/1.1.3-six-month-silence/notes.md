@@ -191,3 +191,16 @@ Rewritten as r3 (the-bar 1,410 → about 2,140 words; target 1,300 → 2,100). T
 Checks: outline 0/0, canon lint clean, Caleb's voice in band. The section's targets now come to about 16,700 against the 17,000 ceiling.
 
 Doc (r3): [Pacifica 1.1.3 · Chapter 13 · The Bar (r3)](https://claude.ai/artifact/1x3Mt5zyuL8JCseyntdWqM). The deed and the bridge are unchanged from r2.
+
+## The bar opened in the middle, 16 December 2026, 22:44 (r4)
+
+The author, on r3: no whole new scene of the finding. Either open in the middle with the signing as a distant memory, or skip the intermittent attempts; but striking it rich in the first pan is not believable. r4 takes the first option.
+- The scene opens on the ninth day, with Caleb hauling the bucket from the pit, his hands wrapped in rags the color of the clay.
+- A few lines carry the days behind it: the lip's fine color; six days of carrying and panning; the beef gone on the fourth day; Quiroz advising quitting on the sixth; Elias's compass and his stake at the inside of the old river's turn; Tumu's acorn bread; "fools were the only people who had ever found anything".
+- The signing (the two terms, the Ordinances, the hand spread on the sheet "like a man holding a hide down in a wind") and the flyleaf come back as memory from the rope.
+- The find is unchanged from r3: the iron rings on slate, and the crevices give the coarse gold. Quiroz's hand goes to his shirt where the paper is, and Caleb had forgotten it.
+- Tumu's condition, the fire and the ending are unchanged.
+
+This supersedes the G1 cold open on the boulder and the flyleaf-on-the-climb guardrail (record note updated). Length about 1,620 words (target 1,500). Caleb's voice is in band, the outline check is 0/0 and the canon lint is clean.
+
+Doc (r4): [Pacifica 1.1.3 · Chapter 13 · The Bar (r4)](https://claude.ai/artifact/17fJ7eYSfQGgu7R8VYBxHS). The deed and the bridge are unchanged.
