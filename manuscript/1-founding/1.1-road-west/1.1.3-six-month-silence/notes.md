@@ -11,3 +11,15 @@ Decisions, waivers, review rounds and the lock log for this section (`manuscript
 - **G1 doc:** "Pacifica 1.1.3 · G1 · The Six-Month Silence and the Assayer", https://claude.ai/artifact/BtygSAMzZaAr6qqCW7q6He (project 583d3fc4-b570-4b7c-ab02-e2b527ed9939, body e593b1b2-3dcc).
 - 16 December 2026: the section's amendment is renamed `CR-108-R6`; `CR-108-R5` is 1.1.1's (PR #113).
 - 16 December 2026, 14:05: I-1 locked first and took `CR-108-R6` (its amendment, integrated; PR #114 merged), so this section's amendment is `CR-108-R7`. The renegade-dragoon chain left this amendment: it is in R6 (a note under L291, the prisoner's oath, Sutter's men naming Vance, Frémont having it from them).
+
+## G1 notes from the author, 16 December 2026, 15:01
+
+The author read the brief as treating the section "way too calmly", like "an elegant moral essay about secrets and ledgers, followed by an episodic tour of 1849's institutions". The canon holds "a genuine geopolitical heist thriller in the first half, followed by a civilization-level avalanche in the second". Five changes:
+1. Two-act ticking clock: *Hiding the Fire* (ch. 13–15, October 1847 – October 1848) and *Holding the Dam* (ch. 16–18, October 1848 – December 1849), with the 1 July 1849 coupon and Elias's pledged claims as the second clock.
+2. The silence under live threat on the page: cut the wage-day and pay-table scenes to buy a spring/June 1848 pressure-cooker scene (Larkin at Monterey, or the sealed registry with rumors leaking).
+3. The "Ice-Man" risk (CR-111 rule 9): the flyleaf confession on the page; Elias's thrill at proving the gold, his own claims at risk, the 1849 crowd's warmth.
+4. 1849 loud and crowded: Sutter's Fort, October 1848 (Caleb); the Assay Office queue, 1849 (Elias).
+5. Chapter 18 untangled: Abigail last; Lot before the climax; Q2 folded into Carquinez; Q13 beside the coupon; Marshall one stroke or cut.
+Opening pitch: in media res at the bar (Caleb), the assay room and deed (Elias), then a ~300-word Chronicler bridge as dramatic irony.
+
+Applied to brief.md the same day: §1 rewritten, Elias's arc, Caleb's share, the ending, a chapter plan, Q1–Q5, Q7, Q10, Q11, Q13, Q18 revised, Q19 (Monterey, June 1848) and Q20 (1849 loud) added, §9 and §9a (four canon adjustments: Hartnell out of the October bridge; no "historical Coloma" gloss; the 100,000/15,000 framing is the brief's, not the book's; deserters in October 1848 to Stage 3).
