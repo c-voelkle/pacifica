@@ -6,6 +6,7 @@ canon = ["CR-108", "CR-108-R4", "CR-110"]
 mode = "pov"
 mode_note = "First person, the pilot for interchapters (brief §4): told from inside the evening, no listener, no knowledge after June 1847; not a document the Chronicler holds."
 draft = "r3"
+locked = 2026-12-16
 +++
 
 § the-letter-book · jessie · 1847-06
@@ -23,12 +24,12 @@ unsaid: what the letter would be worth to her husband's defence
 pays-off: carsons-letter
 plants: renegade-dragoon, vengeance-given-up
 note: First person, the pilot (brief §4). Benton in St. Louis (F1); the counter-story is hers. The Taos paragraph passes only as a few of its words; the full letter is research.md §4. Gavilan is told by Carson in one line and not explained. renegade-dragoon pays off at the court-martial and at Sonora in 1850 (1.1.4); vengeance-given-up at Taos in December 1862 (L707).
-status: drafted
+status: locked
 -->
 
-I had written four pages to Father this evening and was sanding the last when Mr. Carson, who had been turning over the Byron at the big table behind me all the while, left off turning the leaves. Father had gone home to St. Louis until the Senate should sit again, and he had asked me for everything in the letters from California that could be of use to him in Mr. Frémont's defense. At the end of the last of them, after a great deal that was not cheerful, Mr. Frémont had written the motto we had kept since we were married, *le bon temps viendra*.
+I had written four pages to Father earlier this evening and was sanding the last when Mr. Carson, who had been turning over the Byron at the big table behind me all the while, left off turning the leaves. Father had gone home to St. Louis until the Senate should sit again, and he had asked me for everything in the letters from California that could be of use to him in Mr. Frémont's defense. At the end of the last of them, after a great deal that was not cheerful, Mr. Frémont had written the motto we had kept since we were married, *le bon temps viendra*.
 
-General Kearny's report had come in April, and by May every officer's wife in Washington knew what was in it. Mr. Frémont, cut off in the south after the General was beaten, had made terms with the Californians at Cahuenga on his own authority, over the General's head. The President had since ordered the Navy to keep those very terms and called it a suspension, hoping to get California at the peace table. So the Administration lived by Mr. Frémont's paper while it let the General hang the paper round his neck. There was talk at the War Department of a court-martial.
+His letters had been written before he could know what Washington would make of them, but General Kearny's report had come in April, and by May every officer's wife in Washington knew what was in it. Mr. Frémont, cut off in the south after the General was beaten, had made terms with the Californians at Cahuenga on his own authority, over the General's head. The President had since ordered the Navy to keep those very terms and called it a suspension, hoping to get California at the peace table. So the Administration lived by Mr. Frémont's paper while it let the General hang the paper round his neck. There was talk at the War Department of a court-martial.
 
 President Polk had received Mr. Carson and me on Monday and had been very pleasant, talking of everything in the world except Mr. Frémont, so that we had come away with our hands full of civility and nothing else in them. I did not know which provoked me more, his kindness or my own dullness in not seeing what it meant until I was on the stairs. Mr. Carson had come back from the State Department the next day quite troubled, saying, "Such a fair-looking gentleman—how is a man to tell he can't be trusted?" and that went to Father too, though not in those words.
 
@@ -56,7 +57,7 @@ I put it down. He went on with long stops between, in which I could hear Lilly t
 
 "They hanged the Colonel on the ninth," he said, "before I got in, and five more with him, outside the jail."
 
-Maxwell had shown him which grave was the Colonel's, and there was no stone yet. A letter in French had been read at the court, and Beaubien had told the jury what was in it; Mr. Carson did not know what was in it and had not asked. "Put down that I won't say how it was with him in January," he said. "I wasn't there, and I won't tell what I didn't see." I waited with my pen lifted for the rest of it—the right men, and his time coming—for I had heard it from him not an hour before at the window, and over a few beaver skins; but it never came.
+Maxwell had shown him which grave was the Colonel's, and there was no stone yet. A letter in French had been read at the court, and Beaubien had told the jury what was in it; Mr. Carson did not know what was in it and had not asked. "Put down that I won't say how it was with him in January," he said. "I wasn't there, and I won't tell what I didn't see." I waited with my pen lifted for the rest of it—the right men, and his time coming—for I had heard it from him not an hour before at the window, and over a few beaver skins.
 
 Then he went back eleven years, to a winter at Taos and a boy reading aloud by his father's fire out of a French book, about a young man and a road to Athens, but that went slowly, for he wanted it as he had it. I let *you was* stand, but *ast* I could not bear, and made it *asked*.
 
@@ -76,6 +77,6 @@ Mr. Frémont had written me pages about Gavilan, and never a word of this, thoug
 
 "Put down that she read me a piece about a man tied to a horse," Mr. Carson said, "and I had her stop."
 
-So I wrote myself into his letter as *she*, which the Reports had long since taught me to do without minding. "The Colonel was always good to me," he said, "and he was good to the boy." He was going home to Taos and not to California, it being another country now, and the letter was to go however I could send it. I said that I would keep it until somebody was going out by sea, and he was satisfied with that, for he had more faith in my arrangements than I had. He took the pen from me and made his name at the bottom, *C. Carson*, said good night, and went up.
+So I wrote myself into his letter as *she*, which the Reports had long since taught me to do without minding. "The Colonel was always good to me," he said, "and he was good to the boy." He was going home to Taos and not to California, it being another country now, and the letter was to go however I could send it. I said that I would keep it until somebody was going out by sea, and he was satisfied with that. He took the pen from me and slowly made his name at the bottom, *C. Carson*, said good night, and went up.
 
 When he had gone I wrote *Elias Thorne, Monterey, Upper California* on the outside in my best hand. Before I put it in the left-hand drawer of the desk, I copied it into my letter-book, under the letter for St. Louis.

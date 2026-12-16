@@ -67,3 +67,13 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Pass A and Pass B** sent to fresh reviewers.
 - **Final Pass A and Pass B (12:10–12:20).** Applied in the file and laid as 17 suggestions in the doc (rev 146): "The Colonel was always good to me" (Pass B, blocking); the Vance story as Frémont's news from his men, past perfect (Pass A 1.1, Q10); "It made me cold" (no narrative present); "which grave was the Colonel's"; "had come away"; State Department for Carson, War Department for the court-martial talk; "came east by Taos" (also research §4) and "before I got in" (Carson missed the hanging, L286); Governor Bent named; Narciso "whose father sat on the court"; "in his coat" cut (the gate's detail, not Frémont's); "get California at the peace table" (the United States never held it); Carson's presence in the house said once; "I supposed"; "slowly, as he always did" cut (echo of ch. 12); the copy before the drawer; record: turn, synopsis, build aligned. Not taken: Pass A 2.3 (the Blackfeet order is her 1891 wording); Pass B on "work" twice (hers). Voice all OK; outline, lint_canon clean; 1,628 words.
 - **G4 decisions for the author:** "in Mr. Frémont's defense" and the arrangements line (unsaid); "So the Administration lived by…" (lecture vs tension); the Kearny paragraph's opener; "but it never came"; "or I had thought so"; "since we were married"; "this evening"; length.
+
+## G4 and the lock (16 December 2026, 12:41)
+
+- **The author's decisions:** "1. agreed, I cut it 2. I think it works from the man's upset wife's perspective 3. approved 4. approved 5. approved 6. approved 7. approved, I wrote it as \"earlier this evening\" 8. agreed, the additions earn their keep". All seventeen Pass A/B suggestions accepted in the doc. The author's own doc edits synced: "earlier this evening"; the Kearny paragraph's opener; "but it never came" cut; the arrangements clause cut; "slowly made his name".
+- **Locked** at r3: `locked = 2026-12-16` in the chapter, the record's status `locked`. 1,623 words (CR-107's range is 800–1,500; exception by decision 8). Voice all OK; outline, lint_canon clean.
+- **Canon amendment:** `book-agent/revision/CR-108-R6.md` (I-1 locked before 1.1.3, so it takes R6; 1.1.3's becomes R7). Preflight clean; fresh-context review sent; then the author's approval and integration.
+
+## Resume here
+
+CR-108-R6 awaits the author's approval and integration (L291 note, L286 comment, CR-110 parlour→library, CR-107 note, cast.toml note, historical_background). Then rename 1.1.3's amendment to CR-108-R7 (branch manuscript/1.1.3-brief, its G1 doc), and 1.1.3's G1 (18 questions) is next.
