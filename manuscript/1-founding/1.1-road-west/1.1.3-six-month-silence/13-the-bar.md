@@ -118,9 +118,13 @@ Castro saw the cornet on the scale and the chalk on the bench, and stopped.
 
 Elias told him, and it took very little time.
 
-Castro picked the cornet up between his finger and thumb and turned it to the light, then set it down again exactly where it had been. His soldiers had not been paid since the summer, he said, some of them not since Olompali. A share in this, held for the army, would pay them.
+Castro picked the cornet up between his finger and thumb and turned it to the light, then set it down again exactly where it had been. His soldiers had not been paid since the summer, he said, some of them not since the winter. A share in this, held for the army, would pay them.
 
-Elias did not answer at once. Put the army on a private deed, he said, and it went into a Monterey book, where every clerk talked at Larkin's table before dark. Worse, the day the register opened Don Pío would put the presidency on the next bar upriver, and every assemblyman's cousin would take a creek before a peso reached the treasury. One pocket on the Mokelumne bought a winter's boots. If neither the general nor the president held a private claim, the foothills stayed whole until Mexico signed peace, and a mining law could take a royalty off every river in the Sierra and pay an army in coin.
+Elias said it could not go on the deed. A share for the army went into a Monterey book, and every clerk in Monterey talked at Larkin's table before dark.
+
+Then not for the army, Castro said. For him. A general could hold a claim like any other citizen of the Republic, and pay his own men out of it if he chose.
+
+And the day it got out that the Commander-General held a bar, Elias said, Don Pío would file on the next one upriver in his own name, and every assemblyman's cousin would take a creek, and the foothills would be carved up before a peso reached the treasury.
 
 Castro laid his hand flat on the deed, over the wet ink. He reminded Elias where he had stood in the rain at La Brea, with nothing in his shirt but a chain book, and whose men had bled at Olompali so California would have a flag for him to survey under. Then he looked down at the three names under his palm and asked where Elias's own share stood.
 
@@ -128,9 +132,9 @@ In his own name, Elias said. He held no office in the executive.
 
 Castro stared at him for a long beat. "And next year," he said, "what will the surveyor be called?"
 
-Elias did not answer him.
+Elias did not answer him. He said instead that one pocket on the Mokelumne bought the army a winter's boots. If neither the general nor the president held a claim, the foothills stayed whole until Mexico signed the peace, and then a mining law could take a royalty off every river in the Sierra, and pay the army in coin every year it stood.
 
-Castro lifted his hand off the deed, a smear of wet ink on the heel of his palm. He looked at Elias as he looked at Alvarado across a table, and wiped the ink on his cuff. If the bar was closed to him it was closed to Don Pío as well, he said, and his men were owed from Olompali. The surveyor's law had better pay them.
+Castro lifted his hand off the deed, a smear of wet ink on the heel of his palm. He looked at Elias, and the corner of his mouth moved, as if against his will. He wiped the ink on his cuff. If the bar was closed to him it was closed to Don Pío as well, he said. The surveyor's law had better pay his men, and before the spring.
 
 "There is an American sloop at Monterey," he said then. "Watering. Her officers dine with the consul every night."
 
