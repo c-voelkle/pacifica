@@ -362,3 +362,5 @@ Lengths: the-seal about 1,290 (target 1,600, band 1,280–1,920; at the floor), 
 **The author's rewrite of chapter 14's bridge (b84c0ce, 13:57).** The bridge is reordered chronologically around three rooms: the court-martial, Guadalupe Hidalgo and the Senate (Polk at the end of ¶2), and London. It closes on 1 July 1849. Chapter 15 was rebased onto it without conflict.
 
 Doc (ch15 r1): [Pacifica 1.1.3 · Chapter 15 · The Seal (r1)](https://claude.ai/artifact/6domo5H8ymYy6xS4UnZFSC) (doc id 2da14b21-c9f8-4fc8-9c1f-22e036ea609d, body ed1ff729-f522), the reader edition at `6257035`.
+
+**15:02, the author's polish on ch15 r1:** "the young man whose hand had stayed on the table" keeps Larkin's weighing physical. "word from Sonoma" and "held Vallejo under guard" remove two echoes. Applied in the repo and in the r1 Doc.

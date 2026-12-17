@@ -70,7 +70,7 @@ Larkin laughed. "Only his credit list," he said. "He always encloses that." He t
 
 "So it is," Larkin said.
 
-His eyes went from Elias's face to Pico's and back, and for a moment they were not pleasant at all, only quick, and Elias could see him weigh it: the letter, Pico, the young man who had not reached for the letter, and on the other side the treaty on the table with the Senate's ribbon on it, and the trade, and his peace.
+His eyes went from Elias's face to Pico's and back, and for a moment they were not pleasant at all, only quick, and Elias could see him weigh it: the letter, Pico, the young man whose hand had stayed on the table, and on the other side the treaty on the table with the Senate's ribbon on it, and the trade, and his peace.
 
 "Does the government know anything of these washings, Excellency?"
 
@@ -132,7 +132,7 @@ It was full dark by the time Elias opened the letter. He lit the lamp and broke 
 
 Elias sat down.
 
-He had had the news of the Colonel from a trader on the Carquinez road a year ago, in a sentence, between the price of mules and the news from Sonoma. Now he had it again, and he saw how it had come: a man who could not write had dictated it in Washington to the wife of the officer who had kept Vallejo under guard at Sutter's Fort, and Vallejo had carried it home in his baggage without knowing what had been kept from him since October. There was nothing in his life now that came to him by the open road. Even this.
+He had had the news of the Colonel from a trader on the Carquinez road a year ago, in a sentence, between the price of mules and word from Sonoma. Now he had it again, and he saw how it had come: a man who could not write had dictated it in Washington to the wife of the officer who had held Vallejo under guard at Sutter's Fort, and Vallejo had carried it home in his baggage without knowing what had been kept from him since October. There was nothing in his life now that came to him by the open road. Even this.
 
 The Plutarch lay where it had lain since he came home, on the shelf above the table. He lifted it down and opened it at the back, where his own two lines stood in pencil on the flyleaf, Ortiz and Placerita, and Sutter's thanks lay folded against them where he had put them three years before. He folded Carson's letter once and laid it with Sutter's, and shut the board on both.
 
