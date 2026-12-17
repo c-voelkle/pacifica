@@ -290,3 +290,5 @@ Lengths: queretaro about 1,210 words (target 1,400, band 1,120–1,680), navidad
   - *Alvarado's creditors* (A). Kept: the build asks for them (CR-112 D-39), and they are not the Mariposa.
 
 Lengths after fixes: queretaro about 1,250, navidad about 900 (at the top of its band), london-and-washington about 535. Checks: outline 0/0, canon lint clean, Elias and the Chronicler in band. Status: reviewed.
+
+Doc (r1): [Pacifica 1.1.3 · Chapter 14 · Querétaro (r1)](https://claude.ai/artifact/TzqeRGLut3vN9878QXGVmU) (doc id daa0fa8b-17ab-4268-a543-c1fc9451b95b, body 3828e738-55fc), the reader edition at `08c22a3`.
