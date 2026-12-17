@@ -364,3 +364,9 @@ Lengths: the-seal about 1,290 (target 1,600, band 1,280–1,920; at the floor), 
 Doc (ch15 r1): [Pacifica 1.1.3 · Chapter 15 · The Seal (r1)](https://claude.ai/artifact/6domo5H8ymYy6xS4UnZFSC) (doc id 2da14b21-c9f8-4fc8-9c1f-22e036ea609d, body ed1ff729-f522), the reader edition at `6257035`.
 
 **15:02, the author's polish on ch15 r1:** "the young man whose hand had stayed on the table" keeps Larkin's weighing physical. "word from Sonoma" and "held Vallejo under guard" remove two echoes. Applied in the repo and in the r1 Doc.
+
+**15:39, the author's edits in the ch15 r1 Doc** (rev 74), pushed as he made them, all in *the-seal*:
+- The cabinet paragraph is recast in short sentences: "…in April: the four claims on the Mokelumne, and the names of the three partners who held them. Pico, Castro and Alvarado had read it at this table. No one else had."
+- Caleb's gloss on knowing Larkin is cut.
+- "and then not" is cut from Caleb's boots on the back stair.
+- "The letter lay an arm's length from his hand and he let it lie there at first…" in place of "Elias did not reach for the letter. It lay a foot…".

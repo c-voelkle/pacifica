@@ -30,19 +30,19 @@ Elias held the cord tight over the fold while Pico pressed his seal into the wax
 
 Two years before, at Santa Barbara, Elias had gone at him with figures before the whole convention until Pico got up and walked out of another man's house, and Pico had not forgotten it and, as far as Elias could see, had never held it against him. He was a big man, easy in a chair and quick in a quarrel, and since April he had carried the key to this cabinet everywhere he went, to Mass and to dinner.
 
-The cabinet stood against the wall of the President's room in the upper story of the cuartel, a plain cedar press with a lock a Boston smith had made, and it held the first secret the Republic had ever kept on paper. Elias's report had gone into it in April, with the four claims on the Mokelumne written out and the three partners named, and Pico, Castro and Alvarado had read the report at this table and nobody else had. This morning's sheets were the spring's: the rich gravels below the bar, the quartz in the hill above it, the ground Mateo and Tumu had shown them when the rains stopped. Elias and Caleb had ridden in from the foothills three days before. Caleb's boots were still red to the ankle with the Mokelumne, and Pico had looked at them when he came in and said nothing about his floor.
+The cabinet stood against the wall of the President's room in the upper story of the cuartel, a plain cedar press with a lock a Boston smith had made, and it held the first secret the Republic had ever kept on paper. Elias's report had gone into it in April: the four claims on the Mokelumne, and the names of the three partners who held them. Pico, Castro and Alvarado had read it at this table. No one else had. This morning's sheets were the spring's: the rich gravels below the bar, the quartz in the hill above it, the ground Mateo and Tumu had shown them when the rains stopped. Elias and Caleb had ridden in from the foothills three days before. Caleb's boots were still red to the ankle with the Mokelumne, and Pico had looked at them when he came in and said nothing about his floor.
 
 From the window Elias saw a courier coming up the outside stair with his bag across his chest, and he went to the door and met him there and took the letter from his hand himself. It was from Alvarado at San Pablo, and he put it inside his coat unread.
 
 Across the plaza, a heavy man in a dark coat had come out of the Custom House with a dispatch case under his arm and stopped to let a cart go by.
 
-"That is Larkin," Caleb said. He knew him; he had carried Sutter's letters to Larkin's store before the war. "I ought to go down and shake his hand."
+"That is Larkin," Caleb said. "I ought to go down and shake his hand."
 
 "Take the side door until the consul is gone," Elias said, with a glance at the boots. He said it easily, the way he might have said the wind was going round to the west.
 
 Caleb looked at him, and then past him at the locked cedar press, where his own name was written in Elias's hand on a sheet he had signed in April.
 
-"Side door," he said, and went out by it, and Elias heard his boots on the back stair and then not.
+"Side door," he said, and went out by it, and Elias heard his boots on the back stair.
 
 Larkin came up the outside stair slowly, careful of the step. He was the chargé d'affaires of the United States now and not its consul, and the treaty of commerce and neutrality he carried had been ratified by the Senate in March and signed by Polk, and he laid it on the long table between Pico's inkstand and the window, five feet from the cabinet, with the ribbon still on it. He made his bow to Pico. He had been in California sixteen years and spoke his Spanish badly and to the point, and he made the old excuse at once.
 
@@ -60,7 +60,7 @@ The coffee came. Larkin drank some of his and set the cup down and took a folded
 
 Pico said that the Sonorans had been washing in one creek or another since the time of his grandfather.
 
-Elias did not reach for the letter. It lay a foot from his hand and he let it lie there, and it was a moment before he understood that a man with nothing in that cabinet would have reached for it. He leaned forward then, not quickly.
+The letter lay an arm's length from his hand and he let it lie there at first, and it was a moment before he understood that a man with nothing in that cabinet would have reached for it. He leaned forward then, not quickly.
 
 "Did your correspondent enclose a sample, Mr. Larkin, or only his credit list?"
 
