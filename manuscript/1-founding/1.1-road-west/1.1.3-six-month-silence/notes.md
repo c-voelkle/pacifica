@@ -436,3 +436,45 @@ Chronicler in band (524 words, band 400–600).
 Also from the author's edits in the ch16 Doc (rev 30), brought into the repo:
 - "Word went up and down the valley from one rancho to the next, with every vaquero on the road and every boat on the river."
 - Sutter: "…And again in the spring. One of my vaqueros said he saw you go, and thought nothing of it."
+
+## Stage 4, chapter 17 drafted and reviewed, 17 December 2026, 23:15 to 18 December 00:20
+
+**Drafting packet additions.**
+- *First appearances:*
+  - the bondholders' agent, a City man come out by Panama in March (unnamed);
+  - Abner, the Tuolumne motion-maker: a flat Yankee voice, the first joint gone from two fingers (a one-section extra);
+  - the barrel man in the red shirt.
+- *Entry bridges:*
+  - *the-coupon*: "An hour later".
+  - *quirozs-paper*: "Caleb had been three weeks at the fort with the license books".
+  - *the-landlord*: "Both laws came first."
+- *Claims:* three sheets in Elias's name. Two carry his half and are pledged. The third is "Mateo's quarter, held in his name because in April there had been no other way to hold it". It stays in the drawer with the deed.
+- *Money:* the winter's royalties (L325), named in the agent's mouth. Elias carries Pico's order.
+
+**Pass A and Pass B (23:45 to 00:05).** All five unsaid lines hold, as does the canon of L317, L320, L322 and L325. Fixes:
+- **Must-fix:**
+  - Quiroz is no longer shown on the book "in his own name". His cousins' boys are; his quarter stands in Elias's name (A).
+  - Caleb's citizenship comes from the civil oath of the Fourth of July 1846, per the brief (A).
+  - US spelling throughout: license, color, percent (A, B).
+  - The hole was dug "the first autumn", and his claim is "somewhere near" the stake (A, B).
+  - The Tuolumne logic: nothing stayed in the county before the autumn half ("Monterey, all of it"). The quarterly printing is now said before Abner's motion, so his "that paper of yours" has a referent (A).
+  - The pay moves to the cuartel yard, paid to "the presidio company" (B: chapter 9 leaves only the presidio chapel standing; canon's presidio kept in the company's name).
+- **Should-fix:**
+  - "He did not raise his voice" is no longer said twice (A).
+  - The agent's mind is read only as Elias's supposition (A, B).
+  - "before the Republic misses a shilling" (A).
+  - The deed "had not been out of that drawer since he put it there" (A, B).
+  - "Priority of April" (B: the October entry and the April priority no longer contradict).
+  - The Tuolumne numbers are said once, in the back-row man's shout. Elias's answer is true for the August plains men too, with no "by Christmas". He says nothing false ("a copy in his saddlebag", not "nobody in Monterey could change it") (A).
+  - Quiroz's speech leaves the figures to the paper: "For them, no. Half." (A).
+  - The landlord bridge: "Both laws came first" as its hinge (A). The Colorado post and Las Mariposas are glossed (A, B). Frémont's own claims are in the license station's book, at the newcomer's rate (A). The steward is no longer a second "agent" (B).
+  - The dam goes in "as soon as the snow water went down" (A).
+  - "half the gold, and kept the other half" (A).
+  - The corporal's fist replaces the coin in his shirt (A).
+  - Elias draws the tally himself and watches the count from the first sentence (A, B).
+  - One dry line, "Keep it by you … You'll get to use it." (A: liked, without a bargain).
+- **Not adopted:**
+  - *A clause to explain Elias in the treasury* (B). Pico's order is in his hand; that is enough.
+  - *Cutting Caleb's "He knew that … That was true too"* (A: closest to a verdict). Kept as A advised, unchanged.
+
+Lengths: the-arrears about 350 (target 300), the-coupon about 600 (550), the-landlord about 415 (350, at the top of its band), quirozs-paper about 720 (700), the-tuolumne about 800 (700). Checks: outline 0/0, canon lint clean, Elias, the Chronicler and Caleb in band. Status: reviewed.
