@@ -108,7 +108,7 @@ He had come home by Panama and landed four days ago, two months after the Assemb
 
 Elias read the marked paragraph. It was a speech in the House from January, by a member from Illinois whose name meant nothing to him, about the war and where it had begun, and in the middle of it the member said that any people anywhere, being inclined and having the power, had the right "to rise up and shake off the existing government".
 
-"Nobody in Washington was listening to him," Vallejo said. "But it is in the *Globe* now, and the *Globe* is their own record. When an American tells you again that California had no right to do what it did, you will be able to show him where one of their own Congress said it had, in their own record."
+"Nobody in Washington was listening to him," Vallejo said. "But it is in the *Globe* now, and the *Globe* is their own record. When an American tells you again that California had no right to do what it did, you will be able to show him where one of their own Congress said it had."
 
 "And the second?"
 
@@ -118,7 +118,7 @@ Elias did not take it. He had been waiting four days to say what he had to say, 
 
 He told Vallejo that in October, at the end of the dry season, on the Mokelumne, with Caleb and a Sonoran and a Miwok guide, they had found gold, coarse gold, a great deal of it. He told him that it had been found after Vallejo sailed, and that the President knew, and Castro, and Alvarado, and the men who had been there, and no one else in the Republic. He told him that he had not written it to him in Washington, and why: that a letter by Panama passed through more hands than Vallejo's, and that a man bargaining with Buchanan was safer not knowing what California was worth. Then he asked his pardon for the silence.
 
-Vallejo heard him to the end. He sat with his hands folded on his stick and looked at the letter on the table and not at Elias.
+Vallejo listened to the end. He sat with his hands folded on his stick and looked at the letter on the table and not at Elias.
 
 "You were right not to write it," he said. "A letter by Panama is opened at Panama and read at Cruces and copied at Chagres, and the copy is in New York before the letter is in Washington. And I bargained better with Buchanan for knowing nothing. I sat across from him all winter with a face that knew nothing, and he could see that it knew nothing."
 
