@@ -370,3 +370,45 @@ Doc (ch15 r1): [Pacifica 1.1.3 · Chapter 15 · The Seal (r1)](https://claude.ai
 - Caleb's gloss on knowing Larkin is cut.
 - "and then not" is cut from Caleb's boots on the back stair.
 - "The letter lay an arm's length from his hand and he let it lie there at first…" in place of "Elias did not reach for the letter. It lay a foot…".
+
+## Stage 4, chapter 16 drafted and reviewed, 17 December 2026, 15:58 to 16:40
+
+**Drafting packet additions.**
+- *First appearances:* Ignacio, a valley vaquero who taught Caleb the reata (a one-section extra, no ID).
+- *Sutter* is placed by his blue coat and his debts.
+- *Hartnell's "a second time"* refers to the Monterey customs tally he copied for Elias, used against Pico at Santa Barbara (11-santa-barbara).
+- *Entry bridges:*
+  - *sutters-fort*: Caleb "had come up from Carquinez that morning with the second set of books".
+  - *the-opening-managed*: opens on the decree's printed text.
+- *No deserters in the yard:* Stage 3 did not put them on the river in October. They come in the bridge, in December, from the squadron's correspondence.
+- *Caleb's letters* to Marcus and Pruett: one line, glossed ("his brother Marcus, a lieutenant in the American army"; Pruett "who had marched beside him on the Jornada").
+
+**Pass A and Pass B (16:05 to 16:25).** Both passed canon:
+- Nothing from the 1849 Mining Law is in force.
+- Marshall is not named.
+- Polk's message rests on the summer's dispatches only.
+- Both unsaid lines hold.
+
+Fixes:
+- **Must-fix (A, B):**
+  - Sutter's "You did right. Do not do it again" was the banned formula of 11 December. It is now "Come and eat my beef tonight, Mr. Vance, and I will tell everybody I knew all along."
+  - The station's timeline: Caleb brings the second set of books that morning.
+  - Providencia: "at Stearns's house in Los Angeles, when Caleb told him who had spoken for him", per locked 08-providencia; there is no beach.
+  - Sutter "carried Vallejo's letter out … under the guard's nose", per locked 12-the-gate.
+  - The bridge's paragraph no longer opens on a long sentence.
+- **Should-fix:**
+  - The opener is anchored in Caleb ("Caleb watched the stamp come down").
+  - The Oregon men come by Lassen's road (the Siskiyou was a pack trail in 1848, A). The overland wagons come by the Bear River road.
+  - Ignacio taught Caleb the reata and cattle, not horses (Caleb was a dragoon, A, B).
+  - "Caleb looked where he was looking" anchors Sutter's reckoning in Caleb's eyes (B). The "nobody cut his fences" wink is cut (A).
+  - The letters paragraph moves up to the man with the paper, so the close is the gate (A).
+  - Hartnell "who held a grant on the Cosumnes" (B: chapter 10 gives his rancho in the Salinas; the Cosumnes grant is Bancroft's). The interpretive "pledged to London" is cut (A).
+  - The paper rule is stated once, in Caleb's scene (A).
+  - "the gazette of November" (L322: late 1848, A).
+  - "since the summer", not "since June" (B: chapter 15 says nothing in June).
+  - "the treaty of commerce and neutrality", by the one-name rule (B).
+  - "The commodore wrote again", so it reads as a quarrel (A).
+  - Sutter tells the Hawaiian "in what Hawaiian he had" (A).
+  - "camped in his fields", since the wheat is cut in October (A).
+- **Not adopted:**
+  - *Elias as Director of Mines while holding a share* (B asks why the chapter does not notice it). Canon makes it the state-secrets charge of spring 1850 (L309), answered then. The chapter is right to leave it lying.
