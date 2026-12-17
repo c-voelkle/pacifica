@@ -358,3 +358,7 @@ Doc (r2): [Pacifica 1.1.3 · Chapter 14 · Querétaro (r2)](https://claude.ai/ar
   - *"until the consul is gone"* (A, B). Kept as Elias's habit, set against the narration's "not its consul".
 
 Lengths: the-seal about 1,290 (target 1,600, band 1,280–1,920; at the floor), two-papers about 1,115 (1,200). Checks: outline 0/0, canon lint clean, Elias in band. Status: reviewed.
+
+**The author's rewrite of chapter 14's bridge (b84c0ce, 13:57).** The bridge is reordered chronologically around three rooms: the court-martial, Guadalupe Hidalgo and the Senate (Polk at the end of ¶2), and London. It closes on 1 July 1849. Chapter 15 was rebased onto it without conflict.
+
+Doc (ch15 r1): [Pacifica 1.1.3 · Chapter 15 · The Seal (r1)](https://claude.ai/artifact/6domo5H8ymYy6xS4UnZFSC) (doc id 2da14b21-c9f8-4fc8-9c1f-22e036ea609d, body ed1ff729-f522), the reader edition at `6257035`.
