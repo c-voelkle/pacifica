@@ -234,3 +234,59 @@ The author, after the weak-points round on chapter 13: "Perfect. Now we can proc
 - No image is repeated within a chapter or across recent ones (hats, horses, hands on paper).
 - A sentence must not let "him" or "he" catch on the wrong man.
 - Physical sightlines are exact: nobody sees through a shutter.
+
+## Stage 4, chapter 14 drafted, 17 December 2026, 10:20 to 10:40
+
+**Drafting packet additions** (PROCEDURE.md, Stage 4, item 1):
+- **First appearances** (new to the reader):
+  - *Manuel de la Peña y Peña*: a judge near sixty, once head of the Supreme Court and briefly President; now Minister of Relations; "Mexico had no money to fight" in 1845.
+  - *The Colima commandant* (unnamed): answers to the government at Querétaro.
+  - *Navidad*: an empty bay a day's sail north of Manzanillo, across the Cihuatlán in Jalisco.
+  - *Zapotlán*: the road from Guadalajara.
+  - The *American bark*, unnamed; Chatard is not named, since Elias cannot know him.
+  - *Tampico* and *San Luis Potosí*: in the bridge, as Hartnell's road.
+  - Hartnell was met in chapters 7 and 12 (de la Guerra's brother-in-law, at Alvarado's table). In the bridge he is named with his errand and needs no further gloss.
+- **Entry bridges:**
+  - *queretaro*: after the order to saddle at Carquinez, the two came "up from the coast by Colima and Guadalajara in the first days of December". The port is unnamed (R1).
+  - *navidad*: "ten days after they had ridden down into Colima to wait for the brig".
+  - *london-and-washington*: Hartnell "had come south with the mission and was not in the room".
+- **The secondary clause** the Le Carré pass needs (stub note, Stage 3): the customs security. The draft pledges the customs entire. Elias fights for half to be kept back for the army's pay, and Castro's arrears from chapter 13 are the true reason; he would fight it "if there had been nothing in the Sierra but rock". The mining revenue goes in as Peña y Peña's own words ("Castillero's quicksilver", the New Almaden find of 1845–46, known in Mexico City), so Elias lets the Minister write the clause and says nothing false.
+- **The mirror of 1842:** the clerk's eagle stamp, one sentence, no flashback.
+- **Hats, hands laid flat, horses** (G3 notes): avoided. Alvarado's hand rests on his knee "quite still".
+
+Lengths: queretaro about 1,210 words (target 1,400, band 1,120–1,680), navidad about 880 (750, band 600–900), london-and-washington about 480 (575, band 460–690). Checks: outline 0/0; Elias and the Chronicler in band; the cross-chapter tic report clean after varying "Elias heard him out", "not been paid since the summer" and "at the north end".
+
+**Pass A and Pass B (10:45 to 11:05).** Two reviewers in fresh contexts, with the blind packet for Pass B and the canon packet for Pass A. Both found no canon break and no leak of the four unsaid lines. Fixes applied in one list:
+- *queretaro*:
+  - The brig and its master, and Hartnell's errand, are set up in the opening (B: cold drops).
+  - No arrival date. "first days of December" could not be squared with a November sailing (B).
+  - Peña y Peña's biography is given as what Alvarado told Elias on the road, with a gloss on his office (B, A).
+  - "assumed three million pounds", not "took over" (A).
+  - "it sells hides" is cut so the author's line stands alone (A, B).
+  - The slip is now "to argue the figure now, late, would only tell the Minister that he knew it" (A, B).
+  - The customs clause is joined to its argument (opener rule, A). Monterey is the only port (B).
+  - Elias worked "an autumn" in the customs house, as in chapter 7 (A, B).
+  - Castillero is glossed (A).
+  - The narrator's "Every word … was true" is cut (A).
+  - Alvarado's chair creaks instead of a second stillness. His laugh is "first and longest", not the Santa Clara wording (A).
+  - The eagle is pressed "beside the first endorsement", so it squares with 1.1.1's handwritten endorsements (A, B), with "the young man" in place of "the boy" (B).
+  - The signing comes before the seal. The last line is Alvarado looking at the door "as if he were already on the road" (A, B).
+- *navidad*:
+  - Elias anchors the first paragraph and acts. He tells Alvarado the name and the lantern signal he has kept since Monterey, and the signal pays off on the beach (A: never a bystander; B: the signal).
+  - Why Jalisco is now dangerous: the war party turned at the turn of the year (B).
+  - The commandant's three sentences are cut to speech length (A, B).
+  - The Arkansas echoes are cut from three to one: the reins wound round his hands stay; "a man could have waded it" and the sliding water go (A).
+  - "dark" and Alvarado's breathing are thinned (A). Navidad is "a few hours' sail" (A). The packet is cut out of his shirt before the wading (A).
+- *london-and-washington*:
+  - Opens on Hartnell's letters, so the layer is plain in the first sentence (B). Hartnell is glossed as the Englishman of the Monterey customs house (B).
+  - "with Elias and Alvarado", not "the mission" (A). The clause is "Elias's instructions" (B).
+  - Benton is glossed as Jessie's father (B), and Vallejo is "Vallejo" by the one-name rule (A).
+  - Buchanan's instrument is "the treaty of commerce and neutrality … signed with them in the weeks since", which keeps chapter 13's name and gives the Senate something signed (A).
+  - The *Globe* is the source for the votes' motives, and California's Mexican law against slavery is given (A, B).
+  - The dateline and the scene's span end in April (B). The records' `where` and `mentioned` are corrected (A).
+- **Not adopted:**
+  - *The Pájaro contradiction* (B). Elias crossed the flooded Pájaro alone in chapter 7, so the check at the Cihuatlán looks inconsistent. Kept, because the record's design is a check at the water and never a refusal, told only through what he does (author, 20:09). The author may want to judge it on reading.
+  - *"The mines are California's hope"* (B: sounds like a slogan). Kept: it is canon's sentence (L293).
+  - *Alvarado's creditors* (A). Kept: the build asks for them (CR-112 D-39), and they are not the Mariposa.
+
+Lengths after fixes: queretaro about 1,250, navidad about 900 (at the top of its band), london-and-washington about 535. Checks: outline 0/0, canon lint clean, Elias and the Chronicler in band. Status: reviewed.
