@@ -306,3 +306,5 @@ Six surgical fixes, all applied:
 Lengths: queretaro about 1,255, navidad about 905, the bridge about 545. Checks: outline 0/0, canon lint clean, both voices in band.
 
 Doc (r2): [Pacifica 1.1.3 · Chapter 14 · Querétaro (r2)](https://claude.ai/artifact/3QHtJXeuiY6mFycE1FLPrV) (doc id 1372ca1b-bc99-4188-9ccb-392a627f60e6, body 13618615-fb23), the reader edition at `be3e28e`.
+
+**13:41, the author's edits in the r2 Doc**, pushed as he made them: Hartnell's opening sentences in the bridge. "and was not in the room" is cut, and the voyage is one sentence ("…to carry the convention to London and rode by San Luis Potosí to Tampico, …, sailing for Southampton…"). The Chronicler is still in band.
