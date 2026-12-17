@@ -421,3 +421,15 @@ Doc (ch16 r1): [Pacifica 1.1.3 · Chapter 16 · Sutter's Fort (r1)](https://clau
 - "He thought of the side door in Monterey, and let it go": Caleb's first memory of chapter 15's dismissal, as the brief's Le Carré pass planned.
 
 Checks: outline 0/0, canon lint clean, both voices in band.
+
+**18:18, the author's rewrite of ch16's bridge** (after two drafts discussed at 18:05 and 18:11), adopted word for word.
+- *Kept from his drafts:* "a season behind the law"; "nine months after the Senate had ratified California's frontier", which sets the dates side by side, so the unsaid line holds; "a country whose law was already two months old"; "the Republic's paper he carried inland"; the register as "the first volume in a shelf that runs the length of a wall in this archive".
+- *Dropped from his first draft, after discussion:*
+  - the "narrow margin" verdict;
+  - "the winter's silence had already done its work", which stated the unsaid line;
+  - "a sharper start" (unsourced);
+  - the full clause on the Cosumnes rancho (chapter 10 places it in the Salinas);
+  - the London minutes of spring 1849 (outside the scene's span);
+  - the closing flourish.
+
+Chronicler in band (524 words, band 400–600).
