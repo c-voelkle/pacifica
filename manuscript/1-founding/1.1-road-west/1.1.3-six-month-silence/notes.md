@@ -204,3 +204,20 @@ The author, on r3: no whole new scene of the finding. Either open in the middle 
 This supersedes the G1 cold open on the boulder and the flyleaf-on-the-climb guardrail (record note updated). Length about 1,620 words (target 1,500). Caleb's voice is in band, the outline check is 0/0 and the canon lint is clean.
 
 Doc (r4): [Pacifica 1.1.3 · Chapter 13 · The Bar (r4)](https://claude.ai/artifact/17fJ7eYSfQGgu7R8VYBxHS). The deed and the bridge are unchanged.
+
+## The author's pass and the weak-points round, 17 December 2026, 09:01 to 10:08
+
+The author pushed two commits on chapter 13 overnight, pulled at 09:01:
+- **768a2f9**, strict tense hierarchy and clarity fixes: the Colonel's Plutarch "had not opened once since a trader brought word of the hanging in July"; Tumu's "Elias writes fast… so there are two men who heard it"; the bridge's Trist ending (Polk resolves on 4 October to recall him; the recall reaches him on 16 November; he stays to bargain with Querétaro over the coast).
+- **f66439d**, the Castro confrontation reworked: Caleb takes Mateo out at the knock; Elias's argument in indirect speech; Castro's real pushback (La Brea, Olompali, Elias's own share, "what will the surveyor be called?"); Elias's realization that he needs Mexico's signature before the Americans make peace.
+
+Then the five weakest points, named at 09:04 and fixed in order with the author:
+1. **The flashbacks before the strike** (09:10). The signing and the flyleaf memories now come ahead of the fool's-errand exchange, so the three years explain "fools were the only people who had ever found anything", and the strike follows straight on "he went back to the rope". The mining law is cut to one clause. "He knew that hand from before" is cut (author). "Elias had not" is added after Caleb went to bed at Álamos. "On the eighth night" replaces "The night before".
+2. **Tumu's introduction** (09:15). He now comes in with the acorn bread in the hunger beat, and the same short paragraph says who he is and why he is there (author). At the hole he is only a figure under the buckeye. His history at Sutter's fort is told at the mules, where it explains why he speaks to Caleb.
+3. **The Battalion opening and the four days** (09:17 to 09:23). The opening is trimmed from 207 to 161 words. The four days go on cupels: one made too wet cracks in the muffle, and the rest are baked a day and a night (Mitchell pp. 94, 112; research.md). "The three of them had come down" (author). The hat on the knee is replaced by "and watched the fire" (author); the saddle and the back-turned versions were rejected because the horses and the saddle repeat.
+4. **The argument with Castro** (09:24 to 09:57). It is now a back-and-forth with Elias's strongest point last (author): the army share against the Monterey ledger; Castro's own claim against Don Pío filing on the next bar as a private man (author: precedent, not office); Castro's reproach; the royalty, played in place of an answer. Olompali appears once in the scene. Castro's closing says "before the spring". The Alvarado simile is replaced (author: Alvarado is not at the table) by a grudging look, without the La Brea negation.
+5. **The realization** (09:59 to 10:06). "One word of gold". The window is opened before the road is seen. "From Monterey, Elias and Alvarado would make for Querétaro, where the Mexican government had fled when General Scott took the capital" (author's wording).
+
+Smaller items (10:08): Quiroz advises quitting "the way he would have said it to a patrón at Álamos" in place of the hat; "Then he put his hand flat to his shirt, where the paper lay against his ribs"; "though he could not have said why" is cut at the apple trees. In the bridge, "four weeks after the find on the Mokelumne" (09:04).
+
+Scene records updated. Lengths: the-bar 1,602 words, the-deed 1,564, the-bridge 260. Checks: outline 0/0, canon lint clean; Elias in band; Caleb's under-8-word share is 24.2% against a 25% floor (less than one sentence), left alone; the Chronicler's numbers are noise at twelve sentences.
