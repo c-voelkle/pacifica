@@ -478,3 +478,5 @@ Also from the author's edits in the ch16 Doc (rev 30), brought into the repo:
   - *Cutting Caleb's "He knew that … That was true too"* (A: closest to a verdict). Kept as A advised, unchanged.
 
 Lengths: the-arrears about 350 (target 300), the-coupon about 600 (550), the-landlord about 415 (350, at the top of its band), quirozs-paper about 720 (700), the-tuolumne about 800 (700). Checks: outline 0/0, canon lint clean, Elias, the Chronicler and Caleb in band. Status: reviewed.
+
+Doc (ch17 r1): [Pacifica 1.1.3 · Chapter 17 · The Coupon (r1)](https://claude.ai/artifact/MKEbwMPQ3SsQSaLA1o3aDy) (doc id a4828b37-693b-4bdd-bfb5-3bd798fd8884, body f0aa5de7-ed6a), the reader edition at `1b27e59`. Last touches while filling it: "Yes," Elias said, to the priority (the agent's "Priority of April" no longer fits "They were"); "Most of the men"; Elias's "Yes" to Abner set apart from his line to the barrel man; "a road from Wood's Crossing".
