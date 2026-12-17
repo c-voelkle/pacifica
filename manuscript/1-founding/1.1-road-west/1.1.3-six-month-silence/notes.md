@@ -223,3 +223,14 @@ Smaller items (10:08): Quiroz advises quitting "the way he would have said it to
 Scene records updated. Lengths: the-bar 1,602 words, the-deed 1,564, the-bridge 260. Checks: outline 0/0, canon lint clean; Elias in band; Caleb's under-8-word share is 24.2% against a 25% floor (less than one sentence), left alone; the Chronicler's numbers are noise at twelve sentences.
 
 **10:13, the author: the strike split between Quiroz's eye and Elias's nerve.** On the sixth evening Quiroz, politely, as to a patrón at Álamos, no longer calls the bar a bust. He says the lip is only washings: the heavy gold, if any, lies deep on the bedrock where the old channel turned, too deep for three picks and no beef this late in the year, so they should come back in the spring with more hands. Elias paces the turn Quiroz named with his compass, drives the stake and breaks the ground himself. The fool's errand on the eighth night is Elias refusing to wait for spring. This protects canon: Quiroz is the one who reads the gravel (L307), and Elias's line "the old river had turned there" goes, since the knowledge is now Quiroz's. Caleb's voice is now in band.
+
+## G3 passed, 17 December 2026, 10:19
+
+The author, after the weak-points round on chapter 13: "Perfect. Now we can proceed to draft Chapter 14." G3 is passed on chapter 13 as it stands at `d6ddbbe`. His notes from the round bind every chapter still to come:
+- Open in the middle of action, and give backstory as memory placed where it explains a choice, never just before a climax.
+- Introduce a person at the first moment the reader needs to know who he is, together with why he is there.
+- Arguments are a back-and-forth that builds, with the strongest point last.
+- Every logical step is on the page (gold as the word at the dinners, precedent rather than office).
+- No image is repeated within a chapter or across recent ones (hats, horses, hands on paper).
+- A sentence must not let "him" or "he" catch on the wrong man.
+- Physical sightlines are exact: nobody sees through a shutter.
