@@ -412,3 +412,5 @@ Fixes:
   - "camped in his fields", since the wheat is cut in October (A).
 - **Not adopted:**
   - *Elias as Director of Mines while holding a share* (B asks why the chapter does not notice it). Canon makes it the state-secrets charge of spring 1850 (L309), answered then. The chapter is right to leave it lying.
+
+Doc (ch16 r1): [Pacifica 1.1.3 · Chapter 16 · Sutter's Fort (r1)](https://claude.ai/artifact/Was7rM3fPz2ZneRDbeGki1) (doc id ef9373b2-1faa-4275-8414-ddf112ebff3e, body 222991d0-8334), the reader edition at `418b24c`. The author's commits on ch15 (835e377 tense and pronoun cleanup; ac2c19d Larkin's entry into live time) landed before this push; ch16 was rebased onto them cleanly.
