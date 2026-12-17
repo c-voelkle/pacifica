@@ -108,25 +108,29 @@ Caleb read it standing. He was slow with paper, and he read all of it before he 
 
 Elias began to say that six years was not holding mules, and Caleb looked at him, and he stopped. He drew a line through *a third* and wrote *a quarter*, and wrote *a half* where *the rest* had stood. The three of them signed, Mateo last, with the same care he had taken on the rock.
 
-The knock came while the ink was wet. Caleb got up off his keg and drew the bar, and it was Castro. Elias had sent to Monterey the night they came down the river, a rider and no letter, asking the President, the Commander-General and Alvarado to receive him on a matter he would not write. Castro had not waited to be called on. He had ridden up himself in two days, and he came in past Caleb with the yard's mud on his boots and his spurs ringing on the floor, saw the cornet on the scale and the chalk on the bench, and stopped.
+The knock came while the ink was wet. Caleb got up off his keg and drew the bar, and it was Castro. Elias had sent to Monterey the night they came down the river, a rider and no letter, asking the President, the Commander-General and Alvarado to receive him on a matter he would not write. Castro had not waited to be called on. He had ridden up himself in two days, and he came in with the yard's mud on his boots and his spurs ringing on the floor. Caleb touched his hat to him on the way past, nodded once to Mateo by the furnace, and took the Sonoran out into the yard, pulling the door shut behind them.
+
+Castro saw the cornet on the scale and the chalk on the bench, and stopped.
 
 Elias told him, and it took very little time.
 
-Castro picked the cornet up between his finger and thumb and turned it to the light, and put it down again exactly where it had been. Then he said that his soldiers had not been paid since the summer, some of them not since Olompali. A share in this, held for the army, would pay them.
+Castro picked the cornet up between his finger and thumb and turned it to the light, then set it down again exactly where it had been. His soldiers had not been paid since the summer, he said, some of them not since Olompali. A share in this, held for the army, would pay them.
 
-"No officer of the executive will hold a share," Elias said. "Not you, General. Not Don Pío."
+Elias did not answer at once. Put the army on a private deed, he said, and it went into a Monterey book, where every clerk talked at Larkin's table before dark. Worse, the day the register opened Don Pío would put the presidency on the next bar upriver, and every assemblyman's cousin would take a creek before a peso reached the treasury. One pocket on the Mokelumne bought a winter's boots. If neither the general nor the president held a private claim, the foothills stayed whole until Mexico signed peace, and a mining law could take a royalty off every river in the Sierra and pay an army in coin.
 
-"And you?" Castro said.
+Castro laid his hand flat on the deed, over the wet ink. He reminded Elias where he had stood in the rain at La Brea, with nothing in his shirt but a chain book, and whose men had bled at Olompali so California would have a flag for him to survey under. Then he looked down at the three names under his palm and asked where Elias's own share stood.
 
-"I am no officer of the executive. Mine goes in my own name, as a surveyor."
+In his own name, Elias said. He held no office in the executive.
 
-Castro said nothing for a while. He looked at the deed, and at the three names on it, and at Elias. "And next year," he said, "what will the surveyor be called?"
+Castro stared at him for a long beat. "And next year," he said, "what will the surveyor be called?"
 
-Elias did not answer him. Castro waited, and then he laughed, briefly, and shrugged inside his coat. If the rule kept him out it kept out Don Pío as well, and Elias saw that he liked that, and that he would let it stand.
+Elias did not answer him.
 
-"There is an American sloop at Monterey," Castro said. "Watering. Her officers dine with the consul every night."
+Castro lifted his hand off the deed, a smear of wet ink on the heel of his palm. He looked at Elias as he looked at Alvarado across a table, and wiped the ink on his cuff. If the bar was closed to him it was closed to Don Pío as well, he said, and his men were owed from Olompali. The surveyor's law had better pay them.
 
-Elias saw how it would go. One word at one of those dinners, and Washington would never let California go while Mexico still claimed it on paper; he needed Mexico's signature recognizing the Republic before the Americans made peace. He went to the window and drew the bolt himself. The yard was empty, and the road east was empty as far as the bend, and he told Caleb to saddle for Monterey in the morning. From Monterey it would be Querétaro, where the Mexican government had fled after General Scott took the capital, with Alvarado beside him, and a signature on paper before anyone at the consul's table heard a word.
+"There is an American sloop at Monterey," he said then. "Watering. Her officers dine with the consul every night."
+
+Elias saw how it would go. One word at one of those dinners, and Washington would never let California go while Mexico still claimed it on paper; he needed Mexico's signature recognizing the Republic before the Americans made peace. He went to the window and drew the bolt himself. The road east was empty as far as the bend. Outside by the boat shed Caleb and Mateo stood by the horses. Elias went to the door and told Caleb to saddle for Monterey in the morning. From Monterey it would be Querétaro, where the Mexican government had fled after General Scott took the capital, with Alvarado beside him, and a signature on paper before anyone at the consul's table heard a word.
 
 § the-bridge · chronicler · 1847-04/1847-11
 <!--
