@@ -44,15 +44,19 @@ Caleb looked at him, and then past him at the locked cedar press, where his own 
 
 "Side door," he said, and went out by it, and Elias heard his boots on the back stair.
 
-Larkin came up the outside stair slowly, careful of the step. He was the chargé d'affaires of the United States now and not its consul, and the treaty of commerce and neutrality he carried had been ratified by the Senate in March and signed by Polk, and he laid it on the long table between Pico's inkstand and the window, five feet from the cabinet, with the ribbon still on it. He made his bow to Pico. He had been in California sixteen years and spoke his Spanish badly and to the point, and he made the old excuse at once.
+Larkin came up the outside stair slowly, careful of the step. He was Washington's chargé d'affaires now and not its consul, a man who had kept store in Monterey for sixteen years and still spoke his Spanish badly and to the point. He made his bow to Pico and laid the treaty of commerce and neutrality on the long table between the inkstand and the window, five feet from the cabinet, with the Senate's ribbon still on it.
 
-"You will forgive my want of hearing, Excellency. If I ask a thing twice, it is my ears and not my manners."
+"You will forgive my want of hearing, Excellency," he said at once. "If I ask a thing twice, it is my ears and not my manners."
 
-Elias had known that about him since his autumn at the customs house. Larkin did not trust his ears, and so he watched a man's face while the man was talking, and he watched it pleasantly, with his head a little on one side, the way a merchant watches a buyer's face over a bolt of cloth.
+Elias had known that about him since his autumn at the customs house, and knew what went with it: because he did not trust his ears, Larkin kept his head tilted a little to one side and studied a man's mouth and eyes while he talked, pleasantly, the way he used to watch a buyer over a bolt of cloth.
 
-They went through the treaty. Pico received it in the Republic's name and said the Assembly would take it up. Larkin asked when. Elias said this week, before the packet sailed, so that the instruments could be exchanged and the news could go east together, and Larkin nodded at that as if he liked it. He had been a merchant before he was anything, and peace was good for trade.
+Pico drew the sheet toward him, glanced at Polk's signature at the foot, and said the Republic received it.
 
-Elias liked it better. Until the instruments were exchanged the Senate's ribbon was only a ribbon, and a chargé who believed a rumor could keep them in his case and write home for instructions, and Polk would have the summer to think again. Elias had reckoned the weeks to the packet every night since the ship came in with Larkin's commission.
+"When does the Assembly sit?" Larkin asked.
+
+"This week," Elias said. "Before the packet sails, so the exchange goes east with her."
+
+Larkin nodded, his hand resting near the ribbon, and Elias kept his face still. Until the instruments were exchanged, that ribbon was only a ribbon, and a chargé who caught a rumor could slip the treaty back into his case and give Polk the summer to think again. Elias had reckoned the weeks to the packet every night since the ship came in with Larkin's commission.
 
 The coffee came. Larkin drank some of his and set the cup down and took a folded letter out of the dispatch case, as if it had come into his hand by accident among the papers.
 
