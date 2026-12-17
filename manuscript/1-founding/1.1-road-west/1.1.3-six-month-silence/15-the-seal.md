@@ -30,11 +30,11 @@ Elias held the cord tight over the fold while Pico pressed his seal into the wax
 
 Two years before, at Santa Barbara, Elias had gone at him with figures before the whole convention until Pico got up and walked out of another man's house, and Pico had not forgotten it and, as far as Elias could see, had never held it against him. He was a big man, easy in a chair and quick in a quarrel, and since April he had carried the key to this cabinet everywhere he went, to Mass and to dinner.
 
-The cabinet stood against the wall of the President's room in the upper story of the cuartel, a plain cedar press with a lock a Boston smith had made, and it held the first secret the Republic had ever kept on paper. Elias's report had gone into it in April: the four claims on the Mokelumne, and the names of the three partners who held them. Pico, Castro and Alvarado had read it at this table. No one else had. This morning's sheets were the spring's: the rich gravels below the bar, the quartz in the hill above it, the ground Mateo and Tumu had shown them when the rains stopped. Elias and Caleb had ridden in from the foothills three days before. Caleb's boots were still red to the ankle with the Mokelumne, and Pico had looked at them when he came in and said nothing about his floor.
+The cabinet stood against the wall of the President's room in the upper story of the cuartel, a plain cedar press with a Boston lock, and it held the first secret the Republic had ever kept on paper. Elias's report had gone into it in April: the four claims on the Mokelumne, and the names of the three partners who held them. Pico, Castro and Alvarado had read it at this table. No one else had. This morning's sheets were the spring's: the rich gravels below the bar, the quartz in the hill above it, the ground Mateo and Tumu had shown them when the rains stopped. Elias and Caleb had ridden in from the foothills three days before. Caleb's boots were still red to the ankle with the Mokelumne; when Caleb came in, Pico looked at them once and said nothing about his floor.
 
 From the window Elias saw a courier coming up the outside stair with his bag across his chest, and he went to the door and met him there and took the letter from his hand himself. It was from Alvarado at San Pablo, and he put it inside his coat unread.
 
-Across the plaza, a heavy man in a dark coat had come out of the Custom House with a dispatch case under his arm and stopped to let a cart go by.
+Across the plaza, a heavy man in a dark coat came out of the Custom House with a dispatch case under his arm and stopped to let a cart go by.
 
 "That is Larkin," Caleb said. "I ought to go down and shake his hand."
 
@@ -50,7 +50,7 @@ Larkin came up the outside stair slowly, careful of the step. He was the chargé
 
 Elias had known that about him since his autumn at the customs house. Larkin did not trust his ears, and so he watched a man's face while the man was talking, and he watched it pleasantly, with his head a little on one side, the way a merchant watches a buyer's face over a bolt of cloth.
 
-They went through the treaty. Pico received it in the Republic's name and said the Assembly would take it up. Larkin asked when. Elias said this week, before the packet sailed, so that the instruments could be exchanged and the news go east together, and Larkin nodded at that as if he liked it. He had been a merchant before he was anything, and peace was good for trade.
+They went through the treaty. Pico received it in the Republic's name and said the Assembly would take it up. Larkin asked when. Elias said this week, before the packet sailed, so that the instruments could be exchanged and the news could go east together, and Larkin nodded at that as if he liked it. He had been a merchant before he was anything, and peace was good for trade.
 
 Elias liked it better. Until the instruments were exchanged the Senate's ribbon was only a ribbon, and a chargé who believed a rumor could keep them in his case and write home for instructions, and Polk would have the summer to think again. Elias had reckoned the weeks to the packet every night since the ship came in with Larkin's commission.
 
@@ -60,7 +60,7 @@ The coffee came. Larkin drank some of his and set the cup down and took a folded
 
 Pico said that the Sonorans had been washing in one creek or another since the time of his grandfather.
 
-The letter lay an arm's length from his hand and he let it lie there at first, and it was a moment before he understood that a man with nothing in that cabinet would have reached for it. He leaned forward then, not quickly.
+The letter lay an arm's length from Elias's hand and he let it lie there at first, and it was a moment before he understood that a man with nothing in that cabinet would have reached for it. He leaned forward then, not quickly.
 
 "Did your correspondent enclose a sample, Mr. Larkin, or only his credit list?"
 
@@ -104,7 +104,7 @@ Elias had cleared the table for him, and Vallejo put the two papers down on it o
 
 "The first is for the Republic," Vallejo said.
 
-He had come home by Panama and landed four days ago, two months after the Assembly had ratified and the instruments were exchanged. De la Guerra had gone on to Santa Barbara from the ship, and Vallejo had spent the four days with the President and the Assembly's committee and his own correspondence, and he had sent word that afternoon that he would call on Elias after supper, alone. He sat down without being asked and looked tired, in the way of a man who has been polite for a year in a foreign language. The last time they had been face to face, at the gate of Sutter's Fort, he had walked past Elias without a word.
+He had come home by Panama and landed four days before, two months after the Assembly ratified the treaty and the instruments were exchanged. De la Guerra went on to Santa Barbara from the ship; Vallejo spent the four days with the President and the Assembly's committee and his own correspondence, and sent word that afternoon that he would call on Elias after supper, alone. He sat down without being asked and looked tired, in the way of a man who had been polite for a year in a foreign language. The last time they had been face to face, at the gate of Sutter's Fort, he had walked past Elias without a word.
 
 Elias read the marked paragraph. It was a speech in the House from January, by a member from Illinois whose name meant nothing to him, about the war and where it had begun, and in the middle of it the member said that any people anywhere, being inclined and having the power, had the right "to rise up and shake off the existing government".
 
@@ -132,7 +132,7 @@ It was full dark by the time Elias opened the letter. He lit the lamp and broke 
 
 Elias sat down.
 
-He had had the news of the Colonel from a trader on the Carquinez road a year ago, in a sentence, between the price of mules and word from Sonoma. Now he had it again, and he saw how it had come: a man who could not write had dictated it in Washington to the wife of the officer who had held Vallejo under guard at Sutter's Fort, and Vallejo had carried it home in his baggage without knowing what had been kept from him since October. There was nothing in his life now that came to him by the open road. Even this.
+The news of the Colonel had reached him from a trader on the Carquinez road a year before, in a sentence, between the price of mules and word from Sonoma. Now he had it again, and he saw how it had come: a man who could not write had dictated it in Washington to the wife of the officer who held Vallejo under guard at Sutter's Fort, and Vallejo had carried it home in his baggage without knowing what had been kept from him since October. There was nothing in his life now that came to him by the open road. Even this.
 
 The Plutarch lay where it had lain since he came home, on the shelf above the table. He lifted it down and opened it at the back, where his own two lines stood in pencil on the flyleaf, Ortiz and Placerita, and Sutter's thanks lay folded against them where he had put them three years before. He folded Carson's letter once and laid it with Sutter's, and shut the board on both.
 
