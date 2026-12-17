@@ -186,7 +186,7 @@ Some of them laughed. Some of them did not.
 
 That was not what they had wanted to hear, and they let him know it. He let them. When it had gone down a little he turned the receipt book round on the stump so the front rank could see it.
 
-He read them what the county had taken from them since April, by the month, and where it had gone, which was Monterey, all of it, and he told them that from this autumn half of every county's receipts would stay in the county that paid them, by law, and be spent where they could watch it spent. He read them what the half was going to be spent on, which was a road from the ford to the Stanislaus, a ferry on the Tuolumne, the recorder's office, the circuit judge's salary, and the mail. He told them that every quarter each county's receipts and what it spent would be printed, in English and Spanish, for any man to read. He told them when the circuit court sat, and he told them that a man who had landed in 1849 and declared and taken the oath would vote in 1851, and that this was in the Act, and he had a copy in his saddlebag for any man who wanted to read it.
+He read them what the county had taken from them since April, by the month, and where it had gone, which was Monterey, all of it, and he told them that from this autumn half of every county's receipts would stay in the county that paid them, by law, and be spent where they could watch it spent. He read them what the half was going to be spent on, which was a road from Wood's Crossing to the Stanislaus, a ferry on the Tuolumne, the recorder's office, the circuit judge's salary, and the mail. He told them that every quarter each county's receipts and what it spent would be printed, in English and Spanish, for any man to read. He told them when the circuit court sat, and he told them that a man who had landed in 1849 and declared and taken the oath would vote in 1851, and that this was in the Act, and he had a copy in his saddlebag for any man who wanted to read it.
 
 He did not tell them to be patient. He did not tell them they were lucky. He put the stone back on the papers and stood there.
 
@@ -202,7 +202,7 @@ There was a silence on the flat. Then somebody seconded it, and somebody else, a
 
 "Keep it by you," Elias said. "You'll get to use it." Somebody laughed, and it was not at him.
 
-"Yes," Elias said.
+Then he turned back to Abner. "Yes."
 
 They looked at him.
 
