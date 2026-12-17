@@ -35,9 +35,9 @@ A man came away from the desk with his paper. He was a lean young man in a hicko
 
 Somebody cheered him. Somebody else told him to get out of the gate.
 
-Caleb had written to his brother Marcus, a lieutenant in the American army, and to Henry Pruett, who had marched beside him on the Jornada, the week the decree came out. He had written the same two lines to each. The gravels were open. The register was honest.
-
 The paper had his name on it, and the day, and the station. It said what law he would live under, and that he had read it or had it read to him. Without it there was no license, and without a license there was no claim. Caleb had watched the clerk read it aloud forty times since morning, in English and in bad Spanish. The Hawaiian had not had it read to him yet. He was still shouting.
+
+Caleb had written to his brother Marcus, a lieutenant in the American army, and to Henry Pruett, who had marched beside him on the Jornada, the week the decree came out. He had written the same two lines to each. The gravels were open. The register was honest.
 
 Sutter came out of his office at noon in his blue coat. He stood at the top of the step with his thumbs in his waistcoat and looked over the yard. Then he saw Caleb by the well and came down through the crowd toward him, nodding left and right as if they were his guests.
 
@@ -79,9 +79,9 @@ He clapped Caleb on the shoulder and went back up the step to his office, and on
 
 Caleb put the books under his arm and went out to the gate. It was hard to get through. Outside the walls the wagons stood in the stubble as far as the slough, and the smoke of their fires went straight up in the still air. Men were walking about between them carrying shovels they had bought in the store. A boy was driving a cow somewhere it did not want to go.
 
-Over by the corral Ignacio stood with his reata coiled on his arm, out of the press, and watched. He had run Sutter's cattle on the Cosumnes in 'forty-four, when Caleb was at the fort, and he had taught Caleb the reata and most of what Caleb knew about cattle. He did not come over. When he saw Caleb looking he lifted his chin an inch and went on watching the line.
+Over by the corral Ignacio stood with his reata coiled on his arm, out of the press, and watched. He had run Sutter's cattle on the Cosumnes in 'forty-four, when Caleb was at the fort, and he had taught Caleb to throw a rope and most of what Caleb knew about cattle. He did not come over. When he saw Caleb looking he lifted his chin an inch and went on watching the line.
 
-He stood in the gate with the noise at his back, and looked out at the valley.
+Caleb stood in the gate with the noise at his back, and looked out at the valley.
 
 § the-opening-managed · chronicler · 1848-10/1848-12
 <!--
