@@ -25,9 +25,9 @@ status: reviewed
 
 Caleb watched the stamp come down on the desk under the arcade, and come down again, and the line in front of it did not get any shorter. It ran out from the shade across the yard to the gate and through it, and the men in it were shouting. A big Hawaiian off one of the river schooners was shouting at the clerk in his own language. The clerk could not answer him and went on writing. Behind the Hawaiian an Oregon man was explaining to nobody that he had come down by Lassen's road with three wagons and a sick wife. Behind him two Sonorans stood quiet and waited their turn.
 
-He sat on the edge of the well with the new license books on his knees. He had known since the spring that this day would come, and he had ridden up the river this time thinking about what he would say to Sutter when it did, and he had not thought of anything better than yes.
+He sat on the edge of the well with the new license books on his knees. He had known since spring that this day was coming, and all the way up the river he had tried to think what he would say to Sutter when it did, and found nothing better than yes.
 
-He had come up from Carquinez that morning with the second set of books, because the first was full, and a strongbox, because Elias had asked him to. The decree had been in force for nine days. Two days after it the first wagons had come in off the Bear River road. By the fifth the yard was full. They were the year's overland people mostly, the ones who had come over the mountains in September not knowing anything, and the Oregon men who had come down the Lassen road with their wagons that fall. There were Hawaiians from the boats and Sonorans who had walked up from the south with their wooden pans on their backs, and there were valley people Caleb had known for four years and had never once seen stand in a line for anything. They had heard it the way news went in the valley, from one rancho to the next, faster than a horse.
+He had come up from Carquinez that morning with a strongbox for the room behind the desk and the second set of books, because the first was full and Elias had asked him to bring them. The decree was nine days old. Two days after it the first teams came in off the Bear River road, and by the fifth the yard was full. Mostly they were the year's overland people, down out of the mountains in September knowing nothing, and Oregon men off the northern trail. There were Hawaiians off the river boats and Sonorans who had walked up from the south with their wooden pans on their backs, and valley people Caleb had known for four years and never once seen stand in a line for anything. Word went through the valley the way it always did, from one rancho to the next, faster than a horse.
 
 A man came away from the desk with his paper. He was a lean young man in a hickory shirt and he had a cut on his chin from shaving. He held the paper up over his head like a ticket at a fair.
 
@@ -47,7 +47,7 @@ Sutter came out of his office at noon in his blue coat. He stood at the top of t
 
 Sutter sat down on the well beside him. He was a little out of breath.
 
-"The decree says the gravels are under survey," he said. "Last autumn you and Mr. Thorne went up the Mokelumne with a Sonoran. The whole valley saw you go. And again in the spring."
+"All summer the government said the gravels were under survey," he said. "Now the decree opens them. Last autumn you and Mr. Thorne went up the Mokelumne with a Sonoran. The whole valley saw you go. And again in the spring."
 
 "Yes."
 
@@ -59,7 +59,7 @@ Sutter looked at him. Sutter's face had gone red over the collar, the way it wen
 
 "In 'forty-six I carried Vallejo's letter out of this fort under the guard's nose," Sutter said. "For your Mr. Thorne. I could have been shot for it. And he did not trust me with a creek."
 
-Caleb did not say anything. There was nothing in it to answer. It was all true.
+Caleb did not answer. He thought of the side door in Monterey, and let it go. It was all true.
 
 Sutter looked away from him then, across the yard, and Caleb looked where he was looking. The line ran out through the gate. Nobody in it was camped in his fields. They were standing in his yard in the sun, in a line, waiting for a clerk to read them a paper, and every one of them would buy flour from his store on the way out, and some of them would buy a mule, and a few of them would buy two. The government paid him for the yard and the desk and the room behind it, in coin, under contract, on the first of every month.
 
@@ -77,7 +77,7 @@ He took the book back and shut it and held it against his chest.
 
 He clapped Caleb on the shoulder and went back up the step to his office, and on the way he stopped to tell the Hawaiian, in what Hawaiian he had, that he would be attended to directly.
 
-Caleb put the books under his arm and went out to the gate. It was hard to get through. Outside the walls the wagons stood in the stubble as far as the slough, and the smoke of their fires went straight up in the still air. Men were walking about between them carrying shovels they had bought in the store. A boy was driving a cow somewhere it did not want to go.
+Caleb carried the new books over to the arcade and laid them beside the clerk's elbow, and then went out to the gate. It was hard to get through. Outside the walls the wagons stood in the stubble as far as the slough, and the smoke of their fires went straight up in the still air. Men were walking about between them carrying shovels they had bought in the store. A boy was driving a cow somewhere it did not want to go.
 
 Over by the corral Ignacio stood with his reata coiled on his arm, out of the press, and watched. He had run Sutter's cattle on the Cosumnes in 'forty-four, when Caleb was at the fort, and he had taught Caleb to throw a rope and most of what Caleb knew about cattle. He did not come over. When he saw Caleb looking he lifted his chin an inch and went on watching the line.
 
@@ -102,12 +102,12 @@ note: G1 housekeeping: Elias's appointment (L322, late 1848) is told here becaus
 status: reviewed
 -->
 
-The decree of October 1848 is four pages in the printed text the archive holds, Spanish on the left and English on the right. It confirms what the government had been calling since the summer promising gravels under survey, and it opens them to anyone who registers a claim at a recorder's office or a license station and pays the royalty, with the rate, the recorders and an assayer at San Francisco set out in the articles that follow. Every newcomer is to take a paper at the first station he reaches. The last article names the stations, Sutter's Fort first among them. A notice in the gazette of November, two lines long, names Elias Thorne Director of Mines.
+The decree of October 1848 is four pages in the printed text the archive holds, Spanish on the left and English on the right. It confirms what the government had been calling since the summer "promising gravels under survey," and opens them to anyone who registers a claim at a recorder's office or a license station and pays the royalty, with the rate, the recorders and an assayer at San Francisco set out in the articles that follow. Every newcomer is to take a paper at the first station he reaches. The last article names the stations, Sutter's Fort first among them. An official notice of November, two lines long, names Elias Thorne Director of Mines.
 
 William Hartnell, who held a grant on the Cosumnes, came home from London by Panama that autumn and learned at Monterey what the general clause he had carried for Elias covered. His letter about it, written in Spanish to his wife's brother at Santa Barbara, runs to three sheets and is mostly about the voyage, the fevers of the isthmus and the price of a mule at Cruces. One sentence is not. "I perceive that Mr. Thorne has made use of me a second time, and better than the first."
 
-In Washington the news arrived by the old road, a season behind. President Polk's annual message of 5 December told Congress that there was gold in the Republic of California, in quantities that the accounts he had received called extraordinary. The accounts were Larkin's dispatches of July and August and the squadron's letters of the same summer, carried by Panama and Jamaica on a road that took ninety to a hundred and ten days, and they reported the valley's rumors and the government's promising gravels and nothing that came after. The decree was signed when the last of them was already at sea, and the message does not mention it.
+In Washington the news arrived by the old road, a season behind. President Polk's annual message of 5 December told Congress that there was gold in the Republic of California, in quantities that the accounts he had received called extraordinary. The accounts were Larkin's dispatches of July and August and the squadron's letters of the same summer, carried by Panama and Jamaica on a road that took ninety to a hundred and ten days, and they reported the valley's rumors and the government's "promising gravels" and nothing that came after. The decree was signed when the last of them was already at sea, and the message does not mention it.
 
 By then the harbor master at San Francisco had opened his register. Its first page, in a clerk's hand, lists eleven vessels and every passenger who landed from them, by name, origin and destination, each beside the number of the paper he was given.
 
-The squadron's correspondence for the same weeks is about something else. Sailors were going over the side of the American ships at San Francisco and Monterey by night, in ones and twos and once a whole boat's crew, for the diggings, and the treaty of commerce and neutrality, having opened the Republic's harbors to those ships, also obliged the Republic to return their deserters. The commodore wrote to the government at Monterey for them by name, ship by ship, with their descriptions. The Republic's sheriffs looked. They found few, and said so in writing. The commodore wrote again, at greater length. It was the first quarrel under the treaty.
+The squadron's correspondence for the same weeks is about something else. Sailors were going over the side of the American ships at San Francisco and Monterey by night, in ones and twos and once a whole boat's crew, for the diggings, and the treaty of commerce and neutrality, having opened the Republic's harbors to those ships, also obliged the Republic to return their deserters. The commodore wrote to the government at Monterey for them by name, ship by ship, with their descriptions. The Republic's sheriffs looked, found few, and said so in writing. The commodore wrote again, at greater length. It was the first quarrel under the treaty.
