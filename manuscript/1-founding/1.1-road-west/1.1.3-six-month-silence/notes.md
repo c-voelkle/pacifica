@@ -433,3 +433,6 @@ Checks: outline 0/0, canon lint clean, both voices in band.
   - the closing flourish.
 
 Chronicler in band (524 words, band 400–600).
+Also from the author's edits in the ch16 Doc (rev 30), brought into the repo:
+- "Word went up and down the valley from one rancho to the next, with every vaquero on the road and every boat on the river."
+- Sutter: "…And again in the spring. One of my vaqueros said he saw you go, and thought nothing of it."

@@ -27,7 +27,7 @@ Caleb watched the stamp come down on the desk under the arcade, and come down ag
 
 He sat on the edge of the well with the new license books on his knees. He had known since spring that this day was coming, and all the way up the river he had tried to think what he would say to Sutter when it did, and found nothing better than yes.
 
-He had come up from Carquinez that morning with a strongbox for the room behind the desk and the second set of books, because the first was full and Elias had asked him to bring them. The decree was nine days old. Two days after it the first teams came in off the Bear River road, and by the fifth the yard was full. Mostly they were the year's overland people, down out of the mountains in September knowing nothing, and Oregon men off the northern trail. There were Hawaiians off the river boats and Sonorans who had walked up from the south with their wooden pans on their backs, and valley people Caleb had known for four years and never once seen stand in a line for anything. Word went through the valley the way it always did, from one rancho to the next, faster than a horse.
+He had come up from Carquinez that morning with a strongbox for the room behind the desk and the second set of books, because the first was full and Elias had asked him to bring them. The decree was nine days old. Two days after it the first teams came in off the Bear River road, and by the fifth the yard was full. Mostly they were the year's overland people, down out of the mountains in September knowing nothing, and Oregon men off the northern trail. There were Hawaiians off the river boats and Sonorans who had walked up from the south with their wooden pans on their backs, and valley people Caleb had known for four years and never once seen stand in a line for anything. Word went up and down the valley from one rancho to the next, with every vaquero on the road and every boat on the river.
 
 A man came away from the desk with his paper. He was a lean young man in a hickory shirt and he had a cut on his chin from shaving. He held the paper up over his head like a ticket at a fair.
 
@@ -47,7 +47,7 @@ Sutter came out of his office at noon in his blue coat. He stood at the top of t
 
 Sutter sat down on the well beside him. He was a little out of breath.
 
-"All summer the government said the gravels were under survey," he said. "Now the decree opens them. Last autumn you and Mr. Thorne went up the Mokelumne with a Sonoran. The whole valley saw you go. And again in the spring."
+"All summer the government said the gravels were under survey," he said. "Now the decree opens them. Last autumn you and Mr. Thorne went up the Mokelumne with a Sonoran. And again in the spring. One of my vaqueros said he saw you go, and thought nothing of it."
 
 "Yes."
 
