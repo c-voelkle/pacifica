@@ -59,7 +59,7 @@ On the second evening Peña y Peña gave him a little less than he had asked and
 
 Alvarado laughed first and longest, and the Minister smiled at last, and at the side table his secretary bent to the copy.
 
-The fair copy was read to them a week later, in the same room, by the secretary, standing. Elias listened to the articles go by in his flat voice: the recognition; the debt and its security; the guarantee of the property of Mexican citizens in California and of the Church's property there; and the article by which the Republic bound itself never to join the United States, nor to cede any part of its territory to any foreign power. The Minister had asked for that article on the first afternoon. Elias had written it himself the same night and had not needed to be persuaded. When the reading reached it now Peña y Peña lifted a finger, and it was read again, more slowly.
+The fair copy was read to them a week later, in the same room, by the secretary, standing. Elias listened to the articles go by in the secretary's flat voice: the recognition; the debt and its security; the guarantee of the property of Mexican citizens in California and of the Church's property there; and the article by which the Republic bound itself never to join the United States, nor to cede any part of its territory to any foreign power. The Minister had asked for that article on the first afternoon. Elias had written it himself the same night and had not needed to be persuaded. When the reading reached it now Peña y Peña lifted a finger, and it was read again, more slowly.
 
 "That one," the Minister said, "I will read to the Congress myself."
 
