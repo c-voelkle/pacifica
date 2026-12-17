@@ -308,3 +308,53 @@ Lengths: queretaro about 1,255, navidad about 905, the bridge about 545. Checks:
 Doc (r2): [Pacifica 1.1.3 · Chapter 14 · Querétaro (r2)](https://claude.ai/artifact/3QHtJXeuiY6mFycE1FLPrV) (doc id 1372ca1b-bc99-4188-9ccb-392a627f60e6, body 13618615-fb23), the reader edition at `be3e28e`.
 
 **13:41, the author's edits in the r2 Doc**, pushed as he made them: Hartnell's opening sentences in the bridge. "and was not in the room" is cut, and the voyage is one sentence ("…to carry the convention to London and rode by San Luis Potosí to Tampico, …, sailing for Southampton…"). The Chronicler is still in band.
+
+## Stage 4, chapter 15 drafted and reviewed, 17 December 2026, 14:05 to 14:40
+
+**Drafting packet additions.**
+- *First appearances:* none new. Larkin, Pico, Vallejo and Caleb are all met before. Larkin is glossed by his deafness, in his own words ("my want of hearing"); Pico by the Santa Barbara walkout of 1846.
+- *Entry bridges:*
+  - *the-seal*: "Elias and Caleb had ridden in from the foothills three days before"; the report went in in April.
+  - *two-papers*: Vallejo "landed four days ago, two months after the Assembly had ratified and the instruments were exchanged". This closes scene 1's clock (B).
+- *The Padrino beat:* Elias meets the courier at the door and takes Alvarado's letter himself, unread (two lines).
+- *Larkin:* "Don Tomás". The instrument he carries is "the treaty of commerce and neutrality" (chapter 14's name, B), never "the convention", which stays Querétaro's.
+- *The flyleaf:* Elias's own two lines (1.1.1). Carson's letter is laid with Sutter's thanks of 1845, which have lain there since 08-providencia.
+- *Lincoln:* unnamed, "a member from Illinois", quoted in canon's words.
+
+**Pass A and Pass B (14:15 to 14:35).** Both passed canon: exactly seven know, nothing false is said to Larkin, Monterey is quiet, there is no Council of State, and only I-1's one line is quoted. Fixes applied:
+- **Must-fix (A, B):**
+  - The flyleaf lines are Elias's own, not the Colonel's.
+  - The coffee is no longer on the table before it is brought.
+  - Vallejo's spoken verdict ("You only want it") is cut. The refusal sits in "That I can give you", with the letter turned so the address faces Elias.
+  - "Most of the Republic is valley" (untrue to Larkin) is now "There is a great deal of it."
+- **Elias is never the bystander (A):**
+  - He holds the cord while Pico seals.
+  - He sees the courier from the window and goes to the door.
+  - He has cleared the table for Vallejo.
+- **POV slips into Larkin and Pico, cut (A, B):** "which he did", "found nothing he could take hold of", "which was his way", "to bed".
+- **The stakes paragraph (A):** a chargé who believed a rumor could hold the instruments in his case and write home, and Polk would have the summer to think again.
+- **The two "Presidents" (B):** "signed by Polk"; "the letter, Pico, the young man".
+- **Small fixes:**
+  - "Mateo and Tumu … when the rains stopped" (canon: rains, not snow).
+  - Caleb looks at the locked press, not at wax he cannot see.
+  - "since his autumn at the customs house".
+  - "Pico got up" (pronoun).
+  - The Panama route runs east (Panama, Cruces, Chagres); Vallejo bargained "all winter".
+  - "they had found gold" (L304: not Elias's alone).
+  - "since October", not "a year".
+  - The Plutarch "where it had lain since he came home".
+  - "above the name he had made himself" (I-1: Carson signs).
+  - The letter's content is not restated beyond what Carson would and would not tell.
+  - "tallow at Callao"; "one creek or another"; "the long table".
+  - The stairs are unified. Vallejo is seen from the window, not heard on the stair.
+  - "merchant" ×3, "heavy man" ×2 and "not reach" ×2 are thinned.
+  - Vallejo's "a quarrel between Americans" no longer echoes chapter 14.
+  - Pico's promise is cut to "from this table first", so the October scene owes nothing.
+  - Caleb's dismissal comes "with a glance at the boots", so the operational reason shows (B).
+  - Records: the Assembly's members are dropped from `present`. De la Guerra is now named in the text.
+- **Not adopted:**
+  - *Alvarado's letter opened later* (B). It stays unread: the beat is that Elias takes it himself (CR-112 §A7.2.2).
+  - *Tumu's paper accounted for in half a line* (B). It is left for its own chapter.
+  - *"until the consul is gone"* (A, B). Kept as Elias's habit, set against the narration's "not its consul".
+
+Lengths: the-seal about 1,290 (target 1,600, band 1,280–1,920; at the floor), two-papers about 1,115 (1,200). Checks: outline 0/0, canon lint clean, Elias in band. Status: reviewed.
