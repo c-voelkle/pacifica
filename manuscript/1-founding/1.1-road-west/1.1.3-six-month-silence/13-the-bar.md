@@ -31,7 +31,7 @@ It was the ninth day on the bar. Caleb knew it because the beef had given out on
 
 On the seventh Tumu had gone off upriver without a word and come back at dark with a basket of acorn bread, and set it down by the fire, and not mentioned it. He was Miwok, and his brother was headman of the people on this river. Elias had hired him to show them the country. He had shown it, and then he had not left.
 
-They had worked the lower edge of the bench first, where the old gravel came down over a lip of rock. It had given color in every bowl and never more than color, flakes as fine as the dust off a moth. Six days of that, carrying the gravel down to the river in sacks because the mules would not keep their feet on the slope loaded, and panning it in water cold enough to stop a man's hands. On the sixth evening Quiroz had said what Caleb had been thinking since the second. The gravel was right, he said, but the rock was deep, nobody knew how deep, and it was late in the year. He had seen men go broke on better color than this. He said it to Elias politely, with his hat in his hands.
+They had worked the lower edge of the bench first, where the old gravel came down over a lip of rock. It had given color in every bowl and never more than color, flakes as fine as the dust off a moth. Six days of that, carrying the gravel down to the river in sacks because the mules would not keep their feet on the slope loaded, and panning it in water cold enough to stop a man's hands. On the sixth evening Quiroz had said what Caleb had been thinking since the second. The gravel was right, he said, but the rock was deep, nobody knew how deep, and it was late in the year. He had seen men go broke on better color than this. He said it to Elias politely, the way he would have said it to a patrón at Álamos.
 
 Elias heard him out. Then he took the little brass compass out of his coat and walked the bench end to end, stopping and sighting back along it at the river. In the morning he drove a stake into the brush at the back, where the red gravel ran up against the hill and there was nothing to look at. The old river had turned there, he said. Whatever was in the gravel would be lying on the inside of the turn, on the rock.
 
@@ -49,7 +49,7 @@ Elias said something in the hole that Caleb did not hear. Then he said it again,
 
 He handed it up. Quiroz took it down to the river himself, and they all went after him, Elias with the water running out of his boots. Quiroz stood bent over the pan in the shallows and worked it slower than Caleb had ever seen him work one. The clay went. Then he stopped, and held the pan still, and did not look up for a while.
 
-It was coarse. Caleb had seen gold before, dust in a quill and flake in a Sonora creek, and none of it had looked like this. It lay in the black sand like seed somebody had dropped, pieces like wheat and pieces like squash seed, and one as big as the nail of his little finger, rough, with the rock still on it. Quiroz looked up at Elias and said, *Ahí está*. Then he put his hand to his shirt, where the paper was, and Caleb remembered the paper sitting against the Sonoran's ribs.
+It was coarse. Caleb had seen gold before, dust in a quill and flake in a Sonora creek, and none of it had looked like this. It lay in the black sand like seed somebody had dropped, pieces like wheat and pieces like squash seed, and one as big as the nail of his little finger, rough, with the rock still on it. Quiroz looked up at Elias and said, *Ahí está*. Then he put his hand flat to his shirt, where the paper lay against his ribs.
 
 Elias did not shout. Caleb had half expected him to. He stood and looked at the pan a long time, wet to the knees. Then he crouched and put out one finger, raw at the end like all of theirs, and did not touch anything with it.
 
@@ -63,7 +63,7 @@ Tumu looked across at the fire where Elias sat with his notebook. "Elias writes 
 
 Caleb asked whether he wanted a share, like the Sonoran. Tumu thought about it, or let Caleb watch him think about it. No, he said. With a share he would be one of the ones digging. Then he went back up under the buckeye and sat down where he had been.
 
-At dark they ate the last of the acorn bread and the beans. Afterwards Elias got out the little brass scale he carried in a box, set it level on a flat stone by the fire and began to weigh what the hole had given. He worked a pinch at a time, with the weights in a row by his knee. He sat very still over it. It put Caleb in mind of the apple trees at Olompali, though he could not have said why, and he did not like it any better here. Quiroz watched the scale and smoked. Tumu sat back from the fire, where the light stopped.
+At dark they ate the last of the acorn bread and the beans. Afterwards Elias got out the little brass scale he carried in a box, set it level on a flat stone by the fire and began to weigh what the hole had given. He worked a pinch at a time, with the weights in a row by his knee. He sat very still over it. It put Caleb in mind of the apple trees at Olompali, and he did not like it any better here. Quiroz watched the scale and smoked. Tumu sat back from the fire, where the light stopped.
 
 Caleb found he was looking at Tumu and not at the scale.
 
