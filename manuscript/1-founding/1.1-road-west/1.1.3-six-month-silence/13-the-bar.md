@@ -138,7 +138,7 @@ Castro lifted his hand off the deed, a smear of wet ink on the heel of his palm.
 
 "There is an American sloop at Monterey," he said then. "Watering. Her officers dine with the consul every night."
 
-Elias saw how it would go. One word of gold at one of those dinners, and Washington would never let California go while Mexico still had it to sign away at the peace table. The road east was empty as far as the bend. Outside, Caleb and Mateo stood with the horses by the boat shed. Elias drew the bolt on the window, went to the door and told Caleb to saddle for Monterey in the morning. From Monterey, Elias and Alvarado would make for Querétaro, where the Mexican government had fled when General Scott took the capital. Elias meant to have its signature recognizing the Republic before anyone at the consul's table heard a word.
+Elias saw how it would go. One word of gold at one of those dinners, and Washington would never let California go while Mexico still had it to sign away at the peace table. Elias drew the bolt on the window. The road east was empty as far as the bend. Outside, Caleb and Mateo stood with the horses by the boat shed. He went to the door and told Caleb to saddle for Monterey in the morning. From Monterey, Elias and Alvarado would make for Querétaro, where the Mexican government had fled when General Scott took the capital. Elias meant to have its signature recognizing the Republic before anyone at the consul's table heard a word.
 
 § the-bridge · chronicler · 1847-04/1847-11
 <!--
