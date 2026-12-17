@@ -292,3 +292,15 @@ Lengths: queretaro about 1,210 words (target 1,400, band 1,120–1,680), navidad
 Lengths after fixes: queretaro about 1,250, navidad about 900 (at the top of its band), london-and-washington about 535. Checks: outline 0/0, canon lint clean, Elias and the Chronicler in band. Status: reviewed.
 
 Doc (r1): [Pacifica 1.1.3 · Chapter 14 · Querétaro (r1)](https://claude.ai/artifact/TzqeRGLut3vN9878QXGVmU) (doc id daa0fa8b-17ab-4268-a543-c1fc9451b95b, body 3828e738-55fc), the reader edition at `08c22a3`.
+
+## The author's first read of chapter 14, 17 December 2026, 10:46 (r2)
+
+Six surgical fixes, all applied:
+1. **The Plutarch in the surf.** It is sewn into the waxed packet with the convention, so both go over his head.
+2. **The horses.** "They pulled the bridles and turned the horses loose in the trees."
+3. **The lantern.** It no longer happens to blink on the thirtieth second. The master's fallback now comes with "a light from the shore to be answered with two shows of a shuttered lantern". On the beach Elias strikes a match and shuts it in his fist, knowing it shows them to the bark if she is the bark, then counts to thirty in the dark before the answer.
+4. **The commandant.** His speech is cut to short sentences in the author's wording, and the narration no longer counts them.
+5. **Guadalupe Hidalgo** follows L295: the treaty "ceded New Mexico, the Great Basin and the Rio Grande line, and bound the United States to respect California's frontier as Mexico had recognized it". The Buchanan–Vallejo instrument is "signed with them on 28 February" (L295's date).
+6. **Peña y Peña** is glossed at first mention: "the Minister, Manuel de la Peña y Peña".
+
+Lengths: queretaro about 1,255, navidad about 905, the bridge about 545. Checks: outline 0/0, canon lint clean, both voices in band.
