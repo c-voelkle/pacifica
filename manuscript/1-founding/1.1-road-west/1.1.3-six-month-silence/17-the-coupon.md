@@ -60,7 +60,7 @@ He was a narrow, dry man from the City who had come out by Panama in March to wa
 
 "I have."
 
-"With the strongbox." He turned the ledger a little toward the window, so that the light fell on the last column. "The first cash coupon falls due on the first of July. Six weeks. The customs come in as the ships come in, and the bullion as the assay office passes it, and on this morning's reckoning the two together reach the figure with very little to spare, and that only if nothing is late. This afternoon you have spent the winter's royalties, the one sum that was not spoken for. My committee will ask me why."
+"With the strongbox." He turned the ledger a little toward the window, so that the light fell on the last column. "The first cash coupon falls due on the first of July. Six weeks from today. The customs come in as the ships come in, and the bullion as the assay office passes it, and on this morning's reckoning the two together reach the figure with very little to spare, and that only if nothing is late. This afternoon you have spent the winter's royalties, the one sum that was not spoken for. My committee will ask me why."
 
 "The men were owed it."
 
@@ -176,7 +176,7 @@ A big man in a red shirt was up on a barrel.
 
 "Here's the Republic!" he said. "Here's the man who takes our dust! Ask him when we vote!"
 
-They asked him. They asked him all at once. Elias did not try to talk over them, but walked to the stump in the middle of the flat that somebody used for a table, opened his saddlebag, took out the county's book of license receipts and the recorder's abstract, and laid them on the stump with a stone on them because the wind was coming up the creek. Then he waited.
+They asked him, all of them at once. Elias did not try to talk over them, but walked to the stump in the middle of the flat that somebody used for a table, opened his saddlebag, took out the county's book of license receipts and the recorder's abstract, and laid them on the stump with a stone on them because the wind was coming up the creek. Then he waited.
 
 "Four dollars and no vote," a man shouted at him from the back. "And the Mexicans up at the Sonoran camp pay two, on better ground than this. Is that the Republic's justice?"
 
