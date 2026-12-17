@@ -25,7 +25,7 @@ status: reviewed
 
 The coin came out of the strongbox in canvas bags and went onto the plank table in stacks of ten, and Elias watched the paymaster count each stack twice, once with his finger and once with his lips, before he called the first squad.
 
-They came up four at a time across the cuartel yard, the lancers of the presidio company in jackets gone brown at the cuffs, and each man gave his name, and the paymaster found it on the roll and read out what was owed him and since when, the summer before last for most of them, and counted the coin into his hand. Elias stood at the end of the table with the tally he had drawn up himself and set his initials against each line as it was paid. Most of them closed their hands on it and stepped aside, and one old corporal shut his fist on it and did not open it all the way back to his place in the line.
+They came up four at a time across the cuartel yard, the lancers of the presidio company in jackets gone brown at the cuffs, and each man gave his name, and the paymaster found it on the roll and read out what was owed him and since when, the summer before last for most of them, and counted the coin into his hand. Elias stood at the end of the table with the tally he had drawn up himself and set his initials against each line as it was paid. Most of the men closed their hands on it and stepped aside, and one old corporal shut his fist on it and did not open it all the way back to his place in the line.
 
 All that afternoon Castro leaned against the adobe wall in the shade of the gate with his arms folded and watched his men paid. He did not come to the table, and he did not speak to the paymaster, or to Elias, or to the men as they came away. When a horse in the corral behind him began to kick at the rails he turned his head toward it and back, and that was all he moved.
 
@@ -74,7 +74,7 @@ The agent read the first sheet through, slowly, line by line, the way he would h
 
 "Priority of April, Mr. Thorne," he said. "Six months before the decree."
 
-"They were," Elias said. "Are they good for July?"
+"Yes," Elias said. "Are they good for July?"
 
 The agent looked at him across the table for a time. Then he looked down at the sheets again, and at the ledger under them, and made his note.
 
