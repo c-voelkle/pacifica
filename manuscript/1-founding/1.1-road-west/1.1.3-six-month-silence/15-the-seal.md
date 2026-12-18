@@ -28,7 +28,7 @@ Elias held the cord tight over the fold while Pico pressed his seal into the wax
 
 "There," he said. "Now it is history."
 
-Two years before, at Santa Barbara, Elias had gone at him with figures before the whole convention until Pico got up and walked out of another man's house, and Pico had not forgotten it and, as far as Elias could see, had never held it against him. He was a big man, easy in a chair and quick in a quarrel, and since April he had carried the key to this cabinet everywhere he went, to Mass and to dinner.
+Two years before, at Santa Barbara, Elias had gone at him with figures before the whole convention until Pico got up and walked out of another man's house, and Pico had not forgotten it and, as far as Elias could see, had never held it against him. He was easy in a chair and quick in a quarrel, and since April he had carried the key to this cabinet everywhere he went, to Mass and to dinner.
 
 The cabinet stood against the wall of the President's room in the upper story of the cuartel, a plain cedar press with a Boston lock, and it held the first secret the Republic had ever kept on paper. Elias's report had gone into it in April: the four claims on the Mokelumne, and the names of the three partners who held them. Pico, Castro and Alvarado had read it at this table. No one else had. This morning's sheets were the spring's: the rich gravels below the bar, the quartz in the hill above it, the ground Mateo and Tumu had shown them when the rains stopped. Elias and Caleb had ridden in from the foothills three days before. Caleb's boots were still red to the ankle with the Mokelumne; when Caleb came in, Pico looked at them once and said nothing about his floor.
 

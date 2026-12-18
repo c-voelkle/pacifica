@@ -10,7 +10,7 @@ mode_note = "The rush is Caleb's, the people and the yard; the Chronicler carrie
 § sutters-fort · caleb · 1848-10
 <!--
 where: Sutter's Fort, the yard and the license desk
-present: CT-CALEB, CT-SUTTER, overland men, the license clerk (reads the decree aloud forty times, in bad Spanish), the Hawaiian off a river schooner (shouts at the clerk in his own language), the young man with his paper (a cut on his chin from shaving)
+present: CT-CALEB, CT-SUTTER, overland men, the license clerk (reads the decree aloud forty times, in bad Spanish), the Hawaiian off a river schooner (shouts at the clerk in his own language), the young man with his paper (shaved for it and cut his chin)
 mentioned: CT-ELIAS, CT-MARCUS-I, CT-HENRY-PRUETT
 turn: Sutter forgives Caleb the year's silence when he sees what it bought him, and the old valley goes under.
 synopsis: The decree is in force and Sutter's Fort is the northern license station: overland men hammer at the desk for their papers, deserters if Stage 3 allows, mules and wagons in the yard and the first claims entered in a day. In the middle of it Sutter, who was never told and who risked his fort for Vallejo's letters in 1846, learns that Caleb sat at his table all year and said nothing, and his pride flashes. Then he looks at the yard, the men stopping at the license desk instead of camping on his wheat and coin going into his ledger for the first time on revenue rather than credit, and forgives Caleb wryly. Caleb watches the valley he served in 1844 go under the noise.
@@ -23,13 +23,13 @@ note: G1 Q20 (1), loud and crowded; Q3: no Marshall; Q12: the letters to Marcus 
 status: reviewed
 -->
 
-Caleb watched the stamp come down on the desk under the arcade, and come down again, and the line in front of it did not get any shorter. It ran out from the shade across the yard to the gate and through it, and the men in it were shouting. A big Hawaiian off one of the river schooners was shouting at the clerk in his own language. The clerk could not answer him and went on writing. Behind the Hawaiian an Oregon man was explaining to nobody that he had come down by Lassen's road with three wagons and a sick wife. Behind him two Sonorans stood quiet and waited their turn.
+Caleb watched the stamp come down on the desk under the arcade, and come down again, and the line in front of it did not get any shorter. It ran out from the shade across the yard to the gate and through it, and the men in it were shouting. A Hawaiian off one of the river schooners was shouting at the clerk in his own language. The clerk could not answer him and went on writing. Behind the Hawaiian an Oregon man was explaining to nobody that he had come down by Lassen's road with three wagons and a sick wife. Behind him two Sonorans stood quiet and waited their turn.
 
 He sat on the edge of the well with the new license books on his knees. He had known since spring that this day was coming, and all the way up the river he had tried to think what he would say to Sutter when it did, and found nothing better than yes.
 
 He had come up from Carquinez that morning with a strongbox for the room behind the desk and the second set of books, because the first was full and Elias had asked him to bring them. The decree was nine days old. Two days after it the first teams came in off the Bear River road, and by the fifth the yard was full. Mostly they were the year's overland people, down out of the mountains in September knowing nothing, and Oregon men off the northern trail. There were Hawaiians off the river boats and Sonorans who had walked up from the south with their wooden pans on their backs, and valley people Caleb had known for four years and never once seen stand in a line for anything. Word went up and down the valley from one rancho to the next, with every vaquero on the road and every boat on the river.
 
-A man came away from the desk with his paper. He was a lean young man in a hickory shirt and he had a cut on his chin from shaving. He held the paper up over his head like a ticket at a fair.
+A man came away from the desk with his paper. He had shaved for it. There was a fresh cut on his chin. He held the paper up over his head like a ticket at a fair.
 
 "There it is," he said to the yard. "There's the law."
 
