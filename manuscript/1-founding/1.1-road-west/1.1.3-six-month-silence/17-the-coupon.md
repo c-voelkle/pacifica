@@ -25,7 +25,7 @@ status: reviewed
 
 The coin came out of the strongbox in canvas bags and went onto the plank table in stacks of ten, and Elias watched the paymaster count each stack twice, once with his finger and once with his lips, before he called the first squad.
 
-They came up four at a time across the cuartel yard, the lancers of the presidio company in jackets gone brown at the cuffs, and each man gave his name, and the paymaster found it on the roll and read out what was owed him and since when, the summer before last for most of them, and counted the coin into his hand. Elias stood at the end of the table with the tally he had drawn up himself and set his initials against each line as it was paid. Most of the men closed their hands on it and stepped aside, and one old corporal shut his fist on it and did not open it all the way back to his place in the line.
+They came up four at a time across the cuartel yard, the lancers of the presidio company in jackets gone brown at the cuffs. Each man gave his name, and the paymaster found it on the roll and read out what was owed him and since when, the summer before last for most of them. Then he counted the coin into the man's hand. Elias stood at the end of the table with the tally he had drawn up himself and set his initials against each line as it was paid. Most of the men closed their hands on it and stepped aside, and one old corporal shut his fist on it and did not open it all the way back to his place in the line.
 
 All that afternoon Castro leaned against the adobe wall in the shade of the gate with his arms folded and watched his men paid. He did not come to the table, and he did not speak to the paymaster, or to Elias, or to the men as they came away. When a horse in the corral behind him began to kick at the rails he turned his head toward it and back, and that was all he moved.
 
@@ -43,7 +43,7 @@ mentioned: CT-CASTRO, CT-WILLIAM-HARTNELL, CT-SONORAN-MINER
 turn: Elias's own half of the claims stands behind the Republic's first cash coupon to London, his pages to go first.
 synopsis: An hour later Elias comes back from the presidio with the empty strongbox tally, and the bondholders' agent is waiting with the ledger open at 1 July and objects that emptying the treasury six weeks before the first cash coupon puts it at risk. Elias lays his own interest in the registered claims under the agent's hand, the district book's titles, entered in October with their April priority: if the customs and the bullion fall short, his pages go first. The private deed that shows Quiroz's quarter stays in the drawer, and the agent never sees it.
 reveals: economy: the Director pledges his own registered claims behind the Republic's first cash coupon to London
-build: Enters on the agent's first line, "You have been at the presidio, Mr. Thorne," from the clerk's table, the ledger open at July. The agent is a dry, unblinking City man who has read Hartnell's clause and knows how it was worked. Particulars: the agent's figures against the date; the certified copies from the public district book, where the four titles went in October 1848 carrying their April priority (the confidential report stays sealed until 1850); two of the three claim sheets in his name drawn from the folder and laid down; the third, Quiroz's quarter in trust, left in the drawer with the private deed; the agent's nib pausing over the priority date. "Entered in April, Mr. Thorne. Six months before the decree." "They were. Are they good for July?" No lecture, no shock. Stops on the receipt written, and the fact filed away.
+build: Enters on the agent's first line, "You have been at the cuartel, Mr. Thorne," from the clerk's table, the ledger open at July. The agent is a dry, unblinking City man who has read Hartnell's clause and knows how it was worked. Particulars: the agent's figures against the date; the certified copies from the public district book, where the four titles went in October 1848 carrying their April priority (the confidential report stays sealed until 1850); two of the three claim sheets in his name drawn from the folder and laid down; the third, Quiroz's quarter in trust, left in the drawer with the private deed; the agent's nib pausing over the priority date. "Entered in April, Mr. Thorne. Six months before the decree." "They were. Are they good for July?" No lecture, no shock. Stops on the receipt written, and the fact filed away.
 unsaid: that the Director now holds what he refused Castro
 weight: scene
 target: 550
@@ -52,7 +52,7 @@ note: G2 split of Q13. The first time the hairline shows: the Director of Mines 
 status: reviewed
 -->
 
-"You have been at the presidio, Mr. Thorne."
+"You have been at the cuartel, Mr. Thorne."
 
 The bondholders' agent said it from the clerk's table, where he sat with the ledger open at July, and did not get up. Elias had come up the treasury stair an hour after the paying-out, with Pico's order and the empty tally still in his hand. The agent was a narrow, dry man from the City who had come out by Panama in March to watch the Republic keep its word, and in two months nobody at Monterey had seen him surprised. He would have read the mines clause Hartnell carried to London in the committee's room there, Elias supposed, and the decree on the ship coming out.
 
@@ -125,7 +125,7 @@ Somewhere downstream a blasting charge went off, and the mules on the trail set 
 
 The hole they had dug the first autumn was somewhere under a heap of tailings. Caleb could not have said where.
 
-Quiroz's claim was at the inside of the old turn, somewhere near where Elias's stake had been. He had three of his cousins' boys on it and two men from Álamos Caleb half knew, all of them come north in the spring when the decree opened the gravels. One was rocking the cradle and another bailing, and Quiroz stood over the riffles with a horn spoon and did not look up until Caleb was beside him.
+Quiroz's claim was at the inside of the old turn, somewhere near where Elias's stake had been. He had three of his cousins' boys on it and two men from Álamos Caleb half knew, all of them come north in the spring after the decree opened the gravels. One was rocking the cradle and another bailing, and Quiroz stood over the riffles with a horn spoon and did not look up until Caleb was beside him.
 
 "Don Caleb."
 
@@ -133,7 +133,7 @@ Quiroz's claim was at the inside of the old turn, somewhere near where Elias's s
 
 They talked about the water dropping, and the dam that would go out in the first rain, and the price of flour at the ford. Then Quiroz put the spoon down and wiped his hands on his trousers and took something out of his shirt. It was folded in a piece of oilcloth. He unfolded the oilcloth and then the paper inside it.
 
-It was his license. Caleb had seen a few hundred of them at Sutter's desk. This one was worn soft at the folds already. It was printed in two columns, Spanish and English, with his name written in, Mateo Quiroz of Álamos, and the date of his first paper, the first week of the decree. Under that were the two figures in print, in both languages, two dollars a month and four.
+It was his license. Caleb had seen a few hundred of them at Sutter's desk. This one was worn soft at the folds already. It was printed in two columns, Spanish and English, with his name written in, Mateo Quiroz of Álamos, and the date of his landing paper, the first week of the decree. Under that were the two figures in print, in both languages, two dollars a month and four.
 
 Quiroz put his thumb on the four.
 
@@ -176,7 +176,13 @@ Some of them laughed. Some of them did not.
 
 That was not what they had wanted to hear, and they let him know it. He let them. When it had gone down a little he turned the receipt book round on the stump so the front rank could see it.
 
-He read them what the county had taken from them since April, by the month, and where it had gone, which was Monterey, all of it, and he told them that from this autumn half of every county's receipts would stay in the county that paid them, by law, and be spent where they could watch it spent. He read them what the half was going to be spent on, which was a road from Wood's Crossing to the Stanislaus, a ferry on the Tuolumne, the recorder's office, the circuit judge's salary, and the mail. He told them that every quarter each county's receipts and what it spent would be printed, in English and Spanish, for any man to read. He told them when the circuit court sat, and he told them that a man who had landed in 1849 and declared and taken the oath would vote in 1851, and that this was in the Act, and he had a copy in his saddlebag for any man who wanted to read it.
+He read them what the county had taken from them since April, month by month, and where it had gone. All of it had gone to Monterey.
+
+"From this autumn," he said, "half of every county's receipts stays in the county that paid them. That is the law. You'll be able to watch it spent."
+
+He read them what the half would build: a road from Wood's Crossing to the Stanislaus, a ferry on the Tuolumne, the recorder's office, the circuit judge's salary, the mail. Every quarter the county's receipts and what it spent would be printed, in English and Spanish, for any man to read. He told them when the circuit court sat.
+
+"A man who landed this year and declares and takes the oath votes in 1851," he said. "It's in the Act. I have a copy in my saddlebag for any man who wants to read it."
 
 He did not tell them to be patient. He did not tell them they were lucky. He put the stone back on the papers and stood there.
 

@@ -512,3 +512,15 @@ Pass A and Pass B (fresh contexts) applied in one fix list: lots-ride's line on 
 The author found the establishing-shot opener piling up in chapters 17 and 18 ("X was already Y before/by the time Elias Z"). Diagnosis: the later build lines named a state relative to the POV character's arrival ("already loud", "the agent already in the room", "after the examination is over") instead of a first moment, and the entry-bridge rule invited the bridge into the first sentence; the paragraph opener rule had left the scene's first sentence as the one place for the old neat sentence. Approved: (1) PROCEDURE.md gains the scene-opener rule, a `build` that names a first moment, the entry bridge moved off the first sentence, Pass A quoting every scene's first sentence; (2) builds of the rewritten scenes updated; (3) new openers for `the-coupon`, `the-tuolumne`, `quirozs-paper` (chapter 17), `lots-ride` and `the-window` (chapter 18), and a sweep of chapter 18: the creek simile, "the only part of the State Assay Office that most of the Republic would ever see", "He did not like to be hurried and was not", the balance's antithesis, "The name is in no number of the gazette" (the gazette now opens on the first number and names the window's name at its end), "often enough by now to mean it", "a woman's face he had never seen, and it was hers". Left for the author: `london-and-washington` (chapter 14) opens on an announcing Chronicler sentence ("three distant rooms settled whether…"), and `eli` opens on the river.
 Reader edition r2 (after the scene-opener round): https://claude.ai/artifact/H7xu6pAJPcoZKZdvU6TQJo
 - 14:14, author: `eli` reopened on the clerk's ruling about the press, hanging on the gazette's last line.
+
+**18 December, 14:17, the author's preliminary fixes on ch17**, applied:
+1. *the-coupon:* "You have been at the cuartel, Mr. Thorne." (the presidio chapel is all that stands; also in the record's build line).
+2. *quirozs-paper:* "the date of his landing paper". The landlord bridge keeps "first paper" for the declaration of intention.
+3. *quirozs-paper:* "in the spring after the decree opened the gravels".
+4. *the-tuolumne:* the reported-speech wall is broken into three beats. Two are in direct speech: the county half ("That is the law. You'll be able to watch it spent.") and the vote in 1851 ("It's in the Act. I have a copy in my saddlebag…"). Between them, what the half would build and the quarterly printing.
+5. *the-arrears:* the six-"and" sentence is split after "the cuffs" and after "since when".
+
+Voice check after the fixes:
+- Elias's long-sentence share is 4.6% against 8–12%, and his mean 15.5 against 17–26. The author's splits removed three sentences over forty words; his note puts Elias's cadence at about fifteen words.
+- The Chronicler (5% over forty, 5% under eight) and Caleb (0% over forty) were already outside the profiles before these fixes, since the landlord's v4.1 redraft and the quirozs-paper edits.
+- Left for the author: the profiles or the prose.
