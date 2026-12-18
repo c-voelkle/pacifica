@@ -480,3 +480,17 @@ Also from the author's edits in the ch16 Doc (rev 30), brought into the repo:
 Lengths: the-arrears about 350 (target 300), the-coupon about 600 (550), the-landlord about 415 (350, at the top of its band), quirozs-paper about 720 (700), the-tuolumne about 800 (700). Checks: outline 0/0, canon lint clean, Elias, the Chronicler and Caleb in band. Status: reviewed.
 
 Doc (ch17 r1): [Pacifica 1.1.3 · Chapter 17 · The Coupon (r1)](https://claude.ai/artifact/MKEbwMPQ3SsQSaLA1o3aDy) (doc id a4828b37-693b-4bdd-bfb5-3bd798fd8884, body f0aa5de7-ed6a), the reader edition at `1b27e59`. Last touches while filling it: "Yes," Elias said, to the priority (the agent's "Priority of April" no longer fits "They were"); "Most of the men"; Elias's "Yes" to Abner set apart from his line to the barrel man; "a road from Wood's Crossing".
+
+## 18 December 2026, the Chronicler workbench
+
+**Decisions** (author, 12:32, taking the review of the workbench he forwarded, with one rule of his own):
+- The Chronicler workbench replaces v4.1: `PROCEDURE.md` ("Chronicler passages"), `style/chronicler_craft.md`, `archive/finding_aid.toml`, `tools/chronicler.py`. Added: the archive's slot per section and the two audit aids (the rhythm snapshot, second sentences on -ing).
+- **the-landlord:** r3 adopted. It was drafted from the packet as r2 and polished on the review: the line on the 1851 vote is out (it belongs to the-tuolumne) and the 1790 census is read in its place; one tense for the statutes (present for what the printed text provides, past for what the Assembly did); the seam into Frémont's winter. Target 420. Status drafted until the referee and G4.
+- **research.md:** the analogues are split from the real texts; our world's later scholarship is the drafter's only.
+- **Semicolons:** `chronicler.toml` (0 to 3 per 1,000 words) is the only rule.
+- **Cards** written after the drafts for the-bridge, london-and-washington and the-opening-managed, so the section locks under one system; the archive slot is the-opening-managed (the author's shelf of 17 December).
+- **The layer rule** stays as decided on 12 December: recorded actions only, no unrecorded sensory room.
+- **Years outside a scene's span** are welcome for provenance, later testimony, or a deliberate echo or freeze; they are cut only where they leak into an upcoming scene's tension, steal a reserved canon beat, or deliver a hindsight verdict (the author's own rule).
+- **The gazette:** its record sheet is the Claude Doc "Pacifica 1.1.3 · The gazette · record sheet (G2)" (https://claude.ai/artifact/6M4keGaS7HD4YdMCACyQKU), seven decisions open. From the next section on, one record sheet per section.
+
+**Open for the author:** the-bridge names "this archive" outside the section's slot (the initialed copy); london-and-washington carries eight papers in 575 words and the-opening-managed seven in 500 (`chronicler.py cards 1.1.3`).
