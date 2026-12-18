@@ -10,7 +10,7 @@ mode_note = "Both scenes are Elias's: the near-miss is a thing he holds in a roo
 § the-seal · elias · 1848-06
 <!--
 where: the executive's upper rooms in the cuartel and the plaza at Monterey
-present: CT-ELIAS, CT-CALEB, CT-PIO-PICO, CT-THOMAS-LARKIN, the courier
+present: CT-ELIAS, CT-CALEB, CT-PIO-PICO, CT-THOMAS-LARKIN, the courier (bag across his chest)
 mentioned: CT-ALVARADO, CT-CASTRO
 turn: Larkin half-suspects and lets the exchange go ahead, and Elias has sent his partner out by the side door.
 synopsis: The confidential report went to Pico in April and the four claims were sealed into the executive registry then; in June Elias and Caleb are back from a last spring check, and Pico opens the cabinet for their addendum and presses fresh wax, with Caleb's name on the registration. Before Larkin, the first American chargé d'affaires, crosses the plaza with the ratified convention, Elias sends Caleb out by the side door, smoothly, as a man moves a piece, and Caleb looks at him and at the cabinet holding his name and goes. Elias takes a letter of Alvarado's from the courier himself. Five feet from the cabinet Larkin lays down the convention and, over coffee, a merchant's letter from the valley; Elias is a half-beat too slow to reach for it, catches himself and asks one cool question, and Larkin half-suspects and goes ahead with the exchange, because he wants his peace and his trade.

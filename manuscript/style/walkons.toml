@@ -1,0 +1,43 @@
+# Walk-on descriptions (author, 18 December 2026). Read by tools/lint_walkons.py (the introduction
+# lint) and by tools/outline.py (the register of walk-on tags in `present`).
+#
+# The walk-on rule (PROCEDURE.md, Stage 4): a minor character is introduced by the one particular that
+# does work in the scene (an act under way, an object in the hand, a habit of speech, the mark of a
+# trade or a wound, a fact of origin from the research), never by the build–age–clothes triad
+# ("He was a narrow man of forty or so in a clean shirt").
+
+# Build words: flagged when they describe a person (before a person noun, or after "He/She was").
+build = [
+  "narrow", "lean", "thin", "big", "tall", "short", "stout", "heavy", "broad", "square", "small",
+  "slight", "spare", "wiry", "rawboned", "raw-boned", "gaunt", "fat", "plump", "burly", "stocky",
+  "squat", "bony", "skinny", "slender", "large", "little", "heavyset", "thickset", "hulking", "lanky",
+  "scrawny", "portly", "heavy-shouldered", "broad-shouldered", "narrow-shouldered", "long-legged",
+  "bowlegged", "bow-legged", "soft-handed",
+]
+
+# Person nouns a build word attaches to.
+person = [
+  "man", "men", "woman", "women", "boy", "boys", "girl", "girls", "fellow", "fellows", "youth",
+  "gentleman", "gentlemen", "lady", "ladies", "figure", "officer", "officers", "soldier", "soldiers",
+  "lancer", "lancers", "sergeant", "corporal", "captain", "priest", "padre", "clerk", "sailor",
+  "sailors", "miner", "miners", "vaquero", "vaqueros", "rider", "horseman", "trader", "merchant",
+  "teamster", "boatman", "Hawaiian", "Hawaiians", "Sonoran", "Sonorans", "Mexican", "American",
+  "Yankee", "Englishman", "Frenchman", "Californio", "Indian", "Missourian",
+]
+
+# Words a walk-on tag in `present` may share with another walk-on's tag (too common to be a particular).
+tag_ignore = [
+  "a", "an", "the", "and", "or", "of", "to", "in", "on", "at", "by", "for", "with", "from", "his",
+  "her", "their", "its", "he", "she", "him", "one", "two", "three", "only", "very", "who", "that",
+  "this", "is", "was", "off", "up", "out", "over", "under", "behind", "before", "after", "into",
+  "own", "man", "men", "woman", "women", "boy", "girl", "fellow", "like", "not", "no", "all",
+  "time", "once", "twice", "each", "every", "first", "second", "last", "other", "more", "most",
+  "are", "be", "been", "has", "have", "had", "will", "would", "can", "could", "do", "did", "does",
+  "never", "always", "still", "again", "so", "than", "then", "when", "as", "it", "they", "them",
+  "what", "where", "how", "much", "many", "some", "any",
+]
+
+[caps]
+build_per_section = 1   # each build word at most once in a section, across voices
+intro_per_chapter = 1   # "He/She was a … man/woman" at most once in a chapter
+age_per_chapter = 1     # "forty or so", "near forty", "-odd", "in his forties" at most once in a chapter

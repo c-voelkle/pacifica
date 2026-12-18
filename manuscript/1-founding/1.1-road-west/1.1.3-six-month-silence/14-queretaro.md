@@ -72,7 +72,7 @@ While the sheets were gathered Alvarado looked at the door, as if he were alread
 § navidad · elias · 1848-01
 <!--
 where: Colima, the road to the coast, the Cihuatlán river and the empty bay of Navidad
-present: CT-ELIAS, CT-ALVARADO, the Colima commandant, the rider from Manzanillo, the brig's boat crew
+present: CT-ELIAS, CT-ALVARADO, the Colima commandant (stands by the door and will not sit), the rider from Manzanillo, the brig's boat crew
 mentioned: CT-PENA-Y-PENA, Frederick Chatard, the Jalisco general
 turn: Between Guadalajara's riders and an American bark, Elias and Alvarado carry the signed convention across the Cihuatlán and out to sea.
 synopsis: Ten days into waiting at Colima for their brig's window, a rider comes up from the coast on 19 January: an American bark has landed men at Manzanillo and spiked the guns, and no ship will come into that bay now. Elias alone knows the master's fallback, the empty bay of Navidad across the Cihuatlán in Jalisco. The Colima commandant, who answers to Peña y Peña's peace government, will not take them, but warns in three dry sentences that riders from Guadalajara, where someone knew Alvarado and where the war party calls Querétaro's peace treason, are on the Zapotlán road, and he can keep them there until dawn and no longer. Elias and Alvarado ride two nights west with the convention in waxed cloth and the Colonel's Plutarch strapped tight, lie up a day in the hills, cross the low river into Jalisco and wait above Navidad's empty beach, staring at a dark hull off the point, their brig or the American bark, until a shuttered lantern blinks twice and they wade out to the boat with the packet held dry.

@@ -536,3 +536,28 @@ Voice check after the fixes:
 5. "Only to say yes. Pass it, and let your clerk give me a fair copy." The by-God line goes to the seconder. The closing beat: Elias writes the name at the head of the abstract, "Abner Stebbins. Two b's." He had written one; he strikes it out and writes it again, and Stebbins watches him do that too. This pays forward to the gazette's "mover's name spelled out in full" (ch18).
 
 About 1,000 words against a target of 700 (+20% = 840). The meeting's forms (recognition, motion, second, the question put) cost the difference. Flagged to the author rather than cut. Elias's voice: 4.2% over forty words, mean 16.0, still under the profile.
+
+**18 December, 14:35, the walk-on rule and its tools (author)**
+
+The author's count ("A narrow man") turned up a habit:
+- three walk-ons are "narrow": ch12 at the gate, the ch17 agent, and the ch17 clean shirt;
+- the build–age–clothes introduction appears ten times, eight of them in chapters 14–18.
+
+Approved: (1) a lint and (2) a register.
+
+1. **`tools/lint_walkons.py`** flags build words on a person, the "… was a <words> man/woman" introduction, and rounded ages. Caps are in `manuscript/style/walkons.toml`: each build word in one scene a section; the formula and a rounded age once a chapter. A word repeated inside one scene counts once. Locked chapters never fail on their own, and repeats across sections are watch items. Its first run over 1.1.3 leaves four failures for the author:
+   - "big" (ch15 the-seal, Pico "He was a big man"; ch16 the Hawaiian);
+   - "lean" (ch14 the commandant; ch16 the young man with his paper);
+   - ch18: three introductions (Kohler, the sergeant, Abigail) and two rounded ages (Kohler "near forty", the sergeant "twenty years older").
+2. **The register.** A walk-on's one particular goes in parentheses at the end of its `present` entry. `outline.py walkons` lists the register; `outline.py check` refuses a particular that shares a word with another walk-on's, and one that is only build or common words. `present`/`mentioned` now split on commas outside parentheses. The 1.1.3 walk-ons are backfilled; the locked sections are untouched.
+   - Its first run caught "finger": the paymaster counts with his finger (the-arrears) two scenes before Abner's two finger joints. The paymaster's tag is now his lips; the prose still has both, left for the author.
+
+`PROCEDURE.md` gains the walk-on rule among the drafting rules, the lint in the after-each-chapter reports, and Pass A quoting each walk-on's introduction. `manuscript/AGENTS.md` documents the `present` tag and the tools. Tests: `tools/tests/test_walkons.py`.
+
+**The-tuolumne, compressed (author, 14:35):**
+- The target is raised to 925.
+- Parliamentary discipline is set once (one "Mr. Chairman", the chair's nod). Elias takes the floor without asking; the chair's "Order" is cut.
+- The second and the vote are one sentence: "Two men seconded it before the chair could ask, one of them from the front bench, and the ayes carried it across the flat without a voice against it." Elias's yes comes after the vote.
+- Abner is named only at the end ("Abner Stebbins," the man said … "Two b's.").
+- The two walk-on introductions are rewritten. The clean-shirt man is "the only man on the flat in a clean shirt", and "narrow" is gone. Abner is introduced by his fingers alone; "lean and forty or so, sunburned to the collar" is gone.
+- The result is 933 words. Elias is at 3.6% over forty words, mean 16.5.

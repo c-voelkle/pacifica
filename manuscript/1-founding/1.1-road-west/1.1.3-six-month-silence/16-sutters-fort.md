@@ -10,7 +10,7 @@ mode_note = "The rush is Caleb's, the people and the yard; the Chronicler carrie
 § sutters-fort · caleb · 1848-10
 <!--
 where: Sutter's Fort, the yard and the license desk
-present: CT-CALEB, CT-SUTTER, overland men, the license clerk
+present: CT-CALEB, CT-SUTTER, overland men, the license clerk (reads the decree aloud forty times, in bad Spanish), the Hawaiian off a river schooner (shouts at the clerk in his own language), the young man with his paper (a cut on his chin from shaving)
 mentioned: CT-ELIAS, CT-MARCUS-I, CT-HENRY-PRUETT
 turn: Sutter forgives Caleb the year's silence when he sees what it bought him, and the old valley goes under.
 synopsis: The decree is in force and Sutter's Fort is the northern license station: overland men hammer at the desk for their papers, deserters if Stage 3 allows, mules and wagons in the yard and the first claims entered in a day. In the middle of it Sutter, who was never told and who risked his fort for Vallejo's letters in 1846, learns that Caleb sat at his table all year and said nothing, and his pride flashes. Then he looks at the yard, the men stopping at the license desk instead of camping on his wheat and coin going into his ledger for the first time on revenue rather than credit, and forgives Caleb wryly. Caleb watches the valley he served in 1844 go under the noise.

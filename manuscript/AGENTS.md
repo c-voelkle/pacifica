@@ -16,6 +16,7 @@ manuscript/
   style/chronicler_craft.md how the Chronicler works: the card, the packet, his moves, the referee
   archive/finding_aid.toml  every paper the Chronicler reads, once for the book, and the silences
   style/tics.toml           watch words for the cross-section tic report
+  style/walkons.toml        build words, person nouns and caps for tools/lint_walkons.py and the walk-on register
   1-founding/                            a book: <n>-<book>
     1.1-road-west/                       a movement: <n.n>-<folder in structure.toml>
       1.1.2-monterey-split-keys/         a section: <number>-<slug>
@@ -90,7 +91,7 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | Field | Needed | What it holds |
 |---|---|---|
 | `where` | always | the places, plainly |
-| `present` | always | everyone physically on the page, unnamed people who speak or turn the scene included ("the deputy"): registry IDs where they exist, names otherwise. In a Chronicler scene: `CT-CHRONICLER`. |
+| `present` | always | everyone physically on the page, unnamed people who speak or turn the scene included ("the deputy"): registry IDs where they exist, names otherwise. A walk-on (no ID) carries its one particular in parentheses at the end of its entry, `the paymaster (counts each stack twice, the second time with his lips)`: the walk-on register, which `outline.py walkons` lists and `outline.py check` keeps unique (PROCEDURE.md, the walk-on rule). Commas inside the parentheses are allowed. In a Chronicler scene: `CT-CHRONICLER`. |
 | `mentioned` | optional | people the passage cites or names who are not on the page: the dead, the sources, everyone the Chronicler writes about |
 | `turn` | always | one line: what is different when the scene ends. The outline's shortest form. |
 | `synopsis` | always | two to four sentences. The same field sits on chapters, sections, movements and books, so the outline zooms the way the structure does. |
@@ -164,6 +165,7 @@ python3 book-agent/revision/voice_check.py <section folder>   # each voice again
 python3 book-agent/revision/lint_canon.py                         # dates, ages and IDs against canon (chapters included)
 ```
 
-- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `affected CR-…`, `timeline`, `characters CT-…` (scenes and pins), and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `walkons` (the walk-on register, and the walk-ons of unlocked chapters still without a particular), `affected CR-…`, `timeline`, `characters CT-…` (scenes and pins), and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- Walk-on lint, a gate after each chapter: `tools/lint_walkons.py --section <slug>` (build words, "He was a … man" introductions and rounded ages over the caps in `style/walkons.toml`; locked chapters never fail on their own).
 - Prose diagnostics, never gates: `tools/prose_audit.py openers --section <slug>` (each paragraph's opener beside the sentence before it) and `tools/prose_audit.py tics` (cross-section house formulas).
 - A CR that changes a fact (`cr_facts.py preview`) now also lists the chapter passages that still state the old value.

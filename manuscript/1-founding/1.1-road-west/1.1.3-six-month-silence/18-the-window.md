@@ -51,7 +51,7 @@ Elias did not answer. Lot was looking at the mountain, and after a while he aske
 § the-window · elias · 1849-10/1849-11
 <!--
 where: the State Assay Office at San Francisco: the open teller window and the street outside
-present: CT-ELIAS, CT-FREDERICK-KOHLER, the Olompali sergeant, the queue
+present: CT-ELIAS, CT-FREDERICK-KOHLER, the Olompali sergeant (a laugh that starts before he reaches you), the queue
 mentioned: CT-CASTRO
 turn: Elias backs Kohler's rule against a comrade, and a Sonoran in the queue names the man who weighs even his friends.
 synopsis: The queue outside the State Assay Office is packed and irritable, Americans furious at sixteen-dollar dust and four-dollar licenses beside Sonoran gambusinos. Inside, the failed sheet already lies on Kohler's counter: the sergeant of lancers who followed Elias down the slope at Olompali sat the examination that morning and missed it, and Kohler, a proud New York jeweler, will not countersign. The sergeant walks up with easy warmth, sure Elias will wave the sheet aside, and Elias does not. He storms out into the mud telling anyone that he rode down the hill and still cannot buy a stool at a scale, and a Sonoran at the head of the line weighs a freshly stamped ingot in his palm, looks after him and says el Ensayador.

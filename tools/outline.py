@@ -112,6 +112,23 @@ def fmt_when(start, end):
 
 # ---------------------------------------------------------------- model
 
+WALKON_TAG = re.compile(r"^(?P<name>.*?)\s*\((?P<tag>[^()]+)\)\s*$")
+WALKONS = MS / "style" / "walkons.toml"
+
+
+def split_entries(text):
+    """Split a record list on commas outside parentheses, so a walk-on's tag may hold commas."""
+    out, depth, cur = [], 0, []
+    for c in text:
+        depth += (c == "(") - (c == ")" and depth > 0)
+        if c == "," and depth == 0:
+            out.append("".join(cur))
+            cur = []
+        else:
+            cur.append(c)
+    out.append("".join(cur))
+    return [p.strip() for p in out if p.strip()]
+
 @dataclass
 class Scene:
     id: str
@@ -133,10 +150,19 @@ class Scene:
         return self.record.get("status", "")
 
     def present(self):
-        return [p.strip() for p in self.record.get("present", "").split(",") if p.strip()]
+        return split_entries(self.record.get("present", ""))
 
     def mentioned(self):
-        return [p.strip() for p in self.record.get("mentioned", "").split(",") if p.strip()]
+        return split_entries(self.record.get("mentioned", ""))
+
+    def walkons(self):
+        """The walk-on register: (name, tag) for each `present` entry that ends in its one particular in parentheses."""
+        out = []
+        for p in self.present():
+            m = WALKON_TAG.match(p)
+            if m and not p.startswith("CT-"):
+                out.append((m["name"].strip(), m["tag"].strip()))
+        return out
 
     @property
     def kind(self):
@@ -662,6 +688,7 @@ def check(structure, sections, findings, registry_ids=None, facts=None, voices=N
         if len(wheres) > 1:
             W(xs[0][1], f"{p} is in {len(wheres)} places on {fmt_point(day)}: " + " | ".join(sorted(wheres)))
     out += check_threads(sections)
+    out += check_walkons(sections)
     out += check_pins(sections, pins, registry_ids)
     out += check_cast(sections, cast if cast is not None else load_cast(MS, out), facts, voices, registry_ids)
     return out
@@ -765,6 +792,52 @@ def check_cast(sections, cast, facts, voices, registry_ids):
 
 def _span(start, end):
     return _key(start), (_key(end, last=True) if end else (9999, 12, 31))
+
+
+def load_walkon_words():
+    if not WALKONS.exists():
+        return None
+    cfg = tomllib.loads(WALKONS.read_text(encoding="utf-8"))
+    return {w.lower() for w in cfg.get("build", [])}, {w.lower() for w in cfg.get("tag_ignore", [])}
+
+
+def tag_keys(tag, ignore):
+    keys = []
+    for w in re.findall(r"[a-zà-ÿ]+", tag.lower().replace("’", "'").replace("'s", "")):
+        if len(w) > 4 and w.endswith("s") and not w.endswith("ss"):
+            w = w[:-1]
+        if w not in ignore and w not in keys:
+            keys.append(w)
+    return keys
+
+
+def check_walkons(sections):
+    """The walk-on register (author, 18 December 2026): a walk-on's one particular, in parentheses after
+    its `present` entry, may share no word with another walk-on's tag anywhere in the book, and is never
+    only a build word (manuscript/style/walkons.toml). The same walk-on may carry its tag into later scenes."""
+    words = load_walkon_words()
+    if words is None:
+        return []
+    build, ignore = words
+    out, used = [], {}
+    where = lambda s: f"{s.chapter.path.relative_to(ROOT) if s.chapter.path.is_relative_to(ROOT) else s.chapter.path}:{s.line}"
+    for s in all_scenes(sections):
+        for name, tag in s.walkons():
+            keys = tag_keys(tag, ignore)
+            builds = [k for k in keys if k in build]
+            rest = [k for k in keys if k not in build]
+            if builds:
+                out.append(("warning", where(s), f"present: {name} ({tag}): a build word ({', '.join(builds)}) is no particular; tools/lint_walkons.py counts it"))
+            if not rest:
+                out.append(("error", where(s), f"present: {name} ({tag}): the tag gives no particular, only build or common words"))
+            who = name.lower()
+            for k in rest:
+                prev = used.get(k)
+                if prev is None:
+                    used[k] = (who, name, tag, s.ref)
+                elif prev[0] != who:
+                    out.append(("error", where(s), f"present: {name} ({tag}): '{k}' is already the particular of {prev[1]} ({prev[2]}) in {prev[3]}"))
+    return out
 
 
 def check_pins(sections, pins, registry_ids):
@@ -1056,6 +1129,31 @@ def cmd_prune(sections, voices, idx=None):
                 for s in bridges) + "\n")
 
 
+def cmd_walkons(sections):
+    """The walk-on register in reading order, and the walk-ons of unlocked chapters still without a tag."""
+    print("# Walk-on register\n")
+    print("Each walk-on's one particular, from `present` (`name (particular)`). `outline.py check` refuses a "
+          "particular that shares a word with another walk-on's.\n")
+    n = 0
+    for s in all_scenes(sections):
+        for name, tag in s.walkons():
+            print(f"- `{s.ref}` {name}: *{tag}*")
+            n += 1
+    if not n:
+        print("None yet.")
+    print("\n## Without a tag (unlocked chapters)\n")
+    m = 0
+    for s in all_scenes(sections):
+        if s.chapter.meta.get("locked"):
+            continue
+        for p in s.present():
+            if not p.startswith("CT-") and not WALKON_TAG.match(p):
+                print(f"- `{s.ref}` {p}")
+                m += 1
+    if not m:
+        print("None.")
+
+
 def cmd_threads(sections, idx):
     """The ledger: threads planted in these sections, open first, then paid off."""
     secs = {sec.slug for sec in sections}
@@ -1215,7 +1313,7 @@ def main(argv=None):
     sub.add_parser("check")
     o = sub.add_parser("outline")
     o.add_argument("--level", default="chapter", choices=["book", "movement", "section", "chapter", "scene"])
-    for name in ("outline", "report", "prune", "timeline", "render", "threads"):
+    for name in ("outline", "report", "prune", "timeline", "render", "threads", "walkons"):
         p = o if name == "outline" else sub.add_parser(name)
         p.add_argument("--section", help="only this section (its slug or its number, e.g. 1.1.2)")
         if name == "render":
@@ -1265,6 +1363,8 @@ def main(argv=None):
         cmd_affected(sections, args.crs)
     elif args.cmd == "threads":
         cmd_threads(sections, idx)
+    elif args.cmd == "walkons":
+        cmd_walkons(sections)
     elif args.cmd == "render":
         cmd_render(structure, sections, args.edition, voices)
     return 0
