@@ -496,3 +496,7 @@ Doc (ch17 r1): [Pacifica 1.1.3 · Chapter 17 · The Coupon (r1)](https://claude.
 **Open for the author:** the-bridge names "this archive" outside the section's slot (the initialed copy); london-and-washington carries eight papers in 575 words and the-opening-managed seven in 500 (`chronicler.py cards 1.1.3`).
 
 **12:56, the author's transition** (made in the reading doc, carried into the r1 Doc and the repo): the coupon now ends on the agent making his note; his "They are good for July" and the paragraph of the receipt and the pocketbook are cut, so the Chronicler's "Whether they were good for July" answers Elias's question. In the landlord: "to be sold, mortgaged, inherited, or pledged"; "The citizens are the Naturalization Act's business." The agent stays a possible source for the state-secrets charge of 1850 (L309): the scene and his remark on the April priority set him up without the pocketbook (author, 13:03).
+
+## 18 December 2026, `lots-ride` drafted (r1)
+
+Drafted at the author's word (13:10) from the stub, about 650 words (target 600, the author's trim about 550; inside the band). Voice check OK (10.8 % over forty words, mean 17.6). The French are "a French admiral", so Tromelin needs no registry ID. Judd is named once as the king's minister and stays in San Francisco; Alexander is "his brother" and silent. To confirm at the fact audit: the governor's house broken up in the fort (Kekūanaōʻa's, Lot's father) against Ten Eyck to Jones, 31 August 1849; the vaqueros of 1832 sent for by Kamehameha III. Pass A and Pass B wait for the whole chapter.
