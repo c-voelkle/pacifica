@@ -663,3 +663,17 @@ The lock waits for the author's sheet.
    - "He had an answer ready for each" becomes "with his reply to each", so the echo of eli's "the Director's answer half ready" is gone;
    - the gazette's portrait sentence is split: "There is no portrait of the Director. The paper says nothing of Olompali, and nothing of the name the queue had begun to give him." The passage is 8 sentences, mean 25.5, every band OK. The mover's name "spelled out in full" matches "Abner Stebbins. Two b's."
    - "since before light" was already single, from Stage 5.
+
+**18 December, 19:05, three tone checks on ch18 (author)**
+1. *Americans are not the butt of the scene.*
+   - The queue's exchange becomes a shared grievance. An American asks which of them the stores are robbing, a Sonoran says both, and the American follows the Spanish and laughs with the men round them.
+   - "The Americans laughed without understanding a word of it" is cut.
+   - Ortega's "The gringo has marked his paper" becomes "Your assayer has marked my paper", which puts it on Elias.
+2. *The sergeant and Olompali keep their dignity.*
+   - The rant down the queue is cut, along with the repeated "Olompali" and "selling rings in New York".
+   - He says it once, quietly, to Elias, then to the head of the queue in Spanish "the way he would have given a report": he followed this man at Olompali, and this man would not give him a stool beside a pair of scales.
+   - He squares the old jacket and goes out along the line. The men make room for him as when he came, the names go down the queue in both languages, and nobody laughs.
+   - The record's synopsis is changed to match; the turn holds, since the queue still learns he was Elias's comrade.
+3. *Abigail is young and handsome.*
+   - "Older and thinner … with lines at the mouth" is gone.
+   - It now reads: "At fifteen it had been all angles and temper. The angles had come right since, and the cold had put color in it, and he would have turned in any street in the Republic to look at it again before he knew whose it was."
