@@ -524,3 +524,15 @@ Voice check after the fixes:
 - Elias's long-sentence share is 4.6% against 8–12%, and his mean 15.5 against 17–26. The author's splits removed three sentences over forty words; his note puts Elias's cadence at about fifteen words.
 - The Chronicler (5% over forty, 5% under eight) and Caleb (0% over forty) were already outside the profiles before these fixes, since the landlord's v4.1 redraft and the quirozs-paper edits.
 - Left for the author: the profiles or the prose.
+
+**18 December, 14:22, the author's five moves for `the-tuolumne`**, applied (scene rebuilt, status back to drafted):
+1. The meeting is already in session: a chairman behind a sluice board on two stumps, a clerk with a ledger. Elias asks the chair for the floor. The barrel man is cut. The opener follows the scene-opener rule: the chairman's voice recognizing the Director.
+2. The camp's case is put through the chair by a man in a clean shirt: four dollars to a government they had no hand in electing, under a law passed before most of them were in the country (the-landlord bridge: "The Assembly that passed it was still the old electorate's"); two dollars up the creek; the ballot in fifty-one; "they fought a war over a smaller tax than that".
+3. Elias answers as an equal:
+   - on the license, its logic: "a man who strips a bar in the summer and sails for home in November leaves no road behind him";
+   - on the vote, a plain concession: "He's right about the vote, Mr. Chairman … It isn't mine to hand. This is.";
+   - then the receipts, with the clerk copying the figures.
+4. Abner Stebbins (a plain name, rule 6) moves through the chair: "Totals are cheap … Any clerk in Monterey can print a sum", every man's name in the same paper, "And Monterey can see how many of us there are on this creek". The man in the clean shirt seconds.
+5. "Only to say yes. Pass it, and let your clerk give me a fair copy." The by-God line goes to the seconder. The closing beat: Elias writes the name at the head of the abstract, "Abner Stebbins. Two b's." He had written one; he strikes it out and writes it again, and Stebbins watches him do that too. This pays forward to the gazette's "mover's name spelled out in full" (ch18).
+
+About 1,000 words against a target of 700 (+20% = 840). The meeting's forms (recognition, motion, second, the question put) cost the difference. Flagged to the author rather than cut. Elias's voice: 4.2% over forty words, mean 16.0, still under the profile.

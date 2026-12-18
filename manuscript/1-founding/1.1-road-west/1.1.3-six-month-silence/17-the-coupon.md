@@ -150,58 +150,68 @@ Quiroz picked up the horn spoon again. One of the boys called something to him a
 § the-tuolumne · elias · 1849-09
 <!--
 where: the American Camp on Woods Creek, a branch of the Tuolumne
-present: CT-ELIAS, the American miner who moves the resolution, the Tuolumne miners
-mentioned: the State Assay Office, the county board
+present: CT-ELIAS, the county recorder, the camp's chairman and clerk, the man in the clean shirt who puts the camp's case, Abner Stebbins (the American miner who moves the resolution), the Tuolumne miners
+mentioned: the State Assay Office, the county board, the Assembly
 turn: Americans who cannot vote until 1851 get their names in print, and Elias takes their motion as the Republic's own.
-synopsis: Elias rides into a rowdy American camp on the Tuolumne where the men are shouting taxation without a vote. He does not lecture: he lays out the county's license receipts, the half spent in the county and on what, and the date their vote comes under the Naturalization Act. A sharp-tongued miner stands up and moves that if the Republic prints what it took from them it can print who they are, and Elias says yes on the spot and promises the resolution at the head of the first list.
+synopsis: Elias walks into the American Camp's miners' meeting in session and asks the chair for the floor. A man in a clean shirt puts the camp's case through the chair: four dollars a month to a government they never elected, the Sonorans up the creek paying two, and the ballot not until 1851. Elias answers the license with its own logic, concedes the vote and gives its date, and lays out the county's receipts, the half kept in the county and what it will build. Abner Stebbins moves that if the Republic prints what it took it prints who paid it; the man in the clean shirt seconds; Elias says yes and asks for a fair copy for the head of the first list.
 reveals: economy: half of each county's license receipts is earmarked for that county, and the Director shows the receipts to the men who paid them
-build: Enters on the red-shirted man's shout from his barrel, "Here's the Republic!", a stump for a table, the men's skepticism. Tough and dry, not triumphant: no cheering crowd. The men still resent two years' wait for the vote and test the twenty-five-year-old Director's nerve; he neither blusters nor panders. Particulars: one shouted line with the double grievance in it, the newcomers' $4 without a vote against the Sonorans up the creek paying $2 for six months on the register (research R4; L322), and Elias not taking the bait (the licence follows residence, whatever a man's flag); the receipts laid out on the stump, weighted with a stone; the date of the first vote said once; the motion-maker, one memorable physical detail and a plain voice, no archetype, a man who wants a receipt and his name spelled right. Stops on Elias's yes, and the motion-maker leaning over the stump to spell his own name out letter by letter for Elias's pencil.
+build: Enters on the chairman's voice recognizing the Director, from behind a sluice board across two stumps, a clerk with a ledger at its end: the camp governs itself and Elias asks its leave. Tough and dry, not triumphant: no cheering crowd. Particulars: the double grievance put through the chair with a war's precedent in it (research R4; L322); Elias's answer (the license follows the register, and a man who strips a bar and sails builds no road) and his plain concession on the vote, its date said once; the receipts on the board under a stone, the clerk copying the figures as Elias reads them; Abner's motion as an audit ("Totals are cheap") with a headcount's edge, which Elias meets straight. Stops on the name written at the head of the abstract, struck out and written again under Abner's eye.
 unsaid: that the names are a bargain for their loyalty
 weight: scene
 target: 700
 plants: tuolumne-motion
-note: Author, 17:15: the 1849 American majority gets a living, non-hostile face on the page (L334: "the names are a miners' meeting's idea ... Elias prints the resolution at the head of the first list"; L322: the county half from the autumn of 1849; L320: the vote after two years' residence, so the men of 1849 vote from 1851). CR-111 rule 9: Elias wins a tough room with charm and nerve, liked as well as right, just before he is cold to the Olompali sergeant in chapter 18. CR-109's wins read as wins (author, 8 Dec). Canon gives the meeting, not Elias's presence at it; his presence is this section's invention, recorded for CR-108-R7. The motion-maker stays a plain name or none (a one-section extra; rule 6). Research R4 (decided 18:12): the American Camp, Sonoran Camp a few miles up the creek (Bancroft's map); the shouted line seeds the southern camps' $20 demand of spring 1850 (L353, 1.1.4) without naming it.
-status: reviewed
+note: Author, 17:15: the 1849 American majority gets a living, non-hostile face on the page (L334: "the names are a miners' meeting's idea ... Elias prints the resolution at the head of the first list"; L322: the county half from the autumn of 1849; L320: the vote after two years' residence, so the men of 1849 vote from 1851). CR-111 rule 9: Elias wins a tough room with charm and nerve, liked as well as right, just before he is cold to the Olompali sergeant in chapter 18. CR-109's wins read as wins (author, 8 Dec). Canon gives the meeting, not Elias's presence at it; his presence is this section's invention, recorded for CR-108-R7. Research R4 (decided 18:12): the American Camp, Sonoran Camp a few miles up the creek (Bancroft's map); the grievance seeds the southern camps' $20 demand of spring 1850 (L353, 1.1.4) without naming it. Author, 18 December, 14:22: rebuilt on five moves: the camp's meeting already in session under its chairman, with the barrel man cut (miners' meetings with chairman, motion and written resolutions [S~]); the opposition's argument given constitutional teeth, backed by the landlord bridge's "The Assembly that passed it was still the old electorate's"; Elias answering as an equal and conceding the vote; Abner's motion through the chair as an audit; the yes and the pencil sharpened. The mover keeps a plain name (rule 6); ch18's gazette prints it "spelled out in full".
+status: drafted
 -->
 
-"Here's the Republic!" A big man in a red shirt had got up on a barrel in the middle of the flat, and he was pointing with his whole arm. "Here's the man who takes our dust! Ask him when we vote!"
+"The chair recognizes the Director of Mines," said the man behind the sluice board, "if he wants the floor."
 
-They asked him, all of them at once, sixty or seventy men and more coming up from the creek with their shovels still in their hands. Somebody had seen him coming up the trail from the Stanislaus with the county recorder, and the American Camp on Woods Creek had been waiting for him with its grievance ready. Most of them were Americans of that year's emigration, by Panama or over the plains, and they had the look of men who had been told something on the way out that the country had not delivered. Elias did not try to talk over them, but walked to the stump in the middle of the flat that somebody used for a table, opened his saddlebag, took out the county's book of license receipts and the recorder's abstract, and laid them on the stump with a stone on them because the wind was coming up the creek. Then he waited.
+The board had been laid across two stumps at the top of the flat, and the man behind it was grey-bearded and sat very straight, with a clerk at the end of it writing in a ledger. The American Camp on Woods Creek had been in meeting since noon. Sixty or seventy men sat on the slope below the tents or stood at the back with their arms folded, Americans of that year's emigration, by Panama or over the plains, who had the look of men who had been told something on the way out that the country had not delivered, and they had watched Elias and the county recorder walk the whole length of the flat without one of them getting up.
 
-"Four dollars and no vote," a man shouted at him from the back. "And the Mexicans up at the Sonoran camp pay two, on better ground than this. Is that the Republic's justice?"
+"I do, Mr. Chairman," Elias said. "If the meeting will hear me."
 
-Some of them laughed. Some of them did not.
+Somebody moved that it should and somebody seconded it, and the ayes had it, though not by many. Elias opened his saddlebag, took out the county's book of license receipts and the recorder's abstract, and laid them on the board with a stone on them because the wind was coming up the creek. Before he had straightened, a man on the front bench was on his feet. He was a narrow man, the only one on the flat in a clean shirt, and he spoke to the chair and not to Elias.
 
-"They pay that because they've been six months on the register," Elias said, quietly enough that the men nearest him stopped talking to hear it, and then the men behind them. "So will you, when you've been on it as long. The license follows the register, not the flag. There are Sonorans up that creek who came in at Easter and pay what you pay."
+"Mr. Chairman, I'd like the Director to answer this meeting one thing. We pay four dollars a month to a government we had no hand in electing, under a law its Assembly passed before most of us were in the country. Up the creek at the Sonoran camp they pay two, and we're told to wait till fifty-one for a ballot. Where I come from, Mr. Chairman, they fought a war over a smaller tax than that."
 
-That was not what they had wanted to hear, and they let him know it. He let them. When it had gone down a little he turned the receipt book round on the stump so the front rank could see it.
+He sat down. Nobody laughed. The chairman looked at Elias.
 
-He read them what the county had taken from them since April, month by month, and where it had gone. All of it had gone to Monterey.
+"They pay two because they've been six months on the register," Elias said. "So will you, when you've been on it as long. The license follows the register, not the flag. A man who strips a bar in the summer and sails for home in November leaves no road behind him, and the law charges him for that. There are Sonorans up that creek who walked in at Easter, and they pay four, the same as you."
 
-"From this autumn," he said, "half of every county's receipts stays in the county that paid them. That is the law. You'll be able to watch it spent."
+"And the vote?" the same man said from his bench.
 
-He read them what the half would build: a road from Wood's Crossing to the Stanislaus, a ferry on the Tuolumne, the recorder's office, the circuit judge's salary, the mail. Every quarter the county's receipts and what it spent would be printed, in English and Spanish, for any man to read. He told them when the circuit court sat.
+"Order," said the chairman, without looking at him.
 
-"A man who landed this year and declares and takes the oath votes in 1851," he said. "It's in the Act. I have a copy in my saddlebag for any man who wants to read it."
+"He's right about the vote, Mr. Chairman." Elias said it plainly, and the flat went quieter than it had been. "Nobody on this creek had a hand in the Assembly that passed the Act. Under the Act you'll have a hand in the next one: a man who landed this year and declares and takes the oath votes in fifty-one. I have a copy in my saddlebag for any man who wants to read it. I can't hand you a ballot before then. It isn't mine to hand." He turned the receipt book round on the board so that the chairman and the front bench could read it. "This is."
 
-He did not tell them to be patient. He did not tell them they were lucky. He put the stone back on the papers and stood there.
+He read them what the county had taken off the creek since April, month by month, and where it had gone, and the clerk wrote the figures into the ledger as fast as he read them out. All of it had gone to Monterey.
 
-A man near the front put his hand up, as if this were a school. He was a lean man of forty or so, sunburned to the collar, and the first joint was gone from two fingers of the hand he held up.
+"From this autumn half of it stays in the county," he said. "That is the law. A road from Wood's Crossing to the Stanislaus, a ferry on the Tuolumne, the recorder's office, the circuit judge's salary, the mail. Every quarter the county's receipts and what it spent will be printed, in English and Spanish, and any man here can set the sheet beside this book."
 
-"I move something," he said.
+He put the stone back on the papers and stood where he was. He had not told them to be patient, and he had not told them they were lucky.
 
-Somebody told him to go ahead, Abner.
+A man at the end of the second bench got up. He was lean and forty or so, sunburned to the collar, and the first joint was gone from two fingers of the hand he rested on the next bench.
 
-"I move," Abner said, in a flat Yankee voice that did not carry much and did not need to, "that if the Republic can print what it took off us, it can print who we are. Every man's name that's paid. In that paper of yours." He turned round to the others. "Then a man can see he's been counted."
+"Mr. Chairman."
 
-There was a silence on the flat. Then somebody seconded it, and somebody else, and the big man on the barrel said he would vote for that, by God, if he had a vote.
+"Mr. Stebbins."
 
-"Keep it by you," Elias said. "You'll get to use it." Somebody laughed, and it was not at him.
+"Totals are cheap," Stebbins said, in a flat Yankee voice that did not carry far and did not need to. "Any clerk in Monterey can print a sum. I move this camp resolve that if the Republic prints what it took off us, it prints who paid it, every man's name, in the same paper. Then a man can check his own receipt against the column." He looked along the benches, and then at Elias. "And Monterey can see how many of us there are on this creek."
 
-Then he turned back to Abner. "Yes."
+"Second," said the man in the clean shirt.
 
-They looked at him.
+"Moved and seconded," the chairman said. "Does the Director wish to speak to it?"
 
-"Yes," he said again. "The first list. With your resolution at the head of it, as you've moved it."
+Elias had heard the last of it as well as the first. "Only to say yes. Pass it, and let your clerk give me a fair copy. It goes at the head of the first list, as moved."
 
-Abner came up to the stump. He took the pencil out of Elias's hand without asking and then thought better of it and gave it back, and leaned over the recorder's abstract with his maimed hand on the stone, and spelled his name out for Elias letter by letter, slowly, so there would be no mistake.
+The chairman put the question, and it carried without a voice against it. Its seconder said he would vote for that in Monterey too, by God, if he had a vote there.
+
+"Keep it by you," Elias said. "You'll get to use it."
+
+Somebody laughed, and it was not at him.
+
+The clerk wrote the resolution out fair on a clean leaf, and the chairman signed it and passed it across the board. Elias turned the recorder's abstract over to its blank side and wrote the mover's name at the top, and Stebbins came round the end of the board and leaned over to watch the pencil the way a man watches his dust go onto the scale.
+
+"Abner Stebbins," he said. "Two b's."
+
+Elias had written one. He struck it out and wrote the name again in full, and Stebbins watched him do that too.
