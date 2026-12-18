@@ -801,7 +801,7 @@ date = "1845/1849"
 creator = "James K. Polk"
 audience = "himself"
 agenda = "a private record, written for himself, of what he decided and what he expected"
-says = "April 1847: the suspension as a matter of ships and regiments; 10 March 1848, the line on California."
+says = "April 1847: the suspension as a matter of ships and regiments; 4 October 1847, impatient with Mexico's delays, his resolve to recall Trist and break off the talks; 10 March 1848, the line on California."
 omits = ""
 credibility = ""
 held = ""
@@ -1053,6 +1053,7 @@ canon = ["L314"]
 [[doc.quote]]
 text = "I perceive that Mr. Thorne has made use of me a second time, and better than the first."
 first = "16-sutters-fort.md, the-opening-managed"
+note = "the Chronicler's English, rendered from the Spanish original (\"in English it runs\"); the Spanish wording is not yet catalogued"
 
 [[doc]]
 id = "larkin-dispatches-1848"
@@ -1064,12 +1065,16 @@ date = "1848-07/1848-08"
 creator = "Thomas O. Larkin, chargé"
 audience = "the State Department"
 agenda = "to report to Washington the valley's rumors and the government's line, 'promising gravels'"
-says = "The valley's rumors and the government's 'promising gravels'; nothing after."
+says = "The valley's rumors and the government's line since the summer, 'promising gravels under survey'; nothing after."
 omits = "The decree, signed after the last of them sailed."
 credibility = ""
 held = ""
 differs = "History's Larkin wrote as consul in an American California (Larkin Papers VII); Pacifica's is chargé to the Republic."
 canon = ["L297"]
+
+[[doc.quote]]
+text = "promising gravels under survey"
+first = "16-sutters-fort.md, the-opening-managed"
 
 [[doc]]
 id = "polk-message-1848"
@@ -1106,15 +1111,15 @@ canon = ["L314"]
 
 [[doc]]
 id = "squadron-deserters-correspondence"
-title = "the squadron's correspondence on deserters, autumn 1848"
-aliases = ["the squadron's correspondence on deserters", "The squadron's correspondence"]
+title = "the squadron's correspondence, summer and autumn 1848"
+aliases = ["the squadron's correspondence on deserters", "The squadron's correspondence", "the squadron's letters of the same summer"]
 kind = "letter"
 standing = "in-world"
-date = "1848-10/1848-12"
+date = "1848-07/1848-12"
 creator = "the American commodore; the Republic's sheriffs"
 audience = "each other"
 agenda = "the commodore's, to get his deserters back under the treaty; the sheriffs', to show in writing that they had looked"
-says = "Deserters asked for by name; the sheriffs found few and said so in writing. The first quarrel under the treaty."
+says = "The summer letters, carried east with Larkin's dispatches, report the valley's rumors. From October: sailors over the side at San Francisco and Monterey by night, in ones and twos and once a whole boat's crew; deserters asked for by name, ship by ship, with descriptions; the sheriffs answered in writing that they had looked and found few. The first quarrel under the treaty."
 omits = ""
 credibility = ""
 held = ""
@@ -1240,18 +1245,26 @@ aliases = ["the gazette's first number", "the first number"]
 kind = "periodical"
 standing = "in-world"
 date = "1849-11/1849-12"
-creator = "the Mines office"
+creator = "the Mines office; the Spanish leading matter unsigned (G2 decision 6)"
 audience = "the public, in two languages"
 agenda = "to print what the Republic took from the miners and who they are"
-says = "The same tables in both languages: each county's receipts and spending; the names of the men who filed, under the Tuolumne resolution at the head of the first list, credited to the meeting; one line on the Director's pledge returned uncalled. Different leading matter: in English the claim, the court and the date of the vote; in Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar. Neither is false."
+says = "The same tables in both languages: each county's receipts and spending; the names of the men who filed, under the Tuolumne resolution at the head of the first list, with the mover's name printed in full; one line on the Director's pledge returned uncalled. Different leading matter: in English the claim, the court and the date of the vote; in Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar. Neither is false. Over the tables, in both editions, the name of the Director, Elias Thorne (G4 1a). In English the leading matter is how a claim is entered, when the circuit court sits and the year a newcomer votes (G4 1b)."
 omits = "Any portrait of the Director, the name 'the Assayer', and any account of Olompali, Providencia or the find beyond the record."
 credibility = "the office's own account; its figures are the Republic's books"
-held = ""
+held = "a bound run of the gazette, both languages, in the Thalassia Archive (G2 decision 2, author, 18 December 2026)"
 canon = ["L325", "L334", "CR-109 A1.9 (D-25, D-33, D-36)"]
 
 [[doc.quote]]
 text = "the pledge of his own registered claims that the Director lodged against the coupon of 1 July has been returned to him uncalled"
 first = "18-the-window.md, the-gazette"
+
+[[doc.quote]]
+text = "La prenda de sus propias pertenencias registradas, que el Director dio para el cupón del 1.º de julio, le ha sido devuelta sin ejecutarse."
+first = "not yet printed; the Spanish edition's wording of the pledge line (G2 decision 4)"
+
+[[doc.quote]]
+text = "Resolved, That as the Republic prints what it has taken from us, it print also who we are: every man who has paid."
+first = "not yet printed; the Tuolumne resolution as the first number prints it (G2 decision 7)"
 
 [[doc]]
 id = "tuolumne-resolution-1849"
@@ -1286,6 +1299,23 @@ held = ""
 canon = ["L341"]
 
 # ---------------------------------------------------------------- silences
+
+[[doc]]
+id = "trist-letter-6-december-1847"
+title = "Trist's letter of 6 December 1847"
+aliases = ["his letter of 6 December"]
+kind = "letter"
+standing = "analogue"
+date = "1847-12-06"
+creator = "Nicholas Trist"
+audience = "James Buchanan, Secretary of State"
+agenda = "to justify staying on after his recall"
+says = "He stays to treat because this is the one chance to end the war."
+omits = ""
+credibility = "his own justification"
+held = ""
+differs = "History's letter argues for a peace that takes California; Pacifica's Trist bargains over a coast Mexico no longer holds. Never quote our world's wording."
+canon = ["CR-108", "CR-110"]
 
 [[silence]]
 id = "fire-1837"
@@ -1335,4 +1365,3 @@ id = "fremont-first-paper"
 question = "Why did Frémont never file a first paper (a declaration of intention) for the citizenship that would have let him hold the Mariposa's gold?"
 canon = "1.1.3 the-landlord (\"no paper I have found says why\"); Stage 5 referee, 18 December 2026"
 witnesses = ["colorado-post-register", "carson-dictated-account-1856"]
-

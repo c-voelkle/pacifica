@@ -680,3 +680,45 @@ The lock waits for the author's sheet.
 - The author's Doc edit of the-window (G4 doc, rev 9): the paragraph ends "warm through the wet cloth"; "and he wanted very much to put his finger on the sheet" is cut. Pulled into the repo.
 - 19:10, author: "Nobody laughed" cut from the-window (after the sergeant) and the-tuolumne (after the clean-shirt man's challenge); nothing there was funny for it to answer.
 - 19:11, author: the clean-shirt man "sat down, and a growl of \"That's so\" went along the benches and up the slope behind them": the crowd has his back.
+
+## G4 decisions (author, 18 December 2026, 19:30): all 17 accepted except 12 and 13, which take the author's own wording
+
+- **1. The gazette.** The record sheet's seven recommendations are accepted:
+  - the bound run in the Thalassia Archive;
+  - the old press of 1834 going upriver;
+  - the pledge line in English and Spanish;
+  - the coats as talk, in one clause;
+  - the Spanish leading matter unsigned;
+  - the resolution's printed wording, with the mover's name in full.
+  
+  Also (a) "Over the tables, in both editions, stands the name of the Director, Elias Thorne", so Abigail can find him (L345), and (b) the English front page: "how a claim is entered, when the circuit court sits and the year a newcomer votes". The finding aid now carries the held run, the Spanish pledge, the resolution and the name.
+- **2. Waiver:** the Chronicler's share of sentences over forty words is 10.8% against 12–15% for 1.1.3 (the bridges read well short).
+- **3. Canon amendment** CR-108-R7, approved as listed (filed with the lock).
+- **4–6. Openers.**
+  - queretaro opens on the fourth afternoon's draft;
+  - navidad opens on "Elias had the news out of the rider in the yard before his horse had stopped blowing";
+  - london-and-washington opens on the brig and the Arsenal, with no "three rooms" or room labels.
+- **7, 9, 10.** Kept as they stand.
+- **8. the-deed:** ends "Elias saw how it would go. He drew the bolt on the window." The unsaid of the bridge is no longer stated.
+- **11, 15.** New prose, drafted for the author's read before the lock.
+- **12 (author's wording).** The arrears are "the summer before last for most of them, what the lean customs had never cleared". The coin stays the winter's royalties, as the-coupon says.
+- **13 (author's wording).** "The third was Mateo's quarter, held in his name since April before a Mexican could register a claim of his own, and left there to keep its April priority intact."
+- **14. Glosses.** The Battalion is "the American volunteers interned under the Cahuenga terms", with "the powder works he kept on the strait". "Quiroz, the Sonoran from Álamos".
+- **16.** Settled at 18:22.
+- **17. Referee wording.**
+  - the-bridge:
+    - "suspended" on the coast;
+    - "Polk's diary for 4 October, impatient with Mexico's delays, records his resolve…";
+    - "his letter of 6 December calls it his one chance to end the war" (the letter is catalogued as an analogue paper and cited).
+  - london-and-washington:
+    - Benton defends Frémont on Gillespie's instructions;
+    - "a refusal that James Buchanan, whose government Benton was attacking, noted";
+    - the second prisoner gloss is cut.
+  - the-opening-managed:
+    - "four printed pages" (the shelf keeps the archive's one naming);
+    - "in English it runs";
+    - the sheriffs "answered in writing that they had looked and found few";
+    - the summer letters and the boat's crew go into the squadron entry, and "promising gravels under survey" is catalogued under Larkin's dispatches.
+  - the-landlord:
+    - the census is read for its agenda: "though Spain's had: its census of 1790, counting settlers by casta";
+    - "Carson's account, dictated years later, says little of the visit".
