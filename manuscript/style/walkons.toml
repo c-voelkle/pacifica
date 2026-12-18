@@ -34,7 +34,8 @@ tag_ignore = [
   "time", "once", "twice", "each", "every", "first", "second", "last", "other", "more", "most",
   "are", "be", "been", "has", "have", "had", "will", "would", "can", "could", "do", "did", "does",
   "never", "always", "still", "again", "so", "than", "then", "when", "as", "it", "they", "them",
-  "what", "where", "how", "much", "many", "some", "any",
+  "what", "where", "how", "much", "many", "some", "any", "come", "comes", "go", "goes", "get", "let",
+  "lets", "put", "take", "make", "back", "down", "away", "out",
 ]
 
 [caps]

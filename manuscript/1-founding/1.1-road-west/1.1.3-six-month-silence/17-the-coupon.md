@@ -106,15 +106,15 @@ He still held the surface of the ten leagues at Las Mariposas that Alvarado had 
 § quirozs-paper · caleb · 1849-07
 <!--
 where: the bar on the Mokelumne, crowded and dug up in 1849
-present: CT-CALEB, CT-SONORAN-MINER
+present: CT-CALEB, CT-SONORAN-MINER, the bailer from Álamos (holds the full bucket and lets the water come back), Quiroz's cousins' boys
 mentioned: CT-ELIAS
 turn: Quiroz names the pledge kept by half, once, with the paper in his hand, and Caleb lets it stand unanswered.
 synopsis: Quiroz holds up his license paper to Caleb: he pays two dollars, six months on the landing register, and his seasonal kinsmen from Sonora pay four. He reads it as his pledge kept by half and says so once. Caleb, who asked to stand level with him, has no answer that is his to give.
 reveals: character: Quiroz keeps accounts of promises as he keeps them of gold, by the half
-build: Enters on a blasting charge downstream and the mules blowing, then Quiroz's claim, the cradle rocking, the paper taken out of an oilcloth. Particulars: the two figures printed in two languages; Quiroz's thumb on the four, his kinsmen's rate, not his; Caleb's quarter-share in the same ground. Caleb's silence carries the ache of the distance: the boy he rode the Jornada with is a Director in Monterey whose word arrives on printed paper, and Caleb is still in the gravel with Quiroz (author, G2; it sets up their meeting in 1.1.4). Stops on the paper folded away. Historian's pass (author, 17:01): the same bar as chapter 13, now noisy with Quiroz's kinsmen, who walked north from Sonora in the spring once the decree opened the gravels; the canyon dug up as Tumu feared. That is why his thumb is on their four-dollar rate.
+build: Enters on a blasting charge downstream and the mules blowing, then Quiroz's claim, the cradle rocking, the paper taken out of an oilcloth. Particulars: the two figures printed in two languages; Quiroz's thumb on the four, his kinsmen's rate, not his; Caleb's quarter-share in the same ground. Caleb's silence carries the ache of the distance: the boy he rode the Jornada with is a Director in Monterey whose word arrives on printed paper, and Caleb is still in the gravel with Quiroz (author, G2; it sets up their meeting in 1.1.4). Author, 15:06: one of the Álamos men goes still when Caleb steps up, the bailer holding his full bucket before Quiroz's "Don Caleb" (Caleb is the American at Sutter's desk with the license books); Quiroz works the horn spoon, the black sand tilted off until a thread of yellow stays; the half-for-protection at the lower ford is Quiroz's own river talk, two men from Hermosillo his boys walked past to the recorder, so that his "Half." is weighed against it and Caleb's silence carries no ledger; the buckeye from chapter 13 is a stump on the bank, the rest of it in the dam (Tumu unnamed). Stops on the paper folded away. Historian's pass (author, 17:01): the same bar as chapter 13, now noisy with Quiroz's kinsmen, who walked north from Sonora in the spring once the decree opened the gravels; the canyon dug up as Tumu feared. That is why his thumb is on their four-dollar rate.
 unsaid: a verdict on Elias's word
 weight: scene
-target: 700
+target: 800
 pays-off: quiroz-pledge
 plants: quiroz-paper
 note: L322, said once, with the paper in his hand. quiroz-paper pays off with the twenty-dollar bill of spring 1850 (1.1.4). Stage 3 dates the scene and places the camp.
@@ -123,15 +123,19 @@ status: reviewed
 
 Somewhere downstream a blasting charge went off, and the mules on the trail set to blowing, Caleb's with them. He had been three weeks at the fort with the license books. Round the bend the bar was not quiet anymore: the cradles were going like a mill, a hundred of them, and men were shouting to each other in four languages. The river was turned. A company of ten had built a dam of logs and brush across it at the head of the bar as soon as the snow water went down, and cut a race through the gravel on the far side. The old bed lay half bare and steaming in the sun with men working it shoulder to shoulder. There were Americans and Sonorans and a crew of Hawaiians, and two Frenchmen who worked alone and spoke to nobody. At night there were monte tables under a brush awning by the ford, and a man sold whiskey out of a tent beside them.
 
-The hole they had dug the first autumn was somewhere under a heap of tailings. Caleb could not have said where.
+The hole they had dug the first autumn was somewhere under a heap of tailings. Caleb could not have said where. The buckeye he could find. Its stump was on the bank, cut off waist-high, and the rest of it was in the dam.
 
-Quiroz's claim was at the inside of the old turn, somewhere near where Elias's stake had been. He had three of his cousins' boys on it and two men from Álamos Caleb half knew, all of them come north in the spring after the decree opened the gravels. One was rocking the cradle and another bailing, and Quiroz stood over the riffles with a horn spoon and did not look up until Caleb was beside him.
+Quiroz's claim was at the inside of the old turn, somewhere near where Elias's stake had been. He had three of his cousins' boys on it and two men from Álamos Caleb half knew, all of them come north in the spring after the decree opened the gravels. One of the boys was rocking the cradle. The man bailing was one of the Álamos men. When he saw Caleb come down off the bank he stopped with the bucket full and stood holding it, and did not say anything, and let the water in the hole come back round his boots.
+
+Quiroz was at the foot of the riffles with a horn spoon. He had scraped up a spoonful of what they held and was washing it in the race, a dip and a turn and a dip, tipping the light stuff over the lip until there was only black sand in the bottom of the horn. Then he tilted it slowly, and the black sand went off the edge a little at a time, and a thread of yellow stayed. He looked at it, and then he looked up.
 
 "Don Caleb."
 
 "Mateo."
 
-They talked about the water dropping, and the dam that would go out in the first rain, and the price of flour at the ford. Then Quiroz put the spoon down and wiped his hands on his trousers and took something out of his shirt. It was folded in a piece of oilcloth. He unfolded the oilcloth and then the paper inside it.
+The man from Álamos threw his water and bent for the next.
+
+They talked about the water dropping, and the dam that would go out in the first rain, and the price of flour at the ford. There were two men from Hermosillo at the lower ford, Quiroz said, who had found good gravel and were working it for an American now, and gave him half of what they washed so that nobody would run them off it. His boys had walked past them in April on their way to the recorder. Then Quiroz put the spoon down and wiped his hands on his trousers and took something out of his shirt. It was folded in a piece of oilcloth. He unfolded the oilcloth and then the paper inside it.
 
 It was his license. Caleb had seen a few hundred of them at Sutter's desk. This one was worn soft at the folds already. It was printed in two columns, Spanish and English, with his name written in, Mateo Quiroz of Álamos, and the date of his landing paper, the first week of the decree. Under that were the two figures in print, in both languages, two dollars a month and four.
 
@@ -141,16 +145,16 @@ Quiroz put his thumb on the four.
 
 He said it once, plainly, the way he said what a pan had shown. Then he folded the paper along its folds and the oilcloth round it and put it back inside his shirt.
 
-Caleb did not say anything. He had his own paper in his saddlebag, the district book's copy of his claim with his name on it and no license fee at all, because he had sworn the Republic's oath on the Fourth of July in 'forty-six. Downriver on the Mokelumne there were Americans who had taken Sonorans into their companies to work for half the gold, and kept the other half, and called it protection. He knew that. Quiroz was not one of those. His cousins' boys were on the book in their own names, and nobody could jump them and keep the ground. That was true too.
+Caleb did not say anything. He had his own paper in his saddlebag, the district book's copy of his claim with his name on it and no license fee at all, because he had sworn the Republic's oath on the Fourth of July in 'forty-six.
 
-But it was not his to say. He had asked once to stand level with this man, at a bench in Carquinez, and Elias had given it to him. He could not give Quiroz anything. The man who could was in Monterey, and what he gave came up the river on printed paper, and Caleb had not seen him since March.
+It was not his to say. He had asked once to stand level with this man, at a bench in Carquinez, and Elias had given it to him. He could not give Quiroz anything. The man who could was in Monterey, and what he gave came up the river on printed paper, and Caleb had not seen him since March.
 
 Quiroz picked up the horn spoon again. One of the boys called something to him about the water, and he answered, and bent to the riffles, and after a while Caleb went back to his own end of the claim and his own shovel.
 
 § the-tuolumne · elias · 1849-09
 <!--
 where: the American Camp on Woods Creek, a branch of the Tuolumne
-present: CT-ELIAS, the county recorder, the camp's chairman (sits very straight behind the sluice board), the camp's clerk (writes the figures down as fast as they come), the man in the clean shirt who puts the camp's case (the only clean shirt on the flat), Abner Stebbins who moves the resolution (two finger joints gone), the Tuolumne miners
+present: CT-ELIAS, the county recorder, the camp's chairman (sits very straight behind the sluice board), the camp's clerk (writes the figures down as fast as they come), the man in the clean shirt who puts the camp's case (the only clean shirt on the flat), Abner Stebbins who moves the resolution (two finger joints gone, sunburned to the collar), the Tuolumne miners
 mentioned: the State Assay Office, the county board, the Assembly
 turn: Americans who cannot vote until 1851 get their names in print, and Elias takes their motion as the Republic's own.
 synopsis: Elias walks into the American Camp's miners' meeting in session and asks the chair for the floor. A man in a clean shirt puts the camp's case through the chair: four dollars a month to a government they never elected, the Sonorans up the creek paying two, and the ballot not until 1851. Elias answers the license with its own logic, concedes the vote and gives its date, and lays out the county's receipts, the half kept in the county and what it will build. Abner Stebbins moves that if the Republic prints what it took it prints who paid it; the man in the clean shirt seconds; Elias says yes and asks for a fair copy for the head of the first list.
@@ -168,7 +172,7 @@ status: drafted
 
 The board had been laid across two stumps at the top of the flat, and the man behind it was gray-bearded and sat very straight, with a clerk at the end of it keeping the minutes. The American Camp on Woods Creek had been in meeting since noon. Sixty or seventy men sat on the slope below the tents or stood at the back with their arms folded, Americans of that year's emigration, by Panama or over the plains, who had the look of men who had been told something on the way out that the country had not delivered, and they had watched Elias and the county recorder walk the whole length of the flat without one of them getting up.
 
-Elias took the floor. He opened his saddlebag, took out the county's book of license receipts and the recorder's abstract, and laid them on the board with a stone on them because the wind was coming up the creek. Before he had straightened, a man on the front bench was on his feet, the only man on the flat in a clean shirt.
+Elias took the floor. He opened his saddlebag, took out the county's book of license receipts and the recorder's abstract, and laid them on the board under a stone to keep the cool wind coming up the creek from dispersing them. Before he had straightened, a man on the front bench was on his feet, the only man on the flat in a clean shirt.
 
 "Mr. Chairman." The chairman nodded to him, and he spoke to the chair and not to Elias. "I'd like the Director to answer this meeting one thing. We pay four dollars a month to a government we had no hand in electing, under a law its Assembly passed before most of us were in the country. Up the creek at the Sonoran camp they pay two, and we're told to wait till fifty-one for a ballot. Where I come from they fought a war over a smaller tax than that."
 
@@ -186,7 +190,7 @@ He read them what the county had taken off the creek since April, month by month
 
 He put the stone back on the papers and stood where he was. He had not told them to be patient, and he had not told them they were lucky.
 
-A man at the end of the second bench got up. The first joint was gone from two fingers of the hand he rested on the bench in front.
+A man at the end of the second bench got up. He was forty or so and sunburned to the collar, and the first joint was gone from two fingers of the hand he rested on the bench in front.
 
 "Totals are cheap," he said, in a flat Yankee voice that did not carry far and did not need to. "Any clerk in Monterey can print a figure. I move this camp resolve that if the Republic prints what it took off us, it prints who paid it, every man's name, in the same paper. Then a man can check his own receipt against the column." He looked along the benches, and then at Elias. "And Monterey can see how many of us there are on this creek."
 

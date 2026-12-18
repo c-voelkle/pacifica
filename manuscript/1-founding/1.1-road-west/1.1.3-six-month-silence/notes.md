@@ -580,3 +580,13 @@ Lint over 1.1.3: none over the caps. Section voices: Elias 8.8% over forty words
 - **The lint's cap** is the same physique word on at most two characters a section; "lean" twice in 1.1.3 passes. "Twenty years older than" no longer counts as a rounded age.
 - **The register** takes physical particulars. Common physique words in a tag no longer draw a warning; they simply do not make it distinct.
 - Lint over 1.1.3: none over the caps.
+
+**18 December, 15:06, quirozs-paper, four moves (author), and Abner's physique back**
+1. **The Álamos man reacts.** When Caleb comes down off the bank, the bailer stops with the bucket full and lets the water come back round his boots. He does not greet Caleb, the American who sits at Sutter's desk with the license books. Then Quiroz says "Don Caleb", and the man throws his water.
+2. **The half-for-protection is Quiroz's.** It moves into the river talk: two men from Hermosillo at the lower ford work their gravel for an American and give him half of what they wash; his boys walked past them in April to the recorder. Caleb's defensive ledger (the downriver Americans, "Quiroz was not one of those", "That was true too") is cut, the passage Pass A flagged. His silence now holds only his fee-free paper, Carquinez and Monterey.
+3. **The canyon's trace.** "The buckeye he could find. Its stump was on the bank, cut off waist-high, and the rest of it was in the dam." Tumu is unnamed.
+4. **The craft.** Quiroz washes a spoonful in the race and tilts the black sand off the horn until a thread of yellow stays, then looks up.
+
+The target is raised to 800 (853 words); Caleb's voice is in band. Abner: "He was forty or so and sunburned to the collar"; "lean" stays out (it would be the section's third).
+
+The author's Doc edit of the-tuolumne (rev 56) is brought into the repo: "under a stone to keep the cool wind coming up the creek from dispersing them". `walkons.toml` ignores common verbs in tags ("come" had collided).
