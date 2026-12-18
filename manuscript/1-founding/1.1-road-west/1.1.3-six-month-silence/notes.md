@@ -590,3 +590,53 @@ Lint over 1.1.3: none over the caps. Section voices: Elias 8.8% over forty words
 The target is raised to 800 (853 words); Caleb's voice is in band. Abner: "He was forty or so and sunburned to the collar"; "lean" stays out (it would be the section's third).
 
 The author's Doc edit of the-tuolumne (rev 56) is brought into the repo: "under a stone to keep the cool wind coming up the creek from dispersing them". `walkons.toml` ignores common verbs in tags ("come" had collided).
+
+## Stage 5: checks and review (18 December 2026, from 17:45; the author: "Close 1.1.3 first")
+
+**Scripts.** `outline.py check`, `lint_canon.py` and `lint_walkons.py` are clean. Elias and Caleb are in band; the Chronicler is OUT at 10.8% over forty words against 12–15% (G4 sheet). The cross-section tic report finds "did not answer" rising (1, 3, 5 in 1.1.1–1.1.3), so it and the hat-in-hand gesture are added to `style/tics.toml`.
+
+**Reviews in fresh contexts** (packets in /tmp/s5: no notes, no build lines):
+- Pass A over the whole section, with records;
+- Pass B, the blind reader, over the book so far and then chapters 13–18;
+- a fact audit against research.md and canon, with web checks for real history;
+- the Chronicler referee, with the cards and the finding aid.
+
+**Applied (one consolidated list):**
+- *Facts:*
+  - ch13: the cornet is boiled weak, then strong, then strong again (Mitchell, research), as the sergeant in ch18 fails for not doing. The Battalion is "released from their internment in the spring" (L283).
+  - ch14 navidad: Jalisco's war party "called for war to the end all year" (R10: the open break comes after 2 February). The *Globe* reads the division "once the Senate lifted its secrecy" (the treaty was taken in executive session).
+  - ch15: Pico's Sonorans have washed "since before Placerita" (L297: nothing false to Larkin).
+  - ch16: the Oregon man came "from the Willamette by the pack trail with two horses" (Burnett's first wagons reach the Yuba only on 5 November 1848).
+  - ch18: Kohler was "a jeweler in New York and an alderman of its Sixth Ward" (sourced; Maiden Lane was not), with the rounded age gone.
+- *Brief and canon:*
+  - Judd unnamed (Q10): "The king's minister".
+  - The gazette no longer settles who first said the name: "not the name the queue had begun to give him" (L331).
+  - Ortega is "one of de la Torre's lancers at Olompali", and the wrong-way "came up the wash behind Elias" is cut (unsaid: the slope).
+  - "Ingot" for stamped metal throughout the-window, and "drew the bolt" in the-deed (brief §7).
+  - The landlord bridge says a license is paid "if he is not yet a citizen" (L322: foreign-miner licenses). "The grandmother of the Republic's own President, Pío Pico".
+- *Clarity:*
+  - "Then Pico laid the addendum"; "Elias hammered it thin".
+  - Glosses: "Prince Lot", "the Carquinez yard's launch", "Kohler's boy from the assay office", "his younger brother Marcus", "Abel Stearns's house", "his wife's rancho at San Pablo", Sacramento "the new town at Sutter's embarcadero".
+  - Caleb "had landed at the embarcadero that morning".
+  - The Plutarch unopened "that Caleb had seen".
+  - "customs house" (×2); "Don Elías".
+  - The-arrears opens with Elias making the paymaster count each stack twice.
+- *Echoes:*
+  - "did not answer" ×5 becomes ×2: Tumu's and the-window's stay; the others become "let the question go by", "said nothing to that", "let it lie".
+  - Castro "set two fingers on the deed" (the third flat hand in ch13).
+  - "a long moment" (not "beat").
+  - The second "since before light" is cut.
+  - Laughs: the ridge "came in blowing as hard as the mare", "Lot was laughing"; eli's "the way he had laughed when he was a boy" (ch13 had a laugh since).
+  - The-bridge's "in this archive" is cut (the slot is the-opening-managed's).
+- *Finding aid:* "renegade dragoon" catalogued as a quote, and the silence `fremont-first-paper` entered.
+
+**Not taken:**
+- "Don Guadalupe": established in 1.1.2.
+- Carson's "and I had her stop": I-1's own wording.
+- Ortega's name: a plain name (CR-111 rule 11).
+- "The mines are California's hope": planned, true and evasive.
+- The reins at the Cihuatlán: the planned micro-beat.
+- Sutter's "when Caleb told him": locked ch8.
+- "Elias knew he wore it": close third.
+
+The rest goes to the author on the G4 sheet.

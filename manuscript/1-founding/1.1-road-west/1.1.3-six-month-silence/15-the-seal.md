@@ -24,7 +24,7 @@ note: G1 Q19 (one room and one tension, author's trim 15:52) and the Padrino bea
 status: reviewed
 -->
 
-Elias held the cord tight over the fold while Pico pressed his seal into the wax over the knot, held it there while he counted under his breath, and lifted it clean. Then he laid the addendum on the others in the cabinet, turned the key, and put the key in his waistcoat pocket and patted it, the way another man would pat a watch.
+Elias held the cord tight over the fold while Pico pressed his seal into the wax over the knot, held it there while he counted under his breath, and lifted it clean. Then Pico laid the addendum on the others in the cabinet, turned the key, and put the key in his waistcoat pocket and patted it, the way another man would pat a watch.
 
 "There," he said. "Now it is history."
 
@@ -32,9 +32,9 @@ Two years before, at Santa Barbara, Elias had gone at him with figures before th
 
 The cabinet stood against the wall of the President's room in the upper story of the cuartel, a plain cedar press with a Boston lock, and it held the first secret the Republic had ever kept on paper. Elias's report had gone into it in April: the four claims on the Mokelumne, and the names of the three partners who held them. Pico, Castro and Alvarado had read it at this table. No one else had. This morning's sheets were the spring's: the rich gravels below the bar, the quartz in the hill above it, the ground Mateo and Tumu had shown them when the rains stopped. Elias and Caleb had ridden in from the foothills three days before. Caleb's boots were still red to the ankle with the Mokelumne; when Caleb came in, Pico looked at them once and said nothing about his floor.
 
-From the window Elias saw a courier coming up the outside stair with his bag across his chest, and he went to the door and met him there and took the letter from his hand himself. It was from Alvarado at San Pablo, and he put it inside his coat unread.
+From the window Elias saw a courier coming up the outside stair with his bag across his chest, and he went to the door and met him there and took the letter from his hand himself. It was from Alvarado, at his wife's rancho at San Pablo, and he put it inside his coat unread.
 
-Across the plaza, a heavy man in a dark coat came out of the Custom House with a dispatch case under his arm and stopped to let a cart go by.
+Across the plaza, a heavy man in a dark coat came out of the customs house with a dispatch case under his arm and stopped to let a cart go by.
 
 "That is Larkin," Caleb said. "I ought to go down and shake his hand."
 
@@ -62,7 +62,7 @@ The coffee came. Larkin drank some of his and set the cup down and took a folded
 
 "A curious thing from the valley," he said. "My correspondent on the Cosumnes writes that some Sonorans have been washing in the creeks since the winter rains, and a vaquero or two with them, on the Cosumnes and the Stanislaus. Gold, he says. He says the washings are poor and the men are poor, but they keep at it." He laid the letter down on the table beside the treaty, open, so that anybody might read it. "He wants me to send him spades."
 
-Pico said that the Sonorans had been washing in one creek or another since the time of his grandfather.
+Pico said that the Sonorans had been washing in one creek or another since before Placerita.
 
 The letter lay an arm's length from Elias's hand and he let it lie there at first, and it was a moment before he understood that a man with nothing in that cabinet would have reached for it. He leaned forward then, not quickly.
 
@@ -82,7 +82,7 @@ His eyes went from Elias's face to Pico's and back, and for a moment they were n
 
 Larkin looked at him a moment longer, and let it go. He folded his correspondent's letter and put it back in the case, and he finished his coffee and talked for a while about the packet and about the price of tallow at Callao. Then he made his bow again and went down the stair, slowly, careful of the step.
 
-Elias stood at the window and watched him cross the plaza. Halfway over Larkin stopped, as if he had remembered something, and stood a moment in the sun with the case under his arm. Then he went on toward the Custom House without a glance back at the cuartel.
+Elias stood at the window and watched him cross the plaza. Halfway over Larkin stopped, as if he had remembered something, and stood a moment in the sun with the case under his arm. Then he went on toward the customs house without a glance back at the cuartel.
 
 Behind Elias, Pico put his hand to his waistcoat pocket and kept it there. The cabinet was still locked. The Assembly sat on Thursday.
 
@@ -138,6 +138,6 @@ Elias sat down.
 
 The news of the Colonel had reached him from a trader on the Carquinez road a year before, in a sentence, between the price of mules and word from Sonoma. Now he had it again, and he saw how it had come: a man who could not write had dictated it in Washington to the wife of the officer who held Vallejo under guard at Sutter's Fort, and Vallejo had carried it home in his baggage without knowing what had been kept from him since October. There was nothing in his life now that came to him by the open road. Even this.
 
-The Plutarch lay where it had lain since he came home, on the shelf above the table. He lifted it down and opened it at the back, where his own two lines stood in pencil on the flyleaf, Ortiz and Placerita, and Sutter's thanks lay folded against them where he had put them three years before. He folded Carson's letter once and laid it with Sutter's, and shut the board on both.
+The Plutarch lay where it had lain since he came home, on the shelf above the table. He lifted it down and opened it at the back, where his own two names stood in pencil on the flyleaf, Ortiz and Placerita, and Sutter's thanks lay folded against them where he had put them three years before. He folded Carson's letter once and laid it with Sutter's, and shut the board on both.
 
 Then he pulled the lamp closer and wrote to Carson. He did not take a side on January. He did not know what the Colonel had done in January any more than Carson did, and he would not pretend to know it to a man who had taken the trouble to say he would not. When it was done he read it over once, folded it, and wrote on the outside *C. Carson, Taos, New Mexico*, and sat for a while with the wax stick in his hand before he warmed it at the lamp and sealed it.

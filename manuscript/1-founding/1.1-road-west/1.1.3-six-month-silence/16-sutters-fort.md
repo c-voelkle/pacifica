@@ -23,11 +23,11 @@ note: G1 Q20 (1), loud and crowded; Q3: no Marshall; Q12: the letters to Marcus 
 status: reviewed
 -->
 
-Caleb watched the stamp come down on the desk under the arcade, and come down again, and the line in front of it did not get any shorter. It ran out from the shade across the yard to the gate and through it, and the men in it were shouting. A big Hawaiian off one of the river schooners was shouting at the clerk in his own language. The clerk could not answer him and went on writing. Behind the Hawaiian an Oregon man was explaining to nobody that he had come down by Lassen's road with three wagons and a sick wife. Behind him two Sonorans stood quiet and waited their turn.
+Caleb watched the stamp come down on the desk under the arcade, and come down again, and the line in front of it did not get any shorter. It ran out from the shade across the yard to the gate and through it, and the men in it were shouting. A big Hawaiian off one of the river schooners was shouting at the clerk in his own language. The clerk could not answer him and went on writing. Behind the Hawaiian an Oregon man was explaining to nobody that he had come down from the Willamette by the pack trail with two horses and a sick wife. Behind him two Sonorans stood quiet and waited their turn.
 
 He sat on the edge of the well with the new license books on his knees. He had known since spring that this day was coming, and all the way up the river he had tried to think what he would say to Sutter when it did, and found nothing better than yes.
 
-He had come up from Carquinez that morning with a strongbox for the room behind the desk and the second set of books, because the first was full and Elias had asked him to bring them. The decree was nine days old. Two days after it the first teams came in off the Bear River road, and by the fifth the yard was full. Mostly they were the year's overland people, down out of the mountains in September knowing nothing, and Oregon men off the northern trail. There were Hawaiians off the river boats and Sonorans who had walked up from the south with their wooden pans on their backs, and valley people Caleb had known for four years and never once seen stand in a line for anything. Word went up and down the valley from one rancho to the next, with every vaquero on the road and every boat on the river.
+He had landed at the embarcadero that morning, up from Carquinez with a strongbox for the room behind the desk and the second set of books, because the first was full and Elias had asked him to bring them. The decree was nine days old. Two days after it the first teams came in off the Bear River road, and by the fifth the yard was full. Mostly they were the year's overland people, down out of the mountains in September knowing nothing, and Oregon men off the northern trail. There were Hawaiians off the river boats and Sonorans who had walked up from the south with their wooden pans on their backs, and valley people Caleb had known for four years and never once seen stand in a line for anything. Word went up and down the valley from one rancho to the next, with every vaquero on the road and every boat on the river.
 
 A man came away from the desk with his paper. He was a lean young man in a hickory shirt and he had a cut on his chin from shaving. He held the paper up over his head like a ticket at a fair.
 
@@ -37,7 +37,7 @@ Somebody cheered him. Somebody else told him to get out of the gate.
 
 The paper had his name on it, and the day, and the station. It said what law he would live under, and that he had read it or had it read to him. Without it there was no license, and without a license there was no claim. Caleb had watched the clerk read it aloud forty times since morning, in English and in bad Spanish. The Hawaiian had not had it read to him yet. He was still shouting.
 
-Caleb had written to his brother Marcus, a lieutenant in the American army, and to Henry Pruett, who had marched beside him on the Jornada, the week the decree came out. He had written the same two lines to each. The gravels were open. The register was honest.
+Caleb had written to his younger brother Marcus, a lieutenant in the American army, and to Henry Pruett, who had marched beside him on the Jornada, the week the decree came out. He had written the same two lines to each. The gravels were open. The register was honest.
 
 Sutter came out of his office at noon in his blue coat. He stood at the top of the step with his thumbs in his waistcoat and looked over the yard. Then he saw Caleb by the well and came down through the crowd toward him, nodding left and right as if they were his guests.
 
@@ -55,11 +55,11 @@ Sutter sat down on the well beside him. He was a little out of breath.
 
 "Yes."
 
-Sutter looked at him. Sutter's face had gone red over the collar, the way it went when one of his men talked back or a creditor wrote twice. It was not the face of a man who had been cheated of gold. It was the other thing. Caleb had seen it on him in the spring of 'forty-five, at Stearns's house in Los Angeles, when Caleb told him who had spoken for him.
+Sutter looked at him. Sutter's face had gone red over the collar, the way it went when one of his men talked back or a creditor wrote twice. It was not the face of a man who had been cheated of gold. It was the other thing. Caleb had seen it on him in the spring of 'forty-five, at Abel Stearns's house in Los Angeles, when Caleb told him who had spoken for him.
 
 "In 'forty-six I carried Vallejo's letter out of this fort under the guard's nose," Sutter said. "For your Mr. Thorne. I could have been shot for it. And he did not trust me with a creek."
 
-Caleb did not answer. He thought of the side door in Monterey, and let it go. It was all true.
+Caleb said nothing to that. He thought of the side door in Monterey, and let it go. It was all true.
 
 Sutter looked away from him then, across the yard, and Caleb looked where he was looking. The line ran out through the gate. Nobody in it was camped in his fields. They were standing in his yard in the sun, in a line, waiting for a clerk to read them a paper, and every one of them would buy flour from his store on the way out, and some of them would buy a mule, and a few of them would buy two. The government paid him for the yard and the desk and the room behind it, in coin, under contract, on the first of every month.
 

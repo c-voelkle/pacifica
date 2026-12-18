@@ -927,6 +927,10 @@ held = ""
 differs = "History's record (Senate Ex. Doc. 33, 1848) is about a different California; never quote it for Pacifica's."
 canon = ["CR-108"]
 
+[[doc.quote]]
+text = "renegade dragoon"
+first = "14-queretaro.md, london-and-washington"
+
 [[doc]]
 id = "buchanan-note-vallejo-1848"
 title = "Buchanan's note, in his own hand, of Vallejo's refusal to testify"
@@ -1325,3 +1329,10 @@ id = "ward-death"
 question = "Who killed Noe Kaʻanoe Ward?"
 canon = "L1015 (\"the Chronicler can prove none guilty\")"
 witnesses = []
+
+[[silence]]
+id = "fremont-first-paper"
+question = "Why did Frémont never file a first paper (a declaration of intention) for the citizenship that would have let him hold the Mariposa's gold?"
+canon = "1.1.3 the-landlord (\"no paper I have found says why\"); Stage 5 referee, 18 December 2026"
+witnesses = ["colorado-post-register", "carson-dictated-account-1856"]
+
