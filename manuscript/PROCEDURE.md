@@ -24,7 +24,8 @@ The author reads at each gate in a review doc generated from the repository; at 
 3. **The handover** from the previous section: open threads due here (`outline.py threads`), what the POV characters know and carry.
 4. **Voices and layers:** the profiles in `style/voices/`, and the layer rules (the Chronicler renders only what a source gives him; sensory detail lives in POV scenes).
 5. **Conventions:** US spelling, the house names, and the names this section needs settled once.
-6. **Open questions:** every canon gap or tension the section touches, each with a recommendation. The author decides them at G1; nothing open goes into Stage 2.
+6. **The Chronicler thread:** the section's historical research question, the non-overlapping sub-question each Chronicler passage answers, and its rotation plan for dialectics and scale anchors (see "Chronicler passages (v4.1)" below).
+7. **Open questions:** every canon gap or tension the section touches, each with a recommendation. The author decides them at G1; nothing open goes into Stage 2.
 
 ## Stage 2: scene records
 
@@ -36,6 +37,7 @@ The whole section is written as stubs before any prose: chapter files holding on
    - `build`: where the scene enters, its two or three concrete particulars, and where it stops (mid-motion if it can);
    - `unsaid`: the one thing the scene must never state aloud. The drafter keeps it off the page and the Stage 5 reviewer checks for leaks;
    - `weight`: `set-piece`, `scene` or `bridge`, which sets how deep Stage 3 goes.
+   Chronicler scenes (`layer: chronicler`) are designed as short historical essays answering a research question rather than compressed synopses; alongside their standard scene record, each carries a v4.1 Chronicler design sheet (held in `brief.md` / `research.md` and the Stage 4 drafting packet so `outline.py check` stays clean).
 4. **Machine checks:** `outline.py check` (it warns on a stub without `build`, `unsaid` or `weight`, and a chapter in stubs without `mode`), the spine measure in `report`, `prune`, `threads`.
 5. **A fresh-context outline review** by a separate reviewer: canon consistency, whether every scene turns something, repeated reveals, POV balance.
 6. **G2.** If the last chapter runs long, the Chronicler compresses it; a section's boundaries do not move without the author.
@@ -60,7 +62,7 @@ Scenes are drafted in reading order, each continuing from the text before it, ne
    - **the entry bridge:** one sentence saying how the POV character got from the end of the previous scene to the start of this one (place, time, job, motive). If the prose does not carry it, the scene opens with it.
 2. **The drafting rules:**
    - **opener rule:** a paragraph's first sentence hangs on the one before, continuing the action, referring back or starting mid-thought; it never announces what the paragraph will show and is never balanced for effect (`claude/prose-quality-pivot-findings.md`);
-   - **layer rule:** the Chronicler only renders sources; sensory detail belongs to the POV scenes;
+   - **layer rule:** the Chronicler only renders sources; sensory detail belongs to the POV scenes. Chronicler passages follow the v4.1 design sheet and craft rules below;
    - **pantry rule:** two to four particulars that do work in the scene, the rest left on the shelf; nothing invented that the research could have supplied;
    - **unsaid rule:** the record's unsaid line stays unsaid. Characters' own idiom may stand inside the narration;
    - **target band:** a scene's `target` is soft, ±20%. Never cut a first-mention introduction, a POV anchor or a geographic transition to hit a target; a scene that must run past +20% to keep them is flagged to the author, not cut.
@@ -84,11 +86,42 @@ Scenes are drafted in reading order, each continuing from the text before it, ne
 1. **Scripts:** `outline.py check`, `voice_check.py` per section, `lint_canon.py`; a hygiene pass for mechanical tells (dashes, dated words) where a tool for it is at hand, never a gate.
 2. **Cross-section tics:** `tools/prose_audit.py tics` over every drafted section so far, for house formulas that only show across sections (the watch words in `style/tics.toml`, repeated four-word phrases, the short closing sentences). A new formula found here goes into `tics.toml`.
 3. **Fact audit:** every checkable statement in the prose (dates, numbers, places, objects, who was where) is traced to `research.md` or canon; anything untraced is sourced or cut.
-4. **Fresh-context review** (root `AGENTS.md`), Pass A and Pass B as in Stage 4 over the whole section before G4. Pass A: a separate reviewer gets only the blind packet, meaning the prose, the canon passages it rests on, the rules and the unsaid lines, never the drafting notes. It covers consistency (dates, identities, knowledge, protected mysteries), literary effect (agency, motive, conflict, viewpoint, clarity) and leaks of the unsaid. Every check returns verbatim quotes with a proposed cut or change, or says it searched and found nothing.
-5. **One consolidated fix list,** applied; the scripts run again.
+4. **Chronicler audit (v4.1):** every Chronicler passage passes the reverse-outline test, `was`/`were` ceiling, consecutive participial-opener check, word-budget proportionality check, and scale-anchor/dialectic rotation check (below).
+5. **Fresh-context review** (root `AGENTS.md`), Pass A and Pass B as in Stage 4 over the whole section before G4. Pass A: a separate reviewer gets only the blind packet, meaning the prose, the canon passages it rests on, the rules and the unsaid lines, never the drafting notes. It covers consistency (dates, identities, knowledge, protected mysteries), literary effect (agency, motive, conflict, viewpoint, clarity) and leaks of the unsaid. Every check returns verbatim quotes with a proposed cut or change, or says it searched and found nothing.
+6. **One consolidated fix list,** applied; the scripts run again.
 
 ## Stage 6: the lock
 
 1. **G4:** the author reads the reader edition (`outline.py render --edition reader --section <slug>`) in a Claude Doc (Stage 4, item 7), records in a second tab, and gives decisions in one sheet: accept, reject or change, point by point. The aim is one round of fixes, two at most.
 2. **The lock:** `locked` in each chapter's front matter, the log in `notes.md`.
 3. **Canon follows the chapter, above a threshold.** A canon amendment is filed only when the section introduces a fact, date, name or object that later sections must honor, as one amendment for the section, approved with the lock. Particulars local to one scene stay in the manuscript and `notes.md`.
+
+## Chronicler passages (v4.1)
+
+Chronicler passages are historical essays in miniature, modeled on Henry Adams (*History of the United States*) and disciplined by archival method (adopted 18 December 2026 after blind pilots on `16-sutters-fort.md` and `17-the-coupon.md`). They are never built as chronological fact jugs stuffed from a POV-style synopsis. Each passage answers one specific historical question that serves its section's thread and the book's thesis.
+
+### 1. The Chronicler design sheet (Stages 1–3)
+
+Before drafting any Chronicler passage, settle these fields in plain concrete English (never abstract academic jargon, which leaks into prose):
+
+- **`thread`:** the section's overarching research question and this passage's slot (`n` of `total`).
+- **`dialectic`:** one analytical tension, rotated across bridges with no consecutive repeat — `opposing_forces` | `internal_contradictions` | `competing_priorities` | `determining_factors` | `hidden_meanings` | `before_and_after`.
+- **`question`:** one interpretive *why* or *how* question about human choices.
+- **`plausible_foil`:** what a contemporary actor or naive reader would expect instead. Holds implicit dramatic tension; never stated as a strawman or `[S18]` scholarly-debate cliché.
+- **`answer`:** the hidden causal spine balancing human agency against impersonal constraints. Enacted through prose and juxtaposed evidence; never announced as an explicit thesis or verdict.
+- **`already_dramatized`:** explicit list of facts already shown (or reserved) in adjacent POV scenes, evicted from the bridge to protect its fact budget.
+- **`causal_chain`:** 3–4 active-voice causal claims (one per paragraph), never noun topic bins.
+- **`evidence`:** at most **4 load-bearing documentary anchors** (~100–150 words of breathing room each). Tag each `[workaday | public | private]`, note what the text is *doing* (audience and agenda), and identify which document collides with it.
+- **`scale_anchor`:** one source-grounded concrete anchor, rotated with no consecutive repeat — `artifact` | `ledger` (figures always paired with a contemporary comparator) | `distance` | `lexical` | `roll` (contextualized headcount) | `absence`. Physical Thalassia Archive furniture (shelves, desks, boxes, walls) is capped at **at most 1 in every 3–4 bridges**.
+- **`epistemic_limit`**, **`unsaid`**, and **`stops_on`:** the hard `CR-108-R1` fence (no mind-reading, no unsourced sensory color, no timeline bleed past the scene's date span), what remains unstated, and the concrete documentary beat where the passage stops one beat before explaining its own meaning.
+
+### 2. Chronicler craft and audit gates (Stages 4–5)
+
+Every Chronicler passage must clear both the `chronicler.toml` voice bands and these six craft checks:
+
+1. **Voice bands (`chronicler.toml`):** mean sentence length `21–26` words; `>40w` sentences `12–15%` (never opening a paragraph, never back-to-back, at most 2 per paragraph); `<8w` sentences `6–14%`; `0` semicolons; `0` em dashes or double hyphens; `which` ≤ `5/1k`; US spelling.
+2. **Reverse-outline test:** read the first sentence of each paragraph alone in sequence. Together they must form a continuous, active-voice causal argument with **zero bare date/place openers** (no `"In spring 1849…"`, no `"At Las Mariposas…"`) and **zero direct quotations inside topic sentences**.
+3. **People as subjects and `was`/`were` ceiling:** people (or concrete institutions made of people) carry the main grammatical verbs. Keep `was`/`were` at **≤ 1 per 80 words** (target ≤ 1 per 100 words).
+4. **Syntactic variety:** no consecutive paragraphs may open Sentence 2 with a front-loaded `-ing` participial phrase.
+5. **Hide the scaffolding and dress in black:** zero argument-signposting (`Proof survives`, `appears when one sets`, `demonstrates`, `underscores`, `illustrates`, `reveals`, `[S18]` tells) and zero schema-jargon echoes (`bargain`, `statutory divide`, `fiscal instrument`). Ration `"I"` to 0–1 quiet appearance; never use `"we"`.
+6. **Proportionality, alchemy, and stopping early:** the decisive causal turn gets the largest share of the word budget; turn dry paper into documented human action strictly within `CR-108-R1`, keeping quotations rare and sharp; stop one beat before moralizing or glossing the irony.
