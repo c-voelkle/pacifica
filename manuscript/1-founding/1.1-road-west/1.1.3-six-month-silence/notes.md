@@ -678,3 +678,4 @@ The lock waits for the author's sheet.
    - "Older and thinner … with lines at the mouth" is gone.
    - It now reads: "At fifteen it had been all angles and temper. The angles had come right since, and the cold had put color in it, and he would have turned in any street in the Republic to look at it again before he knew whose it was."
 - The author's Doc edit of the-window (G4 doc, rev 9): the paragraph ends "warm through the wet cloth"; "and he wanted very much to put his finger on the sheet" is cut. Pulled into the repo.
+- 19:10, author: "Nobody laughed" cut from the-window (after the sergeant) and the-tuolumne (after the clean-shirt man's challenge); nothing there was funny for it to answer.
