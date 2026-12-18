@@ -560,4 +560,4 @@ Approved: (1) a lint and (2) a register.
 - The second and the vote are one sentence: "Two men seconded it before the chair could ask, one of them from the front bench, and the ayes carried it across the flat without a voice against it." Elias's yes comes after the vote.
 - Abner is named only at the end ("Abner Stebbins," the man said … "Two b's.").
 - The two walk-on introductions are rewritten. The clean-shirt man is "the only man on the flat in a clean shirt", and "narrow" is gone. Abner is introduced by his fingers alone; "lean and forty or so, sunburned to the collar" is gone.
-- The result is 933 words. Elias is at 3.6% over forty words, mean 16.5.
+- The result is 933 words; "ledger" (twice) and "sum" (watch words) replaced by "minutes", "the figures down" and "a figure". Elias is at 3.6% over forty words, mean 16.5.

@@ -166,7 +166,7 @@ status: drafted
 
 "The chair recognizes the Director of Mines," said the man behind the sluice board, "if he wants the floor."
 
-The board had been laid across two stumps at the top of the flat, and the man behind it was gray-bearded and sat very straight, with a clerk at the end of it writing in a ledger. The American Camp on Woods Creek had been in meeting since noon. Sixty or seventy men sat on the slope below the tents or stood at the back with their arms folded, Americans of that year's emigration, by Panama or over the plains, who had the look of men who had been told something on the way out that the country had not delivered, and they had watched Elias and the county recorder walk the whole length of the flat without one of them getting up.
+The board had been laid across two stumps at the top of the flat, and the man behind it was gray-bearded and sat very straight, with a clerk at the end of it keeping the minutes. The American Camp on Woods Creek had been in meeting since noon. Sixty or seventy men sat on the slope below the tents or stood at the back with their arms folded, Americans of that year's emigration, by Panama or over the plains, who had the look of men who had been told something on the way out that the country had not delivered, and they had watched Elias and the county recorder walk the whole length of the flat without one of them getting up.
 
 Elias took the floor. He opened his saddlebag, took out the county's book of license receipts and the recorder's abstract, and laid them on the board with a stone on them because the wind was coming up the creek. Before he had straightened, a man on the front bench was on his feet, the only man on the flat in a clean shirt.
 
@@ -180,7 +180,7 @@ He sat down. Nobody laughed.
 
 "You're right about the vote." Elias said it plainly, and the flat went quieter than it had been. "Nobody on this creek had a hand in the Assembly that passed the Act. Under the Act you'll have a hand in the next one: a man who landed this year and declares and takes the oath votes in fifty-one. I have a copy in my saddlebag for any man who wants to read it. I can't hand you a ballot before then. It isn't mine to hand." He turned the receipt book round on the board so that the chairman and the front bench could read it. "This is."
 
-He read them what the county had taken off the creek since April, month by month, and where it had gone, and the clerk wrote the figures into the ledger as fast as he read them out. All of it had gone to Monterey.
+He read them what the county had taken off the creek since April, month by month, and where it had gone, and the clerk wrote the figures down as fast as he read them out. All of it had gone to Monterey.
 
 "From this autumn half of it stays in the county," he said. "That is the law. A road from Wood's Crossing to the Stanislaus, a ferry on the Tuolumne, the recorder's office, the circuit judge's salary, the mail. Every quarter the county's receipts and what it spent will be printed, in English and Spanish, and any man here can set the sheet beside this book."
 
@@ -188,7 +188,7 @@ He put the stone back on the papers and stood where he was. He had not told them
 
 A man at the end of the second bench got up. The first joint was gone from two fingers of the hand he rested on the bench in front.
 
-"Totals are cheap," he said, in a flat Yankee voice that did not carry far and did not need to. "Any clerk in Monterey can print a sum. I move this camp resolve that if the Republic prints what it took off us, it prints who paid it, every man's name, in the same paper. Then a man can check his own receipt against the column." He looked along the benches, and then at Elias. "And Monterey can see how many of us there are on this creek."
+"Totals are cheap," he said, in a flat Yankee voice that did not carry far and did not need to. "Any clerk in Monterey can print a figure. I move this camp resolve that if the Republic prints what it took off us, it prints who paid it, every man's name, in the same paper. Then a man can check his own receipt against the column." He looked along the benches, and then at Elias. "And Monterey can see how many of us there are on this creek."
 
 Two men seconded it before the chair could ask, one of them from the front bench, and the ayes carried it across the flat without a voice against it.
 
