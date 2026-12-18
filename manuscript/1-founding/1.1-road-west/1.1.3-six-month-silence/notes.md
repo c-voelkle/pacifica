@@ -494,3 +494,5 @@ Doc (ch17 r1): [Pacifica 1.1.3 · Chapter 17 · The Coupon (r1)](https://claude.
 - **The gazette:** its record sheet is the Claude Doc "Pacifica 1.1.3 · The gazette · record sheet (G2)" (https://claude.ai/artifact/6M4keGaS7HD4YdMCACyQKU), seven decisions open. From the next section on, one record sheet per section.
 
 **Open for the author:** the-bridge names "this archive" outside the section's slot (the initialed copy); london-and-washington carries eight papers in 575 words and the-opening-managed seven in 500 (`chronicler.py cards 1.1.3`).
+
+**12:56, the author's transition** (made in the reading doc, carried into the r1 Doc and the repo): the coupon now ends on the agent making his note; his "They are good for July" and the paragraph of the receipt and the pocketbook are cut, so the Chronicler's "Whether they were good for July" answers Elias's question. In the landlord: "to be sold, mortgaged, inherited, or pledged"; "The citizens are the Naturalization Act's business." **Open:** the pocketbook line planted the agent as a possible source for the state-secrets charge of 1850 (the-coupon's note, L309); 1.1.4's brief has to plant it another way or drop it.
