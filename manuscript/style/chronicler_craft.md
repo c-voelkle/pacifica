@@ -27,6 +27,9 @@ Each Chronicler scene gets a card in its section's `chronicler.toml` before it i
 - **`already_dramatized`.** What the POV scenes around it show or will show. The Chronicler names it at most; he does not tell it again.
 - **`stops_on`.** The paper, line or fact the passage ends on, one beat before it would explain itself.
 - **`exemplars`.** One or two locked Chronicler passages whose register fits the job. They go into the drafting packet.
+- **`waive`, `waive_note`.** A check the author has set aside for this card (`budget`), with why and on whose word.
+
+**Short form and one sheet per section.** A compression bridge or an epigraph up to about 350 words takes the short form: the question and its papers, no separate reading pass. Essays, forensic and frame passages take every layer. However many passages a section has, they share one record sheet at G2 (`chronicler.py sheet <section>`), never a document per passage.
 
 ## 3. Drafting from the packet
 
@@ -47,7 +50,7 @@ A repertoire, not a checklist. A short passage uses two or three; nothing is owe
 7. **Mark a guess as a guess, and grade it** (pp. 337-340): *may have*, *probably*, *must have*, each with its basis, or the choices that lay in front of someone as questions. *"I suspect, and it is only a suspicion, that he learned his first Spanish from the muleteers"* (`the-colonel`). Never an unmarked inner life.
 8. **Say what is missing** (pp. 113-116: the archive keeps the powerful). *"For the two years after that I have stories and no papers."* (`deathbed`); *"of which nothing at all survives"* (`third-winter`).
 9. **Correct the later account** (pp. 21-22, 33-34: history is an argument, and myths grow in its gaps). *"A life of the founder printed at San Francisco in 1889 puts him at the fires anyway, nine years old and watching, because the story wants him there and not because any source does."* (`the-colonel`) The in-world lives, school readers and old men's interviews are in the finding aid so that he answers the same ones each time.
-10. **Look forward with "would later"** (p. 326), and come back. *"In June 1847, when the boy was a man in California on the far side of a war, Christopher Carson … dictated a letter"* (`carsons-letter`).
+10. **Look forward with "would later"** (p. 326), and come back. *"In June 1847, when the boy was a man in California on the far side of a war, Christopher Carson … dictated a letter"* (`carsons-letter`). Years outside a scene's span are welcome for a paper's provenance (the accession card of 1931), for later testimony (Carson dictating in 1856, the Tejano teamster in 1882, the life of 1889), and for a deliberate long echo or a freeze (Puʻuloa, 1922, the founder's grave). They are cut only where they leak into an upcoming scene's tension, steal a reserved canon beat, or deliver a hindsight verdict (author, 18 December 2026).
 11. **Show the road not taken that people saw at the time** (pp. 330-331): "the alternative worlds that people in the past themselves imagined", from their own papers.
 12. **Let the losing side testify** (pp. 30-31, 315-316). Give Frémont, the outfitter or Benton their reasons; "understand what [they] thought [they were] doing in the world." His admiration for the founders does not excuse him from this.
 13. **Use "I" for doubt and for difference** (pp. 366-367): to own a limit, or to set his reading against an earlier one. Never "we" (p. 367: "who is 'we'?"). How often is the author's ear's business, not a quota.
@@ -59,6 +62,7 @@ A repertoire, not a checklist. A short passage uses two or three; nothing is owe
 - **Drawer-label openers** and paragraphs that close like small essays (section 3 above).
 - **Words that shout** (pp. 364-365): *in fact*, *rather*, *reveals*, *a closer look*, *yet*. Schrag does not ban them; he says use them with care. `audit` counts them.
 - **People missing from their own history** (pp. 360-363). Schrag's test, *was* and *were* at no more than one in eighty words, is a reading aid in `audit`, not a gate; Schama's passive for a man who has lost all power (p. 361) is the exception that shows why.
+- **The archive as a citation tag.** "In this archive" is never a bare tag for "I have this paper": it had become one in ten of sixteen passages, five bridges running from `pentecost` to `the-bridge`. The Thalassia Archive shows physically about once a section (the `archive_slot` in the section's `chronicler.toml`), and only where its scale, a material trace or the friction of the search gives evidence that words alone cannot: a shelf the length of a wall, a water stain, an accession card. The 2026 room itself shows only at CR-107's R7 points.
 - **Jargon of the method.** The card's words (lens, foil, collision) stay on the card.
 - **Quoting history's wording for an analogue paper,** or attributing to a `real` paper a line it does not contain. Carson could not write; he dictated.
 
@@ -74,4 +78,4 @@ At Stage 5 a fresh-context referee (Schrag ch. 16: "tough, fair, and encouraging
 6. Does the foil get its due: would the losing side recognise itself?
 7. Does the passage tell again what a POV scene shows?
 
-`python3 tools/chronicler.py audit <section>` prints the material for these questions: each paragraph's opener beside the sentence it follows, the guesses, the "I"s, the quotations and whether the finding aid holds them, the papers the prose names against the card, the years outside the scene's span, the bare numbers and the words that shout. It decides nothing. The author's blind ear decides (the pivot findings, section 7).
+`python3 tools/chronicler.py audit <section>` prints the material for these questions: the passage's sentence rhythm against the voice file, second sentences that open on an -ing participle, every naming of the archive, each paragraph's opener beside the sentence it follows, the guesses, the "I"s, the quotations and whether the finding aid holds them, the papers the prose names against the card, the years outside the scene's span, the bare numbers and the words that shout. It decides nothing. The author's blind ear decides (the pivot findings, section 7).

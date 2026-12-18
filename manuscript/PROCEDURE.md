@@ -112,8 +112,10 @@ Adopted on [date, at the author's decision]; it replaces v4.1 of 18 December 202
 | 5. The whole | Stage 5, G4 | the passages with the section, and alone; the movement's alone at its end | `audit`, `thread` |
 | 6. The lock | Stage 6 | the cited papers become canon | the finding aid |
 
-1. **Scale.** An epigraph or a bridge under about 200 words takes the short form: the question and one or two papers on the sheet. An essay, a forensic passage or a frame passage takes every layer in full.
-2. **Research and invention are kept apart.** On the sheet a `real` or `analogue` paper is checked against its source by Claude; an `in-world` paper is the author's to decide.
-3. **The finding aid** (`archive/finding_aid.toml`) holds every paper once for the book, with its standing (`real`, `analogue`, `in-world`), any printed wording, and the silences no paper settles. `chronicler.py catalog` checks it and maps every scene's `cites` to it.
-4. **The referee** checks the record (the seven questions at the foot of the sheet), the reading (Stage 3) and the passage (Stage 5, item 4). Prose is judged by the author's blind ear (`claude/prose-quality-pivot-findings.md`), not by counts.
-5. **After the draft,** the scene's `cites` is updated, and every new paper or new wording goes into the finding aid.
+1. **Scale.** An epigraph or a compression bridge up to about 350 words takes the short form: its question and its papers on the sheet, no separate reading pass. An essay, a forensic passage or a frame passage takes every layer in full. A section has one record sheet at G2, whatever the number of its passages, never a document per passage.
+2. **The archive's slot.** The section's `chronicler.toml` names the one passage where the Thalassia Archive may show physically (`archive_slot`); elsewhere "in this archive" is not used as a citation tag (`style/chronicler_craft.md`, section 5).
+3. **Research and invention are kept apart.** On the sheet a `real` or `analogue` paper is checked against its source by Claude; an `in-world` paper is the author's to decide.
+4. **The finding aid** (`archive/finding_aid.toml`) holds every paper once for the book, with its standing (`real`, `analogue`, `in-world`), any printed wording, and the silences no paper settles. `chronicler.py catalog` checks it and maps every scene's `cites` to it.
+5. **The referee** checks the record (the seven questions at the foot of the sheet), the reading (Stage 3) and the passage (Stage 5, item 4). Prose is judged by the author's blind ear (`claude/prose-quality-pivot-findings.md`), not by counts.
+6. **After the draft,** the scene's `cites` is updated, and every new paper or new wording goes into the finding aid.
+7. **Years outside a scene's span** are welcome for a paper's provenance, later testimony, or a deliberate echo or freeze; they are cut only where they leak into an upcoming scene's tension, steal a reserved canon beat, or deliver a hindsight verdict (author, 18 December 2026).

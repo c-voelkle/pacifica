@@ -61,6 +61,10 @@ YEAR = re.compile(r"\b(1[5-9]\d\d|20\d\d)\b")
 MONEY = re.compile(r"(\$|£|\b\d[\d,.]*\b|\b(dollars?|pounds?|pesos?|reales|shillings?|percent|"
                    r"hundred|thousand|million)\b)", re.I)
 QUOTE = re.compile(r"[\"“]([^\"”]{8,}?)[\"”]")
+ARCHIVE = re.compile(r"\b(this archive|Thalassia Archive|reading room)\b", re.I)
+ING = re.compile(r"^[\"“‘(]?([A-Z][a-z]+ing)\b")
+NOT_PARTICIPLES = {"During", "Nothing", "Something", "Everything", "Anything", "King", "Spring", "Morning",
+                   "Evening", "Sterling", "Wyoming", "Bring", "Thing", "Wing", "Ring", "Sing", "Ceiling"}
 ABBR = re.compile(r"\b(Mr|Mrs|Dr|St|Ft|Gen|Col|Capt|Lt|No|vol|ed|eds|pp|p|[A-Z])\.")
 
 
@@ -212,17 +216,21 @@ class Book:
         hits = [s for s in self.order if s.id == slug]
         return hits[0] if hits else None
 
-    def cards(self, sec, findings: list) -> dict:
+    def sidecar(self, sec, findings: list) -> dict:
+        """The section's chronicler.toml: its cards, and section keys such as archive_slot."""
         if sec.dir is None:
             return {}
         path = sec.dir / "chronicler.toml"
         if not path.exists():
             return {}
         try:
-            return tomllib.loads(path.read_text(encoding="utf-8")).get("card", {})
+            return tomllib.loads(path.read_text(encoding="utf-8"))
         except tomllib.TOMLDecodeError as e:
             findings.append(("error", str(path), str(e)))
             return {}
+
+    def cards(self, sec, findings: list) -> dict:
+        return self.sidecar(sec, findings).get("card", {})
 
 
 def cites(scene) -> list:
@@ -319,7 +327,10 @@ def check_cards(book: Book, sec, findings: list) -> dict:
             if x not in sil:
                 findings.append(("error", where, f"silence '{x}' is not in the finding aid"))
         n, t = len(card.get("docs", [])), target(s)
-        if t:
+        waived = set(card.get("waive", []))
+        if waived and not card.get("waive_note"):
+            findings.append(("warning", where, "a waiver says why and on whose word ('waive_note')"))
+        if t and "budget" not in waived:
             room = max(1, round(t / WORDS_PER_PAPER))
             if n > room:
                 findings.append(("warning", where, f"{n} papers in play for a {t}-word target "
@@ -519,13 +530,77 @@ def year_range(scene):
     return scene.start[0], (scene.end[0] if scene.end else 9999)
 
 
-def audit_scene(book: Book, scene, card: dict) -> list:
+def rhythm(text: str, targets: dict) -> list:
+    """The voice file's sentence rhythm for one passage: a reading aid; the bands are the section's."""
+    paras = [sentences(p) for p in paragraphs(text)]
+    lens = [[len(s.split()) for s in ss] for ss in paras]
+    flat = [n for ls in lens for n in ls]
+    if not flat:
+        return []
+    w = sum(flat)
+
+    def band(key, value, fmt="{:.0f}", unit=""):
+        b = targets.get(key)
+        return fmt.format(value) + unit + (f" (band {b[0]}-{b[1]}{unit})" if b else "")
+
+    over = sum(n > 40 for n in flat)
+    line = (f"**Rhythm:** {len(flat)} sentences; mean length {band('sent_len_mean', w / len(flat), '{:.1f}')}; "
+            f"over 40 words {band('share_sent_over_40w_%', 100 * over / len(flat), unit='%')}; "
+            f"under 8 words {band('share_sent_under_8w_%', 100 * sum(n < 8 for n in flat) / len(flat), unit='%')}; "
+            f"semicolons per 1,000 words {band('semicolons_per_1k', 1000 * text.count(';') / w, '{:.1f}')}. "
+            "One passage moves these a lot; the bands are the section's (voice_check.py).")
+    flags = []
+    for i, ls in enumerate(lens, 1):
+        if ls and ls[0] > 40:
+            flags.append(f"paragraph {i} opens on a {ls[0]}-word sentence")
+        if any(a > 40 and b > 40 for a, b in zip(ls, ls[1:])):
+            flags.append(f"paragraph {i} has two long sentences back to back")
+        if sum(n > 40 for n in ls) > 2:
+            flags.append(f"paragraph {i} has {sum(n > 40 for n in ls)} long sentences")
+    out = [line]
+    if flags:
+        out.append("- " + "; ".join(flags))
+    return out + [""]
+
+
+def second_ing(text: str) -> list:
+    """Paragraphs whose second sentence opens on an -ing participle; consecutive ones flagged."""
+    hits = []
+    for i, p in enumerate(paragraphs(text), 1):
+        ss = sentences(p)
+        m = ING.match(ss[1]) if len(ss) > 1 else None
+        if m and m.group(1) not in NOT_PARTICIPLES:
+            hits.append((i, ss[1]))
+    out = [f"**Second sentences opening on -ing:** {len(hits)}"]
+    runs = [f"{a[0]} and {b[0]}" for a, b in zip(hits, hits[1:]) if b[0] == a[0] + 1]
+    if runs:
+        out[0] += f" (consecutive: paragraphs {', '.join(runs)})"
+    out += [f"- {i}: {s[:160]}" for i, s in hits]
+    return out + [""]
+
+
+def archive_mentions(text: str) -> list:
+    return [s for s in sentences(text) if ARCHIVE.search(s)]
+
+
+def audit_scene(book: Book, scene, card: dict, slot=None) -> list:
     docs = book.aid["docs"]
     prose = scene.prose
     own = "\n".join(ln for ln in prose.split("\n") if not ln.startswith(">"))  # his words, not his sources'
     sents = sentences(own)
     w = words(prose)
     out = [f"### {scene.ref} · {w} words" + (f" (target {target(scene)})" if target(scene) else ""), ""]
+    out += rhythm(own, book.voices.get(scene.voice, {}).get("targets", {}))
+    out += second_ing(own)
+    arch = archive_mentions(own)
+    note = ""
+    if arch and slot and slot != scene.id:
+        note = f" (the section's archive slot is `{slot}`)"
+    elif arch and not slot:
+        note = " (no archive_slot set for this section)"
+    out.append(f"**The archive named:** {len(arch)}{note}. Never a bare citation tag; at most about once a "
+               "section, where its scale, a material trace or friction gives evidence words alone cannot.")
+    out += [f"- {s[:200]}" for s in arch] + [""]
     # Openers: each paragraph's first sentence beside the sentence it follows.
     idx = book.order.index(scene)
     prev_text = next((s.prose for s in reversed(book.order[:idx]) if s.prose.strip()), "")
@@ -586,7 +661,9 @@ def audit_scene(book: Book, scene, card: dict) -> list:
     yr = year_range(scene)
     if yr:
         far = [s for s in sents if any(not yr[0] <= int(y) <= yr[1] for y in YEAR.findall(s))]
-        out.append(f"**Years outside the scene's span {scene.when_raw}:** {len(far)} (a marked look forward or back, or a slip?)")
+        out.append(f"**Years outside the scene's span {scene.when_raw}:** {len(far)}. Welcome for provenance, later "
+                   "testimony, or a deliberate echo or freeze; cut only where one leaks an upcoming scene's tension, "
+                   "steals a reserved beat or gives a hindsight verdict.")
         for s in far:
             out.append(f"- {s[:200]}")
         out.append("")
@@ -611,6 +688,7 @@ def cmd_audit(book: Book, key: str, slug: str | None) -> int:
         return 1
     findings = []
     cards = check_cards(book, sec, findings)
+    slot = book.sidecar(sec, findings).get("archive_slot")
     scenes = [s for s in book.chronicler_scenes(sec) if s.prose.strip() and (slug is None or s.id == slug)]
     if not scenes:
         print("no drafted Chronicler scene to audit")
@@ -618,7 +696,7 @@ def cmd_audit(book: Book, key: str, slug: str | None) -> int:
     print(f"## Chronicler audit: {sec.label}\n")
     print("Material for the referee (manuscript/style/chronicler_craft.md, section 6). It decides nothing.\n")
     for s in scenes:
-        print("\n".join(audit_scene(book, s, cards.get(s.id, {}))))
+        print("\n".join(audit_scene(book, s, cards.get(s.id, {}), slot)))
     return 0
 
 
@@ -718,15 +796,20 @@ def cmd_thread(book: Book, key: str) -> int:
     print(f"# The Chronicler alone: {key}\n")
     print("Read straight through, as a short history. Drift shows here: summary creeping in, a phrase "
           "coming back, the same opening move twice running.\n")
-    total = 0
+    total, tally = 0, []
     for sec in secs:
+        named = 0
         for s in book.chronicler_scenes(sec):
             if not s.prose.strip():
                 print(f"## {s.ref} ({s.when_raw}): not drafted\n")
                 continue
             total += s.words
-            print(f"## {s.ref} ({s.when_raw}, {s.words} words)\n\n{s.prose.strip()}\n")
-    print(f"*{total} words of the Chronicler.*")
+            n = len(archive_mentions(s.prose))
+            named += n
+            print(f"## {s.ref} ({s.when_raw}, {s.words} words{f', the archive named {n}x' if n else ''})\n\n"
+                  f"{s.prose.strip()}\n")
+        tally.append(f"{sec.number} {named}")
+    print(f"*{total} words of the Chronicler. The archive named, by section: {', '.join(tally)}.*")
     return 0
 
 

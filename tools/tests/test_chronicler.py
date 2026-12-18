@@ -233,6 +233,43 @@ class AuditTest(unittest.TestCase):
         self.assertEqual(chronicler.sentences("John C. Frémont came. He left."), ["John C. Frémont came.", "He left."])
 
 
+class ReadingAidsTest(unittest.TestCase):
+    TARGETS = {"share_sent_over_40w_%": [12, 15], "sent_len_mean": [21, 26]}
+
+    def test_rhythm_flags_a_long_opener_and_back_to_back(self):
+        long = "Word " + " ".join(["word"] * 41) + "."
+        text = f"{long} {long} Short one.\n\nA plain second paragraph here."
+        out = "\n".join(chronicler.rhythm(text, self.TARGETS))
+        self.assertIn("4 sentences", out)
+        self.assertIn("over 40 words 50% (band 12-15%)", out)
+        self.assertIn("paragraph 1 opens on a 42-word sentence", out)
+        self.assertIn("paragraph 1 has two long sentences back to back", out)
+
+    def test_second_sentence_ing_runs(self):
+        text = ("He came. Keeping the ledger, he wrote.\n\nShe went. Serving the court, she read.\n\n"
+                "They stayed. During the winter, nothing.")
+        out = "\n".join(chronicler.second_ing(text))
+        self.assertIn("**Second sentences opening on -ing:** 2 (consecutive: paragraphs 1 and 2)", out)
+        self.assertNotIn("During", out)
+
+    def test_archive_slot(self):
+        ch = CHAPTER.replace("I cannot choose.", "The return is in this archive.")
+        book = build(chapter=ch)
+        out = "\n".join(chronicler.audit_scene(book, book.scene("note"), {}, slot="other"))
+        self.assertIn("**The archive named:** 1 (the section's archive slot is `other`)", out)
+        out = "\n".join(chronicler.audit_scene(book, book.scene("note"), {}, slot="note"))
+        self.assertIn("**The archive named:** 1.", out)
+
+    def test_budget_waiver_needs_a_note(self):
+        cards = CARDS.replace('exemplars = ["crossing"]', 'exemplars = ["crossing"]\nwaive = ["budget"]')
+        book = build(cards=cards)
+        findings = []
+        chronicler.check_cards(book, book.section("sec"), findings)
+        msgs = " | ".join(m for _, _, m in findings)
+        self.assertNotIn("papers in play", msgs)
+        self.assertIn("a waiver says why", msgs)
+
+
 class SheetAndThreadTest(unittest.TestCase):
     def test_sheet_lists_the_record_and_what_is_open(self):
         book = build()

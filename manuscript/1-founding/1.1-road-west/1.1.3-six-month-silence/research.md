@@ -11,17 +11,19 @@ Stage 3 of `manuscript/PROCEDURE.md`, begun 16 December 2026 after G2 (17:21); v
 
 **The sources and their standing**
 
-- **Real texts** (the drafter may lean on them; the Chronicler may cite them):
+- **Real texts** (they read the same in Pacifica: the drafter may lean on them, and the Chronicler may cite them):
+  - J. Mitchell, *Manual of Practical Assaying* (London, 1846; checked in the second edition, 1854): the balance and weights, pp. 67–76; cupellation, pp. 367–370; the assay of gold, ch. XXI, pp. 446–463. The methods are the French Mint's of the 1830s (Vauquelin, D'Arcet, Chaudet, Gay-Lussac) and stand for 1849; the second edition's California asides (p. 73, p. 450) are of 1854 and stay out of the prose;
+  - the Royal Mail Steam Packet Company's route books (National Maritime Museum, RMS/37);
+- **Analogues** (our world's version of a paper whose Pacifican text differs after 1846, `standing = "analogue"` in `archive/finding_aid.toml`; added 18 December 2026 on the author's decision): the drafter leans on them for particulars; the Chronicler cites Pacifica's version and never quotes our world's wording, and Carson's dictated account of 1856 belongs here too:
   - Bancroft, *History of California* V (1886) and VI (1888) (VI checked: the map "The Gold Region in 1848", pp. 68–69; mining processes, pp. 88–89; the price of dust, ch. VI);
   - Bayard Taylor, *Eldorado* (1850), ch. IX, "The Diggings on Mokelumne River" (checked; the edition is an EPUB without page numbers, so chapters are cited);
   - Polk, *The Diary of a President*, ed. Nevins (1929) (checked), and the Fourth Annual Message, 5 December 1848;
   - the record of Frémont's court-martial (Senate Ex. Doc. 33, 30th Cong., 1st Sess., 1848), and Frémont's *Defence* (January 1848);
   - Hammond, ed., *The Larkin Papers* VII (1960) (checked: Larkin to Buchanan, San Francisco, 1 June 1848, endorsed "Rec'd. 13 Sept. 48"; Monterey, 28 June 1848, p. 301; his June letters, pp. 289–301);
-  - J. Mitchell, *Manual of Practical Assaying* (London, 1846; checked in the second edition, 1854): the balance and weights, pp. 67–76; cupellation, pp. 367–370; the assay of gold, ch. XXI, pp. 446–463. The methods are the French Mint's of the 1830s (Vauquelin, D'Arcet, Chaudet, Gay-Lussac) and stand for 1849; the second edition's California asides (p. 73, p. 450) are of 1854 and stay out of the prose;
   - *The Journal of Prince Alexander Liholiho* (ed. Adler, 1967) (checked: chronology, pp. xv–xvi; the San Francisco entries, pp. 3–8);
   - Tyler, *A Concise History of the Mormon Battalion* (1881) (checked: ch. XLI, the men who returned to California to work the winter of 1847–48);
+- **For the drafter only** (our world's later scholarship and reference works; they do not exist in the Chronicler's 2026):
   - Levy, "Eastern Miwok", *Handbook of North American Indians* 8 (1978), pp. 398–413 (checked);
-  - the Royal Mail Steam Packet Company's route books (National Maritime Museum, RMS/37);
   - Kohler's ingots of 1850 (Kagin, *Private Gold Coins and Patterns*), for the stamp's form.
 - **The Republic's own papers** (in-world; they exist only in Pacifica): the Convention of Querétaro; Hartnell's London letters; the executive registry and its confidential report (sealed April 1848, unsealed 1850); the district claim book; the mining decree of October 1848; the Naturalization Act and the Mining Law of 1849; the gazette's first number; the San Francisco harbor register. Their forms must match real documents of the period; their contents are canon's.
 
