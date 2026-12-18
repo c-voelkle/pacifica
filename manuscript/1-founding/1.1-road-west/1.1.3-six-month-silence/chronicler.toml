@@ -35,15 +35,17 @@ lens = "hidden-meanings"
 foil = "A young republic's first official paper would print its founder and its story: Olompali, the find, the man the camps were already talking about."
 docs = ["gazette-first-number-1849", "tuolumne-resolution-1849"]
 background = ["mining-law-1849", "sacramento-removal-act-1849"]
-collision = "The gazette prints receipts and names and one line on the Director's pledge; the camps' stories of the Director exist only as talk, and the gazette prints none of them."
-linger = "The one line on the pledge returned uncalled."
-limit = "How the English and Spanish front pages differ is not in canon (Stage 3). The camps' versions of the Director survive in no paper of 1849."
+collision = "The two front pages: the same tables under different leading matter, in English the claim, the court and the date of the vote, in Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar (CR-109 H-7). Neither is false; the Chronicler lays them side by side."
+linger = "The two front pages side by side; the one line on the pledge returned uncalled."
+limit = "Neither page holds the man: no portrait, no Olompali, not the name the queue gave him. Each crowd's coat (H-26) survives in no paper of 1849 (record sheet, decision 5)."
 speculation = "none"
 already_dramatized = [
   "the Tuolumne meeting and Abner spelling his name (chapter 17): the resolution is named, not retold",
   "the pledge of the claims (the-coupon): the line in the gazette pays it off, nothing more",
+  "out of span: the print of Olompali is 'some years later' (CR-108 D-42)",
 ]
-silences = []
+silences = ["ensayador-name"]
 frame = false
 stops_on = "The government's move upriver to Sacramento in December, short."
 exemplars = ["the-passport", "roll-of-deeds"]
+note = "Record sheet for G2, 18 December 2026: the Claude Doc 'Pacifica 1.1.3 · The gazette · record sheet (G2)'. Its seven decisions (the question, where the run survives, the press, the pledge line, each crowd's coat, the Spanish leading matter, the resolution and its mover) are open; the finding aid takes the answers."

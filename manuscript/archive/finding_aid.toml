@@ -1188,11 +1188,11 @@ date = "1849-11/1849-12"
 creator = "the Mines office"
 audience = "the public, in two languages"
 agenda = "to print what the Republic took from the miners and who they are"
-says = "Each county's receipts and spending; the names of the men who filed, under the Tuolumne resolution at the head of the list; one line on the Director's pledge returned uncalled."
-omits = "Any account of Olompali, Providencia or the find beyond the record; any portrait of the Director."
-credibility = ""
+says = "The same tables in both languages: each county's receipts and spending; the names of the men who filed, under the Tuolumne resolution at the head of the first list, credited to the meeting; one line on the Director's pledge returned uncalled. Different leading matter: in English the claim, the court and the date of the vote; in Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar. Neither is false."
+omits = "Any portrait of the Director, the name 'the Assayer', and any account of Olompali, Providencia or the find beyond the record."
+credibility = "the office's own account; its figures are the Republic's books"
 held = ""
-canon = ["L325", "L334"]
+canon = ["L325", "L334", "CR-109 A1.9 (D-25, D-33, D-36)"]
 
 [[doc]]
 id = "tuolumne-resolution-1849"
@@ -1258,6 +1258,12 @@ id = "carson-and-taos"
 question = "Why does Carson's own account leave out the fire at Taos?"
 canon = "the record: 'nothing I have found says why' (02-taos.md, carsons-letter)"
 witnesses = ["carson-letter-june-1847", "carson-dictated-account-1856"]
+
+[[silence]]
+id = "ensayador-name"
+question = "Who first called the Director el Ensayador, the Assayer?"
+canon = "CR-109 D-31 (\"nobody can establish who said it first\"); no office of the Republic uses the name and the gazette never prints it"
+witnesses = ["gazette-first-number-1849"]
 
 [[silence]]
 id = "ward-death"

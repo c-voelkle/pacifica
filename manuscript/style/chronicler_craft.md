@@ -13,7 +13,7 @@ Every paper he reads is entered once, for the whole book, in `manuscript/archive
 
 ## 2. The card: one question, the papers, where they disagree
 
-Each Chronicler scene gets a card in its section's `chronicler.toml` before it is drafted (Stage 2, filled at Stage 3). The card holds the research, not the prose.
+Each Chronicler scene gets a card in its section's `chronicler.toml` before it is drafted, built in layers on the section's gates: the question at G1, the record at G2 (`chronicler.py sheet` renders it for the author), the reading at Stage 3 (`PROCEDURE.md`, "Chronicler passages"). The card holds the research, not the prose.
 
 - **`job`.** What the passage does in the chapter (CR-107, Layer 2): `essay` (a Plutarchan essay), `forensic` (weighing witnesses to one event), `compression` (carrying time and events between POV scenes), `epigraph`, or `frame` (the 2026 room shows; only at CR-107's R7 plant points).
 - **`question`.** One *why* or *how* about choices people made (Schrag, pp. 9-13 and 55). "Ask not what happened. Ask what choices people made." A factual question is allowed for an epigraph and nothing else.

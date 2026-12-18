@@ -6,6 +6,8 @@
     python3 tools/chronicler.py cards 1.1.3                 check a section's cards; print its thread
     python3 tools/chronicler.py packet 1.1.3 the-gazette    write the drafting packet (--out DIR)
     python3 tools/chronicler.py audit 1.1.3 [the-landlord]  print the review material
+    python3 tools/chronicler.py sheet 1.1.3 [the-gazette]   the record sheet for G2 (the author's read)
+    python3 tools/chronicler.py thread 1.1                  a movement's Chronicler passages alone, in order
 
 The method is in manuscript/style/chronicler_craft.md; PROCEDURE.md ("Chronicler passages") says
 when each command runs. Only `catalog` and `cards` can fail (exit 1), and only on the record: a
@@ -620,6 +622,114 @@ def cmd_audit(book: Book, key: str, slug: str | None) -> int:
     return 0
 
 
+# ---------------------------------------------------------------- sheet (G2) and thread (G4)
+
+REFEREE = [
+    "Would each paper exist, made by that maker for that audience in that year?",
+    "Would it survive, and reach the archive where the Chronicler reads it?",
+    "Whose voice does it carry? Do the less powerful appear only through the papers of the powerful, as they would?",
+    "Is it consistent with the finding aid and with what the manuscript has already printed?",
+    "Is any real detail used as fact that the sources dispute?",
+    "Is anything out of the scene's span, or reserved for a later passage?",
+    "Do the papers in play fit the length?",
+]
+
+
+def sheet(book: Book, sec, only: str | None = None) -> str:
+    """The record sheet for G2: per Chronicler scene, the question and the record, with what is still open."""
+    findings = []
+    cards = check_cards(book, sec, findings)
+    docs, sil = book.aid["docs"], book.aid["silences"]
+    out = [f"# {sec.number}: the Chronicler's record (G2)", "",
+           "For each Chronicler passage: the question (G1), then the papers it reads, who made them and why, "
+           "what they say and leave out. In-world papers become canon once printed; the open fields are yours to decide.", ""]
+    for s in book.chronicler_scenes(sec):
+        if only and s.id != only:
+            continue
+        c = cards.get(s.id)
+        out += [f"## {s.id} ({s.when_raw}, {target(s) or '?'} words, {s.status})", ""]
+        if not c:
+            out += ["No card yet.", ""]
+            continue
+        for k in ("job", "question", "lens", "foil", "stops_on"):
+            if c.get(k):
+                out.append(f"- **{k}:** {c[k]}")
+        out += ["", "| paper | standing | made by, for whom | says | leaves out | use |", "|---|---|---|---|---|---|"]
+        open_fields = []
+        for use, ids in (("in play", c.get("docs", [])), ("background", c.get("background", []))):
+            for d in ids:
+                e = docs.get(d)
+                if e is None:
+                    out.append(f"| `{d}` | not in the finding aid | | | | {use} |")
+                    continue
+                maker = ", for ".join(x for x in (e.get("creator", ""), e.get("audience", "")) if x)
+                out.append(f"| {e.get('title', d)} | {e.get('standing', '')} | {maker} | {e.get('says', '')} | "
+                           f"{e.get('omits', '')} | {use} |")
+                if use == "in play":
+                    gaps = [k for k in ("agenda", "held", "credibility") if not e.get(k)]
+                    if e.get("standing") == "analogue" and not e.get("differs"):
+                        gaps.append("differs")
+                    if gaps:
+                        open_fields.append(f"`{d}`: {', '.join(gaps)}")
+        out.append("")
+        for k in ("collision", "limit"):
+            if c.get(k):
+                out.append(f"- **{k}:** {c[k]}")
+        rel = set(c.get("silences", [])) | {k for k, v in sil.items()
+                                           if set(c.get("docs", [])) & set(v.get("witnesses", []))}
+        for k in sorted(rel):
+            out.append(f"- **silence `{k}`:** {sil[k]['question']} ({sil[k]['canon']})")
+        if open_fields:
+            out += ["", "**Open in the finding aid:** " + "; ".join(open_fields)]
+        out.append("")
+    out += ["## The referee's check of the record", ""] + [f"- [ ] {q}" for q in REFEREE]
+    if only:
+        findings = [f for f in findings if f"[{only}]" in f[1]]
+    if findings:
+        out += ["", "## Card findings", ""] + [f"- {l.upper()}: {w}: {m}" for l, w, m in findings]
+    return "\n".join(out) + "\n"
+
+
+def thread(book: Book, key: str):
+    """Sections of a movement (key '1.1') or one section (key '1.1.3'), in reading order."""
+    sec = book.section(key)
+    if sec is not None and sec.number == key:
+        return [sec]
+    movs = [x.movement for x in book.sections if x.number.startswith(key + ".")]
+    if not movs:
+        return []
+    return [x for x in book.sections if any(x.movement is m for m in movs)]
+
+
+def cmd_sheet(book: Book, key: str, slug: str | None) -> int:
+    sec = book.section(key)
+    if sec is None:
+        print(f"no section '{key}'")
+        return 1
+    print(sheet(book, sec, slug))
+    return 0
+
+
+def cmd_thread(book: Book, key: str) -> int:
+    secs = thread(book, key)
+    if not secs:
+        print(f"no section or movement '{key}'")
+        return 1
+    print(f"# The Chronicler alone: {key}\n")
+    print("Read straight through, as a short history. Drift shows here: summary creeping in, a phrase "
+          "coming back, the same opening move twice running.\n")
+    total = 0
+    for sec in secs:
+        for s in book.chronicler_scenes(sec):
+            if not s.prose.strip():
+                print(f"## {s.ref} ({s.when_raw}): not drafted\n")
+                continue
+            total += s.words
+            print(f"## {s.ref} ({s.when_raw}, {s.words} words)\n\n{s.prose.strip()}\n")
+    print(f"*{total} words of the Chronicler.*")
+    return 0
+
+
 # ---------------------------------------------------------------- main
 
 def main(argv=None) -> int:
@@ -638,6 +748,11 @@ def main(argv=None) -> int:
     c = sub.add_parser("audit", help="print the review material for a section's Chronicler scenes")
     c.add_argument("section")
     c.add_argument("scene", nargs="?")
+    c = sub.add_parser("sheet", help="print the record sheet for G2")
+    c.add_argument("section")
+    c.add_argument("scene", nargs="?")
+    c = sub.add_parser("thread", help="print a movement's or a section's Chronicler passages alone")
+    c.add_argument("key", help="a movement ('1.1') or a section ('1.1.3')")
     a = ap.parse_args(argv)
     book = Book(Path(a.ms))
     if a.cmd == "catalog":
@@ -646,6 +761,10 @@ def main(argv=None) -> int:
         return cmd_cards(book, a.section)
     if a.cmd == "packet":
         return cmd_packet(book, a.section, a.scene, a.out, a.before)
+    if a.cmd == "sheet":
+        return cmd_sheet(book, a.section, a.scene)
+    if a.cmd == "thread":
+        return cmd_thread(book, a.key)
     return cmd_audit(book, a.section, a.scene)
 
 

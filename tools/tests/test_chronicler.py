@@ -233,5 +233,22 @@ class AuditTest(unittest.TestCase):
         self.assertEqual(chronicler.sentences("John C. Frémont came. He left."), ["John C. Frémont came.", "He left."])
 
 
+class SheetAndThreadTest(unittest.TestCase):
+    def test_sheet_lists_the_record_and_what_is_open(self):
+        book = build()
+        text = chronicler.sheet(book, book.section("sec"), "note")
+        self.assertIn("## note (1836/1837, 220 words, drafted)", text)
+        self.assertIn("| Reuben Thorne's note | in-world |", text)
+        self.assertIn("**Open in the finding aid:** `reuben-note`: held, credibility", text)
+        self.assertIn("- [ ] Would each paper exist", text)
+        self.assertIn("**silence `fire`:**", text)
+
+    def test_thread_by_section_and_by_movement(self):
+        book = build()
+        self.assertEqual([s.slug for s in chronicler.thread(book, "1.1.1")], ["sec"])
+        self.assertEqual([s.slug for s in chronicler.thread(book, "1.1")], ["sec"])
+        self.assertEqual(chronicler.thread(book, "9.9"), [])
+
+
 if __name__ == "__main__":
     unittest.main()
