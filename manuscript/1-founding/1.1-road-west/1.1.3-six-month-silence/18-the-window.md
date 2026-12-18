@@ -137,7 +137,7 @@ mentioned: CT-PASTOR
 turn: Elias has one street in the Republic where he is Eli and not the Director.
 synopsis: At river dusk in December, lanterns just lit, the Director walks home alone along the street where he lodges, and a woman of twenty-seven steps off the boardwalk into his path and says, in the voice of a girl accusing a boy, "You broke my father's nose." He knows her before he has worked out how. She calls him Eli, which nobody has in twelve years, and he stands in the street laughing.
 reveals: character: there is one person before whom Elias is not the Director, and he laughs like a boy
-build: Enters cold and quiet against the window's noise: the river, the lanterns, his steps. The armor first: a woman stepping into his path reads to him as a petitioner, and he has the Director's answer ready. Then the line, and it slips past the reflex. Particulars: her bonnet or shawl; the line; "Eli". Stops on the laugh.
+build: Enters on the clerk's ruling about the press (hanging on the gazette's last line), then cold and quiet against the window's noise: the river, the lanterns, his steps. The armor first: a woman stepping into his path reads to him as a petitioner, and he has the Director's answer ready. Then the line, and it slips past the reflex. Particulars: her bonnet or shawl; the line; "Eli". Stops on the laugh.
 unsaid: what she wants of him
 weight: scene
 target: 650
@@ -146,7 +146,7 @@ note: G1 Q11, the last beat. L345: she read his name in the gazette's first numb
 status: drafted
 -->
 
-The river was up again at dusk, brown and fast and higher on the bank than it had been in the morning, and Elias walked home along Front Street with his collar turned up and the day's papers buttoned inside his coat. The government had been a fortnight in Sacramento. It sat in a frame house that let in the wind at every board, and he had spent the afternoon there with the Assembly's clerk arguing over which of the two rooms the press should go in, and lost. The lanterns were being lit along the embarcadero as he passed it, one after another down the line of hulks and tents, and the ships' boys were calling to each other across the water. Then he turned off the river into his own street, where it was quieter.
+The press could go in the back room, the Assembly's clerk had said, where it would be out of everybody's way, and Elias had argued all afternoon for the front one and lost. He was still arguing it as he walked home along Front Street at dusk, with his collar turned up and the day's papers buttoned inside his coat. The river was up again, brown and fast and higher on the bank than it had been in the morning. The government had been a fortnight in Sacramento, in a frame house that let in the wind at every board. The lanterns were being lit along the embarcadero as he passed it, one after another down the line of hulks and tents, and the ships' boys were calling to each other across the water. Then he turned off the river into his own street, where it was quieter.
 
 It was a short street of new board houses and canvas behind them, with a plank walk on one side over the mud, and his boarding-house was the third from the corner, with a lantern of its own on a nail by the door. Nobody in Sacramento knew he lived there except the woman who kept it and the Assembly's messenger. He liked it for that. He came along the plank walk with his head down against the cold, thinking about the press and the two rooms, and did not see the woman until she stepped down off the walk into the street in front of him.
 
