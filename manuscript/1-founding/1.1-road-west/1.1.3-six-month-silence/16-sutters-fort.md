@@ -5,6 +5,7 @@ turn = """The secret is out on the Republic's terms: every newcomer lands with a
 canon = ["CR-028", "CR-034", "CR-097", "CR-108", "CR-109", "CR-112"]
 mode = "mixed"
 mode_note = "The rush is Caleb's, the people and the yard; the Chronicler carries the decree month's offices, letters and messages, which are documents and not a POV's."
+locked = 2026-12-18
 +++
 
 § sutters-fort · caleb · 1848-10
@@ -20,7 +21,7 @@ unsaid: that the old California is ending
 weight: set-piece
 target: 1400
 note: G1 Q20 (1), loud and crowded; Q3: no Marshall; Q12: the letters to Marcus and Pruett are one line (L348, L379). Sutter is an ally, not an enemy (author, 8 Dec); he learns with everyone else (L307) and prospers (L314). Deserters only if Stage 3 can put them on the river in October 1848 (§9a, 4). Stage 3 pins Sutter at the fort in October 1848. Sutter's recognition is of what he sees that October (men at the desk, not on his fields), never a gloss on another history; canon's squatter fight at Sacramento in August 1850 (L363) is still ahead, so his relief is for now.
-status: reviewed
+status: locked
 -->
 
 Caleb watched the stamp come down on the desk under the arcade, and come down again, and the line in front of it did not get any shorter. It ran out from the shade across the yard to the gate and through it, and the men in it were shouting. A big Hawaiian off one of the river schooners was shouting at the clerk in his own language. The clerk could not answer him and went on writing. Behind the Hawaiian an Oregon man was explaining to nobody that he had come down from the Willamette by the pack trail with two horses and a sick wife. Behind him two Sonorans stood quiet and waited their turn.
@@ -103,7 +104,7 @@ kind: bridge
 target: 500
 pays-off: hartnells-clause
 note: G1 housekeeping: Elias's appointment (L322, late 1848) is told here because chapter 16 has no Elias scene. Q14: Hartnell's "used" is one sentence from his own letters, the echo of the first time Elias used him (CR-112, the beef figure). Q16: L314's PROPOSED passage approved for the section through CR-108-R7. The bondholders' "foresight" is a half-sentence if at all. Historian's pass (author, 17:01): the mail clock: dispatches from Monterey took ninety to a hundred and ten days to Washington in 1848, so Polk's message of 5 December answers the summer, never the October decree; the irony is that Washington is still reading summer's rumors when the register is already in force.
-status: reviewed
+status: locked
 -->
 
 The decree of October 1848 is four printed pages, Spanish on the left and English on the right. It confirms what the government had been calling since the summer "promising gravels under survey," and opens them to anyone who registers a claim at a recorder's office or a license station and pays the royalty, with the rate, the recorders and an assayer at San Francisco set out in the articles that follow. Every newcomer is to take a paper at the first station he reaches. The last article names the stations, Sutter's Fort first among them. An official notice of November, two lines long, names Elias Thorne Director of Mines.

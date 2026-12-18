@@ -5,6 +5,7 @@ turn = """The stamp is trusted because a comrade failed, and a stranger's crowd 
 canon = ["CR-022", "CR-034", "CR-071", "CR-094", "CR-097", "CR-108", "CR-109", "CR-111"]
 mode = "mixed"
 mode_note = "The ride, the window and the street are Elias's; between them the Chronicler gives the gazette and the move to Sacramento, the record that carries Elias's name to Abigail."
+locked = 2026-12-18
 +++
 
 § lots-ride · elias · 1849-10
@@ -21,7 +22,7 @@ weight: scene
 target: 600
 plants: lot-friendship
 note: Author's trim (15:52), about 550 words: Elias and Lot; Alexander rides, unnamed beyond "his brother" and silent (L405, "Elias rides with them"); Judd stays in San Francisco. CR-111 rule 9: the stretch in which he is liked as well as right. Mid-October 1849, after Judd's rules of 14 October and before the rains: dry hills, gold grass, dust (author, 18:12; Adler). Tromelin's sack: 22 August – 5 September 1849. Plants Hawaii for 1.1.4–1.1.5. Lot is eighteen (born 11 December 1830). Tromelin is named in CR-094 and has no registry ID: a mention here, with the ID owed through CR-108-R7 if the prose names him. Historian's pass (author, 17:01): L405's "the foothills" are the Coast Range hills behind Carquinez, a boat crossing from San Francisco, rough open horse country beside Elias's own boatyard; the Sierra is a multi-day journey. Author, 17:15: moved to open chapter 18, after the Tuolumne closes chapter 17. Drafted 18 December 2026 (r1, about 650 words): the French named only as "a French admiral", so Tromelin needs no ID; the fort's guns spiked, the powder thrown in the harbor and the governor's house broken up (Kekūanaōʻa's, Lot's father; to confirm against Ten Eyck, 31 August 1849); the vaqueros Kamehameha III sent for in 1832.
-status: drafted
+status: locked
 -->
 
 "He bucks," the yard foreman had said of the gray, and Prince Lot had laughed and gone up into the saddle without touching the horn. Now he was on the top of the first rise and Elias's mare was blowing on the slope below it. He sat the gray the way a vaquero sits, deep and loose, his hands low and quiet, as if the horse were doing only what he had been about to ask of it. It had put two of the yard's men in the dust that summer, and it had not thought of trying it with Lot.
@@ -62,7 +63,7 @@ weight: set-piece
 target: 1600
 plants: the-assayer
 note: G1 Q20 (2). L331: the examination is Kohler's; Elias backs it against his instinct and does not like it, owning it only later. slope-silence holds: nobody names the slope, the reader may feel it. No office of the Republic uses the name. the-assayer pays off with the Committee's handbills of 1856. Broderick off the page (at most "a New York friend" of Kohler's). The figures stay in someone's hand. Late October or early November 1849: the first rains have broken, mud to the ankle (author, 18:12). The trade on the page, never the method (author, 17:57: detail welcome, no manual): the author's unit (18:12): the brightening seen through the doorway behind the counter, the assay balance working in its sealed glass case while the window stands open to the street, the touchstone streak at the counter, or whatever else works in the scene; no step-by-step; "half a carat better" is the scene's one piece of jargon, and the reader understands it from the sergeant's face. Drafted 18 December 2026 (r1, about 1,650 words): Kohler sends for the Director; the sergeant is unnamed and says "I was at Olompali", never the slope; the one jargon is "half a carat better"; the brightening through the furnace door, the touchstone at the counter, the balance in its case against the open window.
-status: drafted
+status: locked
 -->
 
 Sixteen dollars. Sixteen dollars an ounce at every store on the square, for gold that fetched eighteen in Philadelphia, and four on top of it for the license, and a man could stand in this mud till Christmas to have his dust made into money. The queue had been saying it since before light, in English and Spanish, and it said it again to Elias as he came along Clay Street in the rain. It ran from the office door across the street and out into the square, two hundred men in it to their ankles with their pokes and bottles and tobacco tins held inside their coats. It opened for him and closed again behind him. An American near the door said that the stores gave a Sonoran the same sixteen dollars for his dust as they gave him, and he would like to know which of them was being robbed. A Sonoran in a striped blanket who had stood in the rain as long as any of them said in Spanish that it was both of them. The American had been in the country long enough to follow that, and he laughed, and so did the men round them, both kinds.
@@ -124,7 +125,7 @@ target: 180
 pays-off: coupon-pledge, tuolumne-motion
 plants: first-number
 note: Author's trim: about 180 words; Brigham Young's coin and the war-damages act off the page. L325, L334, L341. The gazette prints no account of Olompali, Providencia or the find beyond the record. Drafted 18 December 2026 (r1, about 200 words) on the record sheet's recommendations, pending the author's seven decisions: the government's old press at Monterey, going upriver; the pledge line as recommended (English only, quoted); each crowd's coat in one clause as talk; the office unsigned; the mover's name printed in full but not given.
-status: drafted
+status: locked
 -->
 
 The first number of the Mines office's gazette came off the government's old press at Monterey in November, one edition in English and one in Spanish. The two carry the same tables: each county's receipts and what it spent, and the names of the men who had paid, and at the head of the first list the resolution moved at Woods Creek, with the mover's name spelled out in full. Over the tables, in both editions, stands the name of the Director, Elias Thorne. The front pages differ: the English gives how a claim is entered, when the circuit court sits and the year a newcomer votes, and the Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar. Near the foot of the English page a single line reports that "the pledge of his own registered claims that the Director lodged against the coupon of 1 July has been returned to him uncalled." There is no portrait of the Director. The paper says nothing of Olompali, and nothing of the name the queue had begun to give him. What the camps said of him went round as talk, and no number prints a correction. In December the Assembly voted the government upriver to Sacramento, the new town at Sutter's embarcadero, and the press went with it.
@@ -143,7 +144,7 @@ weight: scene
 target: 650
 pays-off: lycurgus-friend, first-number
 note: G1 Q11, the last beat. L345: she read his name in the gazette's first number, found where he lodged and waited; she does not go to his office. The Sundays stay in 1.1.4; 1.1.4's plan drops the line from the flood. merritts-wish waits for 1.1.4. Stage 3 decides where he lodges and when the mission arrives (overland, papers at Sutter's Fort in September). Drafted 18 December 2026 (r1, about 620 words): Front Street along the river, the government a fortnight in a frame house, the office on Second Street; the boarding-house unnamed, third from the corner; the recognition by her stance over the plate (1.1.1, chapter 3).
-status: drafted
+status: locked
 -->
 
 The press could go in the back room, the Assembly's clerk had said, where it would be out of everybody's way, and Elias had argued all afternoon for the front one and lost. He was still arguing it as he walked home along Front Street at dusk, with his collar turned up and the day's papers buttoned inside his coat. The river was up again, brown and fast and higher on the bank than it had been in the morning. The government had been a fortnight in Sacramento, in a frame house that let in the wind at every board. The lanterns were being lit along the embarcadero as he passed it, one after another down the line of hulks and tents, and the ships' boys were calling to each other across the water. Then he turned off the river into his own street, where it was quieter.

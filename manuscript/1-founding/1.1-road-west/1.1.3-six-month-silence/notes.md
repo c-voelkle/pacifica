@@ -740,3 +740,18 @@ The lock waits for the author's sheet.
   - Chronicler alone regenerated from `chronicler.py thread 1.1.3`;
   - Scene records patched.
 - The lock waits for the author's word.
+
+## Lock (18 December 2026)
+
+- **Author, 23:02:** "Ok I'd say we can lock it."
+- **Locked:**
+  - the six chapters (13 to 18) at their G4 text, with `locked = 2026-12-18`;
+  - every scene `status: locked`: 19 scenes, 16,738 words.
+  - The reader edition renders unchanged from the G4 doc's text.
+- **CR-108-R7 integrated with the lock.** It was filed and integrated on this branch at `d31609c`. Its status and register entry now carry the lock word. AGENTS.md gains its entry and 1.1.3 in the manuscript paragraph.
+- **The Chronicler's papers are canon from the lock** (PROCEDURE.md, Stage 6, item 3). The papers the six chapters cite, and their printed wording, change only by amendment. Their finding-aid entries are in `manuscript/archive/finding_aid.toml`; catalog: 80 of 80 `cites` clauses name a paper or a silence.
+- **Waived at G4:** the Chronicler's share of sentences over 40 words in 1.1.3 (10.8%, band 12–15%; item 2).
+- **Handed to 1.1.4:**
+  - its amendment becomes `CR-108-R8`;
+  - Abigail's first scene picks up from "What she wants of him she does not say yet" (L345);
+  - Section 1.1.4 starts at Stage 1: brief → G1, then stubs → G2.

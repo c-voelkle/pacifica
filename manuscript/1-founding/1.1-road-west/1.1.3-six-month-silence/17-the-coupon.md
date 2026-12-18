@@ -5,6 +5,7 @@ turn = """Elias's own pages stand behind the Republic's word, the law is written
 canon = ["CR-028", "CR-097", "CR-108", "CR-109", "CR-110", "CR-111"]
 mode = "mixed"
 mode_note = "The arrears, the coupon and the Tuolumne are Elias's, Quiroz's paper Caleb's (the man who asked to stand level with him); the Chronicler carries the statutes and Frémont's return, which explain each other."
+locked = 2026-12-18
 +++
 
 § the-arrears · elias · 1849-05
@@ -20,7 +21,7 @@ weight: scene
 target: 300
 pays-off: battalion-rule
 note: G2 (author, 16:30): Q13 split into two linked beats of one afternoon, with a visible break; Castro's dignity gets its own stillness, with no bondholders' agent in the yard. The rule drawn from the Battalion's wages (L283) is enacted, never stated (L325). Castro bears no grudge (author, 9 Dec); he serves the Republic that paid them.
-status: reviewed
+status: locked
 -->
 
 The coin came out of the strongbox in canvas bags and went onto the plank table in stacks of ten, and Elias made the paymaster count each stack twice, once with his finger and once with his lips, before he let him call the first squad.
@@ -49,7 +50,7 @@ weight: scene
 target: 550
 plants: coupon-pledge
 note: G2 split of Q13. The first time the hairline shows: the Director of Mines holds claims. The agent seeing pages from the sealed registry links to the state-secrets charge of 1850 (L309; 1.1.4). Quiroz's quarter is in trust (L307) and is not pledged. The pledge returned uncalled is the gazette's one line (chapter 18). Le Carré pass (author, 16:45): The agent notices the date; whether he is a source for the state-secrets charge of spring 1850 (L309, brought by "Elias's enemies at home") is for 1.1.4's brief to decide; here he only files it away. Historian's pass (author, 17:01): the partnership with a Sonoran is exposed only in spring 1850, when Elias puts Quiroz's paper before the committee (L353), so the agent must not see the deed. Author, 17:15: the four claims are registered three in Elias's name and one in Caleb's (L307: a share inside a citizen's registration is a Mexican's only way to hold one). Of Elias's three, two carry his half and are pledged; the third is Quiroz's quarter in trust and stays unpledged in the drawer beside the private deed, so Elias neither risks Quiroz's share nor exposes the partnership before 1850.
-status: reviewed
+status: locked
 -->
 
 "You have been at the cuartel, Mr. Thorne."
@@ -92,7 +93,7 @@ kind: bridge
 target: 420
 pays-off: mariposa-deed
 note: r3 (18 December 2026): drafted from the workbench packet as r2, polished on the review the author forwarded at 12:32 (the 1851 line out, one tense for the statutes, the Frémont seam); target 420 (author). Author's trim (15:52): Q9 fused with the statutes; chapter 17 opens hot on the coupon. The Comparison of Thorne and Frémont is 1861's. The statutes are here so Quiroz's scene carries no exposition (§6). The license figures are the Chronicler's to state.
-status: drafted
+status: locked
 -->
 
 Whether they were good for July was a thing the Assembly had settled that spring. The Mining Law makes a claim entered in a district book a title, to be sold, mortgaged, inherited, or pledged. It keeps the gold under the ground for the state, as the Ordinances of 1783 had, and takes five percent at the assay office. The gravels are open to any man who registers a claim and, if he is not yet a citizen, pays a license besides, and the license follows residence, not flag: two dollars a month for a man six months on the landing register, four for the seasonal man and the newcomer. The quartz lodes it keeps for citizens, as the Ordinances had kept them for subjects.
@@ -118,7 +119,7 @@ target: 800
 pays-off: quiroz-pledge
 plants: quiroz-paper
 note: L322, said once, with the paper in his hand. quiroz-paper pays off with the twenty-dollar bill of spring 1850 (1.1.4). Stage 3 dates the scene and places the camp.
-status: reviewed
+status: locked
 -->
 
 Somewhere downstream a blasting charge went off, and the mules on the trail set to blowing, Caleb's with them. He had been three weeks at the fort with the license books. Round the bend the bar was not quiet anymore: the cradles were going like a mill, a hundred of them, and men were shouting to each other in four languages. The river was turned. A company of ten had built a dam of logs and brush across it at the head of the bar as soon as the snow water went down, and cut a race through the gravel on the far side. The old bed lay half bare and steaming in the sun with men working it shoulder to shoulder. There were Americans and Sonorans and a crew of Hawaiians, and two Frenchmen who worked alone and spoke to nobody. At night there were monte tables under a brush awning by the ford, and a man sold whiskey out of a tent beside them.
@@ -165,7 +166,7 @@ weight: scene
 target: 925
 plants: tuolumne-motion
 note: Author, 17:15: the 1849 American majority gets a living, non-hostile face on the page (L334: "the names are a miners' meeting's idea ... Elias prints the resolution at the head of the first list"; L322: the county half from the autumn of 1849; L320: the vote after two years' residence, so the men of 1849 vote from 1851). CR-111 rule 9: Elias wins a tough room with charm and nerve, liked as well as right, just before he is cold to the Olompali sergeant in chapter 18. CR-109's wins read as wins (author, 8 Dec). Canon gives the meeting, not Elias's presence at it; his presence is this section's invention, recorded for CR-108-R7. Research R4 (decided 18:12): the American Camp, Sonoran Camp a few miles up the creek (Bancroft's map); the grievance seeds the southern camps' $20 demand of spring 1850 (L353, 1.1.4) without naming it. Author, 18 December, 14:22: rebuilt on five moves: the camp's meeting already in session under its chairman, with the barrel man cut (miners' meetings with chairman, motion and written resolutions [S~]); the opposition's argument given constitutional teeth, backed by the landlord bridge's "The Assembly that passed it was still the old electorate's"; Elias answering as an equal and conceding the vote; Abner's motion through the chair as an audit; the yes and the pencil sharpened. The mover keeps a plain name (rule 6), given only at the end; ch18's gazette prints it "spelled out in full". Author, 14:35: target raised to about 925; the parliamentary choreography compressed by about 100 words.
-status: drafted
+status: locked
 -->
 
 "The chair recognizes the Director of Mines," said the man behind the sluice board, "if he wants the floor."

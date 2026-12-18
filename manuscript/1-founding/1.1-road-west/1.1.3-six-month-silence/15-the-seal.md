@@ -5,6 +5,7 @@ turn = """The Republic is ratified and recognized without a lie told, and Elias 
 canon = ["CR-028", "CR-068", "CR-097", "CR-108", "CR-108-R6", "CR-109", "CR-110", "CR-112"]
 mode = "pov"
 mode_note = "Both scenes are Elias's: the near-miss is a thing he holds in a room, and the refused pardon and the letter read alone are his to carry."
+locked = 2026-12-18
 +++
 
 § the-seal · elias · 1848-06
@@ -21,7 +22,7 @@ weight: set-piece
 target: 1600
 plants: sealed-registry
 note: G1 Q19 (one room and one tension, author's trim 15:52) and the Padrino beat (CR-112 §A7.2.2, two lines). G2 (author, 16:30): the threat is in Larkin's own hand, not behind a door; Caleb in the room for four lines (they came back from the spring gravels together, L304; the deed's citizen registration carries Caleb's name, L307). L297: no minister tells Larkin anything false; the gold is confirmed only in October. The report goes to Pico with Castro and Alvarado: the Council of State does not exist until 1852 (L388), and L304's "the Council of State" is corrected by CR-108-R7 (brief Q21). Larkin knew Elias since 1844 (1.1.2) and told him in January 1846 that Carson was with Frémont (CR-108-R4 A16). Monterey stays quiet and ordinary in June: no bare shelves, no town emptying for the mines (author, 18:12; history's June is Coloma's and Brannan's, not the Republic's); the only tremor is Larkin's letter. sealed-registry pays off with the state-secrets charge of spring 1850 (L309; 1.1.4). Stage 3 pins Larkin's landing date and where the Assembly sits. Le Carré pass (author, 16:45): Caleb's dismissal is what Act II's Caleb scenes remember (sutters-fort, quirozs-paper); the brief's spine (Caleb) and Q19 now say so. Larkin knows nothing for certain and is told nothing false; his half-suspicion is his own and goes in no dispatch (Stage 3 checks his June 1848 dispatches). Historian's pass (author, 17:01): Larkin's suspicion in this room goes in no dispatch; his dispatches of July and August, after the exchange, report the valley's rumors and the government's "promising gravels under survey", and those are what reach Washington by late November (chapter 16).
-status: reviewed
+status: locked
 -->
 
 Elias held the cord tight over the fold while Pico pressed his seal into the wax over the knot, held it there while he counted under his breath, and lifted it clean. Then Pico laid the addendum on the others in the cabinet, turned the key, and put the key in his waistcoat pocket and patted it, the way another man would pat a watch.
@@ -101,7 +102,7 @@ target: 1200
 pays-off: vallejo-debt, carsons-letter
 plants: carsons-answer
 note: G1 Q7 option B, Q8; the Colonel's second gesture of Act I (brief §1). Vallejo becomes the one man outside the seven told before the decree (§9a, 6). The letter is kept in the Plutarch; only Jessie's copy survives him (L300). carsons-answer pays off at Taos, December 1862 (K7), where Maxwell's reading is told. Vallejo lands in August 1848 (author, 18:12). Lincoln is a marked column of print, nothing more (L295).
-status: reviewed
+status: locked
 -->
 
 Elias had cleared the table for him, and Vallejo put the two papers down on it one after the other, the newspaper first. It was a copy of the *Congressional Globe*, folded open at a column of small print, and somebody had drawn a line down the margin of it in pencil, firmly, the length of a paragraph. The second was a letter, sealed, and addressed in a woman's hand to Elias Thorne, Monterey, Upper California.
