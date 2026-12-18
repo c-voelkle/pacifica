@@ -648,3 +648,18 @@ The rest goes to the author on the G4 sheet.
 - **Chronicler alone** (`chronicler.py thread 1.1.3`).
 
 The lock waits for the author's sheet.
+
+**18 December, 18:22, the author's fixes for ch18**, folded into the repo and the G4 reader edition:
+1. *the-window:* Kohler's line is now "my name would have been on his paper saying his scale was true". A license-station weigher stamps no ingots; Kohler's name would go on his warrant. "There's silver left … you could buy a supper with" stays as Kohler's exaggeration.
+2. *Watch phrases:*
+   - the sergeant's hat is cut on the way in, and on the way out he "turned back into the mud with it" (settles G4 item 16);
+   - lots-ride now reads "Neither of them spoke for a time, and then Lot asked whether there were deer on the mountain";
+   - the-window now reads "Elias kept his eyes on the sheet". "Did not answer" is left once in the section (Tumu).
+3. *the-window:* the balance in its glass case moves into the first look at the long room, beside the open furnace door. The Sonoran's ingot runs straight into "El Ensayador".
+4. *eli, blocking:* Abigail gets up off his step and stands on the planks in front of him, one hand on her hip and the stockinged fist held up with the needle through the heel. He laughs "there on the planks", and the handcart goes round them through the mud.
+5. *Polish:*
+   - "sat it now. Kohler had written it" (no semicolon in Elias's POV);
+   - in lots-ride, six pluperfects become simple past, with "All the way up from the landing Lot talked about the horse";
+   - "He had an answer ready for each" becomes "with his reply to each", so the echo of eli's "the Director's answer half ready" is gone;
+   - the gazette's portrait sentence is split: "There is no portrait of the Director. The paper says nothing of Olompali, and nothing of the name the queue had begun to give him." The passage is 8 sentences, mean 25.5, every band OK. The mover's name "spelled out in full" matches "Abner Stebbins. Two b's."
+   - "since before light" was already single, from Stage 5.
