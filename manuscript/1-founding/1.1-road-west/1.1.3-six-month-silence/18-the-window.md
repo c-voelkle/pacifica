@@ -24,7 +24,7 @@ note: Author's trim (15:52), about 550 words: Elias and Lot; Alexander rides, un
 status: drafted
 -->
 
-Lot had the grey at the top of the first rise before Elias was halfway up it. He sat it the way a vaquero sits, deep and loose, his hands low and quiet, as if the horse were doing only what he had been about to ask of it. The grey had put two of the yard's men in the dust that summer. It had not thought of trying it with Lot.
+Lot had the gray at the top of the first rise before Elias was halfway up it. He sat it the way a vaquero sits, deep and loose, his hands low and quiet, as if the horse were doing only what he had been about to ask of it. The gray had put two of the yard's men in the dust that summer. It had not thought of trying it with Lot.
 
 They had come across the bay that morning in the yard's launch, the two princes and Elias and nobody else. Dr. Judd, the king's minister, who had brought the boys from Honolulu, had called at the Mines office on the Monday with his apologies for their high spirits and the rules he had laid down for them at the hotel: no drink, no late hours, no cards. Horses were not on the list. When Lot asked, on the stair going out, whether there was any country near the city where a man could ride, Judd had looked at Elias over the boy's head, and Elias had said there was his own, across the bay.
 
@@ -34,13 +34,13 @@ From up there Lot looked back at him, and then up at the long ridge beyond, wher
 
 "To the tree," Lot said, and went.
 
-Elias went after him, and the mare had heart but not the grey's legs, and the dry grass whipped at his boots and the dust came back into his face off the grey's heels the whole way up. He was four lengths behind at the oak. He came in laughing, and found that something in his shoulders that had been up since the wharf had come down, and that he could not remember when it had gone up.
+Elias went after him, and the mare had heart but not the gray's legs, and the dry grass whipped at his boots and the dust came back into his face off the gray's heels the whole way up. He was four lengths behind at the oak. He came in laughing, and found that something in his shoulders that had been up since the wharf had come down, and that he could not remember when it had gone up.
 
 Lot was laughing too. His brother did not turn round.
 
 From the ridge the bay lay behind them, and the strait, and the yard on the shore like something a child had set out on the floor, and in front of them Mount Diablo stood up brown out of the haze.
 
-"In August a French admiral came into Honolulu," Lot said. He said it the way he had said everything else, looking at the country. "Two ships, one of them a steamer. My uncle would not give them what the consul wanted, so they landed and took the fort. They spiked every gun in it and threw the powder in the harbor and broke up the governor's house, which is my father's. They were there two weeks." He turned the grey's head a little. "Then they put a French crew aboard my uncle's yacht and sailed her away to Tahiti. She was the best thing he had. I learned to sail in her."
+"In August a French admiral came into Honolulu," Lot said. He said it the way he had said everything else, looking at the country. "Two ships, one of them a steamer. My uncle would not give them what the consul wanted, so they landed and took the fort. They spiked every gun in it and threw the powder in the harbor and broke up the governor's house, which is my father's. They were there two weeks." He turned the gray's head a little. "Then they put a French crew aboard my uncle's yacht and sailed her away to Tahiti. She was the best thing he had. I learned to sail in her."
 
 He laughed again, shortly.
 
@@ -61,9 +61,51 @@ unsaid: the slope
 weight: set-piece
 target: 1600
 plants: the-assayer
-note: G1 Q20 (2). L331: the examination is Kohler's; Elias backs it against his instinct and does not like it, owning it only later. slope-silence holds: nobody names the slope, the reader may feel it. No office of the Republic uses the name. the-assayer pays off with the Committee's handbills of 1856. Broderick off the page (at most "a New York friend" of Kohler's). The figures stay in someone's hand. Late October or early November 1849: the first rains have broken, mud to the ankle (author, 18:12). The trade on the page, never the method (author, 17:57: detail welcome, no manual): the author's unit (18:12): the brightening seen through the doorway behind the counter, the assay balance working in its sealed glass case while the window stands open to the street, the touchstone streak at the counter, or whatever else works in the scene; no step-by-step; "half a carat better" is the scene's one piece of jargon, and the reader understands it from the sergeant's face.
-status: stub
+note: G1 Q20 (2). L331: the examination is Kohler's; Elias backs it against his instinct and does not like it, owning it only later. slope-silence holds: nobody names the slope, the reader may feel it. No office of the Republic uses the name. the-assayer pays off with the Committee's handbills of 1856. Broderick off the page (at most "a New York friend" of Kohler's). The figures stay in someone's hand. Late October or early November 1849: the first rains have broken, mud to the ankle (author, 18:12). The trade on the page, never the method (author, 17:57: detail welcome, no manual): the author's unit (18:12): the brightening seen through the doorway behind the counter, the assay balance working in its sealed glass case while the window stands open to the street, the touchstone streak at the counter, or whatever else works in the scene; no step-by-step; "half a carat better" is the scene's one piece of jargon, and the reader understands it from the sergeant's face. Drafted 18 December 2026 (r1, about 1,650 words): Kohler sends for the Director; the sergeant is unnamed and says "I was at Olompali", never the slope; the one jargon is "half a carat better"; the brightening through the furnace door, the touchstone at the counter, the balance in its case against the open window.
+status: drafted
 -->
+
+The queue had come apart in the rain by the time Elias reached Clay Street, and it let him through the way a creek lets a man through, without being any less a creek. It ran from the office door across the street and out into the square, two hundred men in the mud to their ankles. They had their pokes and bottles and tobacco tins held inside their coats, and it shouted at him in English and Spanish as he passed, mostly the same thing. Sixteen dollars. Sixteen dollars an ounce at every store on the square, for gold the Mint paid eighteen for. Four dollars a month for the license on top of it, and a man could stand here till Christmas to have his dust made into money. Somebody near the door said that the Mexicans got the same rate for worse dust. A Sonoran in a striped blanket who had been standing in the rain since before light told him in Spanish exactly what he could do with that, and the men round them, both kinds, enjoyed it.
+
+Kohler's boy had come to the Mines office for him an hour before, with a note that said only that the Director's presence was requested at Clay Street in the matter of an examination. Elias knew which examination. He had been expecting the note for six weeks.
+
+The window was open on the street. It was a counter cut through the front wall at the height of a man's chest, with a shutter that propped up above it to keep the rain off the scales, and it was the only part of the State Assay Office that most of the Republic would ever see. A man put his dust on the counter there and watched it weighed, and came back on the third day for an ingot with the weight and the fineness stamped in it and the assayer's name. Behind the counter was the long room. At the back of it the door to the furnaces stood open for the heat, so that the men at the head of the queue could see, over the clerk's shoulder, the red mouths of the furnaces in the dark and the little cups in them shining. One of the cups went bright as Elias came up to the sill, a bead in it moving with colors like oil on water, and then all at once it went still and dull, and somebody at the window said, there, that's done, as if he had made it himself.
+
+Frederick Kohler stood at the end of the counter with his coat off and a black stone in his hand. He was a stout, square, clean-shaven man near forty who had been a jeweller on Maiden Lane and an alderman of the city of New York, and had come out in the summer to be the Republic's chief assayer. He did not like to be hurried and was not. He drew a streak of somebody's dust across the stone, touched it with a feather wet from a little bottle, watched the streak, and told the clerk a figure. Then he put the stone down and wiped his fingers, and took a sheet of paper from under the weight that held it, and laid it on the counter in front of Elias without a word.
+
+It was the examination. Every man who wanted his name on a weight for the Republic sat it now; Kohler had written it in July and would not sign beside a man who had not passed it, and Elias had let him. At the top it named the piece every candidate was given, a slip cut from Kohler's own bar of standard gold, twenty-two carats to the grain, the same slip for every candidate. Below it, in a careful round hand that Elias knew, the candidate's report: half a carat better. And below that, in Kohler's small square hand, the true figure, and the word Fails.
+
+"He boiled it once," Kohler said. "In the weak acid, and called it done. There's silver left in what he weighed that you could buy a supper with." He took the sheet back an inch toward himself, as if Elias might pick it up. "Half a carat better, Mr. Thorne. Better. Every man that came to his scale with dust would have gone away paid for gold he didn't have, and the Republic would have paid it, and my name would have been on the bar saying it was so."
+
+"I know what it means."
+
+"I know you do. I wanted you to see it." Kohler looked past him at the street. "He's here."
+
+The sergeant came along the outside of the queue with his hat in his hand, and the men in the mud let him by because of the jacket. It was the blue jacket of the lancers, the old one, faded nearly to gray at the shoulders and mended at the elbow, and he wore it because he had nothing better and because he wanted Elias to see it, and Elias saw it. He was a short, broad, bowlegged man twenty years older than Elias, with a gray moustache and a laugh that started before he reached you. In September he had come to the Mines office. He had asked, as a man asks a friend, whether there was not some place at one of the license stations where a man who could count might sit down out of the weather and weigh dust for the Republic, and Elias had said yes before he had finished asking. Kohler had said no. He had said the sergeant could sit the examination like anybody else, and the sergeant had gone into the back room for six weeks to learn the furnace, and had sat it that morning.
+
+"Don Elias." He put his hand on Elias's arm and gripped it. "So. The gringo has his paper. Tell him, and we are finished, and I will buy you a drink."
+
+Elias did not answer at once. He was looking at the sheet. There were the two figures, one above the other, a few grains apart, and between them the whole of what the office was for. If he put his finger on the sheet and pushed it back across the counter to Kohler and said that this was a man he knew, Kohler would sign. He would sign because the Director asked it. He would never again believe that his name on an ingot meant what it said, and neither would the clerk, who had stopped writing, or the Sonoran in the striped blanket, who was close enough to the sill now to read upside down. He felt the sergeant's hand on his arm, warm through the wet cloth, and he wanted very much to put his finger on the sheet.
+
+"Mr. Kohler's examination stands," he said in Spanish. "You can sit it again in the spring. I will see that you have the furnace to practice at until then."
+
+The sergeant took his hand off Elias's arm. For a moment his face did not change, as if the words had come in a language he would need to have translated, and then it did.
+
+"In the spring," he said.
+
+"Yes."
+
+"I was at Olompali," the sergeant said. He said it quietly, the first time. Then he said it again, louder, to the queue, and put his hat on and went out into the street with it, talking. He went the length of the queue in the mud and told it, in Spanish, with his hands, so that the head of the line got every word and the men behind them got the rest from their neighbors. He told them that he had served the Republic when the gringo at the scales was still selling rings in New York, that he had been at Olompali, that he had been at Olompali with this one, and that in this Republic a man who had been at Olompali could not buy himself a stool beside a pair of scales. Some of the Americans laughed without understanding a word of it. The Sonorans listened.
+
+Elias did not watch him go. He stood at the sill with his hands on the wet wood and looked at the sheet, and Kohler looked at him. After a while Kohler picked up the sheet and put it under the weight again with the others, and went back to his stone.
+
+At the scales beside him the clerk had finished with the Sonoran. The man's ingot had been three days in the making and had just come out of the back room, a small dull bar with the stamp struck into its face, the office, the dollars and cents, the pennyweights, the carats, and the name F. D. Kohler, and the clerk set it in the man's hand across the counter. It was still warm. Elias could feel the warmth of it on the air between them, two feet away. The Sonoran weighed it in his palm, as if to see whether the stamp had made it heavier, and then closed his fingers on it.
+
+Behind the clerk's shoulder the balance stood in its glass case at the back of the long room, shut up where no draft could reach it, so still that a breath would have moved it, and the whole front of the building stood open to the rain.
+
+The Sonoran looked at the bar and then up at Elias, and out at the street, where the sergeant was still going down the line in his blue jacket telling it, and back at Elias. He put the bar away inside his blanket.
+
+"El Ensayador," he said, to nobody in particular, and moved off along the counter to make room for the next man.
 
 § the-gazette · chronicler · 1849-11/1849-12
 <!--
@@ -81,9 +123,11 @@ kind: bridge
 target: 180
 pays-off: coupon-pledge, tuolumne-motion
 plants: first-number
-note: Author's trim: about 180 words; Brigham Young's coin and the war-damages act off the page. L325, L334, L341. The gazette prints no account of Olompali, Providencia or the find beyond the record.
-status: stub
+note: Author's trim: about 180 words; Brigham Young's coin and the war-damages act off the page. L325, L334, L341. The gazette prints no account of Olompali, Providencia or the find beyond the record. Drafted 18 December 2026 (r1, about 200 words) on the record sheet's recommendations, pending the author's seven decisions: the government's old press at Monterey, going upriver; the pledge line as recommended (English only, quoted); each crowd's coat in one clause as talk; the office unsigned; the mover's name printed in full but not given.
+status: drafted
 -->
+
+The name is in no number of the gazette. The first number came off the government's old press at Monterey in November, in English and in Spanish, and the two carry the same tables: each county's receipts and what it spent, and the names of the men who had filed, under the Tuolumne resolution, printed at the head of the first list as the meeting moved it, with the mover's name spelled out in full. The front pages differ: the English gives the claim, the court and the date of the vote, and the Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar. Neither is false. Near the foot of the English page a single line reports that "the pledge of his own registered claims that the Director lodged against the coupon of 1 July has been returned to him uncalled." There is no portrait, and nothing of Olompali. What the camps made of him, each crowd dressing him in an older man's coat, went round as talk and survives only in what men wrote down long afterward, and no number prints a correction. In December the Assembly voted the government upriver to Sacramento, and the press went with it.
 
 § eli · elias · 1849-12
 <!--
@@ -98,6 +142,22 @@ unsaid: what she wants of him
 weight: scene
 target: 650
 pays-off: lycurgus-friend, first-number
-note: G1 Q11, the last beat. L345: she read his name in the gazette's first number, found where he lodged and waited; she does not go to his office. The Sundays stay in 1.1.4; 1.1.4's plan drops the line from the flood. merritts-wish waits for 1.1.4. Stage 3 decides where he lodges and when the mission arrives (overland, papers at Sutter's Fort in September).
-status: stub
+note: G1 Q11, the last beat. L345: she read his name in the gazette's first number, found where he lodged and waited; she does not go to his office. The Sundays stay in 1.1.4; 1.1.4's plan drops the line from the flood. merritts-wish waits for 1.1.4. Stage 3 decides where he lodges and when the mission arrives (overland, papers at Sutter's Fort in September). Drafted 18 December 2026 (r1, about 620 words): Front Street along the river, the government a fortnight in a frame house, the office on Second Street; the boarding-house unnamed, third from the corner; the recognition by her stance over the plate (1.1.1, chapter 3).
+status: drafted
 -->
+
+The river was up again at dusk, brown and fast and higher on the levee than it had been in the morning, and Elias walked home along Front Street with his collar turned up and the day's papers buttoned inside his coat. The government had been a fortnight in Sacramento. It sat in a frame house that let in the wind at every board, and he had spent the afternoon there with the Assembly's clerk arguing over which of the two rooms the press should go in, and lost. The lanterns were being lit along the embarcadero as he passed it, one after another down the line of hulks and tents, and the ships' boys were calling to each other across the water. Then he turned off the river into his own street, where it was quieter.
+
+It was a short street of new board houses and canvas behind them, with a plank walk on one side over the mud, and his boarding-house was the third from the corner, with a lantern of its own on a nail by the door. Nobody in Sacramento knew he lived there except the woman who kept it and the Assembly's messenger. He liked it for that. He came along the plank walk with his head down against the cold, thinking about the press and the two rooms, and did not see the woman until she stepped down off the walk into the street in front of him.
+
+He stopped. It was a reflex by now. He had the Director's answer half ready before he looked at her: the office was on Second Street, it was open from eight, there was a clerk there who would write down whatever it was, a brother's license, a husband's claim, a ruling on a lot, and she would have an answer within the week. He had said it on the levee that morning to two men and on the stairs at noon to a widow. It was a good answer, and he had given it often enough by now to mean it.
+
+She was a tall young woman in a dark bonnet and a gray shawl crossed over and tied behind, the way the emigrant women wore them. She stood in the mud with her hands on her hips and looked at him as if he had come in late and tracked something across her floor.
+
+"You broke my father's nose," she said.
+
+It went past the answer he had ready and into some place he had not known was still there. He knew her before he knew how. It was the way she stood, square in front of him, not to be got round, the way someone had once stood over a plate until he ate what was on it. The voice was the same voice, lower. The face under the bonnet was a woman's face he had never seen, and it was hers.
+
+"Eli," she said.
+
+Nobody had called him that since he was thirteen. He opened his mouth to say her name and could not get it out. He had begun to laugh, in the middle of the street, in the cold, with the lantern swinging on its nail behind her and a man with a handcart going round them both in the mud and looking back. He could not stop. He stood there in his good coat with the Republic's papers inside it and laughed until he had to put a hand out to the post of the plank walk, the way he had not laughed since he was a boy. Abigail Merritt stood in the street with her hands on her hips and waited for him to be done.

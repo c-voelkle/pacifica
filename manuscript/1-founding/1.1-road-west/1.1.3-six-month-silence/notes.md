@@ -500,3 +500,7 @@ Doc (ch17 r1): [Pacifica 1.1.3 · Chapter 17 · The Coupon (r1)](https://claude.
 ## 18 December 2026, `lots-ride` drafted (r1)
 
 Drafted at the author's word (13:10) from the stub, about 650 words (target 600, the author's trim about 550; inside the band). Voice check OK (10.8 % over forty words, mean 17.6). The French are "a French admiral", so Tromelin needs no registry ID. Judd is named once as the king's minister and stays in San Francisco; Alexander is "his brother" and silent. To confirm at the fact audit: the governor's house broken up in the fort (Kekūanaōʻa's, Lot's father) against Ten Eyck to Jones, 31 August 1849; the vaqueros of 1832 sent for by Kamehameha III. Pass A and Pass B wait for the whole chapter.
+
+## 18 December 2026, chapter 18 drafted (r1)
+
+At the author's word (13:44): `the-window` (about 1,650 words), `the-gazette` (about 200) and `eli` (about 620) drafted in order after `lots-ride`; chapter 18 about 3,150 words against 3,030 in targets. Voice check OK for Elias (11.8 % over forty words) and the Chronicler. The gazette rests on the record sheet's seven recommendations, which the author has not yet picked; the pledge line is quoted in the recommended English wording and catalogued under `gazette-first-number-1849`; the mover's name is said to be printed but not given (Abner's surname stays the author's). Tic fixes before review: "It was even true." (echo of chapter 16), and the queue's laughter thinned so Abigail's scene keeps the laugh. Pass A and Pass B run in fresh contexts on the reader text.
