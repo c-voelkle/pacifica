@@ -1,0 +1,122 @@
+# Chronicler cards for 1.1.3 (PROCEDURE.md, "Chronicler passages"). One card per Chronicler
+# scene, keyed by the scene's slug. Check with: python3 tools/chronicler.py cards 1.1.3
+#
+# Written on 18 December 2026. The cards of the-bridge, london-and-washington and
+# the-opening-managed were written after their drafts, from their records and prose, so that
+# 1.1.3 locks under one system (author, 18 December 2026).
+
+# The one passage of the section where the Thalassia Archive shows physically (the shelf the
+# length of a wall, from the author's own rewrite of 17 December).
+archive_slot = "the-opening-managed"
+
+[card.the-bridge]
+job = "compression"
+question = "Why does Polk, who has just declined to take the coast, still instruct Trist to ask for it at the peace table?"
+lens = "internal-contradictions"
+foil = "A President who suspends operations on the coast has given California up."
+docs = ["polk-diary", "trist-instructions-1847", "buchanan-vallejo-initialed-text-1847"]
+background = ["fremont-arrest-order-1847"]
+collision = "Polk's diary has the standstill as a matter of ships and regiments; the same month's instructions still ask for Upper California; in September Buchanan initials a text with the Republic's envoys, initials and not a signature."
+linger = "November: Trist recalled and staying on, four weeks after the find."
+limit = "Washington does not know of the find; what it would have done had it known stays unsaid."
+speculation = "none"
+already_dramatized = [
+  "Kearny's report and the Larkin memorandum (I-1): not told again",
+  "the Battalion's winter road (the-deed's opening)",
+  "Hartnell: out, he sails only after Querétaro (chapter 14)",
+]
+silences = []
+frame = false
+stops_on = "Trist staying to bargain with Querétaro over the coast."
+exemplars = ["the-passport"]
+note = "Card written after the draft (18 December 2026). The prose names 'this archive' for the initialed copy; the section's archive slot is the-opening-managed (for the author)."
+
+[card.london-and-washington]
+job = "compression"
+question = "How did three rooms far from California, in the winter of 1848, decide whether a country would be waiting when its envoys landed?"
+lens = "determining-factors"
+foil = "The Republic's fate was settled at the treaty table in Mexico, or on the coast."
+docs = ["fremont-court-martial-record", "jessie-fremont-letter-book", "buchanan-note-vallejo-1848", "guadalupe-hidalgo-1848", "congressional-globe-1848", "polk-diary", "hartnell-london-letters", "bondholders-minute-1848"]
+background = ["buchanan-vallejo-convention-1848", "senate-journal-1848-03-10"]
+collision = "Polk's diary expects California to come to the United States of itself, as Texas did; the bondholders' minute, a month later, fixes the day it must first pay London."
+linger = "The two clocks: Polk's diary that night, and London's date."
+limit = "Hartnell's letters take the mines clause for Elias's habit; that he was used waits for chapter 16."
+speculation = "none"
+already_dramatized = [
+  "'renegade dragoon' is I-1's plant, paid off here and at Sonora in 1850 (1.1.4)",
+  "Lincoln's marked speech arrives with Vallejo (chapter 15)",
+  "Hartnell's 'used' (chapter 16)",
+]
+silences = []
+frame = false
+stops_on = "The Republic owing London no cash until the first of July 1849."
+exemplars = ["the-passport"]
+note = "Card written after the draft (18 December 2026). Eight papers in 575 words: `cards` says so; the author decides at G4 whether it stands."
+
+[card.the-opening-managed]
+job = "compression"
+question = "Why does Polk announce the Republic's gold on the summer's rumors, two months after its law was in force?"
+lens = "before-and-after"
+foil = "A President who announces gold knows the country he announces it in."
+docs = ["mining-decree-1848", "director-notice-1848", "hartnell-letter-autumn-1848", "polk-message-1848", "larkin-dispatches-1848", "sf-harbor-register", "squadron-deserters-correspondence"]
+background = ["buchanan-vallejo-convention-1848"]
+collision = "Polk's message rests on Larkin's and the squadron's summer dispatches, a hundred days on the road; the decree was signed while the last of them was at sea, and the message does not mention it."
+linger = "Washington reading the summer's rumors when the Republic's register is already in force."
+limit = "That the silence deceived anyone stays unsaid."
+speculation = "none"
+already_dramatized = [
+  "Hartnell's clause (chapter 14): its 'used' is one sentence here",
+  "the rush at Sutter's Fort (sutters-fort, Caleb)",
+]
+silences = []
+frame = false
+stops_on = "The first quarrel under the treaty: the deserters asked for by name, and the sheriffs' answer in writing."
+exemplars = ["the-passport"]
+note = "Card written after the draft (18 December 2026). The author's rewrite of 17 December (18:18), adopted word for word, holds the section's archive slot."
+
+[card.the-landlord]
+job = "compression"
+question = "Why does the man who holds the deed to Las Mariposas end 1849 collecting rent on a goldfield whose quartz he cannot claim?"
+lens = "before-and-after"
+foil = "A deed to ten leagues should carry what lies under them, as Frémont's own country's law would have it, and the man who rode with the Bears in 1846 should come back a master."
+docs = ["mining-law-1849", "naturalization-act-1849", "census-1790", "colorado-post-register", "mariposa-claim-books", "fremont-rent-book", "mariposa-license-book"]
+background = ["carson-dictated-account-1856"]
+waive = ["budget"]
+waive_note = "Author, 18 December 2026: the target rises to 420 because both laws and Las Mariposas need it; seven papers, most of them read in a clause each, the Mariposa books together."
+collision = "The post's register gives him a landing paper and nothing more; the license station's book enters him among the newcomers at four dollars; his steward's rent book runs to forty pages of dues from other men's claims on his own grant."
+linger = "Las Mariposas: the three books side by side, where the deed meets the two laws."
+limit = "No paper says why he never filed a first paper. Carson's account of that winter says he asked no questions and was told nothing."
+speculation = "none"
+already_dramatized = [
+  "the sale of the Mariposa to Frémont (1.1.2): a clause at most",
+  "Quiroz's license paper, two dollars and four (the next scene): the Chronicler states the figures once, the scene shows them",
+  "the vote in 1851 (the-tuolumne): not here",
+  "reserved: the Comparison of Thorne and Frémont is 1861's; 'the most famous American in California is the one who stayed a foreigner' is the Chronicler's line of 1852 (CR-109 A5)",
+]
+silences = []
+frame = false
+stops_on = "Frémont's own name in the license station's book, at the newcomer's four dollars a month."
+exemplars = ["the-passport", "three-fires"]
+note = "Two jobs fused by the author's trim (15:52): the statutes and the landlord. r3 (18 December 2026) reads the 1790 census in place of the line on the 1851 vote, which belongs to the-tuolumne."
+
+[card.the-gazette]
+job = "compression"
+question = "What does the Republic choose to print about itself in its first gazette, and what does it leave to the camps?"
+lens = "hidden-meanings"
+foil = "A young republic's first official paper would print its founder and its story: Olompali, the find, the man the camps were already talking about."
+docs = ["gazette-first-number-1849", "tuolumne-resolution-1849"]
+background = ["mining-law-1849", "sacramento-removal-act-1849"]
+collision = "The two front pages: the same tables under different leading matter, in English the claim, the court and the date of the vote, in Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar (CR-109 H-7). Neither is false; the Chronicler lays them side by side."
+linger = "The two front pages side by side; the one line on the pledge returned uncalled."
+limit = "Neither page holds the man: no portrait, no Olompali, not the name the queue gave him. Each crowd's coat (H-26) survives in no paper of 1849 (record sheet, decision 5)."
+speculation = "none"
+already_dramatized = [
+  "the Tuolumne meeting and Abner spelling his name (chapter 17): the resolution is named, not retold",
+  "the pledge of the claims (the-coupon): the line in the gazette pays it off, nothing more",
+  "out of span: the print of Olompali is 'some years later' (CR-108 D-42)",
+]
+silences = ["ensayador-name"]
+frame = false
+stops_on = "The government's move upriver to Sacramento in December, short."
+exemplars = ["the-passport", "roll-of-deeds"]
+note = "Record sheet for G2, 18 December 2026: the Claude Doc 'Pacifica 1.1.3 · The gazette · record sheet (G2)'. Its seven decisions (the question, where the run survives, the press, the pledge line, each crowd's coat, the Spanish leading matter, the resolution and its mover) are open; the finding aid takes the answers."

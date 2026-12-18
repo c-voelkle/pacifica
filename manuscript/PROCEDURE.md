@@ -24,7 +24,8 @@ The author reads at each gate in a review doc generated from the repository; at 
 3. **The handover** from the previous section: open threads due here (`outline.py threads`), what the POV characters know and carry.
 4. **Voices and layers:** the profiles in `style/voices/`, and the layer rules (the Chronicler renders only what a source gives him; sensory detail lives in POV scenes).
 5. **Conventions:** US spelling, the house names, and the names this section needs settled once.
-6. **Open questions:** every canon gap or tension the section touches, each with a recommendation. The author decides them at G1; nothing open goes into Stage 2.
+6. **The Chronicler's questions** (layer 1 of "Chronicler passages" below): one line per Chronicler passage, its job, its question and what a reader would expect instead. The author decides them at G1 with the rest of the brief.
+7. **Open questions:** every canon gap or tension the section touches, each with a recommendation. The author decides them at G1; nothing open goes into Stage 2.
 
 ## Stage 2: scene records
 
@@ -36,9 +37,10 @@ The whole section is written as stubs before any prose: chapter files holding on
    - `build`: where the scene enters, its two or three concrete particulars, and where it stops (mid-motion if it can);
    - `unsaid`: the one thing the scene must never state aloud. The drafter keeps it off the page and the Stage 5 reviewer checks for leaks;
    - `weight`: `set-piece`, `scene` or `bridge`, which sets how deep Stage 3 goes.
+   A Chronicler scene also gets a card in the section's `chronicler.toml`, and its record (layer 2): the papers it will read, entered in the finding aid with who made them and for whom, what they say and leave out, and where they survive. For the Chronicler this research comes before G2, because the record is his stub. `chronicler.py cards` checks the cards; `chronicler.py sheet <section>` renders the record sheet, which a referee checks as an archive before the author reads it.
 4. **Machine checks:** `outline.py check` (it warns on a stub without `build`, `unsaid` or `weight`, and a chapter in stubs without `mode`), the spine measure in `report`, `prune`, `threads`.
 5. **A fresh-context outline review** by a separate reviewer: canon consistency, whether every scene turns something, repeated reveals, POV balance.
-6. **G2.** If the last chapter runs long, the Chronicler compresses it; a section's boundaries do not move without the author.
+6. **G2.** If the last chapter runs long, the Chronicler compresses it; a section's boundaries do not move without the author. The author reads the Chronicler's record sheet in a Claude Doc beside the stubs and decides it: which papers exist, what the in-world ones say in their printed words, where they are held.
 
 ## Stage 3: research
 
@@ -51,6 +53,8 @@ The whole section is written as stubs before any prose: chapter files holding on
 
 `research.md` is a **pantry, not a checklist**: the drafter takes what a scene needs and leaves the rest on the shelf.
 
+For a Chronicler scene, Stage 3 is the reading (layer 3): how each paper of the approved record is read for its agenda, where the papers collide, where the words linger, what he will not conclude, and where he stops. It goes on the card. A referee checks it for the errors Schrag names: what came first taken as the cause, a single cause, witnesses chosen to agree, the losing side denied its reasons.
+
 ## Stage 4: drafting
 
 Scenes are drafted in reading order, each continuing from the text before it, never written cold from a summary.
@@ -60,7 +64,7 @@ Scenes are drafted in reading order, each continuing from the text before it, ne
    - **the entry bridge:** one sentence saying how the POV character got from the end of the previous scene to the start of this one (place, time, job, motive). If the prose does not carry it, the scene opens with it.
 2. **The drafting rules:**
    - **opener rule:** a paragraph's first sentence hangs on the one before, continuing the action, referring back or starting mid-thought; it never announces what the paragraph will show and is never balanced for effect (`claude/prose-quality-pivot-findings.md`);
-   - **layer rule:** the Chronicler only renders sources; sensory detail belongs to the POV scenes;
+   - **layer rule:** the Chronicler only renders sources; sensory detail belongs to the POV scenes. A Chronicler passage is drafted from its packet (`chronicler.py packet`), as the continuation of the text before;
    - **pantry rule:** two to four particulars that do work in the scene, the rest left on the shelf; nothing invented that the research could have supplied;
    - **unsaid rule:** the record's unsaid line stays unsaid. Characters' own idiom may stand inside the narration;
    - **target band:** a scene's `target` is soft, ±20%. Never cut a first-mention introduction, a POV anchor or a geographic transition to hit a target; a scene that must run past +20% to keep them is flagged to the author, not cut.
@@ -84,11 +88,34 @@ Scenes are drafted in reading order, each continuing from the text before it, ne
 1. **Scripts:** `outline.py check`, `voice_check.py` per section, `lint_canon.py`; a hygiene pass for mechanical tells (dashes, dated words) where a tool for it is at hand, never a gate.
 2. **Cross-section tics:** `tools/prose_audit.py tics` over every drafted section so far, for house formulas that only show across sections (the watch words in `style/tics.toml`, repeated four-word phrases, the short closing sentences). A new formula found here goes into `tics.toml`.
 3. **Fact audit:** every checkable statement in the prose (dates, numbers, places, objects, who was where) is traced to `research.md` or canon; anything untraced is sourced or cut.
-4. **Fresh-context review** (root `AGENTS.md`), Pass A and Pass B as in Stage 4 over the whole section before G4. Pass A: a separate reviewer gets only the blind packet, meaning the prose, the canon passages it rests on, the rules and the unsaid lines, never the drafting notes. It covers consistency (dates, identities, knowledge, protected mysteries), literary effect (agency, motive, conflict, viewpoint, clarity) and leaks of the unsaid. Every check returns verbatim quotes with a proposed cut or change, or says it searched and found nothing.
-5. **One consolidated fix list,** applied; the scripts run again.
+4. **Chronicler referee:** `chronicler.py audit` over the section, and a fresh-context referee who answers the seven questions of `style/chronicler_craft.md` (section 6) with the card and the finding-aid entries in hand. The audit is material for the referee, never a gate.
+5. **Fresh-context review** (root `AGENTS.md`), Pass A and Pass B as in Stage 4 over the whole section before G4. Pass A: a separate reviewer gets only the blind packet, meaning the prose, the canon passages it rests on, the rules and the unsaid lines, never the drafting notes. It covers consistency (dates, identities, knowledge, protected mysteries), literary effect (agency, motive, conflict, viewpoint, clarity) and leaks of the unsaid. Every check returns verbatim quotes with a proposed cut or change, or says it searched and found nothing.
+6. **One consolidated fix list,** applied; the scripts run again.
 
 ## Stage 6: the lock
 
-1. **G4:** the author reads the reader edition (`outline.py render --edition reader --section <slug>`) in a Claude Doc (Stage 4, item 7), records in a second tab, and gives decisions in one sheet: accept, reject or change, point by point. The aim is one round of fixes, two at most.
+1. **G4:** the author also reads the section's Chronicler passages alone, in order (`chronicler.py thread <section>`), and at a movement's last section the whole movement's (`chronicler.py thread 1.1`). The author reads the reader edition (`outline.py render --edition reader --section <slug>`) in a Claude Doc (Stage 4, item 7), records in a second tab, and gives decisions in one sheet: accept, reject or change, point by point. The aim is one round of fixes, two at most.
 2. **The lock:** `locked` in each chapter's front matter, the log in `notes.md`.
-3. **Canon follows the chapter, above a threshold.** A canon amendment is filed only when the section introduces a fact, date, name or object that later sections must honor, as one amendment for the section, approved with the lock. Particulars local to one scene stay in the manuscript and `notes.md`.
+3. **The Chronicler's papers follow the chapter.** The papers the locked chapters cite, and their printed wording, are canon from the lock: their finding-aid entries change only by amendment.
+4. **Canon follows the chapter, above a threshold.** A canon amendment is filed only when the section introduces a fact, date, name or object that later sections must honor, as one amendment for the section, approved with the lock. Particulars local to one scene stay in the manuscript and `notes.md`.
+
+## Chronicler passages
+
+Adopted on [date, at the author's decision]; it replaces v4.1 of 18 December 2026. The Chronicler works as a historian, and his passages are built in layers on the section's gates, as the POV scenes are: the question, then the record, then the reading, then the draft, then the whole. His papers are canon once printed, so they are settled before the prose, as any fact is. The method, with its sources in Zachary M. Schrag's *Princeton Guide to Historical Research* and its examples from the locked chapters, is in `style/chronicler_craft.md`.
+
+| Layer | Stage, gate | What is settled | Tool |
+|---|---|---|---|
+| 1. The question | Stage 1, G1 | job, question, foil, one line each | the brief |
+| 2. The record | Stage 2, G2 | the papers: who made them, for whom, what they say and leave out, where they survive; in-world wording | `cards`, `sheet`, the finding aid |
+| 3. The reading | Stage 3 | how each paper is read, the collision, the limit, where he stops | the card |
+| 4. The draft | Stage 4, G3 | the passage, as the continuation of the text before | `packet` |
+| 5. The whole | Stage 5, G4 | the passages with the section, and alone; the movement's alone at its end | `audit`, `thread` |
+| 6. The lock | Stage 6 | the cited papers become canon | the finding aid |
+
+1. **Scale.** An epigraph or a compression bridge up to about 350 words takes the short form: its question and its papers on the sheet, no separate reading pass. An essay, a forensic passage or a frame passage takes every layer in full. A section has one record sheet at G2, whatever the number of its passages, never a document per passage.
+2. **The archive's slot.** The section's `chronicler.toml` names the one passage where the Thalassia Archive may show physically (`archive_slot`); elsewhere "in this archive" is not used as a citation tag (`style/chronicler_craft.md`, section 5).
+3. **Research and invention are kept apart.** On the sheet a `real` or `analogue` paper is checked against its source by Claude; an `in-world` paper is the author's to decide.
+4. **The finding aid** (`archive/finding_aid.toml`) holds every paper once for the book, with its standing (`real`, `analogue`, `in-world`), any printed wording, and the silences no paper settles. `chronicler.py catalog` checks it and maps every scene's `cites` to it.
+5. **The referee** checks the record (the seven questions at the foot of the sheet), the reading (Stage 3) and the passage (Stage 5, item 4). Prose is judged by the author's blind ear (`claude/prose-quality-pivot-findings.md`), not by counts.
+6. **After the draft,** the scene's `cites` is updated, and every new paper or new wording goes into the finding aid.
+7. **Years outside a scene's span** are welcome for a paper's provenance, later testimony, or a deliberate echo or freeze; they are cut only where they leak into an upcoming scene's tension, steal a reserved canon beat, or deliver a hindsight verdict (author, 18 December 2026).
