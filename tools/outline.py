@@ -812,9 +812,11 @@ def tag_keys(tag, ignore):
 
 
 def check_walkons(sections):
-    """The walk-on register (author, 18 December 2026): a walk-on's one particular, in parentheses after
-    its `present` entry, may share no word with another walk-on's tag anywhere in the book, and is never
-    only a build word (manuscript/style/walkons.toml). The same walk-on may carry its tag into later scenes."""
+    """The walk-on register (author, 18 December 2026): a walk-on's distinguishing particular, physical or
+    not, in parentheses after its `present` entry, may share no distinctive word with another walk-on's
+    anywhere in the book. Common physique words ("lean", "big": manuscript/style/walkons.toml) may stand in a
+    tag but do not make it distinct; tools/lint_walkons.py counts them in the prose. The same walk-on may carry
+    its particular into later scenes."""
     words = load_walkon_words()
     if words is None:
         return []
@@ -824,12 +826,9 @@ def check_walkons(sections):
     for s in all_scenes(sections):
         for name, tag in s.walkons():
             keys = tag_keys(tag, ignore)
-            builds = [k for k in keys if k in build]
             rest = [k for k in keys if k not in build]
-            if builds:
-                out.append(("warning", where(s), f"present: {name} ({tag}): a build word ({', '.join(builds)}) is no particular; tools/lint_walkons.py counts it"))
             if not rest:
-                out.append(("error", where(s), f"present: {name} ({tag}): the tag gives no particular, only build or common words"))
+                out.append(("error", where(s), f"present: {name} ({tag}): nothing in it is distinct, only common physique or common words"))
             who = name.lower()
             for k in rest:
                 prev = used.get(k)
@@ -1132,8 +1131,8 @@ def cmd_prune(sections, voices, idx=None):
 def cmd_walkons(sections):
     """The walk-on register in reading order, and the walk-ons of unlocked chapters still without a tag."""
     print("# Walk-on register\n")
-    print("Each walk-on's one particular, from `present` (`name (particular)`). `outline.py check` refuses a "
-          "particular that shares a word with another walk-on's.\n")
+    print("Each walk-on's distinguishing particular, physical or not, from `present` (`name (particular)`). "
+          "`outline.py check` refuses one that shares a distinctive word with another walk-on's.\n")
     n = 0
     for s in all_scenes(sections):
         for name, tag in s.walkons():

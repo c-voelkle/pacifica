@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Walk-on introductions: the build–age–clothes triad (manuscript/PROCEDURE.md, Stage 4, the walk-on rule).
+"""Walk-on introductions: physique words shared too often, and one introduction shape repeated (PROCEDURE.md, the walk-on rule).
 
   python3 tools/lint_walkons.py [--section SLUG ...]
 
@@ -9,9 +9,10 @@ Reads every drafted scene in reading order and lists three kinds of hit:
   intro   the introduction formula "… was a <words> man/woman" ("He was a stout, square man")
   age     a rounded age ("forty or so", "near forty", "forty-odd", "in his forties")
 
-It fails (exit 1) when a section or chapter goes over the caps in manuscript/style/walkons.toml:
-each build word in one scene a section, the introduction formula and the rounded age once a
-chapter. A build word repeated inside one scene (a handle for the same person) counts once.
+Physical description is wanted; what it checks is that it stays distinct. It fails (exit 1) when a
+section or chapter goes over the caps in manuscript/style/walkons.toml: the same physique word on
+more than two characters (scenes) a section, and the introduction formula or a rounded age more than
+once a chapter. A build word repeated inside one scene (a handle for the same person) counts once.
 Locked chapters are listed but never fail on their own. Repeats across sections are listed as
 watch items, never failures. With --section, failures are reported for those sections only; the
 cumulative tables still cover every drafted section, since the formula shows only across them.
@@ -42,8 +43,7 @@ NOT_SUBJECT = {"there", "it", "this", "that", "here", "what"}  # "There was a ma
 NUMS = "twenty|thirty|forty|fifty|sixty|seventy|eighty"
 AGE = re.compile(
     rf"\b(?:(?:{NUMS})(?:-\w+)?(?: or so| or thereabouts|-odd)|near (?:{NUMS})|"
-    rf"in (?:his|her) (?:twenties|thirties|forties|fifties|sixties|seventies|eighties)|"
-    rf"(?:{NUMS}) years (?:older|younger) than)\b", re.I)
+    rf"in (?:his|her) (?:twenties|thirties|forties|fifties|sixties|seventies|eighties))\b", re.I)
 NOT_AGE = set("""men women people wagons miles yards feet dollars head horses mules years days weeks months
 ships boats tons pounds times rifles guns shots families souls hands carts""".split())
 

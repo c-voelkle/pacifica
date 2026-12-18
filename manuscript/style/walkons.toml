@@ -1,12 +1,12 @@
-# Walk-on descriptions (author, 18 December 2026). Read by tools/lint_walkons.py (the introduction
-# lint) and by tools/outline.py (the register of walk-on tags in `present`).
+# Walk-on descriptions (author, 18 December 2026, revised 14:58). Read by tools/lint_walkons.py (the
+# introduction lint) and by tools/outline.py (the register of walk-on particulars in `present`).
 #
-# The walk-on rule (PROCEDURE.md, Stage 4): a minor character is introduced by the one particular that
-# does work in the scene (an act under way, an object in the hand, a habit of speech, the mark of a
-# trade or a wound, a fact of origin from the research), never by the build–age–clothes triad
-# ("He was a narrow man of forty or so in a clean shirt").
+# The walk-on rule (PROCEDURE.md, Stage 4): characters on the page have physical attributes, and each is
+# specific and distinct, not shared over and over with other characters ("narrow" for three men, "big"
+# for four). The introduction's shape varies: not "He was a <adjective>, <adjective> man near forty" for
+# every newcomer in a chapter.
 
-# Build words: flagged when they describe a person (before a person noun, or after "He/She was").
+# Physique words: counted when they describe a person (before a person noun, or after "He/She was").
 build = [
   "narrow", "lean", "thin", "big", "tall", "short", "stout", "heavy", "broad", "square", "small",
   "slight", "spare", "wiry", "rawboned", "raw-boned", "gaunt", "fat", "plump", "burly", "stocky",
@@ -38,6 +38,6 @@ tag_ignore = [
 ]
 
 [caps]
-build_per_section = 1   # each build word at most once in a section, across voices
+build_per_section = 2   # the same physique word on at most two characters a section, across voices
 intro_per_chapter = 1   # "He/She was a … man/woman" at most once in a chapter
 age_per_chapter = 1     # "forty or so", "near forty", "-odd", "in his forties" at most once in a chapter

@@ -33,6 +33,7 @@ class LintHits(unittest.TestCase):
 
     def test_rounded_age(self):
         self.assertEqual(kinds("A short man of forty or so came across the yard."), ["build", "age"])
+        self.assertNotIn("age", kinds("He was a short, broad, bowlegged man twenty years older than Elias."))
 
 
 class Register(unittest.TestCase):

@@ -570,3 +570,13 @@ Approved: (1) a lint and (2) a register.
 - ch18 eli, **Abigail**. She has been sitting on his step under his lantern, darning a gray wool stocking while she waits for him. She does not put the work down to stand up. She stands in his path with her hands on her hips, the stocking on one fist and the needle through the heel, and he sees this before he has finished his petitioner's answer. The section now ends on her taking the needle out of the heel and going on darning in the street while he laughs. The image is the girl who mended his clothes and sewed the Plutarch's leaves with darning thread (1.1.1, ch3), and her mark for the book: the woman who mends him, and who does not stop her work for the Director. "Tall young woman in a dark bonnet and a gray shawl" is gone. The bonnet stays in the recognition paragraph.
 
 Lint over 1.1.3: none over the caps. Section voices: Elias 8.8% over forty words with a mean of 18.9, Caleb in band.
+
+**18 December, 14:58, the walk-on rule corrected (author)**
+"I absolutely do want characters on page to have physical attributes. I just want them to be specific and distinct rather than shared over and over again with other characters", and "I just don't want them to follow the exact same pattern every time." The 14:46 round over-corrected:
+- **Restored:** the ch14 commandant ("a lean officer in a cloak"); ch16's big Hawaiian and "a lean young man in a hickory shirt" with the cut on his chin; the ch18 sergeant ("a short, broad, bowlegged man twenty years older than Elias, with a gray moustache…") and his hat, carried in and put on.
+- **Kohler** keeps his physique in a different shape from the sergeant's: "He was stout and square and near forty, and he still shaved every morning in a city of beards, as he had when he was a jeweler on Maiden Lane…".
+- **Kept:** Pico without "He was a big man" (ch8 already gave his size), and Abigail's darning.
+- **The rule** (PROCEDURE.md, `walkons.toml`) now asks for specific, distinct physical attributes and a varied introduction shape. It no longer asks for no physique.
+- **The lint's cap** is the same physique word on at most two characters a section; "lean" twice in 1.1.3 passes. "Twenty years older than" no longer counts as a rounded age.
+- **The register** takes physical particulars. Common physique words in a tag no longer draw a warning; they simply do not make it distinct.
+- Lint over 1.1.3: none over the caps.
