@@ -640,3 +640,11 @@ The author's Doc edit of the-tuolumne (rev 56) is brought into the repo: "under 
 - "Elias knew he wore it": close third.
 
 The rest goes to the author on the G4 sheet.
+
+**G4 doc (18 December, about 18:30):** [Pacifica 1.1.3 · The Six-Month Silence and the Assayer · G4](https://claude.ai/artifact/NzsW97wYiNwTeUdtNfCJCj) (doc id b2246e12-6282-48dc-8eb7-dada8507b604). Four tabs:
+- **Reader edition:** imported from `outline.py render --edition reader --section 1.1.3` at `5c47716`; the scene rules were put back by hand.
+- **Decisions:** the G4 sheet, 17 items. 1–3 must be settled before the lock: the gazette's seven decisions with (a) his name printed and (b) the front page made clear; the Chronicler's band waiver; the section's canon amendment.
+- **Scene records.**
+- **Chronicler alone** (`chronicler.py thread 1.1.3`).
+
+The lock waits for the author's sheet.
