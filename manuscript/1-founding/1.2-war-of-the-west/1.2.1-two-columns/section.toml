@@ -1,12 +1,12 @@
 # 1.2.1 in the macro outline. Planned: no chapters yet. Write synopsis and turn
 # when the section is stubbed; `plan` is the outline's material, not canon.
 title = "The Two Columns"
-span = "1861"
-when = "1861"
+span = "1860–1861"
+when = "1860/1861"
 voices = ["elias"]
 pov_note = "Elias"
 synopsis = ""
 turn = ""
 chapters = []
-plan = "July 1861 closed Council as Challenge Evening (Sherman as respondent); five war aims; Two Columns and Two Sumters; Hawaiian packet and Lincoln's refused redress. Doc: Lincoln's 4 July message. Alvarado's May 1861 Sacramento speech, his letter, and the **Comparison of Thorne and Frémont** at Frémont's Nov 1861 removal."
-plan_source = "macro outline Rev 3 (7 December 2026), with Rev 4's additions"
+plan = "Pre-war fuse (moved from 1.1.5): Washoe & Carson Convention withdrawal; Chronicler bridge on American politics (1858 debates & \"Spotty\" barb, Lincoln's rise) leading into July 1861 closed Council as Challenge Evening (Sherman as respondent); five war aims; Two Columns and Two Sumters; Hawaiian packet and Lincoln's refused redress. Doc: Lincoln's 4 July message. Alvarado's May 1861 Sacramento speech, his letter, and the **Comparison of Thorne and Frémont** at Frémont's Nov 1861 removal."
+plan_source = "macro outline Rev 3 (7 December 2026), with Rev 4's additions and 18 December 2026 shift from 1.1.5"

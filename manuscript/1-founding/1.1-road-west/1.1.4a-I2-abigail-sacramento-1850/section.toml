@@ -2,12 +2,12 @@
 # headed by place and date, one non-Core POV. Planned: no chapter file yet.
 kind = "interchapter"
 title = "Abigail Merritt"
-heading = "Sacramento, c. 1850"
-when = "1850"
+heading = "Sacramento, summer 1851"
+when = "1851-06/1851-08"
 person = "CT-PASTOR-DAUGHTER"
 voices = ["abigail"]
 chapters = []
 outline_after = "1.1.4"
-aspect = "Character: Elias before power, seen by the pastor's daughter who knew him as the boy who broke her father's nose; a Methodist mission on Pacifica's religiously free frontier."
-plan = "Silas's conception and the private road not taken. Plants Abigail for 1863, her 1887 Donner line, and the 1906 mission school. canon `L298`"
-plan_source = "macro outline Rev 4 (11 December 2026)"
+aspect = "Character: the woman Elias left behind choosing a good man without calling Elias back by obligation; a Methodist mission on Pacifica's religiously free frontier."
+plan = "Summer 1851, after Elias sails for Honolulu: Abigail discovers she is pregnant and refuses to send word to the ship; Henry Pruett asks for her, hears the whole truth, and asks again; August marriage and departure for San Antonio (Silas born late 1851). Plants Abigail and Silas for 1863 (*Pruett's Watch*), her 1887 Donner line, and the 1906 mission school. Canon `L382` (`CR-022`, `CR-109`)."
+plan_source = "macro outline Rev 4, amended 18 December 2026"
