@@ -176,7 +176,7 @@ Elias took the floor. He opened his saddlebag, took out the county's book of lic
 
 "Mr. Chairman." The chairman nodded to him, and he spoke to the chair and not to Elias. "I'd like the Director to answer this meeting one thing. We pay four dollars a month to a government we had no hand in electing, under a law its Assembly passed before most of us were in the country. Up the creek at the Sonoran camp they pay two, and we're told to wait till fifty-one for a ballot. Where I come from they fought a war over a smaller tax than that."
 
-He sat down.
+He sat down, and a growl of "That's so" went along the benches and up the slope behind them.
 
 "They pay two because they've been six months on the register," Elias said. "So will you, when you've been on it as long. The license follows the register, not the flag. A man who strips a bar in the summer and sails for home in November leaves no road behind him, and the law charges him for that. There are Sonorans up that creek who walked in at Easter, and they pay four, the same as you."
 
