@@ -1,6 +1,6 @@
 +++
 dateline = "The Mokelumne and Carquinez · October 1847"
-synopsis = """On a bar of the Mokelumne a Sonoran will not show the upper pocket until Elias writes two promises down, and a Miwok guide names his price to Caleb, who two nights before learned what Elias has kept since Álamos. At Carquinez, behind bolted shutters, Elias proves the gold by the Colonel's craft, signs the partners' deed and refuses Castro a share on a rule that binds the President too. Washington, meanwhile, bargains over a country it thinks it knows."""
+synopsis = """On a bar of the Mokelumne a Sonoran will not point until Elias writes two promises down, and a Miwok guide names his price to Caleb, who two nights before learned what Elias has kept since Álamos. At Carquinez, behind bolted shutters, Elias proves the gold by the Colonel's craft, signs the partners' deed and refuses Castro a share on a rule that binds the President too. Washington, meanwhile, bargains over a country it thinks it knows."""
 turn = """The richest strike in North America has four finders, a deed and a rule, and the Republic has a secret to keep."""
 canon = ["CR-028", "CR-097", "CR-108", "CR-108-R6", "CR-109", "CR-111", "CR-112"]
 mode = "mixed"

@@ -726,3 +726,17 @@ The lock waits for the author's sheet.
 - **15 (new prose).**
   - Quiroz walks the gravel "squinting the way he always squinted, as if there were sun on water in front of him even in the shade": a gambusino's mark of trade.
   - Tumu is "a man past forty who wore his hair up in a net of fine cord" (Levy, *Handbook* 8: the headmen's people's hair nets, research §the-bar) [S~].
+
+**18 December, after 19:30: ready for the lock**
+- The G4 decisions are applied (`aea855e`) and items 11 and 15 are drafted (`b081e3a`).
+- `CR-108-R7`, the section's canon amendment (G4 item 3), is filed and integrated on this branch (`d31609c`). It carries the eight items of the G4 sheet and the brief's Q3, Q15, Q16, Q21 and Q22. `preflight.py --integration`: 9 of 9.
+- Four record lines brought in line with the prose and the amendment:
+  - chapter 13's synopsis: the Sonoran "will not point until";
+  - the-arrears and the-coupon synopses: the cuartel;
+  - eli's synopsis: she gets up off his step and stands on the planks.
+- G4 doc updated:
+  - Reader edition at rev 42, checked against the render;
+  - Decisions tab marked decided, with items 12 and 13 in the author's wording;
+  - Chronicler alone regenerated from `chronicler.py thread 1.1.3`;
+  - Scene records patched.
+- The lock waits for the author's word.
