@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 117 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 118 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2067,6 +2067,20 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - CR-110's three 'parlour's read 'the library' (T1 Case B); CR-110 §A3.1 item 1 corrected to the jail (CR-108-R4).
 - voice_check.py measures dashes, and, but and for per 1,000 words (A6).
 - Carson's letter's reference text in I-1 research.md §4, in the order and particulars of the locked prose; no marker at Ranchos (A5).
+
+### CR-108-R7 — Section 1.1.3: the canon amendment of The Six-Month Silence and the Assayer (1847–1849)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The presidio company's arrears, owed since the summer of 1847, are paid in coin at the cuartel in Monterey in May 1849 (A1, T1 case B; L325).
+- The find at the bar as the locked prose has it: Quiroz will not point until the two terms are signed, advises waiting for spring, and reads the heavy gold as lying where the old channel turned; Elias stakes the turn and digs, and the pocket is in slate (A2; L307).
+- Larkin is the American consul at Monterey in October 1847 and chargé from June 1848 (A3; note in L297).
+- The Mining Law of 1849 lets a registered claim be sold, mortgaged, inherited and pledged (A4; L322).
+- Kohler, once an alderman of New York's Sixth Ward, writes the examination of July 1849 on a check piece of twenty-two carats; Sergeant Ortega, one of de la Torre's lancers at Olompali, fails it (A5, A6; L331).
+- The Tuolumne meeting at the American Camp on Woods Creek, September 1849, with the Director present and Abner Stebbins as mover; the gazette's first number with the mover's name in full, the Director's name over the tables and the English leading matter (A6, A7; L334).
+- Elias's lodging at Sacramento by December 1849 and Abigail waiting on his step (A8; L345).
+- CR-108-R4 A14 lifted: no section owes Marshall a scene (A9).
+- L293 reads 'the three men of the government' (A10); L314 and L328 approved for section 1.1.3, L328 without 'alone' (A11); the spring report goes to Pico, with Castro and Alvarado (A12; L304).
 
 ### Author-approved editorial safeguards
 
