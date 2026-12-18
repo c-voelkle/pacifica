@@ -722,3 +722,7 @@ The lock waits for the author's sheet.
   - the-landlord:
     - the census is read for its agenda: "though Spain's had: its census of 1790, counting settlers by casta";
     - "Carson's account, dictated years later, says little of the visit".
+- **11 (new prose, for the author's read before the lock).** In sutters-fort, Caleb acts in the press. After Sutter goes in, the clerk's stamping hand has begun to shake, and Caleb takes the stamp for an hour. The Hawaiian comes back to the desk. The paper must be read to him before it is stamped, and nobody there has his language, so Caleb finds a boy off the same schooner with some English from a whaler. The boy puts the paper into Hawaiian a sentence at a time while the clerk reads it in English, the man makes his mark, and Caleb stamps it ("The boy said that he said thank you"). Sutter's earlier promise that the man "would be attended to directly" is kept by Caleb. The scene is 1,470 words against 1,400.
+- **15 (new prose).**
+  - Quiroz walks the gravel "squinting the way he always squinted, as if there were sun on water in front of him even in the shade": a gambusino's mark of trade.
+  - Tumu is "a man past forty who wore his hair up in a net of fine cord" (Levy, *Handbook* 8: the headmen's people's hair nets, research §the-bar) [S~].

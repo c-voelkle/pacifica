@@ -10,7 +10,7 @@ mode_note = "The rush is Caleb's, the people and the yard; the Chronicler carrie
 § sutters-fort · caleb · 1848-10
 <!--
 where: Sutter's Fort, the yard and the license desk
-present: CT-CALEB, CT-SUTTER, overland men, the license clerk (reads the decree aloud forty times, in bad Spanish), the Hawaiian off a river schooner (shouts at the clerk in his own language), the young man with his paper (a cut on his chin from shaving)
+present: CT-CALEB, CT-SUTTER, overland men, the license clerk (reads the decree aloud forty times, in bad Spanish), the Hawaiian off a river schooner (shouts at the clerk in his own language), the young man with his paper (a cut on his chin from shaving), the boy off the Hawaiian's schooner (some English from a whaler)
 mentioned: CT-ELIAS, CT-MARCUS-I, CT-HENRY-PRUETT
 turn: Sutter forgives Caleb the year's silence when he sees what it bought him, and the old valley goes under.
 synopsis: The decree is in force and Sutter's Fort is the northern license station: overland men hammer at the desk for their papers, deserters if Stage 3 allows, mules and wagons in the yard and the first claims entered in a day. In the middle of it Sutter, who was never told and who risked his fort for Vallejo's letters in 1846, learns that Caleb sat at his table all year and said nothing, and his pride flashes. Then he looks at the yard, the men stopping at the license desk instead of camping on his wheat and coin going into his ledger for the first time on revenue rather than credit, and forgives Caleb wryly. Caleb watches the valley he served in 1844 go under the noise.
@@ -77,7 +77,11 @@ He took the book back and shut it and held it against his chest.
 
 He clapped Caleb on the shoulder and went back up the step to his office, and on the way he stopped to tell the Hawaiian, in what Hawaiian he had, that he would be attended to directly.
 
-Caleb carried the new books over to the arcade and laid them beside the clerk's elbow, and then went out to the gate. It was hard to get through. Outside the walls the wagons stood in the stubble as far as the slough, and the smoke of their fires went straight up in the still air. Men were walking about between them carrying shovels they had bought in the store. A boy was driving a cow somewhere it did not want to go.
+Caleb carried the new books over to the arcade. The clerk had been stamping since first light, and his hand had begun to shake, so that the stamp came down crooked and he had to strike it twice. Caleb put the books down by his elbow and reached for it, and after a moment the clerk let him have the stamp.
+
+He worked it for an hour. The clerk wrote and read, and Caleb stamped, and the line began to move. When the Hawaiian came up to the desk again he had stopped shouting. He stood there with his jaw set. The paper had to be read to him before it could be stamped, and nobody at the desk had his language. Caleb went down the line until he found a boy off the same schooner who had some English from a whaler, and brought him up, and the boy put the paper into Hawaiian a sentence at a time while the clerk read it out in English. The big man listened to the end with his head bent. Then he made his mark, and Caleb stamped it.
+
+The Hawaiian looked at the paper, and then at Caleb, and said something to the boy. The boy said that he said thank you. Caleb gave the stamp back to the clerk and went out to the gate. It was hard to get through. Outside the walls the wagons stood in the stubble as far as the slough, and the smoke of their fires went straight up in the still air. Men were walking about between them carrying shovels they had bought in the store. A boy was driving a cow somewhere it did not want to go.
 
 Over by the corral Ignacio stood with his reata coiled on his arm, out of the press, and watched. He had run Sutter's cattle on the Cosumnes in 'forty-four, when Caleb was at the fort, and he had taught Caleb to throw a rope and most of what Caleb knew about cattle. He did not come over. When he saw Caleb looking he lifted his chin an inch and went on watching the line.
 
