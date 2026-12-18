@@ -103,7 +103,7 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | `plants` | optional | slugs of long-arc threads this scene starts (`flag-rule, big-bar-gold`); each thread is planted once |
 | `pays-off` | optional | slugs of threads this scene pays off, inverts or settles; the plant must come earlier in reading order |
 | `target` | optional | a word target for a stub; soft, ±20% (PROCEDURE.md, Stage 4) |
-| `build` | stubs | where the scene enters, its two or three concrete particulars, and where it stops (PROCEDURE.md, Stage 2) |
+| `build` | stubs | where the scene enters (a first moment, never a state relative to the POV character's arrival), its two or three concrete particulars, and where it stops (PROCEDURE.md, Stage 2) |
 | `unsaid` | stubs | the one thing the scene must never state aloud; the reviewer checks for leaks |
 | `weight` | stubs | `set-piece`, `scene` or `bridge`: how deep the research goes |
 
