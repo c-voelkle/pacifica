@@ -85,7 +85,7 @@ The sergeant came along the outside of the queue, and the men let him by because
 
 "Don Elías." He put his hand on Elias's arm and gripped it. "Your assayer has marked my paper. Tell him to sign it, and we are finished, and I will buy you a drink."
 
-Elias kept his eyes on the sheet. There were the two figures, one above the other, half a carat apart. If he put his finger on the sheet and pushed it back across the counter to Kohler and said that this was a man he knew, Kohler would sign. He would sign because the Director asked it. He would never again believe that his name on an ingot meant what it said, and neither would the clerk, who had stopped writing, or the Sonoran in the striped blanket, who was close enough to the sill now to read upside down. He felt the sergeant's hand on his arm, warm through the wet cloth, and he wanted very much to put his finger on the sheet.
+Elias kept his eyes on the sheet. There were the two figures, one above the other, half a carat apart. If he put his finger on the sheet and pushed it back across the counter to Kohler and said that this was a man he knew, Kohler would sign. He would sign because the Director asked it. He would never again believe that his name on an ingot meant what it said, and neither would the clerk, who had stopped writing, or the Sonoran in the striped blanket, who was close enough to the sill now to read upside down. He felt the sergeant's hand on his arm, warm through the wet cloth.
 
 "Mr. Kohler's examination stands," he said in Spanish. "You can sit it again in the spring. I will see that you have the furnace to practice at until then."
 
