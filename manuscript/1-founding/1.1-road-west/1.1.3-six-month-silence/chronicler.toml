@@ -1,0 +1,49 @@
+# Chronicler cards for 1.1.3 (PROCEDURE.md, "Chronicler passages"). One card per Chronicler
+# scene, keyed by the scene's slug. Check with: python3 tools/chronicler.py cards 1.1.3
+#
+# The two cards below were written on 18 December 2026 as the workbench's first examples. The
+# other Chronicler scenes of this section (the-bridge, london-and-washington,
+# the-opening-managed) were drafted before cards existed; `cards` lists them as missing.
+
+[card.the-landlord]
+job = "compression"
+question = "Why does the man who holds the deed to Las Mariposas end 1849 collecting rent on a goldfield whose quartz he cannot claim?"
+lens = "before-and-after"
+foil = "A deed to ten leagues should carry what lies under them, as Frémont's own country's law would have it, and the man who rode with the Bears in 1846 should come back a master."
+docs = ["naturalization-act-1849", "mining-law-1849", "colorado-post-register", "mariposa-license-book", "fremont-rent-book"]
+background = ["mariposa-claim-books", "carson-dictated-account-1856", "dacier-plutarch-vol-2"]
+collision = "The post's register gives him a landing paper and nothing more; the license station's book enters him among the newcomers at four dollars; his steward's rent book runs to forty pages of dues from other men's claims on his own grant."
+linger = "Las Mariposas: the three books side by side, where the deed meets the two laws."
+limit = "No paper says why he never filed a first paper. Carson's account of that winter says he asked no questions and was told nothing."
+speculation = "none"
+already_dramatized = [
+  "the sale of the Mariposa to Frémont (1.1.2): a clause at most",
+  "Quiroz's license paper, two dollars and four (the next scene): the Chronicler states the figures once, the scene shows them",
+  "the vote in 1851 (the-tuolumne): not here",
+  "reserved: the Comparison of Thorne and Frémont is 1861's; 'the most famous American in California is the one who stayed a foreigner' is the Chronicler's line of 1852 (CR-109 A5)",
+]
+silences = []
+frame = false
+stops_on = "Frémont's own name in the license station's book, at the newcomer's four dollars a month."
+exemplars = ["the-passport", "three-fires"]
+note = "Two jobs fused by the author's trim (15:52): the statutes and the landlord. Five papers for a 350-word target; `cards` says so. Either the target rises toward 420 or one law is stated in passing (background)."
+
+[card.the-gazette]
+job = "compression"
+question = "What does the Republic choose to print about itself in its first gazette, and what does it leave to the camps?"
+lens = "hidden-meanings"
+foil = "A young republic's first official paper would print its founder and its story: Olompali, the find, the man the camps were already talking about."
+docs = ["gazette-first-number-1849", "tuolumne-resolution-1849"]
+background = ["mining-law-1849", "sacramento-removal-act-1849"]
+collision = "The gazette prints receipts and names and one line on the Director's pledge; the camps' stories of the Director exist only as talk, and the gazette prints none of them."
+linger = "The one line on the pledge returned uncalled."
+limit = "How the English and Spanish front pages differ is not in canon (Stage 3). The camps' versions of the Director survive in no paper of 1849."
+speculation = "none"
+already_dramatized = [
+  "the Tuolumne meeting and Abner spelling his name (chapter 17): the resolution is named, not retold",
+  "the pledge of the claims (the-coupon): the line in the gazette pays it off, nothing more",
+]
+silences = []
+frame = false
+stops_on = "The government's move upriver to Sacramento in December, short."
+exemplars = ["the-passport", "roll-of-deeds"]

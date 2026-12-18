@@ -13,6 +13,8 @@ manuscript/
   whereabouts.toml          pins: where a person has to be, or cannot be, and on whose authority
   PROCEDURE.md              how a section is built: six stages, four gates
   style/voices/<voice>.toml one file per voice: its layer, profile and measured targets
+  style/chronicler_craft.md how the Chronicler works: the card, the packet, his moves, the referee
+  archive/finding_aid.toml  every paper the Chronicler reads, once for the book, and the silences
   style/tics.toml           watch words for the cross-section tic report
   1-founding/                            a book: <n>-<book>
     1.1-road-west/                       a movement: <n.n>-<folder in structure.toml>
@@ -20,6 +22,7 @@ manuscript/
         section.toml                     title, span, when, voices, synopsis, turn, chapter order (and plan, while planned)
         brief.md                         Stage 1: canon, cast, voices, conventions, open questions
         research.md                      Stage 3: sourced particulars and whereabouts, a pantry for the drafter
+        chronicler.toml                  the cards of the section's Chronicler scenes (tools/chronicler.py)
         notes.md                         decisions, waivers, review rounds, the lock log
         07-monterey.md                   one file per chapter, numbered as the reader numbers it
       1.1.2a-I1-jessie-washington-1847/  an interchapter, after the section it follows

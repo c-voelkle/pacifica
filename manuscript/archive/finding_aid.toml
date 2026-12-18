@@ -1,0 +1,1266 @@
+# The Chronicler's finding aid: every paper he reads, once, for the whole book.
+#
+# Read by tools/chronicler.py (catalog, cards, packet, audit). PROCEDURE.md, "Chronicler
+# passages", says when an entry is added and filled in. Seeded on 18 December 2026 from the
+# `cites` lines and the prose of the eighteen Chronicler passages in 1.1.1 to 1.1.3: every
+# `says`, `agenda` and `quote` below restates what that prose already says. An empty field
+# has not been researched yet; it is filled at Stage 3 when a card puts the paper in play.
+#
+# Fields of a [[doc]]
+#   id          stable slug; cards and audits use it
+#   title       how the Chronicler names it
+#   aliases     other names it goes by in `cites` lines and prose (matched case-insensitively)
+#   kind        letter | diary | memoir | interview | workaday | register | law | court |
+#               report | petition | treaty | periodical | life | school-text | artifact
+#               (the kinds of Schrag, Princeton Guide, chs. 6-7)
+#   standing    real       exists in our world and reads the same in Pacifica's;
+#               analogue   our world has it, but Pacifica's text differs (say how in `differs`;
+#                          never quote our world's wording for it);
+#               in-world   exists only in Pacifica (its wording is canon once printed)
+#   date        a year, a date, or a range (1824/1825)
+#   creator     who made it, and how (dictated, copied, printed)
+#   audience    who it was made for (Schrag ch. 10: "agenda" begins with the audience)
+#   agenda      what it was trying to do, as against what it says
+#   says        what it records, in a line
+#   omits       what it leaves out that a reader would expect
+#   credibility the Chronicler's standing judgement of it (Schrag ch. 6: self-interest,
+#               vividness, possibility, probability)
+#   held        where the Chronicler reads it
+#   differs     analogue only: how Pacifica's text departs from ours
+#   canon       storyline lines or CRs it rests on
+#   [[doc.quote]] wording already printed in the manuscript: text, and where first printed.
+#               Later chapters quote it the same way or not at all.
+#
+# A [[silence]] is a question no paper settles, by canon or by the record. No passage settles it.
+
+# ---------------------------------------------------------------- the Thornes and Taos
+
+[[doc]]
+id = "franklin-tax-roll"
+title = "the tax roll of Franklin, Howard County, Missouri"
+aliases = ["Franklin tax roll", "tax roll of Franklin"]
+kind = "register"
+standing = "in-world"
+date = "1824/1825"
+creator = "the county clerk (who blotted the year)"
+audience = "the county court"
+agenda = "to assess property for tax"
+says = "Reuben Thorne assessed for a horse and a cow and nothing else."
+omits = ""
+credibility = "workaday; true as far as it goes"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "st-louis-caravan-ledger-1826"
+title = "a St. Louis ledger of the Santa Fe caravan, August 1826"
+aliases = ["St. Louis caravan ledger", "St. Louis ledger"]
+kind = "workaday"
+standing = "in-world"
+date = "1826-08"
+creator = ""
+audience = "the outfitters"
+agenda = "to record who owed what"
+says = "Reuben Thorne and Christopher Carson, a saddler's runaway apprentice, in the same caravan."
+omits = ""
+credibility = "workaday"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "hannah-thorne-letters"
+title = "Hannah Thorne's letters"
+aliases = ["Hannah Thorne's letters", "Hannah's letters"]
+kind = "letter"
+standing = "in-world"
+date = "1829/1840"
+creator = "Hannah Thorne"
+audience = "family, later her son"
+agenda = ""
+says = "Mentions the Jackson County burnings of 1833 in passing; later, that her son was alive and owed for boots at Van Buren."
+omits = "Where her son was in 1833; the fire of 1837, which she never mentions."
+credibility = "a witness who could have settled the fire and does not"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "elias-early-letters"
+title = "Elias Thorne's earliest surviving letters"
+aliases = ["Elias's earliest surviving letters", "earliest surviving letters"]
+kind = "letter"
+standing = "in-world"
+date = "1830s/1840s"
+creator = "Elias Thorne"
+audience = ""
+agenda = ""
+says = "Their Spanish is a muleteer's, not a schoolroom's."
+omits = ""
+credibility = ""
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "hartford-trader-journal"
+title = "the Hartford trader's journal"
+aliases = ["Hartford trader's journal"]
+kind = "diary"
+standing = "in-world"
+date = "1835"
+creator = "a trader from Hartford"
+audience = "himself"
+agenda = ""
+says = "Thought the Colonel the most tiresome man in New Mexico; salt cellars and the Russian campaign; two reales for assays never looked at."
+omits = ""
+credibility = "hostile to the Colonel"
+held = "Thalassia Archive, in a box of Santa Fe invoices"
+canon = ["CR-108"]
+
+[[doc]]
+id = "taos-parish-book"
+title = "the parish book at Taos"
+aliases = ["Taos parish book", "parish book at Taos"]
+kind = "register"
+standing = "in-world"
+date = "1832"
+creator = "the parish priest"
+audience = "the Church"
+agenda = ""
+says = "The Colonel's return to the sacraments in 1832."
+omits = ""
+credibility = "workaday"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "elias-later-recollections"
+title = "Elias Thorne's later recollections"
+aliases = ["Elias's later recollections", "the boy's later and unkind version", "the boy's own later account"]
+kind = "memoir"
+standing = "in-world"
+date = ""
+creator = "Elias Thorne"
+audience = ""
+agenda = ""
+says = "The Colonel's pay (two mules a winter and the salt pork); his French going 'from gravel to sand'."
+omits = ""
+credibility = "late and, about the Colonel, unkind"
+held = ""
+canon = ["CR-108"]
+
+[[doc.quote]]
+text = "from gravel to sand"
+first = "02-taos.md, carsons-letter"
+
+[[doc]]
+id = "life-of-the-founder-1889"
+title = "a life of the founder printed at San Francisco in 1889"
+aliases = ["a life of the founder, San Francisco, 1889", "life of the founder printed at San Francisco in 1889"]
+kind = "life"
+standing = "in-world"
+date = "1889"
+creator = ""
+audience = "the public"
+agenda = "to give the founder a childhood worth the man"
+says = "Puts the boy at the Jackson County fires, nine years old and watching."
+omits = ""
+credibility = "puts him there 'because the story wants him there and not because any source does'"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "carson-letter-june-1847"
+title = "Carson's letter of June 1847, dictated in Washington, in Jessie Frémont's copy"
+aliases = ["Jessie Frémont's letter-book copy of Carson's letter", "Carson's June letter", "Carson's letter"]
+kind = "letter"
+standing = "in-world"
+date = "1847-06"
+creator = "Christopher Carson, dictating; Jessie Benton Frémont, writing and copying"
+audience = "Elias Thorne"
+agenda = "to tell him how the Colonel died"
+says = "The winter at Taos, the French book read aloud, the road to Athens."
+omits = ""
+credibility = "Jessie Frémont corrected the grammar in some places and not in others"
+held = "Thalassia Archive (the copy, with her papers); the original lies in the founder's grave"
+canon = ["CR-108", "CR-110"]
+
+[[doc.quote]]
+text = """You will mind the winter you read us the French book at your Pa's fire, you putting it into American as you went, & I asked you for the one about the young man that would not go by the boat but walked the road to Athens & cleaned it out, the robbers on it, & did to each of them what he done to other folks. You read it to us four times or five & never said you was tired of it tho I knew you wanted the Spartan. Spurlock wanted the bull. I have thought of that road a good deal since, there being a road I know of where nobody has done the like, & I thought of it again when they told me about the Colonel, as he was the one that owned the book."""
+first = "02-taos.md, carsons-letter (the passage about the winter at Taos, as Jessie Frémont copied it)"
+
+[[doc]]
+id = "jessie-fremont-letter-book"
+title = "Jessie Benton Frémont's letter-book"
+aliases = ["Jessie Frémont's letter-book", "her letter-book"]
+kind = "letter"
+standing = "in-world"
+date = "1847/1848"
+creator = "Jessie Benton Frémont"
+audience = "herself, as a record of letters sent"
+agenda = ""
+says = "Her copy of Carson's letter; that she asked Vallejo to testify and gave him Carson's letter for Elias."
+omits = ""
+credibility = ""
+held = "Thalassia Archive, with her papers"
+canon = ["CR-110"]
+
+[[doc]]
+id = "spurlock-interview-1880s"
+title = "Spurlock's newspaper interview of the 1880s"
+aliases = ["Spurlock's newspaper interview"]
+kind = "interview"
+standing = "in-world"
+date = "1880s"
+creator = "Spurlock, a Missouri trapper, to a newspaper"
+audience = "newspaper readers"
+agenda = "to claim a share of the founder's fire"
+says = "That he had asked for the road and Carson had wanted the bull."
+omits = ""
+credibility = "may be true; matters as evidence of how early men wanted a share of that fire"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "carson-dictated-account-1856"
+title = "Carson's own account of his life, dictated in 1856"
+aliases = ["Carson's dictated account, 1856", "Carson's later account of the winter of 1849", "Carson's own account", "Carson's later account"]
+kind = "memoir"
+standing = "analogue"
+date = "1856"
+creator = "Christopher Carson, dictating (he could not write)"
+audience = "the public"
+agenda = ""
+says = "Has him on the Snake and the Humboldt the winter the letter puts him at Taos; of Frémont at his house in January 1849, that he asked no questions and was told nothing."
+omits = "Taos, the French book and the boy."
+credibility = "its dates for those years are often a year out"
+held = ""
+differs = "Our world's dictated account exists (ed. Quaife, 1935). The line on Frémont in January 1849 is Pacifica's (17-the-coupon.md, the-landlord); check every other line attributed to it against the real text before it is printed as Carson's."
+canon = ["CR-108"]
+
+[[doc]]
+id = "dacier-plutarch-vol-2"
+title = "the second volume of the Dacier Plutarch"
+aliases = ["the Dacier Plutarch, volume II", "second volume of the same Dacier"]
+kind = "artifact"
+standing = "in-world"
+date = "accessioned 1931"
+creator = "sold to the archive by a Santa Fe bookseller, from a family at Ranchos de Taos"
+audience = ""
+agenda = ""
+says = "Water stain through the first hundred pages; mules tallied in pencil on the back board, not in the boy's hand."
+omits = "How it got from Taos to Santa Fe."
+credibility = ""
+held = "Thalassia Archive; accession card typed 1931: 'damaged'"
+canon = ["CR-108"]
+
+[[doc.quote]]
+text = "damaged"
+first = "02-taos.md, carsons-letter (the accession card)"
+
+[[doc]]
+id = "reuben-account-book"
+title = "Reuben Thorne's account book"
+aliases = ["Reuben's account book"]
+kind = "workaday"
+standing = "in-world"
+date = "1830s"
+creator = "Reuben Thorne"
+audience = "himself"
+agenda = ""
+says = ""
+omits = ""
+credibility = "workaday"
+held = ""
+canon = ["CR-108"]
+
+# ---------------------------------------------------------------- Missouri, 1836-1840
+
+[[doc]]
+id = "reuben-note-1836"
+title = "Reuben Thorne's note, in the outfitter's papers"
+aliases = ["Reuben's note"]
+kind = "workaday"
+standing = "in-world"
+date = "1836"
+creator = "Reuben Thorne, signing at Independence"
+audience = "the outfitter"
+agenda = "a loan against the land and the spring mule string"
+says = "The loan that sent him into the river."
+omits = ""
+credibility = "workaday"
+held = "the outfitter's papers"
+canon = ["CR-108"]
+
+[[doc]]
+id = "sheriffs-return-1837"
+title = "the sheriff's return to the county court, October 1837"
+aliases = ["the sheriff's return"]
+kind = "court"
+standing = "in-world"
+date = "1837-10"
+creator = "the county sheriff"
+audience = "the county court"
+agenda = "an account of the writ's execution that cost the sheriff nothing"
+says = "A chimney fire on a windy afternoon."
+omits = ""
+credibility = "self-interested"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "outfitter-letter-1837"
+title = "the outfitter's letter to St. Louis, winter 1837"
+aliases = ["the outfitter's letter to St. Louis"]
+kind = "letter"
+standing = "in-world"
+date = "1837/1838"
+creator = "the outfitter"
+audience = "his creditors in St. Louis"
+agenda = "to show the loss was not his fault"
+says = "The widow set the house on fire rather than hand it over."
+omits = ""
+credibility = "self-interested"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "abigail-merritt-papers"
+title = "Abigail Merritt's papers"
+aliases = ["Abigail Merritt's papers"]
+kind = "memoir"
+standing = "in-world"
+date = "written long afterward"
+creator = "Abigail Merritt"
+audience = ""
+agenda = "it mattered to her, when she wrote, that her father had said it"
+says = "The outfitter's men upset the hearth; her father's deathbed wish that she marry the boy; the boy gone in April 1838."
+omits = ""
+credibility = "late; she was a mile away at the fire; alone with her father at his death"
+held = ""
+canon = ["L195"]
+
+[[doc]]
+id = "keelboat-man-interview-1870s"
+title = "a keelboat man's interview in a St. Louis paper, 1870s"
+aliases = ["a keelboat man's interview", "keelboat man"]
+kind = "interview"
+standing = "in-world"
+date = "1870s"
+creator = "a keelboat man, to a St. Louis paper"
+audience = "newspaper readers"
+agenda = ""
+says = "Carried the founder up the Arkansas as a deck hand, put him ashore at Fort Smith for fighting."
+omits = ""
+credibility = "a story, not a paper"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "fannin-county-widow"
+title = "a drover's widow in Fannin County"
+aliases = ["a drover's widow in Fannin County"]
+kind = "interview"
+standing = "in-world"
+date = ""
+creator = "a drover's widow"
+audience = ""
+agenda = "to claim the founder for her husband's cattle"
+says = "Claims him for a season of her husband's cattle."
+omits = ""
+credibility = "the boy she remembered had red hair"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "freight-bill-san-antonio-1840"
+title = "a freight bill at San Antonio, winter 1840"
+aliases = ["a freight bill at San Antonio"]
+kind = "workaday"
+standing = "in-world"
+date = "1840"
+creator = ""
+audience = ""
+agenda = ""
+says = "The next paper with his name on it after April 1838."
+omits = ""
+credibility = "workaday"
+held = ""
+canon = ["CR-108"]
+
+# ---------------------------------------------------------------- Béxar, 1840
+
+[[doc]]
+id = "texan-accounts-council-house"
+title = "the Texan accounts of the Council House fight"
+aliases = ["the Texan accounts"]
+kind = "memoir"
+standing = "real"
+date = "1840/"
+creator = "several Texan participants and observers"
+audience = ""
+agenda = ""
+says = "Disagree about who moved first in the council room."
+omits = "The shout."
+credibility = "contradictory"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "commissioners-report-1840"
+title = "the commissioners' report of 20 March 1840"
+aliases = ["the commissioners' report"]
+kind = "report"
+standing = "analogue"
+date = "1840-03-20"
+creator = "the Texan commissioners"
+audience = "the government of Texas"
+agenda = "gives the fight in the order its authors preferred to remember it"
+says = ""
+omits = "Any shout."
+credibility = "self-interested"
+held = ""
+differs = "Pacifica's report is our world's, with nothing about a gringo boy's shout; keep it so."
+canon = ["CR-108"]
+
+[[doc]]
+id = "comanche-woman-statement-1840"
+title = "the Comanche woman's statement to the interpreter"
+aliases = ["the Comanche woman's statement"]
+kind = "interview"
+standing = "in-world"
+date = "1840-03"
+creator = "a Penateka woman, through the interpreter"
+audience = "the commissioners"
+agenda = ""
+says = "Someone called to the women in Spanish to get to the river; she did not know who."
+omits = ""
+credibility = ""
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "tejano-teamster-1882"
+title = "a Tejano teamster's account in a Monterey paper, 1882"
+aliases = ["a Tejano teamster's account"]
+kind = "interview"
+standing = "in-world"
+date = "1882"
+creator = "a Tejano teamster, nine years old in 1840, to a correspondent"
+audience = "newspaper readers"
+agenda = ""
+says = "A tall gringo boy shouted to the Comanche women to run for the river, was knocked down, and pulled the teamster behind the trough."
+omits = ""
+credibility = "the only account that names anyone; forty years late"
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "pacifican-school-readers"
+title = "the Pacifican school readers"
+aliases = ["Pacifican school readers", "the schools"]
+kind = "school-text"
+standing = "in-world"
+date = "after 1850"
+creator = "the Republic's schools"
+audience = "children"
+agenda = "the founder as the schools need him"
+says = "Print a cleaner version of the founder's shout at Béxar than the teamster gave."
+omits = ""
+credibility = "official memory"
+held = ""
+canon = ["CR-108"]
+
+# ---------------------------------------------------------------- Mexico, 1842-1844
+
+[[doc]]
+id = "elias-passport-1842"
+title = "Elias Thorne's Mexican passport of June 1842, with eleven endorsements"
+aliases = ["Elias's Mexican passport", "the passport"]
+kind = "workaday"
+standing = "in-world"
+date = "1842-06/1844-08"
+creator = "the governor of the Department of Mexico; eleven endorsing officials"
+audience = "officials on the road"
+agenda = "to describe the bearer, since there was no other way to know him"
+says = "Eighteen, middling stature, chestnut hair, brown eyes; endorsements from Querétaro to Altar."
+omits = "What he did in the gaps between endorsements."
+credibility = "the clerk 'cannot have looked at him long'"
+held = "Thalassia Archive, folded in eight"
+canon = ["CR-108"]
+
+[[doc.quote]]
+text = "Elías Thorne, natural de los Estados Unidos del Norte"
+first = "06-tlatelolco.md, the-passport"
+
+[[doc]]
+id = "ures-register-of-foreigners"
+title = "the prefect's register of foreigners at Ures"
+aliases = ["the register of foreigners at Ures"]
+kind = "register"
+standing = "in-world"
+date = "1843-11"
+creator = "the prefect at Ures"
+audience = "the state of Sonora"
+agenda = ""
+says = "Caleb Vance, twenty-seven, tall, a limp on the right leg."
+omits = ""
+credibility = "the only description of Caleb from those years"
+held = "the state archive at Hermosillo"
+canon = ["CR-108"]
+
+# ---------------------------------------------------------------- the founding, 1846-1847
+
+[[doc]]
+id = "convention-journal-1846"
+title = "the journal of the convention of 1846"
+aliases = ["the convention's journal"]
+kind = "report"
+standing = "in-world"
+date = "1846-05/1846-06"
+creator = "the convention's secretary"
+audience = "the convention and posterity"
+agenda = ""
+says = "The settlement, in nine pages."
+omits = ""
+credibility = ""
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "suisun-compact-1846"
+title = "the compact with the Suisun, 30 May 1846"
+aliases = ["the compact with the Suisun"]
+kind = "treaty"
+standing = "in-world"
+date = "1846-05-30"
+creator = "the convention and Solano (Sem-Yeto); drafted in Elias Thorne's hand"
+audience = "both parties"
+agenda = ""
+says = "Recognizes the Suisun villages, grazing grounds and the Carquinez tolls."
+omits = ""
+credibility = ""
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "declaration-1846"
+title = "the declaration of 31 May 1846, with its signatures"
+aliases = ["the declaration of 31 May 1846"]
+kind = "law"
+standing = "in-world"
+date = "1846-05-31"
+creator = "the convention"
+audience = "the world"
+agenda = ""
+says = "Signed by the Picos, Castro, Alvarado, de la Guerra, Hartnell, Thorne and others; Vallejo last."
+omits = ""
+credibility = ""
+held = "Thalassia Archive"
+canon = ["CR-108"]
+
+[[doc]]
+id = "sonoma-capitulation-1846"
+title = "the articles of capitulation signed at Sonoma, 14 June 1846"
+aliases = ["the articles of capitulation"]
+kind = "treaty"
+standing = "analogue"
+date = "1846-06-14"
+creator = "Vallejo and the Bear leaders"
+audience = ""
+agenda = ""
+says = ""
+omits = ""
+credibility = ""
+held = ""
+differs = "History's articles of 14 June 1846; the Republic they capitulate to the Bears is the new one."
+canon = ["CR-108"]
+
+[[doc]]
+id = "elias-report-olompali-1846"
+title = "Elias Thorne's report to Monterey on Olompali, 1846"
+aliases = ["Elias's report to Monterey"]
+kind = "report"
+standing = "in-world"
+date = "1846-06"
+creator = "Elias Thorne"
+audience = "Castro at Monterey"
+agenda = ""
+says = "The ground, the hour, his own position on the slope, with a surveyor's care."
+omits = "Why the lancers came down the grass."
+credibility = ""
+held = "Thalassia Archive, in the box with his Puʻuloa dispatches"
+canon = ["CR-108"]
+
+[[doc]]
+id = "roll-of-deeds"
+title = "the Roll of Deeds"
+aliases = ["the Roll of Deeds"]
+kind = "register"
+standing = "in-world"
+date = "1846/"
+creator = "the Republic's companies"
+audience = "the companies, read aloud"
+agenda = "commemoration"
+says = "Manuel Cantúa first: a wounded man brought in off the open grass."
+omits = ""
+credibility = ""
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "monterey-oath-register-1846"
+title = "the Monterey alcalde's register of oaths, July 1846"
+aliases = ["the Monterey alcalde's register of oaths", "Monterey's oath register"]
+kind = "register"
+standing = "in-world"
+date = "1846-07"
+creator = "the alcalde of Monterey"
+audience = ""
+agenda = ""
+says = "Caleb Vance's name first."
+omits = ""
+credibility = ""
+held = "Thalassia Archive"
+canon = ["CR-108"]
+
+[[doc]]
+id = "sutters-fort-salute-letter-1846"
+title = "the letter written at Sutter's Fort on 5 July 1846, on the salute"
+aliases = ["an account of the salute at Sutter's Fort"]
+kind = "letter"
+standing = "analogue"
+date = "1846-07-05"
+creator = ""
+audience = ""
+agenda = ""
+says = "Frémont's company fired a salute for the independence of the United States."
+omits = ""
+credibility = ""
+held = "Thalassia Archive, beside Monterey's oath register"
+differs = "Written on the same day; Monterey has its republic."
+canon = ["CR-108"]
+
+[[doc]]
+id = "sloat-dispatches-1846"
+title = "Sloat's dispatches, July 1846"
+aliases = ["Sloat's dispatches"]
+kind = "report"
+standing = "analogue"
+date = "1846-07"
+creator = "Commodore John D. Sloat"
+audience = "the Navy Department"
+agenda = ""
+says = "Found a republic five weeks old; kept his guns in sight and wrote to Washington."
+omits = ""
+credibility = ""
+held = ""
+differs = "In history Sloat raised the flag at Monterey on 7 July 1846; here he does not."
+canon = ["CR-108"]
+
+[[doc]]
+id = "seymour-reply-1846"
+title = "Admiral Seymour's reply to Pico, July 1846"
+aliases = ["Seymour's reply to Pico"]
+kind = "letter"
+standing = "in-world"
+date = "1846-07"
+creator = "Rear-Admiral Sir George Seymour"
+audience = "Pío Pico"
+agenda = ""
+says = "London had ruled a protectorate out of the question."
+omits = ""
+credibility = ""
+held = ""
+canon = ["CR-108"]
+
+[[doc]]
+id = "olompali-families-petition-1846"
+title = "the petition of the Olompali families, Monterey, 20 August 1846"
+aliases = ["the Olompali families' complaints", "the petition of the Olompali families"]
+kind = "petition"
+standing = "in-world"
+date = "1846-08-20"
+creator = "the Olompali families"
+audience = "the government at Monterey"
+agenda = "to ask why the men taken at Olompali were handed back to Frémont"
+says = ""
+omits = ""
+credibility = ""
+held = "Thalassia Archive, with Castro's reply"
+canon = ["CR-108"]
+
+[[doc]]
+id = "andres-pico-san-pasqual-report"
+title = "Andrés Pico's report of San Pasqual"
+aliases = ["Andrés Pico's report of San Pasqual"]
+kind = "report"
+standing = "analogue"
+date = "1846-12"
+creator = "Andrés Pico"
+audience = ""
+agenda = ""
+says = "His lancers broke Kearny's column on 6 December."
+omits = ""
+credibility = ""
+held = ""
+differs = "Here the lancers serve the Republic of California."
+canon = ["CR-108"]
+
+[[doc]]
+id = "cahuenga-articles-1847"
+title = "the articles signed at Cahuenga, 13 January 1847"
+aliases = ["the articles signed at Cahuenga"]
+kind = "treaty"
+standing = "analogue"
+date = "1847-01-13"
+creator = "Frémont and Andrés Pico"
+audience = ""
+agenda = ""
+says = "Frémont takes his battalion out of the country; an amnesty for the Bear Flag men."
+omits = ""
+credibility = ""
+held = ""
+differs = "History's capitulation of the Californios becomes Frémont's withdrawal."
+canon = ["CR-108"]
+
+[[doc]]
+id = "battalion-roll-1846"
+title = "the roll of Frémont's California Battalion"
+aliases = ["the battalion's roll"]
+kind = "register"
+standing = "analogue"
+date = "1846/1847"
+creator = ""
+audience = ""
+agenda = ""
+says = ""
+omits = ""
+credibility = ""
+held = ""
+differs = "History's battalion marched to the conquest of California; this one marches out by the southern road."
+canon = ["CR-108"]
+
+[[doc]]
+id = "taos-court-record-1847"
+title = "the record of the court at Taos, April 1847"
+aliases = ["the Taos court record of April 1847", "the Taos court's record of April 1847", "the court's record"]
+kind = "court"
+standing = "analogue"
+date = "1847-04"
+creator = "the court's clerk"
+audience = "the occupation's authorities"
+agenda = ""
+says = "Convicts one Achille Delorme, a Mexican citizen, of treason against the United States, on a letter Beaubien read aloud."
+omits = ""
+credibility = ""
+held = ""
+differs = "History's Taos trials of 1847, with Delorme among the condemned."
+canon = ["CR-108"]
+
+[[doc]]
+id = "the-french-letter"
+title = "the French letter read at Taos, in a clerk's English"
+aliases = ["the French letter", "a letter in French"]
+kind = "letter"
+standing = "in-world"
+date = "1847-01"
+creator = "attributed to Achille Delorme"
+audience = ""
+agenda = ""
+says = "Will bear the court's meaning and several others."
+omits = ""
+credibility = "unproven"
+held = "Thalassia Archive (the clerk's English)"
+canon = ["CR-108"]
+
+[[doc]]
+id = "garrard-account"
+title = "Lewis Garrard's account of that spring at Taos"
+aliases = ["Lewis Garrard's account", "Garrard"]
+kind = "memoir"
+standing = "real"
+date = "1850"
+creator = "Lewis H. Garrard"
+audience = "the public"
+agenda = ""
+says = "Six men on a board across a wagon, the howitzer on the jail roof, women and children on the roofs."
+omits = "The six men's names; the sitting at which they were convicted."
+credibility = "the best account of that spring; an eyewitness of the hanging"
+held = ""
+canon = ["CR-108"]
+
+# ---------------------------------------------------------------- 1847-1849
+
+[[doc]]
+id = "polk-diary"
+title = "Polk's diary"
+aliases = ["Polk's diary"]
+kind = "diary"
+standing = "analogue"
+date = "1845/1849"
+creator = "James K. Polk"
+audience = "himself"
+agenda = ""
+says = "April 1847: the suspension as a matter of ships and regiments; 10 March 1848, the line on California."
+omits = ""
+credibility = ""
+held = ""
+differs = "Pacifica's diary records a suspension on the coast and a California that stays out of the Union; never quote our world's entries for those weeks."
+canon = ["CR-108", "CR-110"]
+
+[[doc.quote]]
+text = "California will come to the United States of itself, as Texas did."
+first = "14-queretaro.md, london-and-washington (10 March 1848)"
+
+[[doc]]
+id = "trist-instructions-1847"
+title = "Trist's instructions of April 1847, and his recall"
+aliases = ["Trist's instructions of April 1847"]
+kind = "report"
+standing = "analogue"
+date = "1847-04/1847-11"
+creator = "James Buchanan for the State Department"
+audience = "Nicholas Trist"
+agenda = ""
+says = "Still ask for Upper California at the peace table; recalled 4 October, received 16 November."
+omits = ""
+credibility = ""
+held = ""
+differs = "History's instructions, asking for what the coast had not given."
+canon = ["CR-108"]
+
+[[doc]]
+id = "fremont-arrest-order-1847"
+title = "the order for Frémont's arrest, August 1847"
+aliases = ["the order for Frémont's arrest"]
+kind = "report"
+standing = "analogue"
+date = "1847-08"
+creator = "General Kearny"
+audience = ""
+agenda = ""
+says = "Arrested at Fort Leavenworth and sent to Washington for trial."
+omits = ""
+credibility = ""
+held = ""
+differs = "History's arrest, for a different conduct in a different California."
+canon = ["CR-108"]
+
+[[doc]]
+id = "buchanan-vallejo-initialed-text-1847"
+title = "the text Buchanan initialed with Vallejo, September 1847"
+aliases = ["the initialed text of September 1847"]
+kind = "treaty"
+standing = "in-world"
+date = "1847-09"
+creator = "Buchanan, Vallejo and Pablo de la Guerra"
+audience = ""
+agenda = "insurance, binding nothing, in case the Mexican peace left the Republic standing"
+says = "A draft treaty of commerce and neutrality."
+omits = ""
+credibility = ""
+held = "Thalassia Archive, among the Washington papers: his initials, not his signature"
+canon = ["L293"]
+
+[[doc]]
+id = "buchanan-vallejo-convention-1848"
+title = "the Buchanan–Vallejo Convention, 28 February 1848"
+aliases = ["the Buchanan–Vallejo Convention", "Buchanan's treaty"]
+kind = "treaty"
+standing = "in-world"
+date = "1848-02-28"
+creator = "Buchanan, Vallejo and Pablo de la Guerra"
+audience = ""
+agenda = ""
+says = "The treaty of commerce and neutrality; obliges the Republic to return the squadron's deserters."
+omits = ""
+credibility = ""
+held = ""
+canon = ["L293"]
+
+[[doc]]
+id = "hartnell-london-letters"
+title = "Hartnell's London letters"
+aliases = ["Hartnell's London letters", "The London correspondence of William Hartnell"]
+kind = "letter"
+standing = "in-world"
+date = "1847-12/1848-04"
+creator = "William Hartnell"
+audience = "the government at Monterey"
+agenda = ""
+says = "Querétaro to Tampico to Southampton; the general mines clause, 'Mr. Thorne's habit of leaving nothing out'; twelve months won."
+omits = ""
+credibility = ""
+held = ""
+canon = ["L293"]
+
+[[doc]]
+id = "bondholders-minute-1848"
+title = "the bondholders' committee's minute of consent, April 1848"
+aliases = ["the bondholders' committee's minute of consent"]
+kind = "report"
+standing = "in-world"
+date = "1848-04"
+creator = "the committee of the London bondholders"
+audience = ""
+agenda = ""
+says = "Formal consent; the coupons of July 1848 and January 1849 rolled into principal."
+omits = ""
+credibility = ""
+held = ""
+canon = ["L293"]
+
+[[doc]]
+id = "fremont-court-martial-record"
+title = "the record of Frémont's court-martial"
+aliases = ["the record of Frémont's court-martial", "the court-martial record"]
+kind = "court"
+standing = "analogue"
+date = "1847-11/1848-01"
+creator = "the court at the Washington Arsenal"
+audience = ""
+agenda = ""
+says = "Benton's side calls Caleb Vance a renegade dragoon who shot Americans at Olompali."
+omits = ""
+credibility = ""
+held = ""
+differs = "History's record (Senate Ex. Doc. 33, 1848) is about a different California; never quote it for Pacifica's."
+canon = ["CR-108"]
+
+[[doc]]
+id = "guadalupe-hidalgo-1848"
+title = "the Treaty of Guadalupe Hidalgo"
+aliases = ["the Treaty of Guadalupe Hidalgo"]
+kind = "treaty"
+standing = "analogue"
+date = "1848-02-02"
+creator = "Trist and the Mexican commissioners"
+audience = ""
+agenda = ""
+says = "Cedes New Mexico, the Great Basin and the Rio Grande line; binds the United States to respect California's frontier."
+omits = ""
+credibility = ""
+held = ""
+differs = "California is not ceded."
+canon = ["CR-108"]
+
+[[doc]]
+id = "senate-journal-1848-03-10"
+title = "the Senate's journal for 10 March 1848"
+aliases = ["the Senate's journal for 10 March 1848"]
+kind = "report"
+standing = "analogue"
+date = "1848-03-10"
+creator = "the United States Senate"
+audience = ""
+agenda = ""
+says = "Trist's peace passed by thirty-eight votes to fourteen, alongside Buchanan's treaty."
+omits = ""
+credibility = ""
+held = ""
+differs = "History's vote was 38 to 14 on the treaty alone."
+canon = ["CR-108"]
+
+[[doc]]
+id = "mining-decree-1848"
+title = "the mining decree of October 1848"
+aliases = ["the mining decree of October 1848", "The decree of October 1848"]
+kind = "law"
+standing = "in-world"
+date = "1848-10"
+creator = "the government at Monterey"
+audience = "every newcomer"
+agenda = "to open the gravels on the Republic's terms"
+says = "Four printed pages, Spanish left and English right; the gravels open to anyone who registers and pays the royalty; stations named, Sutter's Fort first."
+omits = ""
+credibility = ""
+held = "Thalassia Archive"
+canon = ["L314", "L328"]
+
+[[doc.quote]]
+text = "promising gravels under survey"
+first = "16-sutters-fort.md, the-opening-managed (the government's phrase of summer 1848)"
+
+[[doc]]
+id = "director-notice-1848"
+title = "the Republic's notice of November 1848 naming the Director of Mines"
+aliases = ["the Republic's notice of the Director's appointment", "An official notice of November"]
+kind = "law"
+standing = "in-world"
+date = "1848-11"
+creator = "the government at Monterey"
+audience = ""
+agenda = ""
+says = "Two lines: Elias Thorne, Director of Mines."
+omits = ""
+credibility = ""
+held = ""
+canon = ["L314"]
+
+[[doc]]
+id = "hartnell-letter-autumn-1848"
+title = "Hartnell's letter of autumn 1848 to his wife's brother at Santa Barbara"
+aliases = ["Hartnell's letter of autumn 1848"]
+kind = "letter"
+standing = "in-world"
+date = "1848-autumn"
+creator = "William Hartnell, in Spanish"
+audience = "his wife's brother at Santa Barbara"
+agenda = ""
+says = "Three sheets, mostly the voyage, the isthmus fevers and a mule's price at Cruces; one sentence about being used."
+omits = ""
+credibility = "private"
+held = ""
+canon = ["L314"]
+
+[[doc.quote]]
+text = "I perceive that Mr. Thorne has made use of me a second time, and better than the first."
+first = "16-sutters-fort.md, the-opening-managed"
+
+[[doc]]
+id = "larkin-dispatches-1848"
+title = "Larkin's dispatches of July and August 1848"
+aliases = ["Larkin's dispatches of July and August 1848", "Larkin's dispatches"]
+kind = "report"
+standing = "analogue"
+date = "1848-07/1848-08"
+creator = "Thomas O. Larkin, chargé"
+audience = "the State Department"
+agenda = ""
+says = "The valley's rumors and the government's 'promising gravels'; nothing after."
+omits = "The decree, signed after the last of them sailed."
+credibility = ""
+held = ""
+differs = "History's Larkin wrote as consul in an American California (Larkin Papers VII); Pacifica's is chargé to the Republic."
+canon = ["L297"]
+
+[[doc]]
+id = "polk-message-1848"
+title = "Polk's fourth annual message, 5 December 1848"
+aliases = ["Polk's annual message of December 1848", "his annual message"]
+kind = "report"
+standing = "analogue"
+date = "1848-12-05"
+creator = "James K. Polk"
+audience = "Congress"
+agenda = ""
+says = "There is gold in the Republic of California, in quantities the accounts call extraordinary."
+omits = "The decree."
+credibility = ""
+held = ""
+differs = "History's message announced gold in the United States' own California; never quote our world's wording."
+canon = ["L314"]
+
+[[doc]]
+id = "sf-harbor-register"
+title = "the San Francisco harbor register"
+aliases = ["the San Francisco harbor register", "the harbor master at San Francisco had opened his register"]
+kind = "register"
+standing = "in-world"
+date = "1848-12/"
+creator = "the harbor master at San Francisco"
+audience = "the Republic"
+agenda = ""
+says = "First page: eleven vessels, every passenger by name, origin and destination, each beside the number of his paper."
+omits = ""
+credibility = "workaday"
+held = "Thalassia Archive: the first volume on a shelf that runs the length of a wall"
+canon = ["L314"]
+
+[[doc]]
+id = "squadron-deserters-correspondence"
+title = "the squadron's correspondence on deserters, autumn 1848"
+aliases = ["the squadron's correspondence on deserters", "The squadron's correspondence"]
+kind = "letter"
+standing = "in-world"
+date = "1848-10/1848-12"
+creator = "the American commodore; the Republic's sheriffs"
+audience = "each other"
+agenda = ""
+says = "Deserters asked for by name; the sheriffs found few and said so in writing. The first quarrel under the treaty."
+omits = ""
+credibility = ""
+held = ""
+canon = ["L293"]
+
+[[doc]]
+id = "naturalization-act-1849"
+title = "the Naturalization Act of 1849"
+aliases = ["the Naturalization Act of 1849", "the Naturalization Act"]
+kind = "law"
+standing = "in-world"
+date = "1849-spring"
+creator = "the Assembly of 1849 (the old electorate's)"
+audience = "every man with a landing paper"
+agenda = "The old electorate settles citizenship on the founding's terms while it still holds the Assembly: Mexican law had no color line, the first President's family had African ancestry, and the Southern men who would want a bar cannot vote until 1851."
+says = "Citizenship after two years' residence from the landing paper, a declaration and a civil oath before a circuit court; no religious test, no color bar; the vote to male citizens of twenty-one; its last article guarantees churches, lodges, fire companies, mutual societies and private schools the choice of their members."
+omits = "Any color line in what men build for themselves."
+credibility = ""
+held = ""
+canon = ["L320", "CR-109 A1.1, D-1, D-2"]
+
+[[doc]]
+id = "mining-law-1849"
+title = "the Mining Law of 1849"
+aliases = ["the Mining Law of 1849", "the Mining Law"]
+kind = "law"
+standing = "in-world"
+date = "1849-spring"
+creator = "the Assembly of 1849, on the Director of Mines's draft"
+audience = "every miner, in two languages"
+agenda = "A compromise: the gold stays the Republic's, the gravels are open to all who register and pay, and the license follows residence, not flag, against the American miners' demand to punish Sonoran, Chilean and Chinese competitors."
+says = "Five percent royalty at the assay office; gravels open to anyone who registers and pays; quartz lodes for citizens only, under the Ordinances of 1783 (Title VII, Article 1), as they had been kept for subjects; districts and recorders, a claim entered in a day; the license two dollars after six months on the landing register, four for the seasonal man and the newcomer, whatever his flag."
+omits = "Any license by nation, which the American miners asked for."
+credibility = ""
+held = ""
+canon = ["L322", "CR-109 A1"]
+
+[[doc]]
+id = "colorado-post-register"
+title = "the register of the Republic's post at the Colorado crossing"
+aliases = ["the Colorado post's register", "the register of the Republic's post at the Colorado crossing", "Colorado crossing post", "the clerk at the Colorado crossing"]
+kind = "register"
+standing = "in-world"
+date = "1849"
+creator = "the post's clerk"
+audience = "the Republic"
+agenda = "No paper, no license: a newcomer by land takes his landing paper at the first station, and his residence counts from it."
+says = "Frémont's party of Sonoran miners with their papers; his own entry beside theirs, a landing paper and nothing more."
+omits = "Any first paper for citizenship, never filed in his name."
+credibility = "workaday"
+held = ""
+canon = ["L317"]
+
+[[doc]]
+id = "mariposa-claim-books"
+title = "the Mariposa district claim books, 1849"
+aliases = ["the Mariposa claim books", "Mariposa district claim books"]
+kind = "register"
+standing = "in-world"
+date = "1849"
+creator = "the district recorder"
+audience = ""
+agenda = ""
+says = "His Sonorans' placer claims in their own names; the quartz lodes entered by men who had sworn the oath he would not."
+omits = ""
+credibility = "workaday"
+held = ""
+canon = ["L317"]
+
+[[doc]]
+id = "fremont-rent-book"
+title = "Frémont's rent book at Las Mariposas, kept by his steward"
+aliases = ["Frémont's rent book", "a rent book"]
+kind = "workaday"
+standing = "in-world"
+date = "1849"
+creator = "Frémont's steward"
+audience = "Frémont"
+agenda = "to collect the surface owner's dues"
+says = "Forty pages by the end of the year: surface, water, timber and mill sites, claim by claim, with the sum due from each."
+omits = ""
+credibility = "workaday"
+held = ""
+canon = ["L317"]
+
+[[doc]]
+id = "mariposa-license-book"
+title = "the Mariposa license station's book"
+aliases = ["The Mariposa license station's book", "Mariposa license station", "license station's book"]
+kind = "register"
+standing = "in-world"
+date = "1849"
+creator = "the license station's clerk"
+audience = "the Republic and, from the autumn of 1849, the county that keeps half"
+agenda = "to collect the monthly license by residence"
+says = "Frémont's name against a few placer claims of his own, at the newcomer's four dollars a month."
+omits = ""
+credibility = "workaday"
+held = ""
+canon = ["L322"]
+
+[[doc]]
+id = "gazette-first-number-1849"
+title = "the first number of the Mines office's quarterly gazette, English and Spanish"
+aliases = ["the gazette's first number", "the first number"]
+kind = "periodical"
+standing = "in-world"
+date = "1849-11/1849-12"
+creator = "the Mines office"
+audience = "the public, in two languages"
+agenda = "to print what the Republic took from the miners and who they are"
+says = "Each county's receipts and spending; the names of the men who filed, under the Tuolumne resolution at the head of the list; one line on the Director's pledge returned uncalled."
+omits = "Any account of Olompali, Providencia or the find beyond the record; any portrait of the Director."
+credibility = ""
+held = ""
+canon = ["L325", "L334"]
+
+[[doc]]
+id = "tuolumne-resolution-1849"
+title = "the Tuolumne resolution, American Camp, Woods Creek, autumn 1849"
+aliases = ["the Tuolumne resolution"]
+kind = "petition"
+standing = "in-world"
+date = "1849-09"
+creator = "the miners' meeting at the American Camp; moved by Abner"
+audience = "the Republic"
+agenda = "if the Republic can print what it took off us, it can print who we are"
+says = "Every name that has paid, printed in the Republic's paper."
+omits = ""
+credibility = ""
+held = ""
+canon = ["L334"]
+
+[[doc]]
+id = "sacramento-removal-act-1849"
+title = "the Assembly's act of removal to Sacramento, December 1849"
+aliases = ["the Assembly's act of removal to Sacramento"]
+kind = "law"
+standing = "in-world"
+date = "1849-12"
+creator = "the Assembly"
+audience = ""
+agenda = ""
+says = "The government moves upriver to Sacramento."
+omits = ""
+credibility = ""
+held = ""
+canon = ["L341"]
+
+# ---------------------------------------------------------------- silences
+
+[[silence]]
+id = "fire-1837"
+question = "Who set the Thorne house fire of October 1837?"
+canon = "L189 (\"Who set the fire is never established\")"
+witnesses = ["sheriffs-return-1837", "outfitter-letter-1837", "abigail-merritt-papers", "hannah-thorne-letters"]
+
+[[silence]]
+id = "merritt-deathbed"
+question = "Did Merritt ask on his deathbed that Abigail marry the boy?"
+canon = "L195 (\"impossible for the Chronicler to verify\")"
+witnesses = ["abigail-merritt-papers"]
+
+[[silence]]
+id = "third-winter"
+aliases = ["no source for the third winter survives"]
+question = "What happened at Taos in the third winter, 1836-37?"
+canon = "the record: nothing survives (02-taos.md, third-winter)"
+witnesses = []
+
+[[silence]]
+id = "delorme-january-1847"
+question = "What did the Colonel do in January 1847, and did the Republic's example help hang him?"
+canon = "the record: 'has never been established' (12-the-gate.md, the-taos-court)"
+witnesses = ["the-french-letter", "taos-court-record-1847", "garrard-account"]
+
+[[silence]]
+id = "carson-and-taos"
+question = "Why does Carson's own account leave out the fire at Taos?"
+canon = "the record: 'nothing I have found says why' (02-taos.md, carsons-letter)"
+witnesses = ["carson-letter-june-1847", "carson-dictated-account-1856"]
+
+[[silence]]
+id = "ward-death"
+question = "Who killed Noe Kaʻanoe Ward?"
+canon = "L1015 (\"the Chronicler can prove none guilty\")"
+witnesses = []
