@@ -15,6 +15,8 @@ The sections marked *proposed* (§1, §2) are the drafter's reading of the autho
 
 Not adopted: the review's 12,000-word target, which falls below the skeleton's 12,500–13,500 (the plan now lands at about 13,100); and its modern fictional models for Abigail's voice. Her voice is now built on period novels the author supplied (§6).
 
+**Revised 19 December 2026, 10:50, on the author's note:** most of Abigail's scenes are Elias's, so what she looks like, what he sees in her and what pulls him away are now proposed in §4 (*Abigail, as Elias sees her*) and asked in Q19.
+
 **Span:** January 1850 to early June 1851. **POV:** Elias and Caleb, with the Chronicler. **Length:** about 13,100 words in five chapters (reader chapters 19–23), against the skeleton's 12,500–13,500; Abigail is on the page in about a third of it. **Seams:** 1.1.3 ends in a Sacramento street in December 1849 on "Eli" (`18-the-window.md`, `eli`, locked); I-2 (Abigail, Sacramento, summer 1851) follows, then 1.1.5 opens in the autumn of 1851 on strangers at the mission table (L382).
 
 ## 1. What the section is about *(proposed)*
@@ -94,7 +96,7 @@ The section ends on the sailing, with no speech and no promise (skeleton). The l
 | 22 · The Mission House | **Manjirō** (Elias, late summer 1850, ~450; Q10) → **The grave** (Elias, October–November 1850, ~550; Q11) → **The thread** (Elias, December 1850 – January 1851, ~800: the turn to lovers; her stitches in the Plutarch; one crooked joke that takes his armor off; Q12) → **The leave** (Caleb, February 1851, ~900: the reading in Spanish and Miwok, Tumu at the royalty clause, Tumu at Caleb's fire that night, Elias restoring the leave, the police; Q14) → **The form** (Chronicler, ~250: the volunteers refused, one form for eighteen, the council's consent the Mokelumne's alone; C2) → **The letter** (Elias, April–May 1851, ~800: the ordinary life at its fullest, the farm on the American River plain to the reader and never said; Lot's letter at the end, folded into his coat; Q12, Q13) | 3,750 |
 | 23 · The Oath | **The court** (Caleb, Sacramento, 31 May 1851; set piece, ~900: thousands swearing, Marcus in the front rank, the calling, Vallejo's face; Q15) → **Who rode ahead** (Chronicler, ~200; C3) → **The levee** (Elias, that night; set piece, ~1,000: the handkerchief, things brought to be weighed, *the Assayer* to his face, the roofs, Abigail in the lantern light) → **The walk home** (Elias, the same night, ~500: she asks once; he says neither yes nor no) → **The sailing** (Caleb, early June 1851, ~400; Q16) | 3,000 |
 
-That is about 13,100 words in eighteen scenes. Abigail is on the page in seven of them and part of an eighth (the fence, the stove, Sunday, the grave, the thread, the letter, the walk home, and the levee in part), about 4,500 words or a third of the section, and she is never away for more than one chapter. Five set pieces: the boats, the committee, the meeting, the court, the levee. Three Chronicler passages, never two back to back, none longer than 400 words. Every jump of voice, layer or unbridged time is a new scene with a visible break (`manuscript/AGENTS.md`).
+That is about 13,100 words in eighteen scenes. Abigail is on the page in seven of them and part of two more (the fence, the stove, Sunday, the grave, the thread, the letter and the walk home; the levee, and Manjirō's evening if Q19 is approved), about 4,500 words or a third of the section, and she is never away for more than one chapter. Five set pieces: the boats, the committee, the meeting, the court, the levee. Three Chronicler passages, never two back to back, none longer than 400 words. Every jump of voice, layer or unbridged time is a new scene with a visible break (`manuscript/AGENTS.md`).
 
 ## 3. Canon
 
@@ -178,6 +180,49 @@ Ages from `canon_facts.toml` ("c." where canon has an approximate year). Elias's
 | Lot Kapuāiwa | CT-LOT | 1830 | | 20 | off the page; his letter (Q13) |
 
 **Off the page in 1.1.4:** Alvarado (no canon for him in 1850–51); Kohler and Broderick (named at most as the candidates in C3, L379's "Broderick's friends"); Frémont; Victoria (Honolulu, 1851, is 1.1.5's, L407); Hikozō (Q10); Silas (I-2); Sherman, Genth.
+
+
+### Abigail, as Elias sees her *(proposed, 19 December)*
+
+Most of her pages are his, so the reader meets her through what he notices. Two things are fixed already. The author's note of 18 December: she is a beautiful young woman whom a young man could seriously fall in love with, and she is never drawn as old. And the locked lines of `eli` (`18-the-window.md`): at fifteen her face was "all angles and temper", "the angles had come right since", the cold puts color in it, and he would have turned in any street to look at it again before he knew whose it was. She stands square in front of him, not to be got round, and her voice is the same voice, lower. The rest is proposed (Q19).
+
+**What she looks like.**
+- **Tall for a woman.** Her eyes come to his chin, so she looks at him level across a table, and nearly level when they dance.
+- **The angles that came right:** straight dark brows, high cheekbones, a long jaw and a wide mouth. At rest the face is grave. When she is amused it changes all at once, and that is when men look twice. One corner of her mouth goes a beat before a joke does (the voice sheet's joke a beat late, seen from outside), and he learns to watch for it.
+- **Dark brown hair,** parted in the middle and drawn back smooth over the ears to a knot at the nape, as respectable women wore it in 1850. At the stove or the tub a strand comes loose at the temple, and she pushes it back with the back of her wrist because her hands are wet or floured.
+- **Gray eyes.** Whether Silas has them, so that nothing in his face gives his father away, is for later sections.
+- **Hands older than her face:** red to the wrist from lye and hot water, a needle-hardened forefinger, nails cut short.
+- **Brown from the overland road and a Sacramento summer** as far as her pushed-up sleeves, and white above.
+- **Plain dress:** dark wool or calico, an apron, a starched white collar, and no ornament at all, by the Methodist rule against "gold and costly apparel". At the levee she is the plainest-dressed woman in the room, and the one he watches.
+
+**What he sees in her.** His lens is ground, water and sums, and he reckons the cost of a thing before he feels it (`elias.toml`). With her, for once, he feels it first. That is the key to him in this section, and the two moments below are the two times the reckoning comes back first.
+- **The one thing in Sacramento that works and isn't his.** In the flood the mission kitchen feeds the knoll for three nights while the town comes apart. He sees it the way he sees a good route. It is the one working thing in the Republic that he did not build and cannot direct.
+- **She asks nothing of the Director.** Everyone else who stops him in the street is a petitioner (`eli`). She asks for nothing aloud until the walk home, and he does not see it coming, though she wants the most of anyone.
+- **She knew him before.** She is the one witness to the boy, so there is nothing to perform for her.
+- **He is never right at her table.** He loses at checkers, is scolded for his boots and falls asleep in her father's chair (L366). Being wrong there is the only rest he has.
+- **He watches her work.** He watches her wrists, the loose strand pushed back, and the line where the brown stops above her elbow, which he sees for the first time in the thread scene.
+
+**What he notices that is neither.**
+- She hums hymns at her work and stops the moment she knows he is listening. In I-2 she tells why she stopped once, at the tub.
+- She keeps her thimble on while she talks, and points with it.
+- She doesn't read the paper and never asks about his work or the gold (§2, the thread). At first this is rest. Later it becomes the first of the two moments below.
+- She bites off the thread when she has finished a seam, and in the end he notices she does it when she has finished with a subject too.
+
+**What pulls him away.** It comes mostly from outside, and it is always small on the page:
+- **The boats' hours.** From the mission yard the masts of the hulks at the embarcadero show over the roofs, and the San Francisco boat sounds at the landing when it leaves. He knows its hours the way she knows the oven's. Twice at her table he hears it and knows, without a clock, where it will be by morning. Stage 3 finds the boat and its hour.
+- **Manjirō** (Q10): the larger world's first pull. Elias listens to him as he listens to nobody else in the section.
+- **Lot's letter** (Q13), folded into his coat while she watches.
+- **The water itself.** His fear of it is defied, not cured (§1). The sea is what he fears most, and that is part of its call. It is never stated.
+
+**The perceived flaw: she finishes things.** Her eye goes to what is finished and what is left half-done (voice sheet §3), and his life is the half-done: the Republic, the gazette, the crooked rail. She decides what a thing is, and then it is that. He comes to feel it as a door closing. It surfaces twice and is never named:
+1. **Manjirō's evening** (chapter 22). This is a short beat at the mission at the end of the Manjirō scene, about 80 words inside its 450, bridged in a sentence ("That evening at supper"), so it needs no break. He begins to tell her about Japan and the young man who has seen Massachusetts. She asks whether he has a coat for the passage, since it is cold on the water, and asks nothing about Japan. Elias does not tell her the rest. To him her world stops at the fence. The reader sees that she asked the one question that mattered to Manjirō.
+2. **The trim** (chapter 22, early in the letter scene, April–May 1851, before the letter comes). A woman of the congregation at the gate asks whether that was the Director she saw on the mission step after dark. Abigail says it was Mr. Thorne, come for her father's books, though her father is six months dead, and she says it without a flicker and bites off her thread. She does it for him, for the discretion that two newspapers make necessary, and she does it better than he does. He feels a small cold: she can make a true thing untrue by naming it, and he wonders what she has named him. The reader knows he keeps the sealed registry, so what he flinches at is his own trade, done on his behalf. It is canon's flaw ("writes what she needs to have been said", `03-arkansas.md`) seen from outside. It rhymes with I-2's "I said a boarder's. That was true enough": the same act, in his point of view in the spring and in hers in July.
+
+Rules for both moments:
+- Neither is a quarrel, and neither is why he sails. Why he sails stays outside her: the letter, the sea, the larger world. The flaw is something he holds on to afterward, and the reader can see it is partly his own.
+- Nothing excuses him (Q10). The reader sees her side of both moments more clearly than he does.
+- At the walk home, "I won't ask you twice" is the third time she finishes a thing, and this time he takes it for what it is: the truth.
+- He has left her once before, at fourteen, one April morning in 1838, from the room over her father's kitchen (`deathbed`, 1.1.1). It is never stated in 1.1.4. Whether she sees a pattern in it is for I-2's brief.
 
 ## 5. What 1.1.3 hands over
 
@@ -299,7 +344,9 @@ In both he notices her, not the town: the Director's systems fall away.
 
 **Q17. Sutter in the flood.** *Recommended:* one beat. Sutter has opened his fort and stands in its gate taking in strangers, and Elias's boat brings him a load. It keeps the friend warm before the Sobrante strains him in 1.1.5 (L394), and canon gives him the part (L350; CR-109 `D-34`).
 
-**Q18. The section's canon amendment, `CR-108-R8`.** *Recommended:* one amendment, filed with the lock, carrying what the section adds that later sections must honor: the knoll's night (Q3); Quiroz in the room (Q5); Pruett on the Stockton road (Q7); the election's month (Q9); Manjirō's scene and the passage paid, if approved (Q10); Lot's letter and the sailing's date (Q13); Caleb's command offered the night of the leave (Q14).
+**Q18. The section's canon amendment, `CR-108-R8`.** *Recommended:* one amendment, filed with the lock, carrying what the section adds that later sections must honor: the knoll's night (Q3); Quiroz in the room (Q5); Pruett on the Stockton road (Q7); the election's month (Q9); Manjirō's scene and the passage paid, if approved (Q10); Lot's letter and the sailing's date (Q13); Caleb's command offered the night of the leave (Q14); Abigail's looks, for the character bible (Q19).
+
+**Q19. Abigail, as Elias sees her.** Her looks, what he sees in her and what pulls him away are proposed in §4. *Recommended:* as there. Her looks go to the character bible with `CR-108-R8` (Q18). The two moments of the perceived flaw are the coat on Manjirō's evening and the trim in the letter scene: both small, neither the reason he sails. *Alternatives:* other colouring (the eyes are the free choice; nothing locked fixes them); one moment only, the coat, with the trim left to I-2, where she does it again with his shirt; or the trim moved to the levee, in public, where it costs more.
 
 ## 10. Decided at G1
 
