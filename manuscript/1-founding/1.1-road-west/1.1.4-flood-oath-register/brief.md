@@ -34,7 +34,7 @@ Found on the way: Methodists of her day did not dance, so on the levee she keeps
 
 The review also backs the recommendation that she keeps the table (Q19); that stays the author's call.
 
-Not adopted: splitting chapter 22 in two. Your skeleton fixes five chapters, and the locked chapters run from 1,900 to 5,200 words (about 3,600 on average), so 4,000 is in the book's range. The treaty between the two winter scenes is the first review's design (Q12). The split is offered as an alternative in Q1.
+Not adopted: splitting chapter 22 in two. The author's skeleton fixes five chapters, and the locked chapters run from 1,900 to 5,200 words (about 3,600 on average), so 4,000 is in the book's range. The treaty between the two winter scenes is the first review's design (Q12). The split is offered as an alternative in Q1.
 
 **Span:** January 1850 to early June 1851. **POV:** Elias and Caleb, with the Chronicler. **Length:** about 13,400 words in five chapters (reader chapters 19–23), against the skeleton's 12,500–13,500; Abigail is on the page in about a third of it. **Seams:** 1.1.3 ends in a Sacramento street in December 1849 on "Eli" (`18-the-window.md`, `eli`, locked); I-2 (Abigail, Sacramento, summer 1851) follows, then 1.1.5 opens in the autumn of 1851 on strangers at the mission table (L382).
 
