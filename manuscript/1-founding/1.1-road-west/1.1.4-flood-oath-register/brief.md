@@ -313,6 +313,19 @@ To settle at G1 (recommendations):
 | The levee | **the levee**; Stage 3 confirms that Sacramento's levee stands by May 1851 | canon puts the dance there (L379, L382) |
 | The crowd's names | the sworn call **"Thorne"** in English and **"Don Elías"** in Spanish; nobody calls him **Eli** but Abigail | the crowd knows the Director by his surname; Spanish gives the don |
 
+**Pinned before Stage 2** (the author, 19 December 2026, 12:35), so that six chapters do not drift at Stage 4:
+
+| Thing | Pinned | Why |
+|---|---|---|
+| Manjirō | **Manjirō** in narration (with the macron, as the cast list has it). At the Mines office counter he gives **John Mung**, the name the whaler's crew gave him, and the weigh slip carries it; Elias asks his own name, and from then the narration says Manjirō. Never **Nakahama** in a POV voice: he has no surname until he is made a samurai after his return; the Chronicler may give the full name only when looking back | history: "John Mung" from the whaler's crew, the surname granted later; and a name written down twice is the section's hidden spine (§1) |
+| Pruett | **Pruett** in Elias's and Caleb's narration and in Caleb's mouth, as in 1.1.1 and 1.1.3; **Brother Pruett** in Abigail's mouth (voice sheet §3), not "Mr. Pruett" | a Methodist woman calls a fellow member Brother (in *The Circuit Rider* Sister Sharp says "Brother Goodwin" at breakfast); it keeps him a brother of the church, not a suitor. When he becomes **Henry** to her is I-2's choice |
+| Merritt | **Brother Merritt** in the congregation's mouths; **Mr. Merritt** in Elias's; **Father** in hers; **Merritt** in narration | Methodist usage for a preacher; Elias's boyhood address for him |
+| Caleb and Abigail | **Mr. Vance** in hers; **ma'am** and **Miss Merritt** in his, at the gate and after; **Miss Merritt** in his narration (the sailing) | a first meeting in 1851 is formal; he barely knows her |
+| The accession men | as settled above, glossed once in half a clause at first mention in chapter 20 ("the accession men, who wanted California taken into the United States"). **Annexation** stays the word for the thing itself, as in 1.1.2 | the locked chapters use "accession" only for the archive's accession of the Plutarch (1931), so a reader could take the faction's name for a slip |
+| The three papers | **landing paper**: the entry at the first station a newcomer reaches, from which residence is counted (1.1.3, `16-sutters-fort.md`, `17-the-coupon.md`). **First paper**: the declaration of intention; the $20 a month falls on the undeclared, those without one (L353); Pruett never files one (L348). **The oath**: the civil oath that makes a citizen after two years from the landing paper and a declaration, sworn in the open on 31 May 1851 (L379) | the three must not blur where the bill, Pruett's choice and the oath all turn on them |
+| Checkers | **checkers**, never draughts (L366) | US usage |
+| Sacramento | **Front Street**, **Second Street** (the office), **the embarcadero**, as in chapter 18; **the knoll**, lowercase; **the bank** of the river in January 1850, and **the levee** only once it is built (by May 1851; Stage 3 dates it) | continuity with the locked street of `eli` |
+
 ## 8. The Chronicler's questions
 
 Layer 1 (PROCEDURE.md, "Chronicler passages"): one line each, its job, its question and the reader's expectation it answers. All three are short-form passages (350 words or under): their questions and papers go on the section's one record sheet at G2, with no separate reading pass.
@@ -388,4 +401,5 @@ The author, 19 December 2026, 12:22.
 - **Broderick:** C3 names no one the reader has not met. The candidates are groups the reader knows: the accession pamphlets, San Francisco's fire companies and the county recorders. Broderick stays off the page, as in 1.1.3.
 - **Archive slot:** none, as recommended.
 - **§7's conventions to settle:** not raised at G1, so they are taken as recommended. Any of them can still change before Stage 2.
+- **§7, pinned before Stage 2 (12:35):** Manjirō (and "John Mung" at the counter, never Nakahama), Pruett and Brother Pruett, Brother Merritt, Mr. Vance and Miss Merritt, the gloss on the accession men, the three papers, checkers, and Sacramento's streets and bank (§7).
 - **Handed to 1.1.5:** the Treaty of Monterey (L368, and the Comstock's border in 1859, L596) and the underweight coin of 1850 (L328, L497), for its opening 1851–52 bridge.

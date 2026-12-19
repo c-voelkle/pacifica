@@ -95,3 +95,14 @@ The author decided G1 (brief §10):
 - **C3:** names groups, not Broderick.
 
 **Resume here:** Stage 2 (scene records) on the six-chapter plan.
+
+## 19 December 2026, 12:35, naming pins before Stage 2
+
+The author asked for five naming pins in §7. Each was checked:
+- **Manjirō:** "John Mung" from the whaler's crew; the surname Nakahama came only later, with samurai status. Searched 19 December; NDL portrait database, Wikipedia.
+- **Pruett:** "Brother Pruett" in Abigail's mouth, kept from the voice sheet rather than "Mr. Pruett". Eggleston's Sister Sharp says "Brother Goodwin". Caleb says "Pruett", as in 1.1.1 and 1.1.3.
+- **Merritt:** "Brother Merritt" in the congregation's mouths.
+- **Caleb and Abigail:** "Mr. Vance" from her; "ma'am" and "Miss Merritt" from him.
+- **"Accession":** locked prose uses it only for the archive's 1931 accession, and 1.1.2 says "annexation". So the faction's name is glossed once in chapter 20.
+- **The three papers:** landing paper, first paper and oath, as 1.1.3 uses them.
+- **Places and terms:** checkers; Front Street, Second Street and the embarcadero; the bank in January 1850, the levee once built.
