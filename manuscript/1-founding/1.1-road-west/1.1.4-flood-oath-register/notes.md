@@ -3,6 +3,7 @@
 ## Resume here
 
 - **Stage 1, the brief: drafted 19 December 2026, waiting for G1.** `brief.md` (Q1–Q18). The author's reading copy is the Claude Doc "Pacifica 1.1.4 · Brief (G1)": https://claude.ai/artifact/11ZczYxVxbQdGcQCiutHsy (doc id 00141a66-dc35-47ff-9434-9139362038e4).
+- Revised the same morning after an outside review the author forwarded (§ below).
 - Next: the author's G1 comments and decisions → brief §10 → Stage 2 stubs (chapters 19–23) → G2.
 
 ## 19 December 2026, the brief
@@ -15,3 +16,15 @@
   - Canon gives no month for the election of 1850 (Q9) and no route for the invitation to Honolulu (Q13).
   - CR-109's earlier text differs from the storyline in three places (the list or the kitchen, the washtub or the roofs, the charge's season); the storyline governs (brief §3).
 - The section's amendment will be `CR-108-R8` (1.1.3 lock log).
+
+## 19 December 2026, 08:43, an outside review of the brief
+
+The author forwarded a review of the first draft. Adopted into the brief and the G1 doc (rev 19):
+- Abigail was off the page for chapters 20 and 21 together, about 4,800 words, and had about a quarter of the section. The two hearings are now one committee scene (~1,300) and a Sunday at the mission follows it (~450); Sonora is two scenes (the recorder's table carried inside the meeting); the winter is two scenes, the thread and the letter, with the treaty between them. Abigail now has about 4,500 words of 13,100, and no chapter is without her except Sonora. (Q1, Q5–Q7, Q12)
+- A note on Abigail's voice in §6, with Dame Shirley as the period ear.
+- Lot's letter is an invitation only; Perrin's demands are left for Honolulu (1.1.5), so the sailing is not read as duty (Q13).
+- Manjirō lean, about 450 words, opening chapter 22 (Q10).
+- The wharf: Caleb waits for one word to carry to her and gets an instruction about the assay accounts (Q16).
+- "Hat in hand" is on `tics.toml` (author, 17 December), so the court keeps the font's echo by another gesture unless the author waives it (Q15).
+
+Not adopted: the review's 12,000-word target, below the skeleton's 12,500–13,500; and its modern fictional models for Abigail (Mattie Ross, Jo March), in favor of a period ear.
