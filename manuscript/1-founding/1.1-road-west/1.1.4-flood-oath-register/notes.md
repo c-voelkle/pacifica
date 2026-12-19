@@ -28,3 +28,11 @@ The author forwarded a review of the first draft. Adopted into the brief and the
 - "Hat in hand" is on `tics.toml` (author, 17 December), so the court keeps the font's echo by another gesture unless the author waives it (Q15).
 
 Not adopted: the review's 12,000-word target, below the skeleton's 12,500–13,500; and its modern fictional models for Abigail (Mattie Ross, Jo March), in favor of a period ear.
+
+## 19 December 2026, 10:01–10:45, Abigail's voice
+
+- **Asked:** the author rejected Dame Shirley as a model (a letter shows how someone writes, not how she talks) and supplied four public-domain novels: *Tom Sawyer*, *Huckleberry Finn*, Eggleston's *The Circuit Rider* (Randel's 1966 edition, of which only Eggleston's text, pp. 25–253, is used) and Kirkland's *A New Home—Who'll Follow?* (a scan, read by OCR). He asked for one voice in two registers: playful dialogue in 1.1.4 and the grave first person of I-2, recognizably the same woman.
+- **Built:** `manuscript/style/voices/abigail.md`, the voice sheet: canon's lines, what each book gives with page references, seven constants, the dialogue register with sample lines, the I-2 register with a register test, her words, and the calibration. Also `abigail.toml`, the measured targets for I-2, read by `voice_check.py`. Both are PROPOSED.
+- **The hinge:** Aunt Polly mourning Tom (*Tom Sawyer*, ch. 15) uses the same tools as Aunt Polly scolding him (the thimble, the Pain-killer, a line said twice). Mrs. Danforth tells two deaths and then steps back into the day's work ("Well, all this is neither here nor there").
+- **Calibration:** the first version of the register test missed its own bands (a 50-word sentence, a "which", "and" at 73 per 1,000). The passage was fixed, and the mean-sentence and "and" bands were set more honestly (14–20; 40–65).
+- Brief §6 now points to the sheet.

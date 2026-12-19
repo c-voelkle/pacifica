@@ -7,13 +7,13 @@ The sections marked *proposed* (§1, §2) are the drafter's reading of the autho
 **Revised 19 December 2026, 09:00, after an outside review of the first draft (the author forwarded it).** Adopted:
 - the two hearings fused into one scene, and a Sunday at the mission added after it, so that Abigail is never off the page for two chapters (Q1, Q5, Q6);
 - the winter split into two scenes, with the treaty between them (Q12);
-- a note on Abigail's voice (§6);
+- a note on Abigail's voice (§6), since replaced by her voice sheet (`style/voices/abigail.md`);
 - Lot's letter an invitation and nothing more, with Perrin left to 1.1.5 (Q13);
 - Manjirō kept lean (Q10);
 - the wharf's silent beat (Q16);
 - "hat in hand" kept off the court, since it is on `tics.toml` (Q15).
 
-Not adopted: the review's 12,000-word target, which falls below the skeleton's 12,500–13,500 (the plan now lands at about 13,100); and its modern fictional models for Abigail's voice, in favor of a period ear (§6).
+Not adopted: the review's 12,000-word target, which falls below the skeleton's 12,500–13,500 (the plan now lands at about 13,100); and its modern fictional models for Abigail's voice. Her voice is now built on period novels the author supplied (§6).
 
 **Span:** January 1850 to early June 1851. **POV:** Elias and Caleb, with the Chronicler. **Length:** about 13,100 words in five chapters (reader chapters 19–23), against the skeleton's 12,500–13,500; Abigail is on the page in about a third of it. **Seams:** 1.1.3 ends in a Sacramento street in December 1849 on "Eli" (`18-the-window.md`, `eli`, locked); I-2 (Abigail, Sacramento, summer 1851) follows, then 1.1.5 opens in the autumn of 1851 on strangers at the mission table (L382).
 
@@ -210,13 +210,16 @@ Ages from `canon_facts.toml` ("c." where canon has an approximate year). Elias's
 | Caleb (POV) | 2–5% over 40 words; mean 13–17; 25% or more under 8; "which" at most 1 per 1,000; "seemed/perhaps/as if" at most 1.5; none of Elias's words | people and animals before ground; dry humor; calls him Elias; Marcus is "Marcus" |
 | Chronicler | 12–15% over 40 words; mean 21–26; 6–14% under 8; semicolons 0–3 per 1,000 (`chronicler.toml`); "which" at most 5 per 1,000 | renders only what a source gives him and says when there is none (CR-108-R1); every passage cites; built in the layers of PROCEDURE.md ("Chronicler passages") |
 
-**Abigail's voice** *(proposed; she speaks in Elias's scenes and is never POV here, so this is a note for her dialogue, not a profile)*. Without one, Stage 4 will default to a dignified, stoic frontier woman: admirable, not lovable. Canon gives her lines and they set the key: "You broke my father's nose" in the voice of a girl accusing a boy; "too thin"; "a fool for going into water he cannot swim in"; the laugh at the fence; the scolding for his boots.
-- **Mock-gravity.** A preacher's daughter's plain, Bible-schooled sentences, turned on him with a straight face. The joke lands a beat late, and then she is pleased with herself.
-- **She cuts him to Missouri size.** She treats the Director as the boy she fed at Independence, and never mocks the work itself; she simply does not ask about it.
-- **Busy hands.** The needle, a spoon, wet boots, a checker held over the board. She talks while she does something else, and stops doing it only once, on the walk home.
-- **Blunt and practical, never coy.** She says what she thinks of his habits, and keeps her want unsaid until she asks once.
-- **Not Jessie.** I-1's Jessie Frémont is educated, political and ironic about power. Abigail's wit is domestic and literal, and her Methodism is in the cadence, not in sermons.
-- **A period ear for Stage 3:** Louise Clappe's "Dame Shirley" letters from the Feather River mines (1851–52), a woman's dry, warm voice from the same country and year.
+**Abigail's voice** *(proposed; revised 19 December, 10:45)*: `manuscript/style/voices/abigail.md`, with measured targets for I-2 in `abigail.toml`. It was built from the four public-domain books the author supplied (Twain's Aunt Polly and Mary Jane Wilks, Eggleston's Patty Lumsden, Kirkland's Mrs. Danforth) and from her lines in the locked chapters. It replaces the first note here and its Dame Shirley pointer, which the author rejected because a letter shows how someone writes, not how she talks. One woman in two registers: her dialogue in 1.1.4 is warm and playful, and her first person in I-2 is grave. Seven constants hold across both:
+- her hands are busy;
+- she settles things in a verdict;
+- she measures by the household;
+- Scripture is furniture, never a sermon;
+- she will not be anyone's obligation;
+- after a feeling she goes back to work;
+- he is Eli, and the man in the gazette is the Director.
+
+Her dialogue here follows §4 of the sheet: short lines, mock-gravity, the trap question, the joke a beat late. What she wants stays unsaid until the walk home.
 
 The opener rule, the pantry rule and the unsaid rule (PROCEDURE.md, Stage 4) apply to all three. Three layer points particular to this section:
 - **The mission house is POV-only.** Abigail's papers exist in the archive (`03-arkansas.md`, `three-fires`, `deathbed`), but the Chronicler does not use them for 1850–51: the winter, the grave and the walk home are Elias's, and I-2 is hers. A source for the lovers would be the newspapers they were discreet against, and he has none.
