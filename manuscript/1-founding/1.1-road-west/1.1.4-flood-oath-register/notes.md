@@ -170,7 +170,7 @@ All are in the finding aid.
 
 The total is about 13,500 words: chapters of 2,400, 1,750, 1,950, 2,100, 2,300 and 3,000.
 
-**Resume here:** Stage 3 (research). Open items:
+**Resume here (superseded 14:50):** Stage 3 (research). Open items:
 - the flood's days and the knoll;
 - the Assembly's sitting and committee-of-the-whole procedure;
 - the Sonora meeting;
@@ -180,3 +180,17 @@ The total is about 13,500 words: chapters of 2,400, 1,750, 1,950, 2,100, 2,300 a
 - the sailings of June 1851;
 - the San Francisco boat and its hour;
 - our world's Squatters' Riot, for the analogue.
+
+## 19 December 2026, 14:12–14:50, Stage 3: research
+
+The author swept two crumbs (chapter 20's mode_note; a stray "the coin" in the brief's §2) and gave the green light for Stage 3.
+
+**`research.md`** holds:
+- **§1, whereabouts:** Sutter, Castro, Manjirō, de la Guerra, Vallejo and Marcus are pinned in `whereabouts.toml`. Manjirō's scene is narrowed to 1–10 September 1850.
+- **§2, particulars scene by scene,** from the author's library: Bancroft VI pp. 329, 451–454; Pitt, ch. 3; Taylor, *Eldorado*, ch. XXI. The web supplied the Baltimore Chapel markers, Manjirō's lives and the Sacramento papers.
+- **§3, the Chronicler's readings** (layer 3) with the referee's checks. The finding aid's background papers now have their agendas.
+- **§4, seven decisions, R1–R7:** the knoll; the dry Sunday of 6 January; the mission taking Owen's place, with the prefabricated chapel moved off its blocks; the Assembly in the frame house's front room; Merritt's death about 1 November in Sutter's cemetery; Saturday 31 May and the mission's women leaving at midnight for the Sabbath; the ship unnamed.
+
+The decision sheet is the Claude Doc "Pacifica 1.1.4 · Stage 3 decisions", https://claude.ai/artifact/NJUa3UdAjFwipSaXjhg4dK.
+
+**Resume here:** the author decides R1–R7. Then come the stubs' small updates (the fence's weather; the grave's date and place; the walk home's hour) and Stage 4 (drafting).

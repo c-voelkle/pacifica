@@ -6,7 +6,7 @@ canon = ["CR-022", "CR-109", "CR-111"]
 mode = "pov"
 mode_note = "Elias only: the larger world's first pull and the closest the section comes to her, in the house where he is never right."
 +++
-§ manjiro · elias · 1850-09
+§ manjiro · elias · 1850-09-01/1850-09-10
 <!--
 where: the Mines office on Second Street, Sacramento; the mission house that evening
 present: CT-ELIAS, CT-MANJIRO, the Mines office clerk (sweeps the scale with a hare's foot), CT-PASTOR-DAUGHTER

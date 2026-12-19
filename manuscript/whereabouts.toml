@@ -203,3 +203,45 @@ when = "1849-10"
 at = ["San Francisco"]
 source = "Lot Kapuāiwa to Bates, San Francisco, 10 October 1849; The Journal of Prince Alexander Liholiho (ed. Adler, 1967); master_storyline L405"
 
+
+# --- 1.1.4 The Flood, the Oath, and the Water (Stage 3, 19 December 2026) -----------------------
+
+[[pin]]
+person = "CT-SUTTER"
+when = "1850-01-09/1850-01-11"
+at = ["Sutter's Fort"]
+source = "storyline L350 (\"Sutter opens his fort\"); CR-109 D-34"
+note = "Canon governs. History: Sutter was moving his household to Hock Farm on the Feather in 1849–50 (to check in Hurtado, John Sutter)."
+
+[[pin]]
+person = "CT-CASTRO"
+when = "1850-04"
+at = ["Sacramento"]
+source = "storyline L356 (Castro answers before the Assembly)"
+note = "Canon governs. History: at Monterey, out of office."
+
+[[pin]]
+person = "CT-MANJIRO"
+when = "1850-09-17/1851-12"
+not_at = ["Sacramento", "San Francisco"]
+source = "web lives of Nakahama Manjirō (History Is Now; NEH EDSITEment timeline): he sailed from San Francisco in the Eliza Warwick on 17 September 1850 and reached Honolulu on 10 October; to confirm against a printed life"
+note = "His Sacramento scene (1.1.4, manjiro) falls in the first days of September 1850."
+
+[[pin]]
+person = "CT-PABLO-DE-LA-GUERRA"
+when = "1851-02"
+at = ["Cosumnes"]
+source = "storyline L376 (de la Guerra reads the treaty in Spanish)"
+note = "Canon governs. History: a state senator for Santa Barbara."
+
+[[pin]]
+person = "CT-VALLEJO"
+when = "1851-05-31"
+at = ["Sacramento"]
+source = "storyline L379 (Vallejo, the President, on his own platform)"
+
+[[pin]]
+person = "CT-MARCUS-I"
+when = "1851-05-31"
+at = ["Sacramento"]
+source = "storyline L379 (the front rank; landed at San Francisco in April 1849)"
