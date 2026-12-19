@@ -121,9 +121,9 @@ Scaled to weight: ten to fifteen for a set piece, three or four for a bridge. **
 2. Sixty were buried at Sacramento on 1 November [S: Bancroft VI, pp. 452–453]. Only about 2,500 people stayed in the city, and one in five of them died [S: ibid., citing Winans].
 3. Coffins cost $60 and up; the Odd Fellows and the Masons paid for many [S: Bancroft VI, p. 452]. A mission that nurses the sick would be among those burying them.
 4. **The burying ground:** Sutter gave ten acres in 1849 for a cemetery. Of 1,966 graves, more than 850 dated from the rainy season before [S: Bancroft VI, p. 453]. Merritt is buried there (R5).
-- **States:** the cholera; the grave; Pruett's spade. No figures in the scene.
+- **States:** the cholera; the grave; Pruett's spade. No figures in the scene. The sexton digs and Pruett takes the spade from him (stub; R5).
 
-**`the-thread`** (December 1850 – January 1851, scene): canon and the locked chapters (the Plutarch, darning thread). Nothing historical is needed. In January the levee stands new along the river (begun 10 September 1850), which is the back way, if the drafter wants it.
+**`the-thread`** (December 1850 – January 1851, scene): canon and the locked chapters (the Plutarch, darning thread). Nothing historical is needed. The back way is the brief's: off the fort road, behind the yard, not through the town's streets (R3). The levee is not the back way.
 
 ### 23 · The Letter
 
@@ -136,7 +136,7 @@ Scaled to weight: ten to fifteen for a set piece, three or four for a bridge. **
 
 **`the-letter`** (April–May 1851, scene)
 - The Daily Union began on 19 March 1851 [S: Library of Congress, sn82015104]. By canon the town still has two papers (G2 decision 5).
-- The levee is finished, so the back way along the river is a dry path for the first time [S: Bancroft VI, pp. 453–454].
+- **The water he carries** (L366): until the city's water works opened in April 1854, Sacramento bought its water from private watermen, pumped from the river into wooden tanks and sold by the gallon from horse-drawn carts [S~: HMdb, Sacramento Water Works marker; Wikipedia, Sacramento Department of Utilities]. He carries her water from the waterman's cart at the gate to the kitchen (R3). Whether the mission also had a dug well is [V].
 - **States:** the handbill for American River lots; the water carried; the letter.
 
 ### 24 · The Oath
@@ -208,13 +208,18 @@ Seven points, each with a recommendation. The author decides them on the Stage 3
 
 - **R1. Where the knoll is.** Bancroft's flood leaves "here and there a knoll or ridge". *Recommended:* the knoll is the rise on the fort road between the town and the fort, unnamed. The boats land people there and at the fort, and the lists are posted at both (L350).
 - **R2. The weather of 6 January.** The rains stopped on 1 January and the storm came on the 8th (Bancroft VI, p. 453). *Recommended:* no rain at the fence. Make it a cold, still Sunday with the Christmas water standing in the lower streets and the ferries running, and the rail down from the December storm. The river "talked of as weather" then has the water already in the town.
-- **R3. The mission and the Methodists of history.** In our world, Sacramento's Methodists came overland in September 1849 under the Rev. Isaac Owen. They preached first under an oak at 3rd and L on 28 October and assembled the Baltimore Chapel, prefabricated in Baltimore and shipped around the Horn, on a lot at 7th and L that Sutter gave. The flood swept a Methodist chapel off its moorings. *Recommended:*
-  - Merritt's mission takes Owen's place, and Owen is never on the page.
-  - Its chapel is the prefabricated one on Sutter's lot, and the flood moves it off its blocks.
-  - The mission house, with its kitchen, boarders and stove, stands on the fort road's rise near the knoll, so that it keeps its kitchen in the flood (L350).
-- **R4. Where the Assembly sits.** *Recommended:* in the front room of the frame house of chapter 18, with the press in the back room where the clerk put it, a rail across the room and a bench along the back wall for the gallery. The flood of January leaves its mark on the floor.
-- **R5. Merritt's death and grave.** *Recommended:* he dies in the worst of it, about 1 November 1850, when sixty were buried in one day. He is buried in the cemetery on Sutter's ten acres, and the boarders and Pruett bury him themselves. "Two months after the funeral" then lands in early January for the trim.
-- **R6. Saturday, 31 May 1851.** The oath falls on a Saturday, and the fiddlers are paid until morning: the dance runs into the Sabbath. *Recommended:* at midnight the mission's women pack up their tables and go home for the Sabbath, and that is the walk home. It fixes the hour, gives her a reason to leave the levee that is hers and not a scene's, and costs no words.
+- **R3. The mission and the Methodists of history** (revised 19 December, 15:05, after the reviewer's map). In our world the Rev. Isaac Owen came overland in September 1849. He preached first under an oak at 3rd and L on 28 October and assembled the Baltimore Chapel, prefabricated in Baltimore and shipped round the Horn, on a lot Sutter gave at 7th and L. The flood swept a Methodist chapel off its moorings. 1.1.3 already decided that Owen stays off the page and that the Merritt mission is the Methodist one (1.1.3 `research.md`, R6, author, 18 December). *Recommended:*
+  - **The chapel** is the prefabricated one on Sutter's lot in the low town, and the flood moves it off its blocks.
+  - **The mission house** stands apart from its chapel, on the rise where the fort road leaves the last of the town, about a mile back from the river, where the water stopped. It is not halfway to the fort. The knoll is a little farther along the same road. Contemporary accounts put the flood "for a mile back from the river" [S~: California State Archives, *Sacramento during the Flood of 1850*, lithograph of 1861, catalogue note], and the fort lay about two miles back (Taylor, ch. XXI). So the house keeps its kitchen (L350), the boats bring people to its door at the water's edge, and the night on the knoll is a short walk from the stove.
+  - **What follows** for the stubs and brief:
+    - The masts stay (brief §4). From the rise they show over the low town's roofs, which is truer than from inside it.
+    - The walk home stays: from the last lantern on Front Street, up through the sleeping town to the gate, about a mile at midnight (R6).
+    - The back way stays the brief's (G1 Q12): behind the yard, off the fort road. §2's notes making the new levee the back way are withdrawn.
+    - The water: `the-letter` enters on the waterman's cart at the gate, not "the steps up from the river". Sacramento bought river water by the gallon from carts until 1854 (§2, `the-letter`).
+  - **The reviewer's Option B** (a dry lot on the riverfront) is declined. Front Street was under water, and the City Hotel's second storey was entered from boats (Bancroft VI, p. 453), so no house there kept a kitchen through the flood. Its American River variant is not needed once the water comes by cart.
+- **R4. Where the Assembly sits.** *Recommended:* in the front room of the frame house of chapter 18, with the press in the back room where the clerk put it, and a rail across the room. The flood of January leaves its mark on the floor. **"The gallery"** in the brief (Q6) is the public's bench along the back wall behind the rail, not a balcony. The agent sits there; Quiroz, a witness, waits inside the rail on the bench by the wall.
+- **R5. Merritt's death and grave.** *Recommended:* he dies in the worst of it, about 1 November 1850, when sixty were buried in one day. He lies in the mission's plot (L366) in the cemetery on Sutter's ten acres. On a day of sixty burials the sexton digs in his Sunday coat and stops, and Pruett takes the spade from his hands and fills the grave, as the stub has it. "Two months after the funeral" then lands in early January for the trim.
+- **R6. Saturday, 31 May 1851.** The oath falls on a Saturday, and the fiddlers are paid until morning: the dance runs into the Sabbath. *Recommended:* at midnight the mission's women pack up their tables and go home for the Sabbath, and that is the walk home. It fixes the hour, gives her a reason to leave the levee that is hers and not a scene's, and costs no words. `the-levee` stops on Caleb dancing late, and the mission's women beginning to fold the cloths.
 - **R7. The ship.** No sailing for Honolulu in the first week of June 1851 has been found yet. *Recommended:* the ship stays unnamed. He goes down by the river steamer and out by boat from the wharf steps, between 3 and 7 June, before the Committee forms on Monday the 9th. Stage 3 keeps looking in the *Polynesian*'s arrivals, but the scene does not depend on it.
 
 **No conflict, recorded:**

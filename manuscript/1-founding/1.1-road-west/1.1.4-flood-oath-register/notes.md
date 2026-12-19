@@ -193,4 +193,25 @@ The author swept two crumbs (chapter 20's mode_note; a stray "the coin" in the b
 
 The decision sheet is the Claude Doc "Pacifica 1.1.4 · Stage 3 decisions", https://claude.ai/artifact/NJUa3UdAjFwipSaXjhg4dK.
 
-**Resume here:** the author decides R1–R7. Then come the stubs' small updates (the fence's weather; the grave's date and place; the walk home's hour) and Stage 4 (drafting).
+**Resume here (superseded 15:05):** the author decides R1–R7. Then come the stubs' small updates (the fence's weather; the grave's date and place; the walk home's hour) and Stage 4 (drafting).
+
+## 19 December 2026, 14:33–15:05, review of the Stage 3 decisions
+
+The author forwarded a review. It accepts R1, R2 and R4–R7 and pushes back on R3: a mission house out on the fort road collides with "the steps up from the river" (`the-letter`), the levee as the back way (`research.md`), the masts over the roofs (brief §4) and the walk home from Front Street.
+
+**R3 revised** (`research.md` §4):
+- The house stands on the rise where the fort road leaves the town, about a mile back from the river, where the flood stopped (California State Archives lithograph note: "for a mile back from the river"). The knoll is farther along the same road.
+- The masts stay; seen from the rise they are truer, not a collision.
+- The walk home stays.
+- The back way stays the brief's, and my note that made the levee the back way is withdrawn.
+- The water comes from the waterman's cart at the gate. Sacramento bought river water by the gallon from carts until the water works opened in 1854 (HMdb marker; Wikipedia).
+- The reviewer's Option B (a riverfront lot) is declined: Front Street was under water (Bancroft VI, p. 453).
+
+**Sync notes adopted:**
+- R4: "the gallery" is the public's bench behind the rail, not a balcony.
+- R5: the sexton stays and Pruett takes the spade from him. My R5 text had wrongly said the boarders bury Merritt themselves. Canon's "the mission's plot" (L366) now lies in Sutter's cemetery.
+- R6: the levee scene ends with the women beginning to fold the cloths.
+
+The decision sheet is updated (§2 R3–R6; new §3 lists the five stub edits that go in on the author's word).
+
+**Resume here:** the author approves R1–R7. Then apply the five stub edits of the sheet's §3 and begin Stage 4.
