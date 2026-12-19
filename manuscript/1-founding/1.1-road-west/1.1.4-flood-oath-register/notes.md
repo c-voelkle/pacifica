@@ -59,3 +59,4 @@ The author: most of her scenes are in Elias's point of view, so decide what she 
 - **The pulls from outside.** The boats' hours (Stage 3 finds the boat), Manjirō, Lot's letter, and the sea he fears.
 - **The perceived flaw: she finishes things.** It shows twice: the coat on Manjirō's evening, and the trim in the letter scene ("Mr. Thorne, come for her father's books"). The trim rhymes with I-2's boarder's shirt. Neither moment is a quarrel or the reason he sails, and nothing excuses him.
 - He has left her once before, at fourteen in April 1838. It is never stated in 1.1.4 and is left to I-2's brief.
+- **10:58, the author:** her eyes are cornflower blue (brief §4, Q19).

@@ -190,7 +190,7 @@ Most of her pages are his, so the reader meets her through what he notices. Two 
 - **Tall for a woman.** Her eyes come to his chin, so she looks at him level across a table, and nearly level when they dance.
 - **The angles that came right:** straight dark brows, high cheekbones, a long jaw and a wide mouth. At rest the face is grave. When she is amused it changes all at once, and that is when men look twice. One corner of her mouth goes a beat before a joke does (the voice sheet's joke a beat late, seen from outside), and he learns to watch for it.
 - **Dark brown hair,** parted in the middle and drawn back smooth over the ears to a knot at the nape, as respectable women wore it in 1850. At the stove or the tub a strand comes loose at the temple, and she pushes it back with the back of her wrist because her hands are wet or floured.
-- **Gray eyes.** Whether Silas has them, so that nothing in his face gives his father away, is for later sections.
+- **Cornflower-blue eyes** (decided by the author, 19 December), against the dark hair and brows. Elias's are brown, so if Silas has them, nothing in his face gives his father away; that is for later sections.
 - **Hands older than her face:** red to the wrist from lye and hot water, a needle-hardened forefinger, nails cut short.
 - **Brown from the overland road and a Sacramento summer** as far as her pushed-up sleeves, and white above.
 - **Plain dress:** dark wool or calico, an apron, a starched white collar, and no ornament at all, by the Methodist rule against "gold and costly apparel". At the levee she is the plainest-dressed woman in the room, and the one he watches.
@@ -346,7 +346,7 @@ In both he notices her, not the town: the Director's systems fall away.
 
 **Q18. The section's canon amendment, `CR-108-R8`.** *Recommended:* one amendment, filed with the lock, carrying what the section adds that later sections must honor: the knoll's night (Q3); Quiroz in the room (Q5); Pruett on the Stockton road (Q7); the election's month (Q9); Manjirō's scene and the passage paid, if approved (Q10); Lot's letter and the sailing's date (Q13); Caleb's command offered the night of the leave (Q14); Abigail's looks, for the character bible (Q19).
 
-**Q19. Abigail, as Elias sees her.** Her looks, what he sees in her and what pulls him away are proposed in §4. *Recommended:* as there. Her looks go to the character bible with `CR-108-R8` (Q18). The two moments of the perceived flaw are the coat on Manjirō's evening and the trim in the letter scene: both small, neither the reason he sails. *Alternatives:* other colouring (the eyes are the free choice; nothing locked fixes them); one moment only, the coat, with the trim left to I-2, where she does it again with his shirt; or the trim moved to the levee, in public, where it costs more.
+**Q19. Abigail, as Elias sees her.** Her looks, what he sees in her and what pulls him away are proposed in §4. *Recommended:* as there. Her looks go to the character bible with `CR-108-R8` (Q18); the eyes are decided (cornflower blue, the author, 19 December). The two moments of the perceived flaw are the coat on Manjirō's evening and the trim in the letter scene: both small, neither the reason he sails. *Alternatives:* one moment only, the coat, with the trim left to I-2, where she does it again with his shirt; or the trim moved to the levee, in public, where it costs more.
 
 ## 10. Decided at G1
 
