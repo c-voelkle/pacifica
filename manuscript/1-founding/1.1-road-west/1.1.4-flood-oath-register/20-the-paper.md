@@ -4,7 +4,7 @@ synopsis = """Quiroz's paper defeats the twenty dollars and is copied into the m
 turn = """The paper that saves the Sonorans is used against the man who laid it down, and the mission chooses not to ask."""
 canon = ["CR-109", "CR-111", "CR-108-R7"]
 mode = "pov"
-mode_note = "Elias throughout: the committee room and the mission table, the public cost and the private rest, in the same week."
+mode_note = "Elias throughout: the Assembly chamber and the mission table, the public cost and the private rest, in the same week."
 +++
 § the-committee · elias · 1850-04
 <!--
