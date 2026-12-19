@@ -1,6 +1,6 @@
 # Abigail Merritt: her voice
 
-The voice sheet for Abigail Merritt (`CT-PASTOR-DAUGHTER`) in two registers: her **dialogue** in Elias's scenes of 1.1.4 (Sacramento, 1850–51, warm and playful) and her **first-person narration** in I-2 (Sacramento, summer 1851, grave). The measured targets for I-2 are in `abigail.toml`, which `voice_check.py` reads. Built 19 December 2026 at the author's request from four public-domain books he supplied and from her lines in the locked chapters. **Proposed; for the author's decision.** Revised the same morning (10:21) on an outside review the author forwarded: her dialogue is a peer's, not an aunt's (§4); two samples were too modern and are rewritten; the "and" band is tightened toward Polly and Danforth (§7); and her verdicts are tied to the flaw canon gives her (§3, constant 2).
+The voice sheet for Abigail Merritt (`CT-PASTOR-DAUGHTER`) in two registers: her **dialogue** in Elias's scenes of 1.1.4 (Sacramento, 1850–51, warm and playful) and her **first-person narration** in I-2 (Sacramento, summer 1851, grave). The measured targets for I-2 are in `abigail.toml`, which `voice_check.py` reads. Built 19 December 2026 at the author's request from four public-domain books he supplied and from her lines in the locked chapters. **Proposed; for the author's decision.** Revised the same morning (10:21) on an outside review the author forwarded: her dialogue is a peer's, not an aunt's (§4); two samples were too modern and are rewritten; the "and" band is tightened toward Polly and Danforth (§7); and her verdicts are tied to the flaw canon gives her (§3, constant 2). A second review the same morning (10:35) gave her what every other point of view has, a stated way of seeing (§3), and put Scripture into the samples of both registers (§4, §5).
 
 The aim is one woman in both. The test: a reader who has heard her tease Elias over a plate of supper should know her on the first page of I-2 without being told whose page it is.
 
@@ -71,6 +71,15 @@ Each holds in both registers; what changes is tempo and weight.
 6. **After a feeling, she goes back to work.** The joke lands a beat late, and she is already back at the darning. The grief is told, and then "Well", and the work. In company she never stays in a feeling; on her own page in I-2 she stays a little longer than she would aloud, and then she still steps past it.
 7. **She names her world her own way.** He is **Eli** and nothing else. When she means the man in the gazette, he is **the Director**. She never calls him Elias. Her father is **Father**. Pruett is **Brother Pruett**, as a Methodist house says it. Caleb is **Mr. Vance**.
 
+### What her eye goes to first
+
+Elias sees ground, systems and numbers; Caleb sees people and animals before ground; Jessie sees rooms, evasions and how a sentence will sit in print. **Abigail looks first at what people carry, finish and leave half-done, and at their clothes the way a mender reads them:** where a coat wears through, who did the last mending, whether a button was sewn on by a man. She sets that against what they say.
+- **Where it comes from.** She grew up hearing men give their experience at class meeting on Sunday and watching who chopped the wood on Monday.
+- **It is how she trusts, not a sneer.** She believes the woodpile.
+- **What it explains.** It is why she laughs at the crooked rail and never asks about the gazette. It is why she takes Eli's sailing as his answer and does not wait for a letter. And it is why a man whose plain word and whose hands agree, like Henry Pruett, can win her.
+- **In 1.1.4** it shows in what she remarks on: the rail, the boots, the button.
+- **In I-2** it is the narration's eye: what is on the line, what is on the nail, whose hands did what.
+
 ## 4. Register A: her dialogue in 1.1.4 (warm, playful)
 
 Elias's point of view, so only her words, her hands and her face reach the page.
@@ -89,10 +98,12 @@ Elias's point of view, so only her words, her hands and her face reach the page.
 - *The fence, January 1850.* "Father's prayed for a man to mend that fence since September. He'll want to know if he can pray again."
 - *The plate.* "Sit down. You're too thin, and I won't have it said a Methodist table let you go out of the door like that."
 - *The trap, at the fence.* "Did you measure that rail before you cut it?" "Yes." "Both ends?"
+- *Scripture in use, at the fence.* "The laborer is worthy of his hire. You'll get pie, which is more than that rail is worth."
 - *The stove, the third night of the flood.* "You're a fool. You can't swim, you never could, and you've been three days in a boat." Then, with his boots in her hands: "Sit there till you're dry. If you go back out I'll tie you to Father's chair, and he'll help me."
 - *The Sunday after the charge.* "I don't read the paper. Father reads it and tells me what to pray for, and I pray for what I like."
 - *Checkers.* "That's three. I'd stop, if I were the Director of anything."
 - *The levee, 31 May 1851, when he is handed the handkerchief.* "Then I'll lead. I've seen you dance, Eli. Somebody has to."
+- *Her eye, the winter.* "Who sews your buttons? That's a landlady's stitch, and she doesn't like you."
 - *The thread, winter 1850–51.* "That's my darning cotton. You've carried a book held together with my thread for thirteen years and never once said thank you." And when he says it: "Don't. It was a poor job. I'd do it better now."
 - *The walk home, 31 May 1851.* "Give it up, Eli. The office." A few steps. "Marry me. There's land on the American River would do us. You'd come home at night like other men, and leave your boots where I'd fall over them." Then: "I won't ask you twice."
 
@@ -103,6 +114,7 @@ The ask is canon's content (L382) said plainly, in pieces, as a woman says a har
 The house rules for interchapters hold: first person, told from inside the days it covers, with no knowledge past the heading's date, and no document of the Chronicler's unless I-2's brief says so (author, 15–16 December). Canon notes "undelivered letters" among her papers (`character_bible.md`); whether I-2 takes that form is a question for I-2's brief, not for her voice.
 
 - **Sentences.** Plain, past tense, longer than her talk when she tells a stretch of time: a run joined by "and", the way Mrs. Danforth tells a death. Then a short verdict sentence. Few clauses with "which", no semicolons to speak of, few dashes. Jessie's I-1 reasons in chains of "for", "but" and "although", with a dash for the sting; Abigail tells and then decides.
+- **Her eye** (§3): what is on the line and on the nail, what is finished and what is left half-done, whose hands did what. She looks at the work before the talk.
 - **Time by the household clock.** Wash day, the second week of July, after supper, before the lamp, the time it takes to wring a shirt.
 - **Feeling is shown by what her hands do or fail to do,** and named rarely. When she names it, she names it once and moves past it.
 - **Scripture is reached for.** She opens the Book, finds a verse, and argues with it or shuts it. A hymn line may come to her unbidden. She never sums her trouble up with a verse.
@@ -118,6 +130,12 @@ The house rules for interchapters hold: first person, told from inside the days 
 > He will not hear it from me. I have turned it every way and that is how it stays. I asked him on the levee for the whole of him, and he went to sea, and I will not take the rest of him in by the back door.
 
 What carries over from register A: the hands (the wash, the needle); the household clock (wash day, until the light went); the dry line on herself ("A body can stand a long time in a yard"); the step back to work (the needle threaded); the verdict ("He will not hear it from me"); and pride against obligation ("by the back door", which echoes the winter's discretion). "That was true enough" is the trimmed edge of constant 2: the shirt is his, and she has decided what to call it.
+
+**Scripture at work** (a second test, for constant 4). A hymn comes to her unbidden while she works. She tests it against what has happened and sets it aside, and she does not explain why:
+
+> I had the hymn going at the tub the way you do when your hands know the work, *Jesus, lover of my soul*, and I got as far as *while the nearer waters roll* and stopped. It is a good hymn, and Mr. Wesley meant no harm by it. I did the wringing without it.
+
+Charles Wesley's hymn (1740) is in every Methodist hymnbook of her day, and its next line is "while the tempest still is high". She knows that line and does not sing it. Where he is, at sea, is never said. A hymn sung at work, and stopped, is a sound no other voice in the book has: Jessie quotes French and the Chronicler quotes papers.
 
 ## 6. Her words
 
@@ -158,6 +176,7 @@ Measured with `voice_check.py`'s own profile function on the model texts and on 
 | Jessie, I-1 (locked) | 1,654 | 22.7 | 11.0% | 15.1% | 34.5 | 4.2 | 11.5 | 6.0 | 0.6 |
 | **Abigail, I-2 targets** | | **14–20** | **0–8%** | **15–35%** | **38–52** | **0–2** | **3–12** | **0–3** | **0–2** |
 | Abigail, the register test in §5 | 189 | 14.5 | 0% | 23.1% | 47.6 | 0.0 | 5.3 | 0.0 | 0.0 |
+| Abigail, both §5 passages together | 244 | 15.2 | 0% | 25.0% | 49.2 | 0.0 | 4.1 | 0.0 | 0.0 |
 
 The period texts' heavy semicolons are their printers' habit, not speech, and the house cap holds.
 

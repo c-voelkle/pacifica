@@ -44,3 +44,9 @@ The author forwarded a review of the voice sheet. All four points were adopted (
 - **Two modern beats** rewritten: "Coffee isn't a what" is cut; the walk home's parallel "I want …" clauses are now plain and in pieces.
 - **The "and" band**, which had been widened to 40–65 to fit the test passage, is tightened to 38–52, centered on Polly and Danforth. The passage was trimmed inside its long sentences (splitting them dropped the mean to 12.6) and now reads 47.6. "But" has no floor.
 - **The verdict tied to her flaw:** the short verdict is also how she trims a truth she will not reopen ("That was true enough."), never pointed out in her own voice. This ties I-2 to the Chronicler's reading of her papers (`deathbed`, `three-fires`).
+
+## 19 December 2026, 10:35, a second review of Abigail's voice
+
+The author forwarded a second review. Both points were adopted:
+- **Her eye.** Every other point of view has a stated lens. Hers is what people carry, finish and leave half-done, and their clothes as a mender reads them, set against what they say: she grew up hearing men give their experience at class meeting on Sunday and watching who chopped the wood on Monday. It is how she trusts, not a sneer. It explains the rail and the gazette, the sailing taken as his answer, and Pruett. It is now in §3 of the sheet and in `abigail.toml`'s profile.
+- **Scripture on the page.** A bent verse in her dialogue ("The laborer is worthy of his hire. You'll get pie, which is more than that rail is worth."), the eye in a sample ("Who sews your buttons? That's a landlady's stitch, and she doesn't like you."), and a second I-2 test: Charles Wesley's *Jesus, lover of my soul* (1740) at the washtub, stopped at "while the nearer waters roll". The two I-2 passages measure together inside every band (244 words; and 49.2).
