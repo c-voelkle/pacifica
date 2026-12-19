@@ -60,3 +60,16 @@ The author: most of her scenes are in Elias's point of view, so decide what she 
 - **The perceived flaw: she finishes things.** It shows twice: the coat on Manjirō's evening, and the trim in the letter scene ("Mr. Thorne, come for her father's books"). The trim rhymes with I-2's boarder's shirt. Neither moment is a quarrel or the reason he sails, and nothing excuses him.
 - He has left her once before, at fourteen in April 1838. It is never stated in 1.1.4 and is left to I-2's brief.
 - **10:58, the author:** her eyes are cornflower blue (brief §4, Q19).
+
+## 19 December 2026, 11:23, a second outside review of the brief
+
+The author forwarded five points. All were adopted (brief header, 11:30):
+1. Pruett was off the page for ten months before I-2. He now stands at Merritt's grave and fills it (Q11).
+2. The trim moves from the letter to the thread, so the letter stays warm until Lot's envelope. "Come for her father's books" is now literally true six weeks after the funeral, which makes it a trimmed truth and not a lie, and it rhymes with the boarder's shirt.
+3. The leave goes to 1,050 words and opens late in the reading, at "never in spirits" (Q14).
+4. "The sea is what he fears most" is cut. His fear is the ford, which is worked through in 1.1.5 (Q4).
+5. C1 goes to 350 words, the short form's limit (§8, Q8). §6 is synced with the voice sheet's lens and Scripture.
+
+Found on the way: Methodists of her day did not dance. In Eggleston, the preachers "made war on dancing and jewelry", and L379 has her with the mission's women who keep the tables. On the levee she keeps the table. The voice sheet's levee line is now "Elbows in, Eli. A lady doesn't steer." / "I don't dance. I keep the table." The alternative, one dance against the rule, is in Q19.
+
+The plan is now about 13,300 words, with chapter 21 at 2,050 and chapter 22 at 4,000.
