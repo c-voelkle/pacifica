@@ -387,4 +387,5 @@ The author, 19 December 2026, 12:22.
   The old C2 and C3 asked *what* and *whether*, against the craft rule of one *why* or *how* about people's choices (`chronicler_craft.md`).
 - **Broderick:** C3 names no one the reader has not met. The candidates are groups the reader knows: the accession pamphlets, San Francisco's fire companies and the county recorders. Broderick stays off the page, as in 1.1.3.
 - **Archive slot:** none, as recommended.
+- **§7's conventions to settle:** not raised at G1, so they are taken as recommended. Any of them can still change before Stage 2.
 - **Handed to 1.1.5:** the Treaty of Monterey (L368, and the Comstock's border in 1859, L596) and the underweight coin of 1850 (L328, L497), for its opening 1851–52 bridge.
