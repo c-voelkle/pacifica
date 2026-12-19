@@ -14,8 +14,8 @@ question = "How did a Director whose enemies were still printing his state-secre
 lens = "determining-factors"
 foil = "Ambition (he takes the chair) or modesty (he does not want it)."
 docs = ["accession-pamphlet-1850", "occupancy-act-1850", "pico-letter-rancheros-1850"]
-background = ["assembly-journal-1850", "sheriffs-return-riot-1850"]
-collision = "The pamphlet reprints the charge from the committee's minutes and leaves out Castro's answer; the Act, passed that autumn on the Director's figures, turns the men who rioted against his titles into men paying for their lots by instalments; Pico's letter gives the one reason neither prints."
+background = ["assembly-journal-1850", "sheriffs-return-riot-1850", "members-letter-sounding-1850", "vallejo-later-papers"]
+collision = "The pamphlet reprints the charge from the committee's minutes and leaves out the answer and the finding; the Act, passed that autumn on the Director's figures, stops the evictions the riot was fought over and sets the occupants paying an interim rent on titles the Republic defended; Pico's letter gives the south the reason neither prints."
 linger = "Pico's sentence: a treasurer with no region is safer than a rival with one."
 limit = "Whether he wanted the chair: no paper says, and the Chronicler does not guess. Vallejo's grievance is his own, kept, and stated only as kept."
 speculation = "none"
@@ -27,9 +27,9 @@ already_dramatized = [
 ]
 silences = []
 frame = false
-stops_on = "Vallejo inaugurated, knowing he was asked second, before the cholera."
+stops_on = "Vallejo inaugurated, knowing he was asked second."
 exemplars = ["the-gazette", "the-passport"]
-note = "C1, decided at G1 (author, 19 December 2026, 12:22). Three pieces in 350 words (Q8). The election in September 1850 (Q9); the day stays open. The refusal is reported by the record, never staged as modesty (brief §2)."
+note = "C1, decided at G1 (author, 19 December 2026, 12:22). Three pieces in 350 words (Q8). The sounding and his reason come from an American member's letter, and Vallejo's knowing he was asked second from his later papers (background, G2), since the Assembly's journal is silent on both (outline review). The election in September 1850 (Q9); the day stays open. The refusal is reported by the record, never staged as modesty (brief §2)."
 
 [card.the-form]
 job = "compression"
@@ -52,13 +52,13 @@ exemplars = ["the-gazette"]
 note = "C2, decided at G1 (author). The old question asked what and who, against chronicler_craft.md's one why or how about choices people made. L373, L376; CR-033 (homelands inalienable, leased only through the Republic); CR-076 (the spirits article)."
 
 [card.who-rode-ahead]
-job = "forensic"
+job = "compression"
 question = "Why did later factions each claim, or accuse, a hand in who rode through the camps before 31 May, when no paper of 1851 names a single rider?"
 lens = "opposing-forces"
 foil = "Pure acclaim, or a claque."
 docs = ["sacramento-papers-june-1851", "accession-handbill-claque-1852"]
 background = ["fire-companies-claim", "recorders-denial-1852"]
-collision = "The papers of 1 June describe the crowd and name no rider; the accession handbill of the next year names a claque and no member of it; the fire companies later claim the credit and the county recorders deny any hand in it. Each witness has a reason for his answer."
+collision = "The papers of 1 June describe the crowd and name no rider and nothing of the word put about that week; the accession handbill of the next year calls that word a claque's and names no member of it; the fire companies later claim the credit and the district recorders deny any hand in it. Each witness has a reason for his answer."
 linger = "No paper of 1851 names a rider."
 limit = "Who rode: no paper settles it, and the Chronicler declines to choose (silence `the-riders-1851`)."
 speculation = "none"
@@ -67,6 +67,6 @@ already_dramatized = [
 ]
 silences = ["the-riders-1851"]
 frame = false
-stops_on = "The silence between the court and the levee."
+stops_on = "The recorders' circular, which denies it and names no one."
 exemplars = ["three-fires"]
-note = "C3, decided at G1 (author). The candidates are groups the reader knows; Broderick stays off the page, as in 1.1.3 (G1). CR-111 §A0: the crowd acts first; no office tells a tall tale. Between the court and the levee, the one silence of the day."
+note = "C3, decided at G1 (author). Filed as a short-form compression, as G1 decided all three passages are (brief §8); it weighs witnesses as the three fires did, in 200 words. If the author wants it forensic, it takes the full layers and a Stage 3 reading pass (PROCEDURE.md, Chronicler passages, item 1; outline review). The candidates are groups the reader knows; Broderick stays off the page, as in 1.1.3 (G1). CR-111 §A0: the crowd acts first; no office tells a tall tale. Between the court and the levee, the one silence of the day."

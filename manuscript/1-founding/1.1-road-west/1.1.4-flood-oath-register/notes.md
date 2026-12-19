@@ -94,7 +94,7 @@ The author decided G1 (brief §10):
 - **C1–C3:** new *why/how* questions.
 - **C3:** names groups, not Broderick.
 
-**Resume here:** Stage 2 (scene records) on the six-chapter plan.
+**Resume here (superseded 13:50):** Stage 2 (scene records) on the six-chapter plan.
 
 ## 19 December 2026, 12:35, naming pins before Stage 2
 
@@ -106,3 +106,37 @@ The author asked for five naming pins in §7. Each was checked:
 - **"Accession":** locked prose uses it only for the archive's 1931 accession, and 1.1.2 says "annexation". So the faction's name is glossed once in chapter 20.
 - **The three papers:** landing paper, first paper and oath, as 1.1.3 uses them.
 - **Places and terms:** checkers; Front Street, Second Street and the embarcadero; the bank in January 1850, the levee once built.
+
+## 19 December 2026, 12:41–13:50, Stage 2: stubs and the fresh-context review
+
+**Stubs.** Six chapter files, 19–24, with 19 scenes and about 13,380 words in targets. Each record carries build, unsaid and weight, and each chapter its mode. `section.toml` now has its synopsis, turn and chapters.
+
+**Chronicler.** `chronicler.toml` holds the cards for C1–C3, with the author's G1 questions. All three are filed short-form, including C3. The finding aid gains fourteen papers and the silence `the-riders-1851`.
+
+**Threads.**
+- Paid off: quiroz-paper, sealed-registry, merritts-wish, sewn-plutarch, tumu-condition, spirits-article, lycurgus-oath. renegade-dragoon is paid again at Sonora.
+- Planted: occupancy-instalments, charge-afterlife, manjiros-passage, mounted-police, american-river-farm.
+
+**Checks.**
+- `outline.py check` is OK. Its three warnings are the court, the levee and the walk home falling on 31 May, which is intended.
+- `chronicler.py cards` is clean; catalog: 94 of 94 cites name a paper.
+- Research: our world's Sacramento had three newspapers by May 1851 (the Daily Union from 19 March; the Transcript merged with the Placer Times in June). Canon has two, so this is a G2 decision.
+
+**Fresh-context review.** A separate reviewer worked from the files only and found 13 MUST items. All are applied:
+- the flood's bet is on each man's roof (L350), and on the levee he tells the men from the boats their roofs (L379);
+- the committee now has what wins the vote (L353), the 1847 sheet, the three-part answer and the finding of no law broken (L356);
+- the Occupancy Act is read correctly (L363);
+- C1 gets sources for the sounding, his reason and Vallejo's knowledge;
+- C3 carries the word in the camps (L379) and its job is settled;
+- the cites map to the right papers;
+- two builds no longer enter on a state already under way;
+- the Mines office's gazette is replaced by the town's papers at Sunday;
+- the court stops on the fiddlers;
+- the letter's turn is the back way and the hour;
+- the boat sounds twice.
+
+Most SHOULD and COULD items are also applied: Sunday re-aimed, the thread's reveal, the chair, boots and checkers each in one scene, the interpreter's particular, the farm's object, the humming, Pruett at the levee, the gate, and Manjirō moved to September. The voice sheet's stove and thread lines are synced ("darning thread" is the locked word).
+
+**G2 doc.** "Pacifica 1.1.4 · Stubs and record (G2)", https://claude.ai/artifact/AaQAcLcPKKsaTFhDPmW3Us. It sets out ten record decisions, each with a recommendation.
+
+**Resume here:** G2. The author decides the ten record decisions and reads the stubs. Stage 3 (research) follows.

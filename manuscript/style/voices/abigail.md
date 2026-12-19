@@ -99,12 +99,12 @@ Elias's point of view, so only her words, her hands and her face reach the page.
 - *The plate.* "Sit down. You're too thin, and I won't have it said a Methodist table let you go out of the door like that."
 - *The trap, at the fence.* "Did you measure that rail before you cut it?" "Yes." "Both ends?"
 - *Scripture in use, at the fence.* "The laborer is worthy of his hire. You'll get pie, which is more than that rail is worth."
-- *The stove, the third night of the flood.* "You're a fool. You can't swim, you never could, and you've been three days in a boat." Then, with his boots in her hands: "Sit there till you're dry. If you go back out I'll tie you to Father's chair, and he'll help me."
+- *The stove, the third night of the flood.* "You're a fool. You can't swim, you never could, and you've been three days in a boat." Then, with his wet coat in her hands: "Sit there till you're dry. If you go back out I'll tie you to Father's chair, and he'll help me."
 - *The Sunday after the charge.* "I don't read the paper. Father reads it and tells me what to pray for, and I pray for what I like."
 - *Checkers.* "That's three. I'd stop, if I were the Director of anything."
 - *The levee, 31 May 1851, from behind the mission's table, when he is handed the handkerchief and dances the lady's part.* "Elbows in, Eli. A lady doesn't steer." And when he asks her: "I don't dance. I keep the table." (Methodists of her day did not dance: brief §4, *The levee*.)
 - *Her eye, the winter.* "Who sews your buttons? That's a landlady's stitch, and she doesn't like you."
-- *The thread, winter 1850–51.* "That's my darning cotton. You've carried a book held together with my thread for thirteen years and never once said thank you." And when he says it: "Don't. It was a poor job. I'd do it better now."
+- *The thread, winter 1850–51.* "That's my darning thread. You've carried a book held together with my thread for thirteen years and never once said thank you." And when he says it: "Don't. It was a poor job. I'd do it better now."
 - *The walk home, 31 May 1851.* "Give it up, Eli. The office." A few steps. "Marry me. There's land on the American River would do us. You'd come home at night like other men, and leave your boots where I'd fall over them." Then: "I won't ask you twice."
 
 The ask is canon's content (L382) said plainly, in pieces, as a woman says a hard thing while she walks. It is not built as a speech. The boots keep a trace of play inside it, and the last sentence is the verdict. The first version of this sample was built in parallel clauses ("I want … I want …"), which reads as a modern monologue, and it was cut for that reason.

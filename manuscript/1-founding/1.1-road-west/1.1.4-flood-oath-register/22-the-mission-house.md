@@ -1,24 +1,24 @@
 +++
-dateline = "Sacramento · late summer 1850 – January 1851"
-synopsis = """A castaway's dust on the Mines office scale, and a coat asked after instead of Japan; the cholera and her father's grave; her stitches in his book, and the winter they become lovers, until a neighbor's question at the gate."""
+dateline = "Sacramento · September 1850 – January 1851"
+synopsis = """A castaway's dust on the Mines office scale in September, and a coat asked after instead of Japan; the cholera and her father's grave; her stitches in his book, and the winter they become lovers, until a neighbor's question at the gate."""
 turn = """The house that took him in becomes his, and at its gate she names a true thing untrue for him."""
 canon = ["CR-022", "CR-109", "CR-111"]
 mode = "pov"
 mode_note = "Elias only: the larger world's first pull and the closest the section comes to her, in the house where he is never right."
 +++
-§ manjiro · elias · 1850-08
+§ manjiro · elias · 1850-09
 <!--
 where: the Mines office on Second Street, Sacramento; the mission house that evening
 present: CT-ELIAS, CT-MANJIRO, the Mines office clerk (sweeps the scale with a hare's foot), CT-PASTOR-DAUGHTER
 turn: A young Japanese castaway weighing his summer's dust for the passage home is the one man in the section Elias listens to.
-synopsis: Late summer. A young man comes to the Mines office counter to have his summer's dust weighed for a passage home by Honolulu, and gives his name as John Mung, the name a whaler's crew gave him; the clerk writes it on the slip. Elias asks his own name, and he says Manjirō. He talks of Japan, which no foreigner may enter and no Japanese may leave, and of Massachusetts, where he went to school. Elias listens as he listens nowhere else, and pays the difference on the passage. That evening at supper he begins to tell Abigail about Japan; she asks whether the young man has a coat for the passage, since it is cold on the water, and nothing about Japan. He does not tell her the rest.
+synopsis: Early September. A young man comes to the Mines office counter to have his summer's dust weighed for a passage home by Honolulu, and gives his name as John Mung, the name a whaler's crew gave him; the clerk writes it on the slip. Elias asks his own name, and he says Manjirō. He talks of Japan, which no foreigner may enter and no Japanese may leave, and of Massachusetts, where he went to school. Elias listens as he listens nowhere else, and pays the difference on the passage. That evening at supper he begins to tell Abigail about Japan; she asks whether the young man has a coat for the passage, since it is cold on the water, and nothing about Japan. He does not tell her the rest.
 reveals: character: Elias listens to a castaway from a closed country as he listens to no one else, and pays his passage
 build: Enters on the clerk's pen writing "John Mung" on the weigh slip. Particulars: the dust in its twist of cloth on the scale; the two names; the difference on the passage counted out. Bridged to supper in a sentence; stops on her question about the coat, and Elias not telling her the rest.
 unsaid: the sea
 weight: scene
 target: 450
 plants: manjiros-passage
-note: G1 Q10: one lean Elias scene, about 450 words, opening chapter 22 before the cholera; the larger world's first pull, felt and not explained. L433. G1 Q19, the perceived flaw, moment 1 (brief §4): she asks the one question that mattered to Manjirō, and to him her world stops at the fence; about 80 words at the mission inside the 450, bridged in a sentence, so no break. Names (§7 pins): "John Mung" at the counter and on the slip; "Manjirō" in narration from then; never Nakahama in a POV voice. CR-111 §A0.6: the friends from outside who owe him nothing. `manjiros-passage` pays off in the Satsuma channel and with Hisa (1.1.5). Stage 3: Manjirō's 1850 (San Francisco in May, the diggings, the passage from San Francisco in September on the *Eliza Warwick*, to confirm), and whether Sacramento's Mines office would weigh his dust.
+note: G1 Q10: one lean Elias scene, about 450 words, opening chapter 22 before the cholera; the larger world's first pull, felt and not explained. L433. G1 Q19, the perceived flaw, moment 1 (brief §4): she asks the one question that mattered to Manjirō, and to him her world stops at the fence; about 80 words at the mission inside the 450, bridged in a sentence, so no break. Names (§7 pins): "John Mung" at the counter and on the slip; "Manjirō" in narration from then; never Nakahama in a POV voice. CR-111 §A0.6: the friends from outside who owe him nothing. `manjiros-passage` pays off in the Satsuma channel and with Hisa (1.1.5). Stage 3: Manjirō's 1850 (San Francisco in May, the diggings, the passage from San Francisco on 17 September on the *Eliza Warwick*, to confirm; early September, before the cholera), and whether Sacramento's Mines office would weigh his dust.
 status: stub
 -->
 
@@ -45,13 +45,13 @@ where: the mission house, Sacramento
 present: CT-ELIAS, CT-PASTOR-DAUGHTER, a woman of the congregation (carries her eggs in a bonnet box)
 mentioned: CT-FRENCH-MENTOR, CT-PASTOR
 turn: She finds her stitches in his one book and they become lovers; weeks later she names a true thing untrue for him.
-synopsis: December. She finds the Colonel's Plutarch by her father's chair and knows her own stitches in the spine, darning cotton from the winter of 1837; she does not open the back flyleaf, and she has not asked about the gold since the first number. She says he has carried a book held together with her thread for thirteen years and never once said thank you, and when he says it, that it was a poor job and she would do it better now. The joke takes his armor off, and they become lovers. Weeks later, in January, he knows the back way and the hour. A woman of the congregation at the gate asks whether that was the Director she saw on the mission step after dark, and Abigail says it was Mr. Thorne, come for her father's books, which is true enough and not why he came. She bites off her thread. He feels a small cold.
-reveals: character: the stitches in his one book are hers, thirteen years old
-build: Enters on her thumb on the spine, finding the stitches before she knows whose they are. Particulars: the darning cotton; "I'd do it better now"; the bonnet box at the gate and her answer. Stops on the bitten thread, and the cold he does not name.
+synopsis: December. She finds the Colonel's Plutarch by her father's chair and knows her own stitches in the spine, darning thread from the winter of 1837; she does not open the back flyleaf. She says he has carried a book held together with her thread for thirteen years and never once said thank you, and when he says it, that it was a poor job and she would do it better now. The joke takes his armor off, and they become lovers. Weeks later, in January, he knows the back way and the hour. A woman of the congregation at the gate asks whether that was the Director she saw on the mission step after dark, and Abigail says it was Mr. Thorne, come for her father's books, which is true enough and not why he came. She bites off her thread. He feels a small cold.
+reveals: character: a crooked joke about her own poor stitching is what takes the Director's armor off
+build: Enters on her thumb on the spine, finding the stitches before she knows whose they are. Particulars: the darning thread; "I'd do it better now"; the bonnet box at the gate and her answer. Stops on the bitten thread, and the cold he does not name.
 unsaid: what they are to each other
 weight: scene
 target: 900
 pays-off: sewn-plutarch
-note: L366 ("after twelve years apart and a year of Sunday suppers"; lovers; discreet "in a town with two newspapers"). G1 Q12: the turn to lovers after the grave, quiet and close; the two newspapers a practical matter (the back way, the hour). `sewn-plutarch` pays off (1.1.1, `merritts-room`). G1 Q19, the perceived flaw, moment 2, the trim (brief §4; moved to the end of this scene at the third outside review): it comes once they are lovers, when a neighbor's question has teeth, as the scene's last beat; two months after the funeral the books are still to be given away, so it is true enough. It rhymes with I-2's boarder's shirt. The turn itself stays unguarded. The time is bridged in a sentence ("By January he knew the back way and the hour"), so no break. Ends the chapter, in uncertainty (author, G1).
+note: L366 ("after twelve years apart and a year of Sunday suppers"; lovers; discreet "in a town with two newspapers"). G1 Q12: the turn to lovers after the grave, quiet and close; the two newspapers a practical matter (the back way, the hour). `sewn-plutarch` pays off (1.1.1, `merritts-room`): the reader saw her sew the leaves and Elias was there, so the scene is her knowing them again, not a reveal. "Darning thread", the locked word (1.1.1). The unopened flyleaf carries the gold; nobody says it. G1 Q19, the perceived flaw, moment 2, the trim (brief §4; moved to the end of this scene at the third outside review): it comes once they are lovers, when a neighbor's question has teeth, as the scene's last beat; two months after the funeral the books are still to be given away, so it is true enough. It rhymes with I-2's boarder's shirt. The turn itself stays unguarded. The time is bridged in a sentence ("By January he knew the back way and the hour"), so no break. Ends the chapter, in uncertainty (author, G1).
 status: stub
 -->
