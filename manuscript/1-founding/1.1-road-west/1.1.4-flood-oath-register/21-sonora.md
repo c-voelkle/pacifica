@@ -17,7 +17,7 @@ reveals: institutions: one district book holds an American's claim and a Sonoran
 build: Enters on the jeer, "the renegade dragoon who shot Americans", from the back of the meeting. Particulars: the register open on the recorder's table; the two entries read aloud in Caleb's slow voice; the claim-holder's tin. Stops on the claim-holders going quiet one by one, and a man at the back folding his own claim paper into his pocket.
 unsaid: whose name it is
 weight: set-piece
-target: 1300
+target: 1200
 pays-off: renegade-dragoon
 note: L359; CR-109 A2.2. G1 Q7: two Caleb scenes; the recorder's table the night before is carried here in two or three lines, so the idea from below is credited (CR-111 rule 8); Caleb reads; he credits the claim-holder afterward to anyone who credits him, as canon has it. The posse's arrival next morning finishes turning the meeting (L359), in the next scene. The jeer is *the renegade dragoon who shot Americans*; Caleb knows the name belongs to Elias's English at Olompali (I-1, 1.1.3) and takes it; `slope-silence` holds (the jeer is about Olompali, never the slope). "Sonora" for the camp in Caleb's voice, glossed once at first mention as the camp named for the Sonorans who opened it (§7). Americans are not the butt here (author, 18 Dec): the claim-holders turn it themselves. Stage 3: the meeting's date and place; the district book's form.
 status: stub
@@ -53,6 +53,6 @@ weight: bridge
 kind: bridge
 target: 350
 plants: occupancy-instalments, charge-afterlife
-note: C1 (G1): How did a Director whose enemies were still printing his state-secrets charge, and whose sheriff had just shed blood against Sacramento squatters, end the autumn of 1850 by handing the presidency to Vallejo and keeping the purse? G1 Q8 (author): three pieces in 350 words; the Treaty of Monterey and the underweight coin go to 1.1.5's opening bridge (1.1.5 notes). L361, L363; CR-112 (Pico after 1850; Vallejo asked second). G1 Q9: the election in September 1850, Vallejo inaugurated before the cholera; the day stays OPEN. The refusal is reported by the record, never staged as modesty (brief §2). `occupancy-instalments` pays off in 1852 (1.1.5); `charge-afterlife` in 1856. Ends the chapter.
+note: C1 (G1): How did a Director whose enemies were still printing his state-secrets charge, and whose sheriff had just shed blood against Sacramento squatters, end the autumn of 1850 by handing the presidency to Vallejo and keeping the purse? G1 Q8 (author): three pieces in 350 words; the Treaty of Monterey and the underweight coin go to 1.1.5's opening bridge (1.1.5 notes). L361, L363; CR-112 (Pico after 1850; Vallejo asked second). G1 Q9: the election in September 1850, Vallejo inaugurated before the cholera; the day stays OPEN. The refusal is reported by the record, never staged as modesty (brief §2). Only the three papers in play take sentences; the four background papers give provenance or a half-clause at most (G2 review). The interim rent is set by the Act on the county surveyor's valuation, no figure on the page; "the register" is only the land register that opens in 1852 (G2 decision 2). `occupancy-instalments` pays off in 1852 (1.1.5); `charge-afterlife` in 1856. Ends the chapter.
 status: stub
 -->

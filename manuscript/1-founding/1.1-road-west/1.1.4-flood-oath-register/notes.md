@@ -140,3 +140,43 @@ Most SHOULD and COULD items are also applied: Sunday re-aimed, the thread's reve
 **G2 doc.** "Pacifica 1.1.4 · Stubs and record (G2)", https://claude.ai/artifact/AaQAcLcPKKsaTFhDPmW3Us. It sets out ten record decisions, each with a recommendation.
 
 **Resume here:** G2. The author decides the ten record decisions and reads the stubs. Stage 3 (research) follows.
+
+## 19 December 2026, 14:04, G2 passed (the author)
+
+**The record sheet's ten decisions** (G2 doc, §3). Seven were accepted as recommended:
+- 3: Pico writes to Andrés, to be read to the rancheros.
+- 5: two Sacramento papers, unnamed in the prose.
+- 6: the fire companies' claim is a company history of the 1870s, cited strictly for the retrospective claim.
+- 7: the district recorders' circular of 1852.
+- 8: where the papers are held.
+- 9: the American member is unnamed; Vallejo's papers are undated, left for CR-112.
+- 10: C3 stays short-form.
+
+Three were tightened by the author:
+- **1.** San Francisco; the title is *A Statement of Facts Relating to the Mines and Their Director, with Extracts from the Minutes*. "Extracts" is the period's phrase and signals the selection.
+- **2.** The interim rent is set by the Act on the county surveyor's valuation, with no figure on the page; "the register" means only the land register of 1852.
+- **4.** The leave line is written in by hand on the printed form: "No lease shall be granted across the tract without the nation's leave, given in council."
+
+All are in the finding aid.
+
+**A second stub review** was forwarded with the decisions. Applied:
+- **The committee:** set in the Assembly chamber, with the House in committee of the whole (L353 and L356 in one session). The hostile member brings the district book's certified copy himself to attack the Director's impartiality on the bill; Quiroz's sheet turns that into the charge, and Elias comes ready.
+- **The thread:** 1,000 words. The bitten thread carries the chill; "the small cold" is cut from both records.
+- **Manjirō:** 550 words, with about 450 at the counter so the reader hears him.
+- **The letter:** 1,000 words. The second boat whistle moves to Manjirō's evening, so Lot's envelope is the letter's one outside pull, and her eyes on his hand carry the gate.
+- **The stove:** the note now explains why her father's chair appears only in her threat.
+- **C1:** only the three papers in play take sentences.
+- **Trims:** the boats go to 1,300 and the meeting to 1,200. The review's proposed trim of the committee was not taken: it carries the three-part answer added at the outline review.
+
+The total is about 13,500 words: chapters of 2,400, 1,750, 1,950, 2,100, 2,300 and 3,000.
+
+**Resume here:** Stage 3 (research). Open items:
+- the flood's days and the knoll;
+- the Assembly's sitting and committee-of-the-whole procedure;
+- the Sonora meeting;
+- Manjirō's 1850 and the *Eliza Warwick*;
+- the 1850 cholera;
+- the levee's date;
+- the sailings of June 1851;
+- the San Francisco boat and its hour;
+- our world's Squatters' Riot, for the analogue.

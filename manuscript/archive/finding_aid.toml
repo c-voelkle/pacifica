@@ -1367,8 +1367,8 @@ canon = "1.1.3 the-landlord (\"no paper I have found says why\"); Stage 5 refere
 witnesses = ["colorado-post-register", "carson-dictated-account-1856"]
 
 # ---------------------------------------------------------------- 1.1.4 (Stage 2, 19 December 2026)
-# Proposed for the section's record sheet at G2. The in-world wording is canon only once the
-# author decides it; the real and analogue papers are checked at Stage 3.
+# Decided at G2 (the author, 19 December 2026, 14:04): the in-world wording below is canon.
+# The real and analogue papers are checked at Stage 3; a held "(Stage 3)" was not decided at G2.
 
 [[doc]]
 id = "accession-pamphlet-1850"
@@ -1377,14 +1377,15 @@ aliases = ["the accession men's pamphlet", "the pamphlet"]
 kind = "periodical"
 standing = "in-world"
 date = "1850-06/1850-08"
-creator = "the accession men, printed at Sacramento or San Francisco (G2)"
+creator = "the accession men, printed at San Francisco, their town, not the government's (G2)"
 audience = "American voters in the camps and the towns"
 agenda = "to keep the state-secrets charge alive after the committee had heard it answered"
 says = "The charge reprinted from the committee's minutes: the Director's claims carry the priority of April 1848, six months before the decree, and the find was kept from the public that long."
 omits = "The Director's three-part answer and Castro's, the finding of no law broken, and the pledge of the claims behind London's first coupon."
 credibility = "a party paper; its quotation from the minutes is exact and its selection is not"
-held = "(G2)"
+held = "the Thalassia Archive's bound run of pamphlets (G2)"
 canon = ["L309", "L353", "L356", "CR-109 A2"]
+note = "Printed title (G2, author): A Statement of Facts Relating to the Mines and Their Director, with Extracts from the Minutes. \"Extracts\" is the period's phrase and signals the selection before the Chronicler names it."
 
 [[doc]]
 id = "occupancy-act-1850"
@@ -1396,12 +1397,12 @@ date = "1850-10/1850-11"
 creator = "the Assembly, on the Director's figures"
 audience = "the squatters on Sacramento's lots and the grant-holders"
 agenda = "to end the squatters' war by stopping evictions and putting every occupied lot on the way to a title"
-says = "Evictions stop. Every occupant's improvements are surveyed and recorded, and he pays an interim rent to the title holder. When the register opens and confirms a grant, the Land Fund buys out the confirmed holder and sells each occupant his improved plot on instalments."
+says = "Evictions stop. Every occupant's improvements are surveyed and recorded, and he pays an interim rent to the title holder, set by the Act on the county surveyor's valuation (no figure on the page; G2). When the register opens and confirms a grant, the Land Fund buys out the confirmed holder and sells each occupant his improved plot on instalments."
 omits = "The blood of August, and whose figures it rests on; what the speculators who bought from Sutter's grant will lose at the register's valuation."
 credibility = "the statute; what it says is what it did"
-held = "(G2)"
+held = "the Republic's statutes, read in the Thalassia Archive (G2)"
 canon = ["L363", "CR-109 A2"]
-note = "The instalments begin when the register opens in 1852 (1.1.5; thread occupancy-instalments; L379)."
+note = "\"The register\" is only the land register that opens in 1852 (G2, author); the instalments begin then (1.1.5; thread occupancy-instalments; L379)."
 
 [[doc]]
 id = "pico-letter-rancheros-1850"
@@ -1410,13 +1411,13 @@ aliases = ["Pico's letter", "Pico's answer to his rancheros"]
 kind = "letter"
 standing = "in-world"
 date = "1850-09"
-creator = "Pío Pico, to the southern rancheros"
+creator = "Pío Pico, to his brother Andrés, to be read to the rancheros of the south (G2)"
 audience = "his rancheros in the south, who asked why the south should leave the Republic's money with a northerner's godson"
 agenda = "to tell the south why a Director with no country of his own to favour is safer to it than a rival with a region"
 says = "The Director has no country of his own to favour: a treasurer with no region is safer than a rival with one."
 omits = "Whether Pico himself was asked."
 credibility = "a politician to his own constituents; the sentence is his and is not disputed"
-held = "(G2)"
+held = "the Pico family papers (G2)"
 canon = ["L361", "CR-112"]
 
 [[doc]]
@@ -1432,7 +1433,7 @@ agenda = ""
 says = "The election of Vallejo, with the votes of the American members and the northern Californios."
 omits = "That the American members sounded the Director first."
 credibility = "the official record of the vote; silent on what went before it"
-held = "(G2)"
+held = "the Assembly's journals, read in the Thalassia Archive (G2)"
 canon = ["L361"]
 
 [[doc]]
@@ -1448,7 +1449,7 @@ agenda = ""
 says = "Squatters came at the confirmed titles; the sheriff and the militia defended them; blood was shed."
 omits = ""
 credibility = ""
-held = "(G2)"
+held = "the Republic's records, read in the Thalassia Archive (G2)"
 differs = "Our world's Squatters' Riot at Sacramento (August 1850) turned against the town's officers; Pacifica's sheriff and militia hold the titles under the Republic (L363). Stage 3 checks ours and never quotes it for Pacifica's."
 canon = ["L363"]
 
@@ -1462,11 +1463,12 @@ date = "1851-02"
 creator = "the Republic's commissioners and the Mokelumne council; read in Spanish by Pablo de la Guerra and in Miwok by Tumu's interpreter"
 audience = "the council and the Republic"
 agenda = "to fix the Cosumnes tract as the nation's homeland, inalienable and leased only through the Republic"
-says = "The Cosumnes tract, about 190 square miles; annuities in goods, never in spirits; members competent witnesses; a flume or road across the reserve a lease the Republic grants at a fixed royalty into the nation's account; and, in the Mokelumne text alone, the council's leave to any lease."
+says = "The Cosumnes tract, about 190 square miles; annuities in goods, never in spirits; members competent witnesses; a flume or road across the reserve a lease the Republic grants at a fixed royalty into the nation's account. On this copy alone, one line written in by hand on the printed form (G2, author): \"No lease shall be granted across the tract without the nation's leave, given in council.\""
 omits = "Why the leave is in this copy and no other."
 credibility = "the instrument itself"
-held = "(G2)"
+held = "the Republic's treaty roll, read in the Thalassia Archive (G2)"
 canon = ["L376", "CR-108 §A6", "CR-033", "CR-076", "CR-097"]
+note = "The line is in ink on the printed form; the seventeen others are clean print (C2's image). \"Given in council\" means no single headman can grant the leave privately; \"the nation's leave\" answers Tumu's \"the money is the nation's, but the leave was promised\" (L376)."
 
 [[doc]]
 id = "commissioners-returns-1851"
@@ -1481,7 +1483,7 @@ agenda = "to report each treaty made, on the one form"
 says = "Seventeen treaties on the printed form, names and tracts written in, each signed."
 omits = "The council's leave; whether any nation asked for it."
 credibility = "a fair, efficient record of an efficient instrument"
-held = "(G2)"
+held = "the Republic's treaty roll, read in the Thalassia Archive (G2)"
 canon = ["L373", "L376"]
 
 [[doc]]
@@ -1497,7 +1499,7 @@ agenda = ""
 says = "The Republic will not pay volunteer companies against Native villages; it sends commissioners."
 omits = ""
 credibility = ""
-held = "(G2)"
+held = "the government's letter-books, read in the Thalassia Archive (G2)"
 canon = ["L373"]
 
 [[doc]]
@@ -1507,13 +1509,13 @@ aliases = ["the Sacramento papers of 1 June 1851", "the two Sacramento papers", 
 kind = "periodical"
 standing = "analogue"
 date = "1851-06-01"
-creator = "Sacramento's newspapers (G2: two, as canon has the town, or three)"
+creator = "Sacramento's two newspapers, unnamed in the prose (G2: two, as canon has the town, L366)"
 audience = "the town and the camps"
 agenda = "to report the day"
 says = "The oath sworn in the open by thousands; the crowd calling the Director's name until he came up; no rider named, and nothing of what was said in the camps that week."
 omits = "Who brought the camps down to swear."
 credibility = "eyewitness reporting of a crowd, written that night"
-held = "(G2)"
+held = "(Stage 3)"
 differs = "Our world's Sacramento had the Placer Times and the Transcript as its first two papers and the Daily Union from 19 March 1851; the Transcript ran daily to 15 June 1851 and then merged with the Placer Times. Canon has 'a town with two newspapers' (L366). Pacifica's papers and their wording are in-world; nothing of ours is quoted."
 canon = ["L366", "L379"]
 
@@ -1530,7 +1532,7 @@ agenda = "to make the calling of the Director's name a managed thing"
 says = "The crowd on 31 May was a claque: the word that he would be there and would not put himself forward was put about on purpose."
 omits = "Any member of the claque, or any rider."
 credibility = "a party's accusation a year after the event, naming no one"
-held = "(G2)"
+held = "the Thalassia Archive's bound run of pamphlets (G2)"
 canon = ["L379", "CR-111 §A0"]
 
 [[doc]]
@@ -1539,15 +1541,16 @@ title = "San Francisco's fire companies' claim to the oath of 1851"
 aliases = ["the fire companies' claim"]
 kind = "memoir"
 standing = "in-world"
-date = "(G2: a later dinner, address or company history)"
-creator = "San Francisco's fire companies"
+date = "1870/1879"
+creator = "a San Francisco fire company, in its printed history of the 1870s (G2)"
 audience = "their own members and the town"
 agenda = "to take credit for the day"
 says = "Their men carried the word through the camps that week."
 omits = "Names."
 credibility = "a claim made when the credit was worth having"
-held = "(G2)"
+held = "(Stage 3)"
 canon = ["L379"]
+note = "Cited strictly for the retrospective claim; it previews nothing between 1851 and the 1870s (G2, author)."
 
 [[doc]]
 id = "recorders-denial-1852"
@@ -1556,13 +1559,13 @@ aliases = ["the recorders' denial", "the recorders' circular"]
 kind = "letter"
 standing = "in-world"
 date = "1852"
-creator = "the district recorders, in a circular"
+creator = "the district recorders, in a circular of 1852 answering the accession handbill (G2)"
 audience = "the government and the papers"
 agenda = "to keep the recorders' tables out of politics"
 says = "No recorder or clerk of the Republic went through the camps that week, or said what the Director would do."
 omits = ""
 credibility = "officers clearing their offices; true, perhaps, of the offices"
-held = "(G2)"
+held = "the Republic's records, read in the Thalassia Archive (G2)"
 canon = ["L379", "CR-111 §A0 (no office tells a tall tale)"]
 
 [[silence]]
@@ -1578,13 +1581,13 @@ aliases = ["an American member's letter on the sounding", "the member's letter"]
 kind = "letter"
 standing = "in-world"
 date = "1850-09"
-creator = "one of the American members who sounded the Director (G2: named or not)"
-audience = "his constituents, or a friend in the camps (G2)"
+creator = "an unnamed American member who sounded the Director (G2)"
+audience = "a friend in the camps (G2)"
 agenda = "to explain why the American members, having sounded the Director first, voted for Vallejo"
 says = "The members asked the Director first; he declined and named Vallejo, saying that a President the newcomers can accept must not also hold the purse."
 omits = "What the members would have done had he accepted."
 credibility = "a member's own account, written to justify his vote; the Director's reason is reported, not quoted"
-held = "(G2)"
+held = "(Stage 3)"
 canon = ["L361"]
 
 [[doc]]
@@ -1593,14 +1596,14 @@ title = "Vallejo's later papers"
 aliases = ["Vallejo's later papers", "Vallejo's papers"]
 kind = "memoir"
 standing = "in-world"
-date = "(G2)"
+date = "(undated here; CR-112's later sections fix it, G2)"
 creator = "Mariano Guadalupe Vallejo"
 audience = "(G2)"
 agenda = "(G2)"
 says = "That he knew he was asked second."
 omits = "The grievance itself, which he kept as his own."
 credibility = "his own word on what he knew; silent on what he felt"
-held = "(G2)"
+held = "(later sections)"
 canon = ["L361", "CR-112"]
-note = "In-world, so that nothing of our world's memoir of 1875 is quoted. Whether Pacifica's Vallejo dictates or writes them, and when, is for G2 or a later section (CR-112)."
+note = "In-world, so that nothing of our world's memoir of 1875 is quoted. Cited strictly for the 1850 fact that he knew he was asked second; it previews nothing of his later career (G2)."
 

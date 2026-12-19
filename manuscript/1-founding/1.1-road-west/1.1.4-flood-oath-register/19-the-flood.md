@@ -31,7 +31,7 @@ reveals: institutions: the Republic answers a flood with boats, steersmen and li
 build: Enters on the first boat's bow coming up Front Street at first light, where the planks were. Particulars: a list on a board in his hand, every name with its roof and the steersman's name beside it; Sutter in his gate; the fiddle on the knoll and the dust bet on each man shoved forward. Stops mid-bet on a man pushed in front of him, Elias whispering his roof, and the riverman holding out his hand.
 unsaid: that he cannot swim
 weight: set-piece
-target: 1400
+target: 1300
 note: L350 ("a boat, a steersman and a list"; "every person taken off is written down with the roof he came from"; the bet is whether he can tell each man pushed in front of him which roof he came off, "He gets most of them and pays for the rest"; "He is no boatman, the rivermen say so, and by the second day he has no voice"; "men who will shoot at each other in August"). G1 Q3: the knoll on the second night, the stove the third; CR-108-R8 records the reading. Q17: Sutter one beat (CR-109 D-34). The bet is on the roofs, not a washtub (storyline governs over CR-109 A2.6). Names written down with their particulars are the section's hidden spine (brief §1); it pays again on the levee (L379). Pruett crews a boat after losing two wagons (CT-HENRY-PRUETT). Sacramento: "the bank" of the river, not the levee, which is not yet built (§7 pins); Front Street and the embarcadero as in chapter 18. Stage 3: the flood's days and heights (9–11 January 1850), where the knoll was, the Carquinez boats' passage upriver, the fort's distance from the water.
 status: stub
 -->
@@ -47,6 +47,6 @@ build: Enters on her hand on his sleeve at the landing, in the lantern light, an
 unsaid: Reuben
 weight: scene
 target: 550
-note: L350 ("she pulls him out of the boat line to her stove"; "He sleeps"). G1 Q4: the fear is defied, not cured; the prose never names the Arkansas or his father, and her line is the only one that touches it, said as the girl who saw him come back from the river. Her motherly peak, once (voice sheet §4: the stove sample). She keeps the mission's kitchen in the flood, not its list (storyline over CR-109 A2.6). The boots belong to the letter and the walk home, and her father's chair to the letter (L366), so neither is used up here. Ends the chapter.
+note: L350 ("she pulls him out of the boat line to her stove"; "He sleeps"). G1 Q4: the fear is defied, not cured; the prose never names the Arkansas or his father, and her line is the only one that touches it, said as the girl who saw him come back from the river. Her motherly peak, once (voice sheet §4: the stove sample). She keeps the mission's kitchen in the flood, not its list (storyline over CR-109 A2.6). He is sat by the stove, not in her father's chair: asleep in that chair is the letter's beat (L366), when Merritt is dead. Here the chair is only her threat, said while he is alive to help (voice sheet §4: "and he'll help me"), which the letter will remember. The boots belong to the letter and the walk home. Ends the chapter.
 status: stub
 -->

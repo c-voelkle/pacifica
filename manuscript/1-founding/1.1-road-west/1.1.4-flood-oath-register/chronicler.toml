@@ -29,7 +29,7 @@ silences = []
 frame = false
 stops_on = "Vallejo inaugurated, knowing he was asked second."
 exemplars = ["the-gazette", "the-passport"]
-note = "C1, decided at G1 (author, 19 December 2026, 12:22). Three pieces in 350 words (Q8). The sounding and his reason come from an American member's letter, and Vallejo's knowing he was asked second from his later papers (background, G2), since the Assembly's journal is silent on both (outline review). The election in September 1850 (Q9); the day stays open. The refusal is reported by the record, never staged as modesty (brief §2)."
+note = "C1, decided at G1 (author, 19 December 2026, 12:22). Three pieces in 350 words (Q8). The sounding and his reason come from an American member's letter, and Vallejo's knowing he was asked second from his later papers (background, G2), since the Assembly's journal is silent on both (outline review). The election in September 1850 (Q9); the day stays open. The refusal is reported by the record, never staged as modesty (brief §2). Only the three papers in play take sentences; the background papers give provenance or a half-clause at most (G2 review)."
 
 [card.the-form]
 job = "compression"
@@ -38,7 +38,7 @@ lens = "internal-contradictions"
 foil = "A founder's benevolent treaty, made for each nation in its turn."
 docs = ["treaty-upper-mokelumne-1851", "commissioners-returns-1851"]
 background = ["volunteer-refusal-1851"]
-collision = "The Mokelumne copy carries one line in a different hand, the council's leave, that the seventeen printed forms in the commissioners' returns do not; the same government that refused the counties their volunteer companies sent the form."
+collision = "The Mokelumne copy carries one line written in by hand on the printed form, the nation's leave given in council, that the seventeen printed forms in the commissioners' returns do not; the same government that refused the counties their volunteer companies sent the form."
 linger = "The one line in the Mokelumne copy."
 limit = "Whether any of the seventeen nations asked for the leave: the returns do not say, and the Chronicler does not comment."
 speculation = "none"
@@ -69,4 +69,4 @@ silences = ["the-riders-1851"]
 frame = false
 stops_on = "The recorders' circular, which denies it and names no one."
 exemplars = ["three-fires"]
-note = "C3, decided at G1 (author). Filed as a short-form compression, as G1 decided all three passages are (brief §8); it weighs witnesses as the three fires did, in 200 words. If the author wants it forensic, it takes the full layers and a Stage 3 reading pass (PROCEDURE.md, Chronicler passages, item 1; outline review). The candidates are groups the reader knows; Broderick stays off the page, as in 1.1.3 (G1). CR-111 §A0: the crowd acts first; no office tells a tall tale. Between the court and the levee, the one silence of the day."
+note = "C3, decided at G1 (author). Short-form compression (G2 decision 10, author): it weighs witnesses as the three fires did, in 200 words, a breath between the court and the levee. The candidates are groups the reader knows; Broderick stays off the page, as in 1.1.3 (G1). CR-111 §A0: the crowd acts first; no office tells a tall tale. Between the court and the levee, the one silence of the day."
