@@ -73,3 +73,13 @@ The author forwarded five points. All were adopted (brief header, 11:30):
 Found on the way: Methodists of her day did not dance. In Eggleston, the preachers "made war on dancing and jewelry", and L379 has her with the mission's women who keep the tables. On the levee she keeps the table. The voice sheet's levee line is now "Elbows in, Eli. A lady doesn't steer." / "I don't dance. I keep the table." The alternative, one dance against the rule, is in Q19.
 
 The plan is now about 13,300 words, with chapter 21 at 2,050 and chapter 22 at 4,000.
+
+## 19 December 2026, 11:55, a third outside review of the brief
+
+The author forwarded four points:
+- **Adopted.** The trim moves to the end of the thread, weeks after the turn. Two months after the funeral, the father's books are still to be given away.
+- **Adopted.** Caleb sees them once, at the mission gate in the letter scene ("That's a soldier's stitch. You did that yourself." / "Yes, ma'am."). It plants why she tells Caleb first in I-2.
+- **Adopted.** §1 now says the levee, not "the dance". What takes him is put as horizon, not duty, with the author's two-claims stance (10 December) kept.
+- **Not adopted.** Splitting chapter 22. The skeleton fixes five chapters, and the locked chapters 1–18 run 1,900–5,200 words (about 3,600 on average). The split is offered as Q1's alternative.
+
+The plan is now about 13,400 words, with chapter 22 at 4,080. The levee recommendation (she keeps the table) is unchanged and backed by the review. It is still the author's decision.
