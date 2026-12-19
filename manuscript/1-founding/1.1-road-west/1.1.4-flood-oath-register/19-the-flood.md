@@ -5,7 +5,7 @@ turn = """The one house where he is nobody's Director is the one that saves him 
 canon = ["CR-022", "CR-109", "CR-111", "CR-108-R7"]
 mode = "pov"
 mode_note = "All Elias: the warm house and the flood are what he sees from the fence, the boat and the stove; nothing in the chapter needs the record."
-draft = "r2"
+draft = "r3"
 +++
 § the-fence · elias · 1850-01-06
 <!--
@@ -34,17 +34,19 @@ He had taken his height from the old nail holes in the near post, and the far po
 
 "Father's prayed since Christmas for a man to mend that fence," she said. "He'll want to know whether to begin again." She went back in to her oven, and he heard her laughing at it in the kitchen.
 
-He left the rail as it was. It would keep a hog out. From the gate the fort road ran down off the rise into the town, where the water that had come over the bank at Christmas still lay in the lower streets, brown and quite still, with a flatboat being pulled across one of them on a rope and the masts of the hulks standing up beyond the roofs along the embarcadero. It had not rained since New Year's.
+He left the rail as it was. It would keep a hog out. From the gate the fort road ran down off the rise into the town, where the water that had come over the bank at Christmas still lay in the lower streets, brown and quite still, with a flatboat working across one of them and the masts of the hulks standing up beyond the roofs along the embarcadero. It had not rained since New Year's.
 
 When the others had come up from the chapel she put a plate in front of him before he had sat down, and did not ask whether he had eaten.
 
 "Sit," she said. "You're too thin, and I won't have it said a Methodist table let you go out of the door like that."
 
-She stood over the plate with the spoon still in her hand. At fifteen she had stood just so over him in her father's kitchen at Independence, on the nights his mother did not come down. In the light from the window her eyes were the blue of cornflowers. A strand of dark hair had come loose at her temple, and she pushed it back with the back of her wrist and did not move until he had the fork in his hand.
+She stood over the plate with the spoon still in her hand. At fifteen she had stood just so over him in her father's kitchen at Independence, on the nights his mother did not come down. She looked down at him, and in the light from the window her eyes were the blue of cornflowers. A strand of dark hair had come loose at her temple, and she pushed it back with the back of her wrist and did not move until he had the fork in his hand.
 
-The fork got no further. Merritt, who had brought his mission overland from Independence in the autumn, was saying grace at the head of the table, with the whole town in it and the sick and the Assembly, and while he prayed Elias looked at his nose. It still went off to the left at the bridge, where Elias had broken it for him at a church supper, and the man was gray all round it now. On the amen Merritt opened his eyes, found Elias looking, and passed him the bread.
+The fork got no further. Merritt was saying grace at the head of the table, with the whole town in it and the sick and the Assembly, and while he prayed Elias looked at his nose. It still went off to the left at the bridge, where Elias had broken it for him at a church supper, and the man was gray all round it now. On the amen Merritt opened his eyes, found Elias looking, and passed him the bread.
 
-Pruett sat at the foot among the boarders with his eyes still shut and his saddler's hands, cracked across the knuckles, folded on the cloth. He had been Caleb's messmate on the Jornada, a saddler out of San Antonio, and at Tlatelolco he had kept the pot and blessed it at length on Sundays. In the spring he had come out by the Gila road on a letter of Caleb's with two wagons of his own, and he freighted to the southern camps now and boarded here when he was in town, and meant to go home to his mother when he had enough. He opened his eyes and nodded up the table at Elias, and Elias nodded back.
+"It healed about as straight as your rail," Abigail said behind his chair.
+
+Pruett sat at the foot among the boarders with his eyes still shut and his hands, cracked across the knuckles, folded on the cloth. He had been Caleb's messmate on the Jornada, a saddler out of San Antonio. In the spring he had come out by the Gila road on a letter of Caleb's, and he boarded here when he was in town and meant to go home to his mother when he had enough. He opened his eyes and nodded up the table at Elias, and Elias nodded back.
 
 "Brother Merritt," said a boarder who sold hardware on J Street, "the ferryman says it's going down."
 
@@ -77,7 +79,7 @@ He wrote the next load the same way. There was an agent for the grant-holders wh
 
 Pruett had the bow of the next boat with a boathook. He had lost both his wagons in the night, and the harness in them, out of a yard down by the slough. When Elias came alongside, Pruett said only that they would fetch up somewhere downriver and he would know them by his name on the tailboards. At the corner of Second Street, under the Mines office's own windows, Elias's boat hung up on a sunken wagon and would not come off. Elias looked at the water a moment longer than the job needed, and then went over the side. It took him to the neck, cold enough to stop his breath, and he kept both hands on the gunwale and walked the boat off the wagon's tongue by feel until Pruett reached across from his own bow and hauled him in by the belt like a sack of meal.
 
-"He's no boatman," one of the whaleboat's men said from across the street, and he was right. Elias was already giving Ybarra his next street, and his voice cracked on it.
+"He's no boatman," one of the rivermen said from a boat across the street, and he was right. Elias was already giving Ybarra his next street, and his voice cracked on it.
 
 A boy in a skiff brought word after midday that there were sick in the hospital and nobody with them; the attendants had gone off and left them. Elias took three boats there. They carried the sick down the stairs in blankets and laid them in the bottoms of the boats. Then they rowed them up the fort road as far as the water went, a little short of the mission's gate, where Sutter's carts were waiting. Elias walked the last mile beside the carts with the list under his arm. At the top of the road Sutter stood in his gate. He had opened it to whoever came, and the yard behind him was full of people and bundles and a cow and somebody's piano, and he took each sick man's hand as the man was lifted down, as if each of them had come to dinner.
 
@@ -85,11 +87,11 @@ A boy in a skiff brought word after midday that there were sick in the hospital 
 
 Elias told him there would be more, and it came out of him as a croak, and Sutter laughed and said he could hear that. Elias nailed his list to the gate beside the one Sutter's clerk had put up.
 
-He went back down to the boats and was out again until dark, and when the last of them put the boatmen ashore where the water ended below the mission he had no voice left at all. He walked up past the mission's gate to the knoll with them. It was a rise of hard ground with old oaks on it, black with people round their fires, and somebody had hung a lantern from a branch over the list. A fiddler had his fiddle out of its oilcloth and was playing whatever anyone asked for, and the whaleboat's men, who had made a good day of it, had found the Director and were betting pinches of dust on him.
+He went back down to the boats and was out again until dark, and when the last of them put the boatmen ashore where the water ended below the mission he had no voice left at all. He walked up past the mission's gate to the knoll with them. It was a rise of hard ground with old oaks on it, black with people round their fires, and somebody had hung a lantern from a branch over the list. A fiddler had his fiddle out of its oilcloth and was playing whatever anyone asked for, and the rivermen, some of whom had made a good day of it, had found the Director and were betting pinches of dust on him.
 
 They pushed a man out of the crowd at him, and Elias had to tell them which roof the man came off. He could not get it out above a whisper, so a riverman put his ear down to Elias's mouth and called it out for the rest: the hotel, the upper window; the shed on Front Street; the cabin on the agent's lot, with the dog. When he had it right the fiddler played a bar and the losers paid their pinches into the winners' palms, and when he had it wrong Elias paid, in silver out of the pocket of his wet coat. He got most of them. A miner whose head was bound up in a neckerchief stood looking at him a long time, and then said to the man beside him that that was Thorne, then; that was the name on his license.
 
-The last man they shoved out at him was grinning and wore a buffalo robe over his shoulders like a cape. Elias had never taken him off anything. He knew the robe, though, shaggy and dry, and he had last seen it that morning in the stern of the whaleboat, calling its price up at the roofs. He put his mouth to the riverman's ear and whispered that this one had come off no roof at all. The riverman straightened and looked at the man in the robe, and the fiddler waited with the bow up, and then the riverman began to laugh and held out his hand to Elias with the pinch in it.
+They had kept one man back for the last. He was grinning, and he wore a buffalo robe over his shoulders like a cape. Elias had never taken him off anything. He knew the robe, though, shaggy and dry, and he had last seen it that morning in the stern of the whaleboat, calling its price up at the roofs. He put his mouth to the riverman's ear and whispered that this one had come off no roof at all. The riverman straightened and looked at the man in the robe, and the fiddler waited with the bow up, and then the riverman began to laugh and held out his hand to Elias with the pinch in it.
 
 § the-stove · elias · 1850-01-11
 <!--
@@ -114,11 +116,11 @@ Somebody had Elias by the sleeve, and would not let go of it. It was the third n
 
 She walked him up from the water by the elbow, as though he might turn round and go back down into it, and in at the mission's kitchen door. The kitchen had fed the knoll three nights. He had brought loads up to its door twice a day and never once gone in, and standing inside it now he could not help seeing how it was done: two of the mission's women at the kettles and one at the bread, a boy bringing wood in at the back as fast as it went out at the front as soup, and everybody the boats had brought up that night being fed in the order they came, with nobody standing about and nobody shouting. He had known one or two wagon trains that were run like that. It was the one thing in Sacramento that week that worked and was not his.
 
-She had his coat off him in the doorway. It was wet through and twice its weight, and she held it out from her by the collar.
+She had his coat off him in the doorway. His fingers would not manage the buttons, and she put them aside and undid the coat herself and held it out from her by the collar. It was wet through and twice its weight.
 
 "You're a fool," she said. "You can't swim. You never could, and you've been three days in a boat."
 
-He would not have argued with her if he had had the voice. He was shaking, and had been for some time. She put him on a stool by the stove and opened its door for the heat, and hung the coat over the back of a chair beside him. Her hands were red from the kettles, and her face in the light from the firebox was grave, and she looked at him the way she had looked at the rail.
+He would not have argued with her if he had had the voice, and she did not wait for an answer. For a moment she stood with the wet coat in her hands and did not hang it up, while the women went on ladling soup behind her. He was shaking, and had been for some time. She put him on a stool by the stove and opened its door for the heat, and hung the coat over the back of a chair beside him. Her hands were red from the kettles, and her face in the light from the firebox was grave.
 
 "Sit there till you're dry," she said. "If you go back out I'll tie you to Father's chair, and he'll help me, and then—"
 

@@ -286,4 +286,27 @@ Neither found a canon break or a leak of the three unsaid lines. All three scene
 
 **G3 doc (r2):** [Pacifica 1.1.4 · Chapter 19 · The Flood (r2)](https://claude.ai/artifact/FSBZcHN7vSF5TgBpVSeVEk) (doc 74e40b70-708f-4bc5-b180-0b76488a68a5, body bd78a000-0461). Awaiting the author's read. r1 had no doc.
 
-**Resume here:** G3 on chapter 19. When the author says he is done, read every comment thread on the doc, apply them in one revision, reply in each thread, then draft chapter 20 on his word.
+**Resume here (superseded 15:30):** G3 on chapter 19. When the author says he is done, read every comment thread on the doc, apply them in one revision, reply in each thread, then draft chapter 20 on his word.
+
+### Chapter 19, r2 → r3: an outside review forwarded by the author (19 December 2026, 15:16)
+
+The r2 doc had no comment threads. The review protects the rail exchange, "It went a moment ahead…", the bread ending, the parrot, Sutter's yard, the look at the water, the buffalo robe, Ybarra and the board, and "worked and was not his". Its four fixes and one sightline note are applied:
+1. **The fence.**
+   - Pruett's paragraph is cut to what places him: Caleb's messmate on the Jornada, a saddler out of San Antonio, by the Gila road on Caleb's letter, boards here, going home to his mother. The pot, the two wagons and the freighting are cut; his own line shows the freighting.
+   - Merritt's overland clause is cut (it repeated Independence).
+   - Abigail is back at the table with one line, my choice over the review's pie sample: right after Merritt catches Elias at his nose, "It healed about as straight as your rail," which ties the nose to the rail and to her "You broke my father's nose" (chapter 18).
+   - The cornflower line now sits in her look.
+2. **The boats.** "the whaleboat's men" becomes "the rivermen" (canon L350's word) at the jeer and at the betting. "They had kept one man back for the last" makes the man in the robe a ringer.
+3. **The stove.** "the way she had looked at the rail" is cut; it undercut the grave moment.
+4. **The stove breathes.** His fingers fail on the buttons and she undoes the coat herself; she stands a moment with the wet coat and does not hang it up while the women ladle behind her. The river is not named.
+5. **Sightline.** "on a rope" is cut from the view a mile off.
+
+Small fixes: "spoon" was twice in two sentences; "kettles" three times in the stove.
+
+**Checks:** outline 0 errors; Elias 9.8% of sentences over forty words, mean 20.4; four-word phrases clean; walk-on caps 0.
+
+**Lengths:** the-fence about 700 words (target 550, +27%, still flagged); the-boats about 1,320; the-stove about 500; the chapter about 2,520 against 2,400.
+
+**G3 doc (r3):** [Pacifica 1.1.4 · Chapter 19 · The Flood (r3)](https://claude.ai/artifact/AhBFLgwoZh81Sc4b5vh5Ln) (doc 4e7e5056-9366-4f83-b9ef-2d159827131b, body 49d8c98e-a717). The r2 doc is kept as the record of its round.
+
+**Resume here:** G3 on chapter 19 (r3). When the author says he is done, read the r3 doc's comment threads, apply them in one revision and reply in each; draft chapter 20 on his word.
