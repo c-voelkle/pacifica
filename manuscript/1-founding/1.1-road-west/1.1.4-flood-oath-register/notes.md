@@ -338,3 +338,41 @@ Small fixes: "spoon" was twice in two sentences; "kettles" three times in the st
 **Lengths:** fence about 720, boats about 2,045, stove about 525; the chapter about 3,300 against 2,400. The rise is the author's flood.
 
 Pass A (with the author's note in its packet) and Pass B are run on r4 before the author reads it.
+
+### Chapter 19, r4 → r5: Pass A and Pass B on the rebuilt flood (19 December 2026, 23:45–00:15)
+
+Both reviewers found that the first four paragraphs of the-boats answer the author's note. After that the scene slid back into report: a topic sentence and a 142-word list for the night, no shock at dawn, a clock in the paragraph openers, a procedural hospital, and a bet the blind reader could not follow.
+
+**Applied in r5.**
+
+*The night:*
+- The night is now action with Elias's hands in it: the gamblers drag at the gunwale until the Norwegian beats their hands off; the pie-shop galley strikes them amidships, with its candle and a shelf of dry pies; a pistol ball goes into the water a yard off; the fight for the last place is played as it happens.
+- Elias takes the child at the window.
+
+*The dawn:*
+- The clerk shouts ("Where's the government? Has the Republic got a boat?").
+- Elias knows the town's plat by heart and cannot find a street in it.
+
+*The day:*
+- The clock openers are cut.
+- The steamer's wash swamps their boat to the thwarts.
+- The hospital is now one fevered man he carries down the stairs.
+- The civic summary of the lists is cut, and people read the list over his shoulder at Sutter's gate.
+
+*The bet:* spelled out. Who backs whom, why a miss is his to pay ("the rule they had made"), and the gouger exposed by name and price while the knoll roars.
+
+*Smaller fixes:*
+- It rains from Tuesday, and the flood comes on Wednesday.
+- The column is Elias's own act on the third morning, and the list board is introduced.
+- At the fence: the mission's house is glossed; his Sundays are explained ("they had their church and he had his godfather's, which he did not go to either"); she gets "an ox in the pit" (Luke 14:5); "At fifteen" and the nose recap are cut, which they had told for the third time.
+- The mouth-corner formula is reworded, and the walk-on shapes and the "as if" doubles are varied.
+- The miner's line now reads "the man the licenses came from".
+- Sutter's yard gets a mule.
+
+**Checks:** outline 0 errors; Elias 11.2% of sentences over forty words, mean 22.3; four-word repeats clean apart from "thirty dollars the hour", which is kept as the punchline's callback; walk-on caps 0; canon lint clean.
+
+**Lengths:** fence about 727, boats about 2,314 (target raised to 2,300), stove about 534; the chapter about 3,575 against the 2,400 planned. Flagged to the author.
+
+**G3 doc (r5):** [Pacifica 1.1.4 · Chapter 19 · The Flood (r5)](https://claude.ai/artifact/1JxzCh2zopULsRaupmrqPU) (doc 02822596-cf79-4202-8e2e-b2c30ae7741f, body 36c6f059-89c5). The r4 draft had no doc.
+
+**Resume here:** G3 on chapter 19 (r5). When the author says he is done, read the r5 doc's threads, apply them in one revision and reply in each, then draft chapter 20 on his word.
