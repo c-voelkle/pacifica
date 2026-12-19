@@ -22,9 +22,9 @@ note: G1 Q10: one lean Elias scene, about 450 words, opening chapter 22 before t
 status: stub
 -->
 
-§ the-grave · elias · 1850-10/1850-11
+§ the-grave · elias · 1850-11
 <!--
-where: the mission's burying ground, Sacramento
+where: the mission's plot in the cemetery on Sutter's ten acres, Sacramento
 present: CT-ELIAS, CT-PASTOR-DAUGHTER, CT-HENRY-PRUETT, the boarders, the sexton (digs in his Sunday coat)
 mentioned: CT-PASTOR
 turn: At her father's grave she keeps his last words to herself, and will not have Elias by an obligation.
@@ -35,7 +35,7 @@ unsaid: the wish
 weight: scene
 target: 550
 pays-off: merritts-wish
-note: L366 (Merritt dies "telling her to marry him"). G1 Q11: the deathbed off the page; the scene is the grave; she will not have Elias by an obligation, here as later with the child (L382); `merritts-wish` pays off for the reader alone, who has it from Abigail's papers (`03-arkansas.md`, `deathbed`). Pruett at the grave (third outside review, adopted 19 Dec): it keeps him before the reader through the ten months before I-2, and it is his hands, not his words, that Abigail trusts (voice sheet §3); Elias thinks nothing of it. "Brother Merritt" in the boarders' mouths (§7). Stage 3: the 1850 cholera at Sacramento (dates), and where the mission buried its dead.
+note: L366 (Merritt dies "telling her to marry him"). G1 Q11: the deathbed off the page; the scene is the grave; she will not have Elias by an obligation, here as later with the child (L382); `merritts-wish` pays off for the reader alone, who has it from Abigail's papers (`03-arkansas.md`, `deathbed`). Pruett at the grave (third outside review, adopted 19 Dec): it keeps him before the reader through the ten months before I-2, and it is his hands, not his words, that Abigail trusts (voice sheet §3); Elias thinks nothing of it. "Brother Merritt" in the boarders' mouths (§7). Stage 3 (R5, approved 19 Dec): Merritt dies about 1 November 1850, the worst of it, when sixty were buried in a day; the mission's plot lies in the cemetery Sutter gave in 1849; the sexton digs in his Sunday coat and stops, and Pruett takes the spade from his hands.
 status: stub
 -->
 

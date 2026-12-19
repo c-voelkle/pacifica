@@ -215,3 +215,28 @@ The author forwarded a review. It accepts R1, R2 and R4–R7 and pushes back on 
 The decision sheet is updated (§2 R3–R6; new §3 lists the five stub edits that go in on the author's word).
 
 **Resume here:** the author approves R1–R7. Then apply the five stub edits of the sheet's §3 and begin Stage 4.
+
+## 19 December 2026, 14:39, R1–R7 approved; Stage 4, chapter 19
+
+The author: "I approve r1-r7. You can proceed to draft the first chapter." R1–R7 are recorded as decided in `research.md` §4, and the five stub edits from the sheet's §3 are applied to the-fence, the-committee, the-grave, the-letter, the-levee and the-walk-home. The brief's Q2 now reads "a cold, still day".
+
+**Drafting packet additions** (PROCEDURE.md, Stage 4, item 1):
+- **First appearances** (new to the reader):
+  - *the mission*: Merritt's Methodist mission, come overland from Independence in September 1849.
+  - *the mission house*: on the rise where the fort road leaves the town.
+  - *the chapel*: down in the town, on a lot Sutter gave; a house made in Baltimore and shipped round the Horn (R3).
+  - *the knoll*: farther up the same road, above the water; the boats land people there, and a list goes up there.
+  - *the City Hotel*: on Front Street; its second storey reached from boats.
+  - *the hospital*: its attendants gone in the night.
+  - *Ybarra*: a Chilean steersman from the yard (invented; one section).
+  - Walk-ons: the rivermen, a whaleboat's crew who hire by the hour; the fiddler; a grant-holders' agent and a squatter whose names sit on opposite sides of one petition; a Sonoran family; the man in the buffalo robe.
+- **Reminders** for people the reader already knows:
+  - *Merritt*: the nose with its ridge and turn to the left (1.1.1).
+  - *Pruett*: the saddler out of San Antonio, Caleb's messmate on the Jornada and at Tlatelolco, the grace over the pot (1.1.1). The bridge comes from canon: by the Gila road in spring 1849 on Caleb's letter, with two wagons; freights to the southern camps; boards at the mission; means to go home to his mother.
+  - *Sutter*: known from 1.1.2 and 1.1.3; one beat.
+  - *The yard at Carquinez*: known from chapter 18.
+- **Entry bridges:**
+  - *the-fence*: since the street in December he comes up most Sundays for his dinner. He is no Methodist (baptized at Monterey), so he comes up while they are at the chapel, finds the rail down from the storm before Christmas, and she comes up ahead of the others to see to the dinner.
+  - *the-boats*: the storm came on Tuesday the 8th and he sent down to the yard by the down boat; he has been in a hulk's skiff since the river came over on Wednesday afternoon; the yard's boats came up behind the steamer in the small hours of Thursday the 10th.
+  - *the-stove*: Friday night, the third, at the water's edge below the rise, where the boats come in.
+- **Particulars** (`research.md` §2): the dry Sunday and the standing water with a ferry; the City Hotel's upper windows; boats for hire by the hour (the scene's one figure, in a riverman's mouth); the abandoned hospital; the masts; "a knoll or ridge"; the fort two miles back. Left on the shelf: the four feet, the four-fifths, the steamer in the streets, the drowned animals beyond one mule, the gold in the streets afterward.

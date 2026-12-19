@@ -46,7 +46,7 @@ present: CT-ELIAS, CT-PASTOR-DAUGHTER, CT-CALEB, CT-HENRY-PRUETT, the mission's 
 turn: The town dances him in the lady's part and calls him the Assayer to his face, while she keeps the mission's table.
 synopsis: That night on the levee the camps' rule holds that a man with a handkerchief tied on his arm dances the lady's part, and the Director is handed a handkerchief. Men bring him things to be weighed, a ring folded in newsprint, and one calls him the Assayer to his face for the first time. He finds men from the boats of January 1850 and tells each one which roof he came off, even a man whose name he has lost, and this time nobody bets against him. Abigail is there with the mission's women, who keep the tables and take no oath, and she does not dance; she teases him across the cups. Pruett sits at the mission's table too, not dancing and not sworn, a man with no first paper who is going home that summer. For some hours he is a man of twenty-seven at a dance with a woman who calls him Eli. Late in the night Caleb dances too.
 reveals: culture: in the camps a man with a handkerchief tied on his arm dances the lady's part
-build: Enters on the knot pulled tight on his sleeve. Particulars: the ring in its newsprint; "the Assayer" said to his face; her "Elbows in, Eli. A lady doesn't steer" and "I don't dance. I keep the table". Stops on Caleb dancing, late, and Elias laughing at him across the lanterns.
+build: Enters on the knot pulled tight on his sleeve. Particulars: the ring in its newsprint; "the Assayer" said to his face; her "Elbows in, Eli. A lady doesn't steer" and "I don't dance. I keep the table". Stops on Caleb dancing, late, Elias laughing at him across the lanterns, and the mission's women beginning to fold the cloths.
 unsaid: the sailing
 weight: set-piece
 target: 1000
@@ -56,10 +56,10 @@ status: stub
 
 § the-walk-home · elias · 1851-05-31
 <!--
-where: the streets from the levee to the mission, Sacramento
+where: the streets from the levee up the fort road to the mission, Sacramento
 present: CT-ELIAS, CT-PASTOR-DAUGHTER
 turn: An hour after thousands have called his name, she asks him once for all of him, and he says neither yes nor no.
-synopsis: Walking back from the levee she asks him for it once, plainly and in pieces: give up the office; marry her; there is land on the American River would do them; come home at night like other men and leave his boots where she will fall over them. Then: she will not ask him twice. He does not say no, and he does not say yes.
+synopsis: At midnight the mission's women leave the tables for the Sabbath. Walking back from the levee she asks him for it once, plainly and in pieces: give up the office; marry her; there is land on the American River would do them; come home at night like other men and leave his boots where she will fall over them. Then: she will not ask him twice. He does not say no, and he does not say yes.
 reveals: character: the one thing she asks for, she asks plainly and in pieces, and only once
 build: Enters on her stopping under the last lantern on Front Street. Particulars: "Give it up, Eli. The office."; the few steps between that and "Marry me"; "I won't ask you twice." Stops on the mission gate, and neither of them opening it.
 unsaid: his answer

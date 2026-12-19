@@ -204,7 +204,7 @@ The cards in `chronicler.toml` carry the job, the question, the papers, the coll
 
 ## 4. Canon and history: decisions before drafting
 
-Seven points, each with a recommendation. The author decides them on the Stage 3 sheet (Claude Doc).
+Seven points, each with a recommendation. **Decided (author, 19 December 2026, 14:39): R1–R7 approved as recommended** (R3 as revised after the review). The five stub edits of the sheet's §3 are applied.
 
 - **R1. Where the knoll is.** Bancroft's flood leaves "here and there a knoll or ridge". *Recommended:* the knoll is the rise on the fort road between the town and the fort, unnamed. The boats land people there and at the fort, and the lists are posted at both (L350).
 - **R2. The weather of 6 January.** The rains stopped on 1 January and the storm came on the 8th (Bancroft VI, p. 453). *Recommended:* no rain at the fence. Make it a cold, still Sunday with the Christmas water standing in the lower streets and the ferries running, and the rail down from the December storm. The river "talked of as weather" then has the water already in the town.
