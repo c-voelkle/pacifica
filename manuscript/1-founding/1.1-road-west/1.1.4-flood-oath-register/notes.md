@@ -309,4 +309,32 @@ Small fixes: "spoon" was twice in two sentences; "kettles" three times in the st
 
 **G3 doc (r3):** [Pacifica 1.1.4 · Chapter 19 · The Flood (r3)](https://claude.ai/artifact/AhBFLgwoZh81Sc4b5vh5Ln) (doc 4e7e5056-9366-4f83-b9ef-2d159827131b, body 49d8c98e-a717). The r2 doc is kept as the record of its round.
 
-**Resume here:** G3 on chapter 19 (r3). When the author says he is done, read the r3 doc's comment threads, apply them in one revision and reply in each; draft chapter 20 on his word.
+**Resume here (superseded 23:40):** G3 on chapter 19 (r3). When the author says he is done, read the r3 doc's comment threads, apply them in one revision and reply in each; draft chapter 20 on his word.
+
+### Chapter 19, G3 note on r3 → r4 (author, 19 December 2026, 23:11)
+
+> "I feel like the flood scene is altogether too orderly. Everyone sees it coming, they calmly break bread while discussing it in the normal run of their meal, and build fixtures jokingly in preparation for it after having measured the levels and seen it coming from a mile away. Nobody seems all that surprised to see the new capital of the republic underwater, they all just proceed dutifully to do the work of rescuing people or being rescued. The scene is full of great details, but it reads more like a city official's report than a thrilling close third person account of a force of nature. It needs more Joseph Conrad riot energy and it needs to come across as genuinely unexpected and chaotic."
+
+**Rule for the section.** Nobody in Sacramento sees the flood coming. The Christmas water had gone down after 1 January, and the week was dry (Bancroft VI, p. 453). The surprise is historical.
+
+**the-fence (r4):**
+- The river talk, the daybook of heights and the standing water in the view are cut, and the far post now leans where the hogs scratch.
+- The view shows a capital a year old, dry and building.
+- At dinner a boarder crows over the corner lot on Second at four thousand (Merritt: treasure on earth; the boarder: "all mud and no moth"), and Pruett has both wagons loaded for the camps and goes Thursday. Both pay off in the flood.
+- This supersedes R2's "the Christmas water standing in the lower streets".
+
+**the-boats (r4):** rebuilt; target raised from 1,300 to 1,900.
+- *The night.* It opens in the dark on the night of the 9th: a man shouting that the river is in the town, another laughing at him, and the laughing stopping. Elias wakes to his street moving, and the water follows his landlady up the stairs without a sound. He goes along the house fronts like a man on a ledge and out all night in a hulk's boat with an old Norwegian ship-keeper. The night will not hold still: a gambling tent, a cow and calf, a pie-shop galley, a pistol on a roof, three men fighting for a place, a woman calling one name. The Methodists' chapel goes by off its blocks (R3).
+- *The morning.* First light shows the capital of the Republic standing in the river; an Assembly clerk on the frame house's ridge with the journal asks whether the Republic has a boat to spare. The list is begun on the hulk's deck because of the woman, with names shouted at him all at once. A steamer comes up J Street (Bancroft) and the roofs cheer her; he sends to Carquinez by her.
+- *The day.* The squatter and the agent quarrel until the parrot ends it.
+- *The knoll.* The woman finds her name on the list.
+- *The yard's boats* arrive on the 11th, which is what the river's sixty miles allow. L350's column ("a boat, a steersman and a list") comes with them, in the-stove's opening.
+- *Kept:* the details the author called great.
+
+**the-stove (r4):** opens on the column since morning; Ybarra is introduced there.
+
+**Checks:** outline 0 errors (seven walk-on tags re-cut for the register); Elias 10.1% of sentences over forty words, mean 22.1; four-word phrases clean; canon lint clean.
+
+**Lengths:** fence about 720, boats about 2,045, stove about 525; the chapter about 3,300 against 2,400. The rise is the author's flood.
+
+Pass A (with the author's note in its packet) and Pass B are run on r4 before the author reads it.
