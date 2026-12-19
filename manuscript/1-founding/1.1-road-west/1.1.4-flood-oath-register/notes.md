@@ -36,3 +36,11 @@ Not adopted: the review's 12,000-word target, below the skeleton's 12,500–13,5
 - **The hinge:** Aunt Polly mourning Tom (*Tom Sawyer*, ch. 15) uses the same tools as Aunt Polly scolding him (the thimble, the Pain-killer, a line said twice). Mrs. Danforth tells two deaths and then steps back into the day's work ("Well, all this is neither here nor there").
 - **Calibration:** the first version of the register test missed its own bands (a 50-word sentence, a "which", "and" at 73 per 1,000). The passage was fixed, and the mean-sentence and "and" bands were set more honestly (14–20; 40–65).
 - Brief §6 now points to the sheet.
+
+## 19 December 2026, 10:21, an outside review of Abigail's voice
+
+The author forwarded a review of the voice sheet. All four points were adopted (sheet, profile, voice doc rev 10, brief §6):
+- **Aunt Polly age drift.** Her dialogue is a peer's, not an aunt's. Canon's motherly note sounds at most once a scene and mostly early. From the thread to the walk home she leans on Mary Jane Wilks and Patty Lumsden. "Go 'long", "laws" and "land's sake" are dropped as aging markers. The trap question now works on his pride ("Both ends?"), not his dinner.
+- **Two modern beats** rewritten: "Coffee isn't a what" is cut; the walk home's parallel "I want …" clauses are now plain and in pieces.
+- **The "and" band**, which had been widened to 40–65 to fit the test passage, is tightened to 38–52, centered on Polly and Danforth. The passage was trimmed inside its long sentences (splitting them dropped the mean to 12.6) and now reads 47.6. "But" has no floor.
+- **The verdict tied to her flaw:** the short verdict is also how she trims a truth she will not reopen ("That was true enough."), never pointed out in her own voice. This ties I-2 to the Chronicler's reading of her papers (`deathbed`, `three-fires`).

@@ -1,6 +1,6 @@
 # Abigail Merritt: her voice
 
-The voice sheet for Abigail Merritt (`CT-PASTOR-DAUGHTER`) in two registers: her **dialogue** in Elias's scenes of 1.1.4 (Sacramento, 1850–51, warm and playful) and her **first-person narration** in I-2 (Sacramento, summer 1851, grave). The measured targets for I-2 are in `abigail.toml`, which `voice_check.py` reads. Built 19 December 2026 at the author's request from four public-domain books he supplied and from her lines in the locked chapters. **Proposed; for the author's decision.**
+The voice sheet for Abigail Merritt (`CT-PASTOR-DAUGHTER`) in two registers: her **dialogue** in Elias's scenes of 1.1.4 (Sacramento, 1850–51, warm and playful) and her **first-person narration** in I-2 (Sacramento, summer 1851, grave). The measured targets for I-2 are in `abigail.toml`, which `voice_check.py` reads. Built 19 December 2026 at the author's request from four public-domain books he supplied and from her lines in the locked chapters. **Proposed; for the author's decision.** Revised the same morning (10:21) on an outside review the author forwarded: her dialogue is a peer's, not an aunt's (§4); two samples were too modern and are rewritten; the "and" band is tightened toward Polly and Danforth (§7); and her verdicts are tied to the flaw canon gives her (§3, constant 2).
 
 The aim is one woman in both. The test: a reader who has heard her tease Elias over a plate of supper should know her on the first page of I-2 without being told whose page it is.
 
@@ -64,6 +64,7 @@ Each holds in both registers; what changes is tempo and weight.
 
 1. **Her hands are busy.** She talks while she works: the needle, a spoon, wet boots, a checker held over the board, the plate she will not take away. The object carries what she will not say outright. In play it is the joke's prop, like the stocking held up as evidence. In grief it is what she holds onto, or the thing her hands, for once, will not do.
 2. **She settles things in a verdict.** A short declarative sentence, and no argument afterward. In play the verdicts are on his habits ("You're too thin"). In grief they are on herself and what she will and won't do. Canon's own instances: "You broke my father's nose"; "Soberanes must not come down from that pass".
+   - **The verdict is also how she trims a truth.** It is her strength, and it is also her flaw. Canon says she "writes what she needs to have been said": she gives a version of the fire she did not see, and records her father's wish "at a time when it mattered to her that he had". The short verdict is how she cuts the ragged edge off something she will not reopen. The tell on the page is a statement that is true enough, followed by a full stop: "That was true enough." The reader sees the edge she trimmed; she does not. This ties I-2 to the Chronicler's later reading of her papers, and it must never be pointed out in her own voice.
 3. **She measures by the household.** She brings big things down to household size: the Director becomes a boy who tracks mud, and the Republic is "whatever it is, it'll keep". In grief the same habit turns the other way, and an enormous thing is told in household units: wash day, after supper, a Sunday, the time it takes a kettle to boil.
 4. **Scripture is part of the house.** King James phrases sit in her talk the way furniture sits in a room. She bends them to tease, and when grieving she reaches for one and sometimes argues with it. She never preaches at anyone: that was her father's work, and she has heard enough sermons to dislike being given one. The Methodist words are ordinary to her: class meeting, conference, circuit, love feast, Brother and Sister.
 5. **She will not be anyone's obligation.** She will not be pitied, thanked for nothing, or had by duty, and she does not ask twice. In play she turns thanks into a chore ("Don't thank me. Eat."). In grief this is the spine of I-2: no word sent to the ship.
@@ -74,9 +75,11 @@ Each holds in both registers; what changes is tempo and weight.
 
 Elias's point of view, so only her words, her hands and her face reach the page.
 
+- **A peer, not an aunt.** She is twenty-seven to twenty-nine, handsome, unmarried, and in love with a man of her own generation she grew up beside. Aunt Polly and Mrs. Danforth are older women, so they are models for the grief and for the hinge, not for her flirting. The motherly note is canon's ("too thin", the plate, the stove, the boots), and it belongs to the history between them, the girl who fed him at thirteen. **It sounds once in a scene at most, and mostly early.** Across the section her register moves from that first note toward Mary Jane Wilks and Patty Lumsden: young, proud, direct, sharp with an equal. The fence and the flood carry the old mothering. The thread, the letter, the levee and the walk home are a woman talking to a man.
+
 - **Short lines.** In the models' speech the mean runs about 13 words a sentence, with two in five under 8 words (Aunt Polly). A line of hers seldom runs past two sentences unless she is scolding, and a scolding builds in short strokes.
 - **Mock-gravity.** A straight face and a plain sentence, and the joke underneath; it lands a beat late, and she looks pleased with herself afterward, not before.
-- **The trap question.** Like Polly's "it was middling warm in school, warn't it?", she asks what she already knows, to watch him walk into it.
+- **The trap question.** She asks what she already knows, to watch him walk into it. It is Polly's device, but she uses it on his pride, not his health or his dinner.
 - **She cuts him down to size without mocking the work.** She does not ask about the gold, the Assembly or the gazette, and she does not pretend they are nothing; she simply changes the subject to what is in front of her.
 - **A flare taken back.** Mary Jane's move, once or twice in the section and no more. She says the sharp thing, then a dry correction, and the sharp thing stands anyway.
 - **What she wants stays unsaid** until the walk home on 31 May 1851. There she uses the same short sentences with no joke in them. That scene is where the two registers meet in 1.1.4, and it is the bridge to I-2.
@@ -85,14 +88,15 @@ Elias's point of view, so only her words, her hands and her face reach the page.
 
 - *The fence, January 1850.* "Father's prayed for a man to mend that fence since September. He'll want to know if he can pray again."
 - *The plate.* "Sit down. You're too thin, and I won't have it said a Methodist table let you go out of the door like that."
-- *The trap.* "Did you eat today?" "Yes." "What?" … "Coffee isn't a what, Eli."
+- *The trap, at the fence.* "Did you measure that rail before you cut it?" "Yes." "Both ends?"
 - *The stove, the third night of the flood.* "You're a fool. You can't swim, you never could, and you've been three days in a boat." Then, with his boots in her hands: "Sit there till you're dry. If you go back out I'll tie you to Father's chair, and he'll help me."
 - *The Sunday after the charge.* "I don't read the paper. Father reads it and tells me what to pray for, and I pray for what I like."
 - *Checkers.* "That's three. I'd stop, if I were the Director of anything."
+- *The levee, 31 May 1851, when he is handed the handkerchief.* "Then I'll lead. I've seen you dance, Eli. Somebody has to."
 - *The thread, winter 1850–51.* "That's my darning cotton. You've carried a book held together with my thread for thirteen years and never once said thank you." And when he says it: "Don't. It was a poor job. I'd do it better now."
-- *The walk home, 31 May 1851.* "I want a house, Eli. Ours, not Father's. I want your name, and children, and a man who comes home at night and leaves his boots where I'll fall over them. There's land on the American River that would do. I won't ask you twice."
+- *The walk home, 31 May 1851.* "Give it up, Eli. The office." A few steps. "Marry me. There's land on the American River would do us. You'd come home at night like other men, and leave your boots where I'd fall over them." Then: "I won't ask you twice."
 
-The last line of the walk keeps the trace of play inside the ask (the boots), and its last sentence is the verdict.
+The ask is canon's content (L382) said plainly, in pieces, as a woman says a hard thing while she walks. It is not built as a speech. The boots keep a trace of play inside it, and the last sentence is the verdict. The first version of this sample was built in parallel clauses ("I want … I want …"), which reads as a modern monologue, and it was cut for that reason.
 
 ## 5. Register B: her first person in I-2 (summer 1851, grave)
 
@@ -109,11 +113,11 @@ The house rules for interchapters hold: first person, told from inside the days 
 
 **A register test** (invented, a few lines in her voice; not draft text for I-2):
 
-> I knew it the second week in July, at the washtub, and I finished the wash. There was a shirt of his in it that he had left on the nail behind the kitchen door. I wrung it out with the rest and hung it on the line with the boarders' things, and the Bradley boy came along the fence and asked whose it was, and I said a boarder's. That was true enough. In the afternoon I sat down to the mending and could not thread the needle. I have threaded one in the dark since I was eight years old. I put it down. I went out and stood in the yard until the light went. A body can stand a long time in a yard. Then I came in and lit the lamp and threaded it the first time.
+> I knew it the second week in July, at the washtub, and I finished the wash. There was a shirt of his in it that he had left on the nail behind the kitchen door. I wrung it out with the rest and hung it on the line with the boarders' things, and when the Bradley boy came along the fence asking whose it was, I said a boarder's. That was true enough. In the afternoon I sat down to the mending and could not thread the needle. I have threaded one in the dark since I was eight years old. I put it down. I went out and stood in the yard until the light went. A body can stand a long time in a yard. Then I came in, lit the lamp, and threaded it the first time.
 >
 > He will not hear it from me. I have turned it every way and that is how it stays. I asked him on the levee for the whole of him, and he went to sea, and I will not take the rest of him in by the back door.
 
-What carries over from register A: the hands (the wash, the needle); the household clock (wash day, until the light went); the dry line on herself ("A body can stand a long time in a yard"); the step back to work (the needle threaded); the verdict ("He will not hear it from me"); and pride against obligation ("by the back door", which echoes the winter's discretion).
+What carries over from register A: the hands (the wash, the needle); the household clock (wash day, until the light went); the dry line on herself ("A body can stand a long time in a yard"); the step back to work (the needle threaded); the verdict ("He will not hear it from me"); and pride against obligation ("by the back door", which echoes the winter's discretion). "That was true enough" is the trimmed edge of constant 2: the shirt is his, and she has decided what to call it.
 
 ## 6. Her words
 
@@ -123,12 +127,13 @@ Missouri's Upland South, through a preacher's house. The grammar is standard: he
 |---|---|---|
 | a body ("a body can't…") | 12 · 53 · 4 · 1 | hers; the Missouri everyman pronoun; once a scene at most |
 | I reckon | 77 · 198 · 8 · 5 | Missouri, not Yankee; sparingly; never "I guess" |
-| go 'long (with you) | 9 · 0 · 0 · 0 | Polly's dismissal; once in the section |
-| laws / land's sake / goodness knows | mild, Methodist-safe | for surprise; never stronger oaths |
+| goodness knows | 2 · 1 · 0 · 0 | rare; her mildest exclamation |
 | mighty, powerful (as adverbs) | 26 · 73 · 10 · 2 / 4 · 18 · 13 · 3 | in speech, not in I-2's narration |
 | fetch, directly (= soon), spell (= a while), taken sick, poorly, keeping company | present in all four | ordinary period words; fine in both registers |
 | clever (= good-natured) | 0 · 1 · 4 · 0 | Eggleston's sense; one use would date her nicely |
 | class meeting, conference, circuit, love feast, experience, Brother, Sister | Eggleston passim | her house's words; used plainly, never explained |
+
+**Not hers, though the models have them:** "go 'long (with you)", "laws" and "land's sake" are Aunt Polly's, and to a modern ear they add twenty-five years to a speaker.
 
 **Never:**
 - modern turns ("okay", "process", "feelings" as a noun to discuss);
@@ -151,7 +156,9 @@ Measured with `voice_check.py`'s own profile function on the model texts and on 
 | Huck's narration (*HF*) | 17,646 | 25.2 | 14.0% | 11.6% | 66.2 | 1.0 | 7.1 | 4.9 | 15.4 |
 | Kirkland's narrator (OCR sample) | 35,777 | 27.4 | 21.4% | 14.8% | 35.2 | 6.0 | 7.8 | 6.7 | 12.3 |
 | Jessie, I-1 (locked) | 1,654 | 22.7 | 11.0% | 15.1% | 34.5 | 4.2 | 11.5 | 6.0 | 0.6 |
-| **Abigail, I-2 targets** | | **14–20** | **0–8%** | **15–35%** | **40–65** | **0–2** | **3–12** | **0–3** | **0–2** |
-| Abigail, the register test in §5 | 191 | 14.7 | 0% | 23.1% | 62.8 | 0.0 | 5.2 | 0.0 | 0.0 |
+| **Abigail, I-2 targets** | | **14–20** | **0–8%** | **15–35%** | **38–52** | **0–2** | **3–12** | **0–3** | **0–2** |
+| Abigail, the register test in §5 | 189 | 14.5 | 0% | 23.1% | 47.6 | 0.0 | 5.3 | 0.0 | 0.0 |
 
-The period texts' heavy semicolons are their printers' habit, not speech, and the house cap holds. The register test in §5 sits inside every band. Its first version did not: one sentence of 50 words, a "which" and "and" at 73 per 1,000. The passage was fixed rather than the bands widened. Two bands were then set more honestly: the mean sentence at 14–20, and "and" at 40–65, since Huck's 66 is the vernacular ceiling and a passage of 200 words swings. "And" is the measure the drafter watches.
+The period texts' heavy semicolons are their printers' habit, not speech, and the house cap holds.
+
+**How the "and" band was set.** The first version of the register test missed its own bands: one sentence of 50 words, a "which", and "and" at 73 per 1,000. The passage was fixed, but the "and" band was then widened to 40–65 to fit it. The outside review of 19 December was right that this pulled the target toward Huck. Kept at 55–65 across 1,200 words, "and" would make her sound unschooled, which a preacher's daughter who keeps papers is not. The band is now 38–52, centered on Polly (44.7) and Danforth (43.9). The passage was trimmed again to meet it. The cuts were inside its long sentences, not to their number, because splitting them dropped the mean sentence to 12.6 and made her choppy. "But" has no floor: a 190-word passage can lack one. The test now sits inside every band, and "and" is still the measure the drafter watches.

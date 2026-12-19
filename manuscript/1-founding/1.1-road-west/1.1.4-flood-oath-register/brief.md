@@ -219,7 +219,7 @@ Ages from `canon_facts.toml` ("c." where canon has an approximate year). Elias's
 - after a feeling she goes back to work;
 - he is Eli, and the man in the gazette is the Director.
 
-Her dialogue here follows §4 of the sheet: short lines, mock-gravity, the trap question, the joke a beat late. What she wants stays unsaid until the walk home.
+Her dialogue here follows §4 of the sheet: short lines, mock-gravity, the trap question, the joke a beat late. She talks as a peer, not an aunt: canon's motherly note (too thin, the plate, the stove, the boots) sounds at most once a scene and mostly early, and from the thread to the walk home her register leans on Mary Jane Wilks and Patty Lumsden. What she wants stays unsaid until the walk home, where she says it plainly and in pieces, not as a speech.
 
 The opener rule, the pantry rule and the unsaid rule (PROCEDURE.md, Stage 4) apply to all three. Three layer points particular to this section:
 - **The mission house is POV-only.** Abigail's papers exist in the archive (`03-arkansas.md`, `three-fires`, `deathbed`), but the Chronicler does not use them for 1850–51: the winter, the grave and the walk home are Elias's, and I-2 is hers. A source for the lovers would be the newspapers they were discreet against, and he has none.
