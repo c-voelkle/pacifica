@@ -83,3 +83,15 @@ The author forwarded four points:
 - **Not adopted.** Splitting chapter 22. The skeleton fixes five chapters, and the locked chapters 1–18 run 1,900–5,200 words (about 3,600 on average). The split is offered as Q1's alternative.
 
 The plan is now about 13,400 words, with chapter 22 at 4,080. The levee recommendation (she keeps the table) is unchanged and backed by the review. It is still the author's decision.
+
+## 19 December 2026, 12:22, G1
+
+The author decided G1 (brief §10):
+- **Recommendations accepted:** all of Q1–Q19 except Q6 and Q8.
+- **Six chapters** (reader chapters 19–24). Chapter 22 ends on the trim and chapter 23 on Lot's envelope.
+- **Q6:** the agent is not the source. "Priority of April" is in the public district book.
+- **Q8:** C1 keeps three pieces. Monterey and the coin go to 1.1.5, recorded in 1.1.5's notes.
+- **C1–C3:** new *why/how* questions.
+- **C3:** names groups, not Broderick.
+
+**Resume here:** Stage 2 (scene records) on the six-chapter plan.
