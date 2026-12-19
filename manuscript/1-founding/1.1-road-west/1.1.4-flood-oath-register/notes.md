@@ -240,3 +240,50 @@ The author: "I approve r1-r7. You can proceed to draft the first chapter." R1–
   - *the-boats*: the storm came on Tuesday the 8th and he sent down to the yard by the down boat; he has been in a hulk's skiff since the river came over on Wednesday afternoon; the yard's boats came up behind the steamer in the small hours of Thursday the 10th.
   - *the-stove*: Friday night, the third, at the water's edge below the rise, where the boats come in.
 - **Particulars** (`research.md` §2): the dry Sunday and the standing water with a ferry; the City Hotel's upper windows; boats for hire by the hour (the scene's one figure, in a riverman's mouth); the abandoned hospital; the masts; "a knoll or ridge"; the fort two miles back. Left on the shelf: the four feet, the four-fifths, the steamer in the streets, the drowned animals beyond one mule, the gold in the streets afterward.
+
+### Chapter 19, r1 → r2: Pass A and Pass B (19 December 2026, 14:53–15:20)
+
+Two reviewers, each in a fresh context:
+- **Pass A** (canon and craft) had the chapter with its records, canon L345–L366, brief excerpts, research §2 and R1–R7, the locked text it continues, and the rules and voices.
+- **Pass B** (blind reader) had `tools/blind_packet.py 19` only.
+
+Neither found a canon break or a leak of the three unsaid lines. All three scene openers pass. **One fix list, applied in r2:**
+- **Pronouns.** Pruett, not "he", answers at the boat. "Elias had to tell them" at the knoll. "Each of them" at Sutter's gate. "Somebody had Elias by the sleeve" anchors the stove.
+- **The plate.** The fence ends on "reached for more bread". The standing-over now sounds once, early; Pass A was preferred over Pass B. The build is updated.
+- **Canon L345.** Her laugh at the fence is restored: "he heard her laughing at it in the kitchen".
+- **Dates and knowledge.**
+  - "since November" became "since the government came upriver"; he came up in December.
+  - Merritt's grace no longer claims Sundays Elias never saw.
+  - "since Wednesday" and "the third night" fix the days.
+- **Agency and bridges.**
+  - At first sight in the boats he is taking people off, not watching.
+  - The others come up from the chapel before the plate.
+  - He goes back down to the boats after the fort.
+  - The yard's boats come "in tow of a river steamer".
+- **The fear of water** (Pass B). He looks at the water "a moment longer than the job needed" before going over the side. It is never named.
+- **The knoll's last bet** (Pass B: unreadable). The man in the buffalo robe is the whaleboat's own man, seen that morning "wrapped in something shaggy" in its stern. Elias knows the robe and whispers that this one came off no roof, and the riverman pays him the pinch.
+- **Walk-ons** (Pass A M5: one shape repeated). The agent, the woman at the hotel, the grandmother and the miner are recast. The miner's tag is changed to avoid a clash with 1.1.3 ("shirt"). A boarder (sells hardware) is added, and Pruett is given his saddler's cracked knuckles.
+- **Echoes.**
+  - "ran" (four times in one paragraph) and "in the night" (four times in the boats) are cut back.
+  - "said something to", the two long graces, "three", "Christmas", "to the wrist", "brown and", "the smoke went straight up" and "could not place him" are varied.
+  - The coat drips and steams only at the end.
+  - The nose and Pruett's grace are reworded away from 1.1.1's phrasing.
+- **Cut:**
+  - "snow water, out of the mountains" (unsourced), now "cold enough to stop his breath";
+  - Ybarra's wife;
+  - "he found";
+  - "the Stockton road" (never named in the book), now "the road south";
+  - the cornflower's wheatfield (stock).
+- **Declined** (Pass B): explaining why the Merritts came west and how she found his lodging. Chapter 18 is locked on it and canon L345 governs.
+
+**Checks on r2:** outline 0 errors; Elias 10.9% of sentences over forty words (band 8–12), mean 20.9; tics and four-word phrases clean; walk-on caps 0; canon lint clean.
+
+**Lengths:**
+- the-fence: about 720 words against 550, over its band (+31%). The excess is the reintroductions of Pruett and Merritt, the mission's arrival and the view down to the water, which the rules keep. Flagged for the author.
+- the-boats: about 1,315 (target 1,300).
+- the-stove: about 455 (target 550, inside the band).
+- The chapter: about 2,490 against 2,400.
+
+**G3 doc (r2):** [Pacifica 1.1.4 · Chapter 19 · The Flood (r2)](https://claude.ai/artifact/FSBZcHN7vSF5TgBpVSeVEk) (doc 74e40b70-708f-4bc5-b180-0b76488a68a5, body bd78a000-0461). Awaiting the author's read. r1 had no doc.
+
+**Resume here:** G3 on chapter 19. When the author says he is done, read every comment thread on the doc, apply them in one revision, reply in each thread, then draft chapter 20 on his word.
