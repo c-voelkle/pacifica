@@ -5,7 +5,7 @@ turn = """The one house where he is nobody's Director is the one that saves him 
 canon = ["CR-022", "CR-109", "CR-111", "CR-108-R7"]
 mode = "pov"
 mode_note = "All Elias: the warm house and the flood are what he sees from the fence, the boat and the stove; nothing in the chapter needs the record."
-draft = "r6"
+draft = "r7"
 +++
 § the-fence · elias · 1850-01-06
 <!--
@@ -63,7 +63,7 @@ present: CT-ELIAS, the man with the child (a lamp aloft, a child astride his nec
 turn: The capital goes under in a night nobody saw coming; the Director goes in with no plan and comes out with a list.
 synopsis: On the night of 9 January, when nobody expects them, the rivers come over the town; Elias wakes from a dream of a white creature in brown water to his street moving, goes out along the house fronts, and is out all night in a hulk's boat in a town that will not hold still; the Methodists' chapel goes by off its blocks. At first light the capital of the Republic stands in the river, and because of a woman calling one name all night he begins the list on the hulk's deck, the Norwegian's name first. A steamer that has come up J Street swamps them and carries his note to Carquinez, and by noon the boat holds an agent and a squatter quarreling over a lot the river has taken, until a Sonoran grandmother's parrot makes the squatter laugh.
 reveals: alternate history: the new capital of the Republic drowned in a night, and a list made of the chaos
-build: Enters on the dream, and the man shouting in the street that the river is in the town, another laughing at him, and the laughing stopping. Particulars: the street moving under his window and the water coming up the stairs without a sound; the night that will not hold still (the gambling tent, the cow and calf, the pie-shop galley, the pistol, the fight for a place); the chapel off its blocks; the capital at first light, the clerk on the ridge with the journal; the list begun on the hulk's deck with Lunde's name; the steamer in J Street. Stops on the parrot calling the dog a name that makes the squatter laugh.
+build: Enters on the dream, and the man shouting in the street that the river is in the town, another laughing at him, and the laughing stopping. Particulars: the street moving under his window and the water coming up the stairs without a sound; the night that will not hold still (the gambling tent, the cow and calf, the pie-shop galley, the pistol, the fight for a place); the chapel off its blocks; the capital at first light, the clerk on the ridge with the journal; the list begun on the hulk's deck, Lunde's name first; the steamer in J Street. Stops on the parrot calling the dog a name that makes the squatter laugh.
 unsaid: that he cannot swim
 weight: set-piece
 target: 1600
@@ -91,9 +91,7 @@ One of the Assembly's clerks was sitting astride the ridge of the frame house wh
 
 It was light enough now to see what the man was sitting on. The press was down there in the back room under the water, and the Assembly's chamber, and a month of the Republic's laws in the clerk's arms. Elias knew the plat of this town by heart, the lettered streets one way and the numbered the other, and from the hulk's boat in the gray light he could not find a street in it. It was a brown sheet with roofs standing out of it, and on the roofs people sat in rows in their blankets, past shouting, and watched it.
 
-He began the list on the hulk's deck, because of the woman at the slough, whom the boat had never reached. He sat on a hatch with a board across his knees and a carpenter's pencil and the mining licenses out of his coat, which were the only paper he had. The first name on it was the Norwegian's, because his was the boat, and after a night in it together Elias had to ask him for it.
-
-"Halvor Lunde," the Norwegian said, and spelled it for him with an oath between the letters, and watched him write it down.
+He began the list on the hulk's deck, because of the woman at the slough, whom the boat had never reached. He sat on a hatch with a board across his knees and a carpenter's pencil and the mining licenses out of his coat, which were the only paper he had. The first name on it was the Norwegian's, Halvor Lunde.
 
 Then the people the boat had taken off in the night crowded round him and shouted their names at him all at once, and the roofs they had come off, and the names of people they had not seen since dark, which he wrote on the backs. A Sonoran gave him his whole name, every part of it, while the hulk leaned under them on her cables.
 
@@ -132,9 +130,9 @@ He went back down to the water and was out again until dark, and by the time Lun
 
 They pushed a man out of the crowd at him. Elias could not get it out above a whisper, so a riverman put his ear down to Elias's mouth and called it out for the rest: the hotel, the upper window; the shed on Front Street; the cabin on the agent's lot, with the dog. When he had it right, those who had bet against him paid their pinches into the palms of those who had backed him, and the fiddler played a bar. When he had it wrong he paid the forfeit himself, in silver out of his wet coat, because that was the rule they had made.
 
-"He's no boatman," the riverman said, pocketing the first of it, "but he knows a roof."
-
 He got most of them. A miner whose head was bound up in a neckerchief stood looking at him a long time, and then said to the man beside him that that was Thorne, then; that was the man the licenses came from.
+
+"He's no boatman," the riverman said, pocketing his pouch of dust, "but he knows a roof."
 
 They had kept one man back for the last. He was grinning, and he wore a buffalo robe over his shoulders like a cape. Elias had never taken him off anything, but he knew the robe, shaggy and dry; he had last seen it that morning in the stern of the whaleboat. He put his mouth to the riverman's ear and whispered that this one had come off no roof at all; he had sat in a whaleboat all day at thirty dollars the hour. The riverman called it out. The knoll roared, and the man in the robe stopped grinning, and the riverman who had put him up to it held out his hand to Elias with the pinch in it.
 

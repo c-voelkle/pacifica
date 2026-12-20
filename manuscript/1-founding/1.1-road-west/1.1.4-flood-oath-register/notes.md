@@ -414,4 +414,19 @@ Both reviewers found that the first four paragraphs of the-boats answer the auth
 
 **G3 doc (r6):** [Pacifica 1.1.4 · Chapter 19 · The Flood (r6)](https://claude.ai/artifact/8kgmpk7RbvHLXE5Mh3pnpZ) (doc 3ec976ae-4900-4786-a61b-44478fcd5e92, body c9e6fd4f-ad6b).
 
-**Resume here:** G3 on chapter 19 (r6). On the author's word, apply his threads, then G3 is passed and chapter 20 is drafted.
+**Resume here (superseded 05:25):** G3 on chapter 19 (r6). On the author's word, apply his threads, then G3 is passed and chapter 20 is drafted.
+
+### Chapter 19, r6 → r7: two more calls in the r6 doc (author, 20 December 2026, 05:20)
+
+- **Lunde.** The asking and the spelling are cut. The list now reads "The first name on it was the Norwegian's, Halvor Lunde."
+- **The knoll.** "He got most of them" and the miner now come before the riverman's line, which reads "pocketing his pouch of dust".
+
+The repo is synced to the doc (draft r7; the r6 doc holds the same text). Checks: outline 0 errors; Elias 10.7%, mean 21.7. The chapter is about 3,470 words.
+
+**Binding for the chapters still to come** (G3, from the author's notes on chapter 19):
+- Disasters and crowds are never orderly. No one sees them coming unless canon says so.
+- A scene must never read as an official's report: no procedure narrated as procedure, no clock in the paragraph openers.
+- Cut a scene where its tone turns, rather than running on into repetition.
+- People Elias deals with get names.
+
+**Resume here:** the author's word on G3 for chapter 19, then chapter 20 (The Paper).
