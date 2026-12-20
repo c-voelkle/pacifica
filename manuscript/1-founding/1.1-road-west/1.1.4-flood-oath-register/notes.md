@@ -6,7 +6,8 @@
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
-- Next: chapters 22–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
+- Chapter 22 (The Mission House) is drafted at r1 and under review.
+- Next: chapters 23–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
 
@@ -747,4 +748,38 @@ Checks: outline 0 errors; Caleb in band.
 
 The author: "I don't want to bloat the paragraph unduly and I want the print to exist simply as background, not as its own sentence." The Pell paragraph is back to three sentences. The print is now a phrase in the sentence about Dorsey's entries: "taking entries under a San Francisco print of Olompali that had Elias drawn at the head of the lancers, the way the shops sold it". The doc is retitled r8.
 
-**Resume here:** chapter 22 (The Mission House), on the author's word.
+## 20 December 2026, Stage 4, chapter 22 (The Mission House)
+
+The author: "Ok please go ahead with chapter 22." (08:48). Before starting, his tense fix in chapter 21 ("they packed the dust back") was synced.
+
+**Drafting packet additions** (PROCEDURE.md, Stage 4, item 1):
+- **First appearances:**
+  - *Manjirō*: "John Mung" at the counter and on the slip, "Manjirō" from then on (§7). His particulars are from research §2: Fairhaven, the captain, the schoolmaster, the cooper's trade.
+  - Walk-ons: *the Mines office clerk* with his hare's foot; *a Missourian in the line*; *the sexton* in his Sunday coat; *the other burying parties*; *a woman of the congregation* with her bonnet box.
+- **Reminders:**
+  - *the Plutarch*: the darning thread of the winter of 1837 and "wipe the grease off your thumbs" (`merritts-room`, 1.1.1).
+  - *the room over the kitchen.*
+  - *Hollis*: the boarder of chapters 19 and 20.
+  - *the chapel*: carried off its blocks in the flood (chapter 19).
+  - *her father's chair* (L366).
+  - *the fence* (chapter 19).
+- **Entry bridges:**
+  - *manjiro*: at the counter of the Mines office on Second Street, early September.
+  - *the-grave*: the burying ground on Sutter's ten acres, the morning after Merritt's death, in the worst of the cholera (R5).
+  - *the-thread*: the mission's parlor on the watch night, the last night of 1850, with the boarders at the chapel. January is bridged in a sentence.
+- **Particulars** (`research.md` §2): Manjirō's 1850; the cholera's October and November and the burying ground; tar burned against the air. No figures appear on the page.
+- **Left on the shelf:** the cholera's figures; the price of coffins and the lodges that paid for them; the *Eliza Warwick*'s name and its day.
+
+**Drafted r1:**
+- `manjiro`: about 590 words against 550.
+- `the-grave`: about 500 against 550.
+- `the-thread`: about 820 against 1,000.
+
+**Checks on r1:**
+- outline: 0 errors.
+- Elias: 9.3% of sentences over forty words, mean 19.3.
+- No four-word repeats and no cross-section echoes after variation.
+- Walk-on caps: 0.
+- Canon lint clean.
+
+**Resume here:** chapter 22, Pass A and Pass B on r1.
