@@ -186,7 +186,7 @@ status: drafted
 
 The boatman cursed the bump when his boat came in against the wharf steps below Caleb, and the wharf did not feel it. His men held her off with their oars while he looked up at Caleb and Elias and the one trunk, and shifted his quid, and asked whether the gentleman was coming or not.
 
-They had come down from Sacramento on the river boat the night before. Elias had talked half the night about the assay office, and the coupon, and where Caleb might find more sergeants for the south, and Caleb had let him. The bark lay out in the stream with her yards crossed, bound for Honolulu. Prince Lot had asked him for the summer, and Elias had leave from the office until the autumn and a berth in her. The bay was gray and the wind was coming in cold off the sea through the heads, and there were more ships at anchor than Caleb had ever seen in one place.
+They had come down from Sacramento on the river boat the night before. Elias had talked half the night about the assay office, and the coupon, and where Caleb might find more sergeants for the south, and Caleb had let him. The bark lay out in the stream with her yards crossed, bound for Honolulu. Prince Lot had asked Elias for the summer, and he had leave from the office until the autumn and a berth in her. The bay was gray and the wind was coming in cold off the sea through the heads, and there were more ships at anchor than Caleb had ever seen in one place.
 
 The boatmen got the trunk down. At the top of the steps Elias had the Colonel's book under his arm, the old Plutarch with its back held on with somebody's stitches, and he looked out at the bark, and then at Caleb.
 
