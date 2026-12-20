@@ -6,7 +6,7 @@
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
-- Chapter 22 (The Mission House) is at r3 (Pass A, Pass B and the author's notes) and is with the author: https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
+- Chapter 22 (The Mission House) is at r4 (Pass A, Pass B, the author's notes and edits, a new joke) and is with the author: https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Next: chapters 23–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -867,4 +867,29 @@ The reading copy is "Pacifica 1.1.4 · Chapter 22 · The Mission House (r2)": ht
 
 The reading copy (r2 doc) is edited to match.
 
-**Resume here:** chapter 22 r3 is with the author; then chapter 23 (The Letter), on his word.
+### Chapter 22, r3 → r4: the author's edits and a new joke (20 December 2026, 10:33)
+
+**The author's doc edits, synced:**
+- "Hush," she said. "You'll..." The line breaks off before "Father", and her voice trails off.
+- "Eli" and "Abigail" are cut, so the turned-down wick carries the turn alone.
+- Sister Lusk's "after dark" is cut.
+
+**The joke, rewritten at his asking for a funnier one:**
+- Was: "Don't. It was a poor job. I'd do it better now."
+- Now: "Don't." … "It was a good job when I gave it back. You never did wipe your thumbs."
+- It is mock-gravity with the joke on herself: a straight-faced claim for stitches the reader has just seen are uneven and too big. The blame then goes onto him.
+- It calls back her first line in the book (1.1.1, "Eli, wipe the grease off your thumbs before you touch it again"), which Elias remembers two beats earlier. The Director is the boy at her father's table again.
+- The voice sheet's sample line (abigail.md §5) is updated to match.
+
+**Flagged to the author, not changed:** "as she realized what she had almost said" is inside her head in an Elias scene.
+
+**Inventions:** "Abigail" in answer at the watch night no longer stands.
+
+**Checks on r4:**
+- outline: 0 errors.
+- Elias: 8.3% of sentences over forty words, mean 18.7.
+- No four-word repeats.
+- Walk-on caps: 0.
+- Canon lint clean.
+
+**Resume here:** chapter 22 r4 is with the author; then chapter 23 (The Letter), on his word.

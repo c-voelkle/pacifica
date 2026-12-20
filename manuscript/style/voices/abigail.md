@@ -104,7 +104,7 @@ Elias's point of view, so only her words, her hands and her face reach the page.
 - *Checkers.* "That's three. I'd stop, if I were the Director of anything."
 - *The levee, 31 May 1851, from behind the mission's table, when he is handed the handkerchief and dances the lady's part.* "Elbows in, Eli. A lady doesn't steer." And when he asks her: "I don't dance. I keep the table." (Methodists of her day did not dance: brief §4, *The levee*.)
 - *Her eye, the winter.* "Who sews your buttons? That's a landlady's stitch, and she doesn't like you."
-- *The thread, winter 1850–51.* "That's my darning thread. You've carried a book held together with my thread for thirteen years and never once said thank you." And when he says it: "Don't. It was a poor job. I'd do it better now."
+- *The thread, winter 1850–51.* "That's my darning thread. You've carried a book held together with my thread for thirteen years and never once said thank you." And when he says it: "Don't. It was a good job when I gave it back. You never did wipe your thumbs." (1.1.4 r4, the author asking for a funnier joke; it calls back her first line in the book.)
 - *The walk home, 31 May 1851.* "Give it up, Eli. The office." A few steps. "Marry me. There's land on the American River would do us. You'd come home at night like other men, and leave your boots where I'd fall over them." Then: "I won't ask you twice."
 
 The ask is canon's content (L382) said plainly, in pieces, as a woman says a hard thing while she walks. It is not built as a speech. The boots keep a trace of play inside it, and the last sentence is the verdict. The first version of this sample was built in parallel clauses ("I want … I want …"), which reads as a modern monologue, and it was cut for that reason.
