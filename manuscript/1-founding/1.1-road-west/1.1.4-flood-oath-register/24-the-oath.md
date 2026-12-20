@@ -5,7 +5,7 @@ turn = """The day the crowd gives him all of itself, she asks for all of him, an
 canon = ["CR-109", "CR-111", "CR-022"]
 mode = "mixed"
 mode_note = "Caleb opens and closes it from outside, the Chronicler keeps the day's one silence, and Elias has the levee and the walk home."
-draft = "r4"
+draft = "r5"
 +++
 § the-court · caleb · 1851-05-31
 <!--
@@ -186,7 +186,7 @@ status: drafted
 
 The boatman cursed the bump when his boat came in against the wharf steps below Caleb, and the wharf did not feel it. His men held her off with their oars while he looked up at Caleb and Elias and the one trunk, and shifted his quid, and asked whether the gentleman was coming or not.
 
-They had come down from Sacramento on the river boat the night before. Elias had talked half the night about the assay office, and the coupon, and where Caleb might find more sergeants for the south, and Caleb had let him. The bark lay out in the stream with her yards crossed, bound for Honolulu. Prince Lot had asked Elias for the summer, and he had leave from the office until the autumn and a berth in her. The bay was gray and the wind was coming in cold off the sea through the heads, and there were more ships at anchor than Caleb had ever seen in one place.
+They had come down from Sacramento on the river boat the night before. Elias had stood at the bow rail past Carquinez, watching the strait open into the bay, and spoken once of where Caleb might find more sergeants for the south. The bark lay out in the stream with her yards crossed, bound for Honolulu. Prince Lot had asked Elias for the summer, and he had leave from the office until the autumn and a berth in her. The bay was gray and the wind was coming in cold off the sea through the heads, and there were more ships at anchor than Caleb had ever seen in one place.
 
 The boatmen got the trunk down. At the top of the steps Elias had the Colonel's book under his arm, the old Plutarch with its back held on with somebody's stitches, and he looked out at the bark, and then at Caleb.
 
@@ -198,8 +198,6 @@ He knew how things stood at the mission. He had brought the pouch to the mission
 
 "Every sheet," Caleb said.
 
-"Not the clerk," Elias said again.
-
-Then he was down the steps and into the boat, and sat in the stern holding the book clear of the wet, and the boatman pushed off. Caleb watched them pull out across the water to the bark. Elias went up her side the way he went up anything. A man at the rail took the book from him, and then he was over the rail and among the men on her deck, and Caleb could not tell which one he was.
+Elias nodded once. Then he was down the steps and into the boat, and sat in the stern holding the book clear of the wet, and the boatman pushed off. Caleb watched them pull out across the gray water to the bark. Elias went up her side, handed the book over the rail, and swung up after it. From the wharf Caleb saw him walk forward past the men at the lines and stand in the bow, looking out toward the heads.
 
 He stood on the wharf a while longer. He had the instruction, all of it, the thirtieth of June and the fair copies and Kohler's own hand on every sheet, and he went over it once more so as to have it right. There was nothing else to carry.
