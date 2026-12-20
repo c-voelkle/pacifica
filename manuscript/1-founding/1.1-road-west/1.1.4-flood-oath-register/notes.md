@@ -5,7 +5,7 @@
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
-- Chapter 21 (Sonora) stands at r6 with the author's OK (20 December, 08:34): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
+- Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Next: chapters 22–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -729,5 +729,18 @@ The author: "ok with my edits". Synced as made, in the-meeting only:
 Checks: outline 0 errors; Caleb in band; walk-on caps 0; canon lint clean.
 
 Chapter 21 stands at r6 with the author's OK. It waits for G4 with the rest of the section.
+
+### Chapter 21, r6 → r7: where the print hangs (author, 20 December 2026, 08:38)
+
+The author: "I was thinking the americans might not want such a depiction at their bar. But you're right that it doesn't belong in an office of the republic either, at least not explicitly on page. So where should the idea come to him? You can remove the stray comma."
+
+The night before and the print are now in the Sonorans' store by the church. Caleb and Dorsey ate their supper there, and Dorsey sat on afterward taking entries. The storekeeper keeps the San Francisco print behind the counter. Pell, an American, walked up into their end of the camp to look at his own page, and stood under it turning his tin until he said it.
+- It fits canon's camp store (L266) and the Sonorans' regard for the Director who stood against the twenty dollars (CR-109).
+- It keeps the print off an American wall and off an office of the Republic (CR-111 H-8).
+- It shows Pell crossing the street before the meeting does.
+
+The stray comma after "anybody's" is removed. The r5 doc carries both changes and is retitled r7.
+
+Checks: outline 0 errors; Caleb in band.
 
 **Resume here:** chapter 22 (The Mission House), on the author's word.
