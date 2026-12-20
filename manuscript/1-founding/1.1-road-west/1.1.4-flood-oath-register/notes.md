@@ -8,7 +8,7 @@
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Chapter 23 (The Letter) passed G3 at r5 (20 December, 12:26): https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
-- Chapter 24 (The Oath) is at r6: the author's r4 and r5 (pushed 21:21 and 21:27) and his decisions of 23:18 on the review. It waits on his G3. Reading copy: https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
+- Chapter 24 (The Oath) is at r6: the author's r4 and r5 (pushed 21:21 and 21:27) and his decisions of 23:18 on the review. It waits on his G3. Reading copy (r6, updated in place): https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7 Reading copy: https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
 - Next: Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
