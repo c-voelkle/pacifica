@@ -5,7 +5,7 @@ turn = """The day the crowd gives him all of itself, she asks for all of him, an
 canon = ["CR-109", "CR-111", "CR-022"]
 mode = "mixed"
 mode_note = "Caleb opens and closes it from outside, the Chronicler keeps the day's one silence, and Elias has the levee and the walk home."
-draft = "r3"
+draft = "r4"
 +++
 § the-court · caleb · 1851-05-31
 <!--
@@ -22,15 +22,15 @@ note: L379. CR-109 A3.1 (the oath, the night, Marcus). G1 Q15: Caleb's POV at th
 status: drafted
 -->
 
-The judge's mouth was finished before his words got to the back. Caleb could see it from where he was, over the heads. Then the words came, thin, and the front of the crowd gave them back to the judge, and the rest a moment after, in a long ragged sound that went out over the square to the edges and came in again.
+The judge's mouth was finished before his words got to the back. Caleb could see it from where he was, over the heads. Then the words came, thin, and the front of the crowd gave them back, and the rest a moment after, in a long ragged sound that went out over the square and came in again.
 
-The judge was reading the oath to the last class of the day from a wagon bed, a clause at a time, so that the men could say it after him. The ones at the front knew the words already from the recorders' tables. The ones at the back said what they could hear and filled in the rest. A man up on a dray at the edge bawled at the judge to speak up, and the men round him told him to hush, louder than the judge. Caleb heard a German beside him say it carefully a word behind everybody, and a Chilean ahead of him say it in Spanish, and nobody minded.
+The judge was swearing the last class of the day from a wagon bed. A man up on a dray at the edge bawled at the judge to speak up, and the men round him told him to hush, louder than the judge. A German beside Caleb said it carefully a word behind everybody, and a Chilean ahead of him said it in Spanish, and nobody minded.
 
-They filled the square from the wagon to the fronts of the stores and stood on the stores' roofs, the men who had landed by the end of May in 'forty-nine and waited out their time. Some had claims that had paid, and had come in from the diggings in new boots. More had claims that had paid nothing, a debt at a store and no fare home, and had come down anyway, because a man with nothing could still swear to something. There were Sonorans in their blankets, and Irishmen and Chileans. There was a knot of free Black miners from Ohio with the preacher from their own church in the town, and there were Americans in every kind of coat from Pike County to Boston.
+They filled the square to the fronts of the stores and stood on the stores' roofs, the men who had landed by the end of May in 'forty-nine and waited out their time. Some had claims that had paid, and had come in from the diggings in new boots. More had claims that had paid nothing, a debt at a store and no fare home, and had come down anyway, because a man with nothing could still swear to something. Sonorans in their blankets stood beside Irishmen and Chileans, a knot of free Black miners from Ohio with the preacher from their own church in the town, and Americans in every kind of coat from Pike County to Boston.
 
-Caleb had no need to swear. He had sworn his own on the Fourth of July in 'forty-six. He was at the back all the same, as he had been at San Carlos in 'forty-five, the day Elias knelt at the font and Caleb would not, not holding with it. He held with this. When the front rank put up their right hands for the first clause he found his own was half up with them, and he put it in his pocket.
+Caleb had sworn his own on the Fourth of July in 'forty-six. He stood at the back all the same, as he had at San Carlos, though he held with this. When the front rank put up their right hands he caught his own half up and put it in his pocket.
 
-His younger brother Marcus was in the front rank. Caleb knew him by the shoulders, set square to the wagon for inspection. Marcus had gone to West Point and been a lieutenant in the American army, and had fought in Mexico for it, not for the Republic, so the war bought him nothing at the recorders' tables. When Caleb wrote him in 'forty-eight he had resigned his commission and come out by Panama, and landed in April, and then waited his time like a Missourian. He had not once complained of it in Caleb's hearing. He was going to drill the mounted police that summer, if he could be got to see that a police was not a regiment.
+His younger brother Marcus was in the front rank, shoulders set square to the wagon as if for inspection. West Point and the Mexican war had bought him nothing at the recorders' tables; he had resigned his commission when Caleb wrote in 'forty-eight and waited his time like a Missourian, without a word of complaint. That summer he was going to drill the mounted police, if he could be got to see that a police was not a regiment.
 
 The judge came to the last clause and the crowd gave it back to him. Somebody near the front let out a whoop before it had got to the back, and then the back had it, and it was done. In the front rank Marcus turned round and looked back over all those heads, and found Caleb, and nodded once, as if he had been inspected and passed.
 
@@ -38,15 +38,15 @@ Nobody went anywhere. Caleb had seen crowds after a hanging and after a bull-and
 
 Then a man on the left called out, "Thorne!"
 
-It came again from the right. From the middle, where the Sonorans were, it came as "*¡Don Elías!*", and then from all over the square at once, the two names over and over. Each part of the crowd seemed to have thought of it alone, and turned round surprised to hear the others. Caleb looked for Elias. He was at the side among the recorders' tables, where he had been all morning, bent over a roll. A recorder at his elbow was reading names off it to him, and Elias's head stayed down until the recorder stopped reading.
+It came again from the right. From the middle, where the Sonorans were, it came as "*¡Don Elías!*", and then from all over the square at once, the two names over and over. Each corner of the square seemed surprised to hear the others take it up. Caleb looked for Elias. He was at the side among the recorders' tables, where he had been all morning, bent over a roll. A recorder at his elbow was reading names off it to him, and Elias's head stayed down until the recorder stopped reading.
 
 President Vallejo, on the platform behind the judge, was smiling at it. He went on smiling. When the crowd did not stop, he began to clap with it, and he was still clapping when Elias came round the end of the tables and up the steps.
 
-The noise went down slowly. Caleb was too far back to get all of it, and some of what Elias said came to him a word late, like the oath.
+The noise went down slowly. Caleb was too far back to get all of it.
 
-"You've taken on the license," Elias said. "Not to pay it. To see it paid by the men behind you, and fair to them. You'll pay the royalty as long as you dig, and the coupon to London comes out of the royalty until the Republic owes nobody." Then something Caleb lost under a man coughing. Then, louder: "The men who landed after you will wait their two years, as you did. You'll be asked to make it shorter for them. Don't."
+"Nobody gave you a country today," Elias said. "You waited two years for it, and now it's yours to keep or throw away. You're done paying the license. See it kept fair on the men behind you. Pay the royalty while you dig, so the coupon goes to London on the day it's due and this Republic answers to nobody." Then something Caleb lost under a man coughing. Then, louder: "Before the next election men will come round your camps asking you to cut the two years short for their votes. Don't sell it cheap."
 
-He stopped. Caleb thought he had finished, and so did the crowd. It began to make the sound a crowd makes before it cheers.
+He stopped, and the square drew breath to cheer.
 
 "The fiddlers are paid until morning," Elias said. "By the town, not by me."
 
@@ -70,9 +70,9 @@ note: L379 ("Somebody has been through the camps that week saying that he would 
 status: drafted
 -->
 
-Both of Sacramento's papers gave the fifth anniversary a column when they next came out, and both are good on the crowd, the thousands of it and its languages and the two names it called until the Director came up. Neither says how so many men came to be down from the camps that week, or that anyone at all had gone up the rivers beforehand, camp by camp, saying that he would be there and would not put himself forward. No paper of 1851 names a rider.
+A crowd that calls the Director's name over the President's is one thing if it gathers by itself, and another if someone brought it down from the hills. Both of Sacramento's papers gave the fifth anniversary a column when they next came out, and both are good on the thousands in the square, its languages, and the two names it called until he came up. Neither asks how so many men from the camps happened to be in town on the same Saturday, or mentions the word that had gone up the rivers that week: that he would be there, and would not put himself forward. No paper of 1851 names a rider.
 
-Later, every party found a use for one. The accession men's handbill of 1852 called that word a claque's, and named no member of the claque. San Francisco's fire companies, writing their own history in the 1870s, when by then the credit was worth having, said that their men had carried the word up the rivers. The district recorders had answered the handbill already, in a circular of 1852: no recorder or clerk of the Republic had gone through the camps that week, or said what the Director would do. I can find nothing against that, but it is a denial for the recorders' offices, and it names no one else.
+Later, every party found a use for one. The accession men's handbill of 1852 called that word a claque's, and named no member of it. San Francisco's fire companies, writing their own history in the 1870s, when by then the credit was worth having, said their men had carried it up the rivers. The district recorders had answered the handbill already, in a circular of 1852: no recorder or clerk of the Republic had ridden through the camps that week, or said what the Director would do. I can find nothing against that, but it clears only the recorders' offices, and it names no one else.
 
 § the-levee · elias · 1851-05-31
 <!--
@@ -93,19 +93,19 @@ The knot went tight on his sleeve with a jerk that nearly had him off his feet. 
 
 "Now you are a lady," he said. "Somebody has to be."
 
-It was the camps' rule, and the dance on the new levee along Front Street kept it. There were never enough women in the town who would dance, and there were a great many men, so a man with a handkerchief on his arm danced the lady's part, and nobody was allowed to mind. Elias minded a little, for one turn. Then Penberthy, a Cornishman from the Mokelumne with a beard down to his belt, took him by the waist and swung him into the set, and the fiddlers on the barrel heads went into the reel again, and he stopped minding at all.
+It was the camps' rule, and the dance on the new levee along Front Street kept it. There were never enough women in the town who would dance, and there were a great many men, so a man with a handkerchief on his arm took the lady's part, and nobody was allowed to stand out of it. Elias did not stand out of it. Penberthy, a Cornishman from the Mokelumne with a beard down to his belt, took his hand and drew him into the set as the fiddlers on the barrel heads struck up a reel.
 
-The set ran along the crown of the levee between the fires the town had built there, and the boats at the landing below had every light they owned hung out, so that the river ran with them. He went down and back with his skirts held up in two fists that had nothing in them, and Penberthy steered him round the turn like a loaded wagon.
+The set ran along the crown of the levee between the fires the town had built there, and the boats at the landing below had every light they owned hung out, so that the river ran with them. Elias knew the figures from Monterey and did not clown at them, going down the set and back on the beat while Penberthy swung him round the turn like a loaded wagon.
 
 "Elbows in, Eli. A lady doesn't steer."
 
-Abigail was behind the mission's table, where the mission's women kept the coffee and the cake, and took no oath and did not dance. She was in the dark dress she wore for everything, with no more ornament on her than a clean collar, the plainest-dressed woman on the levee and the one he watched. She had a cup in each hand, and she had said it across them without raising her voice. The men nearest the table heard it and passed it on, and it went down the set ahead of him, and when he came round again the whole set was telling him to keep his elbows in. He did the next turn with his elbows clapped to his sides like a recruit's, and the set cheered him for it.
+Abigail was behind the mission's table, where the mission's women kept the coffee and the cake, and took no oath and did not dance. She was in the dark dress she wore for everything, with no more ornament on her than a clean collar, the plainest-dressed woman on the levee and the one he watched. She had a cup in each hand, and she had said it across them without raising her voice. The men nearest the table heard it and laughed, and Elias saluted her with his free hand as the reel brought him past, and let Penberthy take the next turn.
 
-At the end of the reel he went to the table and asked her for the next.
+When the fiddlers broke off he slipped Lunde's knot from his arm and tossed the red handkerchief to the next man waiting at the end of the set, and walked over to the table. He asked her for the next reel all the same.
 
-"I don't dance," she said. "I keep the table." She looked at the handkerchief on his arm, and the corner of her mouth went up. "And you've a partner."
+"I don't dance," she said. "I keep the table." The corner of her mouth went up, and she slid a cup across the boards toward him.
 
-He had two. Penberthy wanted him back, and behind Penberthy a man was waiting with something in his fist, a gaunt miner in a shirt with the store's creases still in it, who had been waiting some time and was not going to let a reel come between him and it. His name was Purdy, he said, and he was from Bidwell's Bar on the Feather, and he unfolded a twist of newsprint in his palm with great care and held it out. There was a ring in it.
+He had barely lifted it when a gaunt miner stepped up beside him in a shirt with the store's creases still in it, who had been waiting some time and was not going to let a reel come between him and his errand. His name was Purdy, he said, and he was from Bidwell's Bar on the Feather, and he unfolded a twist of newsprint in his palm with great care and held it out. There was a ring in it.
 
 "You're the Assayer," Purdy said. "They say you can tell by the weight."
 
@@ -117,15 +117,13 @@ Purdy folded it back into the newsprint as carefully as he had unfolded it, and 
 
 He found the men from the boats after that, or they found him. They came up out of the dark at the edge of the firelight one at a time and stood in front of him to be told. The tannery on Front Street, on the roof among the hides. The cooper's on I Street, on the ridgepole, with a sack of flour he would not leave. The hotel's upper window, the woman's shoes and the man's clock. The cooper's man wanted to know did he remember his name too, and Elias told him the ridgepole again, and the man was satisfied with that. Nobody laid a bet against him. He had his voice this time, and told each of them himself.
 
-Between dances he was at the table again. Pruett was at the end of it with the mission's coffee boiler, keeping the fire under it going, not dancing and not sworn. He had never taken out his first paper.
+Pruett was at the end of the mission's table with the coffee boiler, keeping the fire under it going, not dancing and not sworn. He had never taken out his first paper.
 
 "I'm for home this summer," Pruett said, when Elias asked him about the paper. "When I've sold the wagons. Ma's peaches won't pick themselves."
 
-"Eli." Abigail held out a cup to him over the boiler. "Your partner's looking for you."
+Abigail came down the boards with fresh cups and stood beside Elias while the fires crackled and the men from the boats talked on behind them. For some hours after that there was no back way and no hour to keep, and nothing to put behind a window when a neighbor passed. He was a man of twenty-seven in the firelight, standing openly at her shoulder while the town he had helped to make went past them in the smoke and music, and she called him Eli where anyone could hear it and filled his cup.
 
-He drank the coffee first. For some hours after that he was a man of twenty-seven at a dance, going down the set with his elbows in, and coming back to a table where a woman in a dark dress told him what he had done wrong, and called him Eli, and filled his cup.
-
-He was at the table for one of those cups, with the fires burned down to the coals and the fiddlers begun on the same tunes again, when he looked across the levee and saw Caleb dancing. Somebody had tied a handkerchief on him too. He was doing it well, as he had danced at Monterey in 'forty-five when nobody expected it, with a teamster half again his size for his gentleman and his face as serious as a judge's, and Elias laughed out loud at him across the coals until Caleb heard it and danced on with his back to him. Behind the mission's table the women had begun to fold the cloths.
+Later, when the fires had burned down to the coals and the fiddlers had begun on the same tunes again, he looked across the levee and saw Caleb in a set. He was dancing well, as he had danced at Monterey in 'forty-five when nobody expected it, his face as serious as a judge's while the boots went round him, and Elias laughed out loud across the coals. Caleb heard him, caught his eye without missing a step, and gave him a single dry nod as the figure turned him round. Behind the mission's table the women had begun to fold the cloths.
 
 § the-walk-home · elias · 1851-05-31
 <!--
@@ -143,29 +141,31 @@ note: L382 ("she asks him for it once"; "He does not say no, and he does not say
 status: drafted
 -->
 
-Abigail stopped where the last lamp on Front Street gave out, and turned round to Elias. The lamp was on her face, and it was grave.
+The other women went on ahead with the baskets and the cloths, for the Sabbath, and Pruett with them carrying the boiler. Elias walked beside Abigail down Front Street, where the last lamps gave out and the town fell dark ahead of them. Behind them the fiddlers were still going on the levee.
 
-The other women had gone on ahead with the baskets and the cloths, for the Sabbath, and Pruett with them carrying the boiler. Behind the two of them the fiddlers were still going on the levee, and the rest of Front Street was empty.
+"They meant it tonight, Eli," she said, once the music had thinned behind them. "The men from the boats. You could hear it in their voices."
 
-"Give it up, Eli," she said. "The office."
+He walked beside her past the shuttered stores without speaking.
 
-"The Republic isn't out of—" he said.
+"You read that paper in my bread pan," she said. "The one about the American River."
 
-"I didn't ask you about the Republic."
+"Yes," he said.
 
-She walked on, and he walked beside her. They went a few steps up the dark, out of the lamp, and she did not say anything. She had nothing in her hands. He could not remember when he had last seen her with nothing in them, not a cup or a needle or the corner of an apron. Her fingers caught once at her skirt where her apron would have been, and then she let them fall.
+"I didn't put it there by accident."
 
-"Marry me. There's land on the American River would do us. You'd come home at night like other men, and leave your boots where I'd fall over them."
+They turned off Front Street and up through the dark town toward the fort road. She had nothing in her hands. He could not remember when he had last seen her with nothing in them, not a cup or a needle or the corner of an apron. Her fingers caught once at her skirt where her apron would have been, and then she let them fall.
 
-He thought of the handbill in the bread pan and the dough going in over it. She had not looked at him to see whether he remembered. She was looking at the road.
+A dog came out of a yard to see who they were, and went back. Somewhere below them a man who had sworn that morning was singing the oath to the tune of a hymn, and losing the words, and starting it again. The town fell away on the left with its fires going down, and the mission's rise came up ahead.
 
-He did not say no. And he did not say yes. They went on up through the town and out along the fort road between the last houses. A dog came out of a yard to see who they were, and went back. Somewhere below them a man who had sworn that morning was singing the oath to the tune of a hymn, and losing the words, and starting it again. The town fell away on the left with its fires going down, and the mission's rise came up ahead, and he walked the whole of it beside her.
+"I can't go on with the back way, Eli," she said, looking up the road ahead of them. Her voice was quite level. "Listening for the step after dark, and telling Sister Lusk you came for Father's books. A man ought to come in by his own front door, and leave his boots where I'd fall over them."
 
-At the top she stopped again.
+He did not say no. And he did not say yes. They went the rest of the rise in silence, beside each other, until the fence came out of the dark.
 
-"I won't ask you twice," she said.
+At the top she stopped at the gate, the one by the crooked rail, and turned round to him for the first time since the levee.
 
-He believed her. They had come to the gate, the one by the crooked rail. She put her hand on it, and he put his beside hers, and neither of them opened it.
+"I'm only going to say it once, Eli," she said.
+
+He believed her. She put her hand on the gate, and he put his beside hers, and neither of them opened it.
 
 § the-sailing · caleb · 1851-06
 <!--
