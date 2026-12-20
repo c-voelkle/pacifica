@@ -2,9 +2,10 @@
 
 ## Resume here
 
-- **Stage 1, the brief: drafted 19 December 2026, waiting for G1.** `brief.md` (Q1–Q18). The author's reading copy is the Claude Doc "Pacifica 1.1.4 · Brief (G1)": https://claude.ai/artifact/11ZczYxVxbQdGcQCiutHsy (doc id 00141a66-dc35-47ff-9434-9139362038e4).
-- Revised the same morning after an outside review the author forwarded (§ below).
-- Next: the author's G1 comments and decisions → brief §10 → Stage 2 stubs (chapters 19–23) → G2.
+- G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
+- Chapter 19 (The Flood) passed G3 on 20 December at r8.
+- Chapter 20 (The Paper) is at r2 after Pass A and Pass B and is with the author: https://claude.ai/artifact/4cNop6RLhXfVSdADUYbYYu.
+- Next: the author's notes on chapter 20, then chapters 21–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
 
@@ -486,4 +487,48 @@ The author, after G3: "Chapter 19 passes with the last of the edits i just made.
 - Canon lint clean.
 - The four-word repeats were varied, except "the man who kept", which is the third part's point and is kept.
 
-**Resume here:** chapter 20, Pass A and Pass B on r1.
+### Chapter 20, r1 → r2: Pass A and Pass B (20 December 2026)
+
+**Pass A (canon and craft): adopted.**
+- *Tumu guided, Quiroz read the bar* (`13-the-bar.md`). "The man who showed us the Mokelumne" is now "The man who read that bar for us".
+- *The decree.* The district book's entries are of October 1848, when the gravels opened (`17-the-coupon.md`), so "entered before the decree" read as false. L356's sense is now on the page: the four claims "stood in the President's cabinet in April, before there was any decree".
+- *Spelling and pronouns.* "program" (US spelling). "Quiroz kept his own end"; "behind Elias".
+- *G3, never orderly.* The public bench jeers the Californios when the bill is lost, the chairman raps for order and gets some, and at the second part the room breaks into English and Spanish and a chair goes over on the ridges.
+- *CR-111, single men.* One Californio member is named: Atanasio Ruelas of Los Angeles, invented, this section only; his mother is an Arizpe woman. He reads the sheet first, says the cousin line aloud and votes first, and the others follow him.
+- *Hairline.* "when he held no office" is cut from the third part. The hinge is now in his own mouth, and Castro does not recall 1847.
+- *Report-like passages.* The papers are a shorter list, and the Sonorans' case is in his mouth ("The assay office says so. I don't.").
+- *Castro.* He is planted in the room with his sword, and he gets a beat before he answers: the interpreter, his face, Elias unable to read it.
+- *The bill's figure.* It is "upside down to him" at the clerk's table, after a bridge into the room.
+- *Quiroz's line.* Now "Say so, and it goes back in my shirt".
+- *Sunday.* The charge is named once in narration ("the inside page turned down"). "Brother Hollis", as boarders are brothers (§7 pins). The checkers paragraph opens "she played him", so "That's three" is hers. Pruett looks "up the table from the foot". "because she was nearest" is cut. Merritt "kept his crooked nose over his plate". Abigail is seen: the corner of her mouth a beat before the joke (brief §4).
+- *Smaller.* The seal's "term out with the old year" (research); "every newcomer without a first paper"; "brought it here"; Castro's flattery line trimmed to canon's shape; "had the head of their side"; folds and sats thinned.
+
+**Pass A: declined or kept.**
+- "The same pages lay on the table already" is kept, cut to its first clause, as the beat between the charge and the answer.
+- The inventions are noted in the record: Castro up for the army's estimates (Commander-General, L462); the meetings now only "that spring"; Fentress gets no ID, since canon's later returns of the charge (1856) are "his enemies", not a named member; the boat's hour stays [V], as at Stage 3.
+
+**Pass B (blind reader): adopted.** The reader followed both scenes and all three parts of the answer.
+- *The two contradictions he found.* "Entered before the decree" and the order of Director and district book, fixed as above. The third part now says he printed his name, in the gazette's tables and over the pledge, after he took the Mines office at the end of 1848.
+- *Where Elias is.* "He took it in with him to the front room, where the House sat that morning as a committee to hear him."
+- *How the tax works.* "An American who meant to stay could be out of it with a first paper in an afternoon. A Sonoran who went home to Álamos every winter could not."
+- *The broken sentence.* "more royalty for every man on them than any bars in the country".
+- *Two of the cousins' boys,* since chapter 17 has three.
+- *"a newspaper"* at Pruett's plate.
+- *The boat.* It is now concrete: "past his yard at Carquinez in the dark, and tied up at the City with the week's mail".
+- *Fentress.* He no longer repeats the agent's line: "April, gentlemen. Half a year before there was a decree."
+
+**Pass B: kept.**
+- "$20" in numerals, the chapter's one figure (§7 pin).
+- No earlier setup of the bill in chapter 19: the camps' meetings carry it here.
+
+**Checks on r2:**
+- outline: 0 errors, the 3 expected warnings.
+- Elias: 10.2% of sentences over forty words, mean 20.8.
+- Repeated four-word phrases: none; cross-section echoes: none.
+- Walk-on caps: 0.
+- Canon lint clean.
+- the-committee is about 1,360 words, sunday about 420.
+
+The author's reading copy is the Claude Doc "Pacifica 1.1.4 · Chapter 20 · The Paper (r2)": https://claude.ai/artifact/4cNop6RLhXfVSdADUYbYYu (doc 1d3be314-b149-48b1-9bcf-7ed70a394c36).
+
+**Resume here:** chapter 20 r2 is with the author for G3-style reading; then chapter 21 (Sonora), on his word.
