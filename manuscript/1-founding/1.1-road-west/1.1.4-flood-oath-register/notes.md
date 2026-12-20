@@ -5,7 +5,7 @@
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
-- Chapter 21 (Sonora) is at r5 (Pass A, Pass B, the author's edits, an outside review and the print of Olompali) and is with the author: https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
+- Chapter 21 (Sonora) stands at r6 with the author's OK (20 December, 08:34): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Next: chapters 22–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -714,4 +714,20 @@ Planted in three sentences in the quiet Pell beat, not in the live street: "Behi
 
 Checks: outline 0 errors; Caleb in band; canon lint clean. The r4 doc carries the change (retitled r5): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 
-**Resume here:** chapter 21 r5 is with the author; then chapter 22 (The Mission House), on his word.
+### Chapter 21, r5 → r6: the author's edits in the r5 doc (20 December 2026, 08:34)
+
+The author: "ok with my edits". Synced as made, in the-meeting only:
+- After the jeer comes Caleb not looking round, his commission, the Eastern papers and the dragoon's ear. Then he walks the book through the street.
+- The crowd's grievances are in its own voice: "They got the best bars first, they pack the dust back to Mexico every winter, Sacramento killed the twenty dollars." Then "Much of it was true."
+- The gloss now reads "the camp they had opened the spring before last and named for home".
+- The night before and the print are now in Dorsey's board office, under the map of the creek. The print has "Elias drawn at the head of the lancers, the way the shops sold it". Caleb's correction ("Elias had been on foot") and the barkeeper are cut.
+- The man whose claim is in the book looks back toward the newcomers round the barrow before he says "My claim's in it", quietly.
+- The barrow knot "went on cursing the book". The comma after "anybody's" stands as typed, pending the author's word.
+
+**Raised with the author.** The print now hangs in the district recorder's office. CR-111 H-8 and CR-108 D-42 say no office of the Republic issues or repeats it, and canon hangs it in camp stores. A commercially bought print on an officer's wall is not issuing it, but it is the closest the Republic comes to repeating it.
+
+Checks: outline 0 errors; Caleb in band; walk-on caps 0; canon lint clean.
+
+Chapter 21 stands at r6 with the author's OK. It waits for G4 with the rest of the section.
+
+**Resume here:** chapter 22 (The Mission House), on the author's word.
