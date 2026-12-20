@@ -5,7 +5,7 @@
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
-- Chapter 21 (Sonora) is drafted at r1 and under review.
+- Chapter 21 (Sonora) is at r2 after Pass A and Pass B and is with the author: https://claude.ai/artifact/W8C41h3d5cG3rFLtVtVqLo.
 - Next: chapters 22–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -606,4 +606,62 @@ The author: "Go agead and proceed with ch 21" (06:50). Chapter 20 stands at r4.
 - The finding aid gains the quotation "Extracts" (`accession-pamphlet-1850`).
 - The only four-word repeats left are the two entries' parallel wording, which is deliberate.
 
-**Resume here:** chapter 21, Pass A and Pass B on r1.
+### Chapter 21, r1 → r2: Pass A and Pass B (20 December 2026)
+
+**Pass A (canon and craft): adopted.**
+- *"the district book".* "The register" is the land register of 1852 (G2 decision 2), and the Chronicler now writes "the land register".
+- *Caleb's office and Dorsey's.* Now on the page: "since they made him license commissioner for the southern district"; "the recorder, Dorsey".
+- *The posse turns the meeting* (L359). The men the meeting chose watch it ride in from the gallery rail, then go up to the bars with their shovels.
+- *The beating.* The two were beaten in the night in a gulch below the American Camp, and the posse rode by them in the dark. The posse is storekeepers and their clerks, so the beaters are not among them.
+- *The sheriff is named:* Burrell, invented, this section only.
+- *`the-summer`* is held to about 360 words, against the short form's 350 (brief §0). The background papers give provenance or a clause, and the pamphlet's believers and the squatters' silence are kept.
+- *§7.* "favor", "installments", *patrón* in italics.
+- *Slope-silence.* The Olompali wound now pulls in the Stockton road's lift, not in answer to the jeer. "It had never wanted an answer yet."
+- *G3, never orderly.* Names are shouted, a man is pulled back off the steps, the whiskey man goes on selling, and the vote is "voted every foreigner without a first paper off the Sonoran bars by Sunday, tools and all".
+- *Pruett's account* is in his own words.
+- *The Jornada tie.* "Caleb took the older man under the arms, and Pruett came round and took the other side." This is the Jornada's own sentence (`05-jornada.md`) with the roles turned, and the place stays unsaid. It is the author's call.
+- *Names.* The younger Sonoran gives his name, Nicanor Tapia, invented, this section only.
+- *Smaller fixes:*
+  - fewer sentences opening "Then";
+  - "no good to anybody" in place of a tic;
+  - "Reading it out was Pell's notion";
+  - fewer "same"s, with "Same tree" kept;
+  - "The accession men were in a hurry of their own";
+  - the creek set up;
+  - "When he stepped to the table";
+  - the man at the back takes his paper from his boot top, since a hatband would bring back the hats;
+  - the store words thinned;
+  - CT-FREMONT in `mentioned`.
+
+**Pass A: kept.** "on the Director's figures" stays without a provenance clause. The finding aid's creator line for the Act records it, the Assembly on the Director's figures, though the statute itself does not say so.
+
+**Pass B (blind reader): adopted.** The reader understood all three scenes, the man at the back as he was meant (the jeerer or one of his, keeping his title), and the peaches as Caleb's acknowledgment.
+- *Clarity.* The recorder and the book, Caleb's job, the blocking at the table, the forward reference in "It was Pell's notion", and the vague "the other thing" ("an American with a rifle and a Sonoran's good ground").
+- *Place and pronouns.* The camp's two ends ("come up from their own camp down the creek"); "the land register"; the riot return's "held the titles".
+- *The bridge.* "a northerner's godson, Alvarado's" (`09-sonoma.md`); "He kept the grievance"; Pell's tin not repeated on the road.
+
+**Pass B: noted.** The declined presidency told through a letter is the card's rule: the refusal is reported by the record, never staged (brief §2).
+
+**Checks on r2:**
+- outline: 0 errors.
+- Caleb: 2.9% of sentences over forty words, mean 14.7, 28% under eight words.
+- Chronicler: 12.5% over forty words, mean 22.6, 6% under eight.
+- Walk-on caps: 0.
+- Canon lint clean.
+- The finding aid's "Extracts" quotation is withdrawn with the sentence that quoted it.
+- The four-word repeats left are the entries' parallel wording and the whiskey man's return, both deliberate.
+
+**Inventions later chapters must honor:**
+- Dorsey, Pell of Pike County and Ochoa of Ures.
+- The blazed cottonwood.
+- Sonora's hotel gallery and its adobe church.
+- Sheriff Burrell and his borrowed mule.
+- Three attackers, one a Stockton teamster in a red shirt, named to the sheriff.
+- Nicanor Tapia.
+- Pruett's repainted, flood-stained wagon.
+
+Canon still owed for L359: the circuit trial, the families who leave and the most who stay.
+
+The reading copy is "Pacifica 1.1.4 · Chapter 21 · Sonora (r2)": https://claude.ai/artifact/W8C41h3d5cG3rFLtVtVqLo (doc ebda09dc-a778-407e-a75e-9a85d4feed8c).
+
+**Resume here:** chapter 21 r2 is with the author; then chapter 22 (The Mission House), on his word.
