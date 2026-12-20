@@ -5,7 +5,7 @@
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
-- Chapter 21 (Sonora) is at r4 (Pass A, Pass B, the author's edits and an outside review) and is with the author: https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
+- Chapter 21 (Sonora) is at r5 (Pass A, Pass B, the author's edits, an outside review and the print of Olompali) and is with the author: https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Next: chapters 22–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -699,4 +699,19 @@ The stop in the-meeting's `build` is amended: the knot that does not go quiet, a
 
 The reading copy is "Pacifica 1.1.4 · Chapter 21 · Sonora (r4)": https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ (doc a6fcf14a-80a6-4da2-bfd9-5302f6065b57). The r2 doc is superseded.
 
-**Resume here:** chapter 21 r4 is with the author; then chapter 22 (The Mission House), on his word.
+### Chapter 21, r4 → r5: the print of Olompali (author, 20 December 2026, 07:50)
+
+The author: "And didn't we want to plant a depiction of Elias leading the lancers' charge in this scene? Or is it too much?"
+
+He had decided it earlier, and the 1.1.4 brief had dropped it:
+- Canon L266 (CR-108 D-42): a San Francisco lithographer sells a print of Olompali showing Elias mounted at the head of the lancers. He was on foot, on the flank. No office issues it, and asked, Elias says where he stood. It sells anyway and hangs in camp stores.
+- The author, 12 December: "Keep the lithograph for the later scene", the back-reference in Sonora's camp store in 1850, subtle and not the scene's focus (CR-108-R1).
+
+Planted in three sentences in the quiet Pell beat, not in the live street: "Behind the bar in that room hung a print of Olompali from a San Francisco shop, with Elias mounted at the head of the lancers. Elias had been on foot. Caleb had told the barkeeper so, and the barkeeper said they sold better with him up."
+- It sits beside the jeer, a false hero for Elias and a false name for Caleb from the same morning, and says nothing of whose name the jeer is.
+- The slope is not described (`slope-silence`).
+- The Chronicler's one line setting the print against the Roll of Deeds (CR-108 §A4) is still owed, for a later Chronicler passage.
+
+Checks: outline 0 errors; Caleb in band; canon lint clean. The r4 doc carries the change (retitled r5): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
+
+**Resume here:** chapter 21 r5 is with the author; then chapter 22 (The Mission House), on his word.
