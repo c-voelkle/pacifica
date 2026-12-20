@@ -8,7 +8,7 @@
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Chapter 23 (The Letter) passed G3 at r5 (20 December, 12:26): https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
-- Chapter 24 (The Oath) is at r2 after Pass A and Pass B, and waits on the author's G3. Reading copy: https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
+- Chapter 24 (The Oath) is at r3 after the author's notes of 13:24, and waits on his G3. Reading copy: https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
 - Next: Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -1202,5 +1202,17 @@ All are inside ±20%.
 
 Reading copy (r2): https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7 (doc 0e7a49c7-dbe9-4e67-9865-2dc0ac7d3cd4).
 
-**Resume here:** G3 on chapter 24 (r2). On the author's word, Stage 5 and G4.
+**Resume here (superseded 13:24):** G3 on chapter 24 (r2).
+
+### Chapter 24, r2 → r3: the author's notes (20 December, 13:24)
+
+All five notes are adopted.
+1. *The mouth's tell.* At the levee it is now "and the corner of her mouth went up", the tell as chapters 19 and 20 have it, without re-explaining it. Chapter 20 has a bare "went", so the phrase is not identical. "corner of her mouth" now appears three times in the section; that is deliberate, since it is her tell. The walk home stops on "The lamp was on her face, and it was grave." Of the two options the author gave, this one leaves the contrast to the reader.
+2. *The boarder simile* is cut. It made her sound transactional at her bravest moment. The author's line is used: "Her fingers caught once at her skirt where her apron would have been, and then she let them fall." The folded arms go with the simile, and "Marry me" follows directly.
+3. *Elias speaks.* "The Republic isn't out of—" replaces "He began on the Republic. She did not let him get far." It is five words, broken off before it can become an answer, so the unsaid line (his answer) is kept. The em dash inside the quotes follows chapter 19's "and then—".
+4. *Two cleanups.* "Each part of the crowd seemed to have thought of it alone", which is the section's only "seemed" and well inside Caleb's band. "He went down and back" has no object: "down the line" would have been a cross-section echo (1.1.1 the-slope, 1.1.3 sutters-fort), and "down the set" would repeat "The set" from the sentence before.
+
+**Checks.** outline OK (0 errors, 3 expected warnings); voice bands all in; no cross-section echoes in chapter 24; walk-on caps 0; canon lint clean. The reading copy is updated in place and renamed r3: https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
+
+**Resume here:** G3 on chapter 24 (r3). On the author's word, Stage 5 and G4.
 
