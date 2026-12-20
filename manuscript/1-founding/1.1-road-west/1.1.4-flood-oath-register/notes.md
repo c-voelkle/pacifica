@@ -447,4 +447,43 @@ Checks: outline 0 errors; Elias 10.3% of sentences over forty words, mean 21.5; 
 
 Chapter 19 stands at r8, scenes drafted, until G4. The G3 notes recorded above bind chapters 20 to 24.
 
-**Resume here:** Stage 4 for chapter 20 (The Paper).
+## 20 December 2026, Stage 4, chapter 20 (The Paper)
+
+The author, after G3: "Chapter 19 passes with the last of the edits i just made. You can go ahead and draft chapter 20 next".
+
+**Drafting packet additions** (PROCEDURE.md, Stage 4, item 1):
+- **First appearances:**
+  - *the accession men*, glossed once in half a clause (§7 pin).
+  - *the first paper*, glossed once in POV as what the bill's "declared his intention" means (§7, the three papers).
+  - *Wiley Fentress*, the member for Tuolumne: the hostile member, named under the G3 rule that the people Elias deals with get names (invented, this section only, no ID; the name is free in the registry and the manuscript).
+  - *the committee's clerk*, *the House's interpreter*, *the Californio members*, *Quiroz's cousins' boys*: walk-ons with particulars.
+  - *Hollis*: the hardware boarder of chapter 19's `the-fence`, named in `sunday` because he speaks to Elias (same walk-on tag).
+- **Reminders** for people the reader already knows:
+  - *Quiroz*: his squint (1.1.3, `13-the-bar.md`); the paper is the bar sheet, in Spanish and in Elias's hand, with the quarter and the undertaking against a tax on Sonorans and Mexicans.
+  - *the bondholders' agent*: "narrow and dry", from `17-the-coupon.md`.
+  - *Castro*: one of the seven; his refusal at the Carquinez bench in 1847 (`13-the-bar.md`, `the-deed`).
+  - *Pico's cord and wax*: the sealed registry (`15-the-seal.md`).
+- **Entry bridges:**
+  - *the-committee*: Quiroz gives up the paper in the passage before Elias goes in.
+  - *sunday*: the paper by Pruett's plate, the same week.
+- **Particulars** (`research.md` §2 and R4): the front room of the frame house, the floor dried into ridges since the flood, the public's bench behind the rail, the witnesses' bench by the wall; the bill's fair copy with the chapter's one figure on it; the clerk's sand horn; the district office's certified copy; the San Francisco boat sounding at the landing.
+- **Left on the shelf:** Green and the $16 of our world; the Legislature of a Thousand Drinks; the papers' names; the *Senator*'s fares.
+
+**Drafted r1.**
+- `the-committee`: 1,300 words.
+- `sunday`: 410 words.
+
+**Decisions in the draft:**
+- The third part of the answer keeps canon's surveyor (his own name as a private surveyor in 1847, `13-the-bar.md`) and does not recall Castro's "what will the surveyor be called?", since `the-hairline` pays off only when he holds executive office (brief §5).
+- The vote is the Californio side's alone, as L353 has it.
+- Merritt's grace has had the Assembly in it since chapter 19, so the blessing is the usual one and what is new is its silence.
+- Her father's chair is kept for chapters 22–23.
+
+**Checks on r1:**
+- outline: 0 errors, the 3 expected warnings.
+- Elias: 9.3% of sentences over forty words, mean 21.2.
+- Walk-on caps: 0.
+- Canon lint clean.
+- The four-word repeats were varied, except "the man who kept", which is the third part's point and is kept.
+
+**Resume here:** chapter 20, Pass A and Pass B on r1.
