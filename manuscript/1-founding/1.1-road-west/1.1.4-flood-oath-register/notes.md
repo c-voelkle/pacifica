@@ -4,7 +4,7 @@
 
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
-- Chapter 20 (The Paper) is at r2 after Pass A and Pass B and is with the author: https://claude.ai/artifact/4cNop6RLhXfVSdADUYbYYu.
+- Chapter 20 (The Paper) is at r3 (Pass A, Pass B and an outside review) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Next: the author's notes on chapter 20, then chapters 21–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -531,4 +531,25 @@ The author, after G3: "Chapter 19 passes with the last of the edits i just made.
 
 The author's reading copy is the Claude Doc "Pacifica 1.1.4 · Chapter 20 · The Paper (r2)": https://claude.ai/artifact/4cNop6RLhXfVSdADUYbYYu (doc 1d3be314-b149-48b1-9bcf-7ed70a394c36).
 
-**Resume here:** chapter 20 r2 is with the author for G3-style reading; then chapter 21 (Sonora), on his word.
+### Chapter 20, r2 → r3: an outside review forwarded by the author (20 December 2026, 06:13)
+
+**Adopted.**
+1. *The third part.* The reviewer noted that the gazette prints Elias's name in its royalty tables and over the pledge, but not the April priority (`18-the-window.md`), so "where Mr. Fentress might have found it without paying for a seal" missed. The part now contrasts 1847's "nobody's business but mine" with "So I made it everybody's business": his name is in the public book, where any man may buy a copy, and in the gazette, and "That's how Mr. Fentress came to find it." The present tense keeps the October 1848 entries in their order before he took the Mines office.
+2. *Why he came with his pages.* That week Fentress paid the district office for certified copies of the Director's titles, and the recorder sent Elias word of it the same day.
+3. *A beat after Castro.* The interpreter gives the answer again in English "to a room where no chair was rocking", and Fentress calls no one else.
+4. *Abigail's tell.* Chapter 19 (`the-fence`) already explains it, so here it is only "the corner of her mouth went".
+5. *"the City" is London's* in `17-the-coupon.md`. The boat now ties up "at her wharf on the bay", since "San Francisco" is already in the sentence.
+6. *Bonus.* "You'll have seen it" is now in direct speech.
+
+**Declined.** The reviewer's wording "while the treaty was still at Washington" is not taken: nothing in the locked text puts the convention at Washington in April 1848, and the second part already says the claims stood in the President's cabinet in April.
+
+**Checks on r3:**
+- outline: 0 errors.
+- Elias: 10.0% of sentences over forty words, mean 20.7.
+- Repeated four-word phrases and cross-section echoes: none.
+- Walk-on caps: 0.
+- Canon lint clean.
+
+The reading copy is "Pacifica 1.1.4 · Chapter 20 · The Paper (r3)": https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM (doc 447fb1d2-c550-4710-a69e-dfd5d8368222). The r2 doc is superseded.
+
+**Resume here:** chapter 20 r3 is with the author; then chapter 21 (Sonora), on his word.
