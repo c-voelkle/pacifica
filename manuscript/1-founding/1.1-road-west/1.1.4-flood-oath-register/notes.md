@@ -7,7 +7,7 @@
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
-- Chapter 23 (The Letter) is at r2 after Pass A and Pass B and is with the author: https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
+- Chapter 23 (The Letter) is at r3 (Pass A, Pass B and the author's notes) and is with the author: https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
 - Next: chapter 24, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -1024,4 +1024,20 @@ The author: "I think the chapter is good now. You can proceed to chapter 23." (1
 
 The reading copy is "Pacifica 1.1.4 · Chapter 23 · The Letter (r2)": https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D (doc 33109252-2f96-480b-b861-d8dbef97f5a0, body 25f869d2-4fd2).
 
-**Resume here:** chapter 23 r2 is with the author; then chapter 24 (The Oath), on his word.
+### Chapter 23, r2 → r3: the author's notes (20 December 2026, 11:49)
+
+All four were adopted:
+- **The candle.** A finger's width would take most of an hour. It is now "A drop of wax ran down the candle, and Elias waited". "The roads clause" replaces "the roads".
+- **The-form's clauses.** The reader has just heard them in the-leave, so they are compressed into one sentence of "the same printed terms". "It carries one line more" stands as a sentence of its own, which keeps the Chronicler's bands at 14.8% over forty and 11% under eight. The passage is about 275 words.
+- **The button.** The letter goes "into the breast pocket of his coat", and the button of January is no longer pointed at.
+- **The boots.** She has his boots by the straps in her other hand, having tripped over them at the kitchen door, so they are where he puts them on.
+
+**Checks on r3:**
+- outline: 0 errors.
+- Voices in band.
+- No new echoes.
+- Canon lint clean.
+
+The reading copy is edited to match and renamed "(r3)".
+
+**Resume here:** chapter 23 r3 is with the author; then chapter 24 (The Oath), on his word.
