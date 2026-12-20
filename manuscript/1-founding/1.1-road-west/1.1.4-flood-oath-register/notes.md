@@ -6,7 +6,7 @@
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
-- Chapter 22 (The Mission House) is at r2 after Pass A and Pass B and is with the author: https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
+- Chapter 22 (The Mission House) is at r3 (Pass A, Pass B and the author's notes) and is with the author: https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Next: chapters 23–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -848,4 +848,23 @@ The author: "Ok please go ahead with chapter 22." (08:48). Before starting, his 
 
 The reading copy is "Pacifica 1.1.4 · Chapter 22 · The Mission House (r2)": https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ (doc 369d89fe-2805-4fa1-ad2d-8697cc729111).
 
-**Resume here:** chapter 22 r2 is with the author; then chapter 23 (The Letter), on his word.
+### Chapter 22, r2 → r3: the author's notes (20 December 2026, 09:22)
+
+**Adopted:**
+- The back way belongs to the lovers only. On the watch night "Elias was there because she had not gone", so "Within the month he knew the back way and the hour" is the new habit. The author's "Elias had come up" echoes 1.1.2 ch7, 1.1.3 ch17 and ch20, so it is "was there", beside "He was in the chair".
+- "He did not want to get up out of the chair" is cut. It read as seat manners in her father's chair. "After a moment she stood and put the book on the mantel", and since she is standing, the bell line is "Neither of them moved to listen to it".
+- The sightline at the gate: she sews "on the step in the sun", and Elias "stood back from the parlor window", so he sees the bitten thread and is not seen in his shirtsleeves.
+- Manjirō's name: nothing in the scene lets Elias know that Mung is not his name. He asks "Is that a Fairhaven name?", and Manjirō's answer gives it.
+
+**Kept:** "Manjirō looked at the coins". The "money" rule (r2) covers what the Mines office pays out. The purse is Elias's own, and in 1850 it holds coin of any mint. The record note says so.
+
+**Checks on r3:**
+- outline: 0 errors.
+- Elias: 8.2% of sentences over forty words, mean 18.6.
+- No four-word repeats.
+- Walk-on caps: 0.
+- Canon lint clean.
+
+The reading copy (r2 doc) is edited to match.
+
+**Resume here:** chapter 22 r3 is with the author; then chapter 23 (The Letter), on his word.
