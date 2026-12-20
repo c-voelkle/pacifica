@@ -5,7 +5,8 @@
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
-- Next: the author's notes on chapter 20, then chapters 21–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
+- Chapter 21 (Sonora) is drafted at r1 and under review.
+- Next: chapters 22–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
 
@@ -566,4 +567,43 @@ The author: "A few edits from me to add please". Synced from the doc as made:
 - Walk-on caps: 0.
 - Canon lint clean.
 
-**Resume here:** chapter 20 r4 is with the author; then chapter 21 (Sonora), on his word.
+## 20 December 2026, Stage 4, chapter 21 (Sonora)
+
+The author: "Go agead and proceed with ch 21" (06:50). Chapter 20 stands at r4.
+
+**Drafting packet additions** (PROCEDURE.md, Stage 4, item 1):
+- **First appearances:**
+  - *Sonora*: glossed once as the camp the Sonorans opened the spring before last and named for home (§7).
+  - *Dorsey*: the district recorder, with his spectacles pushed up into his hair.
+  - *Nathan Pell* of Pike County: the claim-holder with the tobacco tin.
+  - *Ramón Ochoa* of Ures: the Sonoran whose claim adjoins Pell's at a blazed cottonwood.
+  - Walk-ons: the chairman with a cowbell for a gavel, the whiskey seller, the man with the pamphlet, a man at the back.
+  - Dorsey, Pell and Ochoa are invented, this section only, and named under the G3 rule.
+  - *Knight's Ferry*: on the Stockton road, where the sheriff borrowed his mule.
+- **Reminders:**
+  - *Caleb*: his Olompali wound through the top of the left shoulder (`01-olompali.md`); "slow with paper" (`13-the-bar.md`).
+  - *The renegade dragoon*: in the Eastern papers since Frémont's trial (`14-queretaro.md`, `london-and-washington`; I-1).
+  - *Pruett*: his mother's peach trees and their borers (`05-jornada.md`); his name on the tailboards (chapter 19, `the-knoll`); his Spanish from eleven years selling saddles at San Antonio (`06-tlatelolco.md`).
+  - *The first paper* (§7).
+- **Entry bridges:**
+  - *the-meeting*: Caleb rode in with Dorsey and the register a day ahead of the posse. The night before, Dorsey's table stood in the hotel's front room for entries, where Pell came in.
+  - *the-stockton-road*: the next morning, at the bottom of the street where the Stockton road comes in.
+  - *the-summer*: the accession men's pamphlet, which was already going round the meeting.
+- **Particulars** (`research.md` §2 and §3, C1): the adobe church in the Sonorans' upper end; the patrón's parties (Pitt), given as the Americans' grievance; the pamphlet's printed title; the Act's survey and interim rent; Pico's sentence.
+- **Left on the shelf:** our world's tax and the Mormon Gulch men; the *Herald*; our world's riot and its names; the levee figures.
+
+**Drafted r1.**
+- `the-meeting`: about 1,020 words against 1,200.
+- `the-stockton-road`: about 485 against 400.
+- `the-summer`: about 425 against 350.
+
+**Checks on r1:**
+- outline: 0 errors, the 3 expected warnings.
+- Caleb: 2.8% of sentences over forty words, mean 14.1, 28% under eight words, "which" 0, no Elias words.
+- Chronicler: 15% over forty words, mean 21.4, 10% under eight, semicolons 2.3 per 1,000.
+- Walk-on caps: 0.
+- Canon lint clean.
+- The finding aid gains the quotation "Extracts" (`accession-pamphlet-1850`).
+- The only four-word repeats left are the two entries' parallel wording, which is deliberate.
+
+**Resume here:** chapter 21, Pass A and Pass B on r1.

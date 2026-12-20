@@ -1387,6 +1387,10 @@ held = "the Thalassia Archive's bound run of pamphlets (G2)"
 canon = ["L309", "L353", "L356", "CR-109 A2"]
 note = "Printed title (G2, author): A Statement of Facts Relating to the Mines and Their Director, with Extracts from the Minutes. \"Extracts\" is the period's phrase and signals the selection before the Chronicler names it."
 
+[[doc.quote]]
+text = "Extracts"
+first = "21-sonora.md, the-summer"
+
 [[doc]]
 id = "occupancy-act-1850"
 title = "the Occupancy Act of 1850"
