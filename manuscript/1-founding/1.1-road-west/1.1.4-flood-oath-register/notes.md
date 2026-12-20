@@ -6,7 +6,7 @@
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
-- Chapter 22 (The Mission House) is drafted at r1 and under review.
+- Chapter 22 (The Mission House) is at r2 after Pass A and Pass B and is with the author: https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Next: chapters 23–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -782,4 +782,70 @@ The author: "Ok please go ahead with chapter 22." (08:48). Before starting, his 
 - Walk-on caps: 0.
 - Canon lint clean.
 
-**Resume here:** chapter 22, Pass A and Pass B on r1.
+### Chapter 22, r1 → r2: Pass A and Pass B (20 December 2026)
+
+**Pass A (canon and craft): adopted.** Canon and the locked text hold, and none of the three unsaid things leaks.
+- *MUST.*
+  - The thread's opener stays in Elias's sight: "Her thumb went down the spine of the book and stopped."
+  - The midnight bell no longer opens a paragraph.
+  - The ten acres become "the ground Sutter had given for burying", so the grave scene has no figure.
+  - "Within the month", since the watch night is the year's last.
+  - Two names, invented, this section only: Rourke, the Mines office clerk; Sister Lusk, the neighbor.
+  - Elias hears Fairhaven and comes forward, not as a bystander.
+- *SHOULD.*
+  - Manjirō is heard in direct speech: the law, "My mother is there", the pew.
+  - "the steamer", not "her".
+  - The burying ground is less orderly: Odd Fellows arguing over a coffin that will not go in.
+  - "Come up".
+  - Pruett's coat is cut, and "his own purse".
+  - The alibi is no longer explained before she uses it.
+  - "It was not why he came" is cut.
+  - The voice profile is no longer stated ("his eye going from one open hole to the next").
+  - Repeats varied ("Elias let it stand").
+  - He answers her "Eli" with "Abigail", so the turn is mutual and still unguarded.
+  - "farther than the kitchen"; "gone on the table".
+- *COULD.*
+  - "the knot … tied twice over".
+  - "a Yankee whaler's, all flat New England vowels".
+  - Manjirō's own face.
+  - The coat question in her own short lines.
+  - Her Scripture, bent: "The Lord found Jonah in a fish. He can find me in the parlor."
+  - "nearly ten years out".
+
+**Pass A: not taken.** Manjirō's promise to write from Honolulu, since a letter would be a new commitment for 1.1.5.
+
+**Pass B (blind reader): adopted.** The reader followed the counter, the coat question, the fence answer, the watch night as the turn to lovers, and the gate.
+- The ambiguous "her" (the steamer).
+- The vague "the rest" ("the moon and the two stars").
+- The sexton's spade is in the heap beside the grave.
+- "never looked at the sexton" cut.
+- The scene-three point-of-view slip.
+- "money", not "coin", so the scene does not commit on the Republic's coinage beside chapter 18's ingots.
+- "at your back step", since the back way would not bring him to the front.
+- A flare taken back before the turn: "Hush. You'll wake Father."
+
+**Inventions later chapters must honor:**
+- Rourke, and the Mines office's counter at Sacramento.
+- Manjirō on the American River, nearly ten years out, and the boat he means to buy at Honolulu.
+- Merritt three nights sick, laid out by her.
+- The borrowed black dress.
+- Hollis reading John 11:25.
+- Her answer of the water and the fence.
+- The chapel back on its blocks in the spring, a little out of true. Research R3 gains this.
+- The spectacles on the mantel.
+- The watch night as their first night.
+- "Abigail" in answer.
+- Sister Lusk and the back step.
+- Merritt's books not to be sold.
+
+**Checks on r2:**
+- outline: 0 errors.
+- Elias: 8.2% of sentences over forty words, mean 18.6.
+- No four-word repeats.
+- Walk-on caps: 0.
+- Canon lint clean.
+- Lengths: manjiro about 555 words, the-grave about 480, the-thread about 830.
+
+The reading copy is "Pacifica 1.1.4 · Chapter 22 · The Mission House (r2)": https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ (doc 369d89fe-2805-4fa1-ad2d-8697cc729111).
+
+**Resume here:** chapter 22 r2 is with the author; then chapter 23 (The Letter), on his word.
