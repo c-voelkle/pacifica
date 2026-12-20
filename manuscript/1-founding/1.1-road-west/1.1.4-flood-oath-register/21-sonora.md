@@ -32,7 +32,7 @@ He had the district book in both arms and the recorder, Dorsey, behind him with 
 
 "Thirty of 'em to a bar!" a man was shouting at the barrow. "Thirty of 'em, and a white man with one rocker can't get his feet wet!"
 
-The crowd rumbled in agreement. They got the best bars first, they pack the dust back to Mexico every winter, Sacramento killed the twenty dollars. Much of it was true. Caleb had seen it on the Mokelumne, and he had seen Americans with rifles run Sonorans off good ground there too.
+The crowd rumbled in agreement. They got the best bars first, they packed the dust back to Mexico every winter, Sacramento killed the twenty dollars. Much of it was true. Caleb had seen it on the Mokelumne, and he had seen Americans with rifles run Sonorans off good ground there too.
 
 The Sonorans were up the street, at their own end of the camp they had opened the spring before last and named for home. They still had the upper end of it, round their adobe church. There was a short stretch of street between the church and the hotel with nothing on it but dust and a dog. The women had gone inside. The men sat on the church step and watched. Before noon the meeting had voted every foreigner without a first paper off the Sonoran bars by Sunday, tools and all, and now it was shouting the names of the men who would go up and see to it. The sheriff was a day behind on the Stockton road with a posse. Everybody knew that, and it was why they were in a hurry.
 
