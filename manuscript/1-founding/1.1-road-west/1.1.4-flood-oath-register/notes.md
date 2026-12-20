@@ -7,7 +7,7 @@
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
-- Chapter 23 (The Letter) is drafted at r1 and under review.
+- Chapter 23 (The Letter) is at r2 after Pass A and Pass B and is with the author.
 - Next: chapter 24, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -945,4 +945,81 @@ The author: "I think the chapter is good now. You can proceed to chapter 23." (1
 - Canon lint clean.
 - The archive is named once in the section, in `the-form`.
 
-**Resume here:** chapter 23, Pass A and Pass B on r1.
+### Chapter 23, r1 → r2: Pass A and Pass B (20 December 2026)
+
+**Pass A (canon and craft).** The treaty terms match L376 and the 1847 callbacks match chapter 13. It found two MUSTs in the Chronicler passage and two in the openers. All of the following were adopted:
+- *the-form:*
+  - It opened on "The papers on that table", but no paper gives the Chronicler the tent. It now opens on the sheet itself, "eighteen times over", and the archive is not named.
+  - "An instrument that did what it was drawn to do" passed judgment on the form and is cut.
+  - "Homeland" replaces "reserve", so the thing has one name.
+  - The refusal's two reasons are given as the paper's own.
+  - "The last of the seventeen", so the number cannot be misread.
+- *Openers and scene-setting:*
+  - The clock opener "since the rain stopped" is gone.
+  - "He heard Caleb before he saw him" repeated chapter 21's opening move and is gone.
+  - Caleb's walk up to the tent is now on the page.
+  - Caleb's fire now opens its paragraph.
+- *Caleb's view:* he stands behind the table, so he can see the pencil.
+- *Walk-ons:* the interpreter gets a body (shirt buttoned to the throat), and the headman is "the heavier of the two".
+- *The roads clause* is in Caleb's own words. "Caleb could find nothing wrong with that" lets Tumu catch what the witness missed.
+- *Wording:*
+  - "drew the copy to him";
+  - "the shirtsleeves";
+  - "his chair";
+  - "Mr. Vance";
+  - "I won't";
+  - "bench", not "bottoms";
+  - "could find", not "could have found", so the farm is live for a moment.
+- *Cuts and changes:*
+  - "Caleb said nothing else at all" is cut.
+  - The police returns replace the district's.
+  - The lover's look is added: the knot at the back of her neck coming down with the work.
+  - The last image is her looking at the coat, not at his hand, so no hand lies over a paper.
+
+**Pass B (blind reader): adopted.**
+- The first paragraph anchors Caleb, and "In goods" gives "never in spirits" its meaning.
+- The Cosumnes tract is glossed once by the Chronicler, with its 190 square miles, which explains the dateline.
+- The volunteer companies are glossed: the mining counties asked the Republic to pay for them.
+- De la Guerra is the Republic's commissioner for this treaty, and has been to Washington for it (14-queretaro.md).
+- "Prince Lot". Elias does not know the hand until he reads the letter.
+- Who promised is now plain. At the fire Caleb says "He said yes to it", and in the tent "You said yes to it, at the bar".
+- The police offer is tied to Sonora and Vallejo: "no miners' meeting can call it out".
+- "Caleb was slow with paper" (its third use) and the near mule are cut, since one scene had too many lifts from chapter 13.
+- "Came by the back way after dark" replaces the refrain of chapter 22.
+- She wipes her forehead on her shoulder, since the strand pushed back with the wrist was chapter 19's gesture.
+- Her father's chair is by the parlor window, and the boots are at the kitchen door.
+
+**Kept against review:**
+- "That's a soldier's stitch" beside chapter 22's "landlady's stitch". Her verdicts on stitches are the brief's line and her way of reading men.
+- "Farming lands" on the handbill. The farm stays unsaid by anyone.
+- The gray that bucks, the section's one licensed horse, in Lot's letter (Q13's "come and see the islands and ride").
+- Sister Lusk in the boots line. Pass A offered a verse instead, but the Lusk line is the funnier.
+- "Eli" in the scolding is not added. The author cut it at the turn.
+
+**Flagged, not changed:** the brief's cast table gives Tumu c. 1814 (37 in 1851), but locked chapter 13 makes him "past forty" in 1847. The prose follows the locked text ("gray in his hair now"). The table, and the registry if it carries the year, want c. 1805 or earlier, by a CR at the lock (CR-108-R8).
+
+**Inventions later chapters must honor:**
+- Caleb told Elias Tumu's condition the same night in 1847, and Elias said yes to it. The omission from the form is therefore knowing, and the Mokelumne line is a promise kept when he is held to it.
+- De la Guerra is the commissioner for the Upper Mokelumne.
+- The police order is Vallejo's, after Sonora. Caleb has sergeants by May 1851, and makes his fire apart, by water.
+- Caleb sews his own sleeve in big square stitches with black thread.
+- The mission:
+  - the beds dug in March;
+  - the tub in the yard;
+  - her father's chair by the parlor window;
+  - the waterman's cart at the gate.
+- She hums a Wesley tune and stops when she sees him (I-2's stopped hymn).
+- The handbill: farming lands on the American River, above the flood, with water, on easy terms.
+- Elias's imagined ground: the bench on the south bank, with loam over gravel and oaks.
+- Lot is home by the spring of 1851 and writes a round, careful schoolroom hand. There is a gray at Honolulu that bucks, which 1.1.5 owes a ride.
+- The letter is in the breast of his coat, behind her button.
+
+**Checks on r2:**
+- outline: 0 errors.
+- Elias, Caleb and the Chronicler in band (the Chronicler at 14.8% over forty and 7.4% under eight).
+- No four-word repeats or cross-section echoes from chapter 23 after variation.
+- Walk-on caps: 0.
+- Canon lint clean.
+- Lengths: the-leave about 990, the-form about 295, the-letter about 865.
+
+**Resume here:** chapter 23 r2 goes to the author as a reading copy; then chapter 24 (The Oath), on his word.
