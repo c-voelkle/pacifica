@@ -881,7 +881,13 @@ The reading copy (r2 doc) is edited to match.
 - It calls back her first line in the book (1.1.1, "Eli, wipe the grease off your thumbs before you touch it again"), which Elias remembers two beats earlier. The Director is the boy at her father's table again.
 - The voice sheet's sample line (abigail.md §5) is updated to match.
 
-**Flagged to the author, not changed:** "as she realized what she had almost said" is inside her head in an Elias scene.
+**The author's own joke, synced (10:52):**
+- He replaced the thumbs line with: "I only sewed it so the pages would stop blowing into my soup. I didn't want French in my dumplings."
+- It stands on canon: the Plutarch is the Colonel's Dacier, in French (1.1.1).
+- The thumbs stay in Elias's memory just before it.
+- The voice sheet's sample line now carries his line.
+
+**POV:** he took the fix for "as she realized" ("Her voice trailed off, and she sat still with what she had almost said").
 
 **Inventions:** "Abigail" in answer at the watch night no longer stands.
 
