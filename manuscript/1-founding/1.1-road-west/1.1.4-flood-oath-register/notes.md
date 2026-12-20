@@ -5,7 +5,7 @@
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
-- Chapter 21 (Sonora) is at r3 (Pass A, Pass B and the author's edits) and is with the author: https://claude.ai/artifact/W8C41h3d5cG3rFLtVtVqLo.
+- Chapter 21 (Sonora) is at r4 (Pass A, Pass B, the author's edits and an outside review) and is with the author: https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Next: chapters 22–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -679,4 +679,24 @@ The author: "I made a couple of edits in the doc." Synced as made:
 - Canon lint clean.
 - Walk-on caps: 0.
 
-**Resume here:** chapter 21 r3 is with the author; then chapter 22 (The Mission House), on his word.
+### Chapter 21, r3 → r4: an outside review forwarded by the author (20 December 2026, 07:45)
+
+**Adopted.**
+1. *The exposition freeze after the jeer.* The street stays live while Caleb walks the book through it to the hotel steps. The *patrón* grievance is shouted at the whiskey barrow, so the losing side's reason is heard as anger, not given as narration; it carries the scene's one figure in a man's mouth ("Thirty of 'em to a bar"). Caleb's fairness is two short sentences. The Pell flashback is two sentences at the foot of the steps.
+2. *Weapons and Caleb's eye.* The street has pistols, rifles at the gallery posts and new pick handles from the hardware store. The women are inside the Sonorans' church, and the men watch from its step across a short stretch of empty street. Caleb has left his pistol at the livery on purpose and is the only man there with nothing on his belt. "He had been a dragoon long enough to know a crowd by its noise, and this one had not gone over yet." The unsaid holds: nothing says whose name the jeer is.
+3. *The turn is a struggle.* A man from the barrow comes up the steps with a pick handle to shut the book. Caleb keeps his finger on Pike County, Missouri, and two men behind him hold him back to hear Pell's entry ("It's me," Pell said). The crowd collides in direct speech: "That's a Mexican's paper!" / "It's Dorsey's paper, you damned fool."
+4. *The crowd splits.* The claim-holders go quiet and leave, and the man at the back buttons his claim paper away. The knot round the barrow with no page in any book does not go quiet. One of them, a man in a red shirt with a bullwhip over his shoulder, spits and looks down the road toward the American Camp. The Sonorans have not gone inside. This joins the meeting to the beating, and to Pruett's "I know the red shirt", without underlining it. The posse next morning finishes what the claim-holders began (L359).
+5. *The Stockton road.* The older man's flour sack is dark under his head. The gallery-rail men watching the posse are now the men the posse turns.
+
+The stop in the-meeting's `build` is amended: the knot that does not go quiet, and the Sonorans not gone inside.
+
+**Checks on r4:**
+- outline: 0 errors.
+- Caleb: 2.7% of sentences over forty words, mean 14.4.
+- Walk-on caps: 0.
+- Canon lint clean.
+- Lengths: the-meeting about 1,100 words, the-stockton-road about 485, the-summer 350.
+
+The reading copy is "Pacifica 1.1.4 · Chapter 21 · Sonora (r4)": https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ (doc a6fcf14a-80a6-4da2-bfd9-5302f6065b57). The r2 doc is superseded.
+
+**Resume here:** chapter 21 r4 is with the author; then chapter 22 (The Mission House), on his word.
