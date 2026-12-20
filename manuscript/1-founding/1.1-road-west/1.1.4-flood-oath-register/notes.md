@@ -375,4 +375,43 @@ Both reviewers found that the first four paragraphs of the-boats answer the auth
 
 **G3 doc (r5):** [Pacifica 1.1.4 · Chapter 19 · The Flood (r5)](https://claude.ai/artifact/1JxzCh2zopULsRaupmrqPU) (doc 02822596-cf79-4202-8e2e-b2c30ae7741f, body 36c6f059-89c5). The r4 draft had no doc.
 
-**Resume here:** G3 on chapter 19 (r5). When the author says he is done, read the r5 doc's threads, apply them in one revision and reply in each, then draft chapter 20 on his word.
+**Resume here (superseded 20 Dec, 05:20):** G3 on chapter 19 (r5). When the author says he is done, read the r5 doc's threads, apply them in one revision and reply in each, then draft chapter 20 on his word.
+
+### Chapter 19, r5 → r6: the author's edits and note (20 December 2026, 05:02)
+
+**The author's own edits in the r5 doc, carried into the repo:**
+- "our table" replaces "a Methodist table".
+- Pruett's paragraph is cut to the Gila road and the boarding.
+- The flood scene now opens on a dream: "wrestling with a sea creature, half lion half snake, as long as four men and white in a brown body of water".
+- The galley "sold pies from"; the man on the next roof "shouted at him to stop or be shot".
+- The three men fight "for a place on the already full boat", and "The two let go of the boat".
+- The chapel is "the one Merritt and the rest had bolted together".
+- The woman's payoff on the knoll (finding the name on the list) is cut.
+
+**Copyedits to the author's lines:**
+- "That night" becomes "On Wednesday night". "That night" would follow straight on from Sunday dinner, and the flood comes on the 9th.
+- "half lion, half snake".
+- "under his window" replaces "under Elias's window", since Elias is already the sentence's subject.
+
+**The note:**
+
+> "This version is much better, but it starts to get repetitive after a while. The paragraph with the squatter and the agent and the parrot changes the tone and might be a good place to cut to the next scene, where they pull up to Sutter's carts. Also the Norwegian should have a name in this scene that's all about Elias getting people's names."
+
+**Applied:**
+- The-boats now ends on the parrot (target 1,600).
+- A new scene, **the-knoll** (10 January, Elias, about 735 words), opens at Sutter's carts.
+  - Its first line is the fevered man begging Elias's pardon as he is lifted in, which is the hospital reduced to one man.
+  - Pruett comes in behind with his wagons lost and his name on the tailboards (L350).
+  - Then Sutter's gate, and the knoll's bet.
+  - "He's no boatman," now said by the riverman pocketing the silver, "but he knows a roof" (L350).
+- Cut: the corner of Second Street (Elias over the side, already covered by the steamer swamping them) and the hospital stairs.
+- **The Norwegian is Halvor Lunde** (invented; one section). His is the first name on the list: Elias has to ask him for it after a night in the same boat, and Lunde spells it "with an oath between the letters".
+- 1.1.4 now has twenty scenes, not nineteen (the brief's §2 table is the G1 record and is not changed).
+
+**Checks:** outline 0 errors; Elias 10.6% of sentences over forty words, mean 21.8; four-word repeats clean apart from "thirty dollars the hour" (the callback, kept); walk-on caps 0; canon lint clean.
+
+**Lengths:** fence about 685, boats about 1,540, knoll about 735, stove about 535; the chapter about 3,500.
+
+**G3 doc (r6):** [Pacifica 1.1.4 · Chapter 19 · The Flood (r6)](https://claude.ai/artifact/8kgmpk7RbvHLXE5Mh3pnpZ) (doc 3ec976ae-4900-4786-a61b-44478fcd5e92, body c9e6fd4f-ad6b).
+
+**Resume here:** G3 on chapter 19 (r6). On the author's word, apply his threads, then G3 is passed and chapter 20 is drafted.
