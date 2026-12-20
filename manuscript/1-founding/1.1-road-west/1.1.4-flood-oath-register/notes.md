@@ -7,7 +7,8 @@
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
-- Next: chapters 23–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
+- Chapter 23 (The Letter) is drafted at r1 and under review.
+- Next: chapter 24, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
 
@@ -905,4 +906,43 @@ The reading copy (r2 doc) is edited to match.
 
 **Chapter 22 passes G3** at r4 (author, 20 December 2026, 11:06: "I think the chapter is good now"). The reading copy is renamed "(r4)" and matches the repo.
 
-**Resume here:** chapter 23 (The Letter), drafting.
+## 20 December 2026, Stage 4, chapter 23 (The Letter)
+
+The author: "I think the chapter is good now. You can proceed to chapter 23." (11:06).
+
+**Drafting packet additions** (PROCEDURE.md, Stage 4, item 1):
+- **First appearances:**
+  - *Pablo de la Guerra* on the page in a POV scene: glossed once as the long, grave man from Santa Barbara who had been to Washington for the Republic (14-queretaro.md has him sign there).
+  - *Tumu's brother, the headman*: a walk-on who nods the interpreter on, unnamed.
+  - *The waterman*: a walk-on with a tap on the back of his tank (research §2, the watermen until 1854).
+- **Reminders:**
+  - *Tumu's condition of 1847* (`13-the-bar.md`): "No camp in it, no ditch to carry the water off, no road, unless the council said"; "so there are two men who heard it"; the near mule; the net of fine cord; his slow mission Spanish.
+  - *Caleb's office* (chapter 21): license commissioner for the southern district since the spring.
+  - *The rail* of chapter 19, still running uphill to the road.
+  - *The button* she sewed in January (chapter 22); Sister Lusk; Rourke.
+  - *Lot* (`18-the-window.md`): the ride of October 1849 and the gray that bucks.
+- **Entry bridges:**
+  - *the-leave*: Caleb has come up from the bars of his district, below the tract, to hear where the line will run.
+  - *the-form*: the papers on the tent's table.
+  - *the-letter*: the spring after the treaty, at the mission. The letter comes in Caleb's pouch, in the office's packet, so that "Caleb knows" (L366) is on the page.
+- **Particulars:** the wet season and the grass coming green (research §2, marked [V], kept general); the watermen's carts; the American River bottoms above the flood line.
+- **Departures from the stub:**
+  - Tumu stops the reading with "*Otra vez*", not a hand flat on the clause. Hands on paper are on the author's list of overused images, and the line rhymes with his saying the condition twice at the bar.
+  - The commissioners' teamsters are cut. Caleb stands "at the back, by the wagons", not "stood at the back", which keeps the font's echo free for chapter 24.
+
+**Drafted r1:**
+- `the-leave`: about 975 words against 1,050.
+- `the-form`: about 295 against 250.
+- `the-letter`: about 880 against 1,000.
+
+**Checks on r1:**
+- outline: 0 errors, the 3 expected warnings.
+- Elias: 8.5% of sentences over forty words, mean 18.5.
+- Caleb: 2.1% over forty, mean 13.7, 38.7% under eight, "which" 0.4 per 1,000, no Elias words.
+- Chronicler (section): 14.8% over forty, mean 24.0, 7.4% under eight, no semicolons.
+- No four-word repeats from chapter 23, and no cross-section echoes after variation: "he did not know", "looked at him a moment", "stood at the back", "end of the table", "did not raise his", "down the fort road" and "the way he had said" were all varied.
+- Walk-on caps: 0.
+- Canon lint clean.
+- The archive is named once in the section, in `the-form`.
+
+**Resume here:** chapter 23, Pass A and Pass B on r1.
