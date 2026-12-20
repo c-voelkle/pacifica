@@ -4,7 +4,7 @@
 
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
-- Chapter 20 (The Paper) is at r3 (Pass A, Pass B and an outside review) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
+- Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Next: the author's notes on chapter 20, then chapters 21–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -552,4 +552,18 @@ The author's reading copy is the Claude Doc "Pacifica 1.1.4 · Chapter 20 · The
 
 The reading copy is "Pacifica 1.1.4 · Chapter 20 · The Paper (r3)": https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM (doc 447fb1d2-c550-4710-a69e-dfd5d8368222). The r2 doc is superseded.
 
-**Resume here:** chapter 20 r3 is with the author; then chapter 21 (Sonora), on his word.
+### Chapter 20, r3 → r4: the author's edits in the r3 doc (20 December 2026, 06:46)
+
+The author: "A few edits from me to add please". Synced from the doc as made:
+- Quiroz: "Say so," he said in Spanish, "and it goes away again."
+- Fentress's waistcoat is no longer velvet. He "took out a sheet" with the seal and "put his copy away"; his walk-on tag is now "a waistcoat pressed for the session".
+- The third part now runs: "In 'forty-seven my share was to stand in my own name, a surveyor's, and be nobody's business but mine. But since I took the Mines office at the end of 'forty-eight, I made it everybody's business." L356's reasoning about the keeper of a sealed registry is left implicit; the registry's report with Pico's cord lies on the table. Canon needs no change, since the storyline records the answer and the prose may compress it.
+
+**Checks on r4:**
+- outline: 0 errors.
+- Elias: 10.1% of sentences over forty words, mean 20.7.
+- Repeated four-word phrases: none.
+- Walk-on caps: 0.
+- Canon lint clean.
+
+**Resume here:** chapter 20 r4 is with the author; then chapter 21 (Sonora), on his word.
