@@ -8,7 +8,7 @@
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Chapter 23 (The Letter) passed G3 at r5 (20 December, 12:26): https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
-- Chapter 24 (The Oath) is drafted at r1 and under review.
+- Chapter 24 (The Oath) is at r2 after Pass A and Pass B, and waits on the author's G3.
 - Next: Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -1131,4 +1131,74 @@ Chapter 23 stands at r5. The reading copy matches the repo.
 - Walk-on caps: 0.
 - Canon lint clean.
 
-**Resume here:** chapter 24, Pass A and Pass B on r1.
+**Resume here (superseded):** chapter 24, Pass A and Pass B on r1.
+
+### Chapter 24, r1 → r2: Pass A and Pass B (20 December)
+
+The blind packet was built by hand, as PROCEDURE allows. `blind_packet.py` refuses above 60,000 words, and the text before chapter 24 is 60,632. Pass B had chapters 13–23 in full and a mechanical name index for chapters 1–12 (from `split_reader_edition`). Pass A had the usual packet. Pass B's three main points were checked against the locked text before anything was changed.
+
+**Adopted (canon).**
+- *The license* (Pass B; 17-the-coupon.md): a citizen pays the royalty and no license fee. The speech is now "You've taken on the license … Not to pay it. To see it paid by the men behind you, and fair to them. You'll pay the royalty as long as you dig, and the coupon to London comes out of the royalty until the Republic owes nobody."
+- *Caleb's oath* (Pass B; 17-the-coupon.md): "He had sworn his own on the Fourth of July in 'forty-six."
+- *Marcus* (Pass A MUST, Pass B): "His younger brother Marcus"; West Point; "the war bought him nothing at the recorders' tables" replaces "no service to count", which used one of Elias's words in Caleb's voice; he came by Panama, since the letter went in October 1848 (16-sutters-fort.md) and the Horn could not have landed him by April.
+- *Kohler's window* (Pass A, Pass B; 18-the-window.md): it stays on Clay Street, San Francisco. "Take it to the window on Clay Street when you're next at the bay."
+- *The Assayer* (Pass B): the first time in English and to his face, after "El Ensayador" at the window in chapter 18. He weighs the ring in his hand; the clause about weighing dust "before there were scales" is cut, since he has carried a brass scale since chapter 13.
+- *The roofs* (Pass B): the hotel's upper window now matches chapter 19, with the woman's shoes and the man's clock.
+- *Lunde* (Pass B): his English is "picked up since the water went down", because chapter 19 gave him nothing but oaths.
+- *The levee* (Pass B): "the dance on the new levee along Front Street", since the reader has seen only the bank.
+- *The papers* (Pass A): 31 May 1851 was a Saturday, so the papers are re-dated to Monday 2 June in the record's cites, chronicler.toml and research.md. The prose says "when they next came out".
+
+**Adopted (craft).**
+- *Figures.* "every half year" is cut from the court, so "two years" is its one figure. In the sailing, "the thirtieth of June" is the only figure: one fair copy and another, with "Two of his men" and "It was the first week of June" cut.
+- *Abigail.* "the plainest woman on the levee" read as a verdict on her looks, against the 18 December note. It is now "the plainest-dressed woman on the levee and the one he watched", and "plain" no longer appears five times. One side of her mouth goes a beat ahead of her face at the table (the brief's tell). On the walk home her face is grave under the lamp and that side does not move.
+- *The pregnancy.* "which was quick for so short a walk" is cut, since a reader coming back from I-2 would take it for a sign.
+- *The crowd* (never orderly). The last class of the day; the square filled to the stores' roofs; a man on a dray bawling for the judge to speak up and being hushed louder than the judge; "by the look of it" for the crowd's own idea.
+- *Hands on paper.* Elias is bent over a roll while a recorder reads names off it.
+- *Horses.* "a bull-and-bear fight" replaces "a horse race".
+- *Openers.* "Later, every party found a use for one" replaces "A year later". The fires hang on the set ("The set ran along the crown of the levee"). The last paragraph hangs on the cups. The sailing's opener no longer has the levee's shape and is anchored on Caleb.
+- *Names.* The Cornishman is Penberthy.
+- *Elias as company* (CR-111 H-24): "He did the next turn with his elbows clapped to his sides like a recruit's, and the set cheered him for it."
+- *Names go, particulars stay* is shown, not stated. The cooper's man asks for his name and is told the ridgepole again. "He had his voice this time." "Nobody … would have taken the other side" is cut.
+- *Overexplaining.* Cut: "plainly, in pieces"; "said neither"; "She had never in her life said a thing twice"; "as if she had not known what else to do with them"; "without looking back".
+- *Geography.* Front Street runs along the levee, so "a long way off" is cut, and the walk crosses the town ("up through the town and out along the fort road").
+- *The sailing.* "Prince Lot had asked him for the summer, and Elias had leave from the office until the autumn": a visit, not flight, with the reason still unsaid. "He knew how things stood at the mission", since Caleb saw the spring and not the winter. "Miss Merritt's water … read him by it." "'Not the clerk,' Elias said again." "holding the book clear of the wet" (chapter 23 cut "on his knee"). "A man at the rail."
+- *The Chronicler.* "the fifth anniversary"; "the thousands of it"; "until the Director came up" (the pronoun had nothing to refer to); the handbill's real charge, "called that word a claque's"; "when by then the credit was worth having" marks the reading as his.
+- *Caleb's band.* Long sentences split; "as if" and "which" thinned.
+- *Walk-ons.* Purdy is gaunt, in a shirt with the store's creases; the boatman shifts his quid; Lunde's sentence is split.
+
+**Declined or deferred.**
+- *Kohler is named* (Pass A 1.5). Brief §4's "Kohler and Broderick (not named …)" is read as C3's list of candidates for the rider. Kohler's two mentions are callbacks: the stone, and "Not the clerk". This is flagged to the author.
+- *The language of the oath* (Pass A 1.8). English stays implied; the Chilean swears in Spanish and nobody minds. Logged as an invention.
+- *"a man of twenty-seven"* stays: it is canon's own wording.
+- *"a half second"* stays (the brief's Q16).
+
+**Inventions to honor later.** The oath is read clause by clause to the last class of the day from a wagon bed, with Vallejo on a platform and the recorders' tables at the side. One of Elias's sentences is lost under a cough. Elias's words, as quoted in the court. The camps' handkerchief custom; Lunde ties it ("Now you are a lady. Somebody has to be."). Penberthy of the Mokelumne. Purdy of Bidwell's Bar and his mother's ring, for the Clay Street window. The tannery, the cooper's and the hotel roofs. Pruett has no first paper and is "for home this summer". Abigail's words on the walk home, which I-2 must quote as written; she asks *on the walk home from* the levee, so the voice sheet's I-2 register line "on the levee" must change at I-2's drafting. The Plutarch goes to Honolulu by hand. The instruction to Kohler (accounts close 30 June; fair copies for the Treasury and the bondholders' agent; Kohler signs every sheet, not the clerk).
+
+**For CR-108-R8 at the lock.**
+- L379's "hat in hand" becomes the hand half raised and put in a pocket.
+- L382's "an hour after thousands have called his name" becomes "the night thousands have called his name"; the record's turn is already changed.
+- Brief §4's off-page line on Kohler, if the author agrees.
+
+**Records.** The present lists add a man on a dray (wants the judge louder), Penberthy the Cornishman, the men with things to weigh, and the boatman (shifts his quid). Each tag was checked against the register. The levee's build says "across the coals". The walk home's build says "lamp", not "lantern". who-rode-ahead's turn reads "claims, accuses or disowns". Each record has an r2 note.
+
+**Lengths (target):**
+
+| Scene | Words | Target |
+|---|---|---|
+| the-court | 932 | 900 |
+| who-rode-ahead | 198 | 200 |
+| the-levee | 1,122 | 1,000 |
+| the-walk-home | 389 | 500 |
+| the-sailing | 468 | 400 |
+
+All are inside ±20%.
+
+**Checks.**
+- outline: 0 errors and the 3 expected warnings.
+- voice: every band in, for the section aggregate.
+- Walk-on caps: 0.
+- Canon lint clean.
+- No cross-section echoes in chapter 24.
+
+**Resume here:** G3 on chapter 24 (r2). On the author's word, Stage 5 and G4.
+

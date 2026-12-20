@@ -193,7 +193,7 @@ The cards in `chronicler.toml` carry the job, the question, the papers, the coll
 
 ### C3 · `who-rode-ahead` (200 words)
 
-- **The papers of 1 June** are read as eyewitness work of a crowd, written that night. They are good on the crowd and silent on its cause.
+- **The papers of Monday 2 June** (1 June 1851 was a Sunday) are read as eyewitness work of a crowd, written the day after. They are good on the crowd and silent on its cause.
 - **The handbill** is read as an accusation made a year later, naming no one.
 - **The fire companies' history** of the 1870s is read as a claim made when the credit was worth having; it is cited for the claim only.
 - **The recorders' circular** is read as officers clearing their offices: true, perhaps, of the offices.
