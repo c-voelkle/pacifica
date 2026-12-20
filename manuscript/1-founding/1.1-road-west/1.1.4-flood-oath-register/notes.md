@@ -8,7 +8,7 @@
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Chapter 23 (The Letter) passed G3 at r5 (20 December, 12:26): https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
-- Chapter 24 (The Oath) is at r3 after the author's notes of 13:24, and waits on his G3. Reading copy: https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
+- Chapter 24 (The Oath) is at r6: the author's r4 and r5 (pushed 21:21 and 21:27) and his decisions of 23:18 on the review. It waits on his G3. Reading copy: https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
 - Next: Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -1214,5 +1214,59 @@ All five notes are adopted.
 
 **Checks.** outline OK (0 errors, 3 expected warnings); voice bands all in; no cross-section echoes in chapter 24; walk-on caps 0; canon lint clean. The reading copy is updated in place and renamed r3: https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
 
-**Resume here:** G3 on chapter 24 (r3). On the author's word, Stage 5 and G4.
+**Resume here (superseded 21:27):** G3 on chapter 24 (r3).
+
+### Chapter 24, r3 → r5: the author's own revision (20 December, 21:21 and 21:27)
+
+The author pushed r4 and r5 to the branch himself.
+- **r4.** The court and the ownership speech are tightened ("Nobody gave you a country today … this Republic answers to nobody", and the election warning). The levee is made dignified: Elias doesn't clown, hands the handkerchief on, and stands openly at her shoulder. The walk home is rebuilt: the back way, Sister Lusk and Father's books, the front door, the bread pan, and "I'm only going to say it once". who-rode-ahead opens on the question of whether the crowd gathered by itself.
+- **r5.** In the sailing, the crossing at the bow rail, a single instruction, and Elias standing in the bow toward the heads.
+
+The records and notes were not updated at r4 or r5; that was done at r6.
+
+**The review (21:39).** I flagged:
+- the walk home against L382 and Abigail's sheet (an ask by hints, the Republic gone, the bread pan settling chapter 23);
+- the levee against chapter 9's Monterey dance (Taos elbows);
+- the Chronicler's new first sentence (a drawer-label opener; "over the President's");
+- in the court, the San Carlos font, the lost nouns and the doubled "as if … inspect";
+- the speech's "for their votes" and "Don't sell it cheap";
+- three nods;
+- three small items;
+- Elias's band, down to 7.9% of sentences over 40 words.
+
+### Chapter 24, r5 → r6: the author's decisions (20 December, 23:18)
+
+- **The walk home.** She asks plainly enough as it stands. "Give it up, Eli" is too offensive and shuts the talk down, and "Marry me" in the middle of the scene deflates the rest.
+  - The direct bread-pan exchange is cut. The hint comes on the way home instead: under the last lamp, a land agent's bills for American River lots, which she passes without turning her head.
+  - The Republic goes back in, after her ask: "The Republic isn't out of—" / "I didn't ask you about the Republic."
+  - "I'm only going to say it once, Eli" stays.
+- **The levee.** His elbows have never come in since Taos, "whatever the captain at Monterey had done with them". Nothing else from r4 is reverted. The three small items are fixed:
+  - "no window to stand back from" (chapter 22);
+  - "the town he had helped to make" cut;
+  - "the talk went on behind them", since "men from the boats" was three times.
+  Caleb almost fails to keep a straight face: "for the length of a turn it was a near thing, but he got his face back in order and danced on". This replaces the nod, and the r3 back turned, which was too cold for the moment.
+- **The Chronicler.** The first sentence stays.
+- **The court.** "as he had at San Carlos with Elias at the font" (the reader knows Caleb did not kneel); "said the words"; "his own oath"; "as if for inspection" cut; "so the new men will vote for them. Don't."
+
+**Mine, for the band.**
+- Elias's share of sentences over 40 words was 7.7%. The elbows sentence carries the captain clause.
+- At the gate, two sentences are merged ("which she had not done since the levee"). This also varies a cross-section echo, "for the first time".
+- "Stood at the back" is kept as a deliberate echo of 1.1.2's the-font.
+
+**Records.**
+- The walk home's synopsis, build and reveals are rewritten.
+- The levee's synopsis, the sailing's synopsis and turn, and every record's note are updated.
+- The teamster is gone from the levee's present list.
+- Abigail's voice sheet now carries the walk-home lines as written. The I-2 register test ("I asked him on the levee for the whole of him") is left for I-2's drafting.
+- For CR-108-R8 at the lock: brief §4's "I won't ask you twice" is now "I'm only going to say it once, Eli"; the record's "plainly and in pieces" is now "plainly enough".
+
+**Inventions to honor later (r4–r6).**
+- Elias's speech as it now stands: "Nobody gave you a country today …", "this Republic answers to nobody", and "Before the next election men will come round your camps asking you to cut the two years short so the new men will vote for them. Don't."
+- The land agent's bills on a Front Street shutter.
+- Abigail's walk-home lines, which I-2 must quote as written.
+- Elias stands openly at her shoulder at the levee, where the town can see.
+
+**Checks.** outline OK (0 errors and the 3 expected warnings); voice bands all in; walk-on caps 0; canon lint clean; the one cross-section echo is the deliberate "stood at the back".
+
+**Resume here:** G3 on chapter 24 (r6). On the author's word, Stage 5 and G4.
 
