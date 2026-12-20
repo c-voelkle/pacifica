@@ -5,7 +5,7 @@
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
-- Chapter 21 (Sonora) is at r2 after Pass A and Pass B and is with the author: https://claude.ai/artifact/W8C41h3d5cG3rFLtVtVqLo.
+- Chapter 21 (Sonora) is at r3 (Pass A, Pass B and the author's edits) and is with the author: https://claude.ai/artifact/W8C41h3d5cG3rFLtVtVqLo.
 - Next: chapters 22–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -664,4 +664,19 @@ Canon still owed for L359: the circuit trial, the families who leave and the mos
 
 The reading copy is "Pacifica 1.1.4 · Chapter 21 · Sonora (r2)": https://claude.ai/artifact/W8C41h3d5cG3rFLtVtVqLo (doc ebda09dc-a778-407e-a75e-9a85d4feed8c).
 
-**Resume here:** chapter 21 r2 is with the author; then chapter 22 (The Mission House), on his word.
+### Chapter 21, r2 → r3: the author's edits in the r2 doc (20 December 2026, 07:35)
+
+The author: "I made a couple of edits in the doc." Synced as made:
+- The jeer is now "There's the renegade!" The rest of it is carried by "since Frémont's trial" and by "whether he meant to shoot them too". The `renegade-dragoon` payoff stands, since L359's "jeers him as the renegade dragoon" is a description, not a quotation.
+- The Occupancy Act now "shows what August was about without mentioning it".
+- "No paper says whether he wanted it." is cut. The card's limit holds by silence, since nothing in the passage concludes whether he wanted the chair.
+
+**Checks on r3:**
+- outline: 0 errors.
+- Caleb in band.
+- The Chronicler's passage is 350 words exactly.
+- Its share of sentences under eight words is now 0, against the section's band of 6–14. That band is the section's, and C2 and C3 are still to come, so the author's cut stands.
+- Canon lint clean.
+- Walk-on caps: 0.
+
+**Resume here:** chapter 21 r3 is with the author; then chapter 22 (The Mission House), on his word.
