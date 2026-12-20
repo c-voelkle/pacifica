@@ -7,7 +7,7 @@
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
-- Chapter 23 (The Letter) is at r2 after Pass A and Pass B and is with the author.
+- Chapter 23 (The Letter) is at r2 after Pass A and Pass B and is with the author: https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
 - Next: chapter 24, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -1022,4 +1022,6 @@ The author: "I think the chapter is good now. You can proceed to chapter 23." (1
 - Canon lint clean.
 - Lengths: the-leave about 990, the-form about 295, the-letter about 865.
 
-**Resume here:** chapter 23 r2 goes to the author as a reading copy; then chapter 24 (The Oath), on his word.
+The reading copy is "Pacifica 1.1.4 · Chapter 23 · The Letter (r2)": https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D (doc 33109252-2f96-480b-b861-d8dbef97f5a0, body 25f869d2-4fd2).
+
+**Resume here:** chapter 23 r2 is with the author; then chapter 24 (The Oath), on his word.
