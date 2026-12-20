@@ -429,4 +429,22 @@ The repo is synced to the doc (draft r7; the r6 doc holds the same text). Checks
 - Cut a scene where its tone turns, rather than running on into repetition.
 - People Elias deals with get names.
 
-**Resume here:** the author's word on G3 for chapter 19, then chapter 20 (The Paper).
+**Resume here (superseded 05:41):** the author's word on G3 for chapter 19, then chapter 20 (The Paper).
+
+### G3 passed (author, 20 December 2026, 05:41)
+
+> "Chapter 19 passes with the last of the edits i just made. You can go ahead and draft chapter 20 next"
+
+The author's last edits in the r6 doc, synced as r8:
+- the dream's water is "a wide brown water";
+- the pistol on the roofs is cut;
+- the stove opens shorter, with an unnamed steersman; Ybarra and the sentence about the yard's boats and the column are cut;
+- the kitchen line is "since yesterday".
+
+L350's column ("a boat, a steersman and a list") is now left implicit. Ybarra no longer appears in the section.
+
+Checks: outline 0 errors; Elias 10.3% of sentences over forty words, mean 21.5; canon lint clean.
+
+Chapter 19 stands at r8, scenes drafted, until G4. The G3 notes recorded above bind chapters 20 to 24.
+
+**Resume here:** Stage 4 for chapter 20 (The Paper).
