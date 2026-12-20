@@ -8,7 +8,8 @@
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Chapter 23 (The Letter) passed G3 at r5 (20 December, 12:26): https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
-- Next: chapter 24, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
+- Chapter 24 (The Oath) is drafted at r1 and under review.
+- Next: Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
 
@@ -1082,4 +1083,52 @@ The reading copy matches and is renamed "(r5)".
 
 Chapter 23 stands at r5. The reading copy matches the repo.
 
-**Resume here:** chapter 24 (The Oath), drafting.
+## 20 December 2026, Stage 4, chapter 24 (The Oath)
+
+**Drafting packet additions** (PROCEDURE.md, Stage 4, item 1):
+- **First appearances:**
+  - *Marcus Vance*, through his brother's eyes. Caleb knows him by his shoulders. He was a lieutenant in the American army, fought for the Union in Mexico and so has no service to count, resigned when Caleb wrote (16-sutters-fort.md has the letter), landed in April and waited his time. He is to drill the police that summer.
+  - *The circuit judge* on a wagon bed.
+  - *Purdy of Bidwell's Bar* and his mother's ring.
+  - *A Cornishman from the Mokelumne.*
+  - *A teamster* who leads Caleb through the reel.
+  - *The ship's boatman.*
+- **Reminders:**
+  - *Halvor Lunde* (chapter 19), glossed as the hulk's ship-keeper whose name was first on the flood's list.
+  - *The knoll's bet* and the roofs (chapter 19).
+  - *El Ensayador* (chapter 18).
+  - *Caleb dancing at Monterey* in 1845 (09-sonoma.md).
+  - *Caleb at the back at San Carlos* (09-sonoma.md).
+  - *Kohler and his stone* (chapter 18).
+  - *The handbill and the boots* (chapter 23).
+  - *The gate by the crooked rail.*
+  - *The Plutarch's stitches.*
+  - *Prince Lot's letter.*
+- **Entry bridges:**
+  - *the-court*: Caleb at the back of the square.
+  - *who-rode-ahead*: the next morning's papers.
+  - *the-levee*: the night, on the crown of the new levee (research §2).
+  - *the-walk-home*: midnight, the mission's women gone ahead for the Sabbath (R6).
+  - *the-sailing*: down by the river boat the night before (R7). The ship is unnamed.
+- **Choices:**
+  - *The font's echo* is carried by another gesture, as the brief asked. Caleb, the Republic's since Olompali, finds his right hand half up with the front rank's and puts it in his pocket ("He held with this").
+  - *No lanterns* (the author's list): the fires on the levee and the boats' lights instead.
+  - *The figures:* "two years" only in Elias's mouth; "twenty-seven" is canon's.
+  - *`lycurgus-oath`* pays off by structure: the oath is sworn, and he goes, with the Plutarch handed up at the rail.
+  - *The pregnancy* is not hinted (I-2).
+
+**Drafted r1:**
+- `the-court`: about 860 words against 900.
+- `who-rode-ahead`: about 190 against 200.
+- `the-levee`: about 1,035 against 1,000.
+- `the-walk-home`: about 410 against 500.
+- `the-sailing`: about 480 against 400.
+
+**Checks on r1:**
+- outline: 0 errors, after the walk-on tags were re-cut.
+- Elias, Caleb and the Chronicler in band, after splitting four long Caleb sentences and lengthening one of the Chronicler's.
+- Section four-word repeats and cross-section echoes varied, sixteen in all.
+- Walk-on caps: 0.
+- Canon lint clean.
+
+**Resume here:** chapter 24, Pass A and Pass B on r1.
