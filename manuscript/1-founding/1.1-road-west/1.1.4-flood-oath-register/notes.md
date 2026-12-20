@@ -7,7 +7,7 @@
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
-- Chapter 23 (The Letter) is at r4 (Pass A, Pass B and the author's notes) and is with the author: https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
+- Chapter 23 (The Letter) is at r5 (Pass A, Pass B and the author's notes) and is with the author: https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
 - Next: chapter 24, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -1062,4 +1062,18 @@ The reading copy is edited to match and renamed "(r3)".
 
 The reading copy matches and is renamed "(r4)".
 
-**Resume here:** chapter 23 r4 is with the author; then chapter 24 (The Oath), on his word.
+### Chapter 23, r4 → r5: the author's three lines (20 December 2026, 12:23)
+
+All three were adopted as written:
+- **The pen.** "Elias blotted it, laid the sheet aside, and wiped the pen." Beside the blank copies, it shows he is done writing, and nothing says so.
+- **The house.** "oaks enough to shade a house", and "he thought he could run the lines in an afternoon". For a half-second he sees a house, not only a survey. The farm is still never said.
+- **The letter.** "He would have been hard put to say what to call it, if she had asked" is cut, and the letter goes into the pocket and "said nothing about it" in one sentence. "She did not ask" now answers his silence, not his thought.
+
+**Checks on r5:**
+- outline: 0 errors.
+- Voices in band.
+- No new echoes.
+
+The reading copy matches and is renamed "(r5)".
+
+**Resume here:** chapter 23 r5 is with the author; then chapter 24 (The Oath), on his word.
