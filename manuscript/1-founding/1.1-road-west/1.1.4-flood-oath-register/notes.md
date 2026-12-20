@@ -5,7 +5,7 @@
 - G1 passed 19 December, G2 passed 19 December, Stage 3 decisions R1–R7 approved 19 December.
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
-- Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
+- Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Next: chapters 22–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -742,5 +742,9 @@ The night before and the print are now in the Sonorans' store by the church. Cal
 The stray comma after "anybody's" is removed. The r5 doc carries both changes and is retitled r7.
 
 Checks: outline 0 errors; Caleb in band.
+
+### Chapter 21, r7 → r8: the print as background (author, 20 December 2026, 08:40)
+
+The author: "I don't want to bloat the paragraph unduly and I want the print to exist simply as background, not as its own sentence." The Pell paragraph is back to three sentences. The print is now a phrase in the sentence about Dorsey's entries: "taking entries under a San Francisco print of Olompali that had Elias drawn at the head of the lancers, the way the shops sold it". The doc is retitled r8.
 
 **Resume here:** chapter 22 (The Mission House), on the author's word.
