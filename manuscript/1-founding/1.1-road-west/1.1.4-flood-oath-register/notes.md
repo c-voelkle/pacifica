@@ -7,7 +7,7 @@
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
-- Chapter 23 (The Letter) is at r5 (Pass A, Pass B and the author's notes) and is with the author: https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
+- Chapter 23 (The Letter) passed G3 at r5 (20 December, 12:26): https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
 - Next: chapter 24, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -1076,4 +1076,10 @@ All three were adopted as written:
 
 The reading copy matches and is renamed "(r5)".
 
-**Resume here:** chapter 23 r5 is with the author; then chapter 24 (The Oath), on his word.
+### Chapter 23 passes G3 (author, 20 December 2026, 12:26)
+
+> "Ok chapter 23 is good. You can proceed to draft ch 24"
+
+Chapter 23 stands at r5. The reading copy matches the repo.
+
+**Resume here:** chapter 24 (The Oath), drafting.
