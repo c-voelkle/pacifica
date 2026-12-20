@@ -6,7 +6,7 @@
 - Chapter 19 (The Flood) passed G3 on 20 December at r8.
 - Chapter 20 (The Paper) is at r4 (Pass A, Pass B, an outside review and the author's edits) and is with the author: https://claude.ai/artifact/9TbUgGEeLyg9mKnQQnUxSM.
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
-- Chapter 22 (The Mission House) is at r4 (Pass A, Pass B, the author's notes and edits, a new joke) and is with the author: https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
+- Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Next: chapters 23–24 in turn, then Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
@@ -898,4 +898,11 @@ The reading copy (r2 doc) is edited to match.
 - Walk-on caps: 0.
 - Canon lint clean.
 
-**Resume here:** chapter 22 r4 is with the author; then chapter 23 (The Letter), on his word.
+**The author's last edit (11:06), synced:**
+- He stands too, by the hearth, "meaning to go".
+- She is turning the wick down when he crosses to her and puts his hand over hers on the lamp, "so that the flame stayed low and did not go out".
+- The turn is Elias's move, and it is still unspoken.
+
+**Chapter 22 passes G3** at r4 (author, 20 December 2026, 11:06: "I think the chapter is good now"). The reading copy is renamed "(r4)" and matches the repo.
+
+**Resume here:** chapter 23 (The Letter), drafting.
