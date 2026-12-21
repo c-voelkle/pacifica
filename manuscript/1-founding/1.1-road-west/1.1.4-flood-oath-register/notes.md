@@ -1288,3 +1288,71 @@ The author: "I'd say we're ready for stage 5." Chapter 24 passes at r6, and with
 - The only four-word phrase 1.1.4 adds across sections is "stood at the back", the deliberate echo of 1.1.2's the-font.
 - No new formula goes into `tics.toml`.
 
+**Reviews in fresh contexts.** The packets were in /home/claude/s5, with no drafting notes and no build lines:
+- Pass A over the whole section, with the records and the author's binding decisions;
+- Pass B, the blind reader: 1.1.3 in full, a name index for chapters 1 to 12, then chapters 19 to 24 as one section;
+- a fact audit against research.md, canon and the earlier text, with web checks;
+- the Chronicler referee, with the cards, the finding aid and `chronicler.py audit`.
+
+No reviewer found a canon break in the POV prose. The two reviews' MUST items are in the Chronicler passages and the walk home's opener.
+
+**Applied (one consolidated list; each scene's record carries a "Stage 5 (21 Dec)" note).**
+- *Canon and facts:*
+  - the-summer has "vested titles" (L363) and its finding-aid entry matches.
+  - The accession men's own charge (L356), read for what they quote.
+  - "nobody offered him the chair again" is cut from the 1850 letter, which could not know it.
+  - de la Guerra went "to Washington for the Republic" (ch 13).
+  - "its term out with the old year" is cut (L309: six months).
+  - Vallejo signed "as soon as he came in" (inaugurated in the autumn).
+  - The river boat's hour: an 1850 *Sacramento Transcript* item (4 May 1850) has the down boat boarding at two in the afternoon, with supper aboard before San Francisco. So: ch 20 "as it came in … by the next night"; ch 22 "into the bay by the next evening"; ch 24 "on the San Francisco boat the day before".
+  - "bullwhip" (first recorded 1852) becomes "a teamster's whip".
+  - "a Wesley hymn"; "the Mexican War".
+- *The unsaid:*
+  - "a chain and a man" (a returning reader would see the child in "a boy").
+  - The recorders' circular covers the districts' mounted police, so the omission no longer points at Caleb's men.
+  - "nobody offered him the chair again" also spoiled the calling in May.
+- *The Chronicler:*
+  - who-rode-ahead keeps the author's first sentence, with the waiver on the card. "his name, which it called in English and in Spanish" replaces "the two names", which read as the Director's and the President's after it. The false puzzle "happened to be in town on the same Saturday" goes (the men were in town to swear), as do "Later, every party found a use for one" and the plural fire companies.
+  - the-form: "the Director" throughout; its third paragraph opens on the government that sent the form; the counties' reason; "Native".
+  - the-summer: the sheriff "says less"; Pico was leaving the presidency; "Whatever grievance he had"; the register "opens and confirms"; the Land Fund glossed.
+  - Two quotations are catalogued: the treaty's line and Pico's sentence. The finding aid is amended for the riot return, the recorders, the papers, the handbill, Pico and the refusal.
+- *The rules:*
+  - the-walk-home opened on its entry bridge. It now opens on the land agent's bills, and the women going ahead is its second sentence.
+  - "By noon" becomes "The boat had in it now".
+  - The levee's "Later," becomes "When the fires had burned down".
+- *Clarity and reminders:*
+  - godfather Alvarado's; Pruett "who had been with him on the Jornada"; Pablo de la Guerra; Sister Lusk "from the congregation"; Stockton "the landing on the San Joaquin".
+  - "after Elias's voice"; "the steersman took the board"; Pruett's appositive; "That night Caleb made his fire".
+- *Echoes:*
+  - Sutter's dinner simile.
+  - "half knew" (the grave).
+  - Two habit formulas.
+  - Castro's sword off his knees.
+  - The thread's close without the coat (three chapters closed on his coat).
+  - Lunde's untranslated line and the men's laugh ("swore at him in Norwegian, as he had in the boat").
+  - "He had never taken out his first paper" (told in ch 20).
+  - The sailing's recap of ch 23, cut to the water at the gate.
+  - "laid the difference" (a watch word).
+  - "worked Lunde's knot loose".
+- *Records:*
+  - the-grave's turn and synopsis (she gives him the water and the fence and keeps the wish); the-committee's synopsis notes L356's reason left implicit; the-form's "no Caleb" cut; the-meeting, the-stove and the-summer synopses; the-meeting's walk-on tag; the sailing's mentioned line.
+  - Drafts bumped: ch 19 r9, 20 r5, 21 r9, 22 r5, 23 r6, 24 r7.
+- *Band:* Elias's share of sentences over 40 words fell to 7.7% after the cuts. "nobody was allowed to stand out of it, not even the Director" and one walk-home sentence are merged. The Chronicler's 17.1% over forty is brought back by splitting the Occupancy Act's sentence. All bands are in.
+- *Brief and voice:* the brief's cast table gives Tumu "before 1807" (locked ch 13: "past forty" in 1847). The voice sheet's I-2 register line now reads "on the way home from the levee".
+
+**Not taken, with reasons.**
+- "the corner of her mouth", "They meant it tonight", "Elbows in, Eli" unattributed, her "Mr. Vance": the author's decisions.
+- Pass B's "the House": not in the prose; the records' "House" is left.
+- The chairs rocking three times: setup, use and payoff in one scene.
+- Caleb seeing the flood stain: the tailboard shows it.
+- The deathbed fence: it squares with Abigail's papers as her coded version, which is the design.
+- Prince Lot's gloss: his letter reminds the reader.
+- ch 22's POV anchor in the fourth paragraph: three short lines of dialogue, approved at G3.
+- "the one pressed thing in Sacramento": the walk-on's joke, a different sense from ch 19's "one thing".
+- Restoring L356's reason in the prose (Pass A option A): ch 20 left it implicit at G3, and the record now says so.
+- The Chronicler's papers in play: the sheriff's return and the member's letter are read on the page. Moving them into `docs` puts the-summer over its paper budget, so it is a G4 item.
+
+**To the author on the G4 sheet.** The canon amendment CR-108-R8; the walk home's new opener; who-rode-ahead's second and fourth sentences; the chair; the ending (whether Elias is seen to choose to go); who keeps the office while he is away; "the gate stayed shut"; "the moon and the two stars"; "Ma's peaches won't pick themselves"; Elias's office and the purse; the paper budget.
+
+**Resume here:** G4. The author reads the section in the G4 doc and decides the sheet. Then the lock and CR-108-R8.
+

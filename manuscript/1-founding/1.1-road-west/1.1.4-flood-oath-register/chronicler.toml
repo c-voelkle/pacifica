@@ -52,6 +52,7 @@ exemplars = ["the-gazette"]
 note = "C2, decided at G1 (author). The old question asked what and who, against chronicler_craft.md's one why or how about choices people made. L373, L376; CR-033 (homelands inalienable, leased only through the Republic); CR-076 (the spirits article)."
 
 [card.who-rode-ahead]
+waive_note = "Author, 20 December 2026, 23:18: the first sentence states the passage's question and is balanced for effect; it stays ('leave it in'), against the opener rule."
 job = "compression"
 question = "Why did later factions each claim, or accuse, a hand in who rode through the camps before 31 May, when no paper of 1851 names a single rider?"
 lens = "opposing-forces"

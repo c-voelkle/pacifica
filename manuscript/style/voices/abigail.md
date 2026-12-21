@@ -127,7 +127,7 @@ The house rules for interchapters hold: first person, told from inside the days 
 
 > I knew it the second week in July, at the washtub, and I finished the wash. There was a shirt of his in it that he had left on the nail behind the kitchen door. I wrung it out with the rest and hung it on the line with the boarders' things, and when the Bradley boy came along the fence asking whose it was, I said a boarder's. That was true enough. In the afternoon I sat down to the mending and could not thread the needle. I have threaded one in the dark since I was eight years old. I put it down. I went out and stood in the yard until the light went. A body can stand a long time in a yard. Then I came in, lit the lamp, and threaded it the first time.
 >
-> He will not hear it from me. I have turned it every way and that is how it stays. I asked him on the levee for the whole of him, and he went to sea, and I will not take the rest of him in by the back door.
+> He will not hear it from me. I have turned it every way and that is how it stays. I asked him on the way home from the levee for the whole of him, and he went to sea, and I will not take the rest of him in by the back door.
 
 What carries over from register A: the hands (the wash, the needle); the household clock (wash day, until the light went); the dry line on herself ("A body can stand a long time in a yard"); the step back to work (the needle threaded); the verdict ("He will not hear it from me"); and pride against obligation ("by the back door", which echoes the winter's discretion). "That was true enough" is the trimmed edge of constant 2: the shirt is his, and she has decided what to call it.
 

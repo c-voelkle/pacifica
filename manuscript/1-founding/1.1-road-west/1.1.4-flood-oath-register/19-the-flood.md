@@ -5,7 +5,7 @@ turn = """The one house where he is nobody's Director is the one that saves him 
 canon = ["CR-022", "CR-109", "CR-111", "CR-108-R7"]
 mode = "pov"
 mode_note = "All Elias: the warm house and the flood are what he sees from the fence, the boat and the stove; nothing in the chapter needs the record."
-draft = "r8"
+draft = "r9"
 +++
 § the-fence · elias · 1850-01-06
 <!--
@@ -18,13 +18,13 @@ build: Enters on her voice from the door and the rail going in crooked. Particul
 unsaid: what she wants of him
 weight: scene
 target: 550
-note: G1 Q2: open warm, not on the water. L345 enacted (the plate, too thin, the fence badly mended; "what she wants of him she does not say yet"). Abigail's dialogue: voice sheet §4 (the trap at the fence; "Father's prayed for a man to mend that fence since September"; "The laborer is worthy of his hire"). Her looks and his eye: brief §4 (*Abigail, as Elias sees her*); she is never drawn as old (author, 18 Dec). Merritt's nose: locked in 1.1.1 (`merritts-room`); "Mr. Merritt" in Elias's mouth, "Brother Merritt" from the boarders, "Father" from her; "Brother Pruett" from her (§7 pins). Pruett is a person here, a Methodist saddler going home to his mother (L348), easy with Elias without being close. Stage 3 (R2, R3, approved 19 Dec): 6 January 1850 was a dry Sunday; the mission house stands on the rise, a mile back from the river, its chapel down in the low town on Sutter's lot. G3 (author, 19 Dec, 23:11): nobody sees the flood coming, so the river is not talked of at the table, there is no daybook of heights and no standing water in the view, and the far post leans where the hogs scratch. The water of Christmas had gone down after New Year's (Bancroft VI, p. 453) and the town had stopped thinking of it. Pruett's loaded wagons and the corner lot on Second pay off in the-boats.
+note: G1 Q2: open warm, not on the water. L345 enacted (the plate, too thin, the fence badly mended; "what she wants of him she does not say yet"). Abigail's dialogue: voice sheet §4 (the trap at the fence; "Father's prayed for a man to mend that fence since September"; "The laborer is worthy of his hire"). Her looks and his eye: brief §4 (*Abigail, as Elias sees her*); she is never drawn as old (author, 18 Dec). Merritt's nose: locked in 1.1.1 (`merritts-room`); "Mr. Merritt" in Elias's mouth, "Brother Merritt" from the boarders, "Father" from her; "Brother Pruett" from her (§7 pins). Pruett is a person here, a Methodist saddler going home to his mother (L348), easy with Elias without being close. Stage 3 (R2, R3, approved 19 Dec): 6 January 1850 was a dry Sunday; the mission house stands on the rise, a mile back from the river, its chapel down in the low town on Sutter's lot. G3 (author, 19 Dec, 23:11): nobody sees the flood coming, so the river is not talked of at the table, there is no daybook of heights and no standing water in the view, and the far post leans where the hogs scratch. The water of Christmas had gone down after New Year's (Bancroft VI, p. 453) and the town had stopped thinking of it. Pruett's loaded wagons and the corner lot on Second pay off in the-boats. Stage 5 (21 Dec): godfather Alvarado's; Pruett glossed "who had been with him on the Jornada" (Pass B).
 status: drafted
 -->
 
 "Did you measure that rail before you cut it?"
 
-Elias took the nail out of his teeth. He had the rail against the far post with his knee, and it ran uphill toward the road. Abigail was in the door of the house her father's Methodists had put up on the fort road in the autumn, with flour to her wrists. She had come up from the chapel ahead of the others to see to the dinner. He came up most Sundays now, since the night on his step, at the hour when the house was at chapel. They had their church and he had his godfather's, which he did not go to either, and he had meant to be done before any of them got back.
+Elias took the nail out of his teeth. He had the rail against the far post with his knee, and it ran uphill toward the road. Abigail was in the door of the house her father's Methodists had put up on the fort road in the autumn, with flour to her wrists. She had come up from the chapel ahead of the others to see to the dinner. He came up most Sundays now, since the night on his step, at the hour when the house was at chapel. They had their church and he had his godfather Alvarado's, which he did not go to either, and he had meant to be done before any of them got back.
 
 "Yes," he said.
 
@@ -46,7 +46,7 @@ The fork got no further. Merritt was saying grace at the head of the table, with
 
 "It healed about as straight as your rail," Abigail said, setting the potatoes down at his elbow.
 
-Pruett sat at the foot among the boarders with his hands, cracked across the knuckles, folded on the cloth. In the spring he had come out by the Gila road on a letter of Caleb's, and he boarded here when he was in town. When the amen let him go he nodded up the table at Elias, and Elias nodded back.
+Pruett, who had been with him on the Jornada, sat at the foot among the boarders with his hands, cracked across the knuckles, folded on the cloth. In the spring he had come out by the Gila road on a letter of Caleb's, and he boarded here when he was in town. When the amen let him go he nodded up the table at Elias, and Elias nodded back.
 
 "Brother Merritt," said a boarder who sold hardware on J Street, "they're asking four thousand for the corner lot on Second. Four thousand. By summer it'll be ten."
 
@@ -67,7 +67,7 @@ build: Enters on the dream, and the man shouting in the street that the river is
 unsaid: that he cannot swim
 weight: set-piece
 target: 1600
-note: L350 (four-fifths under water; the Carquinez boats; three days in a boat; the list with the roof each came from). G3 (author, 19 Dec, 23:11): r3 was "too orderly … more like a city official's report"; the flood must be genuinely unexpected and chaotic, with "Joseph Conrad riot energy". So the scene opens in the dark on the night of the 9th, and L350's column ("a boat, a steersman and a list") is built out of the chaos: the list on the second morning; by the third night the boats have steersmen (the-stove, left implicit). G3 (author, 20 Dec, 05:02): r5 grew repetitive; the scene now ends on the parrot, which changes the tone, and the-knoll opens at Sutter's carts; the corner of Second Street (Elias over the side) and the hospital stairs are cut; the Norwegian is named, Halvor Lunde, in a scene about getting people's names. The author's own edits (r5 doc): the opening dream, "pies from", "shouted at him", the fight for a place on the already full boat (the two let go), "Merritt and the rest", and the woman's payoff on the knoll cut. Historical: the water had gone down after 1 January; the storm began on the 8th; four-fifths of the town was under water on the night of the 9th; the City Hotel's second story was entered from boats; a steamer passed up the streets; boats hired at $30 an hour (Bancroft VI, p. 453); the hulks made fast to the trees, ships' galleys hauled ashore as shops (Taylor, ch. XXI); a Methodist chapel swept from its foundations (R3). "Men who will shoot at each other in August" is canon's knowledge, not the POV's, and stays off the page; the agent and the squatter quarrel instead. Names written down with their particulars are the section's hidden spine (brief §1). "The bank", not the levee (§7 pins).
+note: L350 (four-fifths under water; the Carquinez boats; three days in a boat; the list with the roof each came from). G3 (author, 19 Dec, 23:11): r3 was "too orderly … more like a city official's report"; the flood must be genuinely unexpected and chaotic, with "Joseph Conrad riot energy". So the scene opens in the dark on the night of the 9th, and L350's column ("a boat, a steersman and a list") is built out of the chaos: the list on the second morning; by the third night the boats have steersmen (the-stove, left implicit). G3 (author, 20 Dec, 05:02): r5 grew repetitive; the scene now ends on the parrot, which changes the tone, and the-knoll opens at Sutter's carts; the corner of Second Street (Elias over the side) and the hospital stairs are cut; the Norwegian is named, Halvor Lunde, in a scene about getting people's names. The author's own edits (r5 doc): the opening dream, "pies from", "shouted at him", the fight for a place on the already full boat (the two let go), "Merritt and the rest", and the woman's payoff on the knoll cut. Historical: the water had gone down after 1 January; the storm began on the 8th; four-fifths of the town was under water on the night of the 9th; the City Hotel's second story was entered from boats; a steamer passed up the streets; boats hired at $30 an hour (Bancroft VI, p. 453); the hulks made fast to the trees, ships' galleys hauled ashore as shops (Taylor, ch. XXI); a Methodist chapel swept from its foundations (R3). "Men who will shoot at each other in August" is canon's knowledge, not the POV's, and stays off the page; the agent and the squatter quarrel instead. Names written down with their particulars are the section's hidden spine (brief §1). "The bank", not the levee (§7 pins). Stage 5 (21 Dec): "The boat had in it now" for "By noon" (no clock in a paragraph opener; Pass A).
 status: drafted
 -->
 
@@ -99,7 +99,7 @@ Later in the morning a river steamer came up J Street with her whistle going, an
 
 A whaleboat went past them with its oars going and a man in the stern, wrapped in something shaggy against the cold, calling his price up at the roofs: thirty dollars the hour. Somebody astride a shed called back that he had not got thirty dollars. The whaleboat went on, and Lunde put his bow against the shed. At the City Hotel they took people out of the windows of the second story, a woman first, throwing her shoes into the boat ahead of her, then a man who would not leave until he had handed down a clock.
 
-By noon the boat had in it an agent for the men who held the town lots under Sutter's grant, his deeds saved in a japanned case and his coat not, and facing him across the thwart, with a wet dog between his feet, a squatter off a cabin on one of the agent's lots. Elias had both their names in a drawer at the Mines office, on opposite sides of the same petition to the Assembly, and he wrote them down one under the other. The squatter told the agent that the lot was the river's now, and the agent said the river had no title to it. A Sonoran grandmother behind them had a parrot's cage on her knees, which was all she had brought off, and the parrot called the dog a name that made the squatter laugh.
+The boat had in it now an agent for the men who held the town lots under Sutter's grant, his deeds saved in a japanned case and his coat not, and facing him across the thwart, with a wet dog between his feet, a squatter off a cabin on one of the agent's lots. Elias had both their names in a drawer at the Mines office, on opposite sides of the same petition to the Assembly, and he wrote them down one under the other. The squatter told the agent that the lot was the river's now, and the agent said the river had no title to it. A Sonoran grandmother behind them had a parrot's cage on her knees, which was all she had brought off, and the parrot called the dog a name that made the squatter laugh.
 
 § the-knoll · elias · 1850-01-10
 <!--
@@ -112,7 +112,7 @@ build: Enters on the fevered man begging his pardon as Elias lifts him into Sutt
 unsaid: that the town likes him
 weight: scene
 target: 750
-note: L350 ("Pruett, who has lost two wagons to the water, crews one of the boats"; Sutter opens his fort; the lists posted at the fort and on the knoll; "He is no boatman, the rivermen say so, and by the second day he has no voice"; the bet on the roofs; "He gets most of them and pays for the rest"). G3 (author, 20 Dec, 05:02): the cut from the-boats comes after the parrot, and this scene opens where they pull up to Sutter's carts; the hospital is the one fevered man in the cart; "no boatman" moves to the knoll, said by the riverman who pockets Elias's silver. G1 Q3: the knoll on the second night, the stove the third. Q17: Sutter one beat (CR-109 D-34).
+note: L350 ("Pruett, who has lost two wagons to the water, crews one of the boats"; Sutter opens his fort; the lists posted at the fort and on the knoll; "He is no boatman, the rivermen say so, and by the second day he has no voice"; the bet on the roofs; "He gets most of them and pays for the rest"). G3 (author, 20 Dec, 05:02): the cut from the-boats comes after the parrot, and this scene opens where they pull up to Sutter's carts; the hospital is the one fevered man in the cart; "no boatman" moves to the knoll, said by the riverman who pockets Elias's silver. G1 Q3: the knoll on the second night, the stove the third. Q17: Sutter one beat (CR-109 D-34). Stage 5 (21 Dec): Sutter's "as if each of them had come to dinner" cut beside "You bring me guests" (Pass A, Pass B).
 status: drafted
 -->
 
@@ -120,7 +120,7 @@ status: drafted
 
 Pruett's borrowed skiff came in behind them with more of the sick laid in its bottom and Pruett in the bow with a boathook. He had lost both his wagons in the night, loaded, out of a yard down by the slough, and he said only that they would fetch up somewhere downriver and he would know them by his name on the tailboards. Then he pushed off and went back for more.
 
-Elias walked the last mile beside the carts. At the top of the road Sutter stood in his gate. He had opened it to whoever came, and the yard behind him was full of people and bundles and a mule and somebody's piano, and he took each sick man's hand as the man was lifted down, as if each of them had come to dinner.
+Elias walked the last mile beside the carts. At the top of the road Sutter stood in his gate. He had opened it to whoever came, and the yard behind him was full of people and bundles and a mule and somebody's piano, and he took each sick man's hand as the man was lifted down.
 
 "Mr. Thorne," he said. "You bring me guests."
 
@@ -141,13 +141,13 @@ They had kept one man back for the last. He was grinning, and he wore a buffalo 
 where: the mission house kitchen, Sacramento
 present: CT-ELIAS, CT-PASTOR-DAUGHTER, a steersman (relieves the Director of his list), the mission's women
 turn: The one person who saw him come back from the river takes him off the boat line and makes him sleep.
-synopsis: On the third night she comes down to the landing, takes him out of the line, wet to the neck and shaking, and walks him to the mission's stove. She calls him a fool for going into water he cannot swim in, and she has his wet coat off before he can answer. She sits him by the stove in his wet clothes, tells him she will tie him to her father's chair if he goes back out, and he sleeps.
+synopsis: On the third night she comes down to the last boat below the rise, takes him out of the line, wet to the neck and shaking, and walks him to the mission's stove. She calls him a fool for going into water he cannot swim in, and she has his wet coat off before he can answer. She sits him by the stove in his wet clothes, tells him she will tie him to her father's chair if he goes back out, and he sleeps.
 reveals: character: the girl who stood over his plate at fifteen will not let him back into water he cannot swim in
 build: Enters on her hand on his sleeve at the landing, in the lantern light, and his whisper that the boats need him. Particulars: his coat in her hands; the stove's door open for the heat; "You're a fool. You can't swim, you never could". Stops on him asleep by the stove before she has finished the threat, his coat steaming on the chair back.
 unsaid: Reuben
 weight: scene
 target: 550
-note: L350 ("she pulls him out of the boat line to her stove"; "He sleeps"). G1 Q4: the fear is defied, not cured; the prose never names the Arkansas or his father, and her line is the only one that touches it, said as the girl who saw him come back from the river. Her motherly peak, once (voice sheet §4: the stove sample). By the third night the boats have steersmen and the steersmen have boards: L350's column, left implicit (author's edit, 20 Dec: the sentence naming it and Ybarra cut). She keeps the mission's kitchen in the flood, not its list (storyline over CR-109 A2.6). He is sat by the stove, not in her father's chair: asleep in that chair is the letter's beat (L366), when Merritt is dead. Here the chair is only her threat, said while he is alive to help (voice sheet §4: "and he'll help me"), which the letter will remember. The boots belong to the letter and the walk home. Ends the chapter.
+note: L350 ("she pulls him out of the boat line to her stove"; "He sleeps"). G1 Q4: the fear is defied, not cured; the prose never names the Arkansas or his father, and her line is the only one that touches it, said as the girl who saw him come back from the river. Her motherly peak, once (voice sheet §4: the stove sample). By the third night the boats have steersmen and the steersmen have boards: L350's column, left implicit (author's edit, 20 Dec: the sentence naming it and Ybarra cut). She keeps the mission's kitchen in the flood, not its list (storyline over CR-109 A2.6). He is sat by the stove, not in her father's chair: asleep in that chair is the letter's beat (L366), when Merritt is dead. Here the chair is only her threat, said while he is alive to help (voice sheet §4: "and he'll help me"), which the letter will remember. The boots belong to the letter and the walk home. Ends the chapter. Stage 5 (21 Dec): "the steersman took the board" (Pass B); synopsis: the last boat below the rise.
 status: drafted
 -->
 
@@ -155,7 +155,7 @@ Somebody had Elias by the sleeve, and would not let go of it. He was at the bow 
 
 "They're waiting on me," he whispered.
 
-"They've had you since Wednesday," she said. "Tonight they can have Brother Pruett." She said it to the steersman as much as to him, and he took the board out from under Elias's arm and kept it.
+"They've had you since Wednesday," she said. "Tonight they can have Brother Pruett." She said it to the steersman as much as to him, and the steersman took the board out from under Elias's arm and kept it.
 
 She walked him up from the water by the elbow, as though he might turn round and go back down into it, and had his coat off him in the mission's kitchen door. His fingers would not manage the buttons, and she put them aside and undid the coat herself and held it out from her by the collar. It was wet through and twice its weight.
 

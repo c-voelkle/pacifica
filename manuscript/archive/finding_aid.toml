@@ -1413,12 +1413,16 @@ standing = "in-world"
 date = "1850-09"
 creator = "Pío Pico, to his brother Andrés, to be read to the rancheros of the south (G2)"
 audience = "his rancheros in the south, who asked why the south should leave the Republic's money with a northerner's godson"
-agenda = "to tell the south why a Director with no country of his own to favour is safer to it than a rival with a region"
+agenda = "to tell the south, as he was leaving the presidency to Vallejo, why a Director with no country of his own to favour is safer to it than a rival with a region"
 says = "The Director has no country of his own to favour: a treasurer with no region is safer than a rival with one."
 omits = "Whether Pico himself was asked."
 credibility = "a politician to his own constituents; the sentence is his and is not disputed"
 held = "the Pico family papers (G2)"
 canon = ["L361", "CR-112"]
+
+[[doc.quote]]
+text = "a treasurer with no region is safer than a rival with one"
+first = "21-sonora.md, the-summer"
 
 [[doc]]
 id = "assembly-journal-1850"
@@ -1446,7 +1450,7 @@ date = "1850-08"
 creator = "the sheriff of Sacramento"
 audience = "the county court and the Republic"
 agenda = "to show the court that the titles were defended by law"
-says = "Squatters came at the confirmed titles; the sheriff and the militia defended them; blood was shed."
+says = "Squatters came in arms at the vested titles; the sheriff and the militia held them; blood was shed."
 omits = "The squatters' case, and the number of the dead (Stage 3)."
 credibility = "the officer who did it, reporting what he did; reliable on the order of events, interested on their justice"
 held = "the Republic's records, read in the Thalassia Archive (G2)"
@@ -1464,11 +1468,15 @@ creator = "the Republic's commissioners and the Mokelumne council; read in Spani
 audience = "the council and the Republic"
 agenda = "to fix the Cosumnes tract as the nation's homeland, inalienable and leased only through the Republic"
 says = "The Cosumnes tract, about 190 square miles; annuities in goods, never in spirits; members competent witnesses; a flume or road across the reserve a lease the Republic grants at a fixed royalty into the nation's account. On this copy alone, one line written in by hand on the printed form (G2, author): \"No lease shall be granted across the tract without the nation's leave, given in council.\""
-omits = "Why the leave is in this copy and no other."
+omits = "Why the leave is in this copy and no other. The line is in the Director's hand (the leave scene, 1.1.4 ch. 23)."
 credibility = "the instrument itself"
 held = "the Republic's treaty roll, read in the Thalassia Archive (G2)"
 canon = ["L376", "CR-108 §A6", "CR-033", "CR-076", "CR-097"]
 note = "The line is in ink on the printed form; the seventeen others are clean print (C2's image). \"Given in council\" means no single headman can grant the leave privately; \"the nation's leave\" answers Tumu's \"the money is the nation's, but the leave was promised\" (L376)."
+
+[[doc.quote]]
+text = "No lease shall be granted across the tract without the nation's leave, given in council."
+first = "23-the-letter.md, the-leave and the-form"
 
 [[doc]]
 id = "commissioners-returns-1851"
@@ -1496,7 +1504,7 @@ date = "1851"
 creator = "the government, on the Director's figures"
 audience = "the counties that raised the companies"
 agenda = "to refuse the counties' war without a quarrel, on the cost"
-says = "The Republic will not pay volunteer companies against Native villages; it sends commissioners."
+says = "The Republic will not pay the counties' volunteer companies against the Native villages, asked for the safety of the camps: every expedition would be paid from its own treasury, and a militia that made its own war would be a private army; it sends commissioners."
 omits = "Any word on what the commissioners would offer the nations instead."
 credibility = "the government's own letter; its reason is its figures, and the figures are the Director's"
 held = "the government's letter-books, read in the Thalassia Archive (G2)"
@@ -1505,14 +1513,14 @@ canon = ["L373"]
 [[doc]]
 id = "sacramento-papers-june-1851"
 title = "the Sacramento newspapers' accounts of 31 May 1851"
-aliases = ["the Sacramento papers of 2 June 1851", "the two Sacramento papers", "the papers of 2 June"]
+aliases = ["the Sacramento papers of 2 June 1851", "the two Sacramento papers", "the papers of 2 June", "Sacramento's papers"]
 kind = "periodical"
 standing = "analogue"
 date = "1851-06-02"
 creator = "Sacramento's two newspapers, unnamed in the prose (G2: two, as canon has the town, L366)"
 audience = "the town and the camps"
 agenda = "to report the day"
-says = "The oath sworn in the open by thousands; the crowd calling the Director's name until he came up; no rider named, and nothing of what was said in the camps that week."
+says = "The oath sworn in the open by thousands; the crowd calling the Director's name, in English and in Spanish, until he came up; no rider named, and nothing of what was said in the camps that week."
 omits = "Who brought the camps down to swear."
 credibility = "eyewitness reporting of a crowd, printed on the Monday (1 June 1851 was a Sunday)"
 held = "(Stage 3)"
@@ -1522,7 +1530,7 @@ canon = ["L366", "L379"]
 [[doc]]
 id = "accession-handbill-claque-1852"
 title = "the accession men's handbill on the oath of 1851"
-aliases = ["the accession handbill of 1852", "the accession handbill", "the claque handbill"]
+aliases = ["the accession handbill of 1852", "the accession handbill", "the claque handbill", "the accession men's handbill"]
 kind = "periodical"
 standing = "in-world"
 date = "1852"
@@ -1555,15 +1563,15 @@ note = "Cited strictly for the retrospective claim; it previews nothing between 
 [[doc]]
 id = "recorders-denial-1852"
 title = "the district recorders' denial of any hand in the oath of 1851"
-aliases = ["the recorders' denial", "the recorders' circular"]
+aliases = ["the recorders' denial", "the recorders' circular", "a circular of 1852"]
 kind = "letter"
 standing = "in-world"
 date = "1852"
 creator = "the district recorders, in a circular of 1852 answering the accession handbill (G2)"
 audience = "the government and the papers"
 agenda = "to keep the recorders' tables out of politics"
-says = "No recorder or clerk of the Republic went through the camps that week, or said what the Director would do."
-omits = ""
+says = "No recorder, clerk or mounted policeman of the districts went through the camps that week, or said what the Director would do."
+omits = "Who did go; any office but the districts' own."
 credibility = "officers clearing their offices; true, perhaps, of the offices"
 held = "the Republic's records, read in the Thalassia Archive (G2)"
 canon = ["L379", "CR-111 §A0 (no office tells a tall tale)"]
