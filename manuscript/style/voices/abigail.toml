@@ -1,6 +1,7 @@
 # Abigail Merritt in the point-of-view layer: I-2 (Sacramento, summer 1851), a first-person interchapter.
 # Built 19 December 2026 at the author's request; revised the same morning on an outside review ("and" band 38-52,
-# centered on Polly and Danforth, away from Huck). PROPOSED until the author approves it. The voice sheet,
+# centered on Polly and Danforth, away from Huck). APPROVED, provisional (author, 21 December 2026, CR-108-R10 D-3):
+# recalibrated on the locked I-2 (1,405 words: mean 19.0, 14.9% under 8 words); check again on the next text in her voice. The voice sheet,
 # with sources, the seven constants, her dialogue register for 1.1.4 and samples, is abigail.md beside this file.
 # Calibrated on public-domain models the author supplied: Aunt Polly's speech (Twain, Tom Sawyer, 1876),
 # Mrs. Danforth's telling of her own life (Kirkland, A New Home, 1839, pp. 34-38 of the scan, by OCR),
@@ -25,7 +26,7 @@ Grammar standard, idiom Missouri Upland South through a preacher's house: a body
 [targets]
 "sent_len_mean" = [14, 20]
 "share_sent_over_40w_%" = [0, 8]
-"share_sent_under_8w_%" = [15, 35]
+"share_sent_under_8w_%" = [12, 35]
 "semicolons_per_1k" = [0, 2]
 "which_per_1k" = [0, 2]
 "dashes_per_1k" = [0, 3]

@@ -3284,3 +3284,11 @@ aliases = ["Gerrit P. Judd", "Gerrit Judd", "Dr. Judd"]
 born = 1803
 died = 1873
 source = "CR-108-R9"
+
+[[person]]
+id = "CT-HENRY-PRUETT"
+aliases = ["Henry Pruett", "Brother Pruett"]
+born = 1811
+born_approx = true
+died = 1862
+source = "CR-108-R10"

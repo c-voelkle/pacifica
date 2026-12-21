@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 120 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 121 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2106,6 +2106,26 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Alexander asks on the ride whether a Hawaiian can swear the Republic's oath and writes down that the Act asks no man's color (A3; L405).
 - The scene's particulars stand as a hidden note in L405 (A4).
 - Gerrit P. Judd is registered as CT-GERRIT-JUDD (1803–1873), father of CT-CHARLES-JUDD (A5).
+
+### CR-108-R10 — Interchapter I-2: Abigail's August, the July discovery, Mr. Vance bound and Henry Pruett's two asks (1851)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Abigail knows she is pregnant in the second week of July 1851, when the child quickens; Silas is born in December 1851, no day fixed (A1; L382).
+- After 31 May Elias never comes back to the mission gate; she hears his boat from the kitchen; one July night she sits down to write and puts the sheet away clean, and she writes him no letter in 1851; the undelivered letters among her papers stay Hannah Thorne's (A2; L382, L197).
+- At the end of July she tells Caleb at the gate, because he would find the house emptying or hear the town's talk and write to Honolulu, and binds him: 'I know. That's why you're not going to tell him.' / 'Yes, ma'am.' (A3; L382).
+- On Monday 11 August 1851 Pruett, his wagons sold, asks her on the front walk; she tells him the whole of it; he asks again in the same words, and she says yes. Whether he knew of the back stair before August 1851, and whether he ever spoke of it, stays open: it is her reading of his face (A4, D-6; L382, L348).
+- A mission house goes with the pulpit: a married preacher is appointed to the Sacramento station, due before September, marries them in the chapel in the last week of August, and his household is the strangers at the table in the autumn; from 1849 to 1851 the stations answer to a superintendent who appoints to them, and the chapel was set back on its blocks after the flood (A5, D-4; L382).
+- They sail on the Panama steamer of 1 September 1851 (A6; L382).
+- Her father's books stay at the mission for the school it will keep (A7; L1506).
+- If a boy, the child will have Father's name, and Henry's: Silas Pruett, no middle name (A8, D-1; L744).
+- Henry Pruett is born about 1811 and enters canon_facts.toml (Registry).
+- CR-107 rule 3 extends to every point of view, first person included (D-5); the tense rule for first-person interchapters told from inside one day goes into manuscript/AGENTS.md (D-2); abigail.toml is approved but provisional, short sentences 12-35% (D-3).
+
+**Still open:**
+- Whether Pruett knew of the back stair before August 1851, and whether he ever spoke of it (A4, D-6).
+- L366 states the deathbed wish as fact against L197 and CR-107 rule 3 (older than this CR).
+- When and where Hannah Thorne died, and why her letters never reached her son (for the 1863 brief).
 
 ### Author-approved editorial safeguards
 

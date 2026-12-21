@@ -157,4 +157,24 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **New D-5:** extend CR-107 rule 3 to every point of view, first person included. L366's statement of the wish as fact is noted as OPEN (it predates this CR).
 - Preflight 0 errors.
 
-**Resume here:** the author's approval of `CR-108-R10` revision 2 (D-1 to D-6), then the integration (`preflight.py --integration`). Then section 1.1.5 starts at Stage 1; its amendment is `CR-108-R11`.
+## Integration (21 December 2026)
+
+- **16:48, the author:** "I approve D1, D2, D3, D4, D5, and D6. We are good to integrate and run the full checks."
+- **`CR-108-R10` integrated:**
+  - the register entry, and Pruett in `canon_facts.toml` (`cr_facts.py apply`);
+  - hidden notes at L382, L744 and L1506;
+  - CT-PASTOR-DAUGHTER, CT-HENRY-PRUETT and CT-CALEB in the bible and the registry (profiles synced), with "undelivered letters" aligned to Hannah Thorne's;
+  - `historical_background.md`;
+  - the CR-107 note, with rule 3 extended to every point of view;
+  - the tense rule in `manuscript/AGENTS.md`;
+  - `abigail.toml` and `abigail.md` approved but provisional (short sentences 12–35%);
+  - I-2 in the root `AGENTS.md`;
+  - `approved_change_index.md` synced.
+- **Checks:**
+  - `preflight.py --integration`: 9 of 9;
+  - `validate_character_docs.py`: valid;
+  - `voice_check.py`: I-2 inside every band;
+  - `outline.py check`: 0 errors;
+  - walk-ons: 0 over.
+
+**Resume here:** I-2 is locked and integrated. Next: section 1.1.5 starts at Stage 1 (brief, then G1); its amendment is `CR-108-R11`. The branch `manuscript/I-2-brief` is pushed, with no PR yet.
