@@ -15,4 +15,14 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Brief:** `brief.md`, sixteen open questions, the proposed record (§7), two new threads (`the-name`, `mission-school`); branch `manuscript/I-2-brief`.
 - **G1 doc:** "Pacifica I-2 · G1 · Abigail Merritt, Sacramento, summer 1851", https://claude.ai/artifact/Wr4UdciLgd9nVBXGpdTFZf (project f1b29bb8-2280-477e-b7bc-ffcade0424ce, body 6a2907f9-bca2): the brief's open questions first, then the record, canon, voice, cast and Stage 3.
 
-**Resume here:** G1 for I-2: the author's decisions on Q1–Q16, the record and the voice; then Stage 3 (`research.md`). Section 1.1.5's Stage 1 is still to start.
+## G1 (21 December 2026)
+
+- **13:13, the author:** three pushbacks and two sharpenings; "The rest of the questions are clear accepts." Recorded in `brief.md` §12:
+  - Q4: the alternative. No goodbye after 31 May; she hears of the sailing as the town does and stays in the kitchen (keeps `the-sailing`'s "back up the river to that gate", L382, and 1838).
+  - Q5: she tells Caleb because he will see her packing or hear the town's talk and would write to Honolulu; "I know he'd come back. That's why you're not going to tell him." / "Yes, ma'am."
+  - Q10: the new preacher and his wife off the page, unnamed, two sentences; no marriage paper.
+  - Q7: the shirt left on the nail in May, washed only now, on the day she clears the house.
+  - Q6, Q11: `the-name` and `mission-school` one sentence each; `pruett-watch` optional; "the orchard" or "his mother's place", not "peach trees".
+- `section.toml`: heading "Sacramento, August 1851" (Q13). The folder's slug still ends in 1850, from the skeleton; it is the unit's identity and stays unless the author renames it.
+
+**Resume here:** Stage 3 for I-2 (`research.md`: quickening, the Panama road, the California Mission in 1851, Sacramento in August, the pins), then the draft. Section 1.1.5's Stage 1 is still to start.
