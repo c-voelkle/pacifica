@@ -27,4 +27,9 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 
 - **14:36, the author:** one addition at the very end, about 50 words: after her answer Henry goes out toward the front gate, tries the crooked rail and says he'll fetch a hammer and true it up for the new preacher before they go. The message gives the beat twice, once ending on her "Just leave it." and once on his words; brief §12 recommends his words, with no reply from her, for the author to confirm. The record's `build` now stops on the rail.
 
-**Resume here:** Stage 3 for I-2 (`research.md`: quickening, the Panama road, the California Mission in 1851, Sacramento in August, the pins), then the draft. Section 1.1.5's Stage 1 is still to start.
+## Stage 3 (21 December 2026)
+
+- **14:39, the author:** "Let's go forward with the research."
+- `research.md`: F1, the child's calendar from quickening (quick in the second week of July, due early December); F2, the Panama sailings (*Tennessee*, 1 September 1851, recommended, with the wedding in the last week of August); F3, the new preacher appointed by the mission's superintendent, because the Oregon and California Mission Conference of 1848 covers only the United States. No pins. Nothing changes the approved brief. Open: her reply at the rail, and the wash day (Monday 11 August 1851, recommended).
+
+**Resume here:** Stage 4 for I-2: the draft (`11-wash-day.md` or as `outline.py layout` names it), after the author's word on her reply at the rail; then the checks, Pass A and Pass B, and the reading copy.
