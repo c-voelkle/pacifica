@@ -101,4 +101,14 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Three sentences split** to keep the short-sentence band (under 8 words: 16.0%).
 - **Checks on r5:** `outline.py check` 0 errors; voice bands all inside (mean 18.8); canon lint clean; walk-ons 0 over. The reading copy was updated in place (rev 80).
 
+- **16:06, the author:** one structural stitch and four polishes.
+- **r6** (1,413 words):
+  - the steamer and the wedding are now Henry's news on the step ("He stood a minute more and told me of the steamer for Panama on the first of September"), which also shows he checked the sailing before he came up the walk;
+  - the name is her thought as she watches him go ("Then Henry went down the walk … thinking that if the child was a boy he would have Father's name, and Henry's");
+  - "stood over the tub holding it";
+  - "While the wash dried I went back inside to the parlor";
+  - "with my sleeves still damp from the scrub pail";
+  - "I looked down at my red hands on the handle of the beater until I could trust my voice".
+- **Checks on r6:** all pass (mean 18.8, under 8 words 16.0%); canon lint clean. The reading copy was updated in place.
+
 **Resume here:** the author's word on I-2 r3 (lock, or another round); at the lock, `CR-108-R10` (brief Q16) and the integration.
