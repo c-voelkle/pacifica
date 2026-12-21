@@ -3073,9 +3073,9 @@ source = "CR-108"
 [[person]]
 id = "CT-MIWOK-GUIDE"
 aliases = ["Tumu", "Tomás de Mokelumne"]
-born = 1814
+born = 1805
 born_approx = true
-source = "CR-108"
+source = "CR-108; CR-108-R8"
 
 [[person]]
 id = "CT-THORNE-MOTHER"

@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 118 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 119 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2081,6 +2081,21 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Elias's lodging at Sacramento by December 1849 and Abigail waiting on his step (A8; L345).
 - CR-108-R4 A14 lifted: no section owes Marshall a scene (A9).
 - L293 reads 'the three men of the government' (A10); L314 and L328 approved for section 1.1.3, L328 without 'alone' (A11); the spring report goes to Pico, with Castro and Alvarado (A12; L304).
+
+### CR-108-R8 — Section 1.1.4: the canon amendment of The Flood, the Oath, and the Water (1850–1851)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The flood as the locked prose has it: the river comes into the town in the night of 9 January 1850, Halvor Lunde's boat and the list begun on the backs of mining licences, Sutter's gate, the chapel off its blocks; Pruett, his loaded wagons lost, crews a borrowed skiff; the knoll is the second night and the misses are paid in silver; the stove is the third night (A1, T3 case B; L350).
+- The committee of April 1850: Wiley Fentress moves the bill and brings the charge, Atanasio Ruelas reads Quiroz's sheet first, and Elias lays the report of 1848 with Pico's cord on the table (A2; note in L356).
+- Sonora, July 1850: Dorsey the recorder, Nathan Pell's entry beside Ramón Ochoa's, Sheriff Burrell, Nicanor Tapia; the Olompali print hangs at Sonora by July 1850 (A3; notes in L359 and L266).
+- L345 reads 'as she told him when he was thirteen'; Merritt dies about 1 November 1850, the lovers' turn on watch night, the back way and Sister Lusk; Elias pays the difference on Manjirō's passage to Honolulu and his boat in September 1850 (A4; L345, note in L366, L433).
+- The treaty: de la Guerra reads; Tumu stops at the roads clause; the council's leave in the Director's hand in the Mokelumne copy alone; Vallejo's order for the mounted police, and Caleb's command on the night of the leave (A5; note in L376).
+- The oath from a wagon bed; Caleb's hand half raised and pocketed in place of the hat; Elias's sentences; the Sacramento papers of Monday 2 June 1851 (A6, T2 case B; L379).
+- The levee: one reel in the lady's part, the handkerchief given on, Elias standing openly at her shoulder; she keeps the table and does not dance; Purdy and the Assayer in English; Pruett unsworn (A7, T2 case B; L379).
+- The walk home: she asks once, in her own terms (the back way, his front door, the boots); he begins on the Republic and she stops him; she does not name the office, the marriage or the farm (A8, T1 case B; L382).
+- The sailing in June 1851: a bark for Honolulu on Prince Lot's invitation, leave until the autumn, the Plutarch, the instruction for Kohler (A9; note in L382).
+- Tumu (CT-MIWOK-GUIDE) born about 1805, not about 1814 (A10).
 
 ### Author-approved editorial safeguards
 
