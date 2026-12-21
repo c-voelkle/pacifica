@@ -32,4 +32,4 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **14:39, the author:** "Let's go forward with the research."
 - `research.md`: F1, the child's calendar from quickening (quick in the second week of July, due early December); F2, the Panama sailings (*Tennessee*, 1 September 1851, recommended, with the wedding in the last week of August); F3, the new preacher appointed by the mission's superintendent, because the Oregon and California Mission Conference of 1848 covers only the United States. No pins. Nothing changes the approved brief. Open: her reply at the rail, and the wash day (Monday 11 August 1851, recommended).
 
-**Resume here:** Stage 4 for I-2: the draft (`11-wash-day.md` or as `outline.py layout` names it), after the author's word on her reply at the rail; then the checks, Pass A and Pass B, and the reading copy.
+**Resume here:** Stage 4 for I-2: the draft (one chapter file, `wash-day`, named as I-1's is), after the author's word on her reply at the rail; then the checks, Pass A and Pass B, and the reading copy.
