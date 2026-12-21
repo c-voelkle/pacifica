@@ -14,4 +14,4 @@ The author moved two items out of 1.1.4's summer bridge (C1) and into 1.1.5's op
 - Found on the way: the hairline's canon gap (Q9: canon has him buy part of Quiroz's quarter as Superintendent in 1852 and is silent on his shares as First Minister); the skeleton joins the 1856 chant to the 1857 songs, which canon keeps apart (Q14); CR-111 §A3's private warning and Caleb's sample letter are superseded by L530 and L547 (brief §3).
 - Victoria has no voice profile yet (Q4).
 
-**Resume here:** G1. The author reads `brief.md` (G1 doc) and decides Q1–Q20; then Stage 2 stubs the chapters. The amendment is `CR-108-R11`.
+**Resume here:** G1. The author reads `brief.md` (G1 doc: https://claude.ai/artifact/3W74mCgZWEkNmYYcvDExvG) and decides Q1–Q20; then Stage 2 stubs the chapters. The amendment is `CR-108-R11`.
