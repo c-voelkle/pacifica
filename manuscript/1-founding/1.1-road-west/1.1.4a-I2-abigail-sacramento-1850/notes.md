@@ -72,4 +72,21 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - No canon fact changes.
 - **Checks on r3:** `outline.py check` 0 errors; voice bands all inside (mean 18.0, "and" 45.0, "which" 1.8); walk-ons 0 over; canon lint clean.
 
+- **15:50, the author:** keep the prose and the beats; two structural fixes.
+  1. Pure narrative past, unfolding inside the Monday:
+     - the day's present in simple past;
+     - June, 1838, the July quickening, Caleb at the gate and Pruett's habits in past or pluperfect;
+     - everything ahead of Monday in the past-future (would come, was due, would have);
+     - no "this morning", no "This afternoon", no present-tense essay clauses.
+  2. Her hands tied to the house:
+     - **the tub and line in the morning,** where the boat, 1838, the quickening and the letter surface;
+     - **inside to the parlor shelves while the wash dries** ("While the wash dried in the heat I went back inside to the parlor shelves"): the preacher, the coat, the spectacles, the books, her unsettled future, then Caleb's July visit;
+     - **the afternoon at the step with wet sleeves,** when Pruett comes up the walk in real time.
+- **r4** (1,218 words):
+  - a new line at the line: "I pinned the rest along the line in the dry heat, and the first sheets were stiff before I reached the end of it";
+  - the afternoon opens "In the heat of the afternoon I took the parlor rugs out to the front step to beat them, with my sleeves still wet from the rinse water", and she tells him "with my sleeves wet and the rug beater in my hand";
+  - every present and future clause moved into the past or past-future ("a woman could miss", "would have found him", "I would not fetch him back by duty", "would stay on their shelves", "would have Father's name");
+  - "the dinner bell brought the men to table" and "It would be here by Christmas", to thin "boarder" and "come".
+- **Checks on r4:** `outline.py check` 0 errors; voice bands all inside (mean 18.7, "and" 44.4, "which" 1.6); walk-ons 0 over; tic report clean. The reading copy was updated in place (rev 77).
+
 **Resume here:** the author's word on I-2 r3 (lock, or another round); at the lock, `CR-108-R10` (brief Q16) and the integration.
