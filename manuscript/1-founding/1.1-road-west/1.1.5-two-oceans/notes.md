@@ -17,4 +17,10 @@ The author moved two items out of 1.1.4's summer bridge (C1) and into 1.1.5's op
 - Revised 18:55 on a second outside review the author forwarded: C3 cut (Walker and the licence into *The mission*); six Chronicler passages; the firehouse's turn sharpened (Option B; Option A the alternative); *The first clause* 750 with the Plutarch and the fellows; *The surf* ends with the two of them alone on the sand; the Hisa breadcrumb moved to *Rincon Hill*, 1857 (the channel runs from 1855); the *Kanrin Maru*'s engineers ask to see Carquinez (L450); Caleb's stillness at the gate; seven chapters kept; 25 scenes, 17,450 words.
 - Revised 21:10 on a third outside review the author forwarded: *Staging for Stage 2* (the hall outside the doors; the register in the yard; Hisa's report in his coat and Sherman's house half packed; the first clause's props to a clause each; temperature and speed; *The Plaza* the next morning); Victoria's narration anchored in what Elias never notices (Q4); the Q7 tie-breaker, B recommended. Words unchanged.
 
+## G1 (21 December 2026, 21:38)
+
+"I approve them all, laura standish for victoria and option b for q7." Recorded in brief §10: Q1–Q20 as recommended with the three reviews' revisions; Victoria's speech modelled on Lady Laura Standish (Trollope, *Phineas Finn*); Q7 Option B.
+
+## Stage 2 (21 December 2026)
+
 **Resume here:** G1. The author reads `brief.md` (G1 doc: https://claude.ai/artifact/3W74mCgZWEkNmYYcvDExvG) and decides Q1–Q20; then Stage 2 stubs the chapters. The amendment is `CR-108-R11`.

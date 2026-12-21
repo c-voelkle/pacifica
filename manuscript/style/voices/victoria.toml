@@ -1,0 +1,13 @@
+# Victoria Kamāmalu in the point-of-view layer, from 1.1.5 (San Francisco, autumn 1854).
+# STAGE 2 PLACEHOLDER (21 December 2026): written so the outline check knows the voice; not calibrated,
+# no measured targets yet. Stage 3 builds victoria.md beside this file and calibrates the targets on the
+# model the author chose at 1.1.5's G1 (21 December 2026, 21:38): Lady Laura Standish's speech in Trollope's
+# *Phineas Finn* (1869), public domain, for her dialogue; her narration on the character bible's voice line and
+# the brief's §2 (what Elias never notices). Approved with CR-108-R11.
+name = "Victoria Kamāmalu"
+layer = "pov"
+person = "third"
+character = "CT-KAIULANI"
+profile = """Close third, past tense. Political clarity, Hawaiian kinship, land, sea and legal protocol, with warmth among intimates (character bible). Her speech: political intelligence spoken in society, steel under poise (Lady Laura Standish, G1 Q4). Her narration notices what Elias never does: windward and leeward air, reef and surf, genealogy and rank in a room, the cadence of choir and chant, the wet chill of San Francisco fog; it must not sound like a London drawing room. Calibrated at Stage 3."""
+
+[targets]
