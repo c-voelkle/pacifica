@@ -15,7 +15,7 @@ mentioned: CT-ELIAS, CT-UEHARA-HISA, CT-MANJIRO
 turn: A Californian treaty read as a matter of fire and weight, not paper, and a watcher's query no one in Edo answers.
 synopsis: In the spring of 1858 a watcher's report on the Californian mission at Edo records the Ansei chill: Harris pressing from Shimoda, Ii Naosuke rising, every word logged. The Chancellor would not argue the bullion in Dutch memoranda and asked for the mint's own furnace after dark, so that the mint's men could weigh the beads themselves. The mission's English interpreter, entered as hired at Naha, handled the heat and the tongs without asking the mint-master's leave. The report reads the four articles against Harris's, and one marginal query, that runners from the Satsuma residence passed the quarter, is filed without conclusion.
 reveals: alternate history: a Californian treaty with the shogunate is argued at the mint's furnace, not in Dutch paper
-build: Opens on the watcher's first line, his hour and his ink. Particulars: the furnace hours; the interpreter's English, with no missionary in it; the four articles. Stops on the marginal query, unanswered.
+build: Opens on the watcher's first line, his hour and his ink. Particulars: the furnace lit after dark at the Chancellor's request; the interpreter's English, with no missionary in it; the four articles. Stops on the marginal query, unanswered.
 unsaid: what passed between the Chancellor and the interpreter
 weight: scene
 target: 500
