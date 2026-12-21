@@ -13,3 +13,6 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - Pruett has no birth year in canon (Q15).
   - The 1.1.4 handover named `CR-108-R10` for 1.1.5; if I-2 locks first it takes R10 (Q16).
 - **Brief:** `brief.md`, sixteen open questions, the proposed record (§7), two new threads (`the-name`, `mission-school`); branch `manuscript/I-2-brief`.
+- **G1 doc:** "Pacifica I-2 · G1 · Abigail Merritt, Sacramento, summer 1851", https://claude.ai/artifact/Wr4UdciLgd9nVBXGpdTFZf (project f1b29bb8-2280-477e-b7bc-ffcade0424ce, body 6a2907f9-bca2): the brief's open questions first, then the record, canon, voice, cast and Stage 3.
+
+**Resume here:** G1 for I-2: the author's decisions on Q1–Q16, the record and the voice; then Stage 3 (`research.md`). Section 1.1.5's Stage 1 is still to start.
