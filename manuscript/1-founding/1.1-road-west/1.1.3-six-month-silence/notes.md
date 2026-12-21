@@ -775,4 +775,13 @@ The lock waits for the author's sheet.
 - **Applied:** Judd "had asked what nobody else in San Francisco had been able to tell him"; Lot, as Alexander rides ahead: "Dr. Judd's rules for the hotel are no drink, no late hours and no cards," "He forgot horses"; then "My uncle sent to California for them when I was small … Now our men ride better than the ones who taught them," and, sideways at Elias, "Nobody here believes that." "He talked about the gray until the slope steepened" (not "most of the way", a cross-section tic). About 1,660 words. Alexander's lines untouched.
 - **Checks:** `outline.py check` 0 errors; Elias 8.5% over forty words, mean 18.7; no tic, no repeated simile; walk-ons over the caps 0. The reading copy carries the edit.
 
-**Resume here:** the author reads `lots-ride` r4; then the relock of chapter 18 and the amendment (Judd's ID, proposed `CR-108-R9`).
+**Resume here (superseded 11:53):** the author reads `lots-ride` r4; then the relock of chapter 18 and the amendment (Judd's ID, proposed `CR-108-R9`).
+
+## 21 December 2026, `lots-ride` r5 (author, 11:53)
+
+- **Author:** at the oak the brothers' statements are each good but read as non sequiturs, "as if they are each just saying things without being part of a conversation", above all "a ship can sail past us and never know we are there" followed by the size of the mountains.
+- **Applied:** one conversation, each line answering the last. Alexander: "Honolulu is out there … and nothing on the way." Elias: "Then how does a ship find you?" Alexander: "Badly … A ship can sail past us and never know we are there." Lot, answering his brother: "Not past Mauna Kea … three times as high as that one. In the winter you can see the snow on it from a day out." Alexander: "And every land at home runs down off one of them … as far as the reef." Elias's corner on the sea and "Everybody knows where it is" stand; Lot turns it: "The French knew where the fort was," and the account of August follows. Mauna Kea 13,796 ft against Diablo's 3,849 (about three and a half times).
+- **The author's doc edit** pulled in: "Eighteen and already broad through the shoulders, he stood in the doorway".
+- **Checks:** `outline.py check` 0 errors; Elias 8.5% over forty words, mean 18.6; no tic, no repeated simile; walk-ons over the caps 0. About 1,690 words. The reading copy matches the repo.
+
+**Resume here:** the author reads `lots-ride` r5; then the relock of chapter 18 and the amendment (Judd's ID, proposed `CR-108-R9`).
