@@ -39,7 +39,7 @@ He wanted money for a passage to Honolulu, by a ship that sailed from San Franci
 
 "Japan," Manjirō said, in the same voice he had used for the river. "Nobody may go in. And nobody who has been out may come back. The law for that is death, or a cell, as the officials please." He had been nearly ten years out. "My mother is there."
 
-He said it plainly, as a man gives the soundings of a harbor he means to enter anyway. Then, because Elias asked, he talked about Massachusetts. The captain had picked him off a rock in the sea and taken him home to Fairhaven like his own boy. A schoolmaster there had taught him to find a ship's place by the moon and two stars, and somebody else the cooper's trade. "The captain's church wouldn't let me sit in his pew," he said, "so he found a church that would." Rourke, the clerk, waited with his pen. The man behind in the line, a Missourian with a poke of his own, waited too, and after a while stopped shifting his feet and listened.
+He said it plainly, as a man gives the soundings of a harbor he means to enter anyway. Then, because Elias asked, he talked about Massachusetts. The captain had picked him off a rock in the sea and taken him home to Fairhaven like his own boy. A schoolmaster there had taught him to find a ship's place by the moon and a star, and somebody else the cooper's trade. "The captain's church wouldn't let me sit in his pew," he said, "so he found a church that would." Rourke, the clerk, waited with his pen. The man behind in the line, a Missourian with a poke of his own, waited too, and after a while stopped shifting his feet and listened.
 
 The slip came to less than the passage and the boat he meant to buy at Honolulu to go the last of the way in. Elias took out his own purse and laid the difference on the counter, and when Manjirō began to say he could not pay it back, Elias said nobody had asked him to. Manjirō looked at the coins, and then at him, and put out his hand and shook Elias's like a Yankee.
 
@@ -47,7 +47,7 @@ That evening at supper Elias began to tell Abigail about Japan, about a country 
 
 "Has he a coat?" she said. "It's cold on the water."
 
-He said he had not asked. The San Francisco boat sounded at the landing then, and before he had thought about it he had the steamer down the river and into the bay by the next evening. He did not tell her about the moon and the two stars.
+He said he had not asked. The San Francisco boat sounded at the landing then, and before he had thought about it he had the steamer down the river and into the bay by the next evening. He did not tell her about the moon and a star.
 
 § the-grave · elias · 1850-11
 <!--

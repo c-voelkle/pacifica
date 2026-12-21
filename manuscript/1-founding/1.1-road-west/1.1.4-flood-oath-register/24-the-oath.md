@@ -119,7 +119,7 @@ He found the men from the boats after that, or they found him. They came up out 
 
 Pruett was at the end of the mission's table with the coffee boiler, keeping the fire under it going, not dancing and not sworn.
 
-"I'm for home this summer," Pruett said, when Elias asked why he had not sworn. "When I've sold the wagons. Ma's peaches won't pick themselves."
+"I'm for home this summer," Pruett said, when Elias asked why he had not sworn. "When I've sold the wagons."
 
 Abigail came down the boards with fresh cups and stood beside Elias while the fires crackled and the talk went on behind them. For some hours after that there was no back way and no hour to keep, and no window to stand back from when a neighbor passed. He was a man of twenty-seven in the firelight, standing openly at her shoulder while the town went past them in the smoke and music, and she called him Eli where anyone could hear it and filled his cup.
 
@@ -133,7 +133,7 @@ mentioned: CT-HENRY-PRUETT
 turn: The night thousands have called his name, she asks him once for all of him, and he says neither yes nor no.
 synopsis: At midnight the mission's women leave the tables for the Sabbath, and he walks her home. She goes past a land agent's bills for American River lots without turning her head. The men from the boats meant it tonight, she says; then, up the dark town, she asks him for it once, plainly enough: she can't go on with the back way, listening for his step and telling Sister Lusk he comes for Father's books; a man ought to come in by his own front door and leave his boots where she will fall over them. He begins on the Republic, and she did not ask him about the Republic. He does not say no, and he does not say yes. At the gate she will only say it once.
 reveals: character: the one thing she asks for, she asks once, in her own terms, and not twice
-build: Enters on the other women going ahead with the cloths (it hangs on the levee's last sentence). Particulars: the land agent's bills under the last lamp; "They meant it tonight, Eli"; "I can't go on with the back way"; "The Republic isn't out of—" / "I didn't ask you about the Republic"; "I'm only going to say it once, Eli." Stops on the mission gate, and neither of them opening it.
+build: Enters on the land agent's bills under the last lamp; the other women going ahead with the cloths is the second sentence (G4, the author's own wording). Particulars: the land agent's bills under the last lamp; "They meant it tonight, Eli"; "I can't go on with the back way"; "The Republic isn't out of—" / "I didn't ask you about the Republic"; "I'm only going to say it once, Eli." Stops on the mission gate, and neither of them opening it.
 unsaid: his answer
 weight: scene
 target: 500
@@ -141,7 +141,7 @@ note: L382 ("she asks him for it once"; "He does not say no, and he does not say
 status: drafted
 -->
 
-Under the last lamp on Front Street a land agent had pasted his bills along a shutter, lots on the American River, and Abigail went by them without turning her head. The other women had gone on ahead with the baskets and the cloths, for the Sabbath, and Pruett with them carrying the boiler, and Elias went on with her down Front Street to where the lamps gave out and the town fell dark ahead of them. Behind them the fiddlers were still going on the levee.
+Under the last lamp on Front Street a land agent had pasted his bills along a shutter, lots on the American River, and Abigail went by them without turning her head. The other women had gone on ahead with the baskets and the cloths, for the Sabbath, and Pruett with them carrying the boiler. Past the lamp the town fell dark ahead of them, and behind them the fiddlers were still going on the levee.
 
 "They meant it tonight, Eli," she said, once the music had thinned behind them. "The men from the boats. You could hear it in their voices."
 

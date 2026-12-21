@@ -1360,5 +1360,29 @@ No reviewer found a canon break in the POV prose. The two reviews' MUST items ar
 - **Scene records:** without notes and build lines.
 - **Chronicler alone:** `chronicler.py thread 1.1.4`.
 
-**Resume here:** G4. The author reads the section in the G4 doc and decides the sheet. Then the lock (`locked` in chapters 19 to 24) and CR-108-R8.
+**Resume here (superseded 21 Dec 09:32):** G4.
+
+## G4 decisions (author, 21 December 2026, 09:32)
+
+- **1. Canon amendment CR-108-R8:** accepted as listed. It covers L382, L379, L350, L345, L266, Tumu's birth, the brief's §4 line, the papers of 2 June, and the inventions list.
+- **2. The walk home's first sentence:** the author's own wording, edited in the G4 doc and pulled into the repo:
+  > Under the last lamp on Front Street a land agent had pasted his bills along a shutter, lots on the American River, and Abigail went by them without turning her head. The other women had gone on ahead with the baskets and the cloths, for the Sabbath, and Pruett with them carrying the boiler. Past the lamp the town fell dark ahead of them, and behind them the fiddlers were still going on the levee.
+  The record's build line now says so.
+- **3. who-rode-ahead:** all five changes around the first sentence accepted.
+- **4. The chair:** the cut stands.
+- **5. The accession men's charge:** accepted.
+- **6. The ending:** (a), left as it is; why he goes stays unsaid.
+- **7. The office in the summer:** left.
+- **8. The purse:** the gloss is added in the-summer: "must not also hold the purse, which the mines' royalty had become".
+- **9. "and neither of them opened it":** left.
+- **10.** "by the moon and a star" and "He did not tell her about the moon and a star" (chapter 22).
+- **11.** "Ma's peaches won't pick themselves" is cut; Pruett ends at "When I've sold the wagons."
+- **12.** The-summer's paper budget is waived on the card: five papers, with the sheriff's return and the member's letter moved into `docs`.
+- **13. The lock:** waits on the author's word.
+
+**Band.** The author's opening splits the long sentence that carried Elias's share of sentences over 40 words. To keep the share in band, one sentence of the knoll (ch 19) is joined: "…by his name on the tailboards, and then he pushed off and went back for more." All bands are in, and every check is clean.
+
+The G4 doc carries every change: the reader edition, the Chronicler tab's gloss, and a "Decided" line on the sheet.
+
+**Resume here:** on the author's word, the lock: `locked` in chapters 19 to 24, CR-108-R8 filed and integrated, and the log here.
 

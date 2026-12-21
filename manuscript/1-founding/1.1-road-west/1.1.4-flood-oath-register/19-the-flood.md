@@ -118,7 +118,7 @@ status: drafted
 
 "I beg your pardon," the man with the fever said, when Elias lifted him over the gunwale into Sutter's cart, and he said it again when Elias laid him down in the straw, as if he had trodden on somebody's foot. He weighed nothing, and he smelled of the fever. The hospital's attendants had gone and left him and the rest of the sick upstairs with the water in the ward below them, and Lunde had rowed them all up the fort road to where the water ended, a little short of the mission's gate, where the carts stood waiting with their oxen to the knees in mud.
 
-Pruett's borrowed skiff came in behind them with more of the sick laid in its bottom and Pruett in the bow with a boathook. He had lost both his wagons in the night, loaded, out of a yard down by the slough, and he said only that they would fetch up somewhere downriver and he would know them by his name on the tailboards. Then he pushed off and went back for more.
+Pruett's borrowed skiff came in behind them with more of the sick laid in its bottom and Pruett in the bow with a boathook. He had lost both his wagons in the night, loaded, out of a yard down by the slough, and he said only that they would fetch up somewhere downriver and he would know them by his name on the tailboards, and then he pushed off and went back for more.
 
 Elias walked the last mile beside the carts. At the top of the road Sutter stood in his gate. He had opened it to whoever came, and the yard behind him was full of people and bundles and a mule and somebody's piano, and he took each sick man's hand as the man was lifted down.
 
