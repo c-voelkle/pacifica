@@ -13,5 +13,6 @@ The author moved two items out of 1.1.4's summer bridge (C1) and into 1.1.5's op
 - Proposed: seven chapters (25–31), twenty-six scenes, about 18,250 words before Q1's trims (about 17,450 after); Victoria enters in chapter 27; seven Chronicler passages; the archive slot at Sutter's petitions.
 - Found on the way: the hairline's canon gap (Q9: canon has him buy part of Quiroz's quarter as Superintendent in 1852 and is silent on his shares as First Minister); the skeleton joins the 1856 chant to the 1857 songs, which canon keeps apart (Q14); CR-111 §A3's private warning and Caleb's sample letter are superseded by L530 and L547 (brief §3).
 - Victoria has no voice profile yet (Q4).
+- Revised 18:40 on an outside review the author forwarded: the section prepares I-4 (negative space, three breadcrumbs, C7 as springboard, CR-099's three pressures, the rain at Nuʻuanu); chapter 30 ends on the stalemate; Rincon Hill kept at 550 with eight trims elsewhere (17,450 words); Kawaiahaʻo 1,050 with *back from Edo*; Caleb's letter quoted in C6; Lot tells Victoria he cannot swim; the Kiyoshi guard on the last scene; Hikozō's landing to Stage 3. Brief and G1 doc both updated.
 
 **Resume here:** G1. The author reads `brief.md` (G1 doc: https://claude.ai/artifact/3W74mCgZWEkNmYYcvDExvG) and decides Q1–Q20; then Stage 2 stubs the chapters. The amendment is `CR-108-R11`.
