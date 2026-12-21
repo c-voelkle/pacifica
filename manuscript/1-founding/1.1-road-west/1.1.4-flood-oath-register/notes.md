@@ -1354,5 +1354,11 @@ No reviewer found a canon break in the POV prose. The two reviews' MUST items ar
 
 **To the author on the G4 sheet.** The canon amendment CR-108-R8; the walk home's new opener; who-rode-ahead's second and fourth sentences; the chair; the ending (whether Elias is seen to choose to go); who keeps the office while he is away; "the gate stayed shut"; "the moon and the two stars"; "Ma's peaches won't pick themselves"; Elias's office and the purse; the paper budget.
 
-**Resume here:** G4. The author reads the section in the G4 doc and decides the sheet. Then the lock and CR-108-R8.
+**G4 doc (21 December, about 09:20):** [Pacifica 1.1.4 · The Flood, the Oath, and the Water · G4](https://claude.ai/artifact/DYMWxTeBfWTsEw9YvbZo9b) (doc id 658e5d51-6c86-4d5b-adc3-3adf07047f6a). Four tabs:
+- **Reader edition:** imported from `outline.py render --edition reader --section 1.1.4` at `d4496d1`, with chapter titles, and scene breaks as "* * *" paragraphs.
+- **Decisions:** the G4 sheet, 13 items. Items 1 to 3 must be settled before the lock: CR-108-R8 as listed; the walk home's new first sentence; who-rode-ahead around the author's first sentence.
+- **Scene records:** without notes and build lines.
+- **Chronicler alone:** `chronicler.py thread 1.1.4`.
+
+**Resume here:** G4. The author reads the section in the G4 doc and decides the sheet. Then the lock (`locked` in chapters 19 to 24) and CR-108-R8.
 
