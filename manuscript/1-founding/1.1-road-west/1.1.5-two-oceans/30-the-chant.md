@@ -10,10 +10,10 @@ mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around h
 § the-toast · elias · 1856-07-31
 <!--
 where: Honolulu: the signing, the dinner and the courtyard late at night
-present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, CT-ALEXANDER, CT-LOT, CT-WYLLIE, the choir (a boy who sings a beat late)
+present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, CT-ALEXANDER, CT-LOT, CT-WYLLIE, the choir she leads (a boy who sings a beat late)
 mentioned: CT-PABLO-DE-LA-GUERRA
 turn: He gives his toast away, and late at night her voice, chanting, goes into him and stays.
-synopsis: On 31 July 1856 Elias signs the Confederation after the President and gives his toast to others. The choir sings. Late that night Victoria chants a mele of her own composition, and Elias, who reckons everything, does not reckon it. Her voice stays with him for the rest of his life.
+synopsis: On 31 July 1856 Elias signs the Confederation after the President and gives his toast to others. The choir sings, and Victoria leads it. Late that night Victoria chants a mele of her own composition, and Elias, who reckons everything, does not reckon it. Her voice stays with him for the rest of his life.
 reveals: culture: the Confederation's founding night ends in a Hawaiian princess's chant of her own making
 build: Enters on his pen after Vallejo's, the ink still wet above his. Particulars: the toast handed on; the boy a beat late in the choir; her voice in the dark of the courtyard. Stops on the last line of the chant, unheard in words, and his not moving.
 unsaid: the words of the chant
@@ -45,14 +45,14 @@ status: stub
 where: Monterey; Sacramento; Honolulu; the Republic
 present: CT-CHRONICLER
 mentioned: CT-ELIAS, CT-CALEB, CT-VALLEJO, CT-ALVARADO, CT-PABLO-DE-LA-GUERRA, CT-DAVID-BRODERICK
-turn: Every party that gave him something gives a different reason, each is sure, and the Chronicler will not choose.
+turn: The one chair answers the handbills of May, and a friend's letter is the one account that says what it cost.
 synopsis: The Articles are ratified narrowly in September and by Hawaii in November; a delegate who voted against them nominates him Chancellor. He takes one chair, and de la Guerra the First Ministry. The Chronicler sets the followers' accounts side by side and they do not agree; Caleb's letter, written after Benicia, is the one that dissents, and the Chronicler quotes it.
 reveals: alternate history: the Confederation's Chancellor is nominated by a man who voted against its Articles
 build: Opens on the vote's margin. Particulars: the hostile delegate's nomination; the one chair; Caleb's letter in his own words. Stops on Caleb's last sentence, or on "Both observations are true."
 unsaid: which account is right
 weight: scene
 target: 600
-note: C6, an essay (brief §8; CR-111 §A3.6). L547, L568. Caleb's letter is quoted (G1 Q13): "the men on those rolls will remember that they were called, and the next man to fill the steamers will not be Elias" (L547), not CR-111's sample. The Defense Law's conscripts and the Reserve Bank keep a clause each here (G1 Q19). Critics may note that the offices he gives up go to men of his own circle (author, 11 December; L568). Alvarado a guest at Monterey, riding back the next day (L568): a clause.
+note: C6, an essay (brief §8; CR-111 §A3.6). L547, L568. The nominating delegate who voted against the Articles rhymes with `the-canvass`'s Tuolumne man; the Chronicler names the rhyme once, in a clause, so the two reveals are one thread, not a repeat (outline review). The armouries, the companies going home in the night and the surrender of the second morning (L544) may take a clause here if `the-plaza` does not carry them. Caleb's letter is quoted (G1 Q13): "the men on those rolls will remember that they were called, and the next man to fill the steamers will not be Elias" (L547), not CR-111's sample. The Defense Law's conscripts and the Reserve Bank keep a clause each here (G1 Q19). Critics may note that the offices he gives up go to men of his own circle (author, 11 December; L568). Alvarado a guest at Monterey, riding back the next day (L568): a clause.
 cites: the vote on the Articles; the Confederal Council's journal; Caleb's letter; the followers' accounts
 status: stub
 -->
@@ -65,7 +65,7 @@ mentioned: CT-UEHARA-HISA, CT-VALLEJO
 turn: Sherman names his price before he answers, and Elias accepts all of it and files the last condition away.
 synopsis: In April 1857 the bank closes its San Francisco house and everything pulls Sherman east. Elias walks up Rincon Hill from the wharf with a Kagoshima report folded in his coat, exact English with no missionary in it and the interpreter's name at the foot, and finds the house half packed, crates and Ellen's trunks for Lancaster. Sherman paces and names his price for the Inspector-Generalship before he gives his answer. Elias accepts every term.
 reveals: character: Sherman takes a post no Ewing gave him, at his own price, named first
-build: Enters on the report's name under his thumb in his coat as he climbs, the bay wind behind him. Particulars: the crates; Ellen's linen; Sherman's terms counted off on his fingers. Stops on the last condition, which Elias files away, and Sherman's yes.
+build: Enters on the bay wind taking his hat on the hill, the report already read on the wharf and folded small. Particulars: the crates; Ellen's linen; Sherman's terms counted off on his fingers. Stops on the last condition, which Elias files away, and Sherman's yes.
 unsaid: what the name will be to him
 weight: scene
 target: 600

@@ -28,11 +28,11 @@ status: stub
 where: San Francisco; Monterey; the Republic
 present: CT-CHRONICLER
 mentioned: CT-ELIAS, CT-DAVID-BRODERICK, CT-FREDERICK-KOHLER, CT-MARCUS-I, CT-VALLEJO
-turn: The Republic answers a summer's hangings without a crowd, because it already holds a treaty border and an honest coin.
-synopsis: While Elias was at sea a committee in San Francisco hanged four men. The Chronicler sets beside them what the Republic had that a crowd could not give: a frontier fixed by treaty at Monterey in 1850, and a coin it had proved underweight and said so in print. The winter's remedies follow in a sentence: the police rate, the court, the stone jail, the merchants on the police board, the amnesty's price.
+turn: The founder the crowd called by name could not have stopped the hangings, and answers them with a police rate, not a crowd.
+synopsis: While Elias was at sea or in Honolulu a committee in San Francisco hanged four men; he commanded nobody that summer and could not have stopped it if he were home (L384). The Chronicler sets beside them what the Republic had that a crowd could not give: a frontier fixed by treaty at Monterey in 1850, and a coin it had proved underweight and said so in print. The winter's remedies follow in a sentence: the police rate, the court, the stone jail, the merchants on the police board, the amnesty's price.
 reveals: institutions: the Republic's answer to the Committee of 1851 is a police rate, a daily court and a jail, bought with a seat for the merchants
 build: Opens on the four names, as the Committee's own minute gives them. Particulars: the treaty's line in its own words; the assay of the Miners' Bank's ten-dollar piece, published over its protest; the stone jail. Stops on the revenue guard Marcus will drill, or on Broderick's contract, "Kohler's friend".
-unsaid: whether Elias would have stopped the hangings had he been there
+unsaid: what he would have said, in public, had he been home
 weight: bridge
 target: 400
 note: C1 (brief §8; G1 Q7). L384, L386, L368, L328, L497. Over 350 words, so in the full layers (card, papers, record sheet at G2). Broderick is only "Kohler's friend" here; he is on the page in the next scene. The coin and the treaty were handed over by 1.1.4's G1 (its Q8).
@@ -46,9 +46,9 @@ where: a fire company's house, San Francisco; Elias's lodging
 present: CT-ELIAS, CT-DAVID-BRODERICK, a fireman (polishing the engine's brass with spit), CT-HECO
 mentioned: CT-FREDERICK-KOHLER
 turn: Elias makes his first ally who is a bargain, and comes home to a stranger at his own table.
-synopsis: In a San Francisco firehouse that winter Broderick, Kohler's New York friend, talks contracts over the engine: the fire companies stay private, and the Republic pays them for every fire they answer. Elias takes the bargain knowing what it is. At his lodging the Japanese boy taken in while he was away is waiting up, and they eat in a silence neither can break in the other's language.
+synopsis: In a San Francisco firehouse that winter Broderick, Kohler's New York friend and the company's foreman, talks contracts over the engine: the fire companies stay private, and the city pays them for every fire they answer. Elias takes the bargain knowing what it is. At his lodging the Japanese boy taken into his household is waiting up, and they eat in a silence neither can break in the other's language.
 reveals: character: Elias's first friend among the newcomers is a man who wants something back, and Elias knows it and takes him
-build: Enters on Broderick's voice over the engine, mid-sentence, the brass bell overhead. Particulars: the engine's brass; Broderick's ward talk, loud and quick, New York in it; the contract's figure in Broderick's mouth. At the lodging: the boy's bowl; one word they share. Stops on the boy putting the lamp out, or on Elias's hand on the contract in his coat.
+build: Enters on Broderick's voice over the engine, mid-sentence, the brass bell overhead. Particulars: the engine's brass; Broderick's ward talk, loud and quick, New York in it; the contract's figure in Broderick's mouth. At the lodging: the boy's bowl; one word they share. Stops on the boy's question in his three words of English, unanswered, the bowl between them.
 unsaid: that Broderick is replacing Caleb and Abigail
 weight: scene
 target: 600

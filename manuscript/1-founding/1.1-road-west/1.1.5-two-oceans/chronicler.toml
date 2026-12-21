@@ -11,21 +11,21 @@ archive_slot = "sutters-half-life"
 
 [card.summer-he-missed]
 job = "compression"
-question = "What did the Republic hold in the autumn of 1851 that the crowd of 31 May could not give it, so that Elias answered four hangings with a police rate and a stone jail?"
+question = "Why did Elias answer four hangings with a police rate rather than a crowd?"
 lens = "before-and-after"
 foil = "A founder's return in force against the men who hanged without him."
 docs = ["committee-minute-1851", "treaty-of-monterey-1850", "miners-bank-assay-1850", "police-act-1851"]
 background = ["gazette-first-number-1849"]
 collision = "The Committee's own minute gives four names and the hour of each hanging; the treaty gives a line on the map that no committee could draw; the assay gives a coin found short and said so in print. The police act puts the merchants on the board that runs the police, which is what the Committee wanted, at the price of the rolls."
 linger = "The coin found short, printed over the bank's protest."
-limit = "Whether Elias would have stopped the hangings had he been there: no paper says, and the Chronicler does not guess."
+limit = "What he would have said in public had he been home: no paper says, and the Chronicler does not guess. That he could not have stopped it is canon's (L384), and the passage may say so."
 speculation = "none"
 already_dramatized = [
   "the oath and the levee (chapter 24): the crowd of 31 May is named, not retold",
   "the sailing (chapter 24): he was at sea; not retold",
   "handed over by 1.1.4's G1 (its Q8): the Treaty of Monterey and the underweight coin",
 ]
-silences = ["elias-and-1851"]
+silences = ["elias-in-1851"]
 frame = false
 stops_on = "Broderick's fire contract, Kohler's friend, or the revenue guard Marcus will drill."
 exemplars = ["the-gazette", "the-summer"]
@@ -79,7 +79,7 @@ lens = "hidden-meanings"
 foil = "A coup against a dictator."
 docs = ["committee-handbills-1856", "sherman-resignation-1856"]
 background = ["committee-minute-1851"]
-collision = "The handbills print the name the camps gave him, in capitals, beside the charge of a combined personal dictatorship, before he had landed or done anything unlawful; Sherman's resignation, commissioned to put the Committee down, gives his reason in a line."
+collision = "The handbills print the name the camps gave him, in capitals, beside the charge of a combined personal dictatorship, while he was at Honolulu and before he had done anything unlawful; Sherman's resignation, commissioned to put the Committee down, gives his reason in a line."
 linger = "The name in capitals."
 limit = "Whether the Committee was right about Broderick's machine: the courts answer it in the next chapter; here the Chronicler says only that the grievance was real."
 speculation = "none"
@@ -115,7 +115,7 @@ note = "C6, an essay (brief §8; CR-111 §A3.6; G1 Q13, Q19). L547, L568. Caleb'
 
 [card.the-edo-report]
 job = "forensic"
-question = "What did the shogunate's own men think the Californians were doing at Edo in 1858?"
+question = "Why did the Chancellor take the bullion to the mint's furnace after dark, and how did the shogunate's watcher read that choice?"
 lens = "hidden-meanings"
 foil = "A treaty from the Californian side, read in its articles."
 docs = ["edo-watcher-report-1858", "treaty-of-edo-1858", "harris-treaty-1858"]
@@ -129,4 +129,4 @@ silences = []
 frame = false
 stops_on = "The marginal query, unanswered."
 exemplars = ["the-gazette"]
-note = "C7, forensic (brief §8; G1 Q16; *Preparing I-4*). L441, L443, L445; CR-088; CR-099. At least two witnesses: the watcher's report and the treaty, with Harris's treaty as the foil. The springboard for I-4: the walls and the watchers felt before Hisa speaks. One marginal query only (the late hours, or the interpreter's bearing against a Naha hire, or runners from the Satsuma residence). Stage 3: the report's genre (a metsuke's report or a bugyō's memorandum) and the mint (the Kinza)."
+note = "C7, forensic (brief §8; G1 Q16; *Preparing I-4*). L441, L443, L445; CR-088; CR-099. At least two witnesses: the watcher's report and the treaty, with Harris's treaty as the foil. The springboard for I-4: the walls and the watchers felt before Hisa speaks. One marginal query only: that runners from the Satsuma residence passed the quarter (outline review; the late hours would point at the affair). Stage 3: the report's genre (a metsuke's report or a bugyō's memorandum) and the mint (the Kinza)."

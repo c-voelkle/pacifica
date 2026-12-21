@@ -23,4 +23,20 @@ The author moved two items out of 1.1.4's summer bridge (C1) and into 1.1.5's op
 
 ## Stage 2 (21 December 2026)
 
+- Seven chapter files, 25-strangers to 31-two-oceans, twenty-five scene records with `build`, `unsaid`, `weight` and targets (17,450 words); `section.toml` carries the synopsis, the turn and the chapter list.
+- New threads: `broderick-ally` (the firehouse → Benicia), `cannot-swim` (the stream → the surf), `shermans-price` (the bank → Rincon Hill), `hisas-name` (Rincon Hill → the Edo report), `the-chant` and `kalama-promise` (open, for later sections). Paid off: `occupancy-instalments`, `manjiros-passage` (twice), `mahele-mirror`, `lot-friendship`, `the-hairline`, `mounted-police`, `the-assayer`, `charge-afterlife`, `american-river-farm`.
+- `chronicler.toml`: six cards; nineteen papers and the silence `elias-and-1851` entered in the finding aid; the record sheet renders.
+- `style/voices/victoria.toml` is a placeholder so the check knows the voice; Stage 3 calibrates it on Lady Laura Standish.
+- Corrected: the brief and the skeleton quoted CR-112 §A3's sample for Castro's last meeting ("How deep was the Pájaro?" / "To the hub" / "I was never yours"); L602 governs (what the boy would have done had the rider said the ford was wrong; why the Assembly believed him). The stub follows L602 and asks at G2 whether the skeleton's line may open the exchange.
+- Checks: `outline.py check` OK (0 errors; 3 old warnings in chapter 24); `chronicler.py cards` and `catalog` clean.
+- Fresh-context outline review (21 December 2026): 29 findings, all applied. Canon checked first (L384, L391, L407, L418, L445, L541, L544, L386, L523). Main changes:
+  - `the-hall` becomes `the-canvass`: canon has the canvass in person through the summer after the convention, in the mining counties (L391); "tyranny" is the accession men's word and "waits for 1856" the narrator's.
+  - C4 (`three-reasons`) moves to open chapter 28, ahead of the treaty table, so that C4 and C5 no longer meet at the 28–29 seam; the appointment then becomes the reason he comes to Puʻuloa as a government (G2 question: the skeleton says "then").
+  - `the-bank`: Elias writes the plan down and the question is L541's; it enters on a match struck.
+  - `benicia`: Marcus plans the landings and enrols the men at his table; the scene stops on the wharf. `the-plaza` is the second morning (L544).
+  - `the-first-clause` by day at the works with Genth's proof (Carson Hill quartz, L523), not a night desk (1.1.3 `two-papers`); `the-yard` without a scale (1.1.4 `manjiro`), a draft on Álamos.
+  - Victoria about thirteen in 1851 (L407); she is the serious student of law, he the energetic builder (L418); Santa Barbara out of her POV.
+  - The C1 and C7 questions recast as why/how; the silence becomes `elias-in-1851` (L384: he could not have stopped it); C7's marginal query is the Satsuma runners; finding-aid fixes (Harris's treaty, Honolulu, the police act's merge flagged).
+  - Leaks and stops: the stream (no "Arkansas" in the record), the list ("three years" left unsaid), mid-motion stops for the list, Puʻuloa, the Pájaro, the first clause; the paper motif varied (the purser's voice at the wharf).
+
 **Resume here:** G1. The author reads `brief.md` (G1 doc: https://claude.ai/artifact/3W74mCgZWEkNmYYcvDExvG) and decides Q1–Q20; then Stage 2 stubs the chapters. The amendment is `CR-108-R11`.
