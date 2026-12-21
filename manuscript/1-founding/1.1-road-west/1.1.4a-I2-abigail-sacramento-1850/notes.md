@@ -52,4 +52,24 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 
 - **Reading copy:** "Pacifica I-2 · Abigail Merritt, Sacramento, August 1851 (r2)", https://claude.ai/artifact/T6As3SWv9CkPxqeNGJNn7p (doc d34666f4-c968-4213-8e62-c3f1b389e657, body eb3173d3-54f6); a comment on the last line offers the alternative close, her "Just leave it."
 
-**Resume here:** the author's G3/G4 read of I-2 r2 in the reading copy, with his choice at the rail; then the lock and `CR-108-R10`.
+## G3/G4 read (21 December 2026)
+
+- **15:38, the author:** "i made some edits." Synced from the reading copy (rev 73) as **r3** (1,134 words):
+  - the shirt is "a white linen shirt", and the boy asks "whose the white one was";
+  - "meaning to take it home" and "That was true enough." are cut;
+  - "a woman can miss more than once with the heat and with grieving";
+  - "I will not fetch him back by duty";
+  - Father's books move into the house paragraph, before "Where I would go after";
+  - "That was why I told Mr. Vance.", "without being asked" and the black-thread trust line are cut, so the paragraph opens "Mr. Vance came by";
+  - "I know. That's why you're not going to tell him.";
+  - "the bottom of the step";
+  - "it never came back to me";
+  - "It held fast, the way it always had, only running uphill." (chapter 19's rail ran uphill; Pass B).
+- **The close:** the author added no reply at the rail, so it ends on Henry's words.
+- **Knock-ons:**
+  - Cutting "That was true enough" leaves the trim unmarked: the shirt is still called a boarder's.
+  - The black thread no longer appears.
+  - No canon fact changes.
+- **Checks on r3:** `outline.py check` 0 errors; voice bands all inside (mean 18.0, "and" 45.0, "which" 1.8); walk-ons 0 over; canon lint clean.
+
+**Resume here:** the author's word on I-2 r3 (lock, or another round); at the lock, `CR-108-R10` (brief Q16) and the integration.

@@ -5,7 +5,7 @@ turn = """The woman who trims every truth to a shape she can carry tells one man
 canon = ["CR-022", "CR-105", "CR-107", "CR-108", "CR-108-R8", "CR-109"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters (brief §4): told from inside the August day, no listener, no knowledge after August 1851; not a document the Chronicler holds."
-draft = "r2"
+draft = "r3"
 +++
 
 § wash-day · abigail · 1851-06/1851-08
@@ -18,51 +18,51 @@ synopsis: On Monday 11 August 1851 Abigail tells the summer as she works: Eli go
 reveals: culture: a preacher's daughter has no house when her preacher dies, for the mission house goes with the pulpit to the man the Methodists send
 weight: set-piece
 target: 1400
-build: Enters on the hymn at the tub, stopped at "while the nearer waters roll". Particulars: his shirt from the nail on the line, called a boarder's; Mr. Vance's "Yes, ma'am"; the question asked twice in the same words. Stops on the rail (G1, 14:36).
+build: Enters on the hymn at the tub, stopped at "while the nearer waters roll". Particulars: his white linen shirt from the nail on the line, called a boarder's; Mr. Vance's "Yes, ma'am"; the question asked twice in the same words. Stops on the rail (G1, 14:36).
 unsaid: that she would still have him
 plants: the-name, mission-school
 status: drafted
-note: G1 (21 December 2026, 13:13 and 14:36): no goodbye after 31 May (Q4); she tells Caleb because he will see the house emptying and would write to Honolulu (Q5); the preacher off the page, unnamed (Q10); the shirt left on the nail in May (Q7); the name and the books one sentence each, "his mother's place", not the peach trees (Q6, Q11); the deathbed wish off the page (Q8); "Henry" once, in her answer (Q7). The close ends on his words with no reply from her (recommended); the alternative, her "Just leave it.", is for the author's reading. r2 (21 December, Pass A and Pass B as one list): the two factual slips (boarded since Texas; a kettle of mine), her named trimming cut (voice sheet §3), Caleb told the child only, the step to Sister Lusk's talk, no settled place before Pruett, "Eli" for the ambiguous he, "fetch him home by duty", two maxims replaced, Pruett's age shape and "eats slower" cut, his beat through the horn finger, the second ask unexplained, the plans reordered, a freckled boy on the rails, "hung it out". Research F1 (quick in the second week of July, due near Christmas), F2 (the steamer of 1 September), F3 (the mission's superintendent). `the-name` pays off in 1863 (L744); `mission-school` with the school of the 1880s and its licence in 1906 (L1109, L1506).
+note: G1 (21 December 2026, 13:13 and 14:36): no goodbye after 31 May (Q4); she tells Caleb because he will see the house emptying and would write to Honolulu (Q5); the preacher off the page, unnamed (Q10); the shirt left on the nail in May (Q7); the name and the books one sentence each, "his mother's place", not the peach trees (Q6, Q11); the deathbed wish off the page (Q8); "Henry" once, in her answer (Q7). The close ends on his words with no reply from her (recommended); the alternative, her "Just leave it.", is for the author's reading. r3 (author's edits in the reading copy, 21 December, 15:38): the white linen shirt, "That was true enough" and "meaning to take it home" cut, "miss more than once", "fetch him back", the books moved into the house paragraph, the lead-in to Mr. Vance and his black thread cut, "I know.", "it never came back to me", the rail "held fast … only running uphill"; the close on his words, with no reply from her. r2 (21 December, Pass A and Pass B as one list): the two factual slips (boarded since Texas; a kettle of mine), her named trimming cut (voice sheet §3), Caleb told the child only, the step to Sister Lusk's talk, no settled place before Pruett, "Eli" for the ambiguous he, "fetch him home by duty", two maxims replaced, Pruett's age shape and "eats slower" cut, his beat through the horn finger, the second ask unexplained, the plans reordered, a freckled boy on the rails, "hung it out". Research F1 (quick in the second week of July, due near Christmas), F2 (the steamer of 1 September), F3 (the mission's superintendent). `the-name` pays off in 1863 (L744); `mission-school` with the school of the 1880s and its licence in 1906 (L1109, L1506).
 -->
 
 *Jesus, lover of my soul* came to me at the tub this morning, and I sang it as far as *while the nearer waters roll* and quit, and did the boarders' shirts without it.
 
-There was a shirt of Eli's in the wash. He had hung it on the nail behind the kitchen door in May, meaning to take it home, and it had hung there all summer with my apron over it. I took it down this morning because I am clearing the house, and it went into the tub with the rest. When I hung it out, a freckled boy came along the fence running a stick on the rails and asked whose it was, and I said one of the boarders'. That was true enough.
+There was a white linen shirt of Eli's in the wash. He had hung it on the nail behind the kitchen door in May, and it had hung there all summer with my apron over it. I took it down this morning because I am clearing the house, and it went into the tub with the rest. When I hung it out, a freckled boy came along the fence running a stick on the rails and asked whose the white one was, and I said one of the boarders'.
 
 Eli went down on the San Francisco boat in the first week of June. I heard the boat sound at the landing that afternoon, and at supper the boarders had it that the Director was gone to the islands to stay with the princes until the fall. When he ran off in 'thirty-eight I went down the lane in my apron as far as the Independence road. This time I stayed in the kitchen and saw to the pie.
 
-I had wondered in June and would not let myself think it, for a woman can be late with the heat and with grieving. Then in the second week of July I was on my knees at the hearth with the ash pail, and the child quickened, and after that there was nothing left to wonder about. I sat back on my heels and stayed there with the pail in my hands until the kettle boiled over. No kettle of mine has boiled over since I was eleven. It will be here before Christmas, or near it.
+I had wondered in June and would not let myself think it, for a woman can miss more than once with the heat and with grieving. Then in the second week of July I was on my knees at the hearth with the ash pail, and the child quickened, and after that there was nothing left to wonder about. I sat back on my heels and stayed there with the pail in my hands until the kettle boiled over. No kettle of mine has boiled over since I was eleven. It will be here before Christmas, or near it.
 
-There is a ship for the islands from the bay most weeks, and a letter from me would find him at Honolulu before the month was out. I have not written it. I will not. A child would bring him to my door as sure as the dinner bell brings the boarders. I asked him for the whole of him on the way home from the levee, and he went to sea. I will not fetch him home by duty.
+There is a ship for the islands from the bay most weeks, and a letter from me would find him at Honolulu before the month was out. I have not written it. I will not. A child would bring him to my door as sure as the dinner bell brings the boarders. I asked him for the whole of him on the way home from the levee, and he went to sea. I will not fetch him back by duty.
 
-The mission has a preacher for the station now, a married man, due before September. A mission house goes with the pulpit and not with the preacher's daughter, and I have been taking this one apart since July, a shelf and a drawer at a time, so that the new wife will find it clean. Where I would go after, I had not settled, and I did not like any of the places I had thought of. Father's good coat went to Brother Hollis, who is near his size and read the verse over him, and his spectacles are in my trunk with my own hymnbook.
+The mission has a preacher for the station now, a married man, due before September. A mission house goes with the pulpit and not with the preacher's daughter, and I have been taking this one apart since July, a shelf and a drawer at a time, so that the new wife will find it clean. Father's good coat went to Brother Hollis, who is near his size and read the verse over him, and his spectacles are in my trunk with my own hymnbook. Father's books stay on their shelves in the parlor for the mission, against the day it keeps a school, as Father always meant it to. Where I would go after, I had not settled, and I did not like any of the places I had thought of.
 
-That was why I told Mr. Vance. He came by at the end of July with his pouch of returns for the Mines office, as he does, and stopped at the gate without being asked, to see how I did. Sooner or later he would ride by and find the house half empty and ask where I was going, and I could not answer that without the rest. Or Sister Lusk would answer it for him, for there would be no hiding it from Sister Lusk by September, and he would write to the islands the same night. I knew the black thread at his elbow was his own work before I knew much else about him, and I have trusted him since. So I told him at the gate in the daylight, with the waterman's cart going by behind him.
+Mr. Vance came by at the end of July with his pouch of returns for the Mines office, as he does, and stopped at the gate to see how I did. Sooner or later he would ride by and find the house half empty and ask where I was going, and I could not answer that without the rest. Or Sister Lusk would answer it for him, for there would be no hiding it from Sister Lusk by September, and he would write to the islands the same night. So I told him at the gate in the daylight, with the waterman's cart going by behind him.
 
 He looked off down the road a while. "He'd come back, Miss Merritt," he said. "If he knew."
 
-"I know he'd come back. That's why you're not going to tell him."
+"I know. That's why you're not going to tell him."
 
 He thought about that longer than I liked. Then he said, "Yes, ma'am," and rode on into town with his pouch.
 
-This afternoon Brother Pruett came up the front walk in his Sunday coat. I had turned the cuffs on that coat in April, and he had paid me for it, which most of them don't. He has boarded with us since he came out from Texas. The gray has come in over his ears and not yet on top, and his right hand is a saddler's, the first finger hard as horn where the awl goes. He says grace at the foot of the table longer than anybody, and he is the only boarder who ever split a week's wood unasked. He stood at the foot of the step with the sun on him and said it straight out.
+This afternoon Brother Pruett came up the front walk in his Sunday coat. I had turned the cuffs on that coat in April, and he had paid me for it, which most of them don't. He has boarded with us since he came out from Texas. The gray has come in over his ears and not yet on top, and his right hand is a saddler's, the first finger hard as horn where the awl goes. He says grace at the foot of the table longer than anybody, and he is the only boarder who ever split a week's wood unasked. He stood at the bottom of the step with the sun on him and said it straight out.
 
 "Sister Merritt, I've sold the wagons. Will you come home with me to San Antonio as my wife?"
 
 I gave him no yes or no. I told him first, standing on the step with my sleeves still wet, the whole of it: whose child, and when, and that Eli did not know and would not, and that I had decided so and would not be talked out of it.
 
-I watched his face while I said it. The man was no news to him. A boarder hears a step on the back stair after dark, and he must have heard it all winter, and if he ever said a word of it to anybody, I never heard of it. The child was news. He rubbed the horn of that first finger with his thumb a while, and took his time about it.
+I watched his face while I said it. The man was no news to him. A boarder hears a step on the back stair after dark, and he must have heard it all winter, and if he ever said a word of it to anybody, it never came back to me. The child was news. He rubbed the horn of that first finger with his thumb a while, and took his time about it.
 
 "Sister Merritt, I've sold the wagons. Will you come home with me to San Antonio as my wife?"
 
 He did not change a word of it.
 
-Ruth said whither thou goest to her mother-in-law, and not to any man, and I have always thought that was the sensible part of the story. Brother Pruett's mother is old and alone on her place at San Antonio and wants a woman in the house. People have married on worse reasons, and I have watched a good many of them do it from the front pew.
+Ruth said *whither thou goest* to her mother-in-law, and not to any man, and I have always thought that was the sensible part of the story. Brother Pruett's mother is old and alone on her place at San Antonio and wants a woman in the house. People have married on worse reasons, and I have watched a good many of them do it from the front pew.
 
 "Yes, Henry," I said.
 
-There is a steamer for Panama on the first of September, and the new preacher will marry us in the chapel the week before it, which will be about the first thing he does here. If it is a boy, he will have Father's name, and Henry's. Father's books stay on their shelves in the parlor for the mission, against the day it keeps a school, as Father always meant it to.
+There is a steamer for Panama on the first of September, and the new preacher will marry us in the chapel the week before it, which will be about the first thing he does here. If it is a boy, he will have Father's name, and Henry's.
 
-Henry went down the walk to see the agent about our passage, and at the gate he stopped by the rail, the crooked one, and put his hand to it. It sat as crooked as ever.
+Henry went down the walk to see the agent about our passage, and at the gate he stopped by the rail, the crooked one, and put his hand to it. It held fast, the way it always had, only running uphill.
 
 "I'll fetch a hammer before we go," he said, not loud, "and true that up for the new preacher."
