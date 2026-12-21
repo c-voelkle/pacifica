@@ -65,9 +65,9 @@ where: the wharf at San Francisco
 present: CT-ELIAS, CT-MANJIRO, the *Kanrin Maru*'s engineers (one sketches the wharf's crane), the packet's purser (a satchel of mail)
 mentioned: CT-KAIULANI, CT-LOST-SON
 turn: Japan sails in to him, Manjirō comes down the ladder, and word of a son comes by the other ocean.
-synopsis: In March 1860 the *Kanrin Maru* comes into San Francisco with Manjirō as the shogunate's interpreter, and the Chancellor is on the wharf. Manjirō, whose fare Elias made up at a Sacramento counter in 1850, comes down the ladder. The engineers ask to see Carquinez. That evening the Honolulu packet brings word that Victoria has borne a son.
+synopsis: In March 1860 the *Kanrin Maru* comes into San Francisco with Manjirō as the shogunate's interpreter, and the Chancellor is on the wharf. Manjirō, whose fare Elias made up at a Sacramento counter in 1850, comes down the ladder. The engineers ask to see Carquinez. Within days the Honolulu packet brings word that Victoria has borne a son.
 reveals: alternate history: the first Japanese warship to cross the Pacific is met at San Francisco by the Chancellor, and its engineers ask for Carquinez
-build: Enters on the ship's flag coming round the point, the first he has seen of it. Particulars: Manjirō's hand on the ladder; the engineer's sketch; the purser's letter case. Stops on the purser's voice reading out the Honolulu letter's direction, "for the Chancellor", and the wharf's noise going on.
+build: Enters on the ship's flag coming round the point, the first he has seen of it. Particulars: Manjirō's hand on the ladder; the engineer's sketch; the purser's satchel. Stops on the purser's voice reading out the Honolulu letter's direction, "for the Chancellor", and the wharf's noise going on.
 unsaid: the other sons
 weight: scene
 target: 600

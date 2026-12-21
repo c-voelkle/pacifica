@@ -15,7 +15,7 @@ mentioned: CT-ALVARADO, CT-VALLEJO, CT-PIO-PICO
 turn: Elias asks men for their votes in person for the first time, beside the man who moved his office and lost to him.
 synopsis: The convention at Monterey heard him only on the mining articles and the school, and the article creating the Superintendency was moved by the Tuolumne delegate who had led the fight for one year's residence and lost it; asked why, he said the camps know the man. Through the summer before the vote Elias asks for votes in person, briefly each time, in the mining counties. In a Tuolumne camp he stands on a store's veranda beside that delegate. An accession man calls the Superintendency a tyranny and walks out with his few.
 reveals: culture: the Republic's first constitution is canvassed on store verandas, a vote asked for face to face
-build: Enters on the delegate's pencil pointing him at the veranda steps. Particulars: the barefoot miner's boots on the rail; the accession man's word, "tyranny", and his back going down the street; Elias's few sentences, brief. Stops on a miner's question shouted from the street, Elias turning to it.
+build: Enters on the delegate's pencil pointing him at the veranda steps. Particulars: the barefoot miner's boots on their nail; the accession man's word, "tyranny", and his back going down the street; Elias's few sentences, brief. Stops on a miner's question shouted from the street, Elias turning to it.
 unsaid: that he would rather have carried the hall
 weight: set-piece
 target: 850
@@ -58,7 +58,7 @@ status: stub
 
 § the-first-clause · elias · 1853
 <!--
-where: the Carquinez school, its office at night
+where: the yard of the Carquinez works, by day
 present: CT-ELIAS, CT-FREDERICK-GENTH
 mentioned: CT-MANJIRO, CT-FREDERICK-KOHLER
 turn: Elias orders a report against the Superintendency's own mill printed, and writes down why: not a patron, not a minister, not I.

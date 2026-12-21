@@ -1,6 +1,6 @@
 +++
 dateline = "San Francisco and Sacramento · autumn 1854 – February 1855"
-synopsis = """In San Francisco with a Hawaiian mission, Victoria turns sixteen in the middle of an argument about small nations, and wins it, and is uneasy at the Californian's certainty. In February Page, Bacon fails; the solvent houses trust the Republic's assay without a crowd, and the rule of Elias's own staff ruins his godfather across the Council table."""
+synopsis = """In San Francisco with a Hawaiian mission, Victoria turns sixteen in the middle of an argument about small nations, and wins it, and is uneasy at the Californian's certainty. In February Page, Bacon fails; depositors who never saw him keep faith on the Superintendency's word, and the rule of Elias's own staff ruins his godfather across the Council table."""
 turn = """The woman who will tell him no arrives, and the godfather he never told no is ruined by his rule."""
 canon = ["CR-027", "CR-108", "CR-109", "CR-111", "CR-112"]
 mode = "pov"
@@ -28,7 +28,7 @@ status: stub
 where: the Superintendency and the Council of State, Sacramento
 present: CT-ELIAS, CT-FREDERICK-KOHLER, CT-ALVARADO, the Councillors (one coughs into a red handkerchief)
 mentioned: CT-JAMES-MCKINLEY, CT-MARTINA-CASTRO, CT-VALLEJO
-turn: The solvent houses trust the assay without a crowd, and the staff's rule ruins Alvarado across the Council table.
+turn: Depositors who never saw him keep faith without a crowd, and the staff's rule ruins Alvarado across the Council table.
 synopsis: Page, Bacon fails. Depositors who have never seen him keep their deposits on the Superintendency's word. The staff's list of the endorsers of protested notes, in Kohler's hand, is on Elias's table before the sitting, and Alvarado's name is on it, for his compadres. Alvarado comes in late and speaks beautifully about something else. Elias says nothing. Next morning the resignation is on the table before anyone has asked for it.
 reveals: institutions: the staff's rule refuses the protested paper of every endorser, a Councillor's included
 build: Enters on the list, Kohler's hand, the names in order of amount. Particulars: Alvarado's name; the Councillor's red handkerchief; Alvarado's speech about something else. Stops mid-motion on Elias's hand on the resignation, folded once, not yet opened, in the morning.

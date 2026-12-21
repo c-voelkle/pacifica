@@ -43,7 +43,7 @@ status: stub
 
 § benicia · elias · 1856-06
 <!--
-where: the wharf at Benicia; the city's armouries
+where: the wharf at Benicia
 present: CT-ELIAS, CT-VALLEJO, CT-MARCUS-I, the steamers' men (a concertina in a gunnysack), the men on the rolls (whisper a password at the gangway)
 mentioned: CT-DAVID-BRODERICK, CT-CASTRO
 turn: The steamers fill when he calls, and the President gives the order to march in his own voice.
