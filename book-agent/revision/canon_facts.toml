@@ -3073,9 +3073,9 @@ source = "CR-108"
 [[person]]
 id = "CT-MIWOK-GUIDE"
 aliases = ["Tumu", "Tomás de Mokelumne"]
-born = 1814
+born = 1805
 born_approx = true
-source = "CR-108"
+source = "CR-108; CR-108-R8"
 
 [[person]]
 id = "CT-THORNE-MOTHER"
@@ -3277,3 +3277,18 @@ source = "CR-108-R4; Bancroft IV, p. 710"
 id = "CT-JUAN-BANDINI"
 aliases = ["Juan Bandini"]
 source = "CR-108-R4"
+
+[[person]]
+id = "CT-GERRIT-JUDD"
+aliases = ["Gerrit P. Judd", "Gerrit Judd", "Dr. Judd"]
+born = 1803
+died = 1873
+source = "CR-108-R9"
+
+[[person]]
+id = "CT-HENRY-PRUETT"
+aliases = ["Henry Pruett", "Brother Pruett"]
+born = 1811
+born_approx = true
+died = 1862
+source = "CR-108-R10"

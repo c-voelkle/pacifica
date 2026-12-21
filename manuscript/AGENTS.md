@@ -16,6 +16,7 @@ manuscript/
   style/chronicler_craft.md how the Chronicler works: the card, the packet, his moves, the referee
   archive/finding_aid.toml  every paper the Chronicler reads, once for the book, and the silences
   style/tics.toml           watch words for the cross-section tic report
+  style/walkons.toml        build words, person nouns and caps for tools/lint_walkons.py and the walk-on register
   1-founding/                            a book: <n>-<book>
     1.1-road-west/                       a movement: <n.n>-<folder in structure.toml>
       1.1.2-monterey-split-keys/         a section: <number>-<slug>
@@ -33,6 +34,7 @@ manuscript/
 - A **chapter** is about ten pages and one file. It is the unit that is drafted, reviewed and locked.
 - A **scene** is one voice in one stretch of time. It opens with a § line. A chapter holds several.
 - An **interchapter** (CR-107 R3) is a unit of its own between sections: 800–1,500 words, headed by place and date, one non-Core POV. Its folder's `section.toml` says `kind = "interchapter"` and gives `heading` (place and date) and `person`. Interchapters are numbered I-1 to I-41 in reading order and take no section or chapter number; the reader sees the heading.
+  - **Tenses in a first-person interchapter told from inside one day** (author, 21 December 2026; CR-108-R10 D-2): the day itself in the simple past; anything earlier enters in the pluperfect and may slide into the simple past once anchored, returning to the day on one of its own actions; what is earlier inside a flashback takes the pluperfect again; what lies ahead takes "would" or "was due". No "this morning" framing and no present-tense asides. Scripture, dialogue and a stated "now" keep their own tenses. An interchapter told over a longer stretch, or as a document, sets its tenses in its brief.
 - The **coda** (`kind = "coda"`, "The Reading Room") is the Chronicler's closing at c. 2026, a unit of its own after I-41 (author, 13 December 2026, 21:37). It is his alone and takes no number.
 - **Folders follow reading order** (author, 15 December 2026). The slug is a unit's identity in `structure.toml` and `section.toml`; numbers (1.1.1, I-1, Chapter 7) come from the order there, and the folders and chapter files carry them so a listing reads in book order. When units move or chapters are added, `python3 tools/outline.py layout` shows the renames and `--apply` makes them with `git mv`; `outline.py check` warns while a name is out of date. `--section` in every command takes the slug or the number (`--section 1.1.2`).
 
@@ -90,7 +92,7 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | Field | Needed | What it holds |
 |---|---|---|
 | `where` | always | the places, plainly |
-| `present` | always | everyone physically on the page, unnamed people who speak or turn the scene included ("the deputy"): registry IDs where they exist, names otherwise. In a Chronicler scene: `CT-CHRONICLER`. |
+| `present` | always | everyone physically on the page, unnamed people who speak or turn the scene included ("the deputy"): registry IDs where they exist, names otherwise. A walk-on (no ID) carries its distinguishing particular, physical or not, in parentheses at the end of its entry, `the paymaster (counts each stack twice, the second time with his lips)`: the walk-on register, which `outline.py walkons` lists and `outline.py check` keeps distinct (PROCEDURE.md, the walk-on rule). Commas inside the parentheses are allowed. In a Chronicler scene: `CT-CHRONICLER`. |
 | `mentioned` | optional | people the passage cites or names who are not on the page: the dead, the sources, everyone the Chronicler writes about |
 | `turn` | always | one line: what is different when the scene ends. The outline's shortest form. |
 | `synopsis` | always | two to four sentences. The same field sits on chapters, sections, movements and books, so the outline zooms the way the structure does. |
@@ -103,7 +105,7 @@ Every change of voice is a new scene, and so is every cut in time or place that 
 | `plants` | optional | slugs of long-arc threads this scene starts (`flag-rule, big-bar-gold`); each thread is planted once |
 | `pays-off` | optional | slugs of threads this scene pays off, inverts or settles; the plant must come earlier in reading order |
 | `target` | optional | a word target for a stub; soft, ±20% (PROCEDURE.md, Stage 4) |
-| `build` | stubs | where the scene enters, its two or three concrete particulars, and where it stops (PROCEDURE.md, Stage 2) |
+| `build` | stubs | where the scene enters (a first moment, never a state relative to the POV character's arrival), its two or three concrete particulars, and where it stops (PROCEDURE.md, Stage 2) |
 | `unsaid` | stubs | the one thing the scene must never state aloud; the reviewer checks for leaks |
 | `weight` | stubs | `set-piece`, `scene` or `bridge`: how deep the research goes |
 
@@ -164,6 +166,7 @@ python3 book-agent/revision/voice_check.py <section folder>   # each voice again
 python3 book-agent/revision/lint_canon.py                         # dates, ages and IDs against canon (chapters included)
 ```
 
-- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `affected CR-…`, `timeline`, `characters CT-…` (scenes and pins), and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- Reading aids: `tools/outline.py outline --level scene`, `report`, `prune`, `threads`, `walkons` (the walk-on register, and the walk-ons of unlocked chapters still without a particular), `affected CR-…`, `timeline`, `characters CT-…` (scenes and pins), and `render --edition reader|review` (the review edition labels every scene with its voice and time).
+- Walk-on lint, a gate after each chapter: `tools/lint_walkons.py --section <slug>` (a physique word on more than two characters a section, the "He was a … man" shape or a rounded age more than once a chapter, caps in `style/walkons.toml`; locked chapters never fail on their own).
 - Prose diagnostics, never gates: `tools/prose_audit.py openers --section <slug>` (each paragraph's opener beside the sentence before it) and `tools/prose_audit.py tics` (cross-section house formulas).
 - A CR that changes a fact (`cr_facts.py preview`) now also lists the chapter passages that still state the old value.

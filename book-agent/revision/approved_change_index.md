@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 117 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 121 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2067,6 +2067,65 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - CR-110's three 'parlour's read 'the library' (T1 Case B); CR-110 §A3.1 item 1 corrected to the jail (CR-108-R4).
 - voice_check.py measures dashes, and, but and for per 1,000 words (A6).
 - Carson's letter's reference text in I-1 research.md §4, in the order and particulars of the locked prose; no marker at Ranchos (A5).
+
+### CR-108-R7 — Section 1.1.3: the canon amendment of The Six-Month Silence and the Assayer (1847–1849)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The presidio company's arrears, owed since the summer of 1847, are paid in coin at the cuartel in Monterey in May 1849 (A1, T1 case B; L325).
+- The find at the bar as the locked prose has it: Quiroz will not point until the two terms are signed, advises waiting for spring, and reads the heavy gold as lying where the old channel turned; Elias stakes the turn and digs, and the pocket is in slate (A2; L307).
+- Larkin is the American consul at Monterey in October 1847 and chargé from June 1848 (A3; note in L297).
+- The Mining Law of 1849 lets a registered claim be sold, mortgaged, inherited and pledged (A4; L322).
+- Kohler, once an alderman of New York's Sixth Ward, writes the examination of July 1849 on a check piece of twenty-two carats; Sergeant Ortega, one of de la Torre's lancers at Olompali, fails it (A5, A6; L331).
+- The Tuolumne meeting at the American Camp on Woods Creek, September 1849, with the Director present and Abner Stebbins as mover; the gazette's first number with the mover's name in full, the Director's name over the tables and the English leading matter (A6, A7; L334).
+- Elias's lodging at Sacramento by December 1849 and Abigail waiting on his step (A8; L345).
+- CR-108-R4 A14 lifted: no section owes Marshall a scene (A9).
+- L293 reads 'the three men of the government' (A10); L314 and L328 approved for section 1.1.3, L328 without 'alone' (A11); the spring report goes to Pico, with Castro and Alvarado (A12; L304).
+
+### CR-108-R8 — Section 1.1.4: the canon amendment of The Flood, the Oath, and the Water (1850–1851)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The flood as the locked prose has it: the river comes into the town in the night of 9 January 1850, Halvor Lunde's boat and the list begun on the backs of mining licences, Sutter's gate, the chapel off its blocks; Pruett, his loaded wagons lost, crews a borrowed skiff; the knoll is the second night and the misses are paid in silver; the stove is the third night (A1, T3 case B; L350).
+- The committee of April 1850: Wiley Fentress moves the bill and brings the charge, Atanasio Ruelas reads Quiroz's sheet first, and Elias lays the report of 1848 with Pico's cord on the table (A2; note in L356).
+- Sonora, July 1850: Dorsey the recorder, Nathan Pell's entry beside Ramón Ochoa's, Sheriff Burrell, Nicanor Tapia; the Olompali print hangs at Sonora by July 1850 (A3; notes in L359 and L266).
+- L345 reads 'as she told him when he was thirteen'; Merritt dies about 1 November 1850, the lovers' turn on watch night, the back way and Sister Lusk; Elias pays the difference on Manjirō's passage to Honolulu and his boat in September 1850 (A4; L345, note in L366, L433).
+- The treaty: de la Guerra reads; Tumu stops at the roads clause; the council's leave in the Director's hand in the Mokelumne copy alone; Vallejo's order for the mounted police, and Caleb's command on the night of the leave (A5; note in L376).
+- The oath from a wagon bed; Caleb's hand half raised and pocketed in place of the hat; Elias's sentences; the Sacramento papers of Monday 2 June 1851 (A6, T2 case B; L379).
+- The levee: one reel in the lady's part, the handkerchief given on, Elias standing openly at her shoulder; she keeps the table and does not dance; Purdy and the Assayer in English; Pruett unsworn (A7, T2 case B; L379).
+- The walk home: she asks once, in her own terms (the back way, his front door, the boots); he begins on the Republic and she stops him; she does not name the office, the marriage or the farm (A8, T1 case B; L382).
+- The sailing in June 1851: a bark for Honolulu on Prince Lot's invitation, leave until the autumn, the Plutarch, the instruction for Kohler (A9; note in L382).
+- Tumu (CT-MIWOK-GUIDE) born about 1805, not about 1814 (A10).
+
+### CR-108-R9 — Section 1.1.3, chapter 18: the canon amendment of Lot's Ride (October 1849)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Gerrit P. Judd, the king's minister and plenipotentiary, comes to the Director of Mines in October 1849 to learn how the Republic makes a title a man can sell and borrow on, the kingdom having been divided in 1848 by the names of its lands without a survey; he studies the plat of Elias's rancho at Carquinez, asks for a surveyor and is told the Republic has none to spare, and sends the princes with Elias to see the corner (A1; L405).
+- The ride is in the hills behind Carquinez and ends at the lone oak that is the corner of Elias's grant (A2, T1 case B; L405, L416).
+- Alexander asks on the ride whether a Hawaiian can swear the Republic's oath and writes down that the Act asks no man's color (A3; L405).
+- The scene's particulars stand as a hidden note in L405 (A4).
+- Gerrit P. Judd is registered as CT-GERRIT-JUDD (1803–1873), father of CT-CHARLES-JUDD (A5).
+
+### CR-108-R10 — Interchapter I-2: Abigail's August, the July discovery, Mr. Vance bound and Henry Pruett's two asks (1851)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Abigail knows she is pregnant in the second week of July 1851, when the child quickens; Silas is born in December 1851, no day fixed (A1; L382).
+- After 31 May Elias never comes back to the mission gate; she hears his boat from the kitchen; one July night she sits down to write and puts the sheet away clean, and she writes him no letter in 1851; the undelivered letters among her papers stay Hannah Thorne's (A2; L382, L197).
+- At the end of July she tells Caleb at the gate, because he would find the house emptying or hear the town's talk and write to Honolulu, and binds him: 'I know. That's why you're not going to tell him.' / 'Yes, ma'am.' (A3; L382).
+- On Monday 11 August 1851 Pruett, his wagons sold, asks her on the front walk; she tells him the whole of it; he asks again in the same words, and she says yes. Whether he knew of the back stair before August 1851, and whether he ever spoke of it, stays open: it is her reading of his face (A4, D-6; L382, L348).
+- A mission house goes with the pulpit: a married preacher is appointed to the Sacramento station, due before September, marries them in the chapel in the last week of August, and his household is the strangers at the table in the autumn; from 1849 to 1851 the stations answer to a superintendent who appoints to them, and the chapel was set back on its blocks after the flood (A5, D-4; L382).
+- They sail on the Panama steamer of 1 September 1851 (A6; L382).
+- Her father's books stay at the mission for the school it will keep (A7; L1506).
+- If a boy, the child will have Father's name, and Henry's: Silas Pruett, no middle name (A8, D-1; L744).
+- Henry Pruett is born about 1811 and enters canon_facts.toml (Registry).
+- CR-107 rule 3 extends to every point of view, first person included (D-5); the tense rule for first-person interchapters told from inside one day goes into manuscript/AGENTS.md (D-2); abigail.toml is approved but provisional, short sentences 12-35% (D-3).
+
+**Still open:**
+- Whether Pruett knew of the back stair before August 1851, and whether he ever spoke of it (A4, D-6).
+- L366 states the deathbed wish as fact against L197 and CR-107 rule 3 (older than this CR).
+- When and where Hannah Thorne died, and why her letters never reached her son (for the 1863 brief).
 
 ### Author-approved editorial safeguards
 

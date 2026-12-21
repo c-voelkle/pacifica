@@ -9197,6 +9197,132 @@
       ],
       "open": [],
       "facts": []
+    },
+    {
+      "id": "CR-108-R7",
+      "title": "Section 1.1.3: the canon amendment of The Six-Month Silence and the Assayer (1847–1849)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-18",
+      "decision_record": "CR-108-R7.md",
+      "authorization": "Author, 18 December 2026, 19:30, at G4 of section 1.1.3 in the claude.ai Project: 'I accept all the 17 g4 decisions except 12 and 13'; item 3, the canon amendment, 'approve as listed'; item 12 in the author's own wording. Earlier approvals carried by this amendment: brief Q3 (15:52, 16 December), Q15 and Q16 (G1, 15:35), Q21 and Q22 (17:15); the cuartel fix (18 December, 14:17). The lock: author, 18 December 2026, 23:02: 'Ok I'd say we can lock it'.",
+      "requirements": [
+        "The presidio company's arrears, owed since the summer of 1847, are paid in coin at the cuartel in Monterey in May 1849 (A1, T1 case B; L325).",
+        "The find at the bar as the locked prose has it: Quiroz will not point until the two terms are signed, advises waiting for spring, and reads the heavy gold as lying where the old channel turned; Elias stakes the turn and digs, and the pocket is in slate (A2; L307).",
+        "Larkin is the American consul at Monterey in October 1847 and chargé from June 1848 (A3; note in L297).",
+        "The Mining Law of 1849 lets a registered claim be sold, mortgaged, inherited and pledged (A4; L322).",
+        "Kohler, once an alderman of New York's Sixth Ward, writes the examination of July 1849 on a check piece of twenty-two carats; Sergeant Ortega, one of de la Torre's lancers at Olompali, fails it (A5, A6; L331).",
+        "The Tuolumne meeting at the American Camp on Woods Creek, September 1849, with the Director present and Abner Stebbins as mover; the gazette's first number with the mover's name in full, the Director's name over the tables and the English leading matter (A6, A7; L334).",
+        "Elias's lodging at Sacramento by December 1849 and Abigail waiting on his step (A8; L345).",
+        "CR-108-R4 A14 lifted: no section owes Marshall a scene (A9).",
+        "L293 reads 'the three men of the government' (A10); L314 and L328 approved for section 1.1.3, L328 without 'alone' (A11); the spring report goes to Pico, with Castro and Alvarado (A12; L304)."
+      ],
+      "open": [],
+      "facts": []
+    },
+    {
+      "id": "CR-108-R8",
+      "title": "Section 1.1.4: the canon amendment of The Flood, the Oath, and the Water (1850–1851)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-21",
+      "decision_record": "CR-108-R8.md",
+      "authorization": "Author, 21 December 2026, 09:32, at G4 of section 1.1.4 in the claude.ai Project: 'I accept all the canon changes' (item 1, the canon amendment, 'approve as listed'); item 2, the walk home's opening, in the author's own wording. Earlier approvals carried by this amendment: the walk home (G3, 20 December 2026, 23:18: 'I'd say she asks plainly enough. The Republic should go back in ...'). The lock: author, 21 December 2026, 09:39: 'Yes please', to locking chapters 19 to 24 and filing and integrating CR-108-R8.",
+      "requirements": [
+        "The flood as the locked prose has it: the river comes into the town in the night of 9 January 1850, Halvor Lunde's boat and the list begun on the backs of mining licences, Sutter's gate, the chapel off its blocks; Pruett, his loaded wagons lost, crews a borrowed skiff; the knoll is the second night and the misses are paid in silver; the stove is the third night (A1, T3 case B; L350).",
+        "The committee of April 1850: Wiley Fentress moves the bill and brings the charge, Atanasio Ruelas reads Quiroz's sheet first, and Elias lays the report of 1848 with Pico's cord on the table (A2; note in L356).",
+        "Sonora, July 1850: Dorsey the recorder, Nathan Pell's entry beside Ramón Ochoa's, Sheriff Burrell, Nicanor Tapia; the Olompali print hangs at Sonora by July 1850 (A3; notes in L359 and L266).",
+        "L345 reads 'as she told him when he was thirteen'; Merritt dies about 1 November 1850, the lovers' turn on watch night, the back way and Sister Lusk; Elias pays the difference on Manjirō's passage to Honolulu and his boat in September 1850 (A4; L345, note in L366, L433).",
+        "The treaty: de la Guerra reads; Tumu stops at the roads clause; the council's leave in the Director's hand in the Mokelumne copy alone; Vallejo's order for the mounted police, and Caleb's command on the night of the leave (A5; note in L376).",
+        "The oath from a wagon bed; Caleb's hand half raised and pocketed in place of the hat; Elias's sentences; the Sacramento papers of Monday 2 June 1851 (A6, T2 case B; L379).",
+        "The levee: one reel in the lady's part, the handkerchief given on, Elias standing openly at her shoulder; she keeps the table and does not dance; Purdy and the Assayer in English; Pruett unsworn (A7, T2 case B; L379).",
+        "The walk home: she asks once, in her own terms (the back way, his front door, the boots); he begins on the Republic and she stops him; she does not name the office, the marriage or the farm (A8, T1 case B; L382).",
+        "The sailing in June 1851: a bark for Honolulu on Prince Lot's invitation, leave until the autumn, the Plutarch, the instruction for Kohler (A9; note in L382).",
+        "Tumu (CT-MIWOK-GUIDE) born about 1805, not about 1814 (A10)."
+      ],
+      "open": [],
+      "facts": [
+        {
+          "person": "CT-MIWOK-GUIDE",
+          "set": {
+            "born": 1805,
+            "born_approx": true
+          },
+          "was": {
+            "born": 1814,
+            "born_approx": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "CR-108-R9",
+      "title": "Section 1.1.3, chapter 18: the canon amendment of Lot's Ride (October 1849)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-21",
+      "decision_record": "CR-108-R9.md",
+      "authorization": "Author, 21 December 2026, in the claude.ai Project: the scene reopened at 10:08 ('I would like to revise the Lot's Ride scene. I retract the rule that only Lot should be named. Dr. Judd and Alexander should have names and lines too.'); revisions at 11:09 and 11:53; the relock and the amendment at 11:58: 'I think it's good as is. You can relock it. Then proceed to push the canon revisions and everything else to the repo'. T1 rests also on the author's historian's pass of 16 December 2026, 17:01.",
+      "requirements": [
+        "Gerrit P. Judd, the king's minister and plenipotentiary, comes to the Director of Mines in October 1849 to learn how the Republic makes a title a man can sell and borrow on, the kingdom having been divided in 1848 by the names of its lands without a survey; he studies the plat of Elias's rancho at Carquinez, asks for a surveyor and is told the Republic has none to spare, and sends the princes with Elias to see the corner (A1; L405).",
+        "The ride is in the hills behind Carquinez and ends at the lone oak that is the corner of Elias's grant (A2, T1 case B; L405, L416).",
+        "Alexander asks on the ride whether a Hawaiian can swear the Republic's oath and writes down that the Act asks no man's color (A3; L405).",
+        "The scene's particulars stand as a hidden note in L405 (A4).",
+        "Gerrit P. Judd is registered as CT-GERRIT-JUDD (1803–1873), father of CT-CHARLES-JUDD (A5)."
+      ],
+      "open": [],
+      "facts": [
+        {
+          "add_person": {
+            "id": "CT-GERRIT-JUDD",
+            "aliases": [
+              "Gerrit P. Judd",
+              "Gerrit Judd",
+              "Dr. Judd"
+            ],
+            "born": 1803,
+            "died": 1873,
+            "source": "CR-108-R9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CR-108-R10",
+      "title": "Interchapter I-2: Abigail's August, the July discovery, Mr. Vance bound and Henry Pruett's two asks (1851)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-21",
+      "decision_record": "CR-108-R10.md",
+      "authorization": "Author, 21 December 2026, in the claude.ai Project: the I-2 brief asked for at 12:26; G1 at 13:13 ('The rest of the questions are clear accepts') and 14:36 (the close at the crooked rail); the reading-copy rounds at 15:38, 15:50, 15:56, 16:06 and 16:22; the lock at 16:35 ('I accept the five suggestions and the exceptions you listed. Please sync and proceed to lock'); the amendment at 16:48: 'I approve D1, D2, D3, D4, D5, and D6. We are good to integrate and run the full checks.'",
+      "requirements": [
+        "Abigail knows she is pregnant in the second week of July 1851, when the child quickens; Silas is born in December 1851, no day fixed (A1; L382).",
+        "After 31 May Elias never comes back to the mission gate; she hears his boat from the kitchen; one July night she sits down to write and puts the sheet away clean, and she writes him no letter in 1851; the undelivered letters among her papers stay Hannah Thorne's (A2; L382, L197).",
+        "At the end of July she tells Caleb at the gate, because he would find the house emptying or hear the town's talk and write to Honolulu, and binds him: 'I know. That's why you're not going to tell him.' / 'Yes, ma'am.' (A3; L382).",
+        "On Monday 11 August 1851 Pruett, his wagons sold, asks her on the front walk; she tells him the whole of it; he asks again in the same words, and she says yes. Whether he knew of the back stair before August 1851, and whether he ever spoke of it, stays open: it is her reading of his face (A4, D-6; L382, L348).",
+        "A mission house goes with the pulpit: a married preacher is appointed to the Sacramento station, due before September, marries them in the chapel in the last week of August, and his household is the strangers at the table in the autumn; from 1849 to 1851 the stations answer to a superintendent who appoints to them, and the chapel was set back on its blocks after the flood (A5, D-4; L382).",
+        "They sail on the Panama steamer of 1 September 1851 (A6; L382).",
+        "Her father's books stay at the mission for the school it will keep (A7; L1506).",
+        "If a boy, the child will have Father's name, and Henry's: Silas Pruett, no middle name (A8, D-1; L744).",
+        "Henry Pruett is born about 1811 and enters canon_facts.toml (Registry).",
+        "CR-107 rule 3 extends to every point of view, first person included (D-5); the tense rule for first-person interchapters told from inside one day goes into manuscript/AGENTS.md (D-2); abigail.toml is approved but provisional, short sentences 12-35% (D-3)."
+      ],
+      "open": [
+        "Whether Pruett knew of the back stair before August 1851, and whether he ever spoke of it (A4, D-6).",
+        "L366 states the deathbed wish as fact against L197 and CR-107 rule 3 (older than this CR).",
+        "When and where Hannah Thorne died, and why her letters never reached her son (for the 1863 brief)."
+      ],
+      "facts": [
+        {
+          "add_person": {
+            "id": "CT-HENRY-PRUETT",
+            "aliases": [
+              "Henry Pruett",
+              "Brother Pruett"
+            ],
+            "born": 1811,
+            "born_approx": true,
+            "died": 1862,
+            "source": "CR-108-R10"
+          }
+        }
+      ]
     }
   ],
   "explicit_cautions": [

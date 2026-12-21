@@ -5,14 +5,15 @@ turn = """Elias's own pages stand behind the Republic's word, the law is written
 canon = ["CR-028", "CR-097", "CR-108", "CR-109", "CR-110", "CR-111"]
 mode = "mixed"
 mode_note = "The arrears, the coupon and the Tuolumne are Elias's, Quiroz's paper Caleb's (the man who asked to stand level with him); the Chronicler carries the statutes and Frémont's return, which explain each other."
+locked = 2026-12-18
 +++
 
 § the-arrears · elias · 1849-05
 <!--
 where: the cuartel yard at Monterey
-present: CT-ELIAS, CT-CASTRO, Castro's lancers, the paymaster
+present: CT-ELIAS, CT-CASTRO, Castro's lancers, the paymaster (counts each stack twice, the second time with his lips), the old corporal (shuts his fist on the coin), the boy from Branciforte (the last name on the roll)
 turn: Castro's soldiers are paid their arrears in coin from the Republic's first free money, and the patronage of 1844 closes.
-synopsis: The winter's royalties, the only months when the treasury owes London no cash, are counted out in coin on a plank table in the presidio yard to Castro's soldiers, squad by squad. Castro leans against the adobe wall and watches, gives no thanks and bears no grudge. He did not expect the first free money to go to his men.
+synopsis: The winter's royalties, the only months when the treasury owes London no cash, are counted out in coin on a plank table in the cuartel yard to Castro's soldiers, squad by squad. Castro leans against the adobe wall and watches, gives no thanks and bears no grudge. He did not expect the first free money to go to his men.
 reveals: economy: the Republic's first free money goes to soldiers' arrears, paid in coin
 build: Enters on the coin on the plank table, counted by squad. Particulars: the paymaster's roll; the lancers' hands; Castro at the wall, saying nothing. Stark and still; it stops on Castro straightening off the wall, or the last name called.
 unsaid: the Battalion's rule
@@ -20,12 +21,12 @@ weight: scene
 target: 300
 pays-off: battalion-rule
 note: G2 (author, 16:30): Q13 split into two linked beats of one afternoon, with a visible break; Castro's dignity gets its own stillness, with no bondholders' agent in the yard. The rule drawn from the Battalion's wages (L283) is enacted, never stated (L325). Castro bears no grudge (author, 9 Dec); he serves the Republic that paid them.
-status: reviewed
+status: locked
 -->
 
-The coin came out of the strongbox in canvas bags and went onto the plank table in stacks of ten, and Elias watched the paymaster count each stack twice, once with his finger and once with his lips, before he called the first squad.
+The coin came out of the strongbox in canvas bags and went onto the plank table in stacks of ten, and Elias made the paymaster count each stack twice, once with his finger and once with his lips, before he let him call the first squad.
 
-They came up four at a time across the cuartel yard, the lancers of the presidio company in jackets gone brown at the cuffs, and each man gave his name, and the paymaster found it on the roll and read out what was owed him and since when, the summer before last for most of them, and counted the coin into his hand. Elias stood at the end of the table with the tally he had drawn up himself and set his initials against each line as it was paid. Most of the men closed their hands on it and stepped aside, and one old corporal shut his fist on it and did not open it all the way back to his place in the line.
+They came up four at a time across the cuartel yard, the lancers of the presidio company in jackets gone brown at the cuffs. Each man gave his name, and the paymaster found it on the roll and read out what was owed him and since when, the summer before last for most of them, what the lean customs had never cleared. Then he counted the coin into the man's hand. Elias stood at the end of the table with the tally he had drawn up himself and set his initials against each line as it was paid. Most of the men closed their hands on it and stepped aside, and one old corporal shut his fist on it and did not open it all the way back to his place in the line.
 
 All that afternoon Castro leaned against the adobe wall in the shade of the gate with his arms folded and watched his men paid. He did not come to the table, and he did not speak to the paymaster, or to Elias, or to the men as they came away. When a horse in the corral behind him began to kick at the rails he turned his head toward it and back, and that was all he moved.
 
@@ -38,25 +39,23 @@ Castro straightened off the wall. He looked across the yard at Elias, once, with
 § the-coupon · elias · 1849-05
 <!--
 where: the treasury office at Monterey
-present: CT-ELIAS, the bondholders' agent
+present: CT-ELIAS, the bondholders' agent (nobody has seen him surprised)
 mentioned: CT-CASTRO, CT-WILLIAM-HARTNELL, CT-SONORAN-MINER
 turn: Elias's own half of the claims stands behind the Republic's first cash coupon to London, his pages to go first.
-synopsis: An hour later Elias comes back from the presidio with the empty strongbox tally, and the bondholders' agent is waiting with the ledger open at 1 July and objects that emptying the treasury six weeks before the first cash coupon puts it at risk. Elias lays his own interest in the registered claims under the agent's hand, the district book's titles, entered in October with their April priority: if the customs and the bullion fall short, his pages go first. The private deed that shows Quiroz's quarter stays in the drawer, and the agent never sees it.
+synopsis: An hour later Elias comes back from the cuartel with the empty strongbox tally, and the bondholders' agent is waiting with the ledger open at 1 July and objects that emptying the treasury six weeks before the first cash coupon puts it at risk. Elias lays his own interest in the registered claims under the agent's hand, the district book's titles, entered in October with their April priority: if the customs and the bullion fall short, his pages go first. The private deed that shows Quiroz's quarter stays in the drawer, and the agent never sees it.
 reveals: economy: the Director pledges his own registered claims behind the Republic's first cash coupon to London
-build: Enters on the tally and the agent already in the room, the ledger open at July. The agent is a dry, unblinking City man who has read Hartnell's clause and knows how it was worked. Particulars: the agent's figures against the date; the certified copies from the public district book, where the four titles went in October 1848 carrying their April priority (the confidential report stays sealed until 1850); two of the three claim sheets in his name drawn from the folder and laid down; the third, Quiroz's quarter in trust, left in the drawer with the private deed; the agent's nib pausing over the priority date. "Entered in April, Mr. Thorne. Six months before the decree." "They were. Are they good for July?" No lecture, no shock. Stops on the receipt written, and the fact filed away.
+build: Enters on the agent's first line, "You have been at the cuartel, Mr. Thorne," from the clerk's table, the ledger open at July. The agent is a dry, unblinking City man who has read Hartnell's clause and knows how it was worked. Particulars: the agent's figures against the date; the certified copies from the public district book, where the four titles went in October 1848 carrying their April priority (the confidential report stays sealed until 1850); two of the three claim sheets in his name drawn from the folder and laid down; the third, Quiroz's quarter in trust, left in the drawer with the private deed; the agent's nib pausing over the priority date. "Entered in April, Mr. Thorne. Six months before the decree." "They were. Are they good for July?" No lecture, no shock. Stops on the receipt written, and the fact filed away.
 unsaid: that the Director now holds what he refused Castro
 weight: scene
 target: 550
 plants: coupon-pledge
 note: G2 split of Q13. The first time the hairline shows: the Director of Mines holds claims. The agent seeing pages from the sealed registry links to the state-secrets charge of 1850 (L309; 1.1.4). Quiroz's quarter is in trust (L307) and is not pledged. The pledge returned uncalled is the gazette's one line (chapter 18). Le Carré pass (author, 16:45): The agent notices the date; whether he is a source for the state-secrets charge of spring 1850 (L309, brought by "Elias's enemies at home") is for 1.1.4's brief to decide; here he only files it away. Historian's pass (author, 17:01): the partnership with a Sonoran is exposed only in spring 1850, when Elias puts Quiroz's paper before the committee (L353), so the agent must not see the deed. Author, 17:15: the four claims are registered three in Elias's name and one in Caleb's (L307: a share inside a citizen's registration is a Mexican's only way to hold one). Of Elias's three, two carry his half and are pledged; the third is Quiroz's quarter in trust and stays unpledged in the drawer beside the private deed, so Elias neither risks Quiroz's share nor exposes the partnership before 1850.
-status: reviewed
+status: locked
 -->
 
-An hour later Elias came up the treasury stair with Pico's order and the empty tally in his hand, and the bondholders' agent was already in the room, sitting at the clerk's table with the ledger open at July.
+"You have been at the cuartel, Mr. Thorne."
 
-He was a narrow, dry man from the City who had come out by Panama in March to watch the Republic keep its word, and in two months nobody at Monterey had seen him surprised. He would have read the mines clause Hartnell carried to London in the committee's room there, Elias supposed, and the decree on the ship coming out. He did not get up.
-
-"You have been at the presidio, Mr. Thorne."
+The bondholders' agent said it from the clerk's table, where he sat with the ledger open at July, and did not get up. Elias had come up the treasury stair an hour after the paying-out, with Pico's order and the empty tally still in his hand. The agent was a narrow, dry man from the City who had come out by Panama in March to watch the Republic keep its word, and in two months nobody at Monterey had seen him surprised. He would have read the mines clause Hartnell carried to London in the committee's room there, Elias supposed, and the decree on the ship coming out.
 
 "I have."
 
@@ -66,7 +65,7 @@ He was a narrow, dry man from the City who had come out by Panama in March to wa
 
 "My committee is also owed." His tone did not change. "It will not be paid in soldiers' gratitude, however honestly earned."
 
-Elias put the tally down on the table. Then he went to the desk in the corner, unlocked its drawer and took out the folder of the district book's certified copies. There were three claim sheets in it in his name, registered in October when the gravels were opened, each with its number and its priority from April. Two carried his own half. The third was Mateo's quarter, held in his name because in April there had been no other way to hold it. He took out two of them and laid them on the ledger, over the July column, under the agent's hand. The third sheet he left in the folder, and the folder in the drawer, beside the deed with three signatures on it, which had not been out of that drawer since he put it there, and he locked the drawer again.
+Elias put the tally down on the table. Then he went to the desk in the corner, unlocked its drawer and took out the folder of the district book's certified copies. There were three claim sheets in it in his name, registered in October when the gravels were opened, each with its number and its priority from April. Two carried his own half. The third was Mateo's quarter, held in his name since April before a Mexican could register a claim of his own, and left there to keep its April priority intact. He took out two of them and laid them on the ledger, over the July column, under the agent's hand. The third sheet he left in the folder, and the folder in the drawer, beside the deed with three signatures on it, which had not been out of that drawer since he put it there, and he locked the drawer again.
 
 "My own half of the claims on the Mokelumne," he said. "If the customs and the bullion fall short on the first of July, the committee takes these first, before the Republic misses a shilling. I will sign whatever form of words you like."
 
@@ -94,48 +93,52 @@ kind: bridge
 target: 420
 pays-off: mariposa-deed
 note: r3 (18 December 2026): drafted from the workbench packet as r2, polished on the review the author forwarded at 12:32 (the 1851 line out, one tense for the statutes, the Frémont seam); target 420 (author). Author's trim (15:52): Q9 fused with the statutes; chapter 17 opens hot on the coupon. The Comparison of Thorne and Frémont is 1861's. The statutes are here so Quiroz's scene carries no exposition (§6). The license figures are the Chronicler's to state.
-status: drafted
+status: locked
 -->
 
-Whether they were good for July was a thing the Assembly had settled that spring. The Mining Law makes a claim entered in a district book a title, to be sold, mortgaged, inherited, or pledged. It keeps the gold under the ground for the state, as the Ordinances of 1783 had, and takes five percent at the assay office. The gravels are open to any man who registers a claim and pays his license, and the license follows residence, not flag: two dollars a month for a man six months on the landing register, four for the seasonal man and the newcomer. The quartz lodes it keeps for citizens, as the Ordinances had kept them for subjects.
+Whether they were good for July was a thing the Assembly had settled that spring. The Mining Law makes a claim entered in a district book a title, to be sold, mortgaged, inherited, or pledged. It keeps the gold under the ground for the state, as the Ordinances of 1783 had, and takes five percent at the assay office. The gravels are open to any man who registers a claim and, if he is not yet a citizen, pays a license besides, and the license follows residence, not flag: two dollars a month for a man six months on the landing register, four for the seasonal man and the newcomer. The quartz lodes it keeps for citizens, as the Ordinances had kept them for subjects.
 
-The citizens are the Naturalization Act's business. A foreigner becomes one after two years' residence from his landing paper, a declaration and a civil oath, and the Act asks his religion nowhere and his color nowhere. The Assembly that passed it was still the old electorate's. Mexican law had known no color line, and the Spanish census of 1790 had entered the President's own grandmother as *mulata*. The Act's last article guarantees every church, lodge, fire company, mutual society and private school the right to choose its own members, so that the Republic was color-blind in its law and sorted in its clubs from the same afternoon.
+The citizens are the Naturalization Act's business. A foreigner becomes one after two years' residence from his landing paper, a declaration and a civil oath, and the Act asks his religion nowhere and his color nowhere. The Assembly that passed it was still the old electorate's. Mexican law had known no color line, though Spain's had: its census of 1790, counting settlers by casta, entered the grandmother of the Republic's own President, Pío Pico, as *mulata*. The Act's last article guarantees every church, lodge, fire company, mutual society and private school the right to choose its own members, so that the Republic was color-blind in its law and sorted in its clubs from the same afternoon.
 
-Frémont had begun the same year in the snow of the San Juan Mountains, at the wreck of his fourth expedition. In January he came down to Taos and Carson took him in. Carson's account, dictated years later, says he asked no questions and was told nothing. In the spring Frémont came on into the Republic by the Gila road with a party of Sonoran miners, and the clerk at the Colorado crossing entered them all, and him beside them. His entry is a landing paper, nothing more. He never filed a first paper, and no paper I have found says why.
+Frémont had begun the same year in the snow of the San Juan Mountains, at the wreck of his fourth expedition. In January he came down to Taos and Carson took him in. Carson's account, dictated years later, says little of the visit. In the spring Frémont came on into the Republic by the Gila road with a party of Sonoran miners, and the clerk at the Colorado crossing entered them all, and him beside them. His entry is a landing paper, nothing more. He never filed a first paper, and no paper I have found says why.
 
 He still held the surface of the ten leagues at Las Mariposas that Alvarado had sold him through Larkin. The district claim books that summer enter his Sonorans' placers in their own names and the quartz lodes in the names of men who had sworn the oath he would not. His steward kept a rent book, forty pages by the end of the year, of dues for surface, water, timber and mill sites, claim by claim. The license station's book has him too, in a long column of newcomers, against a few placer claims of his own at four dollars a month.
 
 § quirozs-paper · caleb · 1849-07
 <!--
 where: the bar on the Mokelumne, crowded and dug up in 1849
-present: CT-CALEB, CT-SONORAN-MINER
+present: CT-CALEB, CT-SONORAN-MINER, the bailer from Álamos (holds the full bucket and lets the water come back), Quiroz's cousins' boys
 mentioned: CT-ELIAS
 turn: Quiroz names the pledge kept by half, once, with the paper in his hand, and Caleb lets it stand unanswered.
 synopsis: Quiroz holds up his license paper to Caleb: he pays two dollars, six months on the landing register, and his seasonal kinsmen from Sonora pay four. He reads it as his pledge kept by half and says so once. Caleb, who asked to stand level with him, has no answer that is his to give.
 reveals: character: Quiroz keeps accounts of promises as he keeps them of gold, by the half
-build: Enters at Quiroz's claim, the cradle rocking, the paper taken out of an oilcloth. Particulars: the two figures printed in two languages; Quiroz's thumb on the four, his kinsmen's rate, not his; Caleb's quarter-share in the same ground. Caleb's silence carries the ache of the distance: the boy he rode the Jornada with is a Director in Monterey whose word arrives on printed paper, and Caleb is still in the gravel with Quiroz (author, G2; it sets up their meeting in 1.1.4). Stops on the paper folded away. Historian's pass (author, 17:01): the same bar as chapter 13, now noisy with Quiroz's kinsmen, who walked north from Sonora in the spring once the decree opened the gravels; the canyon dug up as Tumu feared. That is why his thumb is on their four-dollar rate.
+build: Enters on a blasting charge downstream and the mules blowing, then Quiroz's claim, the cradle rocking, the paper taken out of an oilcloth. Particulars: the two figures printed in two languages; Quiroz's thumb on the four, his kinsmen's rate, not his; Caleb's quarter-share in the same ground. Caleb's silence carries the ache of the distance: the boy he rode the Jornada with is a Director in Monterey whose word arrives on printed paper, and Caleb is still in the gravel with Quiroz (author, G2; it sets up their meeting in 1.1.4). Author, 15:06: one of the Álamos men goes still when Caleb steps up, the bailer holding his full bucket before Quiroz's "Don Caleb" (Caleb is the American at Sutter's desk with the license books); Quiroz works the horn spoon, the black sand tilted off until a thread of yellow stays; the half-for-protection at the lower ford is Quiroz's own river talk, two men from Hermosillo his boys walked past to the recorder, so that his "Half." is weighed against it and Caleb's silence carries no ledger; the buckeye from chapter 13 is a stump on the bank, the rest of it in the dam (Tumu unnamed). Stops on the paper folded away. Historian's pass (author, 17:01): the same bar as chapter 13, now noisy with Quiroz's kinsmen, who walked north from Sonora in the spring once the decree opened the gravels; the canyon dug up as Tumu feared. That is why his thumb is on their four-dollar rate.
 unsaid: a verdict on Elias's word
 weight: scene
-target: 700
+target: 800
 pays-off: quiroz-pledge
 plants: quiroz-paper
 note: L322, said once, with the paper in his hand. quiroz-paper pays off with the twenty-dollar bill of spring 1850 (1.1.4). Stage 3 dates the scene and places the camp.
-status: reviewed
+status: locked
 -->
 
-Caleb had been three weeks at the fort with the license books, and the bar was not quiet anymore when he came back to it. He could hear it before he came round the bend: the cradles going like a mill, a hundred of them, and men shouting to each other in four languages, and somewhere downstream a blasting charge that set the mules to blowing. The river was turned. A company of ten had built a dam of logs and brush across it at the head of the bar as soon as the snow water went down, and cut a race through the gravel on the far side. The old bed lay half bare and steaming in the sun with men working it shoulder to shoulder. There were Americans and Sonorans and a crew of Hawaiians, and two Frenchmen who worked alone and spoke to nobody. At night there were monte tables under a brush awning by the ford, and a man sold whiskey out of a tent beside them.
+Somewhere downstream a blasting charge went off, and the mules on the trail set to blowing, Caleb's with them. He had been three weeks at the fort with the license books. Round the bend the bar was not quiet anymore: the cradles were going like a mill, a hundred of them, and men were shouting to each other in four languages. The river was turned. A company of ten had built a dam of logs and brush across it at the head of the bar as soon as the snow water went down, and cut a race through the gravel on the far side. The old bed lay half bare and steaming in the sun with men working it shoulder to shoulder. There were Americans and Sonorans and a crew of Hawaiians, and two Frenchmen who worked alone and spoke to nobody. At night there were monte tables under a brush awning by the ford, and a man sold whiskey out of a tent beside them.
 
-The hole they had dug the first autumn was somewhere under a heap of tailings. Caleb could not have said where.
+The hole they had dug the first autumn was somewhere under a heap of tailings. Caleb could not have said where. The buckeye he could find. Its stump was on the bank, cut off waist-high, and the rest of it was in the dam.
 
-Quiroz's claim was at the inside of the old turn, somewhere near where Elias's stake had been. He had three of his cousins' boys on it and two men from Álamos Caleb half knew, all of them come north in the spring when the decree opened the gravels. One was rocking the cradle and another bailing, and Quiroz stood over the riffles with a horn spoon and did not look up until Caleb was beside him.
+Quiroz's claim was at the inside of the old turn, somewhere near where Elias's stake had been. He had three of his cousins' boys on it and two men from Álamos Caleb half knew, all of them come north in the spring after the decree opened the gravels. One of the boys was rocking the cradle. The man bailing was one of the Álamos men. When he saw Caleb come down off the bank he stopped with the bucket full and stood holding it, and did not say anything, and let the water in the hole come back round his boots.
+
+Quiroz was at the foot of the riffles with a horn spoon. He had scraped up a spoonful of what they held and was washing it in the race, a dip and a turn and a dip, tipping the light stuff over the lip until there was only black sand in the bottom of the horn. Then he tilted it slowly, and the black sand went off the edge a little at a time, and a thread of yellow stayed. He looked at it, and then he looked up.
 
 "Don Caleb."
 
 "Mateo."
 
-They talked about the water dropping, and the dam that would go out in the first rain, and the price of flour at the ford. Then Quiroz put the spoon down and wiped his hands on his trousers and took something out of his shirt. It was folded in a piece of oilcloth. He unfolded the oilcloth and then the paper inside it.
+The man from Álamos threw his water and bent for the next.
 
-It was his license. Caleb had seen a few hundred of them at Sutter's desk. This one was worn soft at the folds already. It was printed in two columns, Spanish and English, with his name written in, Mateo Quiroz of Álamos, and the date of his first paper, the first week of the decree. Under that were the two figures in print, in both languages, two dollars a month and four.
+They talked about the water dropping, and the dam that would go out in the first rain, and the price of flour at the ford. There were two men from Hermosillo at the lower ford, Quiroz said, who had found good gravel and were working it for an American now, and gave him half of what they washed so that nobody would run them off it. His boys had walked past them in April on their way to the recorder. Then Quiroz put the spoon down and wiped his hands on his trousers and took something out of his shirt. It was folded in a piece of oilcloth. He unfolded the oilcloth and then the paper inside it.
+
+It was his license. Caleb had seen a few hundred of them at Sutter's desk. This one was worn soft at the folds already. It was printed in two columns, Spanish and English, with his name written in, Mateo Quiroz of Álamos, and the date of his landing paper, the first week of the decree. Under that were the two figures in print, in both languages, two dollars a month and four.
 
 Quiroz put his thumb on the four.
 
@@ -143,65 +146,67 @@ Quiroz put his thumb on the four.
 
 He said it once, plainly, the way he said what a pan had shown. Then he folded the paper along its folds and the oilcloth round it and put it back inside his shirt.
 
-Caleb did not say anything. He had his own paper in his saddlebag, the district book's copy of his claim with his name on it and no license fee at all, because he had sworn the Republic's oath on the Fourth of July in 'forty-six. Downriver on the Mokelumne there were Americans who had taken Sonorans into their companies to work for half the gold, and kept the other half, and called it protection. He knew that. Quiroz was not one of those. His cousins' boys were on the book in their own names, and nobody could jump them and keep the ground. That was true too.
+Caleb did not say anything. He had his own paper in his saddlebag, the district book's copy of his claim with his name on it and no license fee at all, because he had sworn the Republic's oath on the Fourth of July in 'forty-six.
 
-But it was not his to say. He had asked once to stand level with this man, at a bench in Carquinez, and Elias had given it to him. He could not give Quiroz anything. The man who could was in Monterey, and what he gave came up the river on printed paper, and Caleb had not seen him since March.
+It was not his to say. He had asked once to stand level with this man, at a bench in Carquinez, and Elias had given it to him. He could not give Quiroz anything. The man who could was in Monterey, and what he gave came up the river on printed paper, and Caleb had not seen him since March.
 
 Quiroz picked up the horn spoon again. One of the boys called something to him about the water, and he answered, and bent to the riffles, and after a while Caleb went back to his own end of the claim and his own shovel.
 
 § the-tuolumne · elias · 1849-09
 <!--
 where: the American Camp on Woods Creek, a branch of the Tuolumne
-present: CT-ELIAS, the American miner who moves the resolution, the Tuolumne miners
-mentioned: the State Assay Office, the county board
+present: CT-ELIAS, the county recorder, the camp's chairman (sits very straight behind the sluice board), the camp's clerk (writes the figures down as fast as they come), the man in the clean shirt who puts the camp's case (the only clean shirt on the flat), Abner Stebbins who moves the resolution (two finger joints gone, sunburned to the collar), the Tuolumne miners
+mentioned: the State Assay Office, the county board, the Assembly
 turn: Americans who cannot vote until 1851 get their names in print, and Elias takes their motion as the Republic's own.
-synopsis: Elias rides into a rowdy American camp on the Tuolumne where the men are shouting taxation without a vote. He does not lecture: he lays out the county's license receipts, the half spent in the county and on what, and the date their vote comes under the Naturalization Act. A sharp-tongued miner stands up and moves that if the Republic prints what it took from them it can print who they are, and Elias says yes on the spot and promises the resolution at the head of the first list.
+synopsis: Elias walks into the American Camp's miners' meeting in session and asks the chair for the floor. A man in a clean shirt puts the camp's case through the chair: four dollars a month to a government they never elected, the Sonorans up the creek paying two, and the ballot not until 1851. Elias answers the license with its own logic, concedes the vote and gives its date, and lays out the county's receipts, the half kept in the county and what it will build. Abner Stebbins moves that if the Republic prints what it took it prints who paid it; the man in the clean shirt seconds; Elias says yes and asks for a fair copy for the head of the first list.
 reveals: economy: half of each county's license receipts is earmarked for that county, and the Director shows the receipts to the men who paid them
-build: Enters on the flat already loud, a stump or a barrel for a table, the men's skepticism before his horse is tied. Tough and dry, not triumphant: no cheering crowd. The men still resent two years' wait for the vote and test the twenty-five-year-old Director's nerve; he neither blusters nor panders. Particulars: one shouted line with the double grievance in it, the newcomers' $4 without a vote against the Sonorans up the creek paying $2 for six months on the register (research R4; L322), and Elias not taking the bait (the licence follows residence, whatever a man's flag); the receipts laid out on the stump, weighted with a stone; the date of the first vote said once; the motion-maker, one memorable physical detail and a plain voice, no archetype, a man who wants a receipt and his name spelled right. Stops on Elias's yes, and the motion-maker leaning over the stump to spell his own name out letter by letter for Elias's pencil.
+build: Enters on the chairman's voice recognizing the Director, from behind a sluice board across two stumps, a clerk with a ledger at its end: the camp governs itself and Elias asks its leave. Tough and dry, not triumphant: no cheering crowd. Particulars: the double grievance put through the chair with a war's precedent in it (research R4; L322); Elias's answer (the license follows the register, and a man who strips a bar and sails builds no road) and his plain concession on the vote, its date said once; the receipts on the board under a stone, the clerk copying the figures as Elias reads them; Abner's motion as an audit ("Totals are cheap") with a headcount's edge, which Elias meets straight. The meeting's discipline is set once (one "Mr. Chairman", the chair's nod); the second and the vote are one sentence. Stops on the name written at the head of the abstract, struck out and written again under Abner's eye.
 unsaid: that the names are a bargain for their loyalty
 weight: scene
-target: 700
+target: 925
 plants: tuolumne-motion
-note: Author, 17:15: the 1849 American majority gets a living, non-hostile face on the page (L334: "the names are a miners' meeting's idea ... Elias prints the resolution at the head of the first list"; L322: the county half from the autumn of 1849; L320: the vote after two years' residence, so the men of 1849 vote from 1851). CR-111 rule 9: Elias wins a tough room with charm and nerve, liked as well as right, just before he is cold to the Olompali sergeant in chapter 18. CR-109's wins read as wins (author, 8 Dec). Canon gives the meeting, not Elias's presence at it; his presence is this section's invention, recorded for CR-108-R7. The motion-maker stays a plain name or none (a one-section extra; rule 6). Research R4 (decided 18:12): the American Camp, Sonoran Camp a few miles up the creek (Bancroft's map); the shouted line seeds the southern camps' $20 demand of spring 1850 (L353, 1.1.4) without naming it.
-status: reviewed
+note: Author, 17:15: the 1849 American majority gets a living, non-hostile face on the page (L334: "the names are a miners' meeting's idea ... Elias prints the resolution at the head of the first list"; L322: the county half from the autumn of 1849; L320: the vote after two years' residence, so the men of 1849 vote from 1851). CR-111 rule 9: Elias wins a tough room with charm and nerve, liked as well as right, just before he is cold to the Olompali sergeant in chapter 18. CR-109's wins read as wins (author, 8 Dec). Canon gives the meeting, not Elias's presence at it; his presence is this section's invention, recorded for CR-108-R7. Research R4 (decided 18:12): the American Camp, Sonoran Camp a few miles up the creek (Bancroft's map); the grievance seeds the southern camps' $20 demand of spring 1850 (L353, 1.1.4) without naming it. Author, 18 December, 14:22: rebuilt on five moves: the camp's meeting already in session under its chairman, with the barrel man cut (miners' meetings with chairman, motion and written resolutions [S~]); the opposition's argument given constitutional teeth, backed by the landlord bridge's "The Assembly that passed it was still the old electorate's"; Elias answering as an equal and conceding the vote; Abner's motion through the chair as an audit; the yes and the pencil sharpened. The mover keeps a plain name (rule 6), given only at the end; ch18's gazette prints it "spelled out in full". Author, 14:35: target raised to about 925; the parliamentary choreography compressed by about 100 words.
+status: locked
 -->
 
-The American Camp on Woods Creek was loud before Elias had his horse tied. Somebody had seen him coming up the trail from the Stanislaus with the county recorder, and by the time he walked onto the flat there were sixty or seventy men there, and more coming up from the creek with their shovels still in their hands. Most of them were Americans of that year's emigration, by Panama or over the plains, and they had the look of men who had been told something on the way out that the country had not delivered.
+"The chair recognizes the Director of Mines," said the man behind the sluice board, "if he wants the floor."
 
-A big man in a red shirt was up on a barrel.
+The board had been laid across two stumps at the top of the flat, and the man behind it was gray-bearded and sat very straight, with a clerk at the end of it keeping the minutes. The American Camp on Woods Creek had been in meeting since noon. Sixty or seventy men sat on the slope below the tents or stood at the back with their arms folded, Americans of that year's emigration, by Panama or over the plains, who had the look of men who had been told something on the way out that the country had not delivered, and they had watched Elias and the county recorder walk the whole length of the flat without one of them getting up.
 
-"Here's the Republic!" he said. "Here's the man who takes our dust! Ask him when we vote!"
+Elias took the floor. He opened his saddlebag, took out the county's book of license receipts and the recorder's abstract, and laid them on the board under a stone to keep the cool wind coming up the creek from dispersing them. Before he had straightened, a man on the front bench was on his feet, the only man on the flat in a clean shirt.
 
-They asked him, all of them at once. Elias did not try to talk over them, but walked to the stump in the middle of the flat that somebody used for a table, opened his saddlebag, took out the county's book of license receipts and the recorder's abstract, and laid them on the stump with a stone on them because the wind was coming up the creek. Then he waited.
+"Mr. Chairman." The chairman nodded to him, and he spoke to the chair and not to Elias. "I'd like the Director to answer this meeting one thing. We pay four dollars a month to a government we had no hand in electing, under a law its Assembly passed before most of us were in the country. Up the creek at the Sonoran camp they pay two, and we're told to wait till fifty-one for a ballot. Where I come from they fought a war over a smaller tax than that."
 
-"Four dollars and no vote," a man shouted at him from the back. "And the Mexicans up at the Sonoran camp pay two, on better ground than this. Is that the Republic's justice?"
+He sat down, and a growl of "That's so" went along the benches and up the slope behind them.
 
-Some of them laughed. Some of them did not.
+"They pay two because they've been six months on the register," Elias said. "So will you, when you've been on it as long. The license follows the register, not the flag. A man who strips a bar in the summer and sails for home in November leaves no road behind him, and the law charges him for that. There are Sonorans up that creek who walked in at Easter, and they pay four, the same as you."
 
-"They pay that because they've been six months on the register," Elias said, quietly enough that the men nearest him stopped talking to hear it, and then the men behind them. "So will you, when you've been on it as long. The license follows the register, not the flag. There are Sonorans up that creek who came in at Easter and pay what you pay."
+"And the vote?" the same man said, without getting up.
 
-That was not what they had wanted to hear, and they let him know it. He let them. When it had gone down a little he turned the receipt book round on the stump so the front rank could see it.
+"You're right about the vote." Elias said it plainly, and the flat went quieter than it had been. "Nobody on this creek had a hand in the Assembly that passed the Act. Under the Act you'll have a hand in the next one: a man who landed this year and declares and takes the oath votes in fifty-one. I have a copy in my saddlebag for any man who wants to read it. I can't hand you a ballot before then. It isn't mine to hand." He turned the receipt book round on the board so that the chairman and the front bench could read it. "This is."
 
-He read them what the county had taken from them since April, by the month, and where it had gone, which was Monterey, all of it, and he told them that from this autumn half of every county's receipts would stay in the county that paid them, by law, and be spent where they could watch it spent. He read them what the half was going to be spent on, which was a road from Wood's Crossing to the Stanislaus, a ferry on the Tuolumne, the recorder's office, the circuit judge's salary, and the mail. He told them that every quarter each county's receipts and what it spent would be printed, in English and Spanish, for any man to read. He told them when the circuit court sat, and he told them that a man who had landed in 1849 and declared and taken the oath would vote in 1851, and that this was in the Act, and he had a copy in his saddlebag for any man who wanted to read it.
+He read them what the county had taken off the creek since April, month by month, and where it had gone, and the clerk wrote the figures down as fast as he read them out. All of it had gone to Monterey.
 
-He did not tell them to be patient. He did not tell them they were lucky. He put the stone back on the papers and stood there.
+"From this autumn half of it stays in the county," he said. "That is the law. A road from Wood's Crossing to the Stanislaus, a ferry on the Tuolumne, the recorder's office, the circuit judge's salary, the mail. Every quarter the county's receipts and what it spent will be printed, in English and Spanish, and any man here can set the sheet beside this book."
 
-A man near the front put his hand up, as if this were a school. He was a lean man of forty or so, sunburned to the collar, and the first joint was gone from two fingers of the hand he held up.
+He put the stone back on the papers and stood where he was. He had not told them to be patient, and he had not told them they were lucky.
 
-"I move something," he said.
+A man at the end of the second bench got up. He was forty or so and sunburned to the collar, and the first joint was gone from two fingers of the hand he rested on the bench in front.
 
-Somebody told him to go ahead, Abner.
+"Totals are cheap," he said, in a flat Yankee voice that did not carry far and did not need to. "Any clerk in Monterey can print a figure. I move this camp resolve that if the Republic prints what it took off us, it prints who paid it, every man's name, in the same paper. Then a man can check his own receipt against the column." He looked along the benches, and then at Elias. "And Monterey can see how many of us there are on this creek."
 
-"I move," Abner said, in a flat Yankee voice that did not carry much and did not need to, "that if the Republic can print what it took off us, it can print who we are. Every man's name that's paid. In that paper of yours." He turned round to the others. "Then a man can see he's been counted."
+Two men seconded it before the chair could ask, one of them from the front bench, and the ayes carried it across the flat without a voice against it.
 
-There was a silence on the flat. Then somebody seconded it, and somebody else, and the big man on the barrel said he would vote for that, by God, if he had a vote.
+Elias had heard the last of it as well as the first. "Yes," he said. "Let your clerk give me a fair copy. It goes at the head of the first list, as moved."
 
-"Keep it by you," Elias said. "You'll get to use it." Somebody laughed, and it was not at him.
+The man in the clean shirt said he would vote for that in Monterey too, by God, if he had a vote there.
 
-Then he turned back to Abner. "Yes."
+"Keep it by you," Elias said. "You'll get to use it."
 
-They looked at him.
+Somebody laughed, and it was not at him.
 
-"Yes," he said again. "The first list. With your resolution at the head of it, as you've moved it."
+The clerk wrote it out fair, the chairman signed it, and Elias turned the recorder's abstract over to its blank side for the mover's name.
 
-Abner came up to the stump. He took the pencil out of Elias's hand without asking and then thought better of it and gave it back, and leaned over the recorder's abstract with his maimed hand on the stone, and spelled his name out for Elias letter by letter, slowly, so there would be no mistake.
+"Abner Stebbins," the man said, and came round the end of the board to watch the pencil the way a man watches his dust go onto the scale. "Two b's."
+
+Elias had written one. He struck it out and wrote the name again in full, and Stebbins watched him do that too.

@@ -496,3 +496,319 @@ Doc (ch17 r1): [Pacifica 1.1.3 · Chapter 17 · The Coupon (r1)](https://claude.
 **Open for the author:** the-bridge names "this archive" outside the section's slot (the initialed copy); london-and-washington carries eight papers in 575 words and the-opening-managed seven in 500 (`chronicler.py cards 1.1.3`).
 
 **12:56, the author's transition** (made in the reading doc, carried into the r1 Doc and the repo): the coupon now ends on the agent making his note; his "They are good for July" and the paragraph of the receipt and the pocketbook are cut, so the Chronicler's "Whether they were good for July" answers Elias's question. In the landlord: "to be sold, mortgaged, inherited, or pledged"; "The citizens are the Naturalization Act's business." The agent stays a possible source for the state-secrets charge of 1850 (L309): the scene and his remark on the April priority set him up without the pocketbook (author, 13:03).
+
+## 18 December 2026, `lots-ride` drafted (r1)
+
+Drafted at the author's word (13:10) from the stub, about 650 words (target 600, the author's trim about 550; inside the band). Voice check OK (10.8 % over forty words, mean 17.6). The French are "a French admiral", so Tromelin needs no registry ID. Judd is named once as the king's minister and stays in San Francisco; Alexander is "his brother" and silent. To confirm at the fact audit: the governor's house broken up in the fort (Kekūanaōʻa's, Lot's father) against Ten Eyck to Jones, 31 August 1849; the vaqueros of 1832 sent for by Kamehameha III. Pass A and Pass B wait for the whole chapter.
+
+## 18 December 2026, chapter 18 drafted (r1)
+
+At the author's word (13:44): `the-window` (about 1,650 words), `the-gazette` (about 200) and `eli` (about 620) drafted in order after `lots-ride`; chapter 18 about 3,150 words against 3,030 in targets. Voice check OK for Elias (11.8 % over forty words) and the Chronicler. The gazette rests on the record sheet's seven recommendations, which the author has not yet picked; the pledge line is quoted in the recommended English wording and catalogued under `gazette-first-number-1849`; the mover's name is said to be printed but not given (Abner's surname stays the author's). Tic fixes before review: "It was even true." (echo of chapter 16), and the queue's laughter thinned so Abigail's scene keeps the laugh. Pass A and Pass B run in fresh contexts on the reader text.
+
+Pass A and Pass B (fresh contexts) applied in one fix list: lots-ride's line on what the Republic had afloat cut (it nearly said the unsaid); the gazette's coats sentence cut to "What the camps said of him went round as talk" (nearly said the legend), "Neither is false" cut (a verdict no source gives), the list "of the men who had paid" with the resolution "moved at Woods Creek" at its head; Sacramento's "levee" made "bank" and "embarcadero" (the levee is 1850); "the Mint" made Philadelphia; "twenty-two carats fine", "half a carat apart"; the sergeant named Sergeant Ortega (a plain name, CR-111 rule 11) and placed "one of the dozen who came up the wash behind Elias"; the speech down the queue heard, not watched; Lot glossed ("the two Hawaiian princes", "my uncle the king"); the Mines office's San Francisco rooms on Montgomery Street; "So." cut from the sergeant (third chapter running); "jeweler". Not taken: Pass A's reversal of the brightening (Mitchell has the bead go dull and still before it takes the pure metal's look); Pass B's Abner "that paper of yours" (the paper Elias had just promised). Reader edition r1: https://claude.ai/artifact/6LWd9629BWGPXjNdx2n1Bf
+
+## 18 December 2026, 14:10, the scene-opener rule (author)
+
+The author found the establishing-shot opener piling up in chapters 17 and 18 ("X was already Y before/by the time Elias Z"). Diagnosis: the later build lines named a state relative to the POV character's arrival ("already loud", "the agent already in the room", "after the examination is over") instead of a first moment, and the entry-bridge rule invited the bridge into the first sentence; the paragraph opener rule had left the scene's first sentence as the one place for the old neat sentence. Approved: (1) PROCEDURE.md gains the scene-opener rule, a `build` that names a first moment, the entry bridge moved off the first sentence, Pass A quoting every scene's first sentence; (2) builds of the rewritten scenes updated; (3) new openers for `the-coupon`, `the-tuolumne`, `quirozs-paper` (chapter 17), `lots-ride` and `the-window` (chapter 18), and a sweep of chapter 18: the creek simile, "the only part of the State Assay Office that most of the Republic would ever see", "He did not like to be hurried and was not", the balance's antithesis, "The name is in no number of the gazette" (the gazette now opens on the first number and names the window's name at its end), "often enough by now to mean it", "a woman's face he had never seen, and it was hers". Left for the author: `london-and-washington` (chapter 14) opens on an announcing Chronicler sentence ("three distant rooms settled whether…"), and `eli` opens on the river.
+Reader edition r2 (after the scene-opener round): https://claude.ai/artifact/H7xu6pAJPcoZKZdvU6TQJo
+- 14:14, author: `eli` reopened on the clerk's ruling about the press, hanging on the gazette's last line.
+
+**18 December, 14:17, the author's preliminary fixes on ch17**, applied:
+1. *the-coupon:* "You have been at the cuartel, Mr. Thorne." (the presidio chapel is all that stands; also in the record's build line).
+2. *quirozs-paper:* "the date of his landing paper". The landlord bridge keeps "first paper" for the declaration of intention.
+3. *quirozs-paper:* "in the spring after the decree opened the gravels".
+4. *the-tuolumne:* the reported-speech wall is broken into three beats. Two are in direct speech: the county half ("That is the law. You'll be able to watch it spent.") and the vote in 1851 ("It's in the Act. I have a copy in my saddlebag…"). Between them, what the half would build and the quarterly printing.
+5. *the-arrears:* the six-"and" sentence is split after "the cuffs" and after "since when".
+
+Voice check after the fixes:
+- Elias's long-sentence share is 4.6% against 8–12%, and his mean 15.5 against 17–26. The author's splits removed three sentences over forty words; his note puts Elias's cadence at about fifteen words.
+- The Chronicler (5% over forty, 5% under eight) and Caleb (0% over forty) were already outside the profiles before these fixes, since the landlord's v4.1 redraft and the quirozs-paper edits.
+- Left for the author: the profiles or the prose.
+
+**18 December, 14:22, the author's five moves for `the-tuolumne`**, applied (scene rebuilt, status back to drafted):
+1. The meeting is already in session: a chairman behind a sluice board on two stumps, a clerk with a ledger. Elias asks the chair for the floor. The barrel man is cut. The opener follows the scene-opener rule: the chairman's voice recognizing the Director.
+2. The camp's case is put through the chair by a man in a clean shirt: four dollars to a government they had no hand in electing, under a law passed before most of them were in the country (the-landlord bridge: "The Assembly that passed it was still the old electorate's"); two dollars up the creek; the ballot in fifty-one; "they fought a war over a smaller tax than that".
+3. Elias answers as an equal:
+   - on the license, its logic: "a man who strips a bar in the summer and sails for home in November leaves no road behind him";
+   - on the vote, a plain concession: "He's right about the vote, Mr. Chairman … It isn't mine to hand. This is.";
+   - then the receipts, with the clerk copying the figures.
+4. Abner Stebbins (a plain name, rule 6) moves through the chair: "Totals are cheap … Any clerk in Monterey can print a sum", every man's name in the same paper, "And Monterey can see how many of us there are on this creek". The man in the clean shirt seconds.
+5. "Only to say yes. Pass it, and let your clerk give me a fair copy." The by-God line goes to the seconder. The closing beat: Elias writes the name at the head of the abstract, "Abner Stebbins. Two b's." He had written one; he strikes it out and writes it again, and Stebbins watches him do that too. This pays forward to the gazette's "mover's name spelled out in full" (ch18).
+
+About 1,000 words against a target of 700 (+20% = 840). The meeting's forms (recognition, motion, second, the question put) cost the difference. Flagged to the author rather than cut. Elias's voice: 4.2% over forty words, mean 16.0, still under the profile.
+
+**18 December, 14:35, the walk-on rule and its tools (author)**
+
+The author's count ("A narrow man") turned up a habit:
+- three walk-ons are "narrow": ch12 at the gate, the ch17 agent, and the ch17 clean shirt;
+- the build–age–clothes introduction appears ten times, eight of them in chapters 14–18.
+
+Approved: (1) a lint and (2) a register.
+
+1. **`tools/lint_walkons.py`** flags build words on a person, the "… was a <words> man/woman" introduction, and rounded ages. Caps are in `manuscript/style/walkons.toml`: each build word in one scene a section; the formula and a rounded age once a chapter. A word repeated inside one scene counts once. Locked chapters never fail on their own, and repeats across sections are watch items. Its first run over 1.1.3 leaves four failures for the author:
+   - "big" (ch15 the-seal, Pico "He was a big man"; ch16 the Hawaiian);
+   - "lean" (ch14 the commandant; ch16 the young man with his paper);
+   - ch18: three introductions (Kohler, the sergeant, Abigail) and two rounded ages (Kohler "near forty", the sergeant "twenty years older").
+2. **The register.** A walk-on's one particular goes in parentheses at the end of its `present` entry. `outline.py walkons` lists the register; `outline.py check` refuses a particular that shares a word with another walk-on's, and one that is only build or common words. `present`/`mentioned` now split on commas outside parentheses. The 1.1.3 walk-ons are backfilled; the locked sections are untouched.
+   - Its first run caught "finger": the paymaster counts with his finger (the-arrears) two scenes before Abner's two finger joints. The paymaster's tag is now his lips; the prose still has both, left for the author.
+
+`PROCEDURE.md` gains the walk-on rule among the drafting rules, the lint in the after-each-chapter reports, and Pass A quoting each walk-on's introduction. `manuscript/AGENTS.md` documents the `present` tag and the tools. Tests: `tools/tests/test_walkons.py`.
+
+**The-tuolumne, compressed (author, 14:35):**
+- The target is raised to 925.
+- Parliamentary discipline is set once (one "Mr. Chairman", the chair's nod). Elias takes the floor without asking; the chair's "Order" is cut.
+- The second and the vote are one sentence: "Two men seconded it before the chair could ask, one of them from the front bench, and the ayes carried it across the flat without a voice against it." Elias's yes comes after the vote.
+- Abner is named only at the end ("Abner Stebbins," the man said … "Two b's.").
+- The two walk-on introductions are rewritten. The clean-shirt man is "the only man on the flat in a clean shirt", and "narrow" is gone. Abner is introduced by his fingers alone; "lean and forty or so, sunburned to the collar" is gone.
+- The result is 933 words; "ledger" (twice) and "sum" (watch words) replaced by "minutes", "the figures down" and "a figure". Elias is at 3.6% over forty words, mean 16.5.
+
+**18 December, 14:46, the walk-on lint's four findings fixed (author: "fix them; Abigail gets a knockout introduction")**
+- ch14 navidad: "a lean officer in a cloak" becomes "in his cloak"; the particular is that he stands by the door and will not sit.
+- ch15 the-seal: Pico is no longer "a big man". He was already introduced in ch8, and the key he carries to Mass and to dinner is his particular.
+- ch16 sutters-fort: the Hawaiian loses "big" (he shouts in his own language). The young man with his paper becomes "He had shaved for it. There was a fresh cut on his chin."
+- ch18 the-window: Kohler keeps the touchstone and Maiden Lane and loses "stout, square, clean-shaven … near forty". The sergeant loses his hat, carried in and put on (an overused image), and "short, broad, bowlegged … gray moustache", and keeps "twenty years older than Elias" and the laugh that starts before he reaches you.
+- ch18 eli, **Abigail**. She has been sitting on his step under his lantern, darning a gray wool stocking while she waits for him. She does not put the work down to stand up. She stands in his path with her hands on her hips, the stocking on one fist and the needle through the heel, and he sees this before he has finished his petitioner's answer. The section now ends on her taking the needle out of the heel and going on darning in the street while he laughs. The image is the girl who mended his clothes and sewed the Plutarch's leaves with darning thread (1.1.1, ch3), and her mark for the book: the woman who mends him, and who does not stop her work for the Director. "Tall young woman in a dark bonnet and a gray shawl" is gone. The bonnet stays in the recognition paragraph.
+
+Lint over 1.1.3: none over the caps. Section voices: Elias 8.8% over forty words with a mean of 18.9, Caleb in band.
+
+**18 December, 14:58, the walk-on rule corrected (author)**
+"I absolutely do want characters on page to have physical attributes. I just want them to be specific and distinct rather than shared over and over again with other characters", and "I just don't want them to follow the exact same pattern every time." The 14:46 round over-corrected:
+- **Restored:** the ch14 commandant ("a lean officer in a cloak"); ch16's big Hawaiian and "a lean young man in a hickory shirt" with the cut on his chin; the ch18 sergeant ("a short, broad, bowlegged man twenty years older than Elias, with a gray moustache…") and his hat, carried in and put on.
+- **Kohler** keeps his physique in a different shape from the sergeant's: "He was stout and square and near forty, and he still shaved every morning in a city of beards, as he had when he was a jeweler on Maiden Lane…".
+- **Kept:** Pico without "He was a big man" (ch8 already gave his size), and Abigail's darning.
+- **The rule** (PROCEDURE.md, `walkons.toml`) now asks for specific, distinct physical attributes and a varied introduction shape. It no longer asks for no physique.
+- **The lint's cap** is the same physique word on at most two characters a section; "lean" twice in 1.1.3 passes. "Twenty years older than" no longer counts as a rounded age.
+- **The register** takes physical particulars. Common physique words in a tag no longer draw a warning; they simply do not make it distinct.
+- Lint over 1.1.3: none over the caps.
+
+**18 December, 15:06, quirozs-paper, four moves (author), and Abner's physique back**
+1. **The Álamos man reacts.** When Caleb comes down off the bank, the bailer stops with the bucket full and lets the water come back round his boots. He does not greet Caleb, the American who sits at Sutter's desk with the license books. Then Quiroz says "Don Caleb", and the man throws his water.
+2. **The half-for-protection is Quiroz's.** It moves into the river talk: two men from Hermosillo at the lower ford work their gravel for an American and give him half of what they wash; his boys walked past them in April to the recorder. Caleb's defensive ledger (the downriver Americans, "Quiroz was not one of those", "That was true too") is cut, the passage Pass A flagged. His silence now holds only his fee-free paper, Carquinez and Monterey.
+3. **The canyon's trace.** "The buckeye he could find. Its stump was on the bank, cut off waist-high, and the rest of it was in the dam." Tumu is unnamed.
+4. **The craft.** Quiroz washes a spoonful in the race and tilts the black sand off the horn until a thread of yellow stays, then looks up.
+
+The target is raised to 800 (853 words); Caleb's voice is in band. Abner: "He was forty or so and sunburned to the collar"; "lean" stays out (it would be the section's third).
+
+The author's Doc edit of the-tuolumne (rev 56) is brought into the repo: "under a stone to keep the cool wind coming up the creek from dispersing them". `walkons.toml` ignores common verbs in tags ("come" had collided).
+
+## Stage 5: checks and review (18 December 2026, from 17:45; the author: "Close 1.1.3 first")
+
+**Scripts.** `outline.py check`, `lint_canon.py` and `lint_walkons.py` are clean. Elias and Caleb are in band; the Chronicler is OUT at 10.8% over forty words against 12–15% (G4 sheet). The cross-section tic report finds "did not answer" rising (1, 3, 5 in 1.1.1–1.1.3), so it and the hat-in-hand gesture are added to `style/tics.toml`.
+
+**Reviews in fresh contexts** (packets in /tmp/s5: no notes, no build lines):
+- Pass A over the whole section, with records;
+- Pass B, the blind reader, over the book so far and then chapters 13–18;
+- a fact audit against research.md and canon, with web checks for real history;
+- the Chronicler referee, with the cards and the finding aid.
+
+**Applied (one consolidated list):**
+- *Facts:*
+  - ch13: the cornet is boiled weak, then strong, then strong again (Mitchell, research), as the sergeant in ch18 fails for not doing. The Battalion is "released from their internment in the spring" (L283).
+  - ch14 navidad: Jalisco's war party "called for war to the end all year" (R10: the open break comes after 2 February). The *Globe* reads the division "once the Senate lifted its secrecy" (the treaty was taken in executive session).
+  - ch15: Pico's Sonorans have washed "since before Placerita" (L297: nothing false to Larkin).
+  - ch16: the Oregon man came "from the Willamette by the pack trail with two horses" (Burnett's first wagons reach the Yuba only on 5 November 1848).
+  - ch18: Kohler was "a jeweler in New York and an alderman of its Sixth Ward" (sourced; Maiden Lane was not), with the rounded age gone.
+- *Brief and canon:*
+  - Judd unnamed (Q10): "The king's minister".
+  - The gazette no longer settles who first said the name: "not the name the queue had begun to give him" (L331).
+  - Ortega is "one of de la Torre's lancers at Olompali", and the wrong-way "came up the wash behind Elias" is cut (unsaid: the slope).
+  - "Ingot" for stamped metal throughout the-window, and "drew the bolt" in the-deed (brief §7).
+  - The landlord bridge says a license is paid "if he is not yet a citizen" (L322: foreign-miner licenses). "The grandmother of the Republic's own President, Pío Pico".
+- *Clarity:*
+  - "Then Pico laid the addendum"; "Elias hammered it thin".
+  - Glosses: "Prince Lot", "the Carquinez yard's launch", "Kohler's boy from the assay office", "his younger brother Marcus", "Abel Stearns's house", "his wife's rancho at San Pablo", Sacramento "the new town at Sutter's embarcadero".
+  - Caleb "had landed at the embarcadero that morning".
+  - The Plutarch unopened "that Caleb had seen".
+  - "customs house" (×2); "Don Elías".
+  - The-arrears opens with Elias making the paymaster count each stack twice.
+- *Echoes:*
+  - "did not answer" ×5 becomes ×2: Tumu's and the-window's stay; the others become "let the question go by", "said nothing to that", "let it lie".
+  - Castro "set two fingers on the deed" (the third flat hand in ch13).
+  - "a long moment" (not "beat").
+  - The second "since before light" is cut.
+  - Laughs: the ridge "came in blowing as hard as the mare", "Lot was laughing"; eli's "the way he had laughed when he was a boy" (ch13 had a laugh since).
+  - The-bridge's "in this archive" is cut (the slot is the-opening-managed's).
+- *Finding aid:* "renegade dragoon" catalogued as a quote, and the silence `fremont-first-paper` entered.
+
+**Not taken:**
+- "Don Guadalupe": established in 1.1.2.
+- Carson's "and I had her stop": I-1's own wording.
+- Ortega's name: a plain name (CR-111 rule 11).
+- "The mines are California's hope": planned, true and evasive.
+- The reins at the Cihuatlán: the planned micro-beat.
+- Sutter's "when Caleb told him": locked ch8.
+- "Elias knew he wore it": close third.
+
+The rest goes to the author on the G4 sheet.
+
+**G4 doc (18 December, about 18:30):** [Pacifica 1.1.3 · The Six-Month Silence and the Assayer · G4](https://claude.ai/artifact/NzsW97wYiNwTeUdtNfCJCj) (doc id b2246e12-6282-48dc-8eb7-dada8507b604). Four tabs:
+- **Reader edition:** imported from `outline.py render --edition reader --section 1.1.3` at `5c47716`; the scene rules were put back by hand.
+- **Decisions:** the G4 sheet, 17 items. 1–3 must be settled before the lock: the gazette's seven decisions with (a) his name printed and (b) the front page made clear; the Chronicler's band waiver; the section's canon amendment.
+- **Scene records.**
+- **Chronicler alone** (`chronicler.py thread 1.1.3`).
+
+The lock waits for the author's sheet.
+
+**18 December, 18:22, the author's fixes for ch18**, folded into the repo and the G4 reader edition:
+1. *the-window:* Kohler's line is now "my name would have been on his paper saying his scale was true". A license-station weigher stamps no ingots; Kohler's name would go on his warrant. "There's silver left … you could buy a supper with" stays as Kohler's exaggeration.
+2. *Watch phrases:*
+   - the sergeant's hat is cut on the way in, and on the way out he "turned back into the mud with it" (settles G4 item 16);
+   - lots-ride now reads "Neither of them spoke for a time, and then Lot asked whether there were deer on the mountain";
+   - the-window now reads "Elias kept his eyes on the sheet". "Did not answer" is left once in the section (Tumu).
+3. *the-window:* the balance in its glass case moves into the first look at the long room, beside the open furnace door. The Sonoran's ingot runs straight into "El Ensayador".
+4. *eli, blocking:* Abigail gets up off his step and stands on the planks in front of him, one hand on her hip and the stockinged fist held up with the needle through the heel. He laughs "there on the planks", and the handcart goes round them through the mud.
+5. *Polish:*
+   - "sat it now. Kohler had written it" (no semicolon in Elias's POV);
+   - in lots-ride, six pluperfects become simple past, with "All the way up from the landing Lot talked about the horse";
+   - "He had an answer ready for each" becomes "with his reply to each", so the echo of eli's "the Director's answer half ready" is gone;
+   - the gazette's portrait sentence is split: "There is no portrait of the Director. The paper says nothing of Olompali, and nothing of the name the queue had begun to give him." The passage is 8 sentences, mean 25.5, every band OK. The mover's name "spelled out in full" matches "Abner Stebbins. Two b's."
+   - "since before light" was already single, from Stage 5.
+
+**18 December, 19:05, three tone checks on ch18 (author)**
+1. *Americans are not the butt of the scene.*
+   - The queue's exchange becomes a shared grievance. An American asks which of them the stores are robbing, a Sonoran says both, and the American follows the Spanish and laughs with the men round them.
+   - "The Americans laughed without understanding a word of it" is cut.
+   - Ortega's "The gringo has marked his paper" becomes "Your assayer has marked my paper", which puts it on Elias.
+2. *The sergeant and Olompali keep their dignity.*
+   - The rant down the queue is cut, along with the repeated "Olompali" and "selling rings in New York".
+   - He says it once, quietly, to Elias, then to the head of the queue in Spanish "the way he would have given a report": he followed this man at Olompali, and this man would not give him a stool beside a pair of scales.
+   - He squares the old jacket and goes out along the line. The men make room for him as when he came, the names go down the queue in both languages, and nobody laughs.
+   - The record's synopsis is changed to match; the turn holds, since the queue still learns he was Elias's comrade.
+3. *Abigail is young and handsome.*
+   - "Older and thinner … with lines at the mouth" is gone.
+   - It now reads: "At fifteen it had been all angles and temper. The angles had come right since, and the cold had put color in it, and he would have turned in any street in the Republic to look at it again before he knew whose it was."
+- The author's Doc edit of the-window (G4 doc, rev 9): the paragraph ends "warm through the wet cloth"; "and he wanted very much to put his finger on the sheet" is cut. Pulled into the repo.
+- 19:10, author: "Nobody laughed" cut from the-window (after the sergeant) and the-tuolumne (after the clean-shirt man's challenge); nothing there was funny for it to answer.
+- 19:11, author: the clean-shirt man "sat down, and a growl of \"That's so\" went along the benches and up the slope behind them": the crowd has his back.
+
+## G4 decisions (author, 18 December 2026, 19:30): all 17 accepted except 12 and 13, which take the author's own wording
+
+- **1. The gazette.** The record sheet's seven recommendations are accepted:
+  - the bound run in the Thalassia Archive;
+  - the old press of 1834 going upriver;
+  - the pledge line in English and Spanish;
+  - the coats as talk, in one clause;
+  - the Spanish leading matter unsigned;
+  - the resolution's printed wording, with the mover's name in full.
+  
+  Also (a) "Over the tables, in both editions, stands the name of the Director, Elias Thorne", so Abigail can find him (L345), and (b) the English front page: "how a claim is entered, when the circuit court sits and the year a newcomer votes". The finding aid now carries the held run, the Spanish pledge, the resolution and the name.
+- **2. Waiver:** the Chronicler's share of sentences over forty words is 10.8% against 12–15% for 1.1.3 (the bridges read well short).
+- **3. Canon amendment** CR-108-R7, approved as listed (filed with the lock).
+- **4–6. Openers.**
+  - queretaro opens on the fourth afternoon's draft;
+  - navidad opens on "Elias had the news out of the rider in the yard before his horse had stopped blowing";
+  - london-and-washington opens on the brig and the Arsenal, with no "three rooms" or room labels.
+- **7, 9, 10.** Kept as they stand.
+- **8. the-deed:** ends "Elias saw how it would go. He drew the bolt on the window." The unsaid of the bridge is no longer stated.
+- **11, 15.** New prose, drafted for the author's read before the lock.
+- **12 (author's wording).** The arrears are "the summer before last for most of them, what the lean customs had never cleared". The coin stays the winter's royalties, as the-coupon says.
+- **13 (author's wording).** "The third was Mateo's quarter, held in his name since April before a Mexican could register a claim of his own, and left there to keep its April priority intact."
+- **14. Glosses.** The Battalion is "the American volunteers interned under the Cahuenga terms", with "the powder works he kept on the strait". "Quiroz, the Sonoran from Álamos".
+- **16.** Settled at 18:22.
+- **17. Referee wording.**
+  - the-bridge:
+    - "suspended" on the coast;
+    - "Polk's diary for 4 October, impatient with Mexico's delays, records his resolve…";
+    - "his letter of 6 December calls it his one chance to end the war" (the letter is catalogued as an analogue paper and cited).
+  - london-and-washington:
+    - Benton defends Frémont on Gillespie's instructions;
+    - "a refusal that James Buchanan, whose government Benton was attacking, noted";
+    - the second prisoner gloss is cut.
+  - the-opening-managed:
+    - "four printed pages" (the shelf keeps the archive's one naming);
+    - "in English it runs";
+    - the sheriffs "answered in writing that they had looked and found few";
+    - the summer letters and the boat's crew go into the squadron entry, and "promising gravels under survey" is catalogued under Larkin's dispatches.
+  - the-landlord:
+    - the census is read for its agenda: "though Spain's had: its census of 1790, counting settlers by casta";
+    - "Carson's account, dictated years later, says little of the visit".
+- **11 (new prose, for the author's read before the lock).** In sutters-fort, Caleb acts in the press. After Sutter goes in, the clerk's stamping hand has begun to shake, and Caleb takes the stamp for an hour. The Hawaiian comes back to the desk. The paper must be read to him before it is stamped, and nobody there has his language, so Caleb finds a boy off the same schooner with some English from a whaler. The boy puts the paper into Hawaiian a sentence at a time while the clerk reads it in English, the man makes his mark, and Caleb stamps it ("The boy said that he said thank you"). Sutter's earlier promise that the man "would be attended to directly" is kept by Caleb. The scene is 1,470 words against 1,400.
+- **15 (new prose).**
+  - Quiroz walks the gravel "squinting the way he always squinted, as if there were sun on water in front of him even in the shade": a gambusino's mark of trade.
+  - Tumu is "a man past forty who wore his hair up in a net of fine cord" (Levy, *Handbook* 8: the headmen's people's hair nets, research §the-bar) [S~].
+
+**18 December, after 19:30: ready for the lock**
+- The G4 decisions are applied (`aea855e`) and items 11 and 15 are drafted (`b081e3a`).
+- `CR-108-R7`, the section's canon amendment (G4 item 3), is filed and integrated on this branch (`d31609c`). It carries the eight items of the G4 sheet and the brief's Q3, Q15, Q16, Q21 and Q22. `preflight.py --integration`: 9 of 9.
+- Four record lines brought in line with the prose and the amendment:
+  - chapter 13's synopsis: the Sonoran "will not point until";
+  - the-arrears and the-coupon synopses: the cuartel;
+  - eli's synopsis: she gets up off his step and stands on the planks.
+- G4 doc updated:
+  - Reader edition at rev 42, checked against the render;
+  - Decisions tab marked decided, with items 12 and 13 in the author's wording;
+  - Chronicler alone regenerated from `chronicler.py thread 1.1.3`;
+  - Scene records patched.
+- The lock waits for the author's word.
+
+## Lock (18 December 2026)
+
+- **Author, 23:02:** "Ok I'd say we can lock it."
+- **Locked:**
+  - the six chapters (13 to 18) at their G4 text, with `locked = 2026-12-18`;
+  - every scene `status: locked`: 19 scenes, 16,738 words.
+  - The reader edition renders unchanged from the G4 doc's text.
+- **CR-108-R7 integrated with the lock.** It was filed and integrated on this branch at `d31609c`. Its status and register entry now carry the lock word. AGENTS.md gains its entry and 1.1.3 in the manuscript paragraph.
+- **The Chronicler's papers are canon from the lock** (PROCEDURE.md, Stage 6, item 3). The papers the six chapters cite, and their printed wording, change only by amendment. Their finding-aid entries are in `manuscript/archive/finding_aid.toml`; catalog: 80 of 80 `cites` clauses name a paper or a silence.
+- **Waived at G4:** the Chronicler's share of sentences over 40 words in 1.1.3 (10.8%, band 12–15%; item 2).
+- **Handed to 1.1.4:**
+  - its amendment becomes `CR-108-R8`;
+  - Abigail's first scene picks up from "What she wants of him she does not say yet" (L345);
+  - Section 1.1.4 starts at Stage 1: brief → G1, then stubs → G2.
+
+## 21 December 2026, `lots-ride` reopened (r2, r3)
+
+- **Author, 10:08:** "I would like to revise the Lot's Ride scene. I retract the rule that only Lot should be named. Dr. Judd and Alexander should have names and lines too. … it doesn't explain why the princes end up riding with the Director of Mines of all people and it says very little about Hawaii that would make a man like Elias curious. It should give a sense of the strangeness and Pacific scale out in Hawaii, as well as of the uncanny mirror kingdom and its Great Mahele project underway at that time, which would be of interest to Elias as a surveyor."
+- **Reopened:** chapter 18's `locked` is taken out until the relock (the other three scenes keep `status: locked`, so `outline.py check` warns three times); `draft = "r2"` added to the chapter; the dateline and synopsis name Carquinez and Judd's errand.
+- **Research** (Adler's *Journal*, staged from the research library; web): Judd's mission and offices (Minister of Finance from April 1846; Hall acting from September 1849), the Māhele (27 January – 7 March 1848, the Māhele Book, about 1,300 ahupuaʻa and 500 ʻili kūpono, surveys required for awards until 1852, ship's captains and Lahainaluna men as surveyors, magnetic lava), the konohiki fishery to the reef (1839), Charlton's lease and Paulet (1843), Judd's papers in the Pohukaina tomb. The German surveyor Meyer is left out: he reached Hawaii only in January 1850. Sources are in the record's note.
+- **r2 (about 1,650 words, target 1,500):** the scene opens at the Carquinez yard on Judd's finger on the inked oak of Elias's own plat. Why the Director: Judd's question at the Mines office (how the Republic makes a title a man can sell and borrow on), and the only chained title to hand is Elias's grant. The Māhele through a surveyor's eyes (lands by name, never chained; the needle pulled off true), the diseños at Monterey beside it, and Judd's reason (a captain with a frigate and a dead chief's lease); Judd's ask for a surveyor, declined. Alexander copies the bearings, tells of the tomb, and on the ride asks whether a Hawaiian may swear the oath ("The Act doesn't ask his color"), which he writes down. On the ridge: Honolulu twenty-two days out with nothing on the way; Lot's "Ours come straight up out of the sea" (answered by his letter of 1851); the sea to the reef ("Everybody knows where it is"); then Lot's account of Tromelin, as before, and the deer.
+- **Pass A and Pass B** (fresh contexts) in one fix list, r3: the invented coaling berth and customs loan cut (Pass A, MUST); Judd sends the princes to see the corner ("Show them your corner … They will have to do all of this at home"), so the ride is the errand (Pass B); the lines said twice cut (the consul, mountain to sea, the surveyors, the distance); Elias reckons the survey at a working life; Lot no longer in two places; Alexander and Lot introduced by voice and by place, Alexander "the king's adopted son and heir", Lot "broad through the shoulders"; "the Sandwich Islands", "his boatyard", "the Golden Gate" glossed; Charlton's claim pressed by a captain (the consul had left); "They were there two weeks" cut; the horse no longer thinks; "could not make it" (a cross-section tic) replaced.
+- **Checks:** `outline.py check` 0 errors; Elias 8.8% over forty words, mean 18.8; walk-ons over the caps 0; no tic, no repeated simile; canon lint clean.
+- **Reading copy:** https://claude.ai/artifact/6v7Gy6tWxsfxh51rjRSKxg (tabs: Reader edition; For your decision).
+- **Open for the author:** a registry ID for Judd (`CT-GERRIT-JUDD`; his son is `CT-CHARLES-JUDD`) and the relock amendment for the scene's facts (proposed `CR-108-R9`, so 1.1.5's becomes `CR-108-R10`); Pass B's findings in chapter 18's locked scenes (the sergeant's motive stated, Kohler's "He", "square" five times, "six weeks" twice, Kohler's arrival against chapter 16's assayer, the gazette's "Sonora road", "It was a reflex by now"), not changed.
+
+**Resume here (superseded 11:09):** the author reads `lots-ride` r3; then the relock of chapter 18 (`locked`, the scene `status: locked`, the log) and the amendment.
+
+## 21 December 2026, `lots-ride` r4 (author, 11:09)
+
+- **Author:** give Lot one live spoken beat on the trail and cut Judd's leftover hotel-rules line, a two-for-one fix at no net length: Judd's visit to Montgomery Street is strictly business; Lot gets the rules and the Mauna Kea vaqueros in direct speech on the climb.
+- **Applied:** Judd "had asked what nobody else in San Francisco had been able to tell him"; Lot, as Alexander rides ahead: "Dr. Judd's rules for the hotel are no drink, no late hours and no cards," "He forgot horses"; then "My uncle sent to California for them when I was small … Now our men ride better than the ones who taught them," and, sideways at Elias, "Nobody here believes that." "He talked about the gray until the slope steepened" (not "most of the way", a cross-section tic). About 1,660 words. Alexander's lines untouched.
+- **Checks:** `outline.py check` 0 errors; Elias 8.5% over forty words, mean 18.7; no tic, no repeated simile; walk-ons over the caps 0. The reading copy carries the edit.
+
+**Resume here (superseded 11:53):** the author reads `lots-ride` r4; then the relock of chapter 18 and the amendment (Judd's ID, proposed `CR-108-R9`).
+
+## 21 December 2026, `lots-ride` r5 (author, 11:53)
+
+- **Author:** at the oak the brothers' statements are each good but read as non sequiturs, "as if they are each just saying things without being part of a conversation", above all "a ship can sail past us and never know we are there" followed by the size of the mountains.
+- **Applied:** one conversation, each line answering the last. Alexander: "Honolulu is out there … and nothing on the way." Elias: "Then how does a ship find you?" Alexander: "Badly … A ship can sail past us and never know we are there." Lot, answering his brother: "Not past Mauna Kea … three times as high as that one. In the winter you can see the snow on it from a day out." Alexander: "And every land at home runs down off one of them … as far as the reef." Elias's corner on the sea and "Everybody knows where it is" stand; Lot turns it: "The French knew where the fort was," and the account of August follows. Mauna Kea 13,796 ft against Diablo's 3,849 (about three and a half times).
+- **The author's doc edit** pulled in: "Eighteen and already broad through the shoulders, he stood in the doorway".
+- **Checks:** `outline.py check` 0 errors; Elias 8.5% over forty words, mean 18.6; no tic, no repeated simile; walk-ons over the caps 0. About 1,690 words. The reading copy matches the repo.
+
+**Resume here (superseded 11:58):** the author reads `lots-ride` r5; then the relock of chapter 18 and the amendment (Judd's ID, proposed `CR-108-R9`).
+
+## Relock of chapter 18 (21 December 2026)
+
+- **Author (11:58):** "I think it's good as is. You can relock it. Then proceed to push the canon revisions and everything else to the repo".
+- **Relocked:** `18-the-window.md` at `draft = "r5"`, `locked = 2026-12-21`; all four scenes `status: locked`. `lots-ride` is about 1,690 words (target 1,500). The author's doc edits are in ("Eighteen and already broad through the shoulders, he stood in the doorway"; "Our mountains come straight up out of the sea").
+- **Checks:** `outline.py check` 0 errors (the three 31 May 1851 warnings of 1.1.4 only); Elias 8.5% over forty words, mean 18.6; canon lint clean.
+- **Canon amendment `CR-108-R9`** (`book-agent/revision/CR-108-R9.md`), integrated: Judd's errand at the Mines office and the yard (L405), the ride in the hills behind Carquinez (L405, L416; T1 case B), Alexander's oath question (L405), the particulars as a hidden note, and `CT-GERRIT-JUDD` (1803–1873) in the registry and the bible beside the Hawaiian circle, with notes on `CT-ALEXANDER` and `CT-CHARLES-JUDD`. Section 1.1.5's amendment becomes `CR-108-R10`.
+- **Not applied (left to the author):** Pass B's six findings in chapter 18's other locked scenes (the sergeant's motive stated as fact and the ambiguous "He" in `the-window`, "square" five times and "six weeks" twice there, Kohler's arrival as chief assayer, "the Sonora road" in the gazette, "It was a reflex by now" in `eli`).
+
+**Resume here (superseded 12:17):** I-2 and section 1.1.5 start at Stage 1 (brief → G1); 1.1.5's amendment is `CR-108-R10`.
+
+## 21 December 2026, chapter 18 r6 (author, 12:17)
+
+- **Author:** "I approve all, plus Captain de la Torre and removing the doubled "the way"." These are Pass B's six findings in chapter 18's other locked scenes, with the recommended fixes (12:11), and two of the smaller ones.
+- **`the-window`:**
+  - The sergeant's motive is no longer stated: "mended at the elbow." ends the sentence, and his September visit is "in a red flannel shirt like everybody else's".
+  - Kohler is named where "He" was ambiguous: "and then Kohler would never again believe that his own name on an ingot meant what it said".
+  - "the Plaza" for "the square" (twice), "Stout", "in Kohler's small, exact hand" and "all autumn" for the first "six weeks"; "He squared the old jacket" stays.
+  - Kohler "had come out in the summer and been put over the assay office as the Republic's chief assayer" (the decree's assayer, chapter 16; the office in May 1849, chapter 17), and "The assay office's boy" replaces "Kohler's boy" before Kohler is introduced.
+  - "Captain de la Torre's lancers".
+- **`the-gazette`:** "the road up from Sonora by the Gila and its post at the Colorado crossing" for "the Sonora road" (chapter 17's Gila road and Colorado crossing; L334 unchanged).
+- **`eli`:** "He stopped, as he stopped now for anyone who stood in his way, and had the Director's answer half ready" for "It was a reflex by now"; "It was how she stood … as someone had once stood over a plate" for the doubled "the way".
+- **Record:** `draft = "r6"`; `locked` stays 2026-12-21; the three scene notes carry the change. No canon change.
+- **Checks:** `outline.py check` 0 errors; Elias 8.4% over forty words, mean 18.7; walk-ons over the caps 0; no new cross-section phrase; canon lint clean.
+- **Kept on the author's word:** Elias's laugh in `eli` and the ambiguity of "El Ensayador".
+
+**Resume here:** I-2 and section 1.1.5 start at Stage 1 (brief → G1); 1.1.5's amendment is `CR-108-R10`.

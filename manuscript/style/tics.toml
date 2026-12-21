@@ -13,3 +13,13 @@ pattern = "ledgers?"
 [[watch]]
 name = "count"
 pattern = "count(?:s|ed|ing)?"
+
+# Added at 1.1.3's Stage 5 (18 December 2026): rising across sections (1, 3, 5 in 1.1.1–1.1.3).
+[[watch]]
+name = "did not answer"
+pattern = "did not answer"
+
+# The author's overused image (hats on knees, hats in hands), 17 December 2026.
+[[watch]]
+name = "hat in hand"
+pattern = "hats? (?:in|on) (?:his|her|their) (?:hands?|knees?)"
