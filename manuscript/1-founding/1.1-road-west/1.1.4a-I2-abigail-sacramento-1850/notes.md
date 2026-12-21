@@ -89,4 +89,16 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - "the dinner bell brought the men to table" and "It would be here by Christmas", to thin "boarder" and "come".
 - **Checks on r4:** `outline.py check` 0 errors; voice bands all inside (mean 18.7, "and" 44.4, "which" 1.6); walk-ons 0 over; tic report clean. The reading copy was updated in place (rev 77).
 
+- **15:56, the author:** the reader never sees her lows; spend the margin on four physical beats.
+- **r5** (1,410 words):
+  1. the shirt reached past every morning, keeping "the smell of him a long while, and the set of his shoulders", and slow to go under the soap;
+  2. a July night at the kitchen table with Father's inkwell and a clean sheet, "Three lines would have done it", the back stair "where no step came now", "I put the sheet away clean" (no letter exists, so canon is untouched);
+  3. the walls named: a back room in Stockton or San Francisco, sewing until her shape gave her away, nothing in Missouri, the rains due with the child;
+  4. the crack after the second ask: "I had my face fixed for it", and her hands red from the rinse water until she could trust her voice.
+- **Two corrections to the suggestion:**
+  - no "Wednesday boat": the river boats' days are not sourced (research §3);
+  - "back up the river by the fall", not "before the month was out": a letter to Honolulu takes about the month to reach him.
+- **Three sentences split** to keep the short-sentence band (under 8 words: 16.0%).
+- **Checks on r5:** `outline.py check` 0 errors; voice bands all inside (mean 18.8); canon lint clean; walk-ons 0 over. The reading copy was updated in place (rev 80).
+
 **Resume here:** the author's word on I-2 r3 (lock, or another round); at the lock, `CR-108-R10` (brief Q16) and the integration.
