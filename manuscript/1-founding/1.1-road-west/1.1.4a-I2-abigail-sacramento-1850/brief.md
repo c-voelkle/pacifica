@@ -1,6 +1,6 @@
 # I-2 Abigail Merritt, Sacramento, summer 1851: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter as for I-1 (author, 15 December 2026, 23:22). **Proposed, for G1** (21 December 2026). Line numbers (`L382`) are `book-agent/revision/master_storyline.md` as of 21 December 2026, after `CR-108-R9`.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter as for I-1 (author, 15 December 2026, 23:22). **G1 decided** (author, 21 December 2026, 13:13): Q4 takes the alternative, Q5 and Q10 are tightened, Q6, Q7 and Q11 sharpened; the rest as recommended (§12). Line numbers (`L382`) are `book-agent/revision/master_storyline.md` as of 21 December 2026, after `CR-108-R9`.
 
 **The unit:** one scene, 800–1,500 words (CR-107 R3), one non-Core POV, headed by place and date; placed after 1.1.4 (locked 21 December 2026) and before 1.1.5. **Form:** first person, the house default since I-1 (`cast.toml`; CR-108-R6 A2). **Length:** about 1,400 words, ceiling 1,500. **Weight:** set piece (Pruett asks twice). **Her only point of view in the book:** Abigail has no interchapter cap (`cast.toml`), so this is the one time the reader is inside her, and nothing of her inner life can be saved for later.
 
@@ -79,9 +79,9 @@ Rule 1 bounds her by the telling's present (Q1, Q13): an August day of 1851.
 | Abigail Merritt | CT-PASTOR-DAUGHTER | 29 (born about 1822; "unmarried at twenty-seven" in 1849, L345) | the narrator |
 | Henry Pruett | CT-HENRY-PRUETT | about 40 (not fixed; Q15) | present: asks twice |
 | Caleb Vance | CT-CALEB | 35 (born 1816) | present in the told-back part: told, and bound to silence (Q5) |
-| Elias Thorne | CT-ELIAS | 27 | at sea; at most one told-back moment before he sailed (Q4) |
+| Elias Thorne | CT-ELIAS | 27 | at sea; no goodbye after 31 May (Q4) |
 | the Rev. Silas Merritt | CT-PASTOR | dead (November 1850) | mentioned: his chair, his books, his name for the child (Q11) |
-| the new preacher and his wife | none (one-section names, Stage 2) | | mentioned, or a walk-on at the end (Q10) |
+| the new preacher and his wife | none | | mentioned only, unnamed, in two sentences (Q10) |
 | the boarders, Sister Lusk | none | | a walk-on at most; Sister Lusk already has her bonnet box (ch. 22) |
 | Pruett's mother | none | old | mentioned: the peach trees (1.1.1, `the-jornada`) |
 
@@ -102,11 +102,11 @@ where: the Methodist mission house and its yard, on the rise where the fort road
 present: CT-PASTOR-DAUGHTER, CT-HENRY-PRUETT, CT-CALEB
 mentioned: CT-ELIAS, CT-PASTOR, CT-LOT, Pruett's mother, the new preacher, Sister Lusk
 turn: She tells Brother Pruett the whole truth before she answers him, and he asks her again in the same words.
-synopsis: On an August wash day Abigail tells the summer as she wrings it out: Eli gone to the islands on his leave, the child she knew for certain in July, the letter she will not write, and Mr. Vance told at the gate so that he will carry nothing. In the afternoon Brother Pruett, his wagons sold, asks her to come home with him to San Antonio and his mother's peach trees. She tells him all of it, trimming nothing, and he asks her again in the same words. The house goes to the new preacher, who will marry them; her father's books stay with the mission; if the child is a boy it will have Father's name.
+synopsis: On an August wash day Abigail tells the summer as she wrings it out: Eli gone to the islands on his leave, the child she knew for certain in July, the letter she will not write, and Mr. Vance told at the gate so that he will carry nothing. In the afternoon Brother Pruett, his wagons sold, asks her to come home with him to his mother's place at San Antonio. She tells him all of it, trimming nothing, and he asks her again in the same words. The house goes to the new preacher, who will marry them; her father's books stay with the mission; if the child is a boy it will have Father's name.
 reveals: culture: a preacher's daughter has no house when her preacher dies, for the mission house goes with the pulpit to the man the Methodists send
 weight: set-piece
 target: 1400
-build: Enters on the hymn at the tub, stopped at "while the nearer waters roll", or on a shirt of his on the nail behind the kitchen door (Q1). Particulars: the boarders' wash on the line in daylight; the sold wagons and the peach trees; his question asked twice, the second time in the same words; Mr. Vance's "Yes, ma'am". Stops on her answer, or on her going back to the line (or the needle) after it.
+build: Enters on the hymn at the tub, stopped at "while the nearer waters roll", or on a shirt of his on the nail behind the kitchen door (Q1). Particulars: the boarders' wash on the line in daylight, his shirt from the nail among it; the sold wagons and his mother's place; his question asked twice, the second time in the same words; Mr. Vance's "Yes, ma'am". Stops on her answer, or on her going back to the line (or the needle) after it.
 unsaid: that she would still have him
 plants: the-name, mission-school
 cites: none (POV)
@@ -124,7 +124,8 @@ New threads (Q11):
 - **"He" on one page with two men.** Eli is "he" only where Pruett is not in the paragraph; Pruett is "Brother Pruett" until Q7's turn.
 - **No breaks:** one scene. The told-back summer is carried by her narration ("In July …"), so the visible-break rule does not cut it.
 - **House tics to avoid** (`tics.toml`, voice sheet §6): "count" (also as "reckon up"), "ledger", "did not answer", hats on knees or in hands, hands laid flat, "Nobody laughed". The three things 1.1.4 already used twice stay out: the handbill, the boots, Sister Lusk's eggs.
-- **Walk-ons** carry one particular each (`lint_walkons.py`); the new preacher and his wife, if present, are one-section names (Stage 2).
+- **Walk-ons** carry one particular each (`lint_walkons.py`). There are none planned: the new preacher and his wife stay off the page and unnamed (Q10).
+- **Pruett's mother's place:** "the orchard" or "his mother's place", not "peach trees" (author, G1: the phrase was cut from chapter 24 at G4 and is not to become a slogan).
 
 ## 9. The Chronicler's questions
 
@@ -182,3 +183,19 @@ Each with a recommendation.
 4. **Sacramento in August 1851:** heat, dust, the river low, the boats' hours, the wash and the water carts (1.1.4 R3: water by the gallon from carts until 1854).
 5. **Pins:** Caleb in Sacramento in late July (his police command from 1851, L376; nothing fixes July), and Pruett's wagons sold.
 6. **Sources on the author's computer** (`Documents/Pacifica/Research`), if needed: read-only access through the desktop app, as for I-1.
+
+## 12. Decided at G1
+
+**21 December 2026, 13:13** (the author: three pushbacks, two sharpenings, "The rest of the questions are clear accepts"). Q1–Q3, Q8, Q9, Q12–Q16 as recommended, with Q9 and Q16 adjusted to Q4. The amended answers bind Stage 3 and the draft:
+
+- **Q4, the leave-taking: the alternative.** No goodbye visit and no daylight gate: after 31 May he never comes back to the gate. That keeps the weight of `the-sailing`, where Caleb waits for "one word he could carry back up the river to that gate"; it keeps Elias the man who simply sails (L382, "the sailing is his answer"); and it keeps 1838 exact. She hears of his sailing as the rest of Sacramento does, the San Francisco boat sounding at the landing or a boarder's talk at table, and this time she stays in the kitchen (Q9: in 1838 she went down the lane to the Independence road).
+- **Q5, why she tells Mr. Vance.** Not to stop a word that nobody could send, since nobody knows. The reason is practical: she is four months along in a small town, packing to leave the mission house before the new preacher comes, and Caleb rides past that gate every time he brings his returns to Sacramento. He will see her gone, or hear the town's talk by way of Sister Lusk, and, being Eli's closest friend, would write straight to Honolulu. So when he looks in, unasked, she tells him to his face and binds him to his word: "I know he'd come back. That's why you're not going to tell him." / "Yes, ma'am."
+- **Q10, the house and the pulpit.** The new preacher and his wife stay off the page and unnamed: two sentences at most. The California Mission has appointed a preacher to the station, due before September; a mission house goes with the pulpit, not with the preacher's daughter; he will marry them before they go. No walk-on, no Republic marriage paper: the itinerancy alone carries the reveal. (Stage 3 item 3 narrows to the appointment and who marries them; the paper is not researched.)
+- **Q7, the shirt.** The draft anchors it: he left the shirt on the nail behind the kitchen door in May, and she takes it down to wash only now, on the day she is clearing out the house. On the line, to whoever asks, it is a boarder's ("That was true enough").
+- **Q6 and Q11, de-crowding.**
+  - `the-name`: one quiet sentence (Father's name, and Henry's).
+  - `mission-school`: one sentence, Father's books left in the parlor for the mission, the echo of "He comes for Father's books".
+  - `pruett-watch`: whisper-light and optional, only if he checks the hour naturally.
+  - His mother's place is "the orchard" or "his mother's place", not "peach trees" (§8).
+- **Q16, the amendment:** as recommended, with "no visit after 31 May" in place of the leave-taking.
+

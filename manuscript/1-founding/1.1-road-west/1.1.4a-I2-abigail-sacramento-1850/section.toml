@@ -1,8 +1,8 @@
 # I-2 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
-# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+# headed by place and date, one non-Core POV. Brief passed G1 on 21 December 2026 (13:13); no chapter file yet.
 kind = "interchapter"
 title = "Abigail Merritt"
-heading = "Sacramento, summer 1851"
+heading = "Sacramento, August 1851"
 when = "1851-06/1851-08"
 person = "CT-PASTOR-DAUGHTER"
 voices = ["abigail"]
