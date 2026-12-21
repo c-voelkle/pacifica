@@ -9252,6 +9252,37 @@
           }
         }
       ]
+    },
+    {
+      "id": "CR-108-R9",
+      "title": "Section 1.1.3, chapter 18: the canon amendment of Lot's Ride (October 1849)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-21",
+      "decision_record": "CR-108-R9.md",
+      "authorization": "Author, 21 December 2026, in the claude.ai Project: the scene reopened at 10:08 ('I would like to revise the Lot's Ride scene. I retract the rule that only Lot should be named. Dr. Judd and Alexander should have names and lines too.'); revisions at 11:09 and 11:53; the relock and the amendment at 11:58: 'I think it's good as is. You can relock it. Then proceed to push the canon revisions and everything else to the repo'. T1 rests also on the author's historian's pass of 16 December 2026, 17:01.",
+      "requirements": [
+        "Gerrit P. Judd, the king's minister and plenipotentiary, comes to the Director of Mines in October 1849 to learn how the Republic makes a title a man can sell and borrow on, the kingdom having been divided in 1848 by the names of its lands without a survey; he studies the plat of Elias's rancho at Carquinez, asks for a surveyor and is told the Republic has none to spare, and sends the princes with Elias to see the corner (A1; L405).",
+        "The ride is in the hills behind Carquinez and ends at the lone oak that is the corner of Elias's grant (A2, T1 case B; L405, L416).",
+        "Alexander asks on the ride whether a Hawaiian can swear the Republic's oath and writes down that the Act asks no man's color (A3; L405).",
+        "The scene's particulars stand as a hidden note in L405 (A4).",
+        "Gerrit P. Judd is registered as CT-GERRIT-JUDD (1803–1873), father of CT-CHARLES-JUDD (A5)."
+      ],
+      "open": [],
+      "facts": [
+        {
+          "add_person": {
+            "id": "CT-GERRIT-JUDD",
+            "aliases": [
+              "Gerrit P. Judd",
+              "Gerrit Judd",
+              "Dr. Judd"
+            ],
+            "born": 1803,
+            "died": 1873,
+            "source": "CR-108-R9"
+          }
+        }
+      ]
     }
   ],
   "explicit_cautions": [

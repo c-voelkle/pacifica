@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 119 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 120 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2096,6 +2096,16 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - The walk home: she asks once, in her own terms (the back way, his front door, the boots); he begins on the Republic and she stops him; she does not name the office, the marriage or the farm (A8, T1 case B; L382).
 - The sailing in June 1851: a bark for Honolulu on Prince Lot's invitation, leave until the autumn, the Plutarch, the instruction for Kohler (A9; note in L382).
 - Tumu (CT-MIWOK-GUIDE) born about 1805, not about 1814 (A10).
+
+### CR-108-R9 — Section 1.1.3, chapter 18: the canon amendment of Lot's Ride (October 1849)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Gerrit P. Judd, the king's minister and plenipotentiary, comes to the Director of Mines in October 1849 to learn how the Republic makes a title a man can sell and borrow on, the kingdom having been divided in 1848 by the names of its lands without a survey; he studies the plat of Elias's rancho at Carquinez, asks for a surveyor and is told the Republic has none to spare, and sends the princes with Elias to see the corner (A1; L405).
+- The ride is in the hills behind Carquinez and ends at the lone oak that is the corner of Elias's grant (A2, T1 case B; L405, L416).
+- Alexander asks on the ride whether a Hawaiian can swear the Republic's oath and writes down that the Act asks no man's color (A3; L405).
+- The scene's particulars stand as a hidden note in L405 (A4).
+- Gerrit P. Judd is registered as CT-GERRIT-JUDD (1803–1873), father of CT-CHARLES-JUDD (A5).
 
 ### Author-approved editorial safeguards
 

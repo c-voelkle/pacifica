@@ -3277,3 +3277,10 @@ source = "CR-108-R4; Bancroft IV, p. 710"
 id = "CT-JUAN-BANDINI"
 aliases = ["Juan Bandini"]
 source = "CR-108-R4"
+
+[[person]]
+id = "CT-GERRIT-JUDD"
+aliases = ["Gerrit P. Judd", "Gerrit Judd", "Dr. Judd"]
+born = 1803
+died = 1873
+source = "CR-108-R9"

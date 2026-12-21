@@ -1404,6 +1404,6 @@ The G4 doc carries every change: the reader edition, the Chronicler tab's gloss,
 - **Checks at the lock:** `outline.py check` 0 errors (the 3 expected warnings for 31 May 1851); all three voices in band; canon lint clean; walk-ons over the caps 0.
 - **Handed on:**
   - to I-2 (Abigail, Sacramento, summer 1851): she quotes her own words of the walk home as written ("I'm only going to say it once, Eli"; not the brief's old "I won't ask you twice"); Pruett's last page is the levee and the boiler; the child, the marriage in August and Texas are hers to tell (L382);
-  - to 1.1.5: the amendment becomes `CR-108-R9`; the Treaty of Monterey and the underweight coin open it (G1 Q8); the open threads `occupancy-instalments` (1852), `manjiros-passage` (the Satsuma channel and Hisa), `lot-friendship` (Honolulu), and later `charge-afterlife` and `the-assayer` (1856) and `mounted-police` (from 1854). Elias sails for Honolulu in June 1851 with leave until the autumn.
+  - to 1.1.5: the amendment becomes `CR-108-R10` (`CR-108-R9` went to chapter 18's relock, 21 December 2026); the Treaty of Monterey and the underweight coin open it (G1 Q8); the open threads `occupancy-instalments` (1852), `manjiros-passage` (the Satsuma channel and Hisa), `lot-friendship` (Honolulu), and later `charge-afterlife` and `the-assayer` (1856) and `mounted-police` (from 1854). Elias sails for Honolulu in June 1851 with leave until the autumn.
 
 **Resume here:** I-2 and section 1.1.5 start at Stage 1 (brief → G1).

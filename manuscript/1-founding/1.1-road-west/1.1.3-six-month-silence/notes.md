@@ -784,4 +784,14 @@ The lock waits for the author's sheet.
 - **The author's doc edit** pulled in: "Eighteen and already broad through the shoulders, he stood in the doorway".
 - **Checks:** `outline.py check` 0 errors; Elias 8.5% over forty words, mean 18.6; no tic, no repeated simile; walk-ons over the caps 0. About 1,690 words. The reading copy matches the repo.
 
-**Resume here:** the author reads `lots-ride` r5; then the relock of chapter 18 and the amendment (Judd's ID, proposed `CR-108-R9`).
+**Resume here (superseded 11:58):** the author reads `lots-ride` r5; then the relock of chapter 18 and the amendment (Judd's ID, proposed `CR-108-R9`).
+
+## Relock of chapter 18 (21 December 2026)
+
+- **Author (11:58):** "I think it's good as is. You can relock it. Then proceed to push the canon revisions and everything else to the repo".
+- **Relocked:** `18-the-window.md` at `draft = "r5"`, `locked = 2026-12-21`; all four scenes `status: locked`. `lots-ride` is about 1,690 words (target 1,500). The author's doc edits are in ("Eighteen and already broad through the shoulders, he stood in the doorway"; "Our mountains come straight up out of the sea").
+- **Checks:** `outline.py check` 0 errors (the three 31 May 1851 warnings of 1.1.4 only); Elias 8.5% over forty words, mean 18.6; canon lint clean.
+- **Canon amendment `CR-108-R9`** (`book-agent/revision/CR-108-R9.md`), integrated: Judd's errand at the Mines office and the yard (L405), the ride in the hills behind Carquinez (L405, L416; T1 case B), Alexander's oath question (L405), the particulars as a hidden note, and `CT-GERRIT-JUDD` (1803–1873) in the registry and the bible beside the Hawaiian circle, with notes on `CT-ALEXANDER` and `CT-CHARLES-JUDD`. Section 1.1.5's amendment becomes `CR-108-R10`.
+- **Not applied (left to the author):** Pass B's six findings in chapter 18's other locked scenes (the sergeant's motive stated as fact and the ambiguous "He" in `the-window`, "square" five times and "six weeks" twice there, Kohler's arrival as chief assayer, "the Sonora road" in the gazette, "It was a reflex by now" in `eli`).
+
+**Resume here:** I-2 and section 1.1.5 start at Stage 1 (brief → G1); 1.1.5's amendment is `CR-108-R10`.

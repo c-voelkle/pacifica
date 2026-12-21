@@ -13,12 +13,12 @@
     "historical_person_in_alternate_history means the person is historical but their actions in Pacifica are fictional unless separately verified."
   ],
   "stats": {
-    "canonical_dossiers": 499,
+    "canonical_dossiers": 500,
     "legacy_profiles": 250,
     "legacy_profiles_cross_referenced": 71,
     "legacy_profiles_still_unmapped": 179,
     "retired_identities": 6,
-    "active_or_provisional_identities": 478
+    "active_or_provisional_identities": 479
   },
   "people": [
     {
@@ -1363,7 +1363,7 @@
       "tier": "supporting",
       "identity_state": "documented",
       "story_bible_section": "CT-ALEXANDER",
-      "narrative_profile": "Political partner whom Elias meets on the 1849–50 princely tour. His humiliating experience of American racial prejudice undercuts faith in U.S. protection. On taking the throne in 1854, he negotiates limits on the California alliance and appoints his sister Victoria Kamāmalu Kuhina Nui in January 1855. He authorizes Hawaiian consent through the kingdom's institutions and supports limits on emergency government. His death in November 1863 leaves Lot to inherit an unequal political alliance. **Voice:** Deliberation under pressure, royal dignity and the experience of a man who has compared empires from within.",
+      "narrative_profile": "Political partner whom Elias meets on the 1849–50 princely tour. His humiliating experience of American racial prejudice undercuts faith in U.S. protection. On taking the throne in 1854, he negotiates limits on the California alliance and appoints his sister Victoria Kamāmalu Kuhina Nui in January 1855. He authorizes Hawaiian consent through the kingdom's institutions and supports limits on emergency government. His death in November 1863 leaves Lot to inherit an unequal political alliance. **Voice:** Deliberation under pressure, royal dignity and the experience of a man who has compared empires from within.\n\n**CR-108-R9 (APPROVED 21 December 2026):** In October 1849, fifteen and the king's adopted son and heir, he is Judd's copyist at San Francisco; at the Carquinez yard he copies the bearings of Elias's plat into a pocket journal and tells how Judd kept the kingdom's papers in the royal tomb in 1843. On the ride he asks whether one of his uncle's people in the diggings can swear the Republic's oath and writes the answer down: two years from the landing paper, a declaration and the oath, and the Act asks no man's color.",
       "links": [
         {
           "relationship": "brother",
@@ -1377,7 +1377,8 @@
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-027"
+        "CR-027",
+        "CR-108-R9"
       ]
     },
     {
@@ -1419,6 +1420,38 @@
       "links": [],
       "legacy_profile_indices": [],
       "legacy_conflicts": []
+    },
+    {
+      "id": "CT-GERRIT-JUDD",
+      "display_name": "Dr. Gerrit P. Judd",
+      "nature": "historical_person_in_alternate_history",
+      "tier": "supporting",
+      "identity_state": "documented",
+      "story_bible_section": "CT-GERRIT-JUDD",
+      "narrative_profile": "Historical person (1803–1873), CR-108-R9. A missionary physician from Paris, New York, who came out to the islands with the mission in 1828 and served Kamehameha III as Minister of Foreign Affairs (1843–45), of the Interior (1845–46) and of Finance (from April 1846; Edwin O. Hall acting from September 1849 while Judd is abroad). During Paulet's occupation of 1843 he kept the government's papers in the royal tomb at Pohukaina and wrote on Kaʻahumanu's coffin. A principal mover of the Land Commission and the Māhele of 1848. Teetotal, and a doctor before he is a minister. Sent in September 1849 as Special Commissioner and Plenipotentiary to France, Britain and the United States, with Alexander and Lot as his secretaries; at San Francisco in October 1849 he asks the Director of Mines how the Republic makes a title a man can sell and borrow on, studies the plat of Elias's rancho at Carquinez, asks for a surveyor who can run a line and teach it and is told the Republic has none to spare, and sends the princes into the hills with Elias to see the corner. He sets the princes rules (no drink, no late hours, no cards). Father of Charles Judd (CT-CHARLES-JUDD).",
+      "links": [
+        {
+          "relationship": "father",
+          "to": "CT-CHARLES-JUDD"
+        },
+        {
+          "relationship": "minister",
+          "to": "CT-KAMEHAMEHA-III"
+        },
+        {
+          "relationship": "guardian on the mission of 1849–50",
+          "to": "CT-ALEXANDER"
+        },
+        {
+          "relationship": "guardian on the mission of 1849–50",
+          "to": "CT-LOT"
+        }
+      ],
+      "legacy_profile_indices": [],
+      "legacy_conflicts": [],
+      "source_authority": [
+        "CR-108-R9"
+      ]
     },
     {
       "id": "CT-EMMA",
@@ -3151,12 +3184,17 @@
         {
           "relationship": "chamberlain",
           "to": "CT-DAVID-KALAKAUA"
+        },
+        {
+          "relationship": "son",
+          "to": "CT-GERRIT-JUDD"
         }
       ],
       "legacy_profile_indices": [],
       "legacy_conflicts": [],
       "source_authority": [
-        "CR-027"
+        "CR-027",
+        "CR-108-R9"
       ]
     },
     {
@@ -10166,21 +10204,19 @@
       ]
     }
   ],
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-21",
   "character_revision": {
-    "request": "CR-108-R1",
-    "source": "CR-108-R1 and the author's locks and review rounds of 12 December 2026 for ch. 1.1.1; integrated on integration/cr-108-rev21",
+    "request": "CR-108-R9",
+    "source": "CR-108-R9 and the author's reopening and relock of Lot's Ride (chapter 18, section 1.1.3), 21 December 2026; integrated on manuscript/1.1.4-brief",
     "status": "approved_integrated",
     "updated_ids": [
-      "CT-ELIAS",
-      "CT-CALEB",
-      "CT-FRENCH-MENTOR",
-      "CT-HENRY-PRUETT"
+      "CT-ALEXANDER",
+      "CT-CHARLES-JUDD"
     ],
     "new_ids": [
-      "CT-TEODORO-LANUZA"
+      "CT-GERRIT-JUDD"
     ],
-    "limits": "Ch. 1.1.1 (1834–1844): the Jornada as sourced in Kendall, Tlatelolco, the College of Mines, the passport and the interior road; Pruett a saddler."
+    "limits": "Chapter 18's first scene (October 1849): Judd's errand at the Mines office and the Carquinez yard, and the ride in the hills behind Carquinez."
   },
   "character_revision_history": [
     {
@@ -11318,6 +11354,19 @@
         "CT-JUAN-BANDINI"
       ],
       "limits": "Section 1.1.2 (1844–1847): La Brea without Caleb, Providencia, the font, Sonoma, Gavilan, the convention, the oath, the gate, the Mariposa and the Taos court."
+    },
+    {
+      "request": "CR-108-R9",
+      "source": "CR-108-R9 and the author's reopening and relock of Lot's Ride (chapter 18, section 1.1.3), 21 December 2026; integrated on manuscript/1.1.4-brief",
+      "status": "approved_integrated",
+      "updated_ids": [
+        "CT-ALEXANDER",
+        "CT-CHARLES-JUDD"
+      ],
+      "new_ids": [
+        "CT-GERRIT-JUDD"
+      ],
+      "limits": "Chapter 18's first scene (October 1849): Judd's errand at the Mines office and the Carquinez yard, and the ride in the hills behind Carquinez."
     }
   ],
   "institutional_groups": [
