@@ -767,4 +767,12 @@ The lock waits for the author's sheet.
 - **Reading copy:** https://claude.ai/artifact/6v7Gy6tWxsfxh51rjRSKxg (tabs: Reader edition; For your decision).
 - **Open for the author:** a registry ID for Judd (`CT-GERRIT-JUDD`; his son is `CT-CHARLES-JUDD`) and the relock amendment for the scene's facts (proposed `CR-108-R9`, so 1.1.5's becomes `CR-108-R10`); Pass B's findings in chapter 18's locked scenes (the sergeant's motive stated, Kohler's "He", "square" five times, "six weeks" twice, Kohler's arrival against chapter 16's assayer, the gazette's "Sonora road", "It was a reflex by now"), not changed.
 
-**Resume here:** the author reads `lots-ride` r3; then the relock of chapter 18 (`locked`, the scene `status: locked`, the log) and the amendment.
+**Resume here (superseded 11:09):** the author reads `lots-ride` r3; then the relock of chapter 18 (`locked`, the scene `status: locked`, the log) and the amendment.
+
+## 21 December 2026, `lots-ride` r4 (author, 11:09)
+
+- **Author:** give Lot one live spoken beat on the trail and cut Judd's leftover hotel-rules line, a two-for-one fix at no net length: Judd's visit to Montgomery Street is strictly business; Lot gets the rules and the Mauna Kea vaqueros in direct speech on the climb.
+- **Applied:** Judd "had asked what nobody else in San Francisco had been able to tell him"; Lot, as Alexander rides ahead: "Dr. Judd's rules for the hotel are no drink, no late hours and no cards," "He forgot horses"; then "My uncle sent to California for them when I was small … Now our men ride better than the ones who taught them," and, sideways at Elias, "Nobody here believes that." "He talked about the gray until the slope steepened" (not "most of the way", a cross-section tic). About 1,660 words. Alexander's lines untouched.
+- **Checks:** `outline.py check` 0 errors; Elias 8.5% over forty words, mean 18.7; no tic, no repeated simile; walk-ons over the caps 0. The reading copy carries the edit.
+
+**Resume here:** the author reads `lots-ride` r4; then the relock of chapter 18 and the amendment (Judd's ID, proposed `CR-108-R9`).
