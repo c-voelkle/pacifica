@@ -40,3 +40,8 @@ The author moved two items out of 1.1.4's summer bridge (C1) and into 1.1.5's op
   - Leaks and stops: the stream (no "Arkansas" in the record), the list ("three years" left unsaid), mid-motion stops for the list, Puʻuloa, the Pájaro, the first clause; the paper motif varied (the purser's voice at the wharf).
 
 **Resume here:** G1. The author reads `brief.md` (G1 doc: https://claude.ai/artifact/3W74mCgZWEkNmYYcvDExvG) and decides Q1–Q20; then Stage 2 stubs the chapters. The amendment is `CR-108-R11`.
+
+### G2 doc (21 December 2026)
+
+- Scene records for G2: https://claude.ai/artifact/6xe8bD96zLgBqRCp7gVmJf. It holds the stubs (chapters 25–31), the Chronicler's record sheet and four questions: Castro's exchange (skeleton line vs L602), C4's place before Puʻuloa, the canvass in place of the hall, and the record sheet's open fields (holdings, Sutter's account, the followers' accounts, the Edo report's maker, the police act as two papers).
+- Waiting on the author's G2 decisions. Stage 3 does not start before them.
