@@ -794,4 +794,21 @@ The lock waits for the author's sheet.
 - **Canon amendment `CR-108-R9`** (`book-agent/revision/CR-108-R9.md`), integrated: Judd's errand at the Mines office and the yard (L405), the ride in the hills behind Carquinez (L405, L416; T1 case B), Alexander's oath question (L405), the particulars as a hidden note, and `CT-GERRIT-JUDD` (1803–1873) in the registry and the bible beside the Hawaiian circle, with notes on `CT-ALEXANDER` and `CT-CHARLES-JUDD`. Section 1.1.5's amendment becomes `CR-108-R10`.
 - **Not applied (left to the author):** Pass B's six findings in chapter 18's other locked scenes (the sergeant's motive stated as fact and the ambiguous "He" in `the-window`, "square" five times and "six weeks" twice there, Kohler's arrival as chief assayer, "the Sonora road" in the gazette, "It was a reflex by now" in `eli`).
 
+**Resume here (superseded 12:17):** I-2 and section 1.1.5 start at Stage 1 (brief → G1); 1.1.5's amendment is `CR-108-R10`.
+
+## 21 December 2026, chapter 18 r6 (author, 12:17)
+
+- **Author:** "I approve all, plus Captain de la Torre and removing the doubled "the way"." These are Pass B's six findings in chapter 18's other locked scenes, with the recommended fixes (12:11), and two of the smaller ones.
+- **`the-window`:**
+  - The sergeant's motive is no longer stated: "mended at the elbow." ends the sentence, and his September visit is "in a red flannel shirt like everybody else's".
+  - Kohler is named where "He" was ambiguous: "and then Kohler would never again believe that his own name on an ingot meant what it said".
+  - "the Plaza" for "the square" (twice), "Stout", "in Kohler's small, exact hand" and "all autumn" for the first "six weeks"; "He squared the old jacket" stays.
+  - Kohler "had come out in the summer and been put over the assay office as the Republic's chief assayer" (the decree's assayer, chapter 16; the office in May 1849, chapter 17), and "The assay office's boy" replaces "Kohler's boy" before Kohler is introduced.
+  - "Captain de la Torre's lancers".
+- **`the-gazette`:** "the road up from Sonora by the Gila and its post at the Colorado crossing" for "the Sonora road" (chapter 17's Gila road and Colorado crossing; L334 unchanged).
+- **`eli`:** "He stopped, as he stopped now for anyone who stood in his way, and had the Director's answer half ready" for "It was a reflex by now"; "It was how she stood … as someone had once stood over a plate" for the doubled "the way".
+- **Record:** `draft = "r6"`; `locked` stays 2026-12-21; the three scene notes carry the change. No canon change.
+- **Checks:** `outline.py check` 0 errors; Elias 8.4% over forty words, mean 18.7; walk-ons over the caps 0; no new cross-section phrase; canon lint clean.
+- **Kept on the author's word:** Elias's laugh in `eli` and the ambiguity of "El Ensayador".
+
 **Resume here:** I-2 and section 1.1.5 start at Stage 1 (brief → G1); 1.1.5's amendment is `CR-108-R10`.
