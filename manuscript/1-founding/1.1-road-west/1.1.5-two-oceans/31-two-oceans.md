@@ -21,7 +21,7 @@ weight: scene
 target: 500
 pays-off: hisas-name
 note: C7, forensic (brief §8; G1 Q16). L441, L443, L445; CR-088; CR-099. The springboard for I-4 (G1, *Preparing I-4*): the walls and the watchers felt before Hisa speaks. Manjirō is kept from the talks (L441). The marginal query may note the late hours, or that the interpreter's bearing did not match a Naha hire, or that runners from the Satsuma residence passed the quarter: one only. Stage 3: the genre (a *metsuke*'s report or a *bugyō*'s memorandum; the *fusetsugaki* proper were the Dutch reports) and the mint (the *Kinza*). Forensic: at least two witnesses (the report and the treaty's text).
-cites: a shogunate watcher's report on the Californian mission, 1858; the Treaty of Edo's four articles (Stage 2 cards; finding aid)
+cites: the watcher's report; the Treaty of Edo; Harris's treaty
 status: stub
 -->
 

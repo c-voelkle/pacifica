@@ -55,6 +55,6 @@ weight: bridge
 target: 250
 pays-off: the-hairline, mounted-police
 note: C4 (brief §8; G1 Q11). L530, L307. The sale is G1 Q9, approved; for CR-108-R11. Vallejo stands by his decision (author, 11 December): the minute is plain. CR-111 §A3.2's private warning stays out. Caleb is at the head of the mounted police on the southern road (`mounted-police`). The auction's buyer and price to Stage 3 (or left out); the rhyme with February 1855 is not pointed at.
-cites: Vallejo's minute naming the First Minister; the gazette's notice of the appointment and of the auction under the register (Stage 2 cards; finding aid)
+cites: Vallejo's minute; the gazette's notice of 1855
 status: stub
 -->

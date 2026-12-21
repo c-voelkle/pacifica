@@ -53,7 +53,7 @@ unsaid: which account is right
 weight: scene
 target: 600
 note: C6, an essay (brief §8; CR-111 §A3.6). L547, L568. Caleb's letter is quoted (G1 Q13): "the men on those rolls will remember that they were called, and the next man to fill the steamers will not be Elias" (L547), not CR-111's sample. The Defense Law's conscripts and the Reserve Bank keep a clause each here (G1 Q19). Critics may note that the offices he gives up go to men of his own circle (author, 11 December; L568). Alvarado a guest at Monterey, riding back the next day (L568): a clause.
-cites: the vote on the Articles; the Confederal Council's journal of the nomination; Caleb's letter after Benicia; the followers' accounts (Stage 2 cards; finding aid)
+cites: the vote on the Articles; the Confederal Council's journal; Caleb's letter; the followers' accounts
 status: stub
 -->
 

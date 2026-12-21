@@ -36,7 +36,7 @@ unsaid: whether Elias would have stopped the hangings had he been there
 weight: bridge
 target: 400
 note: C1 (brief §8; G1 Q7). L384, L386, L368, L328, L497. Over 350 words, so in the full layers (card, papers, record sheet at G2). Broderick is only "Kohler's friend" here; he is on the page in the next scene. The coin and the treaty were handed over by 1.1.4's G1 (its Q8).
-cites: the Committee of 1851's minute of its hangings; the Treaty of Monterey of 1850; the Assay Office's report on the Miners' Bank's coin, as printed; the police act and the jail contract of the winter (Stage 2 cards; finding aid)
+cites: the Committee's minute of 1851; the Treaty of Monterey; the assay of the Miners' Bank's coin; the police act
 status: stub
 -->
 

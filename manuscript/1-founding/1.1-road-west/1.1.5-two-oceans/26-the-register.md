@@ -52,7 +52,7 @@ unsaid: whom the Chronicler would compare him with
 weight: scene
 target: 650
 note: C2, an essay (brief §8; CR-110 A1.3–A1.5). The archive slot (G1): the petitions' shelf is the archive's scale as evidence. Sutter is on no page in 1.1.5 (G1 Q8); his charge comes from his own letter or reminiscence (Stage 3: whose). The coda's deliberate misfit stands (CR-110 A1.4).
-cites: the register's rulings on New Helvetia, the Sobrante and Las Mariposas; the Soscol act; Sutter's letter or reminiscence on revenge by statute; Sutter's petitions, 1853–1880 (Stage 2 cards; finding aid)
+cites: the register's rulings; the act on Soscol; Sutter's own account; the Sutter petitions
 status: stub
 -->
 

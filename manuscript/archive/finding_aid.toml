@@ -1615,3 +1615,325 @@ held = "(later sections)"
 canon = ["L361", "CR-112"]
 note = "In-world, so that nothing of our world's memoir of 1875 is quoted. Cited strictly for the 1850 fact that he knew he was asked second; it previews nothing of his later career (G2)."
 
+
+# ---------------------------------------------------------------- 1.1.5 (Stage 2, 21 December 2026)
+# Entered from the section's cards (1.1.5-two-oceans/chronicler.toml). In-world papers are drafted from
+# canon; who made them, their wording and where they are held are for the author at G2.
+
+[[doc]]
+id = "committee-minute-1851"
+title = "the minute book of the San Francisco Committee of 1851"
+aliases = ["the Committee's minute of 1851", "the Committee of 1851's minute"]
+kind = "workaday"
+standing = "analogue"
+date = "1851-06/1851-09"
+creator = "the Committee's secretary, at its sittings"
+audience = "the Committee's executive, and the town once it published its proceedings"
+agenda = "to record the hangings as a court's sentences carried out in order"
+says = "Four men hanged between June and August, each with the hour, the charge and the vote of the executive."
+omits = "Any court of the Republic, and any word from the Director, who was at sea."
+credibility = "the Committee's own record of its acts; exact on what it did, partisan on why"
+held = "(G2)"
+differs = "Our world's Committee of 1851 sat beside a state of the Union; Pacifica's sits beside the Republic's courts. Its wording is never quoted from ours."
+canon = ["L384"]
+
+[[doc]]
+id = "treaty-of-monterey-1850"
+title = "the Treaty of Monterey of 1850"
+aliases = ["the Treaty of Monterey", "the treaty of 1850"]
+kind = "treaty"
+standing = "in-world"
+date = "1850"
+creator = "the Republic and the United States, by their commissioners"
+audience = "the two governments, and every surveyor after them"
+agenda = "to fix the eastern frontier where neither side would fight for it"
+says = "The line runs down the 120th meridian to the 39th parallel, then southeast to the Colorado at 35°."
+omits = "The camps east of the line, and what the Sonorans and the nations of the desert thought of it."
+credibility = "the instrument itself"
+held = "the Republic's treaties, read in the Thalassia Archive (G2)"
+canon = ["L368"]
+
+[[doc]]
+id = "miners-bank-assay-1850"
+title = "the Assay Office's report on the Miners' Bank's ten-dollar pieces"
+aliases = ["the assay of the Miners' Bank's coin", "the report on the Miners' Bank"]
+kind = "report"
+standing = "in-world"
+date = "1850"
+creator = "the Assay Office; printed in the gazette on the Director's order"
+audience = "the public that took the coin"
+agenda = "to say what a coin weighs, whoever struck it"
+says = "The Miners' Bank's ten-dollar pieces are underweight; the shortfall is given; the report is printed over the bank's protest."
+omits = "Any charge of fraud: it gives the weight and leaves the reason to the bank."
+credibility = "the office's measurement; its figures are its method's"
+held = "the gazette's bound run, Thalassia Archive (G2)"
+canon = ["L328", "L497"]
+
+[[doc]]
+id = "police-act-1851"
+title = "the San Francisco police act of the winter of 1851–52"
+aliases = ["the police act", "the police rate"]
+kind = "law"
+standing = "in-world"
+date = "1851-12/1852-02"
+creator = "the Assembly, on the Director's bill"
+audience = "the city's ratepayers and the Committee's members"
+agenda = "to make the Committee unnecessary by giving the merchants what they wanted through the law"
+says = "A police rate; a criminal court that sits daily; a stone jail; merchants seated on the police board and the grand jury; an amnesty whose price is the rolls handed in, the companies taken into the militia and the revenue guard; the fire companies left private."
+omits = "The four men hanged, and who among the merchants had voted for it."
+credibility = "the statute; what it says is what it did"
+held = "the Republic's statutes, Thalassia Archive (G2)"
+canon = ["L386", "L547"]
+
+[[doc]]
+id = "register-rulings-1852"
+title = "the land register's rulings of 1852 on New Helvetia, the Sobrante and Las Mariposas"
+aliases = ["the register's rulings", "the register's ruling"]
+kind = "register"
+standing = "in-world"
+date = "1852"
+creator = "the register's board"
+audience = "the grant-holders and their buyers"
+agenda = "to rule on every grant by the same test, whoever held it"
+says = "New Helvetia confirmed; the Sobrante void; Vallejo's Soscol void; Las Mariposas confirmed to Frémont, the gold beneath it the Republic's."
+omits = "Who had been kind to whom."
+credibility = "the record of the rulings, with their reasons"
+held = "the register's books, Thalassia Archive (G2)"
+canon = ["L394", "CR-110 A1.3"]
+
+[[doc]]
+id = "soscol-act"
+title = "the Soscol act"
+aliases = ["the act on Soscol"]
+kind = "law"
+standing = "in-world"
+date = "1852/1853"
+creator = "the Assembly"
+audience = "Vallejo and the buyers of Soscol's lots"
+agenda = "to settle the buyers' titles after the register voided the grant"
+says = "The Assembly settles Soscol by act, for the buyers and for Vallejo."
+omits = "Any act for Sutter, who asked for one."
+credibility = "the statute"
+held = "the Republic's statutes, Thalassia Archive (G2)"
+canon = ["L394", "CR-112"]
+
+[[doc]]
+id = "sutter-reminiscence"
+title = "Sutter's reminiscence"
+aliases = ["Sutter's own account", "Sutter's letter"]
+kind = "memoir"
+standing = "analogue"
+date = "(G2: a letter of 1852–53, or a dictation of the 1870s)"
+creator = "John A. Sutter"
+audience = "(G2)"
+agenda = "to put his grievance on the record in his own words"
+says = "That the register was his godfather's revenge by statute."
+omits = "That the register's test was the same for everyone."
+credibility = "a wronged man's account; exact about the injury, partial about its cause"
+held = "(G2)"
+differs = "Our world has Sutter's dictation to Bancroft's interviewers (1876); Pacifica's account is his own and is never quoted from ours."
+canon = ["L394", "CR-110 A1.4"]
+
+[[doc]]
+id = "sutter-petitions"
+title = "Sutter's petitions to the Assembly, 1853–1880"
+aliases = ["the Sutter petitions", "the petitions"]
+kind = "petition"
+standing = "in-world"
+date = "1853/1880"
+creator = "John A. Sutter, and for him his agents"
+audience = "the Assembly, every session"
+agenda = "to win the act for the Sobrante that Soscol got"
+says = "The same request every session to 1880, for relief on the Sobrante."
+omits = "Any answer: the Assembly receives them and passes nothing."
+credibility = "his own words; the shelf is the evidence"
+held = "the Assembly's petitions, a shelf the length of a wall, Thalassia Archive (the section's archive slot, G1)"
+canon = ["CR-110 A1.5"]
+
+[[doc]]
+id = "vallejo-minute-first-minister-1855"
+title = "Vallejo's minute naming the First Minister"
+aliases = ["Vallejo's minute", "the President's minute"]
+kind = "workaday"
+standing = "in-world"
+date = "1855-11/1855-12"
+creator = "Mariano Guadalupe Vallejo, President, in his own hand"
+audience = "the Council of State"
+agenda = "to name the First Minister and say why, once"
+says = "Three reasons: the Confederation will be his second treaty; Hawaii will treat with a government and not with a suitor; a First Minister answers in the chamber. The office is not larger in money, only in that."
+omits = "That Vallejo was asked second in 1850."
+credibility = "the President's own reasons, given at the time"
+held = "the Council of State's minutes, Thalassia Archive (G2)"
+canon = ["L530"]
+
+[[doc]]
+id = "gazette-notice-1855"
+title = "the gazette's notice of the First Ministry and of the auction under the register"
+aliases = ["the gazette's notice of 1855", "the gazette"]
+kind = "periodical"
+standing = "in-world"
+date = "1855-11/1855-12"
+creator = "the Mines office's gazette"
+audience = "the public, in two languages"
+agenda = "to print the appointment and what the appointee gave up for it, on one page"
+says = "The appointment; the auction under the register of every share the First Minister held, with the price."
+omits = "The buyer's reasons, and any word from Elias."
+credibility = "the office's own account; its figures are the register's"
+held = "the gazette's bound run, Thalassia Archive (G2)"
+canon = ["L530", "L307"]
+note = "The sale is G1 Q9's (author, 21 December 2026), for CR-108-R11."
+
+[[doc]]
+id = "committee-handbills-1856"
+title = "the handbills of the Committee of 1856"
+aliases = ["the handbills", "the Committee's handbills"]
+kind = "periodical"
+standing = "analogue"
+date = "1856-05/1856-06"
+creator = "the Committee's printers"
+audience = "the city, and the camps"
+agenda = "to make the Committee's rising against Broderick's machine a rising against a dictator"
+says = "*The Assayer*, in capitals, and the charge of a combined personal dictatorship; Casey and Cora hanged on 22 May; six thousand enrolled."
+omits = "That the First Minister had done nothing unlawful, and was at sea."
+credibility = "a party's broadsides; exact about its grievance, false about its target"
+held = "(G2)"
+differs = "Our world's Committee of 1856 printed against a state's officers; Pacifica's prints the Republic's name for him. Never quoted from ours."
+canon = ["L532", "L535", "CR-111 §A3.3"]
+
+[[doc]]
+id = "sherman-resignation-1856"
+title = "Sherman's resignation of his commission, 6 June 1856"
+aliases = ["Sherman's resignation"]
+kind = "letter"
+standing = "analogue"
+date = "1856-06-06"
+creator = "William T. Sherman"
+audience = "the President, and through him the Council"
+agenda = "to refuse a command he could not carry out as given"
+says = "He resigns the commission he was given to put the Committee down, with his reason in a line."
+omits = "The plan he will write down for Elias three weeks later."
+credibility = "his own, at the time; short"
+held = "(G2)"
+differs = "Our world's Sherman resigned his California militia commission in June 1856; Pacifica's resigns the Republic's. His wording is never quoted from ours."
+canon = ["L538", "L541"]
+
+[[doc]]
+id = "articles-ratification-1856"
+title = "the record of California's vote on the Articles, September 1856, and Hawaii's of November"
+aliases = ["the vote on the Articles", "the ratification"]
+kind = "register"
+standing = "in-world"
+date = "1856-09/1856-11"
+creator = "the clerks of California's assembly and of Hawaii's legislature"
+audience = "the two governments"
+agenda = "to record who voted which way"
+says = "California ratifies narrowly, the margin Broderick's members, San Francisco's against; Hawaii in November."
+omits = "Any speech by Elias, who made none."
+credibility = "the division lists"
+held = "the two legislatures' journals, Thalassia Archive (G2)"
+canon = ["L568"]
+
+[[doc]]
+id = "confederal-council-journal-1856"
+title = "the Confederal Council's journal of its first sitting at Monterey"
+aliases = ["the Council's journal", "the Confederal Council's journal"]
+kind = "workaday"
+standing = "in-world"
+date = "1856-11/1856-12"
+creator = "the Council's clerk"
+audience = "the member delegations"
+agenda = "to record the election of the Chancellor"
+says = "The nominating delegate, a Californian who voted against the Articles, and his reason: the thing will be run by somebody, and he would sooner it were the man the country already knows. Elias resigns the First Ministry and the Superintendency; de la Guerra First Minister."
+omits = "Who sat in the room as guests."
+credibility = "the journal"
+held = "the Confederation's journals, Thalassia Archive (G2)"
+canon = ["L568"]
+
+[[doc]]
+id = "caleb-letter-1856"
+title = "Caleb Vance's letter to Elias after Benicia"
+aliases = ["Caleb's letter", "Caleb's answer"]
+kind = "letter"
+standing = "in-world"
+date = "1856-07"
+creator = "Caleb Vance, on the San Diego road"
+audience = "Elias, who reads it on his return"
+agenda = "to answer Elias's account of the call"
+says = "The men on those rolls will remember that they were called, and the next man to fill the steamers will not be Elias."
+omits = "Any word about himself."
+credibility = "a friend's, plain"
+held = "(G2: among Elias's papers, or Caleb's)"
+canon = ["L547"]
+
+[[doc]]
+id = "why-followed-accounts"
+title = "the followers' accounts of why they followed him"
+aliases = ["the followers' accounts", "the accounts that do not agree"]
+kind = "interview"
+standing = "in-world"
+date = "(G2: collected when, and by whom)"
+creator = "(G2)"
+audience = "(G2)"
+agenda = "each party's: to say what it gave and why"
+says = "The Californios a godson's loyalty; the miners a true weight; the Sonorans a kept word; the men of Olompali the knoll; the merchants the coin; the sworn men of 1851 a night on the levee."
+omits = "Any account that is not sure of itself."
+credibility = "each sure, none agreeing"
+held = "(G2)"
+canon = ["L568", "CR-111 §A3.6"]
+note = "G2 question: who asked them, and when (a newspaper's inquiry, a later collection of reminiscences, the Office's own); the Chronicler uses no school reader for it (author, 15 December)."
+
+[[doc]]
+id = "edo-watcher-report-1858"
+title = "a shogunate watcher's report on the Californian mission at Edo, 1858"
+aliases = ["the watcher's report", "the report from Edo"]
+kind = "report"
+standing = "in-world"
+date = "1858-03/1858-07"
+creator = "(Stage 3 and G2: a metsuke's man, or a subordinate of the foreign magistrates)"
+audience = "his superiors in the shogunate"
+agenda = "to log every word and hour of the foreigners' mission, under the Ansei chill"
+says = "The Chancellor would not argue the bullion in Dutch memoranda and asked for the mint's furnace after dark, so that the mint's men could weigh the beads themselves; the furnace's late hours; the mission's English interpreter, entered as hired at Naha, handled the heat and the tongs without the mint-master's leave; the four articles set against Harris's. One marginal query, filed without conclusion."
+omits = "Anything it did not see; what passed between the Chancellor and the interpreter."
+credibility = "a watcher's log: exact about hours and hands, silent on meaning"
+held = "(G2)"
+canon = ["L441", "L443", "L445", "CR-088", "CR-099"]
+note = "G1 Q16 and *Preparing I-4*. The skeleton's 'fusetsugaki' were the Dutch reports; Stage 3 confirms the genre. Lists the interpreter under the name the reader has met in `rincon-hill`; nothing of the affair."
+
+[[doc]]
+id = "treaty-of-edo-1858"
+title = "the Treaty of Edo of 1858"
+aliases = ["the Treaty of Edo", "the Edo treaty"]
+kind = "treaty"
+standing = "in-world"
+date = "1858"
+creator = "the Republic and the shogunate"
+audience = "the two governments"
+agenda = "to trade on capability, not on fairness"
+says = "Four articles: the assay; no missionaries; mixed panels of one Californian and one Japanese judge under a Japanese president at Nagasaki and Kanagawa until a fixed date in 1870; two-way training."
+omits = "The channel through Satsuma that made it possible."
+credibility = "the instrument"
+held = "the Republic's treaties, Thalassia Archive (G2)"
+canon = ["L443", "L445", "CR-088"]
+
+[[doc]]
+id = "harris-treaty-1858"
+title = "Harris's treaty with the shogunate, 1858"
+aliases = ["Harris's treaty", "the American treaty"]
+kind = "treaty"
+standing = "analogue"
+date = "1858"
+creator = "Townsend Harris and the shogunate's commissioners"
+audience = "the two governments"
+agenda = "to open ports and fix a bullion ratio on American terms"
+says = "Ports, consular courts and a bullion ratio, the terms the Californian articles were drawn against."
+omits = "Any training, or any Japanese judge."
+credibility = "the instrument"
+held = "(G2)"
+differs = "Our world's Treaty of Amity and Commerce (29 July 1858); in Pacifica it is drawn the same year against the Californian treaty, and its wording is never quoted from ours."
+canon = ["L443"]
+
+[[silence]]
+id = "elias-and-1851"
+question = "Would Elias have stopped the hangings of 1851 had he been in San Francisco?"
+canon = "L384 (\"what the crowd gave him at Sacramento does not hold in San Francisco without him\")"
+witnesses = ["committee-minute-1851", "police-act-1851"]

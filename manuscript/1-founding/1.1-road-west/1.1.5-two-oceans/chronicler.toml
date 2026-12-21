@@ -1,0 +1,132 @@
+# Chronicler cards for 1.1.5 (PROCEDURE.md, "Chronicler passages"). One card per Chronicler
+# scene, keyed by the scene's slug. Check with: python3 tools/chronicler.py cards 1.1.5
+#
+# Written at Stage 2, 21 December 2026, from the brief's §8 as decided at G1 (21:38). Six passages:
+# three compressions (C1, C4, C5), two essays (C2, C6) and one forensic passage (C7). Their papers are
+# entered in archive/finding_aid.toml under "1.1.5"; who made them, what they say and where they are
+# held go on the record sheet the author decides at G2.
+
+# G1: the archive slot is C2, the Sutter petitions' shelf.
+archive_slot = "sutters-half-life"
+
+[card.summer-he-missed]
+job = "compression"
+question = "What did the Republic hold in the autumn of 1851 that the crowd of 31 May could not give it, so that Elias answered four hangings with a police rate and a stone jail?"
+lens = "before-and-after"
+foil = "A founder's return in force against the men who hanged without him."
+docs = ["committee-minute-1851", "treaty-of-monterey-1850", "miners-bank-assay-1850", "police-act-1851"]
+background = ["gazette-first-number-1849"]
+collision = "The Committee's own minute gives four names and the hour of each hanging; the treaty gives a line on the map that no committee could draw; the assay gives a coin found short and said so in print. The police act puts the merchants on the board that runs the police, which is what the Committee wanted, at the price of the rolls."
+linger = "The coin found short, printed over the bank's protest."
+limit = "Whether Elias would have stopped the hangings had he been there: no paper says, and the Chronicler does not guess."
+speculation = "none"
+already_dramatized = [
+  "the oath and the levee (chapter 24): the crowd of 31 May is named, not retold",
+  "the sailing (chapter 24): he was at sea; not retold",
+  "handed over by 1.1.4's G1 (its Q8): the Treaty of Monterey and the underweight coin",
+]
+silences = ["elias-and-1851"]
+frame = false
+stops_on = "Broderick's fire contract, Kohler's friend, or the revenue guard Marcus will drill."
+exemplars = ["the-gazette", "the-summer"]
+note = "C1 (brief §8; G1 Q7). About 400 words, so beyond the short form; its papers and their wording on the G2 sheet. L384, L386, L368, L328, L497. Broderick is only 'Kohler's friend' here (he is on the page in the next scene). The remedies are one sentence: the police rate, the daily court, the stone jail (built 1852, L547), the merchants on the police board and grand jury, the amnesty's price (rolls handed in, companies into the militia, the revenue guard)."
+
+[card.sutters-half-life]
+job = "essay"
+question = "Why does the founder of New Helvetia get a half-Life with no Comparison, when he was the first man in California to take the boy in?"
+lens = "internal-contradictions"
+foil = "A rival's Life, set beside the founder's in the Plutarchan way."
+docs = ["register-rulings-1852", "soscol-act", "sutter-reminiscence", "sutter-petitions"]
+background = ["vallejo-later-papers"]
+collision = "The register's ruling confirms his fort and voids his larger grant in one page; the Assembly settles Vallejo's Soscol by an act and gives Sutter none; Sutter's own sentence calls it a godfather's revenge by statute, and the petitions ask the same thing every session until 1880."
+linger = "The petition of 1880, the same request in a shakier hand."
+limit = "Whether the register was revenge: the ruling gives its reasons and Sutter gives his, and the Chronicler declines to choose. Whom he would compare Sutter with, he does not say."
+speculation = "none"
+already_dramatized = [
+  "Sutter's fort, the salute and the find (1.1.2, 1.1.3): named, not retold",
+]
+silences = []
+frame = false
+stops_on = "The last petition, of 1880, on the shelf the length of a wall."
+exemplars = ["the-gazette"]
+note = "C2, an essay (brief §8; CR-110 A1.3–A1.5). The archive slot (G1): the petitions' shelf is the archive's scale as evidence, the one place in 1.1.5 where 'in this archive' may be used. No Comparison; the closing contrast of account and credit (CR-110 A1.4) does not fit, since the Republic was the one mortgaged, and the Chronicler lets the misfit stand."
+
+[card.three-reasons]
+job = "compression"
+question = "Why did a President who had been asked second in 1850 give the government to the man who was asked first?"
+lens = "determining-factors"
+foil = "Grievance, or surrender."
+docs = ["vallejo-minute-first-minister-1855", "gazette-notice-1855"]
+background = ["vallejo-later-papers", "register-rulings-1852"]
+collision = "Vallejo's minute gives three reasons, short and dry; the gazette prints the appointment and, on the same page, the auction under the register of every share the First Minister held."
+linger = "The price at the auction, in the gazette's column."
+limit = "What Caleb and Alvarado thought of it: they made no complaint, and the papers hold nothing more."
+speculation = "none"
+already_dramatized = [
+  "the deed and the hairline (1.1.3): the rule of 1847 is named, not retold",
+  "Alvarado's ruin (chapter 27): not pointed at",
+]
+silences = []
+frame = false
+stops_on = "Castro reading the price."
+exemplars = ["the-summer"]
+note = "C4 (brief §8; G1 Q9, Q11). L530, L307. The three reasons are L530's: the Confederation will be his second treaty; Hawaii will treat with a government and not with a suitor; a First Minister answers in the chamber. 'The office is not larger in money, only in that.' CR-111 §A3.2's private warning stays out. The sale is G1 Q9's, for CR-108-R11."
+
+[card.the-handbills]
+job = "compression"
+question = "How did a Committee raised against a San Francisco machine come to print the Assayer on its handbills?"
+lens = "hidden-meanings"
+foil = "A coup against a dictator."
+docs = ["committee-handbills-1856", "sherman-resignation-1856"]
+background = ["committee-minute-1851"]
+collision = "The handbills print the name the camps gave him, in capitals, beside the charge of a combined personal dictatorship, before he had landed or done anything unlawful; Sherman's resignation, commissioned to put the Committee down, gives his reason in a line."
+linger = "The name in capitals."
+limit = "Whether the Committee was right about Broderick's machine: the courts answer it in the next chapter; here the Chronicler says only that the grievance was real."
+speculation = "none"
+already_dramatized = [
+  "the levee, where the name was first called to his face (chapter 24)",
+]
+silences = []
+frame = false
+stops_on = "Sherman's resignation of 6 June."
+exemplars = ["the-summer"]
+note = "C5 (brief §8). L532, L535, L538, L541; CR-111 §A3.3. The word comes before any unlawful act of his, and the Chronicler says so once. Casey, King, Cora and Coleman are named here only. Pays off `the-assayer` and `charge-afterlife`."
+
+[card.why-they-followed]
+job = "essay"
+question = "Why does every party that gave him something give a different reason for it?"
+lens = "opposing-forces"
+foil = "Charisma explained."
+docs = ["articles-ratification-1856", "confederal-council-journal-1856", "caleb-letter-1856", "why-followed-accounts"]
+background = ["committee-handbills-1856"]
+collision = "The ratification is narrow, where a commanded following would be unanimous; the nominating delegate voted against the Articles and says why; the followers' accounts give six reasons that do not agree; Caleb's letter, the one written by a friend, dissents from all of them."
+linger = "Caleb's sentence about the next man to fill the steamers."
+limit = "Which account is right: each party is sure, and the Chronicler declines to choose."
+speculation = "none"
+already_dramatized = [
+  "Benicia and the Plaza (chapter 29): not retold",
+  "the toast and the chant (this chapter): not retold",
+]
+silences = []
+frame = false
+stops_on = "Both observations are true."
+exemplars = ["the-gazette"]
+note = "C6, an essay (brief §8; CR-111 §A3.6; G1 Q13, Q19). L547, L568. Caleb's letter is quoted (L547). One chair; de la Guerra First Minister; the Superintendency divided, the mint and public credit to the Confederation (a clause for the Reserve Bank of 1857); the Defense Law's conscripts in a clause; the detractors' point that both offices go to his own people (author, 11 December). Alvarado a guest at Monterey, riding home the next day."
+
+[card.the-edo-report]
+job = "forensic"
+question = "What did the shogunate's own men think the Californians were doing at Edo in 1858?"
+lens = "hidden-meanings"
+foil = "A treaty from the Californian side, read in its articles."
+docs = ["edo-watcher-report-1858", "treaty-of-edo-1858", "harris-treaty-1858"]
+background = []
+collision = "The watcher records the furnace burning late, the bullion weighed at the mint and not argued in Dutch paper, and an English interpreter entered as hired at Naha who handled the tongs without the mint-master's leave; the treaty's four articles, read against Harris's, show what the weighing bought."
+linger = "The marginal query, filed without an answer."
+limit = "What passed between the Chancellor and the interpreter: the report records hours and hands, and the Chronicler adds nothing."
+speculation = "none"
+already_dramatized = []
+silences = []
+frame = false
+stops_on = "The marginal query, unanswered."
+exemplars = ["the-gazette"]
+note = "C7, forensic (brief §8; G1 Q16; *Preparing I-4*). L441, L443, L445; CR-088; CR-099. At least two witnesses: the watcher's report and the treaty, with Harris's treaty as the foil. The springboard for I-4: the walls and the watchers felt before Hisa speaks. One marginal query only (the late hours, or the interpreter's bearing against a Naha hire, or runners from the Satsuma residence). Stage 3: the report's genre (a metsuke's report or a bugyō's memorandum) and the mint (the Kinza)."

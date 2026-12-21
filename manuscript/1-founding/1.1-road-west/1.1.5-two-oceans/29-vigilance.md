@@ -21,7 +21,7 @@ weight: bridge
 target: 350
 pays-off: the-assayer, charge-afterlife
 note: C5 (brief §8). L532, L535, L538, L541; CR-111 §A3.3. The word comes before any unlawful act of his, and the Chronicler says so once. Americans are not the butt (author, 18 December): the Committee's grievance against a real machine is given its weight. Casey, King, Cora and Coleman are named here only.
-cites: the Committee's handbills of May–June 1856; its minute of 22 May; Sherman's resignation of 6 June (Stage 2 cards; finding aid)
+cites: the Committee's handbills; Sherman's resignation
 status: stub
 -->
 
