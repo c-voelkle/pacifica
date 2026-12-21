@@ -45,7 +45,7 @@ I-2 must agree with every word of these.
 | L348 ("his mother is old, and he means to go home") | Pruett: Methodist, saddler, Caleb's messmate, no claim, no first paper, boards at the mission. |
 | L197 ("impossible for the Chronicler to verify"); CR-107 rule 3 | The deathbed wish stays unproved: no voice in the book settles it (Q8). |
 | L744 ("She asks for the name") | 1863: Abigail opens the door in San Antonio; she will not come to California, takes money only for the boy, and asks for Elias's name for him, which he refuses (Q11). |
-| L1109, L1281; CR-105 | 1879: she moves back to Sacramento, "the town where her father had his mission"; in the 1880s she endows the mission school, whose licence Tate's board revokes in 1906 (Q11). |
+| L1109, L1506; CR-105 | 1879: she moves back to Sacramento, "the town where her father had his mission"; in the 1880s she endows the mission school, whose licence Tate's board revokes in 1906 (Q11). |
 | `character_bible.md`, CT-PASTOR-DAUGHTER, CT-HENRY-PRUETT | She tells Caleb, then Pruett; Pruett's watch goes to her in 1863 (`pruett-watch`, planted on the Jornada with his mother's peach trees). "Her care and claim deserve independent motives." She is not a working partnership (that is Hisa); with her, Elias is only a good man. |
 | `cast.toml`; CR-108-R6 A2 | First person by default, from inside the time; not a document unless the brief says so. |
 
@@ -111,12 +111,12 @@ unsaid: that she would still have him
 plants: the-name, mission-school
 cites: none (POV)
 status: stub
-note: First person, not a document (§4). The deathbed wish stays off the page (Q8). The walk-home words are quoted, if at all, as 1.1.4 locked them. "Henry" once, at the end (Q7). `the-name` pays off in 1863 (L744), `mission-school` with the school of the 1880s and its licence in 1906 (L1281).
+note: First person, not a document (§4). The deathbed wish stays off the page (Q8). The walk-home words are quoted, if at all, as 1.1.4 locked them. "Henry" once, at the end (Q7). `the-name` pays off in 1863 (L744), `mission-school` with the school of the 1880s and its licence in 1906 (L1506).
 ```
 
 New threads (Q11):
 - `the-name`: the child is to have her father's name, and Henry's; pays off in 1863, when she asks Elias for his and he refuses (L744).
-- `mission-school`: her father's books left with the mission against the day it keeps a school; pays off with the school she endows in Sacramento in the 1880s and its licence revoked in 1906 (L1109, L1281).
+- `mission-school`: her father's books left with the mission against the day it keeps a school; pays off with the school she endows in Sacramento in the 1880s and its licence revoked in 1906 (L1109, L1506).
 
 ## 8. Conventions
 
@@ -160,7 +160,7 @@ Each with a recommendation.
 
 **Q11. What she leaves and what she means.** *Recommended:*
 - **The name** (`the-name`): she means the child, if a boy, to have Father's name, and Henry's: an intention, inside rule 1. It pays off in 1863, when she asks Elias for his (L744).
-- **Father's books** (`mission-school`): she leaves them with the mission for when it keeps a school. Elias "came for Father's books" in the trim (ch. 22), and they now go to the house that will have the school she endows in the 1880s (L1109, L1281). She may say Father always meant it; the reader cannot check that, and she would.
+- **Father's books** (`mission-school`): she leaves them with the mission for when it keeps a school. Elias "came for Father's books" in the trim (ch. 22), and they now go to the house that will have the school she endows in the 1880s (L1109, L1506). She may say Father always meant it; the reader cannot check that, and she would.
 - **Pruett's watch** may be on the page as his (`pruett-watch` passes through, untagged).
 - **The Donner line** (1887) needs no plant: the verdict register is the plant.
 - **The Thorne Bible and Hannah's letters** stay off the page. To mention them would ask why she never gave them to Eli in two winters, which I-2 has no room to answer, and canon has a gap there: Hannah's death and why her letters never reached him are not settled. *Recommended:* the gap goes to the 1863 brief, where the Bible can be in the San Antonio house.

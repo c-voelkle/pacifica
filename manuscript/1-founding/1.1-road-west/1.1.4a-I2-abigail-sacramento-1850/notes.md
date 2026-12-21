@@ -5,7 +5,7 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 ## Stage 1 (21 December 2026)
 
 - **Asked** (author, 12:26): "Please start with the brief for I2", the next step named at 1.1.4's lock ("Resume here: I-2 and section 1.1.5 start at Stage 1").
-- **Read for it:** L195, L197, L345, L348, L366, L382, L744, L1109, L1213, L1281; CR-022, CR-105, CR-107 (rule 3, Layer 3), CR-109; `character_bible.md` (CT-PASTOR-DAUGHTER, CT-HENRY-PRUETT, CT-SILAS-CLAIMANT); `cast.toml` (no interchapter cap for Abigail: this is her only point of view); 1.1.1 `03-arkansas.md` (`merritts-room`, `deathbed`) and `05-jornada.md` (Pruett's peach trees, `pruett-watch`); 1.1.4's locked chapters 19–24, its brief (§4, Q11, Q19), research (R3, R5–R7) and lock handover; `style/voices/abigail.md` and `abigail.toml`; I-1's brief and notes (the pilot's form).
+- **Read for it:** L195, L197, L345, L348, L366, L382, L744, L1109, L1213, L1506; CR-022, CR-105, CR-107 (rule 3, Layer 3), CR-109; `character_bible.md` (CT-PASTOR-DAUGHTER, CT-HENRY-PRUETT, CT-SILAS-CLAIMANT); `cast.toml` (no interchapter cap for Abigail: this is her only point of view); 1.1.1 `03-arkansas.md` (`merritts-room`, `deathbed`) and `05-jornada.md` (Pruett's peach trees, `pruett-watch`); 1.1.4's locked chapters 19–24, its brief (§4, Q11, Q19), research (R3, R5–R7) and lock handover; `style/voices/abigail.md` and `abigail.toml`; I-1's brief and notes (the pilot's form).
 - **Found:**
   - CR-107 rule 3 keeps the deathbed wish unproved, and a first-person narrator would settle it: brief Q8 keeps it off the page.
   - Canon has religious liberty (L262) and no marriage law, and nothing on who held the mission's pulpit after November 1850: brief Q10.
@@ -32,4 +32,12 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **14:39, the author:** "Let's go forward with the research."
 - `research.md`: F1, the child's calendar from quickening (quick in the second week of July, due early December); F2, the Panama sailings (*Tennessee*, 1 September 1851, recommended, with the wedding in the last week of August); F3, the new preacher appointed by the mission's superintendent, because the Oregon and California Mission Conference of 1848 covers only the United States. No pins. Nothing changes the approved brief. Open: her reply at the rail, and the wash day (Monday 11 August 1851, recommended).
 
-**Resume here:** Stage 4 for I-2: the draft (one chapter file, `wash-day`, named as I-1's is), after the author's word on her reply at the rail; then the checks, Pass A and Pass B, and the reading copy.
+## Stage 4 (21 December 2026)
+
+- **14:44, the author:** "Let me decide once I've read the draft" (her reply at the rail). Drafted with the recommended close, his words; the alternative goes beside it in the reading copy.
+- **r1** (`wash-day.md`, 1,207 words; `section.toml` gains `chapters`, `synopsis` and `turn`): opens on the hymn stopped at the tub; the shirt from the nail; the boat heard and the kitchen kept (1838 in one clause); the quickening at the hearth; no letter; the house and the pulpit in two sentences; Mr. Vance bound at the gate; Brother Pruett's two asks; Ruth argued with; "Yes, Henry"; the books and the name; the rail.
+- **Checks:** `outline.py check` 0 errors; `voice_check.py` all bands (mean 18.0, 1.5% over 40, "and" 41.4, "which" 1.7); `lint_canon.py` clean; walk-on lint clean; tics: "told" thinned, "which" cut to two, "the last week of" (a cross-section phrase) replaced.
+- **Citation fixed:** the mission school's licence revoked in 1906 is L1506, not L1281 (brief, record, notes).
+- **Pass A and Pass B** sent to fresh-context reviewers. 1.1.4 runs past 60,000 words of text so far and `blind_packet.py` takes only chapter numbers, so the Pass B packet was built by hand as PROCEDURE.md asks above that size: chapters 19–24 in full and a name index for the rest.
+
+**Resume here:** apply Pass A and Pass B to I-2 r1, then the reading copy for the author's G3/G4 read (and his choice at the rail).
