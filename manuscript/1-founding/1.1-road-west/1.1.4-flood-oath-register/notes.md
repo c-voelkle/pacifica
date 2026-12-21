@@ -8,8 +8,8 @@
 - Chapter 21 (Sonora) stands at r7 with the author's OK (20 December, 08:34; the print moved at 08:38 and made background at 08:40): https://claude.ai/artifact/Mcz1w1peJirRog4dewiRCJ.
 - Chapter 22 (The Mission House) passed G3 at r4 (20 December, 11:06): https://claude.ai/artifact/7kAHoTh8LUYzsh4BfW6KrQ.
 - Chapter 23 (The Letter) passed G3 at r5 (20 December, 12:26): https://claude.ai/artifact/7JjLxm1aYQqPcwNkaxUw3D.
-- Chapter 24 (The Oath) is at r6: the author's r4 and r5 (pushed 21:21 and 21:27) and his decisions of 23:18 on the review. It waits on his G3. Reading copy (r6, updated in place): https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7 Reading copy: https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
-- Next: Stage 5 and G4. The latest entry at the foot of this file is the detailed resume point.
+- Chapter 24 (The Oath) passed G3 at r6 (21 December, 08:29: "I'd say we're ready for stage 5"): https://claude.ai/artifact/2nh3jQkadaRjTgNtDid7Y7
+- Stage 5 (checks and review) is under way; G4 follows. The latest entry at the foot of this file is the detailed resume point.
 
 ## 19 December 2026, the brief
 
@@ -1268,5 +1268,23 @@ The records and notes were not updated at r4 or r5; that was done at r6.
 
 **Checks.** outline OK (0 errors and the 3 expected warnings); voice bands all in; walk-on caps 0; canon lint clean; the one cross-section echo is the deliberate "stood at the back".
 
-**Resume here:** G3 on chapter 24 (r6). On the author's word, Stage 5 and G4.
+**Resume here (superseded 21 Dec 08:29):** G3 on chapter 24 (r6).
+
+### G3: chapter 24 passed (21 December, 08:29)
+
+The author: "I'd say we're ready for stage 5." Chapter 24 passes at r6, and with it all six chapters (19 to 24) have passed G3.
+
+## Stage 5: checks and review (21 December 2026, from 08:29)
+
+**Scripts.**
+- `outline.py check`: 0 errors and the 3 expected warnings (31 May 1851 in several places).
+- `voice_check.py`: every band in. Elias: 505 sentences, 9,360 words. Caleb: 259 sentences, 3,882 words. Chronicler: 36 sentences, 840 words.
+- `lint_canon.py` and `lint_walkons.py --section 1.1.4` are clean: 0 over the caps. The only build word in the section is "gaunt", once.
+- `chronicler.py catalog` reported the papers of 1851 as cited by no scene, because the cites line had been re-dated at r2. The finding aid's entry (`sacramento-papers-june-1851`) now carries the aliases "the Sacramento papers of 2 June 1851" and "the papers of 2 June", the date 1851-06-02, and the credibility line "printed on the Monday (1 June 1851 was a Sunday)". It maps again.
+- The hygiene pass (`lint_prose.py`) is never a gate. It finds three banned narration adverbs, which go on the fix list: ch21 "It let them through slowly", ch21 "he said quietly", ch24 "The noise went down slowly". It also finds no narration dashes.
+
+**Cross-section tics** (`prose_audit.py tics`, 62,975 words in 85 scenes).
+- The watch words are at or near zero in 1.1.4.
+- The only four-word phrase 1.1.4 adds across sections is "stood at the back", the deliberate echo of 1.1.2's the-font.
+- No new formula goes into `tics.toml`.
 
