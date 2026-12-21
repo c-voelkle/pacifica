@@ -188,7 +188,7 @@ Ages from `canon_facts.toml` ("c." where canon has an approximate year). Elias's
 | Henry Pruett | CT-HENRY-PRUETT | not in facts | | | boarder at the mission; freighter; files no paper (Q7); at the grave (Q11) |
 | Mateo Quiroz | CT-SONORAN-MINER | c. 1808 | 42 | | his paper (Q5) |
 | José Castro | CT-CASTRO | c. 1808 | 42 | | Commander-General; testifies (L356) |
-| Tumu | CT-MIWOK-GUIDE | before 1807 (locked ch 13: "past forty" in 1847; CR-108's c. 1814 to be corrected at the lock, CR-108-R8) | | mid-forties or more | the treaty (L376) |
+| Tumu | CT-MIWOK-GUIDE | about 1805 (CR-108-R8, at the lock; locked ch 13: "past forty" in 1847; CR-108 had c. 1814) | | mid-forties or more | the treaty (L376) |
 | Pablo de la Guerra | CT-PABLO-DE-LA-GUERRA | | | | reads the treaty in Spanish (L376) |
 | Mariano G. Vallejo | CT-VALLEJO | 1807 | 42–43 | 43 | President from the autumn of 1850 (Q9); on the platform, 31 May |
 | Marcus Vance | CT-MARCUS-I | not in facts | | | first appearance, the front rank (Q15) |

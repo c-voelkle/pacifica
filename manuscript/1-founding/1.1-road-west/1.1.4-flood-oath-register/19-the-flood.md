@@ -6,6 +6,7 @@ canon = ["CR-022", "CR-109", "CR-111", "CR-108-R7"]
 mode = "pov"
 mode_note = "All Elias: the warm house and the flood are what he sees from the fence, the boat and the stove; nothing in the chapter needs the record."
 draft = "r9"
+locked = 2026-12-21
 +++
 § the-fence · elias · 1850-01-06
 <!--
@@ -19,7 +20,7 @@ unsaid: what she wants of him
 weight: scene
 target: 550
 note: G1 Q2: open warm, not on the water. L345 enacted (the plate, too thin, the fence badly mended; "what she wants of him she does not say yet"). Abigail's dialogue: voice sheet §4 (the trap at the fence; "Father's prayed for a man to mend that fence since September"; "The laborer is worthy of his hire"). Her looks and his eye: brief §4 (*Abigail, as Elias sees her*); she is never drawn as old (author, 18 Dec). Merritt's nose: locked in 1.1.1 (`merritts-room`); "Mr. Merritt" in Elias's mouth, "Brother Merritt" from the boarders, "Father" from her; "Brother Pruett" from her (§7 pins). Pruett is a person here, a Methodist saddler going home to his mother (L348), easy with Elias without being close. Stage 3 (R2, R3, approved 19 Dec): 6 January 1850 was a dry Sunday; the mission house stands on the rise, a mile back from the river, its chapel down in the low town on Sutter's lot. G3 (author, 19 Dec, 23:11): nobody sees the flood coming, so the river is not talked of at the table, there is no daybook of heights and no standing water in the view, and the far post leans where the hogs scratch. The water of Christmas had gone down after New Year's (Bancroft VI, p. 453) and the town had stopped thinking of it. Pruett's loaded wagons and the corner lot on Second pay off in the-boats. Stage 5 (21 Dec): godfather Alvarado's; Pruett glossed "who had been with him on the Jornada" (Pass B).
-status: drafted
+status: locked
 -->
 
 "Did you measure that rail before you cut it?"
@@ -68,7 +69,7 @@ unsaid: that he cannot swim
 weight: set-piece
 target: 1600
 note: L350 (four-fifths under water; the Carquinez boats; three days in a boat; the list with the roof each came from). G3 (author, 19 Dec, 23:11): r3 was "too orderly … more like a city official's report"; the flood must be genuinely unexpected and chaotic, with "Joseph Conrad riot energy". So the scene opens in the dark on the night of the 9th, and L350's column ("a boat, a steersman and a list") is built out of the chaos: the list on the second morning; by the third night the boats have steersmen (the-stove, left implicit). G3 (author, 20 Dec, 05:02): r5 grew repetitive; the scene now ends on the parrot, which changes the tone, and the-knoll opens at Sutter's carts; the corner of Second Street (Elias over the side) and the hospital stairs are cut; the Norwegian is named, Halvor Lunde, in a scene about getting people's names. The author's own edits (r5 doc): the opening dream, "pies from", "shouted at him", the fight for a place on the already full boat (the two let go), "Merritt and the rest", and the woman's payoff on the knoll cut. Historical: the water had gone down after 1 January; the storm began on the 8th; four-fifths of the town was under water on the night of the 9th; the City Hotel's second story was entered from boats; a steamer passed up the streets; boats hired at $30 an hour (Bancroft VI, p. 453); the hulks made fast to the trees, ships' galleys hauled ashore as shops (Taylor, ch. XXI); a Methodist chapel swept from its foundations (R3). "Men who will shoot at each other in August" is canon's knowledge, not the POV's, and stays off the page; the agent and the squatter quarrel instead. Names written down with their particulars are the section's hidden spine (brief §1). "The bank", not the levee (§7 pins). Stage 5 (21 Dec): "The boat had in it now" for "By noon" (no clock in a paragraph opener; Pass A).
-status: drafted
+status: locked
 -->
 
 On Wednesday night Elias dreamed he was wrestling with a sea creature, half lion, half snake, as long as four men and white in a wide brown water. When he woke up, a man was shouting in the street under his window that the river was in the town, and another man was laughing at him for it, and then the laughing stopped.
@@ -113,7 +114,7 @@ unsaid: that the town likes him
 weight: scene
 target: 750
 note: L350 ("Pruett, who has lost two wagons to the water, crews one of the boats"; Sutter opens his fort; the lists posted at the fort and on the knoll; "He is no boatman, the rivermen say so, and by the second day he has no voice"; the bet on the roofs; "He gets most of them and pays for the rest"). G3 (author, 20 Dec, 05:02): the cut from the-boats comes after the parrot, and this scene opens where they pull up to Sutter's carts; the hospital is the one fevered man in the cart; "no boatman" moves to the knoll, said by the riverman who pockets Elias's silver. G1 Q3: the knoll on the second night, the stove the third. Q17: Sutter one beat (CR-109 D-34). Stage 5 (21 Dec): Sutter's "as if each of them had come to dinner" cut beside "You bring me guests" (Pass A, Pass B).
-status: drafted
+status: locked
 -->
 
 "I beg your pardon," the man with the fever said, when Elias lifted him over the gunwale into Sutter's cart, and he said it again when Elias laid him down in the straw, as if he had trodden on somebody's foot. He weighed nothing, and he smelled of the fever. The hospital's attendants had gone and left him and the rest of the sick upstairs with the water in the ward below them, and Lunde had rowed them all up the fort road to where the water ended, a little short of the mission's gate, where the carts stood waiting with their oxen to the knees in mud.
@@ -148,7 +149,7 @@ unsaid: Reuben
 weight: scene
 target: 550
 note: L350 ("she pulls him out of the boat line to her stove"; "He sleeps"). G1 Q4: the fear is defied, not cured; the prose never names the Arkansas or his father, and her line is the only one that touches it, said as the girl who saw him come back from the river. Her motherly peak, once (voice sheet §4: the stove sample). By the third night the boats have steersmen and the steersmen have boards: L350's column, left implicit (author's edit, 20 Dec: the sentence naming it and Ybarra cut). She keeps the mission's kitchen in the flood, not its list (storyline over CR-109 A2.6). He is sat by the stove, not in her father's chair: asleep in that chair is the letter's beat (L366), when Merritt is dead. Here the chair is only her threat, said while he is alive to help (voice sheet §4: "and he'll help me"), which the letter will remember. The boots belong to the letter and the walk home. Ends the chapter. Stage 5 (21 Dec): "the steersman took the board" (Pass B); synopsis: the last boat below the rise.
-status: drafted
+status: locked
 -->
 
 Somebody had Elias by the sleeve, and would not let go of it. He was at the bow of the last boat below the rise, trying without a voice to tell a steersman which street to take next. He turned, and it was Abigail.

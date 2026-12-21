@@ -1384,5 +1384,26 @@ No reviewer found a canon break in the POV prose. The two reviews' MUST items ar
 
 The G4 doc carries every change: the reader edition, the Chronicler tab's gloss, and a "Decided" line on the sheet.
 
-**Resume here:** on the author's word, the lock: `locked` in chapters 19 to 24, CR-108-R8 filed and integrated, and the log here.
+**Resume here (superseded 21 Dec 09:39):** on the author's word, the lock: `locked` in chapters 19 to 24, CR-108-R8 filed and integrated, and the log here.
 
+## Lock (21 December 2026)
+
+- **Author, 09:39:** "Yes please", to "Should I lock chapters 19–24 now and file and integrate CR-108-R8?" (G4 item 13).
+- **Locked:**
+  - the six chapters (19 to 24) at their G4 text, with `locked = 2026-12-21`;
+  - every scene `status: locked`: 20 scenes, 14,052 words (Elias 66%, Caleb 28%, the Chronicler 6%).
+  - The reader edition renders unchanged by the lock and agrees paragraph for paragraph with the G4 doc's reader edition (rev 9); only the doc's headings and one typographic ellipsis differ.
+- **CR-108-R8 filed and integrated** (`2cfeb37`), from `CR-TEMPLATE.md`, `preflight.py --draft` clean:
+  - L345 ("when he was thirteen"), L350 (Pruett's skiff and the knoll before the stove, the misses in silver), L379 (Caleb's hand, the reel, standing at her shoulder), L382 (the walk home in her own terms) and L433 (the fare) revised; hidden notes for the section's particulars in L266, L356, L359, L366, L376, L379 and L382.
+  - Tumu born about 1805 (`cr_facts.py apply`; one fact change); a note on Tumu in the registry and the character bible.
+  - The register entry carries the G4 word (09:32) and the lock (09:39); the historical background gains the section's anchors.
+  - In checking the CR against the prose, two of the G4 sheet's shorthand items were corrected to what the page says: Pruett's wagons are not shown recovered (he says they will fetch up downriver), and the night of the flood was wet (it had rained since Tuesday; the water had gone down after New Year's).
+  - `preflight.py --integration`: 9 of 9. AGENTS.md gains the CR-108-R8 entry and 1.1.4 in the manuscript paragraph.
+- **The Chronicler's papers are canon from the lock** (PROCEDURE.md, Stage 6, item 3). The fourteen papers the three Chronicler scenes cite (the-summer, the-form, who-rode-ahead), and their printed wording, change only by amendment: the accession men's pamphlet of 1850, the Occupancy Act, Pico's letter, the Assembly's journal, the sheriff's riot return, the member's letter, Vallejo's later papers, the Treaty of the Upper Mokelumne, the commissioners' returns of 1851, the refusal of the volunteer companies, the Sacramento papers of 2 June 1851, the fire company's claim, the accession men's handbill of 1852 and the recorders' denial of 1852. Their entries are in `manuscript/archive/finding_aid.toml`; catalog: 94 of 94 `cites` clauses name a paper or a silence.
+- **Waived at G4:** the-summer's paper budget (item 12). Kept by the author earlier: who-rode-ahead's first sentence (20 Dec 23:18).
+- **Checks at the lock:** `outline.py check` 0 errors (the 3 expected warnings for 31 May 1851); all three voices in band; canon lint clean; walk-ons over the caps 0.
+- **Handed on:**
+  - to I-2 (Abigail, Sacramento, summer 1851): she quotes her own words of the walk home as written ("I'm only going to say it once, Eli"; not the brief's old "I won't ask you twice"); Pruett's last page is the levee and the boiler; the child, the marriage in August and Texas are hers to tell (L382);
+  - to 1.1.5: the amendment becomes `CR-108-R9`; the Treaty of Monterey and the underweight coin open it (G1 Q8); the open threads `occupancy-instalments` (1852), `manjiros-passage` (the Satsuma channel and Hisa), `lot-friendship` (Honolulu), and later `charge-afterlife` and `the-assayer` (1856) and `mounted-police` (from 1854). Elias sails for Honolulu in June 1851 with leave until the autumn.
+
+**Resume here:** I-2 and section 1.1.5 start at Stage 1 (brief → G1).
