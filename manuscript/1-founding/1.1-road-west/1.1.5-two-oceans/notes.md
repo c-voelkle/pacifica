@@ -45,3 +45,15 @@ The author moved two items out of 1.1.4's summer bridge (C1) and into 1.1.5's op
 
 - Scene records for G2: https://claude.ai/artifact/6xe8bD96zLgBqRCp7gVmJf. It holds the stubs (chapters 25–31), the Chronicler's record sheet and four questions: Castro's exchange (skeleton line vs L602), C4's place before Puʻuloa, the canvass in place of the hall, and the record sheet's open fields (holdings, Sutter's account, the followers' accounts, the Edo report's maker, the police act as two papers).
 - Waiting on the author's G2 decisions. Stage 3 does not start before them.
+
+### Fourth outside review (21 December 2026, 23:40), worked in before G2
+
+Checked against canon first; all adopted.
+- **C4 undone from before Puʻuloa.** L530 puts the First Ministry "by late 1855" as "the next stage" after the Treaty of Honolulu (L420), and Vallejo's reasons (the Confederation, Hawaii treating with a government) look forward to 1856. The Stage 2 stub had Elias bring the 1855 treaty as First Minister: wrong; he brings it as Superintendent. C4 and C5 merge into one passage, `the-handbills` (550 words, 1855-10/1856-06), opening chapter 29, on L535's chain: Broderick's members carry the First Minister's majority. Chapter 28 is POV only (puuloa → the-stream). Five Chronicler passages now (C1, C2, C4+5, C6, C7). The `three-reasons` card is folded into the `the-handbills` card. puuloa and the-stream redated 1855-05/1855-07 (Stage 3 dates the treaty).
+- **kanrin-maru** is one day, some days after the landing: Manjirō and the engineers onto the Carquinez boat, the Honolulu packet's mate calls the news through his trumpet. The birth is said on the page; the Kiyoshi guard holds.
+- **the-pajaro:** both lines recommended (skeleton opener, then L602). Elias's answer grounded in fact: he crossed the ford himself, so he would have taken the rider back and shown him the bend; never "gone anyway" (Reuben on the Arkansas).
+- **kawaiahao split** into `kawaiahao` (450, the church) and `nuuanu` (600, the rain); `kalama-promise` now planted in `nuuanu`.
+- **the-first-clause:** yard, then the daylit office; "Print it" on the proof, the clause on his own sheet; the Plutarch on the office table.
+- Leftovers: the Edo card's limit (the furnace after dark and the interpreter's hands at the tongs); the Edo report never names the interpreter (CT-UEHARA-HISA out of `mentioned`); the-yard's reveals (same yard).
+- **Hindsight in `unsaid`:** sixteen ("that she liked arguing with him, and that is what makes her uneasy"), the-canvass ("that the accession man's word, tyranny, has no figure to answer it"), rincon-hill ("that he would have paid more"; the review's "that Sherman's last condition will be tested" is itself hindsight), and the-first-clause, by the same rule ("that he read the paragraph about the girl twice").
+- Scene count stays 25; targets about 17,400 words.

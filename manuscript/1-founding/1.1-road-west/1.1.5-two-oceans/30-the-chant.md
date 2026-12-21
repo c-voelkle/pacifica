@@ -66,7 +66,7 @@ turn: Sherman names his price before he answers, and Elias accepts all of it and
 synopsis: In April 1857 the bank closes its San Francisco house and everything pulls Sherman east. Elias walks up Rincon Hill from the wharf with a Kagoshima report folded in his coat, exact English with no missionary in it and the interpreter's name at the foot, and finds the house half packed, crates and Ellen's trunks for Lancaster. Sherman paces and names his price for the Inspector-Generalship before he gives his answer. Elias accepts every term.
 reveals: character: Sherman takes a post no Ewing gave him, at his own price, named first
 build: Enters on the bay wind taking his hat on the hill, the report already read on the wharf and folded small. Particulars: the crates; Ellen's linen; Sherman's terms counted off on his fingers. Stops on the last condition, which Elias files away, and Sherman's yes.
-unsaid: what the name will be to him
+unsaid: that he would have paid more
 weight: scene
 target: 600
 pays-off: shermans-price

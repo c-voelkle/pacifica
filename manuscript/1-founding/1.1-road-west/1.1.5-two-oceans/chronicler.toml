@@ -51,46 +51,27 @@ stops_on = "The last petition, of 1880, on the shelf the length of a wall."
 exemplars = ["the-gazette"]
 note = "C2, an essay (brief §8; CR-110 A1.3–A1.5). The archive slot (G1): the petitions' shelf is the archive's scale as evidence, the one place in 1.1.5 where 'in this archive' may be used. No Comparison; the closing contrast of account and credit (CR-110 A1.4) does not fit, since the Republic was the one mortgaged, and the Chronicler lets the misfit stand."
 
-[card.three-reasons]
+[card.the-handbills]
 job = "compression"
-question = "Why did a President who had been asked second in 1850 give the government to the man who was asked first?"
-lens = "determining-factors"
-foil = "Grievance, or surrender."
-docs = ["vallejo-minute-first-minister-1855", "gazette-notice-1855"]
-background = ["vallejo-later-papers", "register-rulings-1852"]
-collision = "Vallejo's minute gives three reasons, short and dry; the gazette prints the appointment and, on the same page, the auction under the register of every share the First Minister held."
-linger = "The price at the auction, in the gazette's column."
-limit = "What Caleb and Alvarado thought of it: they made no complaint, and the papers hold nothing more."
+question = "How did the step that brought the First Minister's power into the chamber come, within the year, to be printed on the handbills as a dictatorship?"
+lens = "before-and-after"
+foil = "A coup against a dictator."
+docs = ["vallejo-minute-first-minister-1855", "gazette-notice-1855", "committee-handbills-1856", "sherman-resignation-1856"]
+background = ["committee-minute-1851", "vallejo-later-papers"]
+collision = "Vallejo's minute gives three reasons, short and dry, the third that a First Minister answers in the chamber; the gazette prints the appointment and, on the same page, the auction of every share he held. Seven months later the handbills print the name the camps gave him, in capitals, beside the charge of a combined personal dictatorship, while he was at Honolulu and before he had done anything unlawful; Sherman's resignation, commissioned to put the Committee down, gives his reason in a line."
+linger = "The name in capitals."
+limit = "What Caleb and Alvarado thought of the appointment: they made no complaint, and the papers hold nothing more. Whether the Committee was right about Broderick's machine: the courts answer it in the next chapter; here the Chronicler says only that the grievance was real."
 speculation = "none"
 already_dramatized = [
+  "the levee, where the name was first called to his face (chapter 24)",
   "the deed and the hairline (1.1.3): the rule of 1847 is named, not retold",
   "Alvarado's ruin (chapter 27): not pointed at",
 ]
 silences = []
 frame = false
-stops_on = "Castro reading the price."
-exemplars = ["the-summer"]
-note = "C4 (brief §8; G1 Q9, Q11). L530, L307. The three reasons are L530's: the Confederation will be his second treaty; Hawaii will treat with a government and not with a suitor; a First Minister answers in the chamber. 'The office is not larger in money, only in that.' CR-111 §A3.2's private warning stays out. The sale is G1 Q9's, for CR-108-R11."
-
-[card.the-handbills]
-job = "compression"
-question = "How did a Committee raised against a San Francisco machine come to print the Assayer on its handbills?"
-lens = "hidden-meanings"
-foil = "A coup against a dictator."
-docs = ["committee-handbills-1856", "sherman-resignation-1856"]
-background = ["committee-minute-1851"]
-collision = "The handbills print the name the camps gave him, in capitals, beside the charge of a combined personal dictatorship, while he was at Honolulu and before he had done anything unlawful; Sherman's resignation, commissioned to put the Committee down, gives his reason in a line."
-linger = "The name in capitals."
-limit = "Whether the Committee was right about Broderick's machine: the courts answer it in the next chapter; here the Chronicler says only that the grievance was real."
-speculation = "none"
-already_dramatized = [
-  "the levee, where the name was first called to his face (chapter 24)",
-]
-silences = []
-frame = false
 stops_on = "Sherman's resignation of 6 June."
 exemplars = ["the-summer"]
-note = "C5 (brief §8). L532, L535, L538, L541; CR-111 §A3.3. The word comes before any unlawful act of his, and the Chronicler says so once. Casey, King, Cora and Coleman are named here only. Pays off `the-assayer` and `charge-afterlife`."
+note = "C4 and C5 as one passage (G2; fourth outside review). L530, L307, L532, L535, L538, L541; CR-111 §A3.2–A3.3. The three reasons are L530's, and 'The office is not larger in money, only in that.' The sale is G1 Q9's, for CR-108-R11. CR-111 §A3.2's private warning stays out. The word comes before any unlawful act of his, and the Chronicler says so once. Casey, King, Cora and Coleman are named here only. Pays off `the-assayer` and `charge-afterlife`."
 
 [card.why-they-followed]
 job = "essay"
@@ -122,7 +103,7 @@ docs = ["edo-watcher-report-1858", "treaty-of-edo-1858", "harris-treaty-1858"]
 background = []
 collision = "The watcher records the furnace lit after dark at the Chancellor's request, the bullion weighed at the mint and not argued in Dutch paper, and an English interpreter entered as hired at Naha who handled the tongs without the mint-master's leave; the treaty's four articles, read against Harris's, show what the weighing bought."
 linger = "The marginal query, filed without an answer."
-limit = "What passed between the Chancellor and the interpreter: the report records hours and hands, and the Chronicler adds nothing."
+limit = "What passed between the Chancellor and the interpreter: the report records the furnace after dark and the interpreter's hands at the tongs, and the Chronicler adds nothing."
 speculation = "none"
 already_dramatized = []
 silences = []

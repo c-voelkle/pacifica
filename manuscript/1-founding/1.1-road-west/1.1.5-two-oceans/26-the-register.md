@@ -16,7 +16,7 @@ turn: Elias asks men for their votes in person for the first time, beside the ma
 synopsis: The convention at Monterey heard him only on the mining articles and the school, and the article creating the Superintendency was moved by the Tuolumne delegate who had led the fight for one year's residence and lost it; asked why, he said the camps know the man. Through the summer before the vote Elias asks for votes in person, briefly each time, in the mining counties. In a Tuolumne camp he stands on a store's veranda beside that delegate. An accession man calls the Superintendency a tyranny and walks out with his few.
 reveals: culture: the Republic's first constitution is canvassed on store verandas, a vote asked for face to face
 build: Enters on the delegate's pencil pointing him at the veranda steps. Particulars: the barefoot miner's boots on their nail; the accession man's word, "tyranny", and his back going down the street; Elias's few sentences, brief. Stops on a miner's question shouted from the street, Elias turning to it.
-unsaid: that he would rather have carried the hall
+unsaid: that the accession man's word, tyranny, has no figure to answer it
 weight: set-piece
 target: 850
 note: L388, L391; CR-109. Not a third chamber scene (third outside review); the convention's floor is carried in a few lines (heard only on two subjects; the article moved by the Tuolumne man). The canvass is canon's, through the summer after the convention, in the mining counties and at San Francisco (L391; outline review). "Tyranny" is the accession men's word; that it "waits for 1856" is the narrator's (L391) and is never said aloud on the page. Alvarado takes a seat on the Council (L391): a clause, or the next scene. Stage 3: the vote's date and the camp. The barefoot miner and the accession man are walk-ons.
@@ -29,7 +29,7 @@ where: the yard of the register's office, Sacramento, after the constitution car
 present: CT-ELIAS, CT-CALEB, CT-SONORAN-MINER, the register's clerk (green silk sleeve garters), the squatters paying their instalments (a woman with the money in a stocking)
 turn: Quiroz sells his quarter at the register's valuation and goes home a man with his account settled.
 synopsis: The register opens. In the yard outside the office Quiroz sells his quarter to Elias and Caleb at the register's valuation, paid by a draft on Álamos, and folds it into his hatband. Inside, the squatters file past to pay the first instalments of the Occupancy Act on the lots they fought for. Quiroz rides for Álamos like a man going home.
-reveals: economy: the register's valuation buys out a partner and starts the squatters' instalments at the same table
+reveals: economy: the register's valuation buys out a partner and starts the squatters' instalments in the same yard
 build: Enters on Quiroz's spurs ringing on the office step as he comes out into the yard. Particulars: the draft on Álamos into his hatband; the woman's stocking of coin at the clerk's window; Caleb's hand on Quiroz's bridle. Stops on Quiroz's horse already moving, his hand up, Caleb beside Elias.
 unsaid: that he will not see Quiroz again
 weight: scene
@@ -58,17 +58,17 @@ status: stub
 
 § the-first-clause · elias · 1853
 <!--
-where: the yard of the Carquinez works, by day
+where: the yard and the office of the Carquinez works, by day
 present: CT-ELIAS, CT-FREDERICK-GENTH
 mentioned: CT-MANJIRO, CT-FREDERICK-KOHLER
 turn: Elias orders a report against the Superintendency's own mill printed, and writes down why: not a patron, not a minister, not I.
-synopsis: At the works by day Genth hands him the proof of his report on Carson Hill quartz: a gold telluride the Superintendency's mill cannot touch, and the mill's loss in figures. Elias orders it printed, and writes the first clause of *On the Public Arts* there as his answer: not a patron, not a minister, not I. In his pocket is a letter from Manjirō at Kagoshima, about a glassmaker's girl at Nariakira's works who learns faster than the boys.
+synopsis: At the works by day Genth hands him the proof of his report on Carson Hill quartz: a gold telluride the Superintendency's mill cannot touch, and the mill's loss in figures. Inside, in the daylit office, Elias writes "Print it" on the proof for the printer's boy, and on his own sheet beside it the first clause of *On the Public Arts*, as his answer: not a patron, not a minister, not I. In his pocket is a letter from Manjirō at Kagoshima, about a glassmaker's girl at Nariakira's works who learns faster than the boys.
 reveals: science: the Republic's own assayer prints a finding against the Republic's mill, and the Superintendent orders it printed
-build: Enters on Genth's thumb on a figure in the wet proof, in the works' yard, in daylight. Particulars: the figure; the clause written on the back of the proof; Manjirō's letter in his careful English, the girl's father's furnace and crucibles, the word lists she copied and went beyond. Stops mid-motion: Elias handing the proof back to the printer's boy, the clause on its back.
-unsaid: what the girl will be to him
+build: Enters on Genth's thumb on a figure in the wet proof, in the works' yard, in daylight. Particulars: the figure; the Plutarch closed on the corner of the office table; "Print it" on the proof and the clause on his own sheet; Manjirō's letter in his careful English, the girl's father's furnace and crucibles, the word lists she copied and went beyond. Stops mid-motion: Elias handing the proof to the printer's boy, the clause left on the table.
+unsaid: that he read the paragraph about the girl twice
 weight: scene
 target: 750
 pays-off: manjiros-passage
-note: L339, L433, L491, L494, L497, L523 (Carson Hill quartz; the telluride); CR-049 N1–N3. By day at the works, not a night desk with a lamp (1.1.3 `two-papers` has the night desk; outline review). Genth's report is the live action and the clause is Elias's answer to it (second outside review). The Colonel's Plutarch (Abigail's stitches) lies closed on the desk, and the travelling fellows the royalty will send across the water (L494; I-3's handhold) are a clause each inside Genth's talk and the letter, never beats of their own (third outside review). No furnace and no assay by Elias's own hand (G1, *Preparing I-4*). Manjirō's letter names no name (her name comes in 1857, `rincon-hill`).
+note: L339, L433, L491, L494, L497, L523 (Carson Hill quartz; the telluride); CR-049 N1–N3. By day at the works, not a night desk with a lamp (1.1.3 `two-papers` has the night desk; outline review). Genth's report is the live action and the clause is Elias's answer to it (second outside review). The Colonel's Plutarch (Abigail's stitches) lies closed on the corner of the office table, and the travelling fellows the royalty will send across the water (L494; I-3's handhold) are a clause each inside Genth's talk and the letter, never beats of their own (third outside review). No furnace and no assay by Elias's own hand (G1, *Preparing I-4*). Manjirō's letter names no name (her name comes in 1857, `rincon-hill`).
 status: stub
 -->

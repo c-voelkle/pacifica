@@ -1,27 +1,27 @@
 +++
-dateline = "San Francisco and Benicia · May – June 1856"
-synopsis = """A Committee raised against Broderick's machine hangs two men and prints *the Assayer* on its handbills. Elias lands from Honolulu, goes first to the bank, and asks Sherman how the friends could be made into something else; Sherman says how, Elias writes it down, and Sherman will not command it. The call fills the steamers at Benicia, Vallejo gives the order himself, and the Committee goes home in the night. When the executive surrenders on the second morning, Elias's own followers on the Plaza want hangings, and he refuses them."""
+dateline = "Monterey, San Francisco and Benicia · autumn 1855 – June 1856"
+synopsis = """Vallejo makes Elias First Minister to bring his power into the chamber, and Elias sells every share he holds. Six months later a Committee raised against Broderick's machine, which carries the First Minister's majority, hangs two men and prints *the Assayer* on its handbills. Elias lands from Honolulu, goes first to the bank, and asks Sherman how the friends could be made into something else; Sherman says how, Elias writes it down, and Sherman will not command it. The call fills the steamers at Benicia, Vallejo gives the order himself, and the Committee goes home in the night. When the executive surrenders on the second morning, Elias's own followers on the Plaza want hangings, and he refuses them."""
 turn = """The citizens he called retake the city for the law, and he spends their gift, for the first time, against them."""
 canon = ["CR-108", "CR-109", "CR-111"]
 mode = "mixed"
-mode_note = "The Chronicler gives the rising and the handbills; Elias's three scenes are the recovery, each faster and hotter than the last."
+mode_note = "The Chronicler gives the First Ministry and the rising as one chain; Elias's three scenes are the recovery, each faster and hotter than the last."
 +++
 
-§ the-handbills · chronicler · 1856-05/1856-06
+§ the-handbills · chronicler · 1855-10/1856-06
 <!--
-where: San Francisco; Benicia; the Republic
+where: Monterey and Sacramento; San Francisco; Benicia; the Republic
 present: CT-CHRONICLER
-mentioned: CT-DAVID-BRODERICK, CT-SHERMAN, CT-VALLEJO, CT-ELIAS
-turn: The handbills call him dictator before he has done anything unlawful, and the Chronicler says so once.
-synopsis: In May a Committee raised against Broderick's machine takes the city after Casey shoots King, hangs Casey and Cora on 22 May and enrols six thousand. Its handbills print *the Assayer* as an insult and the charge of a combined personal dictatorship. Vallejo holds Benicia, Mare Island, the customs house and the mint, and Sherman, commissioned, resigns on 6 June. Elias is at Honolulu.
-reveals: culture: a city's printers call the First Minister a dictator by the name the camps gave him
-build: Opens on a handbill's words. Particulars: the name in capitals; the six thousand; the four places Vallejo holds. Stops on Sherman's resignation of 6 June.
+mentioned: CT-VALLEJO, CT-ELIAS, CT-CALEB, CT-ALVARADO, CT-CASTRO, CT-DAVID-BRODERICK, CT-SHERMAN
+turn: The step that brought his power into the chamber is printed as a dictatorship before he has done anything unlawful.
+synopsis: In the autumn of 1855, the treaty made, Vallejo names Elias First Minister and gives three reasons in his own minute: the Confederation will be his second treaty; Hawaii will treat with a government and not with a suitor; a First Minister answers in the chamber. The office is not larger in money, only in that. On the day he takes it, Elias sells every share he holds at auction under the register, and Castro reads the price in the gazette; Caleb on the southern road and Alvarado at San Pablo read the appointment and make no complaint. In May a Committee raised against Broderick's machine takes the city after Casey shoots King, hangs Casey and Cora on 22 May and enrols six thousand. Broderick's members carry the First Minister's majority, so its handbills print *the Assayer* and the charge of a combined personal dictatorship. Vallejo holds Benicia, Mare Island, the customs house and the mint, and Sherman, commissioned, resigns on 6 June. Elias is at Honolulu.
+reveals: culture: a city's printers call the First Minister a dictator, by the name the camps gave him, for the step that put his power where it could be censured
+build: Opens on Vallejo's minute, the first reason. Particulars: the auction's price in the gazette, and Castro reading it; the name in capitals on a handbill; the four places Vallejo holds. Stops on Sherman's resignation of 6 June.
 unsaid: whether the Committee's cure was worse than the machine
 weight: bridge
-target: 350
-pays-off: the-assayer, charge-afterlife
-note: C5 (brief §8). L532, L535, L538, L541; CR-111 §A3.3. The word comes before any unlawful act of his, and the Chronicler says so once. Americans are not the butt (author, 18 December): the Committee's grievance against a real machine is given its weight. Casey, King, Cora and Coleman are named here only.
-cites: the Committee's handbills; Sherman's resignation
+target: 550
+pays-off: the-hairline, mounted-police, the-assayer, charge-afterlife
+note: C4 and C5 as one passage (G2; fourth outside review). L530, L307, L532, L535, L538, L541; CR-111 §A3.2–A3.3. L530 puts the First Ministry "by late 1855" as "the next stage" after the Treaty of Honolulu, and Vallejo's reasons are about the Confederation, so it follows `puuloa` (the skeleton's "then"). The chain is L535's: Broderick's members carry the First Minister's majority, and the handbills tie the city to Sacramento. The sale is G1 Q9, for CR-108-R11. Vallejo stands by his decision (author, 11 December): the minute is plain. CR-111 §A3.2's private warning stays out. Caleb heads the mounted police on the southern road (`mounted-police`). The rhyme with Alvarado's ruin of February 1855 is not pointed at. The word comes before any unlawful act of his, and the Chronicler says so once. Americans are not the butt (author, 18 December): the Committee's grievance against a real machine is given its weight. Casey, King, Cora and Coleman are named here only.
+cites: Vallejo's minute; the gazette's notice of 1855; the Committee's handbills; Sherman's resignation
 status: stub
 -->
 
