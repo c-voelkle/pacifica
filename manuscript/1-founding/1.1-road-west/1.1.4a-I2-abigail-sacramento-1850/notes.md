@@ -50,4 +50,6 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - The shirt passage stays close to the voice sheet's register test, as G1 Q7 sanctioned.
 - **Checks on r2:** `outline.py check` 0 errors; voice bands all inside (mean 17.8, "and" 44.3, "which" 1.7); walk-ons 0 over; canon lint clean.
 
+- **Reading copy:** "Pacifica I-2 · Abigail Merritt, Sacramento, August 1851 (r2)", https://claude.ai/artifact/T6As3SWv9CkPxqeNGJNn7p (doc d34666f4-c968-4213-8e62-c3f1b389e657, body eb3173d3-54f6); a comment on the last line offers the alternative close, her "Just leave it."
+
 **Resume here:** the author's G3/G4 read of I-2 r2 in the reading copy, with his choice at the rail; then the lock and `CR-108-R10`.
