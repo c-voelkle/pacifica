@@ -25,4 +25,6 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - Q6, Q11: `the-name` and `mission-school` one sentence each; `pruett-watch` optional; "the orchard" or "his mother's place", not "peach trees".
 - `section.toml`: heading "Sacramento, August 1851" (Q13). The folder's slug still ends in 1850, from the skeleton; it is the unit's identity and stays unless the author renames it.
 
+- **14:36, the author:** one addition at the very end, about 50 words: after her answer Henry goes out toward the front gate, tries the crooked rail and says he'll fetch a hammer and true it up for the new preacher before they go. The message gives the beat twice, once ending on her "Just leave it." and once on his words; brief §12 recommends his words, with no reply from her, for the author to confirm. The record's `build` now stops on the rail.
+
 **Resume here:** Stage 3 for I-2 (`research.md`: quickening, the Panama road, the California Mission in 1851, Sacramento in August, the pins), then the draft. Section 1.1.5's Stage 1 is still to start.

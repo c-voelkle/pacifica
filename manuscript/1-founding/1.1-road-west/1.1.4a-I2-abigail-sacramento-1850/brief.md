@@ -106,7 +106,7 @@ synopsis: On an August wash day Abigail tells the summer as she wrings it out: E
 reveals: culture: a preacher's daughter has no house when her preacher dies, for the mission house goes with the pulpit to the man the Methodists send
 weight: set-piece
 target: 1400
-build: Enters on the hymn at the tub, stopped at "while the nearer waters roll", or on a shirt of his on the nail behind the kitchen door (Q1). Particulars: the boarders' wash on the line in daylight, his shirt from the nail among it; the sold wagons and his mother's place; his question asked twice, the second time in the same words; Mr. Vance's "Yes, ma'am". Stops on her answer, or on her going back to the line (or the needle) after it.
+build: Enters on the hymn at the tub, stopped at "while the nearer waters roll", or on a shirt of his on the nail behind the kitchen door (Q1). Particulars: the boarders' wash on the line in daylight, his shirt from the nail among it; the sold wagons and his mother's place; his question asked twice, the second time in the same words; Mr. Vance's "Yes, ma'am". Stops on the rail: after her answer he goes out toward the front gate, tries the crooked rail with his hand and says quietly he'll fetch a hammer before they go and true it up for the new preacher (§12, the close).
 unsaid: that she would still have him
 plants: the-name, mission-school
 cites: none (POV)
@@ -198,4 +198,7 @@ Each with a recommendation.
   - `pruett-watch`: whisper-light and optional, only if he checks the hour naturally.
   - His mother's place is "the orchard" or "his mother's place", not "peach trees" (§8).
 - **Q16, the amendment:** as recommended, with "no visit after 31 May" in place of the leave-taking.
+- **The close** (author, 21 December, 14:36; about 50 words, the very end). After the truth, the second ask in the same words and her plain answer, Henry goes out toward the front gate, to see to the tickets or the new preacher's arrangements. Being a man whose hands fix whatever is broken in front of him, he stops at the crooked rail Eli nailed the wrong way in January 1850 (chapter 19), tries it with his hand, and says quietly that he'll fetch a hammer before they go and true it up for the new preacher. Nobody says whose rail it was.
+  - **Her reply:** the author's message gives the beat twice, once ending on her "Just leave it." and once ending on his words. *Recommended:* end on his words, with no reply from her: her silence carries the unsaid (Q12), and letting him true it is her choice made physical. "Just leave it." is the alternative, which says more of the unsaid aloud and ends the interchapter on Eli rather than on Henry. For the author to confirm.
+  - Pruett tries the rail with his hand, not "his palm" laid on it: hands laid flat are a house tic (§8).
 
