@@ -111,4 +111,29 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - "I looked down at my red hands on the handle of the beater until I could trust my voice".
 - **Checks on r6:** all pass (mean 18.8, under 8 words 16.0%); canon lint clean. The reading copy was updated in place.
 
+- **16:22, the author:** "I made some edits", and asked for a tense check against the 15:50 rules ("either followed or broken intentionally").
+- **r7** synced from the reading copy (rev 120, 1,405 words):
+  - "When he'd run off in 'thirty-eight I'd gone down the lane";
+  - "I'd sat down at the kitchen table";
+  - "I gave him no yes or no. I told him first" became "I told him the whole of it";
+  - "Yes, Henry," I said. became "So I said yes.", so "Henry" now first appears in the narration ("Then Henry went down the walk").
+- **The audit.** The hierarchy stands:
+  - Monday in simple past.
+  - Each flashback enters in the pluperfect and may slide into simple past once anchored (June, the July night, Caleb), then returns on a Monday action: "While the wash dried", "In the heat of the afternoon".
+  - What is earlier inside a flashback takes the pluperfect: 1838 inside June, "No kettle of mine had boiled over" inside July.
+  - What lies ahead takes "would".
+- **Breaks kept on purpose:**
+  - the slide into simple past inside each flashback;
+  - "This time I stayed in the kitchen" (June, after its entry; 1838 nests in the pluperfect before it);
+  - "Ruth said" (Scripture, outside the day's chronology);
+  - dialogue in its own tense;
+  - "now" in "where no step came now" (July's now) and "had a preacher for the station now" (Monday's).
+- **Laid in the doc as suggestions** (five, each alone):
+  1. "I had reached past the collar" (a summer habit before Monday);
+  2. "It had kept the smell";
+  3. "it had never come back to me" (the winter, before Monday);
+  4. "and that the new preacher would marry us" (so the wedding is Henry's news, not her narration);
+  5. "with my sleeves damp" (not tense: it matches "damp from the scrub pail").
+- **Checks on r7:** `outline.py check` 0 errors. The short-sentence share is 14.9% against a floor of 15%: the cut of "Yes, Henry," I said. and "I gave him no yes or no." took two short sentences. The targets are provisional and recalibrate on the draft, so this is not a fix.
+
 **Resume here:** the author's word on I-2 r3 (lock, or another round); at the lock, `CR-108-R10` (brief Q16) and the integration.
