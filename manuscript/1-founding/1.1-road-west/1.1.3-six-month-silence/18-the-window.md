@@ -1,53 +1,95 @@
 +++
-dateline = "The Contra Costa hills, San Francisco and Sacramento · autumn to December 1849"
-synopsis = """A Hawaiian prince who wants nothing from him rides into the hills with Elias and tells him what France did at Honolulu. In the packed queue outside the State Assay Office the Sonorans give the Director a name, after Kohler refuses to countersign for a sergeant who followed Elias down the slope at Olompali, the sergeant fails the examination, and Elias does not wave the paper aside. The gazette's first number prints the Republic's accounts and its miners' names, and the government moves upriver. On a cold street in Sacramento a woman steps into his path and calls him by the oldest name he has."""
+dateline = "Carquinez and the Contra Costa hills, San Francisco and Sacramento · autumn to December 1849"
+synopsis = """The Hawaiian king's minister comes to see how the Republic makes a title, and a prince who wants nothing from Elias rides into the hills with him and tells him what France did at Honolulu. In the packed queue outside the State Assay Office the Sonorans give the Director a name, after Kohler refuses to countersign for a sergeant who followed Elias down the slope at Olompali, the sergeant fails the examination, and Elias does not wave the paper aside. The gazette's first number prints the Republic's accounts and its miners' names, and the government moves upriver. On a cold street in Sacramento a woman steps into his path and calls him by the oldest name he has."""
 turn = """The stamp is trusted because a comrade failed, and a stranger's crowd and an old friend give Elias his two names."""
 canon = ["CR-022", "CR-034", "CR-071", "CR-094", "CR-097", "CR-108", "CR-109", "CR-111"]
 mode = "mixed"
 mode_note = "The ride, the window and the street are Elias's; between them the Chronicler gives the gazette and the move to Sacramento, the record that carries Elias's name to Abigail."
-locked = 2026-12-18
+draft = "r2"
 +++
 
 § lots-ride · elias · 1849-10
 <!--
-where: the Contra Costa hills toward Mount Diablo, across the bay from San Francisco
-present: CT-ELIAS, CT-LOT, CT-ALEXANDER
-mentioned: Admiral Tromelin (not named in the prose), CT-KAMEHAMEHA-III, Dr. Judd, the governor of Oʻahu (Lot's father, not named)
-turn: Elias rides for joy beside a prince who wants nothing from him, and learns what one frigate does to a kingdom.
-synopsis: Elias rides into the foothills with the Hawaiian princes on their way east, and Lot, eighteen, who loves horses and hard country and wants nothing from the Director, rides beside him while his brother keeps ahead. On the ride Lot tells what France has just done at Honolulu: the fort dismantled, the government buildings ransacked, his uncle the king's yacht sailed off to Tahiti under a French crew. Elias takes the point the princes do not have to make.
+where: the Carquinez yard office, then the Contra Costa hills toward Mount Diablo, across the bay from San Francisco
+present: CT-ELIAS, CT-LOT, CT-ALEXANDER, Dr. Gerrit P. Judd, the king's minister (kept the king's purse until he sailed), the yard foreman (warns of the gray)
+mentioned: CT-KAMEHAMEHA-III, Admiral Tromelin (not named in the prose), the governor of Oʻahu (Lot's father, not named), the British consul of 1843 (Charlton, not named), the old queen (Kaʻahumanu, not named), Pico (the grant)
+turn: Elias rides for joy beside a prince who wants nothing, and meets a kingdom divided by name that one frigate can humble.
+synopsis: At the Carquinez yard Dr. Judd, the Hawaiian king's minister, studies the plat of Elias's own rancho. He came to the Mines office to learn how the Republic makes a title, because the king and his chiefs divided the whole kingdom last year, in a book and by the names of the lands, with no chain ever run, so that no consul with a frigate behind him can claim it; he asks for a surveyor, and California has none to spare. Alexander, fifteen and the heir, copies the bearings, tells how Judd kept the kingdom's papers in a tomb in 1843, and on the ride asks whether a Hawaiian can swear the Republic's oath. Lot, eighteen, who wants nothing, races Elias to the oak that is his corner. On the ridge the princes give the Pacific's distance and the land that runs to the reef, and Lot tells what France has just done at Honolulu. Elias takes the point the princes do not have to make.
 reveals: alternate history: France sacks Honolulu Fort while it pledges never to take California or Hawaii
-build: Enters on the yard foreman's warning about the gray ("He bucks") and Lot already up the first rise. For the first stretch Elias reflexively hunts for Lot's angle, waiting for the ask (a harbor, a loan, an assay concession, a favor), because nobody has ridden beside the Director in a year without wanting a signature; only when Lot races him up a ridge and asks for nothing does his shoulder drop, and he laughs. Particulars: Lot's seat on a horse; the country opening; the yacht in Lot's telling, which lands on Elias not as Pacific policy but as something done to the one uncalculating friend he has found. Stops on the ridge, the point taken and not said.
+build: Enters on Judd's finger on the inked oak at the plat's corner. The entry bridge, a few lines in: Judd came to the Mines office that week with the princes as his copyists and asked how the Republic makes a title; he wanted to see the ground under the district books, so they all came across in the launch. Lot is broad through the shoulders and sits the gray deep and loose, like a vaquero; Alexander keeps a pocket journal and licks his pencil; Judd looks at a map the way a doctor looks at a tongue. Particulars: the lands named and never chained, and the lava that pulls the needle; the diseños in the archive at Monterey; the oath that asks no man's color, in Alexander's journal; the sea inside the reef ("Everybody knows where it is"). The minister makes the ask Elias was waiting for; Judd sends the princes to see the corner of a title run on the ground ("Show them your corner"); the princes ask for nothing, and his shoulders come down at the oak, which is the corner. Stops on Lot asking whether there are deer on the mountain.
 unsaid: that Hawaii needs California as a friend
 weight: scene
-target: 600
-plants: lot-friendship
-note: Author's trim (15:52), about 550 words: Elias and Lot; Alexander rides, unnamed beyond "his brother" and silent (L405, "Elias rides with them"); Judd stays in San Francisco. CR-111 rule 9: the stretch in which he is liked as well as right. Mid-October 1849, after Judd's rules of 14 October and before the rains: dry hills, gold grass, dust (author, 18:12; Adler). Tromelin's sack: 22 August – 5 September 1849. Plants Hawaii for 1.1.4–1.1.5. Lot is eighteen (born 11 December 1830). Tromelin is named in CR-094 and has no registry ID: a mention here, with the ID owed through CR-108-R7 if the prose names him. Historian's pass (author, 17:01): L405's "the foothills" are the Coast Range hills behind Carquinez, a boat crossing from San Francisco, rough open horse country beside Elias's own boatyard; the Sierra is a multi-day journey. Author, 17:15: moved to open chapter 18, after the Tuolumne closes chapter 17. Drafted 18 December 2026 (r1, about 650 words): the French named only as "a French admiral", so Tromelin needs no ID; the fort's guns spiked, the powder thrown in the harbor and the governor's house broken up (Kekūanaōʻa's, Lot's father; to confirm against Ten Eyck, 31 August 1849); the vaqueros Kamehameha III sent for in 1832.
-status: locked
+target: 1500
+plants: lot-friendship, mahele-mirror
+note: Also given: history, the Māhele of 1848 divides the kingdom by name, without a survey. Reopened at the author's word (21 December 2026, 10:08): the rule that only Lot is named is retracted; Judd and Alexander have names and lines; the scene must say why the princes ride with the Director of Mines, give Hawaii's strangeness and Pacific scale, and the mirror kingdom and its Māhele, which a surveyor would want to see. Why the Director: Judd's question at the Mines office (how a title is made that a consul cannot argue with), and Elias's own plat, a Mexican grant made good with a chain. The mirror is shown, not said: Judd, from New York, keeping a native king's ground; the diseños at Monterey and the land register to come (L363, L379) beside a kingdom divided by name. L405 (the ride; Lot; Tromelin told by Lot; Alexander sees California as a possibility); L407 (Elias learns in 1851 that the islanders need no Californian to invent their institutions; `mahele-mirror` pays off at Honolulu in 1.1.5). Judd was Minister of Finance from April 1846 and handed the purse to Edwin Hall, acting, when he sailed in September 1849; plenipotentiary to France, Britain and the United States (Adler, pp. x–xvi). The Māhele: the king and more than 240 chiefs, 27 January to 7 March 1848, written in the Māhele Book; about 1,300 ahupuaʻa and 500 ʻili kūpono; the Land Commission's awards needed a survey until 1852; surveyors were ship's captains and men trained at Lahainaluna, whose students engraved maps from the 1830s; compass and chain, with the variation taken on site where the lava is magnetic; no base survey until 1871 (amerisurv, "Surveying in the Former Kingdom of Hawaii"; American Antiquarian Society, Kalama's map of 1837). The konohiki fishery runs from the beach to the reef (law of 1839). Charlton's lease from Kalanimoku (d. 1827) and Paulet's occupation, 25 February to 31 July 1843; Judd kept the archives in the Pohukaina tomb and wrote on Kaʻahumanu's coffin. The oath: two years from the landing paper, a declaration and a civil oath; the Act asks no color (17-the-coupon.md). Lot's letter of 1851 answers "see ours" (1.1.4, `the-letter`). Lot was ill on 15 October (Adler), so the call at the Mines office is "that week" and the ride later in mid-October, dry. Lot eighteen (born 11 December 1830); Alexander fifteen (born 9 February 1834). Tromelin's sack: 22 August – 5 September 1849. Earlier rounds: author's trim (16 Dec, 15:52) to about 550 words with Alexander unnamed and silent and Judd off the page, now retracted; drafted r1 18 December 2026; Pass A and Pass B the same day. r2 drafted 21 December 2026 at the author's word; r3 the same day after Pass A and Pass B (fresh contexts): the invented coaling berth and customs loan cut; Judd sends the princes to see the corner; the said-twice lines cut (the consul, mountain to sea, the surveyors, the distance); Elias reckons the survey at a working life; Lot no longer in two places; Alexander and Lot introduced by voice and by place; the Golden Gate named; Lot broad through the shoulders; Charlton's claim pressed by a captain (the consul had left).
+status: drafted
 -->
 
-"He bucks," the yard foreman had said of the gray, and Prince Lot had laughed and gone up into the saddle without touching the horn. Now he was on the top of the first rise and Elias's mare was blowing on the slope below it. He sat the gray the way a vaquero sits, deep and loose, his hands low and quiet, as if the horse were doing only what he had been about to ask of it. It had put two of the yard's men in the dust that summer, and it had not thought of trying it with Lot.
+Dr. Judd laid his finger on the little inked oak at the corner of Elias's plat and asked whether it was still standing.
 
-They had come across the bay that morning in the Carquinez yard's launch, the two Hawaiian princes and Elias and nobody else. The king's minister, who brought the boys from Honolulu, called at the Mines office on the Monday with his apologies for their high spirits and the rules he had set them at the hotel: no drink, no late hours, no cards. Horses were not on the list. When Lot asked, on the stair going out, whether there was any country near the city where a man could ride, the minister looked past Lot at Elias, and Elias said there was his own, across the bay.
+"It was in August," Elias said. "It's the corner. The grant calls it *un roble solo en la loma*, and there's only the one."
 
-Since then he had been waiting for the asking. In a year at the Mines office nobody had ridden beside him, or sat by him at dinner, without a paper somewhere about them. He made the list before the launch was off the wharf: a coaling berth for the mail steamers, a loan on the king's customs, a place for the Honolulu houses at the assay window, with his reply to each. All the way up from the landing Lot talked about the horse, and then about the vaqueros his uncle sent for from California when Lot was small, to catch the cattle gone wild on Mauna Kea, and how the Hawaiians they taught rode now, better than their teachers, he said, though nobody here would believe it.
+The plat was of the land on the strait that Pico had granted him, which he had run with a chain the winter after the grant, and it lay now on the foreman's table in the office of his boatyard, with the daybook holding down one end. Judd had come to the Mines office's rooms on Montgomery Street that week with the two Hawaiian princes behind him to do his copying, and with his apologies for their high spirits and the rules he had set them at the hotel: no drink, no late hours, no cards. Then he had asked what nobody else in San Francisco had been able to tell him, how the Republic made a title out of a piece of ground, one a man could sell and borrow on. Judd had wanted to see a title that had been run out on the ground, and the only one Elias could put his hand on was his own; so they had all come up the bay that morning in the yard's launch.
 
-From the top Lot looked back at him, and then up at the long ridge beyond, where the grass ran gold to a single oak against the sky and his brother already sat his horse, small and still, looking east.
+"We have no oaks to speak of," Judd said. He had come out to the Sandwich Islands with the mission in 'twenty-eight, a doctor, and had kept the king's purse until the king sent him east, and he looked at a map the way he might have looked at a tongue. "Last year the king and his chiefs divided every acre in the kingdom between them. It took them forty days, and they wrote it in a book." He drew a long, narrow shape in the air above the plat. "Each land has a name, and the name is the boundary. The old men know where it goes. Not one of those lines has ever had a chain on it."
+
+"How many?"
+
+"About thirteen hundred of the large lands. Then every tenant's patch inside them, and the commission will not award a patch without a survey. I have some ship's masters, and a few men the mission taught to draw maps at Lahainaluna when they were boys. On Hawaii the lava pulls the needle, and they must take the variation again at every station."
+
+Elias had been through the grants in the archive at Monterey, tied up in their bundles: a diseño in brown ink with a creek on it, two hills, a steer's skull on a stake, an oak, and the word *sobrante* written across whatever was left over. Every rancho in California stood on a drawing like that. He had made his own good because he could, and when the land register opened the Republic would have to do the same for all of them, with every claimant and his lawyer looking on. And here was a kingdom out in the sea that had divided itself by the names of things and meant to survey the whole of it. Thirteen hundred lands and every patch inside them, against a few ship's masters and some schoolboys grown up, and a needle the ground itself pulled off true. However he reckoned it, it came out at a working life.
+
+"Why all of it at once?" he asked.
+
+"Because six years ago a British captain came in with a frigate to press his consul's claim on a lease from a dead chief." Judd straightened up from the table. "Land that is somebody's in writing, in a form a London court will read, is land no captain can take for his consul. I came to ask whether your Republic could spare me one man who can run a line and teach it."
+
+So that was what the minister had come for. In a year at the Mines office nobody had sat across a table from Elias without wanting something signed, and he had been waiting since Montgomery Street to hear what it was. He told Judd the truth, that every man in California who could run a line was up a river staking claims at an ounce a day and would not come down for a kingdom's pay. Judd nodded once and did not argue, and Elias saw that he would ask again at the next door.
+
+"Dr. Judd kept all the kingdom's papers in a tomb when the English were in Honolulu," Prince Alexander said from the foreman's stool. He was fifteen, the king's adopted son and heir, and he went on copying the plat's bearings into a pocket journal without looking up. "He wrote his letters on the old queen's coffin."
+
+"There was nowhere else they would not look," Judd said.
+
+Prince Lot had not sat down since the launch tied up. He was eighteen and already broad through the shoulders, and he stood in the doorway watching the yard's men bring the horses round. The foreman came up the step behind him. "He bucks," he said of the gray, and Lot laughed and went down to it.
+
+Judd would not ride. He had ridden enough of Oʻahu by night, he said, to the beds of sick children, to want none of it for pleasure, and he sat down to the plat. As Elias went out he said, low, "Show them your corner, Mr. Thorne. They will have to do all of this at home. And bring me back the heir."
+
+Lot went up into the saddle without touching the horn. He sat the gray the way a vaquero sits, deep and loose, his hands low and quiet, as if the horse were doing only what he had been about to ask of it. It had put two of the yard's men in the dust that summer, and with Lot it did not try.
+
+For the first stretch Alexander kept beside Elias and asked questions in his careful schoolroom English, what the license cost a man and whether the Sonorans paid it, and then whether one of his uncle's people in the diggings could swear the Republic's oath.
+
+"Two years from his landing paper, a declaration and the oath," Elias said. "The Act doesn't ask his color."
+
+Alexander wrote that down on horseback, in the pocket journal, with a pencil he licked first, and put the journal away and rode on ahead. Lot talked about the horse, and then about the vaqueros his uncle had sent for from California when Lot was small, to catch the cattle gone wild on Mauna Kea, and how the Hawaiians they taught rode now, better than their teachers, he said, though nobody here would believe it. Then he put the gray up the first rise at a trot.
+
+From the top of it he looked back at Elias, and then up at the long ridge beyond, where the grass ran gold to a single oak against the sky and his brother already sat his horse, small and still, looking west.
 
 "To the tree," Lot said, and went.
 
-Elias went after him, and the mare had heart but not the gray's legs, and the dry grass whipped at his boots and the dust came back into his face off the gray's heels the whole way up. He was four lengths behind at the oak. He came in blowing as hard as the mare, and found that something in his shoulders that had been up since the wharf had come down, and that he could not remember when it had gone up.
+Elias went after him, and the mare had heart but not the gray's legs, and the dry grass whipped at his boots and the dust came back into his face off the gray's heels the whole way up. He was four lengths behind at the oak. He came in blowing as hard as the mare, and found that something in his shoulders had come down, and that he could not remember when it had gone up.
 
-Lot was laughing. His brother did not turn round.
+Lot was laughing. The stone Elias had set at the corner was still where he had left it, at the foot of the oak in the dry grass, with his mark cut in its face.
 
-From the ridge the bay lay behind them, and the strait, and the yard on the shore like something a child had set out on the floor, and in front of them Mount Diablo stood up brown out of the haze.
+Alexander had not looked round at the race. He was looking back past the strait, and the boatyard on the shore like something a child had set out on the floor, to the hills on either side of the Golden Gate and the fog lying on the sea outside them.
 
-"In August a French admiral came into Honolulu," Lot said. He said it the way he had said everything else, looking at the country. "Two ships, one of them a steamer. My uncle the king would not give them what the consul wanted, so they landed and took the fort. They spiked every gun in it and threw the powder in the harbor and broke up the governor's house, which is my father's. They were there two weeks." He turned the gray's head a little. "Then they put a French crew aboard my uncle's yacht and sailed her away to Tahiti. She was the best thing he had. I learned to sail in her."
+"Honolulu is out there," he said. "Twenty-two days from your wharf, and nothing on the way. A ship can sail past us and never know we are there."
+
+Lot had turned the gray to look at Mount Diablo, which stood up brown out of the haze ahead of them. "Ours come straight up out of the sea," he said. "The tallest has snow on it in the winter."
+
+"At home this would all be one land," Alexander said. "From the top of that mountain down to the water, and the sea in front of it as far as the reef. The fish inside the reef belong to the land."
+
+Elias tried to see it, a line run down a mountain, across a beach and on out over the water, and a corner set on a reef. "How do you mark a corner on the sea?"
+
+"You don't," Alexander said. "Everybody knows where it is."
+
+"In August a French admiral came into Honolulu," Lot said. He said it the way he had said everything else, looking at the country. "Two ships, one of them a steamer. My uncle the king would not give them what the consul wanted, so they landed and took the fort. They spiked every gun in it and threw the powder in the harbor and broke up the governor's house, which is my father's." He turned the gray's head a little. "Then they put a French crew aboard my uncle's yacht and sailed her away to Tahiti. She was the best thing he had. I learned to sail in her."
 
 He laughed again, shortly.
 
 "We are going to Paris to ask for her back."
 
-Neither of them spoke for a time, and then Lot asked whether there were deer on the mountain.
+"Dr. Judd says they will be very civil in Paris," Alexander said.
+
+None of them spoke for a time, and then Lot asked whether there were deer on the mountain.
 
 § the-window · elias · 1849-10/1849-11
 <!--
