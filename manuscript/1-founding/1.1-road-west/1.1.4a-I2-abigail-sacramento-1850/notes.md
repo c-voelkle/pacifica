@@ -40,4 +40,14 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Citation fixed:** the mission school's licence revoked in 1906 is L1506, not L1281 (brief, record, notes).
 - **Pass A and Pass B** sent to fresh-context reviewers. 1.1.4 runs past 60,000 words of text so far and `blind_packet.py` takes only chapter numbers, so the Pass B packet was built by hand as PROCEDURE.md asks above that size: chapters 19–24 in full and a name index for the rest.
 
-**Resume here:** apply Pass A and Pass B to I-2 r1, then the reading copy for the author's G3/G4 read (and his choice at the rail).
+- **Pass A** (canon and craft): three blocking (Pruett boarded before the flood, not since it, chapter 19; "this house" when she was eleven, the house of 1849; her naming her own trimming, against voice sheet §3), eight should-fix, nine to consider. **Pass B** (blind reader): no hard cold drops; the "he" after the boy at the fence and before "went down the walk"; the step from an emptying house to telling Caleb; where she meant to go before Pruett; "boarded since the flood"; "this house since I was eleven"; local echoes; too many maxims.
+- **r2** (one list, 1,174 words): all three blocking; Caleb told the child, not "all of it", so only Pruett gets the whole; the step spelled out (he would ask where she was going, and Sister Lusk would know by September); "Where I would go after, I had not settled"; "Eli went down"; "I will not fetch him home by duty" for the balanced Republic line (Pass A: the verb touched the unsaid, and the line was canon explaining itself); the sleeve and summons maxims replaced ("I have trusted him since"; "the dinner bell brings the boarders"); Pruett's age shape cut, "eats slower" cut, his beat through the horn finger instead of the road (Pass A: the two men took the news alike); "He did not change a word of it."; the plans in order; "Henry went down the walk"; "Brother Pruett's mother"; "a freckled boy … on the rails" (Pass A: a walk-on wants a physical particular; chapter 19's fence is rails); "hung it out" (Pass A: "pegged" is British); "in 'thirty-eight" (his age in April 1838 is thirteen or fourteen on an approximate birth year); a new opening sentence, so it is no longer the voice sheet's sample.
+- **Not taken, for the author:**
+  - Pass B wanted "Henry Pruett" spelled out on his entrance. The reader has "Henry Pruett" from chapters 6 and 17, and the narration keeps "Brother Pruett" until her answer (Q7).
+  - Pass B wanted "Silas" named. G1 Q11 keeps it "Father's name".
+  - "That was true enough" repeats chapter 22's "true enough". It is the voice sheet's designed tell, constant 2.
+  - Pass A asked whether "Henry's", in the name sentence, breaks "Henry once". G1 Q11 gives the sentence as "Father's name, and Henry's".
+  - The shirt passage stays close to the voice sheet's register test, as G1 Q7 sanctioned.
+- **Checks on r2:** `outline.py check` 0 errors; voice bands all inside (mean 17.8, "and" 44.3, "which" 1.7); walk-ons 0 over; canon lint clean.
+
+**Resume here:** the author's G3/G4 read of I-2 r2 in the reading copy, with his choice at the rail; then the lock and `CR-108-R10`.
