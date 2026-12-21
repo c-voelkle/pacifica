@@ -136,4 +136,10 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   5. "with my sleeves damp" (not tense: it matches "damp from the scrub pail").
 - **Checks on r7:** `outline.py check` 0 errors. The short-sentence share is 14.9% against a floor of 15%: the cut of "Yes, Henry," I said. and "I gave him no yes or no." took two short sentences. The targets are provisional and recalibrate on the draft, so this is not a fix.
 
-**Resume here:** the author's word on I-2 r3 (lock, or another round); at the lock, `CR-108-R10` (brief Q16) and the integration.
+## The lock (21 December 2026)
+
+- **16:35, the author:** "I accept the five suggestions and the exceptions you listed. Please sync and proceed to lock." The five were accepted in the doc and synced. The exceptions are recorded in the record's note.
+- **Locked** at r8: `locked = 2026-12-21` in the chapter, and the record's status is `locked`. 1,405 words. All checks pass except the provisional short-sentence band (14.9% against 15%; `CR-108-R10` D-3).
+- **Canon amendment:** `book-agent/revision/CR-108-R10.md` (I-2 locked before 1.1.5, so it takes R10, and 1.1.5's becomes R11). It holds A1–A8 and one fact change (Pruett into `canon_facts.toml`, born about 1811), plus D-1 to D-4 for the author. `preflight.py --draft` 0 errors; `cr_facts.py preview` impact list empty. Fresh-context review sent.
+
+**Resume here:** the fresh-context review of `CR-108-R10`, then the author's approval (D-1 to D-4) and the integration (`preflight.py --integration`). Then section 1.1.5 starts at Stage 1; its amendment is `CR-108-R11`.
