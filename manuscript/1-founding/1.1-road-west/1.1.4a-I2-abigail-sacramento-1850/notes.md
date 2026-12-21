@@ -142,4 +142,19 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Locked** at r8: `locked = 2026-12-21` in the chapter, and the record's status is `locked`. 1,405 words. All checks pass except the provisional short-sentence band (14.9% against 15%; `CR-108-R10` D-3).
 - **Canon amendment:** `book-agent/revision/CR-108-R10.md` (I-2 locked before 1.1.5, so it takes R10, and 1.1.5's becomes R11). It holds A1–A8 and one fact change (Pruett into `canon_facts.toml`, born about 1811), plus D-1 to D-4 for the author. `preflight.py --draft` 0 errors; `cr_facts.py preview` impact list empty. Fresh-context review sent.
 
-**Resume here:** the fresh-context review of `CR-108-R10`, then the author's approval (D-1 to D-4) and the integration (`preflight.py --integration`). Then section 1.1.5 starts at Stage 1; its amendment is `CR-108-R11`.
+- **Fresh-context review of `CR-108-R10`:** nothing blocking; six should-fix.
+- **Revision 2 takes all six:**
+  - Silas is born in December 1851, with no day fixed;
+  - "She writes him no letter in 1851", not a lifetime rule;
+  - Caleb's "pouch of returns for the Mines office";
+  - Pruett's knowledge is her reading and stays OPEN (new D-6);
+  - the superintendent is PROPOSED and limited to 1849–51;
+  - the impact notes list `manuscript/AGENTS.md`, `abigail.toml` and the bible's "undelivered letters".
+- **Revision 2 also takes three of the review's lesser points:**
+  - the chapel set back on its blocks after the flood (PROPOSED);
+  - D-2 narrowed to interchapters told from inside one day;
+  - D-3 approved but provisional.
+- **New D-5:** extend CR-107 rule 3 to every point of view, first person included. L366's statement of the wish as fact is noted as OPEN (it predates this CR).
+- Preflight 0 errors.
+
+**Resume here:** the author's approval of `CR-108-R10` revision 2 (D-1 to D-6), then the integration (`preflight.py --integration`). Then section 1.1.5 starts at Stage 1; its amendment is `CR-108-R11`.
