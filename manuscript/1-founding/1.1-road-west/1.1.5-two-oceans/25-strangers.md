@@ -4,7 +4,7 @@ synopsis = """Elias comes back from Honolulu to strangers at the mission's table
 turn = """The house that took him in is shut, and the friends he makes now are bargains."""
 canon = ["CR-108", "CR-108-R10", "CR-109", "CR-111"]
 mode = "mixed"
-draft = "r3"
+draft = "r4"
 mode_note = "Elias's return in POV, the summer of 1851 and its remedies compressed by the Chronicler, then Elias again: the empty table and the transactional friend face each other across the bridge."
 +++
 
@@ -44,9 +44,9 @@ He ate what was on the plate and more when it was offered, because she offered i
 
 Caleb's horse was tied to the far post with the reins looped over the rail, where no horse had been when Elias went in, and Caleb stood on the road side of the gate with his hat in his hands, turning it by the brim. Elias came down the walk to him and opened the gate, and they stood with it open between them.
 
-"Rourke said the bark was in," Caleb said.
+"I heard at the landing you were back," Caleb said.
 
-"Yesterday."
+"Since yesterday."
 
 Caleb looked at the rail, and at the white dab on the nail head at the far end of it, and back at him.
 
@@ -71,15 +71,15 @@ unsaid: what he would have said, in public, had he been home
 weight: bridge
 target: 400
 note: C1 (brief §8; G1 Q7). L384, L386, L368, L328, L497. Over 350 words, so in the full layers (card, papers, record sheet at G2). Broderick is only "Kohler's friend" here; he is on the page in the next scene. The coin and the treaty were handed over by 1.1.4's G1 (its Q8).
-cites: the Committee's minute of 1851; the Treaty of Monterey; the assay of the Miners' Bank's coin; the police ordinance; the Court and Amnesty Act
+cites: the Committee's minute of 1851; the assay of the Miners' Bank's coin; the police ordinance; the Court and Amnesty Act
 status: drafted
 -->
 
-John Jenkins, a Sydney man, for a stolen safe, after midnight on 11 June, from a beam at the end of the old adobe customhouse on the plaza. James Stuart, for murder, on 11 July, from a derrick on the Market Street wharf. Samuel Whittaker and Robert McKenzie on Sunday 24 August, taken out of the city's jail during divine service. The minute book of the San Francisco Committee of Vigilance gives the four in the order it hanged them, with the hour, the place, the charge and the vote of its executive for each, and no word of any court of the Republic. Before the first it sets down why the Committee sat at all. The reasons come in the Committee's own order of business: thefts, fires set for plunder, a court that did not sit when it was wanted, and a jail that held nobody long. It had first met on 9 June, in an engine company's house. The book is exact, and it was kept by men who were not a court and wrote as though they were.
+John Jenkins, a Sydney man, for a stolen safe, after midnight on 11 June, from a beam at the end of the old adobe customhouse on the plaza. James Stuart, for murder, on 11 July, from a derrick on the Market Street wharf. Samuel Whittaker and Robert McKenzie on Sunday 24 August, taken out of the city's jail during divine service. The minute book of the San Francisco Committee of Vigilance gives the four in the order it hanged them, with the hour, place, charge and executive vote for each, and no word of any court of the Republic. Before the first it sets down its reasons in its own order of business: thefts, fires set for plunder, a court that did not sit when it was wanted, and a jail that held nobody long. It had first met on 9 June, in an engine company's house. The book is exact, kept by men who were not a court and wrote as though they were.
 
-The Director commanded nobody that summer. He could not have stopped it had he been home. What the Republic did have, it had in papers. A committee of merchants could neither draw them nor counterfeit them: a border another government had signed, and a coin's weight printed with no rope behind it. The Treaty of Monterey, which the Republic signed with the United States in 1850, runs the eastern frontier down the 120th meridian to the 39th parallel and then southeast to the Colorado at 35°, though it says nothing of the camps east of the line or of what the nations of the desert made of it. The Assay Office's report on the ten-dollar pieces of the Miners' Bank, a San Francisco house that struck its own coin, finds them short of what the stamp promised. The gazette printed it on the Director's order, over the bank's protest. It gives the shortfall in grains and charges nobody with anything.
+The Director commanded nobody that summer, and could not have stopped the hangings had he been home. What the Republic had put in print in San Francisco before he sailed was a paper of another kind: the Assay Office's report on the ten-dollar pieces of the Miners' Bank, a city house that struck its own coin and struck it short of the stamp. The gazette printed the shortfall in grains on the Director's order, over the bank's protest. It charged nobody with anything.
 
-San Francisco's police ordinance of that winter levied a police rate and seated the merchants on the board that ran the police, which the Committee's merchants had wanted. The Republic's Court and Amnesty Act gave the city a criminal court that sat every day and a stone jail, put the same merchants on the grand jury, and set the amnesty's price: the Committee handed in its rolls, its companies went into the militia, and the customs house and the harbor got a revenue guard of the Republic's own. Neither paper names the four men. The ordinance left the fire companies as it found them, private associations, on terms the city and the companies were left to settle that winter.
+That winter San Francisco's police ordinance levied a police rate and seated the merchants on the board that ran the police, which the Committee's merchants had wanted. The Republic's Court and Amnesty Act gave the city a criminal court that sat every day and a stone jail, put the same merchants on the grand jury, and set the amnesty's price: the Committee handed in its rolls, its companies went into the militia, and the customs house and the harbor got a revenue guard of the Republic's own. Neither paper names the four men. The ordinance left the fire companies as it found them, private associations, on terms the city and the companies settled that winter.
 
 § the-firehouse · elias · 1852-01
 <!--

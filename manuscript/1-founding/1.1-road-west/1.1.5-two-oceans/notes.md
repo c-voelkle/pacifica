@@ -125,3 +125,7 @@ The author forwarded his notes on r2 (no comments in the doc). Applied:
 - **The firehouse:** the reckoning carries no figure beyond Broderick's hundred dollars; his roll is "as long as your arm"; "when your law lets him"; "late", "not yet grown" for the narration's numbers; "A letter from Kohler" for the ambiguous "His letter". Kohler's alderman's office is sourced to chapter 18 in research.md.
 - Voice bands re-met (Elias, Chronicler); the firehouse is at about 720 words.
 - Reading copy r3: https://claude.ai/artifact/J6voySzVBhdmPzLbk4fTi3 (Pacifica 1.1.5 · Chapter 25 · Strangers (r3)).
+
+### Chapter 25, r3 → r4: the author's edits in the doc (22 December 2026, to 14:20)
+
+Carried from the r3 doc into the manuscript: Caleb's line is "I heard at the landing you were back" / "Since yesterday" (the author's thread on Rourke; accepted suggestion). In C1 the author cut the Treaty of Monterey and the hinge sentence, and rewrote the middle paragraph around the assay alone ("a paper of another kind … put in print in San Francisco before he sailed"); smaller cuts in the first and last paragraphs. The card's `docs` drops `treaty-of-monterey-1850` and its collision now reads without the treaty; the `cites` line follows. C1 is now about 360 words, inside its band; the Chronicler's measures are all in range. **Open for the author:** the treaty was handed to C1 by 1.1.4's G1 (Q8) and the brief (§4, chapter 25 row); it now has no place in the section.
