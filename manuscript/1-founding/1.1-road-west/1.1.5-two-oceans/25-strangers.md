@@ -4,7 +4,7 @@ synopsis = """Elias comes back from Honolulu to strangers at the mission's table
 turn = """The house that took him in is shut, and the friends he makes now are bargains."""
 canon = ["CR-108", "CR-108-R10", "CR-109", "CR-111"]
 mode = "mixed"
-draft = "r4"
+draft = "r5"
 mode_note = "Elias's return in POV, the summer of 1851 and its remedies compressed by the Chronicler, then Elias again: the empty table and the transactional friend face each other across the bridge."
 +++
 
@@ -66,7 +66,7 @@ mentioned: CT-ELIAS, CT-DAVID-BRODERICK, CT-FREDERICK-KOHLER, CT-MARCUS-I, CT-VA
 turn: The founder the crowd called by name could not have stopped the hangings, and answers them with a police rate, not a crowd.
 synopsis: While Elias was at sea or in Honolulu a committee in San Francisco hanged four men; he commanded nobody that summer and could not have stopped it if he were home (L384). The Chronicler sets beside them what the Republic had that a crowd could not give: a frontier fixed by treaty at Monterey in 1850, and a coin it had proved underweight and said so in print. The winter's remedies follow in a sentence: the police rate, the court, the stone jail, the merchants on the police board, the amnesty's price.
 reveals: institutions: the Republic's answer to the Committee of 1851 is a police rate, a daily court and a jail, bought with a seat for the merchants
-build: Opens on the four names, as the Committee's own minute gives them. Particulars: the treaty's line in its own words; the assay of the Miners' Bank's ten-dollar piece, published over its protest; the stone jail. Stops on the revenue guard Marcus will drill, or on Broderick's contract, "Kohler's friend".
+build: Opens on the four names, as the Committee's own minute gives them. Particulars: the assay of the Miners' Bank's ten-dollar piece, published over its protest; the stone jail. Stops on the revenue guard Marcus will drill, or on Broderick's contract, "Kohler's friend".
 unsaid: what he would have said, in public, had he been home
 weight: bridge
 target: 400
@@ -118,7 +118,9 @@ Broderick laughed. "Kohler said you'd ask it like that. The roll of this house i
 
 "That's all I ask." Broderick put out his hand, and Elias took it. It was a hard, square hand, a stonecutter's son's, and the grip was brief.
 
-It was late when Elias climbed back up the hill to the rooms over the Mines office on Montgomery Street, which he kept for the weeks the office held him in the city, and Hikozō had waited up. The lamp was on the table in the front room, and the boy sat behind it with his bowl in front of him and another bowl, covered with a plate, at Elias's place. He was not yet grown, the shaved crown of his head growing out in black stubble, one of a Japanese junk's crew that an American ship had found adrift and carried into port. In the summer Kohler had taken him off the customs house's harbor cutter, where the rest of the crew still were, and left him in the Director's empty rooms for want of anywhere else, with a word to the porter's wife about his meals. A letter from Kohler had been waiting with the boy in October, and Elias had read it at this table and gone up the river the same night.
+It was late when Elias climbed back up the hill to the rooms over the Mines office on Montgomery Street, which he kept for the weeks the office held him in the city, and Hikozō had waited up. The lamp was on the table in the front room, and the boy sat behind it with his bowl in front of him and another bowl, covered with a plate, at Elias's place. He was not yet grown, the shaved crown of his head growing out in black stubble, the youngest of a Japanese junk's crew that an American ship had found adrift and carried into port the winter before. The rest of them were still aboard the customs house's harbor cutter in the bay, waiting on a vessel bound west.
+
+Elias had gone out to see them in November, remembering a young man at the Mines counter in Sacramento who had crossed the same water the other way. The older sailors had kept together by the foremast, watchful and quiet, while Hikozō came up to the rail as Elias spoke with the cutter's officer and gave two English words back to him, pointing to the mast and the shore to test them. Elias had asked the collector for leave to bring him ashore, to give the crew a voice in the town and to learn what he could of a country no Californian had seen. At the gangway the eldest of the sailors set a hand on Hikozō's shoulder and nodded him down into the boat. The boy had not looked back once on the pull to the wharf.
 
 Under the plate was rice, and they ate. The boy ate with two sticks he had whittled himself, quickly and without a sound, and Elias ate with a spoon and watched the lamp.
 
