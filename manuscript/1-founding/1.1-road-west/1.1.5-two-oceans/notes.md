@@ -115,3 +115,12 @@ Three fresh-context reviewers: Pass A (the chapter with its records, canon L368,
 - **Declined:** Pass A's claim that Kohler's alderman's office and the rail Elias nailed are unsourced (both on the page in chapters 18, 19 and 23); its "since November" cut (chapter 22); B2's suggestion to end the bridge on the Kohler line (the layer rule wins); Broderick's June fight against the Committee (the research's clause, left out as no paper of the Republic gives it).
 - **For the author:** the contract's figure is set at a hundred dollars a fire (Stage 4 sets it). Pass A notes CR-111 calls the stone jail the city's, built from its own rate in 1852, while the Act's paper gives it to the Act; the prose follows the paper. Pass A also notes Broderick's research profile is "quiet and slow to anger", against G1's loud ward boss (Option B, kept). The firehouse is at about 720 words, the top of its band.
 - Reading copy for the author (G3): https://claude.ai/artifact/CZjFhjCmByJkqVFMUfFdYP (Pacifica 1.1.5 · Chapter 25 · Strangers (r2)).
+
+### Chapter 25, r2 → r3: the author's G3 notes (22 December 2026, 11:23)
+
+The author forwarded his notes on r2 (no comments in the doc). Applied:
+- **C1's hinge** restored: "What the Republic did have, it had in papers. A committee of merchants could neither draw them nor counterfeit them: a border another government had signed, and a coin's weight printed with no rope behind it." (Pass A had cut the earlier signpost; the author's note overrules it.) G3 carry-forward: the Chronicler keeps the one-sentence hinge between colliding papers.
+- **C1 no longer pre-announces the firehouse:** the fire companies are left private "on terms the city and the companies were left to settle that winter". The finding-aid line for `sf-police-ordinance-1851` is restored to its G2 wording.
+- **The table:** the Sacramento hanging cut; the islands sentence split; the narration's numbers taken out (the brief §6: a POV scene carries at most one number, in someone's hand), so the date of the steamer in Caleb's mouth is the scene's one.
+- **The firehouse:** the reckoning carries no figure beyond Broderick's hundred dollars; his roll is "as long as your arm"; "when your law lets him"; "late", "not yet grown" for the narration's numbers; "A letter from Kohler" for the ambiguous "His letter". Kohler's alderman's office is sourced to chapter 18 in research.md.
+- Voice bands re-met (Elias, Chronicler); the firehouse is at about 720 words.

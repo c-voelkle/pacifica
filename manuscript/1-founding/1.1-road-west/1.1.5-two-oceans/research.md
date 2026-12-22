@@ -64,7 +64,8 @@ Scaled to weight: ten to fifteen for a set piece, three or four for a bridge. **
 2. **A New York company's life:** a social room at the headquarters where the men gathered in the evenings, and dances, picnics and parades [S: Williams, p. 6]. Broderick had been foreman of New York's Howard Company before he was twenty-one [S: Williams, p. 7].
 3. **The man:** a stonemason's son who kept a tavern and read in it, quiet and slow to anger and then quick with his hands [S: Williams, p. 6]. Townsend Harris, the future envoy to Japan, drank at his New York tavern [S: Williams, p. 5 n. 11, citing Crow]. This is a pantry item for the Chronicler of a later section, not for this scene.
 4. **Hikozō:** fourteen; two of his crewmates are named Tora and Kame [S~: Heco story, Honolulu Festival archive]; Sentarō, the ship's cook, was the first Japanese to be photographed [S~]. In our world the castaways were held aboard the revenue cutter *Polk* in the bay [S~]. In Pacifica they are in the customs house's care aboard its harbour cutter, and Kohler brings the boy ashore (R3 as revised).
-- **States:** the engine; Empire; the contract's figure (Stage 4 sets it; the city pays per fire, L386); three words of English.
+5. **Kohler in New York:** a jeweler and an alderman of the Sixth Ward, on the page in chapter 18 (locked; registry CT-FREDERICK-KOHLER). Broderick's "ask Fred Kohler, he was alderman" rests on it; nothing more about the two men's New York acquaintance is claimed.
+- **States:** the engine; Empire; the contract's figure (a hundred dollars a fire, set at Stage 4; the city pays per fire, L386); three words of English.
 
 ### 26 · The Register
 
