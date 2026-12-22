@@ -100,9 +100,9 @@ status: drafted
 
 "—and the Howard Company had the hose on her before the Sixth Ward knew it was burning, my old company, Mr. Thorne, ask Fred Kohler, he was alderman, he paid for half that hose himself." Broderick, the foreman of this house, talked over the engine as though it were a ward meeting and he had the floor and meant to keep it, and Elias, across it, let him. "That's New York. You turn out first or you don't eat."
 
-The engine stood between them on the planks with *Empire* in gilt along her side, her brass taking the lamplight, and the bell hung over her on its bracket with the rope looped up out of reach. One of the company sat on a keg at her wheel, working at the brass of the pump with a rag he spat on, and did not look up. Kohler's note had sent him down the hill at dusk. He had been in the city since New Year on the ordinance, and the Assembly's draft and the city's did not say the same thing about the fire companies.
+The engine stood between them on the planks with *Empire* in gilt along her side, her brass taking the lamplight, and the bell hung over her on its bracket with the rope looped up out of reach. One of the company sat on a keg at her wheel, working at the brass of the pump with a rag he spat on, and did not look up. Kohler's note had sent Elias down the hill at dusk. He had been in the city since New Year on the ordinance, and the Assembly's draft and the city's did not say the same thing about the fire companies.
 
-"Now the city wants a paid department," Broderick said. "Wages and a uniform, God help us. You know what that buys you? A man who comes when he's paid to come." "My father was a stonecutter. He'd tell you what a wage does to a man's arms after six o'clock."
+"Now the city wants a paid department," Broderick said. "Wages and a uniform, God help us. You know what that buys you? A man who comes when he's paid to come. My father was a stonecutter. He'd tell you what a wage does to a man's arms after six o'clock."
 
 "What does the company want?"
 
