@@ -4,7 +4,7 @@ synopsis = """The constitution has carried and Elias holds the Superintendency. 
 turn = """The Republic's state is now run by other men's rules, and the one rule he writes down is older than theirs."""
 canon = ["CR-108", "CR-109", "CR-110", "CR-111", "CR-049", "CR-034"]
 mode = "pov"
-draft = "r5"
+draft = "r6"
 +++
 
 § the-yard · elias · 1852-09/1852-10
@@ -70,9 +70,9 @@ The proof had come up from the printer's that morning with the ink still soft, a
 
 He held the proof flat against the wind with both hands. They were standing in the works' yard, between the foundry shed and the new brick of the school the royalty had begun to build around his benches, in a wind off the strait that flattened the smoke from the stacks and laid it along the water, and behind them a dray of firebrick was being unloaded, a brick ringing on another every so often.
 
-Frederick Genth's fingers were stained with acid to the second joint. He had been Bunsen's assistant at Marburg before the troubles of 'forty-eight sent him out of Hesse to a failed gold mine in North Carolina and then to a rented laboratory in Philadelphia, where Kohler had sent him Sierra ore on commission. Elias had known him first as a column of figures. The Mines office had been sending California ore east to be analyzed, and what Genth sent back by the Panama steamer came in a cramped German hand, as often as not lower than the owner of the ore had hoped, with a line at the foot to say what he had not been able to determine.
+Frederick Genth's fingers were stained with acid to the second joint. He had been Bunsen's assistant at Marburg before the troubles of 'forty-eight sent him out of Hesse to a failed silver mine in North Carolina and then to a rented laboratory in Philadelphia, where Kohler had sent him Sierra ore on commission. Elias had known him first as a column of figures. What Genth sent back by the Panama steamer came in a cramped German hand, as often as not lower than the owner of the ore had hoped, with a line at the foot to say what he had not been able to determine.
 
-In 'fifty-one, Elias had written to offer him a laboratory, and Genth had answered with conditions. He wanted assistants of his own choosing, a salary that no client could stop, time for his own chemistry, and the right to publish whatever he found, and he had underlined *whatever*. Elias agreed to all of it by the next mail. Genth had come ashore at San Francisco carrying his balances himself, packed in straw, because he would not let the porters touch them, and the year after that the laboratory had moved up to Carquinez and the school had grown round it. Until this morning neither of them had had cause to think about the underlining.
+In 'fifty-one, Elias had written to offer him a laboratory, and Genth had answered with conditions. He wanted assistants of his own choosing, a salary that no client could stop, time for his own chemistry, and the right to publish whatever he found, and he had underlined *whatever*. Elias agreed to all of it by the next mail. Genth had come ashore at San Francisco carrying his balances himself, packed in straw, because he would not let the porters touch them, and the year after that the laboratory had moved up to Carquinez. Until this morning neither of them had had cause to think about the underlining.
 
 "It's our mill," Elias said.
 
