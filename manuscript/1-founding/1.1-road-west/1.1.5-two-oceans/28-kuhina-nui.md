@@ -4,14 +4,14 @@ synopsis = """Kuhina Nui at sixteen, Victoria presides over the treaty: reciproc
 turn = """Someone with power tells him no across a table and makes it stand, and the one man who laughs at him wants nothing."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-112"]
 mode = "pov"
-draft = "r2"
+draft = "r3"
 mode_note = "No Chronicler: Victoria's refusal and Elias's fall in the stream, the two sides of Honolulu in 1855. The First Ministry comes after the treaty (L530, 'the next stage') and opens chapter 29 with the rising (G2, fourth outside review)."
 +++
 
 § puuloa · victoria · 1855-05/1855-07
 <!--
 where: the Privy Council's room, Honolulu
-present: CT-KAIULANI, CT-ELIAS, CT-WYLLIE, CT-ALEXANDER, the chiefs of the Privy Council (one, tattooed, dozes till Puʻuloa is named)
+present: CT-KAIULANI, CT-ELIAS, CT-WYLLIE, CT-ALEXANDER, John Papa ʻĪʻī (puts the talk into Hawaiian), the chiefs of the Privy Council (one, tattooed, dozes till Puʻuloa is named)
 mentioned: CT-LOT
 turn: She refuses him Puʻuloa across the table, and he accepts it, and both know what it cost him.
 synopsis: Victoria presides over the Privy Council as Kuhina Nui, and no public paper is valid without her signature. The Republic's treaty, brought by its Superintendent at the head of its envoys, is reciprocity and a coaling station, and she grants both. Then he asks for Puʻuloa, and she refuses: the lochs belong to their lands, and the fish inside the reef belong to the land. He accepts it, and she sees what it costs him.
@@ -45,9 +45,9 @@ He laid the roll on the table and opened it, and held the corners down with an i
 
 He was not selling it, and she had been ready for a man who was selling. He looked down at the paper as he talked, and his hand went along the shore from place to place, here and here, and she understood that there were already sheds on it.
 
-Mr. Wyllie gave it to the chiefs after him in Hawaiian, sentence by sentence, and did it properly, and so when he reached the name he could not say the Pearl River, because in Hawaiian there was no such place.
+ʻĪʻī gave it to the chiefs after him in Hawaiian. He did not trust his English in front of strangers, but he had no such trouble coming home from it, and he went sentence by sentence until he reached the name, and there he could not say the Pearl River, because in Hawaiian there was no such place.
 
-"Puʻuloa," said Mr. Wyllie.
+"Puʻuloa," said ʻĪʻī.
 
 The old chief opened his eyes.
 
@@ -124,7 +124,7 @@ It came to his belt.
 
 He stood there with the water running out of his sleeves and weed on his face, and his hat was going away by itself round the bend toward the sea, and along the bank there was not a sound, because he was the Superintendent of Mines and Public Revenue of the Republic of California. The gray stood a yard off with the reins trailing, looking at him.
 
-It started somewhere under his ribs, and he thought it was a cough, he had swallowed enough of the stream for one, and it came up and it was not a cough, and he stood in the stream and laughed. He tried to say something to the horse, and that finished him. Then the bank went. A long boy with a flower behind his ear, the one who had whooped, slid down off his saddle and lay on his back in the grass, and the sisters were holding on to each other, and above all of them he could hear Lot.
+It started somewhere under his ribs, and he thought it was a cough, he had taken enough of the stream up his nose for one, and it came up and it was not a cough, and he stood in the stream and laughed. He tried to say something to the horse, and that finished him. Then the bank went. A long boy with a flower behind his ear, the one who had whooped, slid down off his saddle and lay on his back in the grass, and the sisters were holding on to each other, and above all of them he could hear Lot.
 
 "He does it to everyone!" Lot shouted, in English, when he could. "At this place! Always at this place! I ought to have told you!"
 
@@ -144,11 +144,11 @@ Lot looked at the stream, and at the place in the middle of it, and then at Elia
 
 One of the sisters was putting her horse down the bank to catch the gray, and Elias held up his hand. He waded the yard himself and got the reins. He could feel the current at the backs of his knees, not strong, leaning there. He got his foot up at the second try, with the boot full of water, and hauled himself across the saddle on his stomach and then upright, streaming, and there was a cheer. The gray stood for it. Then he shook himself once, all over, so that Elias's teeth met, and walked up out of the stream.
 
-"My sister told you no," Lot said. He had fallen in beside him. The others were going on ahead up the red road, and the long boy was already doing the Superintendent for the rest, arms out, round and round, and they shrieked. "In the council, in front of the old men. I missed it. I was seeing to your horse."
+"My sister told you no," Lot said. He had fallen in beside him. The others were going on ahead up the red road, and the long boy was already doing the Superintendent for the rest, arms out, round and round, and they shrieked.
 
 "She did."
 
-"She tells everyone no. She told me no this morning, and I only asked for the ham." He rode a little way, dripping cheerfully. "They go home, mostly. Or they write to somebody. You are the first one who has come out next day to fall in it."
+"In the council, in front of the old men. I missed it. I was seeing to your horse. I know my sister. She tells everyone no. She told me no this morning, and I only asked for the ham." He rode a little way, dripping cheerfully. "They go home, mostly. Or they write to somebody. You are the first one who has come out next day to fall in it."
 
 Below the road the trees opened, and the lochs lay there, blue, with the walls of the fishponds drawn round their edges and not a sail on them. The mud was beginning to dry on his coat, and it pulled when he moved. At the first houses some children had come out to see what the noise was, and they saw him and stood stock still, and then the smallest pointed and said a word, and Lot put back his head.
 

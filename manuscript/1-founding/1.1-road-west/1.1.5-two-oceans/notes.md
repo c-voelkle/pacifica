@@ -198,3 +198,9 @@ r1 drafted to the stubs, then the three fresh-context reviewers. Applied:
 - **Invented:** the old chief; the yard; that Wyllie put the talk into Hawaiian; the gray's habit of one place.
 - **Lengths:** 1,340 against 1,200 (inside the band); about 1,010 against 700 (over it).
 - Reading copy r2 for the author (G3): https://claude.ai/artifact/Pxy7dSA22kvGZrfF9ZkYgS (doc 8aef2502-bb3b).
+
+### Chapter 28, r2 → r3: the author's review (22 December 2026, 20:53)
+
+- ʻĪʻī, not Wyllie, puts the talk into Hawaiian: Wyllie never had the language. It squares with chapter 27 (it is speaking English to strangers that ʻĪʻī does not trust).
+- "up his nose", since he had shut his mouth in time.
+- Lot was seeing to "your horse" during the council because "I know my sister": he knew she would refuse. "She did" now answers "My sister told you no" directly.
