@@ -49,7 +49,7 @@ silences = []
 frame = false
 stops_on = "The last petition, of 1880, on the shelf the length of a wall."
 exemplars = ["the-gazette"]
-note = "C2, an essay (brief §8; CR-110 A1.3–A1.5). The archive slot (G1): the petitions' shelf is the archive's scale as evidence, the one place in 1.1.5 where 'in this archive' may be used. No Comparison; the closing contrast of account and credit (CR-110 A1.4) does not fit, since the Republic was the one mortgaged, and the Chronicler lets the misfit stand."
+note = "C2, an essay (brief §8; CR-110 A1.3–A1.5). The archive slot (G1): the petitions' shelf is the archive's scale as evidence, the one place in 1.1.5 where 'in this archive' may be used. No Comparison; the closing contrast of account and credit (CR-110 A1.4) does not fit, since the Republic was the one mortgaged, and the Chronicler lets the misfit stand without comment: the reader knows whose Republic was mortgaged (A1.4; r2, Pass A). He declines to choose by not choosing, and does not say so (r2, Pass B)."
 
 [card.the-handbills]
 job = "compression"
