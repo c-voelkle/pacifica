@@ -77,3 +77,11 @@ Checked against canon first; all adopted.
   - **Every other record** of the Republic and the Confederation is approved as drafted.
   - **Filled by analogy with Sutter's dictation, for the author to confirm:** Vallejo's later papers, whose audience is posterity and the collectors who asked the founders for their memories.
 - Stage 2 closed; Stage 3 begins.
+
+## Stage 3 log (22 December 2026)
+
+- **Sources staged** from the author's research library (read-only access granted 22 December): Bancroft VI (text), Kuykendall II, Williams's *Broderick*, Sherman's *Memoirs* (EPUB), Marszalek, Hurtado, the Liholiho journal, Lavender and Rosenus. Trollope's *Phineas Finn* came from the Standard Ebooks repository on GitHub, since Gutenberg is blocked here. Web sources for the *Kanrin Maru*, the shogunate's offices, Kawaiahaʻo, the 1851 hangings, Heco and the song are marked [S~].
+- **Whereabouts:** six pins (Heco, Sherman, Manjirō, Castro, Alexander, Wyllie) in `whereabouts.toml`; `outline.py check` passes.
+- **`research.md`:** particulars for all twenty-five scenes, the Chronicler's readings for the five passages with the referee's checks, and fourteen decisions (R1–R14) for the author.
+- **Victoria's voice:** `style/voices/victoria.md` (the voice sheet) and `victoria.toml` (provisional targets measured on Lady Laura's speech, 3,805 words, and two contrasts). Recalibrate on the first draft of `sixteen`.
+- Next: the author's decisions on R1–R14; then Stage 4, drafting, chapter by chapter, each delivered as a reading copy in a Claude Doc.
