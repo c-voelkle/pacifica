@@ -1719,10 +1719,6 @@ credibility = "the record of the rulings, with their reasons"
 held = "the register's books, Thalassia Archive"
 canon = ["L394", "CR-110 A1.3"]
 
-[[doc.quote]]
-text = "New Helvetia, eleven leagues, granted by Governor Alvarado in 1841: confirmed. The Sobrante, granted by Governor Micheltorena in February 1845: void, the governor having had the power to give the land and none to pay with it."
-first = "26-the-register.md, sutters-half-life"
-
 [[doc]]
 id = "soscol-act"
 title = "the Soscol act"
@@ -1755,10 +1751,6 @@ credibility = "a wronged man's account, a quarter-century late; exact about the 
 held = "a San Francisco pioneer-history collection; transcript in the Thalassia Archive (G2)"
 differs = "Our world has Sutter's dictation to Bancroft's interviewers (1876); Pacifica's account is his own and is never quoted from ours."
 canon = ["L394", "CR-110 A1.4"]
-
-[[doc.quote]]
-text = "Thorne carried out his godfather's revenge on me for 'forty-five, and he did it by statute."
-first = "26-the-register.md, sutters-half-life"
 
 [[doc]]
 id = "sutter-petitions"
