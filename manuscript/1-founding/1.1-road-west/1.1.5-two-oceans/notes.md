@@ -124,3 +124,4 @@ The author forwarded his notes on r2 (no comments in the doc). Applied:
 - **The table:** the Sacramento hanging cut; the islands sentence split; the narration's numbers taken out (the brief §6: a POV scene carries at most one number, in someone's hand), so the date of the steamer in Caleb's mouth is the scene's one.
 - **The firehouse:** the reckoning carries no figure beyond Broderick's hundred dollars; his roll is "as long as your arm"; "when your law lets him"; "late", "not yet grown" for the narration's numbers; "A letter from Kohler" for the ambiguous "His letter". Kohler's alderman's office is sourced to chapter 18 in research.md.
 - Voice bands re-met (Elias, Chronicler); the firehouse is at about 720 words.
+- Reading copy r3: https://claude.ai/artifact/J6voySzVBhdmPzLbk4fTi3 (Pacifica 1.1.5 · Chapter 25 · Strangers (r3)).
