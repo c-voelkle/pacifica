@@ -37,6 +37,6 @@ weight: scene
 target: 700
 plants: cannot-swim
 pays-off: lot-friendship
-note: L420; CR-111 rule 9 (liked as well as right). G1 Q12: loud, wet, muddy and funny, one of the few scenes where Elias laughs out loud (third outside review). The fear is met, not cured. Victoria is not there; Lot tells her, and his account is how she knows he cannot swim (`the-surf`). 1.1.4 notes: "a gray at Honolulu that bucks, which 1.1.5 owes a ride". The stream's name and place to Stage 3: recommended (research.md, R15), a stream on the ʻEwa road toward Puʻuloa, so that he is thrown into the water he was refused; the narration does not point it out. Lot's chiefs ride hard and the women ride astride; Elias, a mule man, is the slowest of the party. The young chief is a walk-on.
+note: L420; CR-111 rule 9 (liked as well as right). G1 Q12: loud, wet, muddy and funny, one of the few scenes where Elias laughs out loud (third outside review). The fear is met, not cured. Victoria is not there; Lot tells her, and his account is how she knows he cannot swim (`the-surf`). 1.1.4 notes: "a gray at Honolulu that bucks, which 1.1.5 owes a ride". The ride goes out the ʻEwa road toward Puʻuloa (R15, author, 22 December): a stream running down to the lochs, so that he is thrown into the water he was refused; the narration does not point it out. Lot's chiefs ride hard and the women ride astride; Elias, a mule man, is the slowest of the party. The young chief is a walk-on.
 status: stub
 -->

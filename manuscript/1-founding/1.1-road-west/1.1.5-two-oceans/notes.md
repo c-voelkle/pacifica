@@ -99,3 +99,4 @@ The author forwarded a review of R1–R14 with four areas to deepen before Stage
 - R15 added (open): the ride goes out the ʻEwa road, and the gray throws him into a stream running down to the lochs.
 - `the-yard` narrowed to 1852-09/1852-10, before Sacramento's fire of 2–3 November 1852. `the-canvass` is set at Columbia.
 - research.md deepened in the four areas: Oʻahu outdoors (the ʻEwa road, riders, Helumoa, *pākākā nalu*, Waikīkī's taro); Hale Aliʻi and upper Nuʻuanu (Kaniakapūpū, Hānaiakamalama, the Pali road); California 1852 (Columbia's water of 1 May 1852 and its limestone; the telluride loss); Tokugawa bullion (koban, ichibu, 1:5 against 1:15, the Kinza). The night room's apparatus stays [V] for I-4's brief.
+- Author, 22 December, 10:01: R10 as recommended (no clause; the review's pushback declined), R15 the ʻEwa road, and R3, R5, R8, R11 approved as revised. All fifteen Stage 3 decisions are decided; Stage 4 can begin with chapter 25.

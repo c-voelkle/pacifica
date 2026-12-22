@@ -69,6 +69,6 @@ build: Enters on the shout "Hang them!", his own men's. Particulars: the rope he
 unsaid: that he could have had their love by giving them the rope
 weight: scene
 target: 500
-note: L547; CR-111 §A3.3, H-19. Real heat (third outside review): his own followers shouting at him. The trials, the Registry Act and the Consolidation Act, and the six convicted of manslaughter are the Chronicler's (C6) or a line. Caleb's letter is C6's (G1 Q13).
+note: L547; CR-111 §A3.3, H-19. Real heat (third outside review): his own followers shouting at him. The trials, the Registry Act and the Consolidation Act, and the six convicted of manslaughter are the Chronicler's (C6) or a line. Caleb's letter is C6's (G1 Q13). No clause ties the Plaza to Jenkins's hanging of 1851 (R10, author, 22 December): the adobe customhouse burned in 1851, and the beam is the reader's, from C1.
 status: stub
 -->

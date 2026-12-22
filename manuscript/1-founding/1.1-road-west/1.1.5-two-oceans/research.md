@@ -317,7 +317,7 @@ Fourteen points, each with a recommendation, for the author's short sheet.
 
 - **R15. Where the ride goes** (new, from the outside review). *Recommended:* during the Puʻuloa talks Lot takes Elias riding out the ʻEwa road toward Puʻuloa, and the gray throws him at one of the streams coming down to the lochs. He sees the water he has just been refused, from the saddle, and the narration does not point it out. *Alternative:* an unnamed stream nearer Honolulu (Nuʻuanu or Mānoa), as the stub has it.
 
-**Decided** (author, 22 December 2026, on the outside review he forwarded at 09:29): R1, R2, R4, R6, R7, R9, R12, R13 and R14 approved as recommended; R3 and R5 as revised; R8 and R11 confirmed; R10 kept as recommended, the review's pushback declined on the evidence above (for the author's word); R15 open.
+**Decided** (author, 22 December 2026, on the outside review he forwarded at 09:29): R1, R2, R4, R6, R7, R9, R12, R13 and R14 approved as recommended; R3 and R5 as revised; R8 and R11 confirmed. Then (22 December, 10:01): R10 as recommended, the pushback declined (no clause in Elias's scene); R15 as recommended, the ʻEwa road; R3, R5, R8 and R11 approved as revised. All fifteen decided.
 
 **No conflict, recorded:**
 - The 1851 hangings' dates and number fit C1.
