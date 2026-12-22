@@ -187,3 +187,13 @@ r1 drafted to the stubs, then the three fresh-context reviewers (Pass A with Vic
 - "men whose children Don Juan had held" (the pronoun jumped from Elias to Alvarado); "The men Alvarado had signed for" just before it, so the name does not repeat.
 - "the American fire companies"; "any banking house", so that "the houses at noon" is clear. The parade is history's (Sherman, Memoirs V) and is kept on purpose as a sign of how American the city still is.
 - Author, 19:00: **G3 passed** for chapter 27 (r3). John Papa ʻĪʻī leads the mission of 1854: new to canon, for CR-108-R11.
+
+### Chapter 28, r1 → r2: Pass A, B1 and B2 (22 December 2026)
+
+r1 drafted to the stubs, then the three fresh-context reviewers. Applied:
+- **Puʻuloa.** The article Elias pencilled in chapter 27 heads the treaty, unaltered, with the license clause. She answers with it: a ship can be asked to go, and a dockyard cannot; so he now asks for "a yard on the shore". Why the harbor ground may be let and this may not is said (the one is the king's). The twelve lands of ʻEwa are recited from the Honolulu side by an old chief. Alexander, now king, gives back his own line of 1849 (`lots-ride`, "Everybody knows where it is"), so `mahele-mirror` pays off in the mouth that planted it; Victoria's speech no longer says the same thing first. He hesitates before "the Crown's" (B2). What his face hides is no longer explained. Pronouns fixed ("the Superintendent had said"). ʻĪʻī's hands and "did not raise her voice" cut (chapter 27).
+- **The stream.** The gray is the one that threw him in 1851 (chapter 27), kept for him ever since; what Lot never told him is *where*. Lot gives the reason for the ride and missed the council over the horse. "Not even a river" cut (it pointed at the Arkansas). Cut from about 1,130 words to about 1,010.
+- **Kept against Pass A:** the ham, and the ending on the child's untranslated word (B2 laughed at the first and was relieved by the second).
+- **Declined:** a trace of Alvarado's letter (B2 asked twice what became of it): `the-handbills`, next, has him at San Pablo.
+- **Invented:** the old chief; the yard; that Wyllie put the talk into Hawaiian; the gray's habit of one place.
+- **Lengths:** 1,340 against 1,200 (inside the band); about 1,010 against 700 (over it).
