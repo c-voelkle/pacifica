@@ -88,7 +88,7 @@ He laughed. She looked at her hands.
 
 "Then we need ask nobody, Mr. Thorne. It will be in your own hand that she was to go." She thought. "And no license for the islands without the king's leave. You may put that under it."
 
-He put it under, and read the whole of it back to her, and it was shorter than she had said it and nothing was left out. "Thank you," he said. He shut the book, and he was already on his feet.
+He put it under, and read the whole of it back to her, and it was shorter than she had said it and nothing was left out. "Thank you," he said, and shut the book, and he was already on his feet.
 
 "You'll have it by the spring," he said. "The king will sign ours, and he'll leave the other one lying."
 

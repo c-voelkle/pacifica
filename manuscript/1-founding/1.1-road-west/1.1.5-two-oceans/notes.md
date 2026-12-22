@@ -179,3 +179,4 @@ r1 drafted to the stubs, then the three fresh-context reviewers (Pass A with Vic
 - **Declined:** marking the three years' silence more plainly (it is the unsaid); cutting "forty" (Kohler's, the scene's one number); adding the word godfather (B2: "best left alone").
 - **Invented:** the pears of San Juan and the old father; the clause's terms (two days, Lahaina); the officer's book. The French landing of 1849, her father at the fort and the broken calabashes are history's.
 - **Lengths:** both run past the +20% band (about 1,480 against 1,200; about 1,290 against 1,000).
+- Reading copy r2 for the author (G3): https://claude.ai/artifact/SsKbsTHvusgLWNsPtJ7C6K (doc f8c2b903-885f).
