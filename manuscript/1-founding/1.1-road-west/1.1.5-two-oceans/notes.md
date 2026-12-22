@@ -226,3 +226,17 @@ B2 was run with `--window 5`: the default window cuts chapter 25, and a section'
 - **Pua hau.** The song is named. Lunalilo and Lydia placed. The king has had a letter from Elias asking for her (new: canon has only "the king's answer is still no", L441, L424). "And would you ask him?" turns her own clause on her.
 - **Kept against Pass A:** the late choirboy, the turtle, Ellen's sheets (B2 laughed at all three).
 - **Lengths:** 1,100 / 920 / 620 / 1,050 / 750 against 850 / 700 / 600 / 600 / 500.
+- Reading copy, chapter 30 r2: https://claude.ai/artifact/SiRie6SJ61vg7YFtXVWZiu.
+
+### Chapter 31, r1 → r2: Pass A, B1 and B2 (22 December 2026)
+
+B2 was run with `--window 6`.
+- **The Edo report.** The interpreter's English ("exact, and there was no missionary in it") is now logged, through the Dutch interpreters' complaint; r1 had left it out and the link to `rincon-hill` hung on Naha alone. Cut: the mint-master's silence, who signed, "What else he may have seen he does not say" (a nudge at the unsaid). Missions narrowed to L445's treaty-protected ones. New in the finding aid: the watcher's first line, his query, the complaint, the shortening entries.
+- **Kawaiahaʻo.** "He had none to give" became "He gave none" (he owns one farm; the unsaid). The king's reasons in three sentences (L426), and "I gave up an island in September" plants Kalama before the pali (B2). Dr. Judd's name is out (unexplained). Her lands: Huleʻia, Makaweli, Niumalu, Haʻikū and Kīpū are in her Māhele claim, LCA 7713.
+- **Nuʻuanu.** Kalama lies behind them, not beyond the bay. The advice came "over the clerk's name", as all the Council's letters do; he no longer hides it on purpose (L579 has him give it as Chancellor). The license is the Republic's, on the form he drew. Cut: "listening for whether there was any more", which announced the third thing, and the verdict on what the promise would cost. The chant's rain gives its name and none of its words.
+- **The Pájaro.** Squared with `la-brea`: Castro watched until it was light, not four hours; the north bank; "found" by the horse lines is gone. Alvarado never testified (chapter 20), so it is now conditional. Modesta speaks once. Victoria's March confinement is planted. Ends on "I shall not be wanting it", Modesta turning inside the speech.
+- **Kanrin Maru.** Elias in the first sentence. Why he is not at Honolulu: Castro's burial at Carmel, then the Council that would not rise. Manjirō kept from him at Edo (L441). Ends on the engineer's pencil and the wharf's noise, not on the fare in his hand.
+- **Kept against Pass A:** "a rock was an island"; the boy with the missing tooth, without the sentence that explained him.
+- **Inventions for the author:** the king's tears; the list of her lands; the letter over the clerk's name; the fare repaid in the old weigh slip; Manjirō asked for by name at Edo; the guns and the eight pounds; the Council keeping him from the birth.
+- **Lengths:** about 680 / 760 / 920 / 1,130 / 1,230 against 500 / 450 / 600 / 650 / 600. All over.
+- **For CR-108-R11:** the Pájaro answer; Elias at San Francisco for the birth, and why.
