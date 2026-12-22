@@ -204,3 +204,4 @@ r1 drafted to the stubs, then the three fresh-context reviewers. Applied:
 - ʻĪʻī, not Wyllie, puts the talk into Hawaiian: Wyllie never had the language. It squares with chapter 27 (it is speaking English to strangers that ʻĪʻī does not trust).
 - "up his nose", since he had shut his mouth in time.
 - Lot was seeing to "your horse" during the council because "I know my sister": he knew she would refuse. "She did" now answers "My sister told you no" directly.
+- Author, 21:20: **G3 passed** for chapter 28 (r3); chapters 29–31 to be drafted in turn without waiting for each G3.
