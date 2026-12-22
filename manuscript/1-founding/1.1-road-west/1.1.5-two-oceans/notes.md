@@ -57,3 +57,23 @@ Checked against canon first; all adopted.
 - Leftovers: the Edo card's limit (the furnace after dark and the interpreter's hands at the tongs); the Edo report never names the interpreter (CT-UEHARA-HISA out of `mentioned`); the-yard's reveals (same yard).
 - **Hindsight in `unsaid`:** sixteen ("that she liked arguing with him, and that is what makes her uneasy"), the-canvass ("that the accession man's word, tyranny, has no figure to answer it"), rincon-hill ("that he would have paid more"; the review's "that Sherman's last condition will be tested" is itself hindsight), and the-first-clause, by the same rule ("that he read the paragraph about the girl twice").
 - Scene count stays 25; targets about 17,400 words.
+
+## G2 (author, 22 December 2026, 08:16)
+
+- **Q1 approved as revised.** In Castro's last scene the skeleton's "How deep was the Pájaro?" / "To the hub" opens the exchange, then L602's question follows. Elias would have taken the rider back to the ford and shown him the bend. Stage 4 writes the line; CR-108-R11 records it.
+- **Q2 approved as revised.** C4 and C5 are one Chronicler passage, `the-handbills`, opening chapter 29.
+- **Q3 approved.** The canvass replaces the hall.
+- **Q4, the record sheet,** as the author ruled:
+  - **The police act is two papers:** `sf-police-ordinance-1851` (the city's rate, merchants on the police board, fire companies private) and `court-amnesty-act-1852` (daily court, stone jail, grand jury, amnesty for the rolls, militia, revenue guard). C1 names both in one sentence; the ordinance is background on the card so the 400-word budget holds. The silence `elias-in-1851` now cites the act.
+  - **Sutter's reminiscence** is a dictation of about 1876 to a pioneer-history collector, for posterity. It is held in a San Francisco collection, with a transcript in the Thalassia Archive.
+  - **The followers' accounts** were collected in 1887–88, just after his death in August 1887 (L1196), in a bilingual memorial series. They are held as a bound folio and clippings. Caleb's July 1856 letter is their foil.
+  - **The Edo report** is by a metsuke's subordinate set to watch the foreign quarters and the mint, not a foreign magistrates' clerk. It is held in the inspectorate's files, which passed to the Foreign Ministry at Tokyo; the Chronicler reads a transcript in the Thalassia Archive.
+  - **Where the rest are held:**
+    - Caleb's letter: Elias's private papers.
+    - The minute book of 1851: the Mercantile Library and the Pioneer Society, with a copy in the Thalassia Archive.
+    - The handbills: the broadside boxes in the Thalassia Archive, and the Mercantile Library.
+    - Sherman's resignation: Vallejo's executive files.
+    - Harris's treaty: the United States' treaty series.
+  - **Every other record** of the Republic and the Confederation is approved as drafted.
+  - **Filled by analogy with Sutter's dictation, for the author to confirm:** Vallejo's later papers, whose audience is posterity and the collectors who asked the founders for their memories.
+- Stage 2 closed; Stage 3 begins.
