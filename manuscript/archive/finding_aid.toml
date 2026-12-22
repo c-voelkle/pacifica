@@ -1719,6 +1719,10 @@ credibility = "the record of the rulings, with their reasons"
 held = "the register's books, Thalassia Archive"
 canon = ["L394", "CR-110 A1.3"]
 
+[[doc.quote]]
+text = "New Helvetia, eleven leagues, granted by Governor Alvarado in 1841: confirmed. The Sobrante, granted by Governor Micheltorena in February 1845: void, the governor having had the power to give the land and none to pay with it."
+first = "26-the-register.md, sutters-half-life"
+
 [[doc]]
 id = "soscol-act"
 title = "the Soscol act"
@@ -1729,8 +1733,8 @@ date = "1852/1853"
 creator = "the Assembly"
 audience = "Vallejo and the buyers of Soscol's lots"
 agenda = "to settle the buyers' titles after the register voided the grant"
-says = "The Assembly settles Soscol by act, for the buyers and for Vallejo."
-omits = "Any act for Sutter, who asked for one."
+says = "The Assembly settles Soscol by act, for the buyers and for Vallejo: Benicia, the arsenal ground and Mare Island conveyed to the Republic, a new title to the rest as a purchase; its preamble gives the reason, that the grantee paid before the rising."
+omits = "Any act for Sutter, who asked for one; that the grantee was President."
 credibility = "the statute"
 held = "the Republic's statutes, Thalassia Archive"
 canon = ["L394", "CR-112"]
@@ -1741,7 +1745,7 @@ title = "Sutter's reminiscence"
 aliases = ["Sutter's own account", "Sutter's dictation"]
 kind = "memoir"
 standing = "analogue"
-date = "c. 1876 (Stage 3 fixes the window)"
+date = "1876"
 creator = "John A. Sutter, dictated to a pioneer-history collector's clerk"
 audience = "the collector, and posterity"
 agenda = "to put his grievance on the record, an old man looking back across twenty-five years of unanswered petitions"
@@ -1751,6 +1755,10 @@ credibility = "a wronged man's account, a quarter-century late; exact about the 
 held = "a San Francisco pioneer-history collection; transcript in the Thalassia Archive (G2)"
 differs = "Our world has Sutter's dictation to Bancroft's interviewers (1876); Pacifica's account is his own and is never quoted from ours."
 canon = ["L394", "CR-110 A1.4"]
+
+[[doc.quote]]
+text = "Thorne carried out his godfather's revenge on me for 'forty-five, and he did it by statute."
+first = "26-the-register.md, sutters-half-life"
 
 [[doc]]
 id = "sutter-petitions"
