@@ -46,10 +46,10 @@ Through I-2 (August 1851). Chapters are the reader's.
 | Nicanor Tapia | Young Sonoran beaten at the American Camp; held his pan. | 21 |
 | Manjirō ("John Mung") | Japanese castaway raised in Fairhaven; going home where return means death; Elias made up his passage (autumn 1850). | 22 |
 | Halvor Lunde | Norwegian hulk-keeper; first name on the flood list; tied the lady's handkerchief. | 19 |
-| Marcus Vance | Caleb's younger brother; West Point, resigned; sworn June 1851; to drill the mounted police. | 16 |
+| Marcus Vance | Caleb's younger brother; a lieutenant in the American army (ch. 16); West Point, resigned; sworn 31 May 1851, the fifth anniversary; to drill the mounted police. | 16 (named); 24 (on page) |
 | Abner Stebbins | Woods Creek; "Two b's"; his motion heads the gazette's first list. | 17 |
 | Sister Lusk, Hollis, Rourke, Purdy | Congregant with eggs; hardware boarder; Mines office clerk; miner with his mother's ring. | 22, 19, 22, 24 |
-| The archivist | The narrator of the archive passages, at Thalassia, c. 2026, in a reading room above Kāneʻohe Bay. | 1 |
+| The archivist | The narrator of the archive passages ("this archive", ch. 1); at the Thalassia Archive, c. 2026, in a reading room where the rain comes off Kāneʻohe Bay (ch. 2). | 1 (unnamed); 2 (Thalassia Archive) |
 
 ## Places and institutions
 
@@ -79,11 +79,12 @@ Through I-2 (August 1851). Chapters are the reader's.
 | The shout at San Antonio | Never established whose; Elias thinks it might have been his. |
 | The twenty yards at Olompali | Caleb saw Elias shoot a Bear point-blank; Elias's report and talk leave it out. |
 | The Mokelumne deed | Elias a half, Caleb and Quiroz a quarter each; April 1848 priority. |
+| The executive rule (1847) | Elias refused a share to the general and the president alike, and kept his own because he "held no office in the executive"; Castro: "And next year, what will the surveyor be called?" (ch. 13). As Director from late 1848 he made his share public (ch. 20); Castro testified to the rule (ch. 20). |
 | Quiroz's promise | To stand against any tax on Sonorans and Mexicans; kept against the $20 (ch. 20), not against the $4 newcomers' licence. |
 | Tumu's leave | No camp, ditch or road without the council's leave; written into the Upper Mokelumne copy only. |
 | The crooked rail | Elias's, at the mission gate; Pruett will true it. |
 | The American River farm | A land agent's handbill: farms above the flood; Elias pictured the bench on the south bank. |
-| The gray that bucks | Lot's, at Carquinez (1849); another at Honolulu (letter, 1851). |
+| The gray that bucks | The Carquinez yard's gray, which had thrown two of the yard's men and which Lot rode (1849); another at Honolulu (Lot's letter, 1851). |
 | Manjirō's passage | Elias paid the difference; "nobody had asked him to" pay it back. |
 
 ## Who knows what (end of I-2)
@@ -96,4 +97,5 @@ Through I-2 (August 1851). Chapters are the reader's.
 | Elias's point-blank shot at Olompali | Caleb; a Bear prisoner (the stare); Sutter's men's story, Jessie Frémont (unnamed American) | Not in Elias's report |
 | Who spread the word before the oath day | Nobody named | — |
 | The Colonel's January 1847 | No one | — |
-| Elias's life before 1846 | Caleb (much of it); the Hawaiian princes know only the Republic's Director | Victoria (not yet met) |
+| Elias's life before 1846 | Caleb (from 1841); Abigail (Independence, 1837–38) | Everyone else in California and Honolulu, unless the page has shown them told |
+| Elias's fear of fording, and that he cannot swim | Abigail ("You can't swim. You never could," ch. 19); Alvarado saw him stop at the Cihuatlán and rode in first (ch. 14) | Lot, Alexander, anyone in Honolulu; the page has not shown Caleb told |
