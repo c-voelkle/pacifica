@@ -13,10 +13,12 @@ person = "third"
 character = "CT-KAIULANI"
 profile = """Close third, past tense. Political clarity, Hawaiian kinship, land, sea and legal protocol, with warmth among intimates (character bible). Her speech: political intelligence spoken in society, steel under poise (Lady Laura Standish, G1 Q4). Her narration notices what Elias never does: windward and leeward air, reef and surf, genealogy and rank in a room, the cadence of choir and chant, the wet chill of San Francisco fog; it must not sound like a London drawing room: her English is the Royal School's, taught by New England missionaries, and Hawaiian carries kin, land and the sacred (victoria.md, section 2)."""
 
+# Recalibrated on the draft of `sixteen` (chapter 27 r2, 22 December 2026), which is half dialogue: her speech models
+# run 25-40% under eight words, so the cap is 38 and the mean's floor 14. For the author with the chapter.
 [targets]
-"sent_len_mean" = [15, 22]
+"sent_len_mean" = [14, 22]
 "share_sent_over_40w_%" = [2, 8]
-"share_sent_under_8w_%" = [14, 28]
+"share_sent_under_8w_%" = [14, 38]
 "semicolons_per_1k" = [0, 5]
 "which_per_1k" = [0, 4]
 "dashes_per_1k" = [0, 3]
