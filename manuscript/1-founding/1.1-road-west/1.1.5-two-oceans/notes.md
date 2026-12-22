@@ -161,3 +161,10 @@ The author forwarded a review of r2 (five points). Checked against canon and app
 - **Genth introduced** (the author's request): two paragraphs after the yard is set. From canon: the failed North Carolina mine, Philadelphia, the Republic's commissions, the 1851 terms, assistants of his own choosing, the laboratory moved to Carquinez in 1852 (CR-034 A9, A18). From his life: born 1820 in Hesse, Bunsen's assistant at Marburg until 1848 (Barker's memoir, National Academy, 1901). Invented: the underlined *whatever*, the note at the foot of his analyses, the balances carried ashore by himself.
 - **Follow-through:** the C2 card, the archive slot and the two Sutter/register quotes in the finding aid are removed (the papers stay, canon's); section synopsis, brief §10 and chapter 30's note on the Tuolumne delegate updated; dateline is now "Sacramento and Carquinez".
 - **For the author:** the delegate is again "Tuolumne", which both blind readers of r1 took for Fentress, Tuolumne's member in 1.1.4.
+
+### Chapter 26, r4 → r5: the author's edits in the doc (22 December 2026, 18:05)
+
+- The delegate is "a mining-county delegate" (canon's words, L391), so not Fentress.
+- Genth's introduction tightened by the author: Hesse, the North Carolina mine and Philadelphia in one sentence, with Kohler sending him Sierra ore; the offer dated 'fifty-one.
+- The office reworked by the author: *Print it* and the clause run straight on; Hikozō then comes in with the mail pouch and Manjirō's letter, gives the news of his crewmates himself, and takes the proof out. Elias tells him the letter is from a countryman. The letter is shorter and closes on Manjirō signing his own name (chapter 22's weigh slip).
+- Suggested in the doc, waiting for the author: "silver mine" for "gold mine" (the Washington mine at Silver Hill was a silver and lead mine); cut the second account of the ore sent east (Kohler's is already there); cut "and the school had grown round it" (the school is built "around his benches" two paragraphs earlier).

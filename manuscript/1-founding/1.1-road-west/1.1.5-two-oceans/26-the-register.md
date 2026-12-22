@@ -4,7 +4,7 @@ synopsis = """The constitution has carried and Elias holds the Superintendency. 
 turn = """The Republic's state is now run by other men's rules, and the one rule he writes down is older than theirs."""
 canon = ["CR-108", "CR-109", "CR-110", "CR-111", "CR-049", "CR-034"]
 mode = "pov"
-draft = "r4"
+draft = "r5"
 +++
 
 § the-yard · elias · 1852-09/1852-10
@@ -25,7 +25,7 @@ status: drafted
 
 Quiroz came down into the yard, spurs ringing, with his hat in one hand, blinking from a morning spent over small print in a room with one window. Elias came out behind him with the draft.
 
-The constitution had carried at the end of the summer, in the mining counties by more than anywhere else. At Monterey the convention had heard Elias on the mining articles and the school and on nothing else, since he was not a delegate, and had put the mines, the mint, the public credit and the works under one office, the Superintendency of Mines and Public Revenue, to turn the placers' royalty into what would outlast them. A Tuolumne delegate who had lost to Elias on one year's residence the week before moved the article himself; asked why, he had said that the camps knew the man. The accession men, who wanted California in the Union and saw one office holding the purse, the coin and the contracts with Elias's name as good as written on it, had called it a tyranny and lost. Elias had ridden the camps through the summer to ask for votes in person, briefly at each, and now he held the office.
+The constitution had carried at the end of the summer, in the mining counties by more than anywhere else. At Monterey the convention had heard Elias on the mining articles and the school and on nothing else, since he was not a delegate, and had put the mines, the mint, the public credit and the works under one office, the Superintendency of Mines and Public Revenue, to turn the placers' royalty into what would outlast them. A mining-county delegate who had lost to Elias on one year's residence the week before moved the article himself; asked why, he had said that the camps knew the man. The accession men, who wanted California in the Union and saw one office holding the purse, the coin and the contracts with Elias's name as good as written on it, had called it a tyranny and lost. Elias had ridden the camps through the summer to ask for votes in person, briefly at each, and now he held the office.
 
 The yard below the step was full. The same constitution had opened a land register in Sacramento that autumn to settle every old grant and claim, and from the clerk's window to the gate stood the people who had fought the speculators for the lots under their own roofs, come to pay the first installment on their ground: teamsters, a cooper with his apron on, a Mexican family who had come in together and stood together, a man with a child on his shoulders. The clerk at the window wore green silk garters on his sleeves to keep his cuffs out of the ink, and took each payment, and counted it, and wrote, and turned the book round for a mark or a name. Ahead of the cooper a woman with a market basket on her arm had drawn a stocking out of it and was untying the knot at its top with her teeth.
 
@@ -55,7 +55,7 @@ mentioned: CT-MANJIRO, CT-FREDERICK-KOHLER
 turn: Elias orders a report against the Superintendency's own mill printed, and writes down why: not a patron, not a minister, not I.
 synopsis: At the works by day Genth hands him the proof of his report on Carson Hill quartz: gold bound in the ore that the Superintendency's mill cannot touch (sulphides, and something Genth cannot yet name: the telluride is 1858, L523), and the mill's loss in figures. Inside, in the daylit office, Elias writes "Print it" on the proof for Hikozō to carry to the press, and on his own sheet beside it the first clause of *On the Public Arts*, as his answer: not a patron, not a minister, not I. In his pocket is a letter from Manjirō at Kagoshima, about a glassmaker's girl at Nariakira's works who learns faster than the boys.
 reveals: science: the Republic's own assayer prints a finding against the Republic's mill, and the Superintendent orders it printed
-build: Enters on Genth's thumb coming off a figure in the wet proof, in the works' yard, in daylight; then his introduction and how he was hired (r4, the author's request; CR-034 A9, L364). Particulars: the figure; the Plutarch closed on the corner of the office table; "Print it" on the proof and the clause on his own sheet; Manjirō's letter in his careful English, the girl's father's furnace and crucibles, the word lists she copied and went beyond. Hikozō, who stayed when the brig took his crewmates west, carries the proof to the press and asks after them (author's review, 22 December; L435); Elias writes the clause alone. Stops on Manjirō's letter, on the girl who learned faster than the boys.
+build: Enters on Genth's thumb coming off a figure in the wet proof, in the works' yard, in daylight; then his introduction and how he was hired (r4, the author's request; CR-034 A9, L364). Particulars: the figure; the Plutarch closed on the corner of the office table; "Print it" on the proof and the clause on his own sheet; Manjirō's letter in his careful English, the girl's father's furnace and crucibles, the word lists she copied and went beyond. Hikozō, who stayed when the brig took his crewmates west, carries the proof to the press and asks after them (author's review, 22 December; L435); Elias writes the clause alone. Stops on Manjirō's letter, signed with his own name, not John Mung (author, r5).
 unsaid: that he read the paragraph about the girl twice
 weight: scene
 target: 750
@@ -68,11 +68,11 @@ The proof had come up from the printer's that morning with the ink still soft, a
 
 "Seven parts in ten," he said. "Of what is in the rock. It goes over the plates and out with the tailings, fine as flour, and the creek takes it to the Stanislaus."
 
-He held the proof flat against the wind with both hands. They were standing in the works' yard, between the foundry shed and the new brick of the school, in a wind off the strait that flattened the smoke from the stacks and laid it along the water, and behind them a dray of firebrick was being unloaded, a brick ringing on another every so often.
+He held the proof flat against the wind with both hands. They were standing in the works' yard, between the foundry shed and the new brick of the school the royalty had begun to build around his benches, in a wind off the strait that flattened the smoke from the stacks and laid it along the water, and behind them a dray of firebrick was being unloaded, a brick ringing on another every so often.
 
-Frederick Genth was a Hessian in his early thirties, with acid stains to the second joint of his fingers, and he spoke English as he weighed, a little at a time, checking each word before he set it down. He had been assistant to Bunsen, the great chemist at Marburg, until the year of the revolutions, when he sailed for America and set up a laboratory in Philadelphia, and then left it to run a mine in North Carolina, and the mine failed under him. Elias had known him first as a column of figures. The Mines office had been sending California ore east to be analyzed, and what Genth sent back by the Panama steamer came in a cramped German hand, as often as not lower than the owner of the ore had hoped, with a line at the foot to say what he had not been able to determine.
+Frederick Genth's fingers were stained with acid to the second joint. He had been Bunsen's assistant at Marburg before the troubles of 'forty-eight sent him out of Hesse to a failed gold mine in North Carolina and then to a rented laboratory in Philadelphia, where Kohler had sent him Sierra ore on commission. Elias had known him first as a column of figures. The Mines office had been sending California ore east to be analyzed, and what Genth sent back by the Panama steamer came in a cramped German hand, as often as not lower than the owner of the ore had hoped, with a line at the foot to say what he had not been able to determine.
 
-Elias had written to offer him a laboratory, and Genth had answered with conditions. He wanted assistants of his own choosing, a salary that no client could stop, time for his own chemistry, and the right to publish whatever he found, and he had underlined *whatever*. Elias agreed to all of it by the next mail. In 'fifty-one Genth came ashore at San Francisco carrying his balances himself, packed in straw, because he would not let the porters touch them, and the year after that the laboratory had moved up to Carquinez and the school had grown round it. Until this morning neither of them had had cause to think about the underlining.
+In 'fifty-one, Elias had written to offer him a laboratory, and Genth had answered with conditions. He wanted assistants of his own choosing, a salary that no client could stop, time for his own chemistry, and the right to publish whatever he found, and he had underlined *whatever*. Elias agreed to all of it by the next mail. Genth had come ashore at San Francisco carrying his balances himself, packed in straw, because he would not let the porters touch them, and the year after that the laboratory had moved up to Carquinez and the school had grown round it. Until this morning neither of them had had cause to think about the underlining.
 
 "It's our mill," Elias said.
 
@@ -82,20 +82,20 @@ Elias had written to offer him a laboratory, and Genth had answered with conditi
 
 "Not by this mill. By fire, perhaps, and something after the fire. That is years of work." Genth looked down at the proof, and then out at the strait, where a schooner was beating up toward the river. "Send me a boy who has been to Freiberg, one day, when your royalty can spare it, and he will find it before I do. I would like that."
 
-Hikozō had brought the proof down from the press, and he was waiting at the office door, inked to the elbows. He had not sailed when the brig took the others west. He had come up to the works with Elias instead, to the school by day and the press after it, and Elias took the proof from Genth and went in.
+Elias took the proof from Genth and went into the office.
 
 He sat down at the table, where the light came in level off the water. The Colonel's Plutarch was on the corner of it, closed, where he had put it down a week ago and not moved it, with the stitches in its spine catching the light. Beside it lay his own sheets, the ones he had been writing at since the first winter in Sacramento and had shown no one. He spread the proof out in front of him and did not read it again. It would go out with the quarter's accounts, under the Superintendent's name.
 
-He took up the pen and wrote across the head of it, in the margin above the table: *Print it.*
-
-Hikozō came in for it as far as the edge of the light. "The brig is back," he said. "From Naha. The men at the landing say."
-
-"Yesterday," Elias said. "They were put ashore at Naha, all of them, and the master saw them taken in."
-
-Hikozō looked at him a moment longer. Then he nodded, and took the proof, and went out with it into the wind.
-
-Elias drew his own sheet toward him and wrote under the last thing he had written there, without stopping:
+He took up the pen and wrote across the head of it, in the margin above the table: *Print it.* Then he drew his own sheet toward him and wrote under the last thing he had written there, without stopping:
 
 *Whoever holds an office holds it for its work, and no one may make him give a false account of that work: not a patron, not a minister, not I.*
 
-He blotted it, and took Manjirō's letter out of his coat. It had come back by Naha with the brig, and the English in it was upright, every letter made separately, as Manjirō had been taught to make them at Fairhaven. He was teaching at Kagoshima by the lord's order, he wrote, navigation and English and how the Americans built their ships. He had not forgot the fare. Among those who came to him was a girl, the daughter of the glass master at the lord's works, who sat in the back of the room because no one had told her she could not. Her father kept a furnace and a shelf of crucibles and read Dutch books on glass, and she had copied out every word list Manjirō gave the class and then gone on past the end of them by herself, and asked him for words he did not have. She learned faster than the boys.
+He blotted it, and heard boots on the plank walk outside. Hikozō came in as far as the edge of the light with the San Francisco mail pouch under one arm and a single folded letter in his other hand, separate from the rest. He had not sailed when the brig took the others west; he had come up to Carquinez with Elias instead, to the school by day and the office's errands after, and his English was plain and quick now.
+
+"The brig is back from Naha," Hikozō said, setting the letter on the table beside the proof. "The master put them all ashore, and the officials there took them in. He sent this up from the landing with the pouch."
+
+Elias looked at the direction on the outside: upright English, every letter made separately, as Manjirō had been taught to make them at Fairhaven. "It's from a countryman of yours," he said. "He came to my counter in Sacramento three years ago, going home."
+
+Hikozō looked at the upright hand a moment longer, his head tilted a little, then nodded. Elias held out Genth's proof, and the boy took it and went out into the wind toward the press.
+
+Elias broke the seal. Manjirō was alive, and not in prison; the lord of Satsuma had kept him at Kagoshima to teach navigation and English and how the Americans built their ships, beside the foundries and glass furnaces the lord was putting up from Dutch books. He had not forgot the fare. His class was mostly young retainers who laid their swords along the wall before they sat down to his word lists, and a glassmaker's daughter from the works who sat at the back and learned faster than the boys. He asked, if another ship came to Naha, for a newer Bowditch than the one he had left in Fairhaven, and signed his own name at the foot, not John Mung.
