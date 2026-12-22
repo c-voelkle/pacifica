@@ -186,3 +186,4 @@ r1 drafted to the stubs, then the three fresh-context reviewers (Pass A with Vic
 - Elias's paused pencil is only what Victoria can see: "he stared at what he had written, his face gone still".
 - "men whose children Don Juan had held" (the pronoun jumped from Elias to Alvarado); "The men Alvarado had signed for" just before it, so the name does not repeat.
 - "the American fire companies"; "any banking house", so that "the houses at noon" is clear. The parade is history's (Sherman, Memoirs V) and is kept on purpose as a sign of how American the city still is.
+- Author, 19:00: **G3 passed** for chapter 27 (r3). John Papa ʻĪʻī leads the mission of 1854: new to canon, for CR-108-R11.
