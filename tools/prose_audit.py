@@ -12,6 +12,12 @@
       recur in more than one scene; and the short closing sentences that end paragraphs, the
       house "stingers". House formulas show only across sections, so run it over all of them.
 
+  python3 tools/prose_audit.py naming [--section SLUG ...]
+      The naming rule of manuscript/review/blind-reader.md, taken off the blind reader: every
+      "the boy" in the narration of an Elias scene that starts after 1841 (the march to Paso del
+      Norte), with dialogue in quotation marks left out. The phrase may mean another boy (Pablo,
+      Hikozō) or report what someone else said; the drafter reads each line and decides.
+
 Standard library only; reads the manuscript through tools/outline.py.
 """
 import argparse
@@ -129,6 +135,27 @@ def cmd_tics(sections, names):
         print(f"- `{where}`: {s}")
 
 
+QUOTED = re.compile(r"“[^”]*”|\"[^\"]*\"")
+THE_BOY = re.compile(r"\b[Tt]he boy\b")
+
+
+def cmd_naming(sections, names):
+    hits = 0
+    for sec, ch, sc in drafted(sections, names):
+        if sc.voice != "elias":
+            continue
+        start, _ = outline.parse_when(sc.when_raw)
+        if start[0] < 1842:
+            continue
+        for par in paragraphs(re.sub(r"<!--.*?-->", " ", sc.prose, flags=re.S)):
+            narration = QUOTED.sub(" … ", par)
+            for sent in sentences(narration):
+                if THE_BOY.search(sent):
+                    hits += 1
+                    print(f"{sec.number} {ch.slug}/{sc.id} [{sc.status}]: {sent}")
+    print(f"{hits} line(s) to read: \"the boy\" in Elias's narration after 1841 must not mean Elias.")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -137,10 +164,14 @@ def main(argv=None):
     o.add_argument("--chapter")
     t = sub.add_parser("tics")
     t.add_argument("--section", action="append", default=[])
+    n = sub.add_parser("naming")
+    n.add_argument("--section", action="append", default=[])
     args = ap.parse_args(argv)
     structure, sections, findings = outline.load_book()
     if args.cmd == "openers":
         cmd_openers(sections, args.section, args.chapter)
+    elif args.cmd == "naming":
+        cmd_naming(sections, args.section)
     else:
         cmd_tics(sections, args.section)
 
