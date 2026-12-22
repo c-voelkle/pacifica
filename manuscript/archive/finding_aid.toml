@@ -1925,6 +1925,14 @@ held = "the inspectorate's files, passed to the Foreign Ministry's archives at T
 canon = ["L441", "L443", "L445", "CR-088", "CR-099"]
 note = "G1 Q16 and *Preparing I-4*. The skeleton's 'fusetsugaki' were the Dutch reports; Stage 3 confirms the genre. Gives the interpreter only as entered, hired at Naha, with no name (fourth outside review); nothing of the affair. The metsuke's watcher is chosen because his job is surveillance: who goes into the mint after dark, a bearing that is not Naha's, Satsuma runners near the quarter (G2)."
 
+[[doc.quote]]
+text = "Hour of the Dog, light rain, new ink."
+first = "31-two-oceans.md"
+
+[[doc.quote]]
+text = "Runners from the Satsuma residence passed the quarter twice. On whose errand?"
+first = "31-two-oceans.md"
+
 [[doc]]
 id = "treaty-of-edo-1858"
 title = "the Treaty of Edo of 1858"
