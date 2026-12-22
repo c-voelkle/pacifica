@@ -1881,11 +1881,15 @@ date = "1856-07"
 creator = "Caleb Vance, on the San Diego road"
 audience = "Elias, who reads it on his return"
 agenda = "to answer Elias's account of the call"
-says = "The men on those rolls will remember that they were called, and the next man to fill the steamers will not be Elias."
+says = "The thirty days was right, and whoever thought of it ought to be hired. The men on those rolls will remember that they were called, and the next man to fill the steamers will not be Elias."
 omits = "Any word about himself."
 credibility = "a friend's, plain"
 held = "Elias's private papers, Thalassia Archive: he kept his friend's warning for the rest of his life (G2)"
 canon = ["L547"]
+
+[[doc.quote]]
+text = "But they will remember they were called, and the next man to fill those boats will not be you."
+first = "30-the-chant.md, why-they-followed"
 
 [[doc]]
 id = "why-followed-accounts"

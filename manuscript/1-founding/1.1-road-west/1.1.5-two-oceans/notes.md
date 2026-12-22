@@ -214,3 +214,15 @@ r1 drafted to the stubs, then the three fresh-context reviewers. Applied:
 - **The Plaza.** The Committee goes home because its sentries can count the boats. Someone shouts "Whose jury?" and Elias answers with the clerk's draw (L547's Registry Act). His argument is plainer. The crowd surges; one elected captain holds his own men. Those who go lay down their muskets (L544 has the companies go home on the thirtieth day; some go early here, on L547's "some of them go home feeling cheated").
 - **Lengths:** about 730 / 1,080 / 1,020 / 900 against 550 / 800 / 750 / 500. All over the band; the Plaza by most.
 - **For CR-108-R11:** L541's "and arms, and it has neither" against L538.
+- Reading copy, chapter 29 r2: https://claude.ai/artifact/P9FSRAWxEfJvS2uUFjo2wi.
+
+### Chapter 30, r1 → r2: Pass A, B1 and B2 (22 December 2026)
+
+B2 was run with `--window 5`: the default window cuts chapter 25, and a section's reader summary is written only at its lock.
+- **The toast.** The sentences that announced the love are cut ("He would know it anywhere…"); it ends on "he thought that he would know it again" and the hand that has not moved. Lamp moved (it contradicted *The surf*). Emma, the voyage and de la Guerra placed.
+- **The surf.** The horse's secret squares with chapter 28 (the others were laughing too hard to hear). What the chant says is no longer paraphrased: "It is the same with rain." The treaty's own clause is their understanding ("When she's asked to" / "Nobody has asked her").
+- **Why they followed.** Rebuilt on the papers: no count of votes, no innkeeper's book, no aphorism in the Chronicler's voice. The offices halved. It now ends on Caleb's letter, not on "Both observations are true" (B2: "left me with nothing"); the record allowed either. Caleb's approval of the thirty days is added to the finding aid with his sentence.
+- **Rincon Hill.** Sherman gives his second reason ("you tried them"). The first condition is the one Elias would have asked for (L577). Sherman sees the quick answer and the hand in the coat. A bag with nothing in it from Honolulu.
+- **Pua hau.** The song is named. Lunalilo and Lydia placed. The king has had a letter from Elias asking for her (new: canon has only "the king's answer is still no", L441, L424). "And would you ask him?" turns her own clause on her.
+- **Kept against Pass A:** the late choirboy, the turtle, Ellen's sheets (B2 laughed at all three).
+- **Lengths:** 1,100 / 920 / 620 / 1,050 / 750 against 850 / 700 / 600 / 600 / 500.
