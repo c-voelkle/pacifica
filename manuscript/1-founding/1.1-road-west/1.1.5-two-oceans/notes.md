@@ -84,4 +84,5 @@ Checked against canon first; all adopted.
 - **Whereabouts:** six pins (Heco, Sherman, Manjirō, Castro, Alexander, Wyllie) in `whereabouts.toml`; `outline.py check` passes.
 - **`research.md`:** particulars for all twenty-five scenes, the Chronicler's readings for the five passages with the referee's checks, and fourteen decisions (R1–R14) for the author.
 - **Victoria's voice:** `style/voices/victoria.md` (the voice sheet) and `victoria.toml` (provisional targets measured on Lady Laura's speech, 3,805 words, and two contrasts). Recalibrate on the first draft of `sixteen`.
+- Decisions sheet for the author: https://claude.ai/artifact/QFSb6y12KDpEE4GbG2xMqf.
 - Next: the author's decisions on R1–R14; then Stage 4, drafting, chapter by chapter, each delivered as a reading copy in a Claude Doc.
