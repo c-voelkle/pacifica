@@ -1784,6 +1784,10 @@ credibility = "the President's own reasons, given at the time"
 held = "the Council of State's minutes, Thalassia Archive"
 canon = ["L530"]
 
+[[doc.quote]]
+text = "The Confederation is to be my second treaty, and I mean to sign it."
+first = "29-vigilance.md, the-handbills"
+
 [[doc]]
 id = "gazette-notice-1855"
 title = "the gazette's notice of the First Ministry and of the auction under the register"

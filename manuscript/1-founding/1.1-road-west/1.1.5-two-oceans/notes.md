@@ -205,3 +205,12 @@ r1 drafted to the stubs, then the three fresh-context reviewers. Applied:
 - "up his nose", since he had shut his mouth in time.
 - Lot was seeing to "your horse" during the council because "I know my sister": he knew she would refuse. "She did" now answers "My sister told you no" directly.
 - Author, 21:20: **G3 passed** for chapter 28 (r3); chapters 29–31 to be drafted in turn without waiting for each G3.
+
+### Chapter 29, r1 → r2: Pass A, B1 and B2 (22 December 2026)
+
+- **The handbills.** Glossed at first mention: the Confederation, the first treaty, the courtship (the handbills say it, and the Honolulu papers). 18 May added (the Plaza turns on it). The machine halved, since Sherman gives the same case better. The ruled line under the price is cut (no paper). Vallejo's first reason is entered in the finding aid as a quotation (his wording is ours).
+- **The bank.** Elias is anchored by Sherman's breath in the first sentence. He says why he came here first. Sherman's fourth term is the one Victoria gave him in the fog ("goes when he asks"), and he knows it: the repeat both blind readers disliked is now a payoff, and the haggle over days is gone. L541 says the government has neither militia nor arms; the prose has Sherman say that the President has muskets and will not hand them to that roll (L538, R9). The *Lexington* clause with a hole in the fourth article is invented; Elias's drafting is L541's.
+- **Benicia.** The call is bridged (Vallejo reads Sherman's four lines and signs). Marcus is Caleb's brother and his rise is given. Marcus on the firemen: "Those are the gentlemen who counted the votes."
+- **The Plaza.** The Committee goes home because its sentries can count the boats. Someone shouts "Whose jury?" and Elias answers with the clerk's draw (L547's Registry Act). His argument is plainer. The crowd surges; one elected captain holds his own men. Those who go lay down their muskets (L544 has the companies go home on the thirtieth day; some go early here, on L547's "some of them go home feeling cheated").
+- **Lengths:** about 730 / 1,080 / 1,020 / 900 against 550 / 800 / 750 / 500. All over the band; the Plaza by most.
+- **For CR-108-R11:** L541's "and arms, and it has neither" against L538.
