@@ -240,3 +240,4 @@ B2 was run with `--window 6`.
 - **Inventions for the author:** the king's tears; the list of her lands; the letter over the clerk's name; the fare repaid in the old weigh slip; Manjirō asked for by name at Edo; the guns and the eight pounds; the Council keeping him from the birth.
 - **Lengths:** about 680 / 760 / 920 / 1,130 / 1,230 against 500 / 450 / 600 / 650 / 600. All over.
 - **For CR-108-R11:** the Pájaro answer; Elias at San Francisco for the birth, and why.
+- Reading copy, chapter 31 r2: https://claude.ai/artifact/KMSMiBP4VNCyS5VotRNK4Y.
