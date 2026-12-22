@@ -134,6 +134,13 @@ Scaled to weight: ten to fifteen for a set piece, three or four for a bridge. **
 - **The riders:** Hawaiians "became enthusiastic and expert equestrians, and to an appreciable extent horseback riding took the place of swimming and surf-riding". Horse racing was early popular [S: Kuykendall II, p. 23]. Women rode astride, wrapped in the pāʻū skirt, from the first years of horses in the islands [S~: Pāʻū riders]. Lot's young chiefs ride hard, and Elias, a mule man, is the slowest rider in the party.
 - In the dry season (May–October) the streams are low, so the fall is in shallow water and the comedy is the gray's, not the river's [V].
 
+**`the-stream`, the ride out (r4, 22 December 2026)**
+- **The town** [S~: Gilman, *Honolulu in 1848*, and *Honolulu about 1850*, both via imagesofoldhawaii.com]: King Street the long main street; tall whitewashed adobe walls that glare; about 875 grass houses against 345 adobe and 49 wooden; dirt streets; food markets in thatched sheds; women in calico and wreaths. The fort stood until 1857 and did for a prison. Algarobas, all from the seed Father Bachelot planted on Fort Street in 1828, were the principal shade trees by 1840 [S~].
+- **The road** [S~: Kumu Pono Associates, *Traditional Cultural Properties, ʻEwa and Moanalua*, 2012]: Macrae 1825 (prickly poppy, long grass, taro ponds, coconuts at Moanalua); Meyen 1831 (taro across the valleys, coral-walled fishponds with holes for the fish); Hall 1839 (the road through the edge of the sea, coconut trunks bent at right angles, salt on the lake's margins in the dry season); Wilkes 1840 (Salt Lake's salt in heaps, the king's property; hard red clay). ʻAiea was bridged only in 1858, so it is a ford here.
+- **The three streams:** Hālawa, ʻAiea, Kalauao, the first three lands in the old chief's roll in `puuloa`; Elias loses the third there and is thrown into it here.
+- **Smallpox, 1853:** broke out in May, worst in July and August, lingering in rural Oʻahu to January 1854; 2,485 recorded deaths, the true number probably 5,000 to 6,000 [S: Judd, *Honolulu*, pp. 310–11 and note; S~]. Its source was disputed (the *Charles Mallory* from San Francisco, or old clothes sold at auction), so Lot says "they say".
+- **[V]:** the Nuʻuanu bridge in 1855; stilts at Kalauao; the empty houses beyond Moanalua; the rule of water for work on the ditch.
+
 ### 29 · Vigilance
 
 **`the-handbills`** (autumn 1855 to June 1856, bridge, Chronicler; C4 and C5)

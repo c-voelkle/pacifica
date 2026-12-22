@@ -4,7 +4,7 @@ synopsis = """Kuhina Nui at sixteen, Victoria presides over the treaty: reciproc
 turn = """Someone with power tells him no across a table and makes it stand, and the one man who laughs at him wants nothing."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-112"]
 mode = "pov"
-draft = "r3"
+draft = "r4"
 mode_note = "No Chronicler: Victoria's refusal and Elias's fall in the stream, the two sides of Honolulu in 1855. The First Ministry comes after the treaty (L530, 'the next stage') and opens chapter 29 with the rising (G2, fourth outside review)."
 +++
 
@@ -93,28 +93,62 @@ Victoria took up the pen and dipped it, and drew the coaling article toward her.
 
 § the-stream · elias · 1855-07
 <!--
-where: a stream crossing on Oʻahu, riding with Lot's party
+where: Honolulu by King Street, the ʻEwa road, and the stream at Kalauao, riding with Lot's party
 present: CT-ELIAS, CT-LOT, Lot's young chiefs (a long boy with a flower behind his ear whoops before the horse is down), the gray (bucks at streams)
 turn: The gray throws him into the stream in front of Lot's party, and he comes up laughing and is liked for it.
 synopsis: During the talks Lot takes him riding with his young chiefs. At a stream crossing Lot goes through, and Elias follows on the gray that bucks. It throws him into the water; he goes under, comes up, and gets back on laughing. Lot laughs louder. He has crossed fords since he was a boy, but he has never been thrown into one in front of witnesses, and nobody there knows what water is to him.
 reveals: character: Elias meets his fear of fording in front of witnesses, and laughs
-build: Enters on the gray's ears going back at the bank. Particulars: the cold of the stream; the whoop; the mud on his coat at the next village. Stops mid-motion, back in the saddle, Lot's laughter still going.
+build: Enters on the gray at the fish market (r4, the author's request, 22 December: the scenery, nature and town, with period detail). The ride out: King Street, the mountains and their rain, the taro and its ditch, the salt lake, the empty houses of 1853; then the gray's ears going back at the third stream of ʻEwa. Particulars: the cold of the stream; the whoop; the lochs with their fishponds; the mud on his coat at the next village. Stops mid-motion, back in the saddle, Lot's laughter still going.
 unsaid: the Arkansas
 weight: scene
-target: 700
+target: 2400
 plants: cannot-swim
 pays-off: lot-friendship
 note: L420; CR-111 rule 9 (liked as well as right). G1 Q12: loud, wet, muddy and funny, one of the few scenes where Elias laughs out loud (third outside review). The fear is met, not cured. Victoria is not there; Lot tells her, and his account is how she knows he cannot swim (`the-surf`). 1.1.4 notes: "a gray at Honolulu that bucks, which 1.1.5 owes a ride". The ride goes out the ʻEwa road toward Puʻuloa (R15, author, 22 December): a stream running down to the lochs, so that he is thrown into the water he was refused; the narration does not point it out. Lot's chiefs ride hard and the women ride astride; Elias, a mule man, is the slowest of the party. The young chief is a walk-on.
 status: drafted
 -->
 
-The gray's ears went back at the edge of the bank, and Elias felt the whole horse get shorter under him.
+The gray had behaved himself as far as the fish market, and Elias did not trust it.
+
+Lot had said at breakfast that a man who had been told no ought to have some air. So they had come out by King Street early, before the heat, Lot and his young chiefs in front with two of their sisters, who rode astride in yards of yellow cotton, and Elias at a mule man's gait a long way behind a prince of the blood, on the horse that had put him off every morning of his first visit, and that Lot had kept for him ever since. The market was a long thatched roof on posts with no walls to it, and under it the night's fish lay out on green leaves, red ones, and blue ones, and a striped kind that he had never got the name of. Women were coming in from the country in loose calico gowns to the ground, with wreaths of small orange flowers round their hats, and men with a pole across the shoulder and a calabash swinging in a net from each end of it, and they all called out to Lot as he went by, and he had an answer for every one, and it made them shout.
+
+It was a town of walls, adobe, higher than a man on foot, and so white with lime that by ten o'clock it would hurt to look at them; but a rider saw over. Over every wall there was a yard, swept as clean as a deck, with a pig in it, or a child, and at the back of the yard a house of grass. He had thought before he ever saw one that a grass house would be a poor thing. The thatch was laid as close and even as the coat on a horse, and went from the ridge to the ground without a seam, silver where it was old and fawn where they had mended it, and beside it now, oftener than four years ago, stood a white frame house with green shutters that had come round the Horn from Boston in numbered pieces. The smoke that lay along the street was sweet, and there was wet earth in it, and fish, and something sour and clean that was the poi. Gray-green trees as fine as feathers leaned out over the walls and put a moving shade on the dust. They were algarobas, and they were all the children of one tree, Lot had told him, in the French priests' yard, which was younger than Elias was. Down every cross street on the left hand was the harbor, with not many masts in it, since it was July and the whalers were all in the north, and the old fort, which had been built to keep ships out and did for a jail, and beyond that a line of white that never moved from its place, and that he had stopped hearing by the second day.
+
+On the right hand were the mountains. There was no country leading up to them, as there would have been at home. They stood at the backs of the yards and went straight up, green to the top, and creased from the top to the bottom like a cloth that somebody has wrung out, and a cloud was sitting in the gap at the head of Nuʻuanu, and under the cloud it was raining, hard, with the stump of a rainbow standing in it; and in King Street the sun shone and the gray's feet went down into dust. He had asked Lot about that rain the first summer, when it would stop. "Stop?" said Lot. "It lives there."
+
+They went over Nuʻuanu stream by the bridge, and the town was done, and the taro began.
+
+There was water on both sides of the road, and for once he could look at it with an easy mind, because somebody had told it where to go. It lay in square ponds with banks between them wide enough to walk on, hundreds of them, and the taro stood up out of it in rows, with leaves the shape of a heart and as big as a saddle flap, which all turned over together when the wind came and showed a paler side. Men were working in it to the thigh. He got the gray to stand, and followed it up with his eye. It left the stream far back in the valley, by a ditch that he could have stepped across, and came along the foot of the hill to the highest pond, and out of that by a notch in the bank into the next, which was a hand lower, and so down, pond after pond, hardly moving, each keeping what it wanted and letting go the rest, as far as the beach, where at the Mokelumne they would have let it run to waste; and there it went in under a stone wall, and fed the fish.
+
+"Who made this?" he said, when Lot had come back to see what was the matter with him.
+
+"This? It was always here."
+
+"Somebody ran that grade. That's as good as anything I've got." He was still looking at the ditch. "How do they settle who gets the water?"
+
+"The man who comes to clean the ditch," said Lot, "has water." He seemed to be waiting to hear what the difficulty was. "And if he does not come, then he has not."
+
+Elias thought of eleven pages that he had written on that subject, and of the men he had needed to make them stick, and he let the gray go on.
+
+After Kalihi, where the road went down on the flat and the horses splashed along the edge of the sea itself, there were coconuts at Moanalua, very old, some of them bent over at the knee and gone up again, and in the shade of them people sitting on mats, who wanted Lot to get down and eat. Then it climbed, and it was another island. The ground was red, and hard, and nothing stood on it but a long tawny grass, lying over in the wind, and a prickly white poppy, and some of the king's cattle. On the left was a hollow like a bowl, the mouth of an old fire, with a lake in the bottom, and all round the lake a rim that he took for sand, until he saw that men were raking it into heaps, and that it was salt. It got hot. The wind came from behind, off the mountains, and he could smell the rain in it that was not going to reach them.
+
+There were houses on the far slope, a dozen or so, by themselves, with bananas round them, and he had been looking at them for some time before he saw what it was. There was no smoke. The thatch had slid off the ridges and one could see through to the poles, and the bananas had come in at the doors.
+
+"Where have they gone?" he said.
+
+Lot did not turn his head. "That was the smallpox. The summer before last." He had dropped back, and for a little way they rode knee to knee. "They burned the houses in the town. Here, there was no one to burn them. They say that it came in a ship."
+
+"Out of where?"
+
+"San Francisco," said Lot; and then, as one tells a guest that it is no matter about the glass, "An American ship." He put his heels to his horse, and presently he was up among the others, and somebody was singing.
+
+So they had come down into ʻEwa. The first stream there was Hālawa, and at the second, Lot called back to him that it was ʻAiea; and at each of them they had waited for him, and he had got the gray's nose up against the last horse's tail and looked hard at the rider's hat, and had been on the other side before he need think. At the third they forgot to wait. Lot went through without slackening, in a sheet of water that came up as high as his hat, and his young chiefs went through after him six abreast, yelling, and the sisters behind them, and by the time that Elias came round the bend to it they had all pulled up along the far side to see how the Superintendent did it.
+
+The gray's ears went back at the edge of the bank, and he felt the whole horse get shorter under him.
 
 "Give him his head!" Lot called.
 
-Lot was across already. He had gone through without slackening, in a sheet of water that came up as high as his hat, and his young chiefs had gone through after him six abreast, yelling, and two of their sisters astride in yards of yellow cotton, and now they had all pulled up along the far side to see how the Superintendent did it. Lot had said at breakfast that a man who had been told no ought to have some air. So he had come out along the ʻEwa road at a mule man's gait, a long way behind a prince of the blood, on the gray that had put him off every morning of his first visit, and that Lot had kept for him ever since.
-
-It was the third stream, and at the first two they had waited for him, and he had got the gray's nose up against the last horse's tail and looked hard at the rider's hat, and had been on the other side before he need think. There was no tail in front of him now, and the water came down brown between banks of red earth, not fast, and went away under some trees toward the lochs. He could not see the bottom. His hands had taken up the rein without being told to, and he told them to let go, one finger and then another, and they did.
+There was no tail in front of him now, and the water came down brown between banks of red earth, not fast, and went away under some trees toward the sea. He could not see the bottom. His hands had taken up the rein without being told to, and he told them to let go, one finger and then another, and they did.
 
 The gray felt it, and went in as far as the middle, where it was deepest, and stopped, and considered, and put his head down between his knees, and somebody on the far bank whooped before he had even begun.
 
@@ -150,7 +184,15 @@ One of the sisters was putting her horse down the bank to catch the gray, and El
 
 "In the council, in front of the old men. I missed it. I was seeing to your horse. I know my sister. She tells everyone no. She told me no this morning, and I only asked for the ham." He rode a little way, dripping cheerfully. "They go home, mostly. Or they write to somebody. You are the first one who has come out next day to fall in it."
 
-Below the road the trees opened, and the lochs lay there, blue, with the walls of the fishponds drawn round their edges and not a sail on them. The mud was beginning to dry on his coat, and it pulled when he moved. At the first houses some children had come out to see what the noise was, and they saw him and stood stock still, and then the smallest pointed and said a word, and Lot put back his head.
+"What's it called?" said Elias. "This one."
+
+"That? Kalauao."
+
+He said it over until he had it.
+
+Below the road the trees opened, and there were the lochs. He had known them for a year on paper. They were blue, and very still, and went back into the land in long arms, farther than he could see, with the green coming down to them on every side and the brown hills of the west standing up behind, and there was not a sail on them. Along the edges, out in the shallows, somebody had drawn a line with stones, and carried it round and brought it back to the shore, and beyond that was another, and another, all the way down, and inside the lines the water was a different color. They were fishponds. A man was standing in one to his waist, handing up a stone to a boy who sat on the wall. White-breasted birds were walking about near him on pink legs as thin as straws, and he moved, and they went up all together, with a noise like small dogs, and came round, and settled again behind him where they had been. Elias looked at it for as long as the gray would let him.
+
+The mud was beginning to dry on his coat, and it pulled when he moved. At the first houses some children had come out to see what the noise was, and they saw him and stood stock still, and then the smallest pointed and said a word, and Lot put back his head.
 
 "What was that?" said Elias. "What did he say?"
 

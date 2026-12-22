@@ -241,3 +241,10 @@ B2 was run with `--window 6`.
 - **Lengths:** about 680 / 760 / 920 / 1,130 / 1,230 against 500 / 450 / 600 / 650 / 600. All over.
 - **For CR-108-R11:** the Pájaro answer; Elias at San Francisco for the birth, and why.
 - Reading copy, chapter 31 r2: https://claude.ai/artifact/KMSMiBP4VNCyS5VotRNK4Y.
+
+### Chapter 28, r3 → r4: the author's request (22 December 2026, 23:51)
+
+- More of Hawaii, the nature and the town, with period detail; the scene had been all fall. `the-stream` now rides out from the fish market by King Street, the taro at Nuʻuanu, Moanalua, the salt lake and the empty houses of 1853 to the third stream of ʻEwa. The fall is as approved. The lochs are a full paragraph. `puuloa` is untouched.
+- The third stream is Kalauao, the land he lost with his finger in `puuloa`; the narration does not say so.
+- The rain that lives at the head of Nuʻuanu is planted for `nuuanu` (chapter 31).
+- Length: about 2,450 words against 1,010 in r3; target reset. No fresh-context review has been run on r4.
