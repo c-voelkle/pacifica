@@ -37,7 +37,7 @@ unsaid: that all the land he owns is one farm on the American River
 weight: scene
 target: 450
 pays-off: american-river-farm
-note: L424, L426, L579; CR-075. Split from the rain at Nuʻuanu at G2 (fourth outside review): the crowded church and the wet silence are two places and two times, and the break doubles the contrast. The chiefess is a walk-on. Stage 3: the wedding's day.
+note: L424, L426, L579; CR-075. Split from the rain at Nuʻuanu at G2 (fourth outside review): the crowded church and the wet silence are two places and two times, and the break doubles the contrast. The chiefess is a walk-on. The Rev. Ephraim W. Clark, Kawaiahaʻo's kahu 1848–63, reads the rite in Hawaiian (R8, confirmed). Liliʻuokalani, her aikāne, is at her elbow, unexplained (author, 22 December, on the outside review). Stage 3: the wedding's day.
 status: stub
 -->
 
@@ -54,7 +54,7 @@ unsaid: the third thing from Edo
 weight: set-piece
 target: 600
 plants: kalama-promise
-note: L579; CR-075. "What she answers is never reported" (CR-075): the scene stops before it. After I-4 the reader knows what he did not tell her; the scene must not lean on it: his candor is exact and quiet, and the irony is the reader's. Stage 3: the honeymoon's place and the season's rain.
+note: L579; CR-075. "What she answers is never reported" (CR-075): the scene stops before it. After I-4 the reader knows what he did not tell her; the scene must not lean on it: his candor is exact and quiet, and the irony is the reader's. Stage 3 (research.md): an unnamed house of the Kamehamehas' in the upper valley, so no historical house is borrowed; the old Pali road drops to the Koʻolau side; the rain comes over the pali on the trades.
 status: stub
 -->
 
@@ -87,6 +87,6 @@ unsaid: the other sons
 weight: scene
 target: 600
 pays-off: manjiros-passage
-note: L447, L450 (PROPOSED, CR-034); the birth of Kalanimoku in March 1860. G1 Q18: Elias at San Francisco, not at Honolulu for the birth; a whereabouts pin and a line in CR-108-R11. One day, some days after the landing, so the scene needs no jump of time and the birth is said on the page (fourth outside review); the landing comes in a clause. The Kiyoshi guard: he has known of Kiyoshi since 1859 (CR-099 §C), so there is no "first son" or "his son" in his head; the mate says *a son*, and his thoughts stay on the boy and the wharf. Silas is unknown to him. The two oceans are the reader's to see. Stage 3: the ship's arrival (17 March 1860), the engineers' visit to the works, the packets from Honolulu that month, and the day of the birth, which must fall early enough in March for the packet. The engineer and the mate are walk-ons.
+note: L447, L450 (PROPOSED, CR-034); the birth of Kalanimoku in March 1860. G1 Q18: Elias at San Francisco, not at Honolulu for the birth; a whereabouts pin and a line in CR-108-R11. One day, some days after the landing, so the scene needs no jump of time and the birth is said on the page (fourth outside review); the landing comes in a clause. The Kiyoshi guard: he has known of Kiyoshi since 1859 (CR-099 §C), so there is no "first son" or "his son" in his head; the mate says *a son*, and his thoughts stay on the boy and the wharf. Silas is unknown to him. The two oceans are the reader's to see. Stage 3: the ship's arrival (17 March 1860), the engineers' visit to the works, the packets from Honolulu that month, and the day of the birth, which must fall early enough in March for the packet. The engineer and the mate are walk-ons. Stage 3 (research.md, R5, refined on the outside review): the packet takes 14–20 days, so the birth is about 4–8 March and the wharf day about 25–28 March. The *Kanrin Maru* makes her own voyage under the Treaty of Edo with no American aboard: Brooke is never on the wharf, and the Union's embassy (the *Powhatan*) is not mentioned.
 status: stub
 -->

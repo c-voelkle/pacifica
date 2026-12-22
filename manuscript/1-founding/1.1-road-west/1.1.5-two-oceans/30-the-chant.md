@@ -36,7 +36,7 @@ unsaid: what she feels
 weight: scene
 target: 700
 pays-off: cannot-swim
-note: L554; CR-111 rule 9. G1 Q12 as revised (second outside review): their one quiet moment before the wedding, the morning after her chant, so that 1857's song is earned as love. "Caleb is not there, nor Alvarado, and Abigail has been in Texas for five years" (L554): a line for the Chronicler or for no one; not in her POV (she knows none of them). In her narration he is "Elias" from the night of the chant (§7). Stage 3: the beach.
+note: L554; CR-111 rule 9. G1 Q12 as revised (second outside review): their one quiet moment before the wedding, the morning after her chant, so that 1857's song is earned as love. "Caleb is not there, nor Alvarado, and Abigail has been in Texas for five years" (L554): a line for the Chronicler or for no one; not in her POV (she knows none of them). In her narration he is "Elias" from the night of the chant (§7). Stage 3 (research.md): Helumoa, the royal grove, where she watches from under the palms; the canoe surf is *pākākā nalu*.
 status: stub
 -->
 
@@ -87,6 +87,6 @@ build: Enters on her women's palms keeping time on the floor. Particulars: the s
 unsaid: that she would choose him even if he were not the Chancellor
 weight: scene
 target: 500
-note: L424, L426; CR-027 A4; CR-099 §B.1. G1 Q14: canon's 1857 date. Ends on the stalemate (CR-099's first pressure; first outside review), so that the reader feels the dead end Elias sails away from in 1858. Elias is in San Francisco, not in Honolulu. Stage 3: what survives of *Pua Hau ʻo Maleka* and *Aita ʻOe e Parau* and who is credited with them in our world. Emma married in June 1856: a clause.
+note: L424, L426; CR-027 A4; CR-099 §B.1. G1 Q14: canon's 1857 date. Ends on the stalemate (CR-099's first pressure; first outside review), so that the reader feels the dead end Elias sails away from in 1858. Elias is in San Francisco, not in Honolulu. Kalākaua was her partner in the Royal School's Sunday pairs as children ("David and Victoria", Liliʻuokalani ch. I): the suitor she refuses is the boy she walked to church with, one clause, no more. Liliʻuokalani is at her elbow among her women, her aikāne, unexplained (author, 22 December, on the outside review: carry both discoveries). Stage 3: what survives of *Pua Hau ʻo Maleka* and *Aita ʻOe e Parau* and who is credited with them in our world. Emma married in June 1856: a clause.
 status: stub
 -->

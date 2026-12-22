@@ -9,7 +9,7 @@ mode_note = "Three Elias scenes of the staff's state being built round him, with
 
 § the-canvass · elias · 1852-06/1852-08
 <!--
-where: a mining camp in Tuolumne County, a store's veranda and the street, in the summer before the vote
+where: Columbia, Tuolumne County, a store's veranda and the street, in the summer before the vote
 present: CT-ELIAS, the delegate from Tuolumne (lost on residence, gnaws his pencil), an accession man (a tall beaver hat, brushed), the miners on the veranda (one is barefoot, his boots hung on a nail)
 mentioned: CT-ALVARADO, CT-VALLEJO, CT-PIO-PICO
 turn: Elias asks men for their votes in person for the first time, beside the man who moved his office and lost to him.
@@ -23,9 +23,9 @@ note: L388, L391; CR-109. Not a third chamber scene (third outside review); the 
 status: stub
 -->
 
-§ the-yard · elias · 1852-09/1852-12
+§ the-yard · elias · 1852-09/1852-10
 <!--
-where: the yard of the register's office, Sacramento, after the constitution carries
+where: the yard of the register's office, Sacramento, after the constitution carries and before the November fire
 present: CT-ELIAS, CT-CALEB, CT-SONORAN-MINER, the register's clerk (green silk sleeve garters), the squatters paying their instalments (a woman with the money in a stocking)
 turn: Quiroz sells his quarter at the register's valuation and goes home a man with his account settled.
 synopsis: The register opens. In the yard outside the office Quiroz sells his quarter to Elias and Caleb at the register's valuation, paid by a draft on Álamos, and folds it into his hatband. Inside, the squatters file past to pay the first instalments of the Occupancy Act on the lots they fought for. Quiroz rides for Álamos like a man going home.

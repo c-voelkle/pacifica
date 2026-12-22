@@ -86,3 +86,16 @@ Checked against canon first; all adopted.
 - **Victoria's voice:** `style/voices/victoria.md` (the voice sheet) and `victoria.toml` (provisional targets measured on Lady Laura's speech, 3,805 words, and two contrasts). Recalibrate on the first draft of `sixteen`.
 - Decisions sheet for the author: https://claude.ai/artifact/QFSb6y12KDpEE4GbG2xMqf.
 - Next: the author's decisions on R1–R14; then Stage 4, drafting, chapter by chapter, each delivered as a reading copy in a Claude Doc.
+
+### Stage 3, outside review of 22 December 2026, 09:29 (applied the same morning)
+
+The author forwarded a review of R1–R14 with four areas to deepen before Stage 4, and approved R1, R2, R4, R6, R7, R9, R12, R13 and R14 as recommended.
+
+- R3 revised: the revenue guard does not exist until the winter of 1851–52 (L386), so the castaways are in the customs house's care aboard its harbour cutter, and Kohler brings the boy ashore.
+- R5 refined: the packet takes 14–20 days; birth about 4–8 March 1860, wharf about 25–28 March. The *Kanrin Maru* sails under the Treaty of Edo with no American aboard; Brooke is never on the wharf, and the *Powhatan* is not mentioned.
+- R8 confirmed (Clark, kahu 1848–63); R11 confirmed (the Kinza at Nihonbashi Honkokuchō).
+- R10: the review's pushback (the rope under the adobe customhouse's beam) is declined on the evidence: the adobe burned in 1851, so it does not stand in 1856. Recommendation unchanged; for the author's word.
+- R14's three discoveries are carried into the notes of `puuloa` (Hale Aliʻi), `pua-hau` (Kalākaua the Sunday partner; Liliʻuokalani at her elbow) and `kawaiahao` (Liliʻuokalani; Clark reads the rite).
+- R15 added (open): the ride goes out the ʻEwa road, and the gray throws him into a stream running down to the lochs.
+- `the-yard` narrowed to 1852-09/1852-10, before Sacramento's fire of 2–3 November 1852. `the-canvass` is set at Columbia.
+- research.md deepened in the four areas: Oʻahu outdoors (the ʻEwa road, riders, Helumoa, *pākākā nalu*, Waikīkī's taro); Hale Aliʻi and upper Nuʻuanu (Kaniakapūpū, Hānaiakamalama, the Pali road); California 1852 (Columbia's water of 1 May 1852 and its limestone; the telluride loss); Tokugawa bullion (koban, ichibu, 1:5 against 1:15, the Kinza). The night room's apparatus stays [V] for I-4's brief.

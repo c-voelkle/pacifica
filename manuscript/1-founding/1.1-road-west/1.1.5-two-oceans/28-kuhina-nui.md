@@ -20,7 +20,7 @@ unsaid: that she likes him for accepting it
 weight: set-piece
 target: 1200
 pays-off: mahele-mirror
-note: L420; CR-027. G1 Q2: `mahele-mirror` pays off here, the man who built a register meeting a kingdom whose land law refuses him (`lots-ride`, "Everybody knows where it is"). In her narration Puʻuloa; in Elias's and Wyllie's mouths "the Pearl River" (§7; Stage 3 confirms the period's English). He is "Thorne" from this table in her narration (§7). The treaty's date to Stage 3. 'Since Santa Barbara nobody with power has told him no across a table and made it stand' (L420) is the chapter's, not her POV's: she does not know Santa Barbara.
+note: L420; CR-027. G1 Q2: `mahele-mirror` pays off here, the man who built a register meeting a kingdom whose land law refuses him (`lots-ride`, "Everybody knows where it is"). In her narration Puʻuloa; in Elias's and Wyllie's mouths "the Pearl River" (§7; Stage 3 confirms the period's English). He is "Thorne" from this table in her narration (§7). The treaty's date to Stage 3. 'Since Santa Barbara nobody with power has told him no across a table and made it stand' (L420) is the chapter's, not her POV's: she does not know Santa Barbara. Stage 3 (research.md): "the Pearl Lochs" is also period English. The council sits in Hale Aliʻi, the coral house her father began for her in 1844, which the king bought from her in 1845 (author, 22 December, on the outside review: carry the discovery). She never says so, and the narration need not.
 status: stub
 -->
 
@@ -37,6 +37,6 @@ weight: scene
 target: 700
 plants: cannot-swim
 pays-off: lot-friendship
-note: L420; CR-111 rule 9 (liked as well as right). G1 Q12: loud, wet, muddy and funny, one of the few scenes where Elias laughs out loud (third outside review). The fear is met, not cured. Victoria is not there; Lot tells her, and his account is how she knows he cannot swim (`the-surf`). 1.1.4 notes: "a gray at Honolulu that bucks, which 1.1.5 owes a ride". The stream's name and place to Stage 3. The young chief is a walk-on.
+note: L420; CR-111 rule 9 (liked as well as right). G1 Q12: loud, wet, muddy and funny, one of the few scenes where Elias laughs out loud (third outside review). The fear is met, not cured. Victoria is not there; Lot tells her, and his account is how she knows he cannot swim (`the-surf`). 1.1.4 notes: "a gray at Honolulu that bucks, which 1.1.5 owes a ride". The stream's name and place to Stage 3: recommended (research.md, R15), a stream on the ʻEwa road toward Puʻuloa, so that he is thrown into the water he was refused; the narration does not point it out. Lot's chiefs ride hard and the women ride astride; Elias, a mule man, is the slowest of the party. The young chief is a walk-on.
 status: stub
 -->
