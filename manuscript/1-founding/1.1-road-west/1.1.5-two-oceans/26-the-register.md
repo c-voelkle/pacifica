@@ -4,7 +4,7 @@ synopsis = """Heard at the convention only on the mines and the school, Elias as
 turn = """The Republic's state is now run by other men's rules, and the one rule he writes down is older than theirs."""
 canon = ["CR-108", "CR-109", "CR-110", "CR-111", "CR-049", "CR-034"]
 mode = "mixed"
-draft = "r2"
+draft = "r3"
 mode_note = "Three Elias scenes of the staff's state being built round him, with the Chronicler's half-Life of Sutter at the hinge, where the record and its petitions are the evidence."
 +++
 
@@ -26,7 +26,7 @@ status: drafted
 
 The delegate pointed Elias up the steps with his pencil. It was gnawed down to the lead, and he aimed it like a surveyor's rod, from the street to the store's veranda and back to Elias, and then put it between his teeth again and went up ahead of him.
 
-He was the delegate from Columbia and a director of its ditch company, and in the last week at Monterey he had moved the article that made the Superintendency. A week before that he had led the American delegates' fight for one year's residence before a newcomer voted, and dropped it when Elias held to two. Asked on the floor why he of all men should move the article, he had said that the camps knew the man, and sat down. Elias had been heard at the convention on the mining articles and the school and on nothing else, since he was not a delegate, and he had given them the case he printed in the gazette every quarter, that the gravels were running out, and the royalty could be spent as it came or turned into what would outlast them, and that it took one office answerable for all of it. The text had gone to the camps for the vote, and since July he had been going round them to ask for it, a few minutes at each, Mokelumne Hill and Sonora and the Feather River bars, and San Francisco between.
+He was the delegate from Columbia and a director of its ditch company, and in the last week at Monterey he had moved the article that made the Superintendency. A week before that he had led the American delegates' fight for one year's residence before a newcomer voted, and dropped it when Elias held to two. Asked on the floor why he of all men should move the article, he had said that the camps knew the man, and sat down. Elias had been heard at the convention on the mining articles and the school and on nothing else, since he was not a delegate, and he had given them the case he printed in the gazette every quarter. The text had gone to the camps for the vote, and since July he had been going round them to ask for it, a few minutes at each, Mokelumne Hill and Sonora and the Feather River bars, and San Francisco between.
 
 From the top of the steps he could see what the miners had done to the ground under the town. They had washed the red earth away and left the limestone standing in the diggings below the street in knobs and ribs and long gray backs, like something that had been buried and was coming up again, and through it all, since the spring, ran water. The ditch had brought a creek into camp, and for the first summer anyone remembered the toms were running in July. The veranda was board, under a canvas awning that the wind lifted and let fall, and the men on it had come up out of the diggings at noon and sat along the rail with their dinners. One of them had taken his boots off and hung them on a nail in the post beside him, and sat with his bare feet on the warm boards, eating bread and cheese with a clasp knife.
 
@@ -82,7 +82,7 @@ Caleb had brought the horse round from the rail, a Sonoran bay with a long mane 
 
 "You'll go by the Gila," Caleb said.
 
-"By the coast road. I have been on enough ships." Quiroz put his foot in the stirrup and came up into the saddle in one movement, as he did everything that did not involve a pen, and gathered the reins. Caleb did not let go of the bridle at once. Quiroz looked down at Caleb's hand on it, and then at Caleb, and Caleb let go.
+"Through Los Angeles and down. The Gila is too dry this late." Quiroz put his foot in the stirrup and came up into the saddle in one movement, as he did everything that did not involve a pen, and gathered the reins. Caleb did not let go of the bridle at once. Quiroz looked down at Caleb's hand on it, and then at Caleb, and Caleb let go.
 
 "Don Elías," Quiroz said. "Señor Vance."
 
@@ -109,21 +109,21 @@ status: drafted
 
 The Assembly did not. Its act on Soscol settled the buyers of Vallejo's lots and Vallejo with them: he conveyed to the Republic the Benicia townsite, the arsenal ground and Mare Island, which lay inside the grant's bounds, and took back a new title to the rest as a purchase for what he had paid. The preamble gives the reason, that the grantee had paid before the rising. Sutter had been paid for marching in it, and there is no act for him. Nowhere in the act is it said that the grantee was President of the Republic.
 
-Sutter gave his own reason, a quarter of a century late. In 1876 a collector of pioneer history sent a clerk to Hock Farm, and the old man talked for the better part of a week while the clerk filled page after page. The dictation went onto a shelf beside the founders' own accounts. On the Sobrante he is short. "Thorne carried out his godfather's revenge on me for 'forty-five, and he did it by statute." He is exact about the injury, and he mentions that the godfather's own grant went through the same test as his and was confirmed. He does not mention that the President's went through it too and was voided. Of Thorne otherwise he speaks as of the best of the young men who came to the fort, and he had been the first man in California to take Elias in.
+Sutter gave his own reason a quarter of a century later, when a collector of pioneer history sent a clerk to him and the old man talked for the better part of a week while the clerk filled page after page. The dictation went onto a shelf beside the founders' own accounts. On the Sobrante he is short. "Thorne carried out his godfather's revenge on me for 'forty-five, and he did it by statute." He is exact about the injury, and he mentions that the godfather's own grant went through the same test as his and was confirmed. He does not mention that the President's went through it too and was voided. Of Thorne otherwise he speaks as of the best of the young men who came to the fort, and he had been the first man in California to take Elias in.
 
-There is no Comparison after his Life. Plutarch closes two of his own Lives that way, with a single contrast in place of the pair, and the contrast that offers itself here is between the founder who kept his accounts and the founder who lived on credit, his fort always mortgaged to the next season.
+There is no Comparison after his Life. Plutarch left four of his pairs without one. The contrast that offers itself here is between the founder who kept his accounts and the founder who lived on credit, his fort always mortgaged to the next season. The Republic that voided the Sobrante had been in the London bondholders' books since April 1848.
 
 From 1853 he petitioned the Assembly every session for an act like Vallejo's. In this archive the petitions take up a shelf the length of a wall, first in his own hand and then in his agents', each received and none answered, and the request in them does not change. He died at Hock Farm on the Feather in June 1880. The last petition is of that session, at the end of the shelf, the same request in a shakier hand.
 
 § the-first-clause · elias · 1853
 <!--
 where: the yard and the office of the Carquinez works, by day
-present: CT-ELIAS, CT-FREDERICK-GENTH
+present: CT-ELIAS, CT-FREDERICK-GENTH, CT-HECO
 mentioned: CT-MANJIRO, CT-FREDERICK-KOHLER
 turn: Elias orders a report against the Superintendency's own mill printed, and writes down why: not a patron, not a minister, not I.
 synopsis: At the works by day Genth hands him the proof of his report on Carson Hill quartz: gold bound in the ore that the Superintendency's mill cannot touch (sulphides, and something Genth cannot yet name: the telluride is 1858, L523), and the mill's loss in figures. Inside, in the daylit office, Elias writes "Print it" on the proof for the printer's boy, and on his own sheet beside it the first clause of *On the Public Arts*, as his answer: not a patron, not a minister, not I. In his pocket is a letter from Manjirō at Kagoshima, about a glassmaker's girl at Nariakira's works who learns faster than the boys.
 reveals: science: the Republic's own assayer prints a finding against the Republic's mill, and the Superintendent orders it printed
-build: Enters on Genth's thumb on a figure in the wet proof, in the works' yard, in daylight. Particulars: the figure; the Plutarch closed on the corner of the office table; "Print it" on the proof and the clause on his own sheet; Manjirō's letter in his careful English, the girl's father's furnace and crucibles, the word lists she copied and went beyond. Stops mid-motion: Elias handing the proof to the printer's boy, the clause left on the table.
+build: Enters on Genth's thumb on a figure in the wet proof, in the works' yard, in daylight. Particulars: the figure; the Plutarch closed on the corner of the office table; "Print it" on the proof and the clause on his own sheet; Manjirō's letter in his careful English, the girl's father's furnace and crucibles, the word lists she copied and went beyond. Hikozō, who stayed when the brig took his crewmates west, carries the proof to the press and asks after them (author's review, 22 December; L435); Elias writes the clause alone. Stops on Manjirō's letter, on the girl who learned faster than the boys.
 unsaid: that he read the paragraph about the girl twice
 weight: scene
 target: 750
@@ -146,14 +146,20 @@ He held the proof flat against the wind with both hands. They were standing in t
 
 "Not by this mill. By fire, perhaps, and something after the fire. That is years of work." Genth looked down at the proof, and then out at the strait, where a schooner was beating up toward the river. "Send me a boy who has been to Freiberg, one day, when your royalty can spare it, and he will find it before I do. I would like that."
 
-The printer's boy was waiting at the office door, inked to the elbows, and Elias took the proof from Genth and went in.
+Hikozō had brought the proof down from the press, and he was waiting at the office door, inked to the elbows. He had not sailed when the brig took the others west. He had come up to the works with Elias instead, to the school by day and the press after it, and Elias took the proof from Genth and went in.
 
 He sat down at the table, where the light came in level off the water. The Colonel's Plutarch was on the corner of it, closed, where he had put it down a week ago and not moved it, with the stitches in its spine catching the light. Beside it lay his own sheets, the ones he had been writing at since the first winter in Sacramento and had shown no one. He spread the proof out in front of him and did not read it again. It would go out with the quarter's accounts, under the Superintendent's name.
 
-He took Manjirō's letter out of his coat. It had come by Honolulu and been a long time on the way, and the English in it was upright, every letter made separately, as Manjirō had been taught to make them at Fairhaven. He was teaching at Kagoshima by the lord's order, he wrote, navigation and English and how the Americans built their ships. He had not forgot the fare. Among those who came to him was a girl, the daughter of the glass master at the lord's works, who sat in the back of the room because no one had told her she could not. Her father kept a furnace and a shelf of crucibles and read Dutch books on glass, and she had copied out every word list Manjirō gave the class and then gone on past the end of them by herself, and asked him for words he did not have. She learned faster than the boys. Elias folded the letter and put it back in his coat.
+He took up the pen and wrote across the head of it, in the margin above the table: *Print it.*
 
-He took up the pen and wrote across the head of Genth's proof, in the margin above the table: *Print it.* Then he drew his own sheet toward him and wrote under the last thing he had written there, without stopping:
+Hikozō came in for it as far as the edge of the light. "The brig is back," he said. "From Naha. The men at the landing say."
+
+"Yesterday," Elias said. "They were put ashore at Naha, all of them, and the master saw them taken in."
+
+Hikozō looked at him a moment longer. Then he nodded, and took the proof, and went out with it into the wind.
+
+Elias drew his own sheet toward him and wrote under the last thing he had written there, without stopping:
 
 *Whoever holds an office holds it for its work, and no one may make him give a false account of that work: not a patron, not a minister, not I.*
 
-He blotted it. The printer's boy had come in as far as the edge of the light and stood there. Elias picked the proof up off the table, still looking at the sheet, and held it out to him.
+He blotted it, and took Manjirō's letter out of his coat. It had come back by Naha with the brig, and the English in it was upright, every letter made separately, as Manjirō had been taught to make them at Fairhaven. He was teaching at Kagoshima by the lord's order, he wrote, navigation and English and how the Americans built their ships. He had not forgot the fare. Among those who came to him was a girl, the daughter of the glass master at the lord's works, who sat in the back of the room because no one had told her she could not. Her father kept a furnace and a shelf of crucibles and read Dutch books on glass, and she had copied out every word list Manjirō gave the class and then gone on past the end of them by herself, and asked him for words he did not have. She learned faster than the boys.

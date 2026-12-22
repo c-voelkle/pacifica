@@ -256,6 +256,13 @@ source = "L435; Heco, The Narrative of a Japanese (1895), vol. 1; Oaks, 'Golden 
 note = "The Auckland lands the Eiriki Maru survivors at San Francisco in February 1851; the castaways stay until March 1852, when they are shipped to Hong Kong. Canon's Naha passage (1852-53) follows. In 1.1.5 he is in Elias's lodging at San Francisco in January 1852 (the-firehouse)."
 
 [[pin]]
+person = "CT-HECO"
+when = "1853"
+at = ["Carquinez"]
+source = "L435 (shelter in Elias's household; some castaways home through Naha, 1852-53); the author's review of chapter 26 r2, 22 December 2026"
+note = "Pacifica's Hikozō does not sail with the others; he goes up to the Carquinez works with Elias, the school by day and the press after it (26-the-register, the-first-clause)."
+
+[[pin]]
 person = "CT-SHERMAN"
 when = "1853-10/1857-05"
 at = ["San Francisco", "Rincon"]

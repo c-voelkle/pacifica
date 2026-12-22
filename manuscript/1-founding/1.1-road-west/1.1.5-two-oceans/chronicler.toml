@@ -36,7 +36,7 @@ job = "essay"
 question = "Why does the founder of New Helvetia get a half-Life with no Comparison, when he was the first man in California to take the boy in?"
 lens = "internal-contradictions"
 foil = "A rival's Life, set beside the founder's in the Plutarchan way."
-docs = ["register-rulings-1852", "soscol-act", "sutter-reminiscence", "sutter-petitions"]
+docs = ["register-rulings-1852", "soscol-act", "sutter-reminiscence", "sutter-petitions", "bondholders-minute-1848"]
 background = ["vallejo-later-papers"]
 collision = "The register's ruling confirms his fort and voids his larger grant in one page; the Assembly settles Vallejo's Soscol by an act and gives Sutter none; Sutter's own sentence calls it a godfather's revenge by statute, and the petitions ask the same thing every session until 1880."
 linger = "The petition of 1880, the same request in a shakier hand."
@@ -49,7 +49,7 @@ silences = []
 frame = false
 stops_on = "The last petition, of 1880, on the shelf the length of a wall."
 exemplars = ["the-gazette"]
-note = "C2, an essay (brief §8; CR-110 A1.3–A1.5). The archive slot (G1): the petitions' shelf is the archive's scale as evidence, the one place in 1.1.5 where 'in this archive' may be used. No Comparison; the closing contrast of account and credit (CR-110 A1.4) does not fit, since the Republic was the one mortgaged, and the Chronicler lets the misfit stand without comment: the reader knows whose Republic was mortgaged (A1.4; r2, Pass A). He declines to choose by not choosing, and does not say so (r2, Pass B)."
+note = "C2, an essay (brief §8; CR-110 A1.3–A1.5). The archive slot (G1): the petitions' shelf is the archive's scale as evidence, the one place in 1.1.5 where 'in this archive' may be used. No Comparison; the closing contrast of account and credit (CR-110 A1.4) does not fit, since the Republic was the one mortgaged, and the Chronicler lets the misfit stand: one dry sentence after the contrast, from the bondholders' minute, puts the Republic in London's books, and he does not explain it (A1.4; r3, the author's review overruling Pass A's cut). He declines to choose by not choosing, and does not say so (r2, Pass B)."
 
 [card.the-handbills]
 job = "compression"
