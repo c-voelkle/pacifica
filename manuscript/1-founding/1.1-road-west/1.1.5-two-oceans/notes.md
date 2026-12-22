@@ -180,3 +180,9 @@ r1 drafted to the stubs, then the three fresh-context reviewers (Pass A with Vic
 - **Invented:** the pears of San Juan and the old father; the clause's terms (two days, Lahaina); the officer's book. The French landing of 1849, her father at the fort and the broken calabashes are history's.
 - **Lengths:** both run past the +20% band (about 1,480 against 1,200; about 1,290 against 1,000).
 - Reading copy r2 for the author (G3): https://claude.ai/artifact/SsKbsTHvusgLWNsPtJ7C6K (doc f8c2b903-885f).
+
+### Chapter 27, r2 → r3: the author's review (22 December 2026, 18:58)
+
+- Elias's paused pencil is only what Victoria can see: "he stared at what he had written, his face gone still".
+- "men whose children Don Juan had held" (the pronoun jumped from Elias to Alvarado); "The men Alvarado had signed for" just before it, so the name does not repeat.
+- "the American fire companies"; "any banking house", so that "the houses at noon" is clear. The parade is history's (Sherman, Memoirs V) and is kept on purpose as a sign of how American the city still is.

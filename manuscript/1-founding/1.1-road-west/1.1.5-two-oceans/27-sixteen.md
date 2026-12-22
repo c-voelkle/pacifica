@@ -4,7 +4,7 @@ synopsis = """In San Francisco with a Hawaiian mission, Victoria turns sixteen i
 turn = """The woman who will tell him no arrives, and the godfather he never told no is ruined by his rule."""
 canon = ["CR-027", "CR-108", "CR-109", "CR-111", "CR-112"]
 mode = "pov"
-draft = "r2"
+draft = "r3"
 mode_note = "Victoria's first chapter opens on her, with no Chronicler before her; Elias's panic follows in his POV, the price of a proof without a crowd."
 +++
 
@@ -70,7 +70,7 @@ The Superintendent said nothing. He had put his elbows on his knees and the lamp
 
 He did not answer at once, and she let the silence lie, and saw that ʻĪʻī had opened his eyes. Then the Superintendent put his hand inside his coat and brought out a pocketbook and the stub of a pencil, and turned on the stool to get the lamp on the page.
 
-"It isn't in there," he said, writing. "You're right. It ought to have been the first line." The pencil stopped, and for a moment he looked at what he had written as if somebody else had said it to him once, in another place. Then he went on. "How long does she have, once he's asked her to go?"
+"It isn't in there," he said, writing. "You're right. It ought to have been the first line." The pencil stopped, and for a moment he stared at what he had written, his face gone still. Then he went on. "How long does she have, once he's asked her to go?"
 
 "A day."
 
@@ -130,13 +130,13 @@ Kohler had ruled the sheet himself and written it out in his own hand, not a cle
 
 "That's everybody," Kohler said. "Every man who's signed the back of another man's note, and we won't take his name for it any more. The examiners went through it twice. I went through it once."
 
-It had begun with the February steamer, and a passenger shouting from her rail that Page & Bacon had failed in the East. Their San Francisco house was the biggest bank in the city, and on Washington's Birthday, with the fire companies parading under its windows, it had put a printed slip on the door to say that it was closed for a short time, for want of coin. After that everyone who had money in any bank wanted it out the same day. The Superintendency would lend on the paper of any house its examiners found sound, and to find a house sound they had to say whose name made a note good, and so, in the end, whose did not.
+It had begun with the February steamer, and a passenger shouting from her rail that Page & Bacon had failed in the East. Their San Francisco house was the biggest bank in the city, and on Washington's Birthday, with the American fire companies parading under its windows, it had put a printed slip on the door to say that it was closed for a short time, for want of coin. After that everyone who had money in any bank wanted it out the same day. The Superintendency would lend on the paper of any banking house its examiners found sound, and to find a house sound they had to say whose name made a note good, and so, in the end, whose did not.
 
 "And the houses we've carried?" Elias said.
 
 "Holding." Kohler rubbed his jaw. "I stood behind the counter at Lucas, Turner on Friday to see it. A Welshman comes in with mud on him to the thighs, he's walked in from God knows where, and he puts his book down and says is it true that Thorne's behind this bank. I say the Republic is, it's in the gazette. He says all right, and picks up his book and goes." He shook his head. "Forty like that, by dinner. Not one of them ever laid eyes on you."
 
-Elias had gone back to the top of the sheet. *Juan B. Alvarado.* It stood there as it might have on a proclamation. There was a column for the amount and a column for the notes, and against the other names the second column had a figure in it, and against that one Kohler had written *see over*. Elias turned the sheet. The men Don Juan had signed for ran down the back to the foot, a dry-goods man, a livery stable, two brothers with a brickyard, a hotel. He knew some of them, and he knew what they were, which was compadres and godsons, men whose children he had held over the font, or who had been held there themselves, grown men with wet hair, in order to marry somebody's daughter.
+Elias had gone back to the top of the sheet. *Juan B. Alvarado.* It stood there as it might have on a proclamation. There was a column for the amount and a column for the notes, and against the other names the second column had a figure in it, and against that one Kohler had written *see over*. Elias turned the sheet. The men Alvarado had signed for ran down the back to the foot, a dry-goods man, a livery stable, two brothers with a brickyard, a hotel. He knew some of them, and he knew what they were, which was compadres and godsons, men whose children Don Juan had held over the font, or who had been held there themselves, grown men with wet hair, in order to marry somebody's daughter.
 
 "Half of those can't pay," Kohler said. "So the holders come to him for it. The day this goes round they'll all come." He looked at his hat. "There's a sitting this morning, and he's on the Council. I could find I'd left the sheet on the boat. Till tomorrow, say."
 
