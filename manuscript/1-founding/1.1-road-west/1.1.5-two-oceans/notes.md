@@ -256,3 +256,11 @@ B2 was run with `--window 6`.
 ### Chapter 29, r2 → r3: the author's outside review (23 December 2026, 11:54)
 
 - The password is the river men's joke, not a precaution: Elias notes that every spy in San Francisco could have read it. The firemen cross on a bay schooner, not a lighter. "Seven months later" is "The next spring" ("late in 1855" to May 1856), and "by that spring" below it "by then". "Scannell's?" kept, as the review advised.
+
+### Chapter 28, r5 → r6: B1 and B2 on the chapter with its two new passages (23 December 2026, asked for by the author)
+
+- **Both readers:** no canon breach, no point-of-view leak, both scenes placed by their first sentence. B2: "the warmest chapter in some time"; lands on "It came to his belt."
+- **Contradictions mended:** Lot is absent, so the chiefs had not "all come"; the big house is for company *now*; the chart is held by one hand, so the other can move; the gray's head was under water at belt depth; the road at Kalihi runs above the wash, since Elias will not put a mount into water; the wind comes across the road.
+- **Bridged:** July is named on the first page; from May he waited for the chiefs of the other islands; he had not liked to be seen riding out to look at the lochs. Elias looks back once at the empty houses.
+- **Cut (research on show, stacked similes):** the one algaroba's history, the numbered pieces from Boston, half of the French king, the bent coconuts, the cattle; the deck, the feathers, the bowl, the straws, and the guest's glass, which was Victoria's kind of simile and not his.
+- **Left for the author, in passages he has approved:** ʻĪʻī's "did not trust his English in front of strangers", word for word from chapter 27; "There is no water there that is only water"; whether she minds that he asks it in the room; Alvarado's letter, which the chapter does not touch.
