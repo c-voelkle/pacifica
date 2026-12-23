@@ -5,7 +5,8 @@ turn = """The shogunate's men read the gap aloud for themselves, and she alters 
 canon = ["CR-027", "CR-088", "CR-099", "CR-107", "CR-108"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one night, no listener, no knowledge after June 1858; not a document the Chronicler holds. Quotation marks are English only; Japanese is reported speech (hisa.md)."
-draft = "r6"
+draft = "r7"
+locked = 2026-12-23
 +++
 
 § the-koban · hisa · 1858-06
@@ -22,12 +23,12 @@ build: Enters on the gate's list, which has no place for a woman. Particulars: t
 unsaid: that she minded whose fire it was said to be
 plants: the-interpreter
 note: Pays off `hisas-name`, planted in 1.1.5's `rincon-hill`; the field is added when 1.1.5 is on `main`. The same night as the last long entry of `the-edo-report` (chapter 31). The undeclared gap is the good fire; the declared ones are the furnace man's remark and the Dutch glass. The burned fingers are the white mark of `kawaiahao` and `nuuanu`. Kiyoshi is not hinted at (Q12). Length waived for this unit (author, 23 December 2026, 15:16; notes.md).
-status: drafted
+status: locked
 -->
 
 *Naha*, the man at the mint's gate wrote, for the sixth evening, and then he held his brush over the list in the same doubt as before. There was no place on it for a woman, so I was not down as one. Naha was a port in the Ryukyu islands, which had a king of their own, and a woman from there was a foreigner of no importance. I had spent nine days of my life in it, the time it took to be hired there as an interpreter.
 
-I came from Kagoshima, the castle town of Satsuma, at the far southern end of the country, a long way from Edo and not fond of the shogun. Only the shogun might deal with foreigners. A lord who did it for himself could get guns and ships from them, then need not be anybody's subject, which was treason. The lord of Satsuma had done it for years. California had sent him men who could build steam engines, so he wanted it to have its treaty, to bring more. The shogun's interpreters had only Dutch. The Californians had no one. So he lent them me, telling nobody in Edo.
+I came from Kagoshima, the castle town of Satsuma, at the far southern end of the country, a long way from Edo and not fond of the shogun. Only the shogun might deal with foreigners. A lord who did it for himself could get guns and ships from them, and then need not be anybody's subject, which was treason. The lord of Satsuma had done it for years. California had sent him men who could build steam engines, so he wanted it to have its treaty, to bring more. The shogun's interpreters had only Dutch. The Californians had no one. So he lent them me, telling nobody in Edo.
 
 Every word between the shogun's men and the foreigner went through my mouth, and they did not know whose mouth it was. If that list had ever said Kagoshima, they would have had Satsuma's spy sitting at the shogun's own table. It would have been the end of his house, and of me.
 
@@ -67,7 +68,7 @@ The koban was weighed. It was too much for one cup and would have to be cut, whi
 
 The pieces went into four cups, with lead and more than their weight of silver, and then there was only the heat to see to. Past red there was a heat at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I put up my hand Gonji gave it air, when I put it down he stopped, and after a time he was not looking at my hand. The cups would have to come out by degrees. If the cold came at them all at once the silver spat, and the gold was lost with it.
 
-Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room for one. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night Gonji had set down the last cup and was turning from the oven when his foot slipped where the rain had blown in, and the empty tongs came round at my face, still hot from the oven. Mr. Thorne put up the back of his hand and stopped them. The iron left a bar across two of his fingers, as straight as if it had been ruled. Ogura wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true, and I put that across.
+Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room for one. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night Gonji had set down the last cup and was turning from the oven when his foot slipped where the rain had blown in, and the empty tongs came round at my face, still hot from the fire. Mr. Thorne put up the back of his hand and stopped them. The iron left a bar across two of his fingers, as straight as if it had been ruled. Ogura wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true, and I put that across.
 
 Since then I had looked at that hand whenever there was something to wait for, and at a furnace there always was. It was long, and most of the length was in the fingers. The wrist was square. The thumb stood off from it at a wide angle, and when he closed it on a pen or a cup you could see each cord under the skin go to its own finger. The veins crossed over the cords, a pale blue, and in the heat they stood up. There was ink in the side of the middle one that did not wash out. It was better made than it needed to be.
 

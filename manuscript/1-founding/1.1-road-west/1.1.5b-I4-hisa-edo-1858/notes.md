@@ -36,7 +36,7 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 ## G1 and the length (23 December 2026, 15:16)
 
 - **The author, asked to approve the brief and start the draft,** answered with the plan for the draft: "Try to aim for ~2,000–2,200 words, single night scene." He names the acid in the Satsuma flask, the four bu and then eight more, the book, Manjirō, her refusal of her name, the charcoal and the undeclared gap. Taken as **G1 passed**, all recommendations, Q2's rule about the fire and Q15's burn included.
-- **WAIVER (author): length.** I-4 alone may run to about 2,000–2,200 words. CR-107 R3's 800–1,500 stands for every other interchapter, and nothing in `cast.toml` or CR-107 changes. The extra 600–800 words go to physical work, waiting and silence, never to decorative atmosphere:
+- **WAIVER (author): length.** I-4 alone may run to about 3,000 words (first set at 2,000–2,200; 2,600 approved at 17:36; about 3,000 at 23:10, the record's `target`). CR-107 R3's 800–1,500 stands for every other interchapter, and nothing in `cast.toml` or CR-107 changes. The extra 600–800 words go to physical work, waiting and silence, never to decorative atmosphere:
   - beats 3–5, +250–300: the fire, the heat, the acid, the laying down of four bu and then eight more, in real time;
   - beat 7, +250–350, to about 600–650: unhurried room for the book, Manjirō and her refusal;
   - about +100 between the laying of the fire (beat 1) and "He says it is a good fire" (beat 6), so that the gap is quieter.
@@ -102,3 +102,12 @@ Worked in the r4 reading copy, comment by comment; the doc's text is now the man
 - **The burn:** the tongs are "still hot from the oven", not red (red iron would have done far worse, and Ogura's question would be too mild); Gonji slips "where the rain had blown in", so that he stays competent.
 - **Precision:** "The gold came out brown", not "They"; under Mr. Thorne's English "my one word was lost in them", since "only the first of them" made hers sound English.
 - **Checks:** all bands pass; "and" is back to 33.2.
+
+## The lock (23 December 2026)
+
+- **23:10, the author,** asked whether to make two last fixes and lock: "Yes please make those two fixes", with the waiver line to say about 3,000 words "before lock". Done: "and then need not be anybody's subject"; the tongs "still hot from the fire" ("oven" stood twice in the sentence). The two "and" trims he offered as optional were not needed.
+- **Locked** at r7: `locked = 2026-12-23`, the record's status `locked`.
+- **Checks:** every voice band passes ("and" 33.5); outline and canon lint clean; `preflight.py --draft` clean on the amendment.
+- **Canon amendment:** `book-agent/revision/CR-108-R12.md`, drafted, not integrated. R11 stays section 1.1.5's.
+
+**Resume here:** a fresh-context review of `CR-108-R12`, the author's answers to D-1 to D-3, then the integration. `hisas-name` goes into the record's `pays-off` once 1.1.5 is on `main`.
