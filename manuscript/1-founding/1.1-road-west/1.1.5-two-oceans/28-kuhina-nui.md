@@ -4,32 +4,50 @@ synopsis = """Kuhina Nui at sixteen, Victoria presides over the treaty: reciproc
 turn = """Someone with power tells him no across a table and makes it stand, and the one man who laughs at him wants nothing."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-112"]
 mode = "pov"
-draft = "r4"
+draft = "r5"
 mode_note = "No Chronicler: Victoria's refusal and Elias's fall in the stream, the two sides of Honolulu in 1855. The First Ministry comes after the treaty (L530, 'the next stage') and opens chapter 29 with the rising (G2, fourth outside review)."
 +++
 
 § puuloa · victoria · 1855-05/1855-07
 <!--
-where: the Privy Council's room, Honolulu
+where: the palace yard and the Privy Council's room, Honolulu
 present: CT-KAIULANI, CT-ELIAS, CT-WYLLIE, CT-ALEXANDER, John Papa ʻĪʻī, her guardian, the chiefs of the Privy Council (one, tattooed, dozes till Puʻuloa is named)
 mentioned: CT-LOT
 turn: She refuses him Puʻuloa across the table, and he accepts it, and both know what it cost him.
 synopsis: Victoria presides over the Privy Council as Kuhina Nui, and no public paper is valid without her signature. The Republic's treaty, brought by its Superintendent at the head of its envoys, is reciprocity and a coaling station, and she grants both. Then he asks for Puʻuloa, and she refuses: the lochs belong to their lands, and the fish inside the reef belong to the land. He accepts it, and she sees what it costs him.
 reveals: institutions: the Kuhina Nui's signature makes the kingdom's treaty, and she withholds it from the lochs
-build: Enters on the pen in her hand over the coaling article. Particulars: the old chief waking at "Puʻuloa"; Wyllie's paper; the sound of the surf through the shutters. Stops mid-motion on her pen going back to the coaling article, after his acceptance, before anyone speaks.
+build: Enters on the grass between her father's house and the council (r5, the author's request, 23 December: the town and yard through her eyes); the petitioners, the tomb, the step, the king of France, Thorne's hand on the coral; then the pen in her hand over the coaling article. Particulars: the old chief waking at "Puʻuloa"; Wyllie's paper; the sound of the surf through the shutters. Stops mid-motion on her pen going back to the coaling article, after his acceptance, before anyone speaks.
 unsaid: that she likes him for accepting it
 weight: set-piece
-target: 1200
+target: 2100
 pays-off: mahele-mirror
 note: L420; CR-027. G1 Q2: `mahele-mirror` pays off here, the man who built a register meeting a kingdom whose land law refuses him (`lots-ride`, "Everybody knows where it is"). In her narration Puʻuloa; in Elias's and Wyllie's mouths "the Pearl River" (§7; Stage 3 confirms the period's English). He is "Thorne" from this table in her narration (§7). The treaty's date to Stage 3. 'Since Santa Barbara nobody with power has told him no across a table and made it stand' (L420) is the chapter's, not her POV's: she does not know Santa Barbara. Stage 3 (research.md): "the Pearl Lochs" is also period English. The council sits in Hale Aliʻi, the coral house her father began for her in 1844, which the king bought from her in 1845 (author, 22 December, on the outside review: carry the discovery). She never says so, and the narration need not.
 status: drafted
 -->
 
-A drop had gathered at the nib, so Victoria touched it off against the rim of the well and asked Mr. Wyllie to read her the coaling article once more.
+There was only the grass to cross between her father's house and the council, and Victoria had never yet crossed it in less than half an hour.
+
+She had set out early for that reason. The trade wind had got up with the sun and was coming down cool off the mountains, with a little rain in it that fell out of a clear sky and was gone before it could wet anyone, and the whole yard smelled of it, and of the cookhouses, where they had opened the ovens. Strangers asked at the gate for the palace, and then stood inside looking about for it. It was a village, with a wall round it and two soldiers in white trousers. There was one large house in the middle with a veranda to it, which was for company, and in which nobody slept, and all about it under the trees stood the small ones where people lived: the king's cottage, with the blinds still down, and her cousin Keoni Ana's, and the long thatched houses of everybody who belonged to them, with the mats hung out to air and babies on the steps. One had only to see whose door was nearest to whose to know who their grandmothers had been. She had tried at school to explain this to Mrs. Cooke, who had very kindly drawn a plan.
+
+The people who wanted her were sitting along the path, and had been there since before it was light. They had come in from the country with something in their hands, so as not to come with nothing, a fowl with its feet tied, a fish in a green leaf, and they did not get up when she came, since that would have been to stand higher than she did. An old man had a paper for his taro land with her uncle's name on it, and wished to know whether it was still good now that her uncle was dead. She read it through to the end, because he was watching her to see that she did, and told him that it was good, and that her brother would say so too, and he folded it up again into a piece of bark cloth, and that into another. A woman from Waikīkī had a son in the fort for racing his horse down King Street on the Sabbath.
+
+"Did he win?" said Victoria.
+
+The woman looked at the ground. He had won, she said, by the length of the horse.
+
+"I will speak to my father," said Victoria, who had charge of a good many things, but not of the fort; and one of her women, behind her, took the fowl.
+
+She did not go in yet. She went on past the big house, as she did every morning, to where the kou trees were, very old and dark, dropping their orange flowers on the grass, and her women stopped a little way back. It was a small white house of coral with a door in it and no window. Her mother had lain in it since before Victoria could sit up, and her uncle since January, when they had carried him across from the big house under the feather standards, with the guns going from Punchbowl a minute apart, and people wailing on the roofs. The wreaths from that time had gone brown. There was a new one on the step, of maile, still wet, and nobody would ever tell her who had walked up into the mountains in the dark to get it. She did not pray. She told them what there was before the council that day, as she would have told any of her elders who had asked it over breakfast. It was timber and flour, and coal for ships, and the ships were to stay two days. There was nothing in it, she told them, that they would mind.
+
+Then she came back. The top step of the big house was a hand higher than the others. She had fallen over it when she was five and the paint was wet, running in to see the rooms, and her father had picked her up and said that he would have it altered before she came to live there. She took it now without looking. In the front room, in a gilt frame that twelve French sailors had been wanted to carry, hung the king of France, whom she had stood on those steps to receive when she was nine, with a band and twenty-one guns, and who had been turned out of his own palace, as they learned in the summer, within a fortnight of his coming to live in this one. He was very well painted. No one had liked to take him down.
+
+The Superintendent was early too. She saw him through the farther door, by himself on the veranda in his black coat, with a roll of paper under one arm. He had laid his other hand flat against the wall of the house, where two blocks of the coral met, and was feeling along the joint with his thumb to find how it was done. Then he saw her there, and took his hand away and put it behind him, exactly as if it had been a cake.
+
+By eleven the chiefs had all come, and the prayer was over, and they had got as far as the coal. A drop had gathered at the nib of her pen, so Victoria touched it off against the rim of the well and asked Mr. Wyllie to read her the coaling article once more.
 
 He read it standing, as he read everything. The foreign minister was a Scotsman who had put in at the islands on his way home and stayed to give them a foreign office. California might have ground on the harbor at Honolulu to keep coal on, and a shed, and a wharf to bring it over. The ground would be the king's still, and pay him rent. Above it stood the goods that were to pass free between the two countries, a long column of them, sugar and coffee and arrowroot going one way and flour and timber and staves the other, and above those, first of all, stood an article that was two lines long. The ship comes when the king asks, and goes when he asks, and has two days, and may water at Lahaina. No venture is licensed to the islands without his leave.
 
-The Superintendent had said that she should have it by the spring, and it had come in the March packet, with the coal and the staves added under it, and in May he had followed it out himself. She had gone over her article with a ruler to find what had been changed, and nothing had. He had been right about the American paper, which nobody had signed, and wrong about the king. The king who was to have signed this one was under the trees across the grass, in the coral tomb with her mother, and it was her brother Alexander who sat at the head of the table, turning a ring. She had been Kuhina Nui since the week they buried her uncle. At sixteen she sat at the king's right hand and kept the council's order, and no paper of the kingdom's was good for anything until she had put her name under his.
+The Superintendent had said that she should have it by the spring, and it had come in the March packet, with the coal and the staves added under it, and in May he had followed it out himself. She had gone over her article with a ruler to find what had been changed, and nothing had. He had been right about the American paper, which nobody had signed, and wrong about the king. The king who was to have signed this one was across the grass with her mother, and it was her brother Alexander who sat at the head of the table, turning a ring. She had been Kuhina Nui since the week they buried her uncle. At sixteen she sat at the king's right hand and kept the council's order, and no paper of the kingdom's was good for anything until she had put her name under his.
 
 "That is what we agreed," she said. "I will sign that."
 

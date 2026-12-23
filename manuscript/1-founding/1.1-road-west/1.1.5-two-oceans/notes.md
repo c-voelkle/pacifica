@@ -248,3 +248,7 @@ B2 was run with `--window 6`.
 - The third stream is Kalauao, the land he lost with his finger in `puuloa`; the narration does not say so.
 - The rain that lives at the head of Nuʻuanu is planted for `nuuanu` (chapter 31).
 - Length: about 2,450 words against 1,010 in r3; target reset. No fresh-context review has been run on r4.
+
+### Chapter 28, r4 → r5: the author's request (23 December 2026, 07:06)
+
+- `puuloa` opens with Victoria crossing the palace yard, about 850 words before the coaling article; the council itself is unchanged but for the tomb's clause, which the crossing now carries. She tells her dead that there is nothing in the paper they would mind (Puʻuloa is not in it). The step carries the discovery that the house was built for her. The roll under his arm is planted. No fresh-context review has been run on r4 or r5.
