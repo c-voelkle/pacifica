@@ -4,7 +4,7 @@ synopsis = """A Japanese watcher's report records the Californian mission at Edo
 turn = """He has both oceans now, and across each of them something he cannot say."""
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
-draft = "r2"
+draft = "r3"
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
 
@@ -28,11 +28,11 @@ status: drafted
 
 "Hour of the Dog, light rain, new ink." The man who wrote that was a watcher of the shogunate's inspectorate, set in the spring of 1858 over the lodging of the Californian mission at Edo. He began every entry so, with the hour, the weather and the state of his ink, I suppose because his superiors, if they found a line that they did not like, would ask him whether he had been able to see what he was writing. I read him in a diplomatic transcript, some hundreds of entries long. He gives the mission's names in the order of their going through the gate, and the dishes that were sent back, and in a hand that the transcriber calls small and without character he sets down what everyone said, or that he had not been near enough to hear it.
 
-The Confederation had sent its Chancellor in person for a treaty of its own, and it was a bad season to be seen talking to one. The American, Harris, was pressing for his, with the news of British and French fleets in China behind him. The minister who had gone up to Kyoto for the Emperor's leave to sign it came back in the first days of June without it, and two days later Ii Naosuke was made Tairō, chief minister over all the rest, and from about that week the watcher's entries get shorter. He stops saying that he did not hear and says that nothing was said.
+The Confederation had sent its Chancellor in person for a treaty of its own, and it was a bad season to be seen talking to one. The American, Harris, was pressing for his, with the news of British and French fleets in China behind him. The minister who had gone up to Kyoto for the Emperor's leave to sign it came back in the first days of June without it, and three days later Ii Naosuke was made Tairō, chief minister over all the rest, and from about that week the watcher's entries get shorter. He stops saying that he did not hear and says that nothing was said.
 
 The matter between the two governments was coin. In Japan five parts of silver bought one of gold, and nearly everywhere else it took fifteen, so that any foreigner who might change his dollars weight for weight could carry the country's gold off in a season and be paid for doing it. The mission said so, with figures, and the shogunate's officials, who did not believe the figures, answered with memoranda in Dutch, that being the language which both sides had somebody to read. The Chancellor would not answer the memoranda. He asked instead for the use of the mint's own furnace, after dark, when the day's work was off it, and that the mint's own men should do the weighing.
 
-The entries for those nights are the longest he wrote. The furnace was lit at the hour of the Dog and drawn at the Tiger, and coins of both countries went into it, and beads came out of it, and the mint's men weighed the beads, and weighed them again. The mission's English interpreter was there each time, and stands on the list at the gate as hired at Naha. The Dutch interpreters had complained of that English, he says, because they could not place it; it was exact, and there was no missionary in it. He notes that the interpreter judged the heat, and took up the tongs without asking the mint-master's leave. He notes who came in and who went out, and at what hour.
+The entries for those nights are the longest he wrote. The furnace was lit at the hour of the Dog and drawn at the Tiger, and coins of both countries went into it, and beads came out of it, and the mint's men weighed the beads, and weighed them again. The mission's English interpreter was there each time, and stands on the list at the gate as hired at Naha. The Dutch interpreters had complained of that English, he says, because they could not place it; it was exact, and there was no missionary in it. He notes that the interpreter took up the tongs without asking the mint-master's leave. He notes who came in and who went out, and at what hour.
 
 What the weighing bought may be read in the treaty, and Harris's, signed the same summer, may be laid beside it. His exchanges coin against coin, and the first of the Californian articles leaves it to the assay. His gives American residents their own consul for a judge, with no date to end it; the Californian sits a Japanese president between two judges, one of each nation, until a day in 1870 that is named, after which there is to be no such court at all. By the other two California gives up any mission under a treaty's protection, and undertakes to teach its shipwrights' trade and to be taught.
 
@@ -70,11 +70,11 @@ She could see him, standing at the front beside Lot, with his hat in his hand, f
 
 Alexander put her hand into his. It was dry and warm, and it did not close until hers did.
 
-Mr. Clark, the pastor, had begun to read, in Hawaiian, in his good New England voice. The murmur sank down pew by pew and stopped, and the old woman on the aisle, who had come to the end and taken her finger from the fan, turned her head with great politeness toward the bridegroom, and waited for his.
+The murmur sank down pew by pew and stopped, and the old woman on the aisle, who had come to the end and taken her finger from the fan, turned her head with great politeness toward the bridegroom, and waited for his.
 
 He gave none. There was a cough, a long way back. Victoria saw him understand what the silence was, and look down once into the hat, and then up, and stand there in it before all of them, and not reach for anything to say.
 
-She made her answer loudly, when it came to her, so that they should hear it in the gallery.
+Then Mr. Clark, the pastor, opened his book and began to read, in Hawaiian, in his good New England voice, and when it came to her she made her answer loudly, so that they should hear it in the gallery.
 
 And then it was done, and Lot had struck him on the back, and the choir, which was crying, began. They went down between the people. She had walked in under the names of her lands and nobody was saying them now, they were all on their feet, and the doors at the end were being dragged open by four boys, and the noon came in along the floor as far as her shoes and then up over the two of them, white, so that she could not see anything beyond it, and they went out into it.
 
@@ -121,13 +121,13 @@ She waited. It was a thing that she did well. He was choosing where to begin, an
 
 "They all do. It was mine. I'd been home four days, and I wrote it." The wind took some of that, and he said it again. "It was the right advice. We couldn't have held it, and I'd give it again. But you ought to know whose it was."
 
-The rain had got inside her collar. She found that she was looking at his hand, at the two white marks.
+The rain had got inside her collar. She found that she was looking at his hand, at the white mark across the fingers.
 
 "That is one," she said.
 
 "The schooner that took the Americans out there, to claim it for Washington. The *Palestine.* She cleared from San Francisco in the winter, with a license, and it was ours. The Republic's. It was on the form I drew. She'd put down guano, and her owners, and there's a line for where she's bound, and it said, *the Pacific,* and a clerk stamped it." He stopped, and wiped his face, which did no good. "You gave me that clause, the first night I ever talked to you. No license for the islands without the king's leave. I had it cut into the plate. And I never thought to tell them that a rock was an island."
 
-It was what she had been afraid of since she was fifteen, and here it was, and it was a clerk with a stamp. Nobody had meant it, and she thought of the American officer with his little book, who had been so sure; and the man in front of her was telling her a thing that he might have kept until he died, on the one road in the kingdom where nobody could have overheard it, with his face held quite still, as one holds it for the surgeon. He had left off, and the wind had not.
+It was what she had been afraid of since she was fifteen, and here it was, and it was a clerk with a stamp. Nobody had meant it, and she thought of the French officer with his little book, who had been so sure; and the man in front of her was telling her a thing that he might have kept until he died, on the one road in the kingdom where nobody could have overheard it, with his face held quite still, as one holds it for the surgeon. He had left off, and the wind had not.
 
 "Why do you tell me?" said Victoria.
 
