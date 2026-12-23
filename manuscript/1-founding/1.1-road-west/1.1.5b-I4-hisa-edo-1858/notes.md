@@ -20,3 +20,6 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - **Kiyoshi.** 1.1.5's brief says I-4 has "yet to reveal" him; the skeleton gives that to I-9. Brief Q12.
   - **Acid-proof glass** was ordered at the Shūseikan in 1856, in a record printed by Kuroda Seiki in 1905. It carries the skeleton's aspect line. Brief Q7.
 - **Brief:** `brief.md`, fourteen open questions, the proposed record (§7), one new thread (`the-interpreter`); branch `manuscript/I-4-brief`.
+- **G1 doc:** "Pacifica I-4 · G1 · Uehara Hisa, Edo, June 1858", https://claude.ai/artifact/2QMiRxmP1ChXKPgomS8hBw: the questions first, then the beats, the arithmetic of the coins, the record and Stage 3's list. The voice sheet's reading copy: https://claude.ai/artifact/NmPALrvV3V7koFLUGNT3dN.
+
+**Resume here:** G1. The author decides Q1 to Q14; Q8 also needs his word for chapter 31 before 1.1.5 locks.
