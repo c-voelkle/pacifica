@@ -264,3 +264,7 @@ B2 was run with `--window 6`.
 - **Bridged:** July is named on the first page; from May he waited for the chiefs of the other islands; he had not liked to be seen riding out to look at the lochs. Elias looks back once at the empty houses.
 - **Cut (research on show, stacked similes):** the one algaroba's history, the numbered pieces from Boston, half of the French king, the bent coconuts, the cattle; the deck, the feathers, the bowl, the straws, and the guest's glass, which was Victoria's kind of simile and not his.
 - **Left for the author, in passages he has approved:** ʻĪʻī's "did not trust his English in front of strangers", word for word from chapter 27; "There is no water there that is only water"; whether she minds that he asks it in the room; Alvarado's letter, which the chapter does not touch.
+
+### Chapter 28, r6 → r7: three of the four points left open (the author, 23 December 2026, 12:00)
+
+- ʻĪʻī's English is reworded, so chapter 27's phrase stands once. Victoria notices that he kept the harbor for the full council, and that he thinks it honest. At Moanalua an old man pats the gray twice and offers food (Alvarado's hand and his "always a place laid", chapter 27); neither Elias nor the narration names him. "There is no water there that is only water" stays.

@@ -4,7 +4,7 @@ synopsis = """Kuhina Nui at sixteen, Victoria presides over the treaty: reciproc
 turn = """Someone with power tells him no across a table and makes it stand, and the one man who laughs at him wants nothing."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-112"]
 mode = "pov"
-draft = "r6"
+draft = "r7"
 mode_note = "No Chronicler: Victoria's refusal and Elias's fall in the stream, the two sides of Honolulu in 1855. The First Ministry comes after the treaty (L530, 'the next stage') and opens chapter 29 with the rising (G2, fourth outside review)."
 +++
 
@@ -57,13 +57,15 @@ Across from her Thorne had stood up. The roll of paper had been beside his chair
 
 "There's a thing that isn't in the draft," he said. "I wanted to ask it here and not put it in a letter."
 
+He had had two months in which to ask her, with nobody by but Mr. Wyllie, and he had kept it for the morning when all the chiefs would hear what she answered. She did not care for that. She could see that he thought it the honest way to do it.
+
 He laid the roll on the table and opened it, and held it open with an inkstand at one end and his left hand at the other. It was a chart. There was an American captain's name in the corner, and a date before she was at school, and somebody had been over it since in a finer pen. She saw the shore she knew, and the narrow place where the sea came in, and then the water opening out behind it.
 
 "The Pearl River," he said. "There's a bar across the mouth, and it can be cut. Behind that there's room for every ship your country and mine will ever own, and a yard on the shore to mend them in, and no wind can get at them. There isn't another harbor like it between here and China. I'd ask the kingdom for a lease of it. For as long as you like, at whatever rent you name, and the first ship we put in there would be there for you."
 
 He was not selling it, and she had been ready for a man who was selling. He looked down at the paper as he talked, and his hand went along the shore from place to place, here and here, and she understood that there were already sheds on it.
 
-ʻĪʻī gave it to the chiefs after him in Hawaiian. He did not trust his English in front of strangers, but he had no such trouble coming home from it, and he went sentence by sentence until he reached the name, and there he could not say the Pearl River, because in Hawaiian there was no such place.
+ʻĪʻī gave it to the chiefs after him in Hawaiian. He went into English carefully, as one goes into another person's house, but he had no trouble coming home from it, and he took it sentence by sentence until he reached the name, and there he could not say the Pearl River, because in Hawaiian there was no such place.
 
 "Puʻuloa," said ʻĪʻī.
 
@@ -148,7 +150,13 @@ There was water on both sides of the road, and all of it had been told where to 
 
 Elias thought of eleven pages that he had written on that subject, and of the men he had needed to make them stick, and he let the gray go on.
 
-After Kalihi, where the road ran just above the wash of the sea and the horses' feet rang on coral, there were old coconuts at Moanalua, and in the shade of them people sitting on mats, who wanted Lot to get down and eat. Then it climbed, and it was another island. The ground was red, and hard, and nothing stood on it but a long tawny grass, lying over in the wind, and a prickly white poppy. On the left was the mouth of an old fire, with a lake in the bottom, and all round the lake a rim that he took for sand, until he saw that men were raking it into heaps, and that it was salt. It got hot. The wind came across the road from the mountains, and he could smell the rain in it that was not going to reach them.
+After Kalihi, where the road ran just above the wash of the sea and the horses' feet rang on coral, there were old coconuts at Moanalua, and in the shade of them people sitting on mats, who wanted Lot to get down and eat. A stout old man with very white linen got up and came out to the gray, and patted it on the neck, twice, and said something to Elias, smiling, with his hand still there.
+
+"He says come down," said Lot. "He says that there is always food."
+
+"Tell him I've eaten," said Elias, who had not, and he found that he had taken up the rein.
+
+Then the road climbed, and it was another island. The ground was red, and hard, and nothing stood on it but a long tawny grass, lying over in the wind, and a prickly white poppy. On the left was the mouth of an old fire, with a lake in the bottom, and all round the lake a rim that he took for sand, until he saw that men were raking it into heaps, and that it was salt. It got hot. The wind came across the road from the mountains, and he could smell the rain in it that was not going to reach them.
 
 There were houses on the far slope, a dozen or so, by themselves, with bananas round them, and he had been looking at them for some time before he saw what it was. There was no smoke. The thatch had slid off the ridges and one could see through to the poles, and the bananas had come in at the doors.
 
