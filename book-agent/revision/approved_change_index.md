@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 121 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 122 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2126,6 +2126,24 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Whether Pruett knew of the back stair before August 1851, and whether he ever spoke of it (A4, D-6).
 - L366 states the deathbed wish as fact against L197 and CR-107 rule 3 (older than this CR).
 - When and where Hannah Thorne died, and why her letters never reached her son (for the 1863 brief).
+
+### CR-108-R12 — Interchapter I-4: Hisa's night in the shogun's mint, the burn and the unwritten name (1858)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The koban's night is the sixth; the mint's furnace man laid the first five fires, Hisa this one, which an official credits to the foreigner (A1; L441).
+- The koban's gold costs four silver bu in Edo and twelve at California's price (A2; L441).
+- Hisa's one word of Kagoshima speech is covered by Elias; what the watcher concluded stays open (A3; L441).
+- Elias's burn, a straight bar across the backs of two fingers, comes from hot tongs he stopped at Hisa's face; he says only that it was from the furnace (A4; L441).
+- His book of the assays names her only as 'the mission's interpreter' (A5; L441).
+- Elias does not ask the officials for Manjirō; he asks Hisa, alone (A6; L441).
+- Abe's quiet leave of 1854 and Hisa's word 'treason' both stand: the leave covered technical exchanges, not a treaty power or an interpreter placed under a false origin (D-1; L437).
+- hisa.toml is approved for 1858; I-9 and I-17 recalibrate (D-2). The length waiver is I-4's alone (D-3).
+
+**Still open:**
+- Whether Victoria ever learns whom the burn was for (A4).
+- What the watcher concluded (A3).
+- Who signed the Shimoda agreement of 1855 for Japan (older than this CR).
 
 ### Author-approved editorial safeguards
 

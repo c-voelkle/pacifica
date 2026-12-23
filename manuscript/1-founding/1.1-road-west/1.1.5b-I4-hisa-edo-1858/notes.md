@@ -110,4 +110,10 @@ Worked in the r4 reading copy, comment by comment; the doc's text is now the man
 - **Checks:** every voice band passes ("and" 33.5); outline and canon lint clean; `preflight.py --draft` clean on the amendment.
 - **Canon amendment:** `book-agent/revision/CR-108-R12.md`, drafted, not integrated. R11 stays section 1.1.5's.
 
-**Resume here:** a fresh-context review of `CR-108-R12`, the author's answers to D-1 to D-3, then the integration. `hisas-name` goes into the record's `pays-off` once 1.1.5 is on `main`.
+- **23:24, the author:** "I approve the three recommendations" (D-1 to D-3).
+- **Fresh-context review of `CR-108-R12`:** one blocking point. D-1's reasoning said that Abe's leave "covered machinists only" and "died with him"; L437 and L439 say more (technical exchanges, trainees, trade). Narrowed in revision 2; the recommendation, that both stand, is unchanged. Several absolutes softened: whether there were more nights, whether Victoria ever learns, "no paper of 1858".
+- **`CR-108-R12` integrated:** hidden notes at L437 and L441; Hisa and Elias in the character bible and registry; CR-107 noted; `hisa.toml` and `hisa.md` approved for 1858; the register entry.
+
+- **Checks:** `preflight.py --integration` 9 of 9.
+
+**Resume here:** I-4 is locked and integrated. Open on 1.1.5: at its lock, confirm the healed mark and the Manjirō sentence in chapter 31, and put `hisas-name` into this record's `pays-off` once it is on `main`. The branch `manuscript/I-4-brief` has no pull request yet.

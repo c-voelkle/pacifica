@@ -1,6 +1,6 @@
 # Uehara Hisa: her voice
 
-The voice sheet for Uehara Hisa (`CT-UEHARA-HISA`): her **spoken English** in I-4 and wherever others hear her, and her **first-person narration** in I-4 (Edo, 1858), I-9 (Kagoshima, 1877) and I-17 (Honolulu, 1907). The measured targets are in `hisa.toml`, which `voice_check.py` reads. Built 23 December 2026 at the author's request and **approved by him the same day** (14:29), after one outside review. The measured bands stay provisional until I-4's first draft, as Jessie's and Abigail's did until theirs.
+The voice sheet for Uehara Hisa (`CT-UEHARA-HISA`): her **spoken English** in I-4 and wherever others hear her, and her **first-person narration** in I-4 (Edo, 1858), I-9 (Kagoshima, 1877) and I-17 (Honolulu, 1907). The measured targets are in `hisa.toml`, which `voice_check.py` reads. Built 23 December 2026 at the author's request and **approved by him the same day** (14:29), after one outside review. The measured bands are approved for 1858 on the locked I-4 (`CR-108-R12` D-2); I-9 and I-17 recalibrate on their own drafts.
 
 Decided by the author on 23 December 2026: first person; what she speaks and what she thinks are two languages; a flaw on the scale of a deadly sin, which she never admits to herself or the reader; Kiyoshi grows up knowing whose son he is; envy, in the form of the name on the thing; the leaves put back in 1877; Kiyoshi told at six, and more than once; quotation marks for English only. Anything still marked *(proposed)* is open.
 
@@ -257,7 +257,7 @@ Measured with `voice_check.py`'s own function, with two measures added for her: 
 - Her sentence length is close to Caleb's (13–17). Person, eye and subject keep those two apart, not the numbers.
 - When a passage misses a band, the passage is rewritten and the band stays. That is how the passives in §3 were found: the first 1907 test had "I" at 78 per 1,000. A redraft of the 1877 test ran to 58 on "and", which is Abigail, and was cut to 27.
 - **The ceiling on "I, me, my" is close.** The tests together stand just under it. I-4's first draft will show whether 35 holds in a scene with this much talk or wants 36 or 37 (author, 23 December); it is not touched before then, and it is moved for the whole of I-4 or not at all.
-- The tests are short and mine. The bands are provisional until I-4's first draft.
+- The tests are short and mine. The bands are approved for 1858 on the locked I-4; I-9 and I-17 recalibrate on their own drafts.
 
 ## 9. Decided, and carried on
 
