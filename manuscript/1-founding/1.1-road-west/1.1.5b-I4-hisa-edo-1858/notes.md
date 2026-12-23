@@ -1,0 +1,22 @@
+# I-4 Uehara Hisa, Edo, June 1858: notes
+
+Decisions, waivers, review rounds and the lock log for this interchapter (`manuscript/PROCEDURE.md`, scaled as for I-1 and I-2).
+
+## Before Stage 1 (23 December 2026): the voice
+
+- **13:48, the author** supplied five books and a plan for Hisa's voice and asked for a judgment. **14:04:** first person; the language she speaks apart from the language she thinks in; a flaw on the scale of a deadly sin, never admitted; Kiyoshi grows up knowing; Jarves supplied; all corrections for I-4 agreed, the heading among them (the mint, June 1858, not Satsuma's residence).
+- **14:18:** an outside review of the voice sheet, applied. **14:29:** all four open decisions approved, with three small notes (the ceiling on "I, me, my"; Kiyoshi at Mare Island from 1872; one awkward line).
+- **Built:** `manuscript/style/voices/hisa.md`, `hisa.toml`; two first-person measures in `voice_check.py`.
+
+## Stage 1 (23 December 2026)
+
+- **Read for it:** L433, L439, L441, L443, L445, L1080; CR-027, CR-088 A1.2, CR-098, CR-099 A to D, CR-107 R3; the I-4, I-9 and I-17 stubs; I-1's and I-2's briefs; chapter 13 (`the-deed`) and 1.1.3's `research.md` on Mitchell; and, on `manuscript/1.1.5-brief` at `f2c2766`, chapters 26, 30 and 31, the card of `the-edo-report`, `research.md` and `notes.md`.
+- **Found:**
+  - **Manjirō.** CR-099 B (approved) has Elias not ask for him, to spare him the suspicion; chapter 31 (`kanrin-maru`) has him asked for by name every week. Brief Q8. For 1.1.5's G4 as well.
+  - **The fire's hour.** `the-edo-report` lights the furnace at the hour of the Dog. The voice sheet's 1858 test had it lit since noon; the test is corrected.
+  - **Her signature.** `rincon-hill` already has her name at the foot of a report, very small, where a translator need not put it. The voice sheet now builds on it, and so does brief Q1.
+  - **The date.** L441 (June) and L1080 (spring) agree for the week of 14 to 20 June. Brief Q11.
+  - **Silver.** Canon gives the Republic a gold coinage and no silver. Brief Q9.
+  - **Kiyoshi.** 1.1.5's brief says I-4 has "yet to reveal" him; the skeleton gives that to I-9. Brief Q12.
+  - **Acid-proof glass** was ordered at the Shūseikan in 1856, in a record printed by Kuroda Seiki in 1905. It carries the skeleton's aspect line. Brief Q7.
+- **Brief:** `brief.md`, fourteen open questions, the proposed record (§7), one new thread (`the-interpreter`); branch `manuscript/I-4-brief`.
