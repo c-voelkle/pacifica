@@ -4,7 +4,7 @@ synopsis = """A Japanese watcher's report records the Californian mission at Edo
 turn = """He has both oceans now, and across each of them something he cannot say."""
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
-draft = "r3"
+draft = "r4"
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
 
@@ -32,7 +32,7 @@ The Confederation had sent its Chancellor in person for a treaty of its own, and
 
 The matter between the two governments was coin. In Japan five parts of silver bought one of gold, and nearly everywhere else it took fifteen, so that any foreigner who might change his dollars weight for weight could carry the country's gold off in a season and be paid for doing it. The mission said so, with figures, and the shogunate's officials, who did not believe the figures, answered with memoranda in Dutch, that being the language which both sides had somebody to read. The Chancellor would not answer the memoranda. He asked instead for the use of the mint's own furnace, after dark, when the day's work was off it, and that the mint's own men should do the weighing.
 
-The entries for those nights are the longest he wrote. The furnace was lit at the hour of the Dog and drawn at the Tiger, and coins of both countries went into it, and beads came out of it, and the mint's men weighed the beads, and weighed them again. The mission's English interpreter was there each time, and stands on the list at the gate as hired at Naha. The Dutch interpreters had complained of that English, he says, because they could not place it; it was exact, and there was no missionary in it. He notes that the interpreter took up the tongs without asking the mint-master's leave. He notes who came in and who went out, and at what hour.
+The entries for those nights are the longest he wrote. The furnace was lit at the hour of the Dog and drawn at the Tiger, and coins of both countries went into it, and beads came out of it, and the mint's men weighed the beads, and weighed them again. The mission's English interpreter was there each time, and stands on the list at the gate as hired at Naha. The Dutch interpreters had complained of that English, he says, because they could not place it; it was exact, and there was no missionary in it. He notes that the interpreter judged the heat, and took up the tongs without asking the mint-master's leave. He notes who came in and who went out, and at what hour.
 
 What the weighing bought may be read in the treaty, and Harris's, signed the same summer, may be laid beside it. His exchanges coin against coin, and the first of the Californian articles leaves it to the assay. His gives American residents their own consul for a judge, with no date to end it; the Californian sits a Japanese president between two judges, one of each nation, until a day in 1870 that is named, after which there is to be no such court at all. By the other two California gives up any mission under a treaty's protection, and undertakes to teach its shipwrights' trade and to be taught.
 

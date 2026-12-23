@@ -278,3 +278,5 @@ B2 was run with `--window 6`.
 - **28:** the author's own edits from the reading copy: five paragraph breaks; Mrs. Cooke is "her old schoolmistress". One repair of mine: "for that reason" stood after "It was July", and now follows the half hour it refers to.
 - **30:** Hisa's report ends "The heat was judged by eye, which is not a measure" (the author's line), in place of "I was asked to write that it is known": self-contained, and no breach of the han's discipline.
 - **31:** the officer with the little book is French (chapter 27); one mark, not two, on his fingers; the silence comes before Mr. Clark begins to read; Ii is made Tairō three days after Hotta's return (20th to 23rd of the 4th month, 1 to 4 June; research.md corrected). "Judged the heat" is cut from the watcher's entry, since the interpreter's own report now says that judging by eye is no measure.
+
+- **Hisa's report again (12:35; ch. 30 r5, ch. 31 r4):** the author's new line, "The sand was washed twice, and the clay was not weighed before the firing", replaces the one about the heat: two facts and no maxim. With the maxim gone, the watcher's "judged the heat" is restored in chapter 31.
