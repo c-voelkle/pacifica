@@ -1,6 +1,6 @@
 # I-4 Uehara Hisa, Edo, June 1858: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter as for I-1 and I-2. **For G1.** Line numbers (`L441`) are `book-agent/revision/master_storyline.md` on `main` at `10cd0c1`. Section 1.1.5 is at G4 on `manuscript/1.1.5-brief` and is quoted from that branch at `f2c2766`; if a quoted line changes at its lock, this brief follows it.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter as for I-1 and I-2. **For G1.** Revised 23 December 2026 on an outside review the author forwarded (14:56) and on Stage 3's findings (`research.md`). Line numbers (`L441`) are `book-agent/revision/master_storyline.md` on `main` at `10cd0c1`. Section 1.1.5 is at G4 on `manuscript/1.1.5-brief` and is quoted from that branch at `f2c2766`; if a quoted line changes at its lock, this brief follows it.
 
 **The unit:** one scene, 800–1,500 words (CR-107 R3), one non-Core POV, headed by place and date; after 1.1.5 and before 1.2.1. It is the last page of Movement 1. **Form:** first person. **Length:** about 1,400 words, ceiling 1,500. **Weight:** set piece. The first of her three interchapters (I-4, I-9, I-17; her cap is three).
 
@@ -9,7 +9,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter as for I-1 and 
 | Stage | For I-4 | Gate |
 |---|---|---|
 | 1–2. Brief and record | this file, with the scene record (§7); the voice in `style/voices/hisa.md` and `hisa.toml` (approved 23 December) | **G1**: the author decides the open questions and the record |
-| 3. Research | `research.md`: §11's list | none, unless a canon conflict |
+| 3. Research | `research.md`, done 23 December; two findings changed this brief (F1, F3) | none, unless a canon conflict |
 | 4–5. Draft, checks, review | the chapter file; `outline.py check`, `voice_check.py`, `lint_canon.py`, `lint_prose.py`, `lint_walkons.py`; Pass A and the blind readers | none |
 | 6. Reading and lock | a reading copy as a Claude Doc | **G3/G4**: the author reads once and locks |
 
@@ -56,7 +56,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter as for I-1 and 
 
 ## 4. The night
 
-**Which night.** The last of the long ones, the night of the runners. The coins of Edo's silver and California's gold were done on earlier nights. Tonight it is the koban, the shogun's own gold, which nobody has wanted to put in the fire.
+**Which night.** The last of the long ones, the night of the runners, between 17 and 20 June. The coins of Edo's silver and California's gold were done on earlier nights. Tonight it is the koban, the shogun's own gold, which nobody has wanted to put in the fire.
 
 ### What the furnace proves
 
@@ -71,28 +71,30 @@ Put the same way for the table: **the gold in one koban is bought with four bu i
 
 ### What the work is
 
-Known from 1.1.3 (Mitchell's *Manual*, 1854). A cupel drinks lead and base metal and leaves gold and silver in one bead. To part them the assayer first adds silver, then flattens the bead and boils it in *aqua fortis*, which takes the silver and leaves the gold. The Edo mint's own way of parting is with salt, in a long fire, and does not need acid or glass. One detail matters to the plot: a bead rich in silver that is taken out of the heat too fast can spit, and the grains are lost.
+Known from 1.1.3 (Mitchell's *Manual*, 1854). A cupel drinks lead and base metal and leaves gold and silver in one bead. To part them the assayer first adds silver, then flattens the bead and boils it in *aqua fortis*, which takes the silver and leaves the gold. The Edo mint's own way of parting is with salt, in a long fire, and does not need acid or glass. It takes eight hours a firing, four or five times over. Two details matter to the plot. A whole koban is too much for one cupel, so it is cut in four with a chisel, and the cut face is paler than the outside. And a bead rich in silver that is taken out of the heat too fast can spit, and the grains are lost.
 
 ## 5. The beats
 
 | | Beat | Words |
 |---|---|---|
-| 1 | The room. The gate's list has a place for where she was hired and none for what she is. The fire laid before dark as her father lays it, lit at the Dog. Rain, and the man by the door has new ink. The furnace was asked for in the Chancellor's name, as was proper | 200 |
-| 2 | The older official on the stamp; *stamp* turned over. The furnace man says, low, that they had better ask what the koban is under its skin. "That was not for the table." | 200 |
-| 3 | The koban goes in. The mint's man starts to draw the cupel out too fast, and she takes the tongs from his hand. The word she says is a Satsuma one. By the door the brush stops, and is wetted, and goes on | 220 |
-| 4 | The acid, in a Satsuma flask. One sentence, or two | 60 |
-| 5 | Four, and then twelve. The older official says the number himself. "What does he say?" "He says twelve." | 190 |
-| 6 | The younger official praises the foreigner's fire. "He says it is a good fire." They go | 100 |
-| 7 | The two of them, in English. Manjirō. The clay for the pot. His book, and what he should put for the fire | 330 |
-| 8 | The charcoal | 60 |
+| 1 | The room. The gate's list has a place for where she was hired and none for what she is. The fire laid before dark as her father lays it, with the residence's charcoal, and lit at the Dog. Rain, and the man by the door has new ink. The furnace was asked for in the Chancellor's name, as was proper | 210 |
+| 2 | The older official on the stamp; *stamp* turned over. The furnace man says, low, that they had better ask what the koban is under its skin. "That was not for the table." The coin is cut in four, and the cut is another color | 210 |
+| 3 | The quarters go in. The mint's man starts to draw the first cupel out too fast, and she takes the tongs from his hand. The word she says is a Satsuma one. By the door the brush stops, and is wetted, and goes on | 210 |
+| 4 | The acid, in a Satsuma flask an official takes for Dutch. Two sentences | 50 |
+| 5 | Four, and then twelve. The older official says the number himself. "What does he say?" "He says twelve." | 170 |
+| 6 | The younger official praises the foreigner's fire. Whoever laid a fire sits with it until it is out; that is the mint's rule, and he means Mr. Thorne. "He says it is a good fire, and we are to sit with it until it is out." The gold goes away sealed, the furnace man to have his hair searched, the man by the door to the gate to write down who comes out | 130 |
+| 7 | The two of them, in English. Manjirō. The clay for the pot. His book, held to spare two burned fingers, and what he should put for the fire | 330 |
+| 8 | The charcoal | 50 |
 
-That is 1,360. If it runs over, beat 4 goes first, then the turning of *stamp*.
+That is 1,360. **Beat 4 is protected** (outside review): it carries the skeleton's aspect and the record's reveal. If the draft runs over, the turning of *stamp* goes first, then the mint-master's question (Q6).
 
 **Rules for the drafter**
 - She gives no sums and makes no speech about the exchange. The number is said once, by an official.
 - The tongs, the runners and the brush are never explained as answers to a report she has not read. They are what happened.
 - Beats 6 and 7 do not touch. Elias must not ask what the young man really said, and she must not think of it again.
-- Nothing about the affair after the charcoal: no touch, no look, no hour.
+- The rule about the fire is said once, in beat 6, flatly, and never recalled in beat 8.
+- Elias is still in the room when the charcoal goes on. Nothing about the affair after it: no touch, no look, no hour.
+- In beat 7 his memory of her report is dry, a thing kept from work and not a compliment, and while he writes she says nothing (outside review).
 - Chapter 13 has the brightening of the bead and the red-brown smoke. Neither comes back.
 
 ## 6. Cast
@@ -116,15 +118,15 @@ where: the furnace room of the shogunate's gold mint, Edo, at night
 present: CT-UEHARA-HISA, CT-ELIAS, the older official (his sleeve smooths the paper), the younger official (speaks to her slowly and too loud), the furnace man (keeps his back to the table), the man by the door (a brush and new ink)
 mentioned: CT-MANJIRO, CT-NARIAKIRA, her father, the Tairō
 turn: The shogunate's men read the gap aloud for themselves, and she alters one thing in carrying it: whose fire it was.
-synopsis: On a wet night in June 1858 the shogun's own gold goes into the mint's furnace, over a fire laid by the Californian mission's interpreter. When the mint's man draws it too fast she takes the tongs from him, with a word that is not from Naha. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire, and she passes it on without the foreigner. Afterward Mr. Thorne has his book open and wants to know what to put for the fire, and she has him write "the mission's interpreter".
+synopsis: On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the mint's furnace, over a fire laid by the Californian mission's interpreter. When the mint's man draws it too fast she takes the tongs from him, with a word that is not from Naha. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire and tells him to sit with it until it is out, and she passes on the fire without the foreigner. Then Mr. Thorne has his book open and wants to know what to put for the fire, and she has him write "the mission's interpreter".
 reveals: technology: Satsuma glass and a glassmaker's fire, both unsigned, open the shogun's gold in his own mint
 weight: set-piece
 target: 1400
-build: Enters on the gate's list, which has no place for what she is. Particulars: the charcoal standing on end; twelve bu laid beside a bead; his book. Stops on the last of the residence's charcoal going on the fire.
+build: Enters on the gate's list, which has no place for what she is. Particulars: the koban cut in four, another color inside; twelve bu laid beside the gold; his book. Stops on the last of the residence's charcoal going on a fire that has only to go out.
 unsaid: that she minded whose fire it was said to be
 plants: the-interpreter
 pays-off: hisas-name
-note: First person, inside one night (hisa.md; the tense rule of CR-108-R10 D-2). The same night as the last long entry of `the-edo-report`. The undeclared gap is the good fire; the declared one is the furnace man's remark. Quotation marks are English only. Kiyoshi is not hinted at (Q12).
+note: The burned fingers are the white mark of `kawaiahao` and `nuuanu` (chapter 31). First person, inside one night (hisa.md; the tense rule of CR-108-R10 D-2). The same night as the last long entry of `the-edo-report`. The undeclared gap is the good fire; the declared one is the furnace man's remark. Quotation marks are English only. Kiyoshi is not hinted at (Q12).
 status: stub
 ```
 
@@ -151,10 +153,12 @@ The first five decide the scene.
 - *Why:* it is the one time in her life that somebody offers to put her name on the thing, and she has to refuse it herself, for a good reason. It is also what draws her to him, and what makes the affair grow out of the work. And his later silence about Kiyoshi, true in every word and leaving someone out, is something they made together at this table.
 - *Alternative:* no book. They talk only of Manjirō and the fire. Lighter, and the sin has less to stand on.
 
-**Q2. The close.** *Recommended:* the charcoal. The good charcoal came from the Satsuma residence, two sacks. The work is done and the fire ought to be drawn. There is half a sack left, nothing more to melt, and she puts it on. The scene stops there. She acts, a man in the street would see a light still in the furnace room and make nothing of it, and nothing has been said.
+**Q2. The close.** *Recommended:* the charcoal. The good charcoal came from the Satsuma residence, and there is half a basket of it left. The work is done, the gold has gone away sealed, and nothing is left to melt. She puts the rest on. The scene stops there.
+- **What Stage 3 added** (`research.md` F1). The brief had a hole: nobody would leave two foreigners alone in the shogun's mint. The answer is the fire. Edo has burned too often, and whoever laid a fire sits with it until it is out. The young official says so to Mr. Thorne, because he thinks it is Mr. Thorne's fire. What she passes on is one sentence: "He says it is a good fire, and we are to sit with it until it is out." He had said Mr. Thorne. The *we* is hers, and it is the same gap, not a second one. So her one altered word is what leaves the two of them there, and the more charcoal she puts on, the longer they have to stay. The rule is invented; the fear behind it is not.
 - *Alternative:* it stops on "the mission's interpreter" as he writes it. That ends on the sin, and leaves the affair to be learned in I-9.
 
-**Q3. The runners' errand.** The watcher's query has no answer in 1.1.5. *Recommended:* it was charcoal. The mint burned soft stuff, so she sent to the residence for hard. The runners came once with the sacks and a second time to take the sacks away again, because the lord's mark was on them and nobody had thought of it. It is funny, it is a real danger, and it is once more a name on a thing. One or two sentences, and she does not know that anyone wrote it down.
+**Q3. The runners' errand.** The watcher's query has no answer in 1.1.5. *Recommended:* it was charcoal. The mint's was right for melting and wrong for waiting, so she sent to the residence for hard. The runners came once with two bales, which were emptied into the mint's baskets at the gate, and a second time for the straw, because the lord's mark was on it and nobody had thought of that. It is funny, it is a real danger, and it is once more a name on a thing. One or two sentences, and she does not know that anyone wrote it down.
+- *Corrected on the outside review:* the first version took the sacks away and still had half a sack at the end.
 - *Alternative:* leave the query unanswered and the charcoal the mint's own. Then the close needs another object.
 
 **Q4. The low point.** Lows are shown (author, 21 December). *Recommended:* the tongs. She knows from glass that hot things must cool slowly, sees the mint's man about to spoil the bead, and takes the tongs out of his hand. What she says is one word, in the speech of Kagoshima. She names what it meant and does not print it, so no dialect has to be invented. The man by the door heard. Her hands are not steady, so she holds the tongs until they are.
@@ -174,7 +178,7 @@ The first five decide the scene.
 
 **Q10. Honolulu.** *Recommended:* one clause. She has seen him go through the mail and then go through it again (chapter 30's gesture), and she says no more about it. Victoria is not named.
 
-**Q11. The date.** L441 puts the conception after Ii takes power in June, and L1080 says spring. *Recommended:* the week of 14 to 20 June 1858, which is both. The record says `1858-06`, the heading "Edo, June 1858". In that same month Ii removed the finance commissioner, whose office ran the mint, so the officials at the table are men whose chief has just gone. One clause, if Stage 3 can fix the day before the scene.
+**Q11. The date.** L441 puts the conception after Ii takes power in June, and L1080 says spring. *Recommended:* a night between 17 and 20 June 1858, which is both. The record says `1858-06`, the heading "Edo, June 1858". On 16 June Ii removed the finance commissioner, whose office ran the mint (`research.md` F2), so the officials at the table lost their chief that week. One clause: he had been sent to look after a part of the castle where nobody lived.
 
 **Q12. What the reader learns about the child.** *Recommended:* nothing. She cannot know in June, and a second woman who finds she is carrying Elias's child and does not tell him would repeat I-2. The reader knows from the charcoal that there was an affair, and meets Kiyoshi in I-9, still four years of story before Victoria does. 1.1.5's brief says once that I-4 has "yet to reveal" Kiyoshi; the skeleton gives that to I-9.
 
@@ -182,9 +186,13 @@ The first five decide the scene.
 
 **Q14. The amendment.** *Recommended:* `CR-108-R12` at I-4's lock (1.1.5 takes R11). Contents: the night of the koban; the mint as the Kinza; the flask, the charcoal and the runners; the book; Q8's answer. It also records that L1080's "spring" and L441's "June" are the same week.
 
+**Q15. The burn** (new, from the outside review). In chapter 31 Victoria sees "a mark across the backs of two of his fingers, healed white, that he had told her was from a furnace", and sees it again at Nuʻuanu. *Recommended:* yes, in one clause of beat 7. It is from the second night, and it is why he holds the pen as he does. She notices it as she would a flaw in a pot. Nobody dresses it.
+
 ## 11. Stage 3: what research must settle
 
-1. **The day** the finance commissioner, Kawaji Toshiakira, was removed. The fifth month of Ansei 5 is confirmed (it began on 11 or 12 June). The sixth day is my recollection and is not sourced.
+*Done 23 December, in `research.md`. The list stands as the question it answered; what is still open is in its §4.*
+
+1. **The day** the finance commissioner, Kawaji Toshiakira, was removed. *Found: 16 June 1858.*
 2. **The mint's rooms and people:** the office, the melting house, who from the finance office and the Gotō house would sit at such a table, whether anyone worked at night; how long parting with salt took. Source to look at: the scroll *Kanefukikata no zu* (1826).
 3. **The coins:** weights and fineness of the Tenpō koban and the silver bu; the enriched skin of the koban.
 4. **The order of work** for one koban in one night, from Mitchell: how much silver to add, how long in the fire, how long in the acid; the spitting of silver-rich beads.
@@ -196,7 +204,7 @@ The first five decide the scene.
 
 ## 12. Decided at G1
 
-*Open.*
+*Open.* An outside review the author forwarded on 23 December (14:56) recommends every one of this brief's recommendations. Its corrections are applied above (the bales, beat 4, the drafting notes, the burn). One of its supports does not hold: it cites the furnace "drawn at the Tiger" from the watcher's report, and that phrase was cut from chapter 31 at r6. The decisions are the author's and wait for his word, with F1's rule about the fire (Q2) and Q15 as the two additions he has not yet seen.
 
 ## 13. Sources used for this brief
 

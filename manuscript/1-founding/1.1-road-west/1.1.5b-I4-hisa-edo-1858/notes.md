@@ -22,4 +22,15 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Brief:** `brief.md`, fourteen open questions, the proposed record (§7), one new thread (`the-interpreter`); branch `manuscript/I-4-brief`.
 - **G1 doc:** "Pacifica I-4 · G1 · Uehara Hisa, Edo, June 1858", https://claude.ai/artifact/2QMiRxmP1ChXKPgomS8hBw: the questions first, then the beats, the arithmetic of the coins, the record and Stage 3's list. The voice sheet's reading copy: https://claude.ai/artifact/NmPALrvV3V7koFLUGNT3dN.
 
-**Resume here:** G1. The author decides Q1 to Q14; Q8 also needs his word for chapter 31 before 1.1.5 locks.
+- **14:56, the author** forwarded an outside review of the brief, with no words of his own. It recommends all fourteen recommendations. Applied: the charcoal's bales and basket (Q3 contradicted Q2); beat 4 protected; two drafting notes for beat 7; the burn on his fingers (new Q15). Checked against chapter 31: the white mark is there twice; "drawn at the Tiger" is not, having been cut at r6.
+- **Not taken as G1.** The review is a recommendation, and the decisions wait for the author's word.
+
+## Stage 3 (23 December 2026)
+
+- Begun before G1 because it is no gate and nothing in it depends on the open answers. `research.md`: ten findings.
+  - **F1** closes a hole nobody had seen: why the two are left alone in the mint. The fire may not be left until it is out. It changes beats 6 and 8 and Q2.
+  - **F2** dates the night: after 16 June, when Ii removed the finance commissioner, and before the solstice.
+  - **F3** has the koban cut in four, another color inside.
+- About fifteen web searches and pages. The Bank of Japan's paper, the Sado paper and Kuroda Seiki's article were read through summaries, not page by page.
+
+**Resume here:** G1. The author's word on Q1 to Q15; Q8 also needs it for chapter 31 before 1.1.5 locks. Then the draft.
