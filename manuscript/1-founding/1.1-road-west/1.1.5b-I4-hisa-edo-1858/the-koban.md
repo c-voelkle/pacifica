@@ -11,7 +11,7 @@ draft = "r3"
 § the-koban · hisa · 1858-06
 <!--
 where: the gate and the furnace room of the shogunate's gold mint, Edo, from dusk into the night
-present: CT-UEHARA-HISA, CT-ELIAS, Sugita of the finance office (crown unshaved since his chief fell), Ogura of the mint (a silk hem in a furnace room), Gonji the furnace man (no eyebrows left), the inspectorate's man at the gate and the door (never caught looking)
+present: CT-UEHARA-HISA, CT-ELIAS, Sugita of the finance office (crown unshaved since his chief fell), Ogura of the mint (silk, scented oil and an umbrella), Gonji the furnace man (no eyebrows left), the inspectorate's man at the gate and the door (never caught looking)
 mentioned: CT-MANJIRO, CT-NARIAKIRA, her father, the commissioner of finance
 turn: The shogunate's men read the gap aloud for themselves, and she alters one thing in carrying it: whose fire it was.
 synopsis: On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the mint's furnace, over a fire laid by the Californian mission's interpreter. When the mint's man draws the first cup too fast she takes the tongs from him, with a word that is not from Naha, and Mr. Thorne puts his shoulder between her hands and the watcher and says the word himself. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire and tells him to sit with it until it is out, and she passes on the fire without the foreigner. Then Mr. Thorne holds out the pen for her name, and she has him write "the mission's interpreter".
@@ -105,7 +105,7 @@ Ogura had stopped by the furnace with his umbrella. The fire had come down witho
 
 Mr. Thorne bowed to him from the neck, which was wrong.
 
-They left the door standing open, so that our light could be seen from the gate. We could see his as well, a lantern on a shelf across forty paces of wet yard, with a sleeve beside it.
+They left the door standing open, so that our light could be seen from the gate. We could see the gate's as well, a lantern on a shelf across forty paces of wet yard, with a sleeve beside it.
 
 Mr. Thorne picked up the flask, which I had set down to cool, and turned it in front of the fire until he found the bubble.
 
