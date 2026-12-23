@@ -268,3 +268,7 @@ B2 was run with `--window 6`.
 ### Chapter 28, r6 → r7: three of the four points left open (the author, 23 December 2026, 12:00)
 
 - ʻĪʻī's English is reworded, so chapter 27's phrase stands once. Victoria notices that he kept the harbor for the full council, and that he thinks it honest. At Moanalua an old man pats the gray twice and offers food (Alvarado's hand and his "always a place laid", chapter 27); neither Elias nor the narration names him. "There is no water there that is only water" stays.
+
+### Chapter 30, r2 → r3: the author's outside review (23 December 2026, 12:01)
+
+- The President comes out "less than a month after Benicia" (Benicia is late June, the signing 31 July, the crossing about two weeks; six weeks could not fit). The wind takes the hat while Elias is still folding the report into his coat; he has read it twice, on the wharf and coming up the hill.

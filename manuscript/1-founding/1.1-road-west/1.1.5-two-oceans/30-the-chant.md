@@ -4,7 +4,7 @@ synopsis = """At Honolulu Elias signs the Confederation after the President and 
 turn = """He is given the one chair, and the one person he cannot be given sings that she has chosen him, and still cannot have him."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
-draft = "r2"
+draft = "r3"
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
 
@@ -27,7 +27,7 @@ status: drafted
 
 Vallejo's name was still wet when the pen came to Elias, and he waited for it to dry, because there was not much room under the flourish.
 
-He had signed a good many papers in that room by now, and knew the table, and which of its legs was short. The king had signed first and then Victoria, who wrote her whole name out as she did everything, without hurry and to the end, and then Robert Wyllie, and after them the President, who had come out in the same ship as Elias six weeks after Benicia, and left Pablo de la Guerra in his chair. The British consul stood by with his seal to say that he had watched them do it. It was the last day of July, and thirteen years to the day since an English admiral had hauled down his own country's flag in Honolulu and given these people their islands back. Outside on the grass they had begun to cheer already, on the strength of a rumor. Elias wrote his name small, and under it, because the form asked for it, what he was, and gave the pen to the clerk.
+He had signed a good many papers in that room by now, and knew the table, and which of its legs was short. The king had signed first and then Victoria, who wrote her whole name out as she did everything, without hurry and to the end, and then Robert Wyllie, and after them the President, who had come out in the same ship as Elias less than a month after Benicia, and left Pablo de la Guerra in his chair. The British consul stood by with his seal to say that he had watched them do it. It was the last day of July, and thirteen years to the day since an English admiral had hauled down his own country's flag in Honolulu and given these people their islands back. Outside on the grass they had begun to cheer already, on the strength of a rumor. Elias wrote his name small, and under it, because the form asked for it, what he was, and gave the pen to the clerk.
 
 "Is that all?" said Lot, behind him. "I thought there would be a noise."
 
@@ -166,7 +166,7 @@ mentioned: CT-UEHARA-HISA, CT-VALLEJO
 turn: Sherman names his price before he answers, and Elias accepts all of it and files the last condition away.
 synopsis: In April 1857 the bank closes its San Francisco house and everything pulls Sherman east. Elias walks up Rincon Hill from the wharf with a Kagoshima report folded in his coat, exact English with no missionary in it and the interpreter's name at the foot, and finds the house half packed, crates and Ellen's trunks for Lancaster. Sherman paces and names his price for the Inspector-Generalship before he gives his answer. Elias accepts every term.
 reveals: character: Sherman takes a post no Ewing gave him, at his own price, named first
-build: Enters on the bay wind taking his hat on the hill, the report already read on the wharf and folded small. Particulars: the crates; Ellen's linen; Sherman's terms counted off on his fingers. Stops on the last condition, which Elias files away, and Sherman's yes.
+build: Enters on the bay wind taking his hat on the hill, the report, read on the wharf and again on the way up, going into his coat. Particulars: the crates; Ellen's linen; Sherman's terms counted off on his fingers. Stops on the last condition, which Elias files away, and Sherman's yes.
 unsaid: that he would have paid more
 weight: scene
 target: 600
@@ -176,9 +176,9 @@ note: L577, L439; CR-111. G1 Q15. Sherman's reasons go beyond the pay (author, 1
 status: drafted
 -->
 
-The wind took Elias's hat at the corner of Harrison Street, and he let it go and kept his hand over the paper in his coat.
+The wind took Elias's hat at the corner of Harrison Street, while he was still folding the paper away into his coat, and he held on to the paper and let the hat go.
 
-He had read it on the wharf, with the mail boat's crew stepping round him, and folded it small. There had been nothing in the bag from Honolulu, and he had looked again to be sure. This was from Kagoshima, by the Naha brig, and it was a report on a furnace. The lord's works had tried to draw a tube of clear glass as long as a man, and had failed at it, and somebody had put the failure into English for him. He had been getting reports from there ever since Manjirō had a school, and there used to be a missionary in them somewhere, a *verily* or a *by the blessing*. There was no missionary in this. *The tube broke at the fourth hour,* it said. *The cause is not known. I was asked to write that it is known.* And at the foot, very small, where the translator of a paper sometimes puts himself and sometimes does not, there was a name. Hikozō, who had come down with him for the mail, looked at it for some time. It was a woman's, he said. Uehara Hisa.
+He had read it on the wharf, with the mail boat's crew stepping round him, and again coming up the hill. There had been nothing in the bag from Honolulu, and he had looked again to be sure. This was from Kagoshima, by the Naha brig, and it was a report on a furnace. The lord's works had tried to draw a tube of clear glass as long as a man, and had failed at it, and somebody had put the failure into English for him. He had been getting reports from there ever since Manjirō had a school, and there used to be a missionary in them somewhere, a *verily* or a *by the blessing*. There was no missionary in this. *The tube broke at the fourth hour,* it said. *The cause is not known. I was asked to write that it is known.* And at the foot, very small, where the translator of a paper sometimes puts himself and sometimes does not, there was a name. Hikozō, who had come down with him for the mail, looked at it for some time. It was a woman's, he said. Uehara Hisa.
 
 He went up the rest of the hill bareheaded. You could see the whole of the bay from there, blown white, and Sherman's front door stood open with a crate in it.
 
