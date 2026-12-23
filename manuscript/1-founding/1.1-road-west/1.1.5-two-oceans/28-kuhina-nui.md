@@ -154,7 +154,7 @@ After Kalihi, where the road ran just above the wash of the sea and the horses' 
 
 "He says come down," said Lot. "He says that there is always food."
 
-"Tell him I've eaten," said Elias, who had not, and he found that he had taken up the rein.
+"Tell him I've eaten," said Elias, and he found that he had taken up the rein.
 
 Then the road climbed, and it was another island. The ground was red, and hard, and nothing stood on it but a long tawny grass, lying over in the wind, and a prickly white poppy. On the left was the mouth of an old fire, with a lake in the bottom, and all round the lake a rim that he took for sand, until he saw that men were raking it into heaps, and that it was salt. It got hot. The wind came across the road from the mountains, and he could smell the rain in it that was not going to reach them.
 
