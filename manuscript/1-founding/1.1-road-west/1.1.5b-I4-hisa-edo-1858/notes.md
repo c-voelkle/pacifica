@@ -55,3 +55,4 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **r2:** about 2,360 words, some 160 over the author's range; beat 7 with the close is about 620. All bands pass: "I, me, my" 24.2 (ceiling 35, so the band holds in a scene with much talk), "and" 33.5 (ceiling 34, the one to watch).
 - **For the amendment (CR-108-R12):** Hisa lays the fire on the sixth night; the furnace man laid the first five (L441 has her build it night after night).
 - **Open:** Q8. The draft follows CR-099 (he never asks for Manjirō), so chapter 31 contradicts it until the sentence there is changed. B1 found the contradiction on its own.
+- **Reading copy (r2):** Claude Doc "Pacifica I-4 · Uehara Hisa, Edo, June 1858 (r2)", https://claude.ai/artifact/6a4NdYf17ZsUPXszU6WegC (reader edition: heading and prose only). At the author's reading.
