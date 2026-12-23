@@ -95,3 +95,10 @@ Worked in the r4 reading copy, comment by comment; the doc's text is now the man
 - **The author's own edits:** "a long way from Edo and the shogun"; "Mr. Thorne asked"; three paragraph breaks; *Slack* and *Short weight* cut from "You talk like him".
 - **Sources:** the penalty and the word "treason" remain Hisa's view, not a sourced sentence (`research.md` F11).
 - **Checks on r5:** about 3,020 words. All bands pass but "and", 35.1 per 1,000 against a ceiling of 34; the text the author approved stands. Canon lint and the outline check are clean.
+
+## The author on r5, and r6 (23 December 2026, 23:07)
+
+- **Kagoshima paragraph** in the author's own wording, now two paragraphs.
+- **The burn:** the tongs are "still hot from the oven", not red (red iron would have done far worse, and Ogura's question would be too mild); Gonji slips "where the rain had blown in", so that he stays competent.
+- **Precision:** "The gold came out brown", not "They"; under Mr. Thorne's English "my one word was lost in them", since "only the first of them" made hers sound English.
+- **Checks:** all bands pass; "and" is back to 33.2.

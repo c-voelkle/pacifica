@@ -5,7 +5,7 @@ turn = """The shogunate's men read the gap aloud for themselves, and she alters 
 canon = ["CR-027", "CR-088", "CR-099", "CR-107", "CR-108"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one night, no listener, no knowledge after June 1858; not a document the Chronicler holds. Quotation marks are English only; Japanese is reported speech (hisa.md)."
-draft = "r5"
+draft = "r6"
 +++
 
 § the-koban · hisa · 1858-06
@@ -27,7 +27,9 @@ status: drafted
 
 *Naha*, the man at the mint's gate wrote, for the sixth evening, and then he held his brush over the list in the same doubt as before. There was no place on it for a woman, so I was not down as one. Naha was a port in the Ryukyu islands, which had a king of their own, and a woman from there was a foreigner of no importance. I had spent nine days of my life in it, the time it took to be hired there as an interpreter.
 
-I came from Kagoshima, the castle town of Satsuma, at the far southern end of the country, a long way from Edo and the shogun and not fond of him. Only the shogun might deal with foreigners. A lord who did it for himself could get guns and ships from them, and then he need not be anybody's subject, so it was treason. The lord of Satsuma had done it for years. California had sent him men who could build steam engines, and he wanted it to have its treaty, so that there would be more of them. But the shogun's interpreters had only Dutch, and the Californians had no one. So he lent them me, and told nobody in Edo. Every word between the shogun's men and the foreigner went through my mouth, and they did not know whose mouth it was. If that list had ever said Kagoshima, they would have had Satsuma's spy sitting at the shogun's own table, and it would have been the end of his house and of me.
+I came from Kagoshima, the castle town of Satsuma, at the far southern end of the country, a long way from Edo and not fond of the shogun. Only the shogun might deal with foreigners. A lord who did it for himself could get guns and ships from them, then need not be anybody's subject, which was treason. The lord of Satsuma had done it for years. California had sent him men who could build steam engines, so he wanted it to have its treaty, to bring more. The shogun's interpreters had only Dutch. The Californians had no one. So he lent them me, telling nobody in Edo.
+
+Every word between the shogun's men and the foreigner went through my mouth, and they did not know whose mouth it was. If that list had ever said Kagoshima, they would have had Satsuma's spy sitting at the shogun's own table. It would have been the end of his house, and of me.
 
 It was still light, with a little rain, and the charcoal had come. I had asked the Satsuma residence for oak, because the mint burned pine, which was good for melting but would not wait. Two bales had come in by the back, where nobody kept a list, and stood under the eave of the furnace house, each with the lord's mark on the straw as big as a plate. The mint's furnace man, who had no eyebrows left, looked at the mark, then at me, and tipped the bales into two of his own baskets. The runners had to come a second time and take the straw away under their coats.
 
@@ -65,7 +67,7 @@ The koban was weighed. It was too much for one cup and would have to be cut, whi
 
 The pieces went into four cups, with lead and more than their weight of silver, and then there was only the heat to see to. Past red there was a heat at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I put up my hand Gonji gave it air, when I put it down he stopped, and after a time he was not looking at my hand. The cups would have to come out by degrees. If the cold came at them all at once the silver spat, and the gold was lost with it.
 
-Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room for one. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night Gonji had set down the last cup and was turning from the oven when his foot slipped, and the empty tongs came round at my face with the ends still red. Mr. Thorne put up the back of his hand and stopped them. The iron left a bar across two of his fingers, as straight as if it had been ruled. Ogura wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true, and I put that across.
+Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room for one. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night Gonji had set down the last cup and was turning from the oven when his foot slipped where the rain had blown in, and the empty tongs came round at my face, still hot from the oven. Mr. Thorne put up the back of his hand and stopped them. The iron left a bar across two of his fingers, as straight as if it had been ruled. Ogura wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true, and I put that across.
 
 Since then I had looked at that hand whenever there was something to wait for, and at a furnace there always was. It was long, and most of the length was in the fingers. The wrist was square. The thumb stood off from it at a wide angle, and when he closed it on a pen or a cup you could see each cord under the skin go to its own finger. The veins crossed over the cords, a pale blue, and in the heat they stood up. There was ink in the side of the middle one that did not wash out. It was better made than it needed to be.
 
@@ -79,7 +81,7 @@ The two at the table had heard a foreign woman say something foreign. By the doo
 
 I had the cup back in the mouth of the oven, half in, half out. My face was a foot from the heat, and the back of my neck was cold. The brush did not go on. My hands had begun to go, and the tongs ticked against the brick. You could have heard it at the jail.
 
-Mr. Thorne did not look at me. He shifted on his heels, as a man will whose foot has gone to sleep, and when he had done there was a shoulder between my hands and the door. His coat had not dried on that side, and it began to steam. Then he began to talk, in English, in the voice he kept for the table. "Slowly," he said. "That's right. Slowly, now, and the other three the same." He might have been giving me orders all along. By the time he had finished there had been a good many foreign words said at that oven, and mine was only the first of them.
+Mr. Thorne did not look at me. He shifted on his heels, as a man will whose foot has gone to sleep, and when he had done there was a shoulder between my hands and the door. His coat had not dried on that side, and it began to steam. Then he began to talk, in English, in the voice he kept for the table. "Slowly," he said. "That's right. Slowly, now, and the other three the same." He might have been giving me orders all along. By the time he had finished there had been a good many foreign words said at that oven, and my one word was lost in them.
 
 After a moment I heard the brush being wetted, and then it went on. I did not look round.
 
@@ -87,7 +89,7 @@ Mr. Thorne stayed where he was. There was a seam along the top of the shoulder, 
 
 The beads were hammered flat, rolled up and boiled three times in acid to get the silver out, in a flask that I had brought from Kagoshima inside my clothes. There was a bubble by the neck no bigger than a mustard seed, so it could not be shown to the lord. I watched the bubble. Sugita held up his lamp and said that the Dutch made a very clear glass. I did not carry that across.
 
-They came out brown, went back into the fire for a minute, and then there were four little curls of gold, yellow all the way through, that would have gone together into the bowl of a pipe. Ogura weighed them, then weighed them again.
+The gold came out brown, went back into the fire for a minute, and then there were four little curls of it, yellow all the way through, that would have gone together into the bowl of a pipe. Ogura weighed them, then weighed them again.
 
 The bu was the silver coin of Edo, and came a hundred to the packet, with a seal across the fold. Sugita broke the seal, laid four of them in a row beside the gold, each one square to the last, and took his hand away. Four bu bought a koban in every shop from there to Nagasaki, and the curls were all the gold there was in one. So that was what the gold cost in Edo, four pieces of silver.
 
