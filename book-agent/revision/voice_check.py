@@ -54,6 +54,16 @@ def blocks(path, layers):
         if not b or b.startswith(("<!--", "#", ">", "§")) or b == "* * *" or (b.startswith("*") and b.endswith("*") and "\n" not in b and b.count("*") == 2): continue
         out.append((cur_layer, cur_pov, b))
     return out
+QUOTED = re.compile(r'"[^"]*"|“[^”]*”')
+def self_reference(paras):
+    """The narrator's own "I": quoted speech is cut to a marker first, so another character's "I" never
+    counts, and a tag after a line of speech ("...," I said) is not a sentence that opens on "I".
+    "mine" is left out: in this book it is nearly always the noun."""
+    cut = lambda m: "¤." if m.group(0)[:-1].rstrip()[-1:] in tuple(".!?") else "¤"
+    ps = [re.sub(r"¤\.(?= I (?:said|asked|told|answered|called)\b)", "¤", QUOTED.sub(cut, clean(p))) for p in paras]
+    ss = [s for p in ps for s in sentences(p)]; t = " ".join(ps); n = len(W.findall(t))
+    return {"i_me_my_per_1k": round(1000 * len(re.findall(r"\b(?:I|[Mm]e|[Mm]y|[Mm]yself)\b", t)) / n, 1) if n else 0.0,
+            "sent_opening_i_%": round(100 * sum(bool(re.match(r"I\b", s.strip())) for s in ss) / len(ss), 1) if ss else 0.0}
 def prof(paras):
     ss = [s for p in paras for s in sentences(p)]
     L = [len(W.findall(s)) for s in ss]; t = " ".join(clean(p) for p in paras); n = len(W.findall(t))
@@ -66,7 +76,8 @@ def prof(paras):
         "seemed_perhaps_per_1k": r(r"\b(seemed|seem|seems|perhaps|as if|as though)\b"),
         "elias_words_per_1k": r(r"\b(sum|sums|judgment|judgement|reckoning|drainage|calculation|deduce|inference)\b"),
         "dashes_per_1k": round(1000 * t.count("\u2014") / n, 1), "and_per_1k": r(r"\band\b|&"),
-        "but_per_1k": r(r"\bbut\b"), "for_per_1k": r(r"\bfor\b")}
+        "but_per_1k": r(r"\bbut\b"), "for_per_1k": r(r"\bfor\b"),
+        **self_reference(paras)}
 def placement(paras):
     iss = []
     for p in paras:
