@@ -4,7 +4,7 @@ synopsis = """At Honolulu Elias signs the Confederation after the President and 
 turn = """He is given the one chair, and the one person he cannot be given sings that she has chosen him, and still cannot have him."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
-draft = "r9"
+draft = "r10"
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
 
@@ -141,7 +141,7 @@ mentioned: CT-ELIAS, CT-CALEB, CT-VALLEJO, CT-ALVARADO, CT-PABLO-DE-LA-GUERRA, C
 turn: The one chair answers the handbills of May, and a friend's letter is the one account that says what it cost.
 synopsis: The Articles are ratified narrowly in September and by Hawaii in November; a delegate who voted against them nominates him Chancellor. He takes one chair, and de la Guerra the First Ministry. The Chronicler sets the followers' accounts side by side and they do not agree; Caleb's letter, written after Benicia, is the one that dissents, and the Chronicler quotes it.
 reveals: alternate history: the Confederation's Chancellor is nominated by a man who voted against its Articles
-build: Opens on the vote's margin. Particulars: the hostile delegate's nomination; the one chair; Caleb's letter in his own words. Stops on Caleb's last sentence, or on "Both observations are true."
+build: Opens on the vote's margin. Particulars: the hostile delegate's nomination; the one chair; Caleb's letter in his own words. Stops on Caleb's letter.
 unsaid: which account is right
 weight: scene
 target: 600
@@ -152,11 +152,11 @@ status: drafted
 
 On the thirtieth day the companies went home, and the rolls went back to the court. The two men who had signed the call were on the Pacific.
 
-The Articles were ratified at Sacramento in September, narrowly, and the votes that made the difference were Broderick's. His members were paying what they owed the government that had put the Committee out of their city, and the rest of San Francisco's voted against. The journal has no speech by Elias. Hawaii's legislature took until November, because California had named a price. It would not share a market with plantations that jailed their Chinese laborers for leaving, and the kingdom ended the penal contract in the same session, over the planters' protest.
+The Articles were ratified at Sacramento in September, narrowly, and the votes that made the difference were Broderick's. His members, I take it, were paying what they owed the government that had put the Committee out of their city. The journal has no speech by Elias. Hawaii's legislature took until November, because California had named a price. It would not share a market with plantations that jailed their Chinese laborers for leaving, and the kingdom ended the penal contract in the same session, over the planters' protest.
 
-When the Confederal Council sat for the first time, at Monterey, the delegate who stood up to nominate a Chancellor was a Californian who had voted against the Articles in September. The clerk took down his reason, since somebody had asked him for it. The thing would be run by somebody, he said, and he would sooner it were the man the country already knew. A delegate from the mining counties had said very nearly that of the same man, in the same town, four years before. Elias took the one office and gave up two. Pablo de la Guerra became First Minister, the mint and the public credit went to the Confederation, and the mines and the revenue stayed California's under the deputy who had been doing the work. His critics pointed out that both chairs had gone to his own people, to the man who taught him the customs house when he was twenty and to a man he had trained himself, and that the offices had changed hands and the program had not. His friends said that he had been called a dictator in May and had one chair by Christmas. Both observations are true. The journal does not list the guests, but Alvarado was one of them, in the town where he had once taken the presidio with a single cannon shot, and he rode home the next day.
+When the Confederal Council sat for the first time, at Monterey, the delegate who stood up to nominate a Chancellor was a Californian who had voted against the Articles in September. The clerk took down his reason, since somebody had asked him for it. The thing would be run by somebody, he said, and he would sooner it were the man the country already knew. Elias took the one office and gave up two. Pablo de la Guerra became First Minister, the mint and the public credit went to the Confederation, and the mines and the revenue stayed California's under the deputy who had been doing the work. His critics pointed out that both chairs had gone to his own people, and that the offices had changed hands and the program had not. His friends said that he had been called a dictator in May and had one chair by Christmas. The journal does not list the guests, but Alvarado was one of them, in the town where he had once taken the presidio with a single cannon shot, and he rode home the next day.
 
-In the winter after his death a historical society sent out its clerks to ask what was left of each party that had ever given him anything why they had done it, and printed the answers in two languages in a memorial series. I have the bound folio. The old Californios say that he was Alvarado's godson, and that one did not ask more. The miners say he gave a true weight. The Sonorans say that he kept his word about the tax. The men who had been at Olompali talk of nothing but a piece of rising ground, and which side of it the sun was on. The merchants say the coin was good, and one of the men sworn in 1851 tells about a night on a levee, in the rain, when the Director had the other end of his plank. He does not say that they spoke. No two of the accounts agree, and every one of them is sure.
+In the winter after his death a historical society sent its clerks to the survivors of every party that had backed him, to ask them why, and printed the answers in two languages in a memorial folio. The old Californios say that he was Alvarado's godson, and that one did not ask more. The miners say he gave a true weight. The Sonorans say that he kept his word about the tax. The men who had been at Olompali talk of nothing but a piece of rising ground, and which side of it the sun was on. The merchants say the coin was good, and one of the men sworn in 1851 tells about a night on a levee, in the rain, when the Director had the other end of his plank. He does not say that they spoke. No two of the accounts agree, and every one of them is sure.
 
 One paper that ought to be beside them is not in the folio. It is a letter written from the San Diego road in July of 1856, by a man who had known him longer than anyone in it, in answer to a long one about the steamers at Benicia and the names on the rolls. It takes less than a page. Caleb Vance thought that the thirty days was right, and that whoever had thought of it ought to be hired. "But they will remember they were called," he wrote, "and the next man to fill those boats will not be you." Elias was at sea when it came. It was among his private papers when he died, and it had been unfolded a good many times.
 
@@ -198,15 +198,9 @@ He looked worse than he had a year ago, and he was moving faster. The bank would
 
 "Inspector-General," he said. "Militia and reserves. That's Vallejo's hand and it's your notion, I can smell you on it. Now don't tell me what it pays. Everybody starts with what it pays. My father-in-law's got a salt works that pays. I'll tell you what it costs, and you can go home if you like, there's a boat at four."
 
-"Go on," said Elias.
+He had it by heart, and he gave it walking, with a rap of the cigar on a crate for each. He would answer to the President and the law, and not to the Chancellor, who was not to write to him and not to drop by. The muskets would stay in the armory, and he would have the key. The officers would sit an examination, and he would set it, and he did not care whose nephew they were. And he would inspect, and write down what he found, and it would be printed, all of it, the ones where the colonel was drunk and the powder was wet, with the names.
 
-"It comes from the President and I answer to the President." He rapped the nearest crate with the cigar. "And the law. Not to the Chancellor. You don't write to me, you don't drop by, and if you want a company moved you ask him like anybody else."
-
-"I'd have asked for that one," said Elias, "if you'd left it out."
-
-"I hadn't finished." The next crate. "No man in this country keeps the state's musket under his bed. They come off the Defense Law's rolls, by district, and the arms stay in the armory and I've got the key. I saw what comes of it. And the officers pass an examination, and I set it, and I don't care whose nephew he is." He had run out of crates, and wheeled at the window. "And I inspect. I write down what I find, and you print it. All of it, the bad ones too, the ones where the colonel's drunk and the powder's wet, with the names."
-
-"I print mine."
+"I print mine," said Elias.
 
 "I know you do. Why d'you think you're standing in my parlor?" He said it angrily. "You told those people on the Plaza they'd be tried, and you tried them. I never in my life worked for a government that did that. I've written my brother it's the only one on the continent I'm sure *is* one." He looked put out at having said so. "The President told me you'd be easy. I don't like it when a thing's easy. What else is there?"
 

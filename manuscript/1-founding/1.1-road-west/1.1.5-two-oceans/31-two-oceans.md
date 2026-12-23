@@ -4,7 +4,7 @@ synopsis = """A Japanese watcher's report records the Californian mission at Edo
 turn = """He has both oceans now, and across each of them something he cannot say."""
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
-draft = "r7"
+draft = "r8"
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
 
@@ -26,7 +26,7 @@ cites: the watcher's report; the Treaty of Edo; Harris's treaty
 status: drafted
 -->
 
-"Hour of the Dog, light rain, new ink." The man who wrote that was a watcher of the shogunate's inspectorate, set in the spring of 1858 over the lodging of the Californian mission at Edo. He began every entry so, with the hour, the weather and the state of his ink, I suppose because his superiors, if they found a line that they did not like, would ask him whether he had been able to see what he was writing. I read him in a diplomatic transcript, some hundreds of entries long. He gives the mission's names in the order of their going through the gate, and the dishes that were sent back, and in a hand that the transcriber calls small and without character he sets down what everyone said, or that he had not been near enough to hear it.
+"Hour of the Dog, light rain, new ink." The man who wrote that was a watcher of the shogunate's inspectorate, set in the spring of 1858 over the lodging of the Californian mission at Edo. He began every entry so, with the hour, the weather and the state of his ink. I read him in a diplomatic transcript, some hundreds of entries long. He gives the mission's names in the order of their going through the gate, and the dishes that were sent back, and in a hand that the transcriber calls small and without character he sets down what everyone said, or that he had not been near enough to hear it.
 
 The Confederation had sent its Chancellor in person for a treaty of its own, and it was a bad season to be seen talking to one. The American, Harris, was pressing for his, with the news of British and French fleets in China behind him. The minister who had gone up to Kyoto for the Emperor's leave to sign it came back in the first days of June without it, and three days later Ii Naosuke was made Tairō, chief minister over all the rest, and from about that week the watcher's entries get shorter. He stops saying that he did not hear and says that nothing was said.
 
@@ -34,7 +34,7 @@ The matter between the two governments was coin. In Japan five parts of silver b
 
 The entries for those nights are the longest he wrote. The furnace was lit at the hour of the Dog, and coins of both countries went into it, and beads came out of it, and the mint's men weighed the beads, and weighed them again. The mission's English interpreter was there each time, and stands on the list at the gate as hired at Naha. The Dutch interpreters had complained of that English, he says, because they could not place it; it was exact, and it came out of no book they knew. He notes that the interpreter judged the heat, and took up the tongs without asking the mint-master's leave.
 
-What the weighing bought may be read in the treaty, and Harris's, signed the same summer, may be laid beside it. His exchanges coin against coin, and the first of the Californian articles leaves it to the assay. His gives American residents their own consul for a judge, with no date to end it; the Californian sits a Japanese president between two judges, one of each nation, until a day in 1870 that is named, after which there is to be no such court at all. By the other two California gives up any claim to protect missionaries by treaty, and undertakes to teach its shipwrights' trade and to be taught.
+What the weighing bought may be read in the treaty, and Harris's, signed the same summer, may be laid beside it. His exchanges coin against coin, and the first of the Californian articles leaves it to the assay. His gives American residents their own consul for a judge, with no date to end it; the Californian sits a Japanese president between two judges, one of each nation, until a day in 1870 that is named, after which there is to be no such court at all. By the other two California gives up any claim to protect missionaries by treaty, and each side undertakes to teach the other. Japan's young men were to learn the marine engine and the lathe at Carquinez, and California's were to learn from Japanese smiths how a blade is made hard at the edge and soft at the back, and from Japanese carpenters how a house is framed without a nail, so that it gives in an earthquake.
 
 In the margin of the last of the long entries there is a line in a different ink. *Runners from the Satsuma residence passed the quarter twice. On whose errand?* A query of that kind went up to the inspector, and came down again with an answer or an order written beside it. The space beside this one is blank.
 

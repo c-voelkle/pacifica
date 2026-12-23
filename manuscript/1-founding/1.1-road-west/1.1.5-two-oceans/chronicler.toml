@@ -71,7 +71,7 @@ already_dramatized = [
 ]
 silences = []
 frame = false
-stops_on = "Both observations are true."
+stops_on = "Caleb's letter."
 exemplars = ["the-gazette"]
 note = "C6, an essay (brief §8; CR-111 §A3.6; G1 Q13, Q19). L547, L568. Caleb's letter is quoted (L547). One chair; de la Guerra First Minister; the Superintendency divided, the mint and public credit to the Confederation (a clause for the Reserve Bank of 1857); the Defense Law's conscripts in a clause; the detractors' point that both offices go to his own people (author, 11 December). Alvarado a guest at Monterey, riding home the next day."
 
