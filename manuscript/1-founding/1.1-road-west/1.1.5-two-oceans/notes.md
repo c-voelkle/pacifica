@@ -311,3 +311,5 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 - For CR-108-R11: L554 has Vallejo "six weeks after Benicia" at the signing, where the page has less than a month; the Prince of Hawaii born by November 1858 (May 1858 in our world); the list of her lands, and that she sent Elias for it.
 
 **The author's answers to the suggestions (13:37).** Accepted: all nine in chapter 29 (r6); six of seven in 30 (r10; "that ought to be beside them" stays); one of four in 31 (r8; the Dutch clause, "What the weighing bought" and the last two articles stay). He asked what California is to be taught: the smiths' laid steel and the carpenters' framing without nails, against the marine engine and the lathe. Invented within L445's "shipyard and foundry training runs both ways"; the framing looks to 1906 (L1522). For CR-108-R11.
+
+- **G4 reading copy** (23 December 2026): https://claude.ai/artifact/69489nYVh2hiewg37ryiiw. Chapters 25–31 in one tab, the scene records in a second, the Chronicler's four passages alone in a third.
