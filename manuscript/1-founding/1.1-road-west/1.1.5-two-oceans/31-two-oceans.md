@@ -4,7 +4,7 @@ synopsis = """A Japanese watcher's report records the Californian mission at Edo
 turn = """He has both oceans now, and across each of them something he cannot say."""
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
-draft = "r6"
+draft = "r7"
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
 
@@ -64,7 +64,9 @@ It was cool after the glare. They had cut the church out of the reef, block by b
 
 "You said no for eighteen months."
 
-"I said it very well. I gave up an island in October, and now it is a sister." He walked three paces, and bowed to somebody. "Your children will stand behind mine, and nobody will ever again think of putting you on my chair to be rid of me. Wyllie added it up. And then he sent me a paper, your Mr. Thorne, the oddest I ever had from a man who was asking for something. It was a list of everything that you have, and it said that none of it was to be his. I believe that he got it from the old lady there with the fan. He had spelled it all right."
+"I said it very well. I gave up an island in October, and now it is a sister." He walked three paces, and bowed to somebody. "I have a son now. Your children will stand behind him, and nobody will ever again think of putting you on my chair to be rid of me. Wyllie added it up. And then he sent me a paper, your Mr. Thorne, the oddest I ever had from a man who was asking for something. It was a list of everything that you have, and it said that none of it was to be his. I believe that he got it from the old lady there with the fan. He had spelled it all right."
+
+Victoria had sent him to her. She did not say so.
 
 She could see him, standing at the front beside Lot, with his hat in his hand, for nobody had told him where to put it down. He was thirty-four, and he looked as he had looked in the canoe, waiting for the wave. He had been back from Japan for nine weeks, and was thinner for it, and there was a mark across the backs of two of his fingers, healed white, that he had told her was from a furnace. He was not looking at the coral or the king or the rows upon rows of hats. The old woman had got round the end of Kauaʻi and crossed to Hawaiʻi, and other voices had come in, and it went along both sides of the aisle with them as they walked, not loud, land after land, from the mountains to the sea, and he was listening to it. She saw his lips move. He was a name behind them, and then he had caught up.
 

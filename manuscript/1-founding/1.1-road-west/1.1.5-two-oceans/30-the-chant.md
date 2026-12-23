@@ -4,7 +4,7 @@ synopsis = """At Honolulu Elias signs the Confederation after the President and 
 turn = """He is given the one chair, and the one person he cannot be given sings that she has chosen him, and still cannot have him."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
-draft = "r8"
+draft = "r9"
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
 
@@ -41,7 +41,7 @@ It was perfectly true, and they drank it. Vallejo rose, and bowed to the king, a
 
 "You see how he does it," he remarked in Spanish to the table at large. "I have been given my own signature as a present."
 
-The choir sang after the fruit, on the steps, under the lamps. It was the choir from Kawaiahaʻo, the chiefs' church, in white, down to the size of a chair, and Victoria had left the table to lead it. She stood with her back to the company and beat the time with one hand, hardly moving it. There was a small boy at the end of the second row who came in late. He was not late by much. He was late by the same amount every time, in every verse, with his chin up and his eyes shut, and after the second hymn she stopped looking at him and began simply to wait for him, a hair's breadth, at the end of each line, and the rest of them learned to wait too, and by the anthem you would have said that it was written so. Elias, who had sat down expecting to be moved by the harmony, found that he was counting the boy.
+The choir sang after the fruit, on the steps, under the lamps. It was the choir from Kawaiahaʻo, the chiefs' church, in white, down to the size of a chair, and Victoria had left the table to lead it. The Honolulu papers had been marrying Elias to her since the spring, and he had not written in to correct them. She stood with her back to the company and beat the time with one hand, hardly moving it. There was a small boy at the end of the second row who came in late. He was not late by much. He was late by the same amount every time, in every verse, with his chin up and his eyes shut, and after the second hymn she stopped looking at him and began simply to wait for him, a hair's breadth, at the end of each line, and the rest of them learned to wait too, and by the anthem you would have said that it was written so. Elias, who had sat down expecting to be moved by the harmony, found that he was counting the boy.
 
 It must have been past midnight when he went out to look for some air. The carriages were gone, and most of the lamps, and Vallejo had been put to bed with ceremony. He went along the side of the house where the kitchens were, and round the corner of it, and stopped, since there were people there.
 
@@ -150,6 +150,8 @@ cites: the vote on the Articles; the Confederal Council's journal; Caleb's lette
 status: drafted
 -->
 
+On the thirtieth day the companies went home, and the rolls went back to the court. The two men who had signed the call were on the Pacific.
+
 The Articles were ratified at Sacramento in September, narrowly, and the votes that made the difference were Broderick's. His members were paying what they owed the government that had put the Committee out of their city, and the rest of San Francisco's voted against. The journal has no speech by Elias. Hawaii's legislature took until November, because California had named a price. It would not share a market with plantations that jailed their Chinese laborers for leaving, and the kingdom ended the penal contract in the same session, over the planters' protest.
 
 When the Confederal Council sat for the first time, at Monterey, the delegate who stood up to nominate a Chancellor was a Californian who had voted against the Articles in September. The clerk took down his reason, since somebody had asked him for it. The thing would be run by somebody, he said, and he would sooner it were the man the country already knew. A delegate from the mining counties had said very nearly that of the same man, in the same town, four years before. Elias took the one office and gave up two. Pablo de la Guerra became First Minister, the mint and the public credit went to the Confederation, and the mines and the revenue stayed California's under the deputy who had been doing the work. His critics pointed out that both chairs had gone to his own people, to the man who taught him the customs house when he was twenty and to a man he had trained himself, and that the offices had changed hands and the program had not. His friends said that he had been called a dictator in May and had one chair by Christmas. Both observations are true. The journal does not list the guests, but Alvarado was one of them, in the town where he had once taken the presidio with a single cannon shot, and he rode home the next day.
@@ -212,7 +214,7 @@ He looked worse than he had a year ago, and he was moving faster. The bank would
 
 Neither of the men looked at her. Sherman had stopped walking. He stood at the bare window with his back to the room, and beyond him there was a big ship going out with the American flag blown straight from her gaff. The whistle was going in his chest.
 
-"There's one more," he said, and he did not rap on anything. "I went to school to that. They fed me, they taught me to draw a fort. I'll drill your people till they drop, and if somebody comes up that beach I'll fight him, I don't care who sent him. But I'm not going over there after them. I won't take an army into the United States. Not for you and not for him. If you've got a use for me in your head that's got that in it, any time, ten years off, then say so now, and I'll go and be a son-in-law."
+"There's one more," he said, and he did not rap on anything. "I went to school to that. They fed me, they taught me to draw a fort. I'll drill your people till they drop, and if somebody comes up that beach I'll fight him, I don't care who sent him. But I'm not going over there after them. I won't take an army into the United States, not for you and not for him, and if that's what you want an inspector for, say so, and I'll go and be a son-in-law."
 
 Something chimed in the crate in the doorway, where the wind had got at it. Elias had put his hand into his coat, on the folded paper.
 

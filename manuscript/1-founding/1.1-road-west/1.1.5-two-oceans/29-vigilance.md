@@ -4,7 +4,7 @@ synopsis = """Vallejo makes Elias First Minister to bring his power into the cha
 turn = """The citizens he called retake the city for the law, and he spends their gift, for the first time, against them."""
 canon = ["CR-108", "CR-109", "CR-111"]
 mode = "mixed"
-draft = "r4"
+draft = "r5"
 mode_note = "The Chronicler gives the First Ministry and the rising as one chain; Elias's three scenes are the recovery, each faster and hotter than the last."
 +++
 
@@ -43,7 +43,7 @@ present: CT-ELIAS, CT-SHERMAN, the bank's clerk (an unopened ledger)
 turn: Sherman gives the plan that makes the friends a sworn roll, and refuses to lead it.
 synopsis: Elias lands in the third week of June and goes first, before he calls anyone, to the bank. Sherman, thirty-six, talks faster than Elias and smokes through the interview: what the First Minister has is friends, and a government that fills a city with its friends has raised a committee of its own. Elias asks how the friends could be made into something else. Sherman says it cannot be done, and then how it might be: every name on a roll, sworn to the court, a regular officer in every company, a date to go home. Elias writes it down in front of him. Sherman will not command them.
 reveals: institutions: the roll, the oath to the court, the regular officer and the date to go home, a crowd made into a posse
-build: Enters on Sherman striking a match to a cigar that has gone out, before he says a word. Particulars: the four terms counted off in Sherman's quick voice; Elias's pencil on bank paper; Sherman pacing between the windows. Stops on Sherman's no, and Elias already folding the paper.
+build: Enters on Sherman striking a match to a cigar that has gone out, before he says a word. Particulars: the four terms counted off in Sherman's quick voice; Elias's pencil on bank paper; Sherman pacing between the windows. Stops on Sherman's no, waiting, with his chin up (Stage 5; it had stopped on the folded paper).
 unsaid: that Elias came to the bank to be refused, and to have the plan
 weight: set-piece
 target: 800
@@ -113,8 +113,6 @@ Elias put *circuit*.
 "No."
 
 Sherman went back round the desk and sat down for the first time, and was up again. "No, sir. I won't lead citizens against citizens because a minister called for it. If it goes wrong it's a massacre and it's mine. And if it goes right, why, you'll have been lucky in the man who led it, and the next minister who tries it will think it was the plan." He waited. He had his chin up.
-
-Elias had folded the paper in three, and was running his thumbnail down the crease.
 
 § benicia · elias · 1856-06
 <!--
