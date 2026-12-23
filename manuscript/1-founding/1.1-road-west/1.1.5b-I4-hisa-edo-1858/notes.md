@@ -73,3 +73,4 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Cut to pay for it:** most of the assay (the spitting silver, the hammering, the brown gold, the second look at the curls), the *fineness* exchange, the drip by the door. *What did I say?* now does the work of *fineness*: a word asked about, but between the two of them.
 - **Length:** about 2,600 words, over the waiver's 2,000–2,200. For the author.
 - **Not done:** no fresh-context reader has seen r3.
+- **Reading copy (r3):** Claude Doc "Pacifica I-4 · Uehara Hisa, Edo, June 1858 (r3)", https://claude.ai/artifact/J2TK88QbvgATHZWzKZ1Y2H. The r2 copy is kept for comparison.
