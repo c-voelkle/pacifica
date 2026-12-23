@@ -83,3 +83,15 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - **Fixed:** the crested bales passed the watcher's own gate (now they come in by the back); parted gold is brown until it is reheated; they looked into a fire that was behind them (now they sit beside its mouth); she saw the brush with her back to it (now she hears it); Gonji draws the cup as he would gold, which does not spit; "the first day", not "the first night"; six pronouns and small repeats.
   - **Overruled:** cutting "No one had moved over for me at a fire before" (the blind reader's first moment of feeling), "He was good at his work" and "He had his answer then"; Ogura's second weighing stays, being in chapter 31.
 - **Reading copy (r4):** https://claude.ai/artifact/9kHdY3hZ7M5Tszt4ar4J1J. At the author's reading, for the lock.
+
+## The author's comments on r4, and r5 (23 December 2026, 17:46–21:52)
+
+Worked in the r4 reading copy, comment by comment; the doc's text is now the manuscript's. The author at 21:52: "I think it's quite good now."
+- **The opening** explains what a reader without the history needs: Naha is foreign and harmless, Kagoshima is Satsuma, a lord's own dealings with foreigners are treason, why he does it, and what she would be taken for ("Satsuma's spy sitting at the shogun's own table").
+- **The figures and the sum** are spelled out: gold buys more silver abroad; a bu is Edo's silver coin; four bu here, twelve at California's price.
+- **The cover:** repeating her word would have given the watcher a second hearing (the author). Mr. Thorne now talks in English over it, and says "Slowly" without knowing that it was her word ("So did I").
+- **The burn** is no longer his mistake: Gonji slips, the red tongs swing at her face, and he stops them with the back of his hand. The straight bar is the white mark of chapter 31; "from the furnace" is what he tells the table, as he told Victoria.
+- **The hand:** she studies it as made work. "No one had moved over for me at a fire before" went with the old burn.
+- **The author's own edits:** "a long way from Edo and the shogun"; "Mr. Thorne asked"; three paragraph breaks; *Slack* and *Short weight* cut from "You talk like him".
+- **Sources:** the penalty and the word "treason" remain Hisa's view, not a sourced sentence (`research.md` F11).
+- **Checks on r5:** about 3,020 words. All bands pass but "and", 35.1 per 1,000 against a ceiling of 34; the text the author approved stands. Canon lint and the outline check are clean.
