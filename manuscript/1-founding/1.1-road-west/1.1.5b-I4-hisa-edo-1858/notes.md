@@ -56,3 +56,20 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **For the amendment (CR-108-R12):** Hisa lays the fire on the sixth night; the furnace man laid the first five (L441 has her build it night after night).
 - **Open:** Q8. The draft follows CR-099 (he never asks for Manjirō), so chapter 31 contradicts it until the sentence there is changed. B1 found the contradiction on its own.
 - **Reading copy (r2):** Claude Doc "Pacifica I-4 · Uehara Hisa, Edo, June 1858 (r2)", https://claude.ai/artifact/6a4NdYf17ZsUPXszU6WegC (reader edition: heading and prose only). At the author's reading.
+
+## The author's reading of r2 (23 December 2026, 17:09)
+
+- **The author:** "there's a lot of chemistry going on in this passage, but almost none of it is between the narrator and Mr. Thorne." His points: her attention snags on his body only once; he does not notice her trembling; the watching is never felt; she does not skip a beat at her own words; they never move closer; the burn has no meaning; the other men have no names or descriptions; half a sentence on why Kagoshima is so dangerous. He asked how it might be done. Two outside reviews came with it.
+- **r3 is the answer, as a proposal;** r2 stands at `adb65ad`.
+  - **The danger** is laid down before it is needed: the lord lent her without telling the shogun, and it would cost him his province and her her head; the jail keeps time by the bell that lights the fire (`research.md` F11). At the tongs only the body is left: the back of her neck is cold.
+  - **The shoulder.** Mr. Thorne screens her hands, and then says her word himself, badly, so that it passes for a Californian one. That is why the brush goes on, and why the report has the tongs and not the word (chapter 31).
+  - **The burn** is the second night: she told him to wait, he reached past her from habit, and then he moved over. Since then she has known where that hand is.
+  - **Her sentence quoted back:** the interpreter has no English.
+  - **The watching:** "never once caught him looking at me"; the lantern lifted at his laugh; after it he speaks so low that she must lean.
+  - **The distance:** both on the one wall with a basket of oak between them; she leans over it twice; at the close the oak goes on the fire and she sits down where the basket had been. No touch, no look, no hour (brief §5).
+  - **Names:** Sugita and Ogura from the head of the long paper, read upside down; Gonji by asking; the watcher has not given his.
+- **Taken from the reviews:** the Honolulu bag moved to the last silence; the packet and the second row; the koban weighed; the flask wrapped, not dried on a sleeve; "He blew nine, and that one held"; the young official shouts at her, not at Mr. Thorne; the last sentence's chain of "and" broken; `present` merged.
+- **Not taken:** a question in English as his cover (saying her word does more, and tells the reader why nothing came of it); the smell of wet cloth, incense and hair oil; the watcher's age and face ("narrow" and "in his forties" are what the walk-on rule is against); "closer than before" at the end, which says what the basket shows.
+- **Cut to pay for it:** most of the assay (the spitting silver, the hammering, the brown gold, the second look at the curls), the *fineness* exchange, the drip by the door. *What did I say?* now does the work of *fineness*: a word asked about, but between the two of them.
+- **Length:** about 2,600 words, over the waiver's 2,000–2,200. For the author.
+- **Not done:** no fresh-context reader has seen r3.

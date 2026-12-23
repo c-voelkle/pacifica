@@ -65,6 +65,12 @@ Stage 3 (23 December 2026). A pantry for the drafter: sourced particulars, and w
 
 **F10. The rain.** Ii himself wrote at the end of the next month that there had been a great deal of rain that summer [S: his letter, National Diet Library]. The watcher's "light rain, new ink" belongs to that June.
 
+**F11. The bell and the jail** (for r3; the author, 23 December 2026, 17:09: the reader must feel the danger).
+- The bell of Hongokuchō, the first of the city's hour bells, stood a few streets from the mint and was rung day and night [S~: Chūō ward; Tabi-mag].
+- The shogunate's jail at Kodenmachō, where beheadings were done inside the wall [S~: Chūō ward's page on the site; President], is about a kilometer from the mint's site (the Bank of Japan today) [S~: a walking map]: a quarter of an hour.
+- Tradition has the bell-ringer late on the day of an execution, so that the condemned lived a little longer [S~: Atlas Obscura]. It reaches the page as what "people said".
+- **[V]** That exposure would cost Satsuma's lord his province and her her head. The lord's private dealings with California are canon (L439, L441); the penalty is her fear, not a sourced sentence.
+
 ## 2. The evening, in order
 
 Nothing here goes on the page as a list.
@@ -90,7 +96,7 @@ Nothing here goes on the page as a list.
 
 - Whether the mint ever worked at night. No source says. The furnace after dark is canon.
 - What the mint's rule about an unattended fire was. F1's rule is invented.
-- The names and ranks of anyone at the table. None is named.
+- The names and ranks of anyone at the table. Sugita, Ogura and Gonji (r3) are invented; none of the three names is used elsewhere in the repo.
 - Californian coin. The assumption stays that it is struck on the American standard, and that the silver on the table is Mexican.
 
 ## 5. Sources
@@ -104,5 +110,6 @@ Nothing here goes on the page as a list.
 - Glass: [Kuroda Seiki on Nariakira's glass](https://www.tobunken.go.jp/kuroda/archive/k_biblo/pdf/05/05-p.190-194.pdf), 1905.
 - Ryukyu: [Satsuma's dress rules](https://ddd.uab.cat/pub/caplli/2026/335197/Colfra_2026_369-393.pdf), abstract only; [Ryukyuans in Edo](https://samurairevolution.omeka.net/exhibits/show/km/ryukyu-page-1), citing Hellyer and Smits; [the hands of married women](https://ir.library.osaka-u.ac.jp/repo/ouka/all/75721/cac06_081.pdf).
 - Fire: [Edo's edicts](https://www.tfd.metro.tokyo.lg.jp/libr/qa/qa_46.htm); Stanley, *Stranger in the Shogun's City*.
+- The bell and the jail: [the bell of Hongokuchō](https://www.city.chuo.lg.jp/a0052/bunkakankou/rekishi/tokyobunkazai/dosyokokutyotokinokane.html) and [the jail's site](https://www.city.chuo.lg.jp/a0052/bunkakankou/rekishi/tokyobunkazai/royashiki.html), Chūō ward; [the hour bell](https://tabi-mag.jp/tk1293/); [the late bell](https://atlasobscura.com/places/jisshi-park); [the distance](https://san-tatsu.jp/articles/479073/); [beheading at the jail](https://president.jp/articles/-/75050). Read as search extracts.
 - [Ii Naosuke's letter](https://www.ndl.go.jp/file/jikihitsu/part2/reprint_049.pdf), 29th of the sixth month, Ansei 5.
 - Mitchell, *Manual of Practical Assaying* (2nd ed., 1854), through 1.1.3's `research.md`.
