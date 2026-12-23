@@ -4,7 +4,7 @@ synopsis = """At Honolulu Elias signs the Confederation after the President and 
 turn = """He is given the one chair, and the one person he cannot be given sings that she has chosen him, and still cannot have him."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
-draft = "r5"
+draft = "r6"
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
 
@@ -178,7 +178,7 @@ status: drafted
 
 The wind took Elias's hat at the corner of Harrison Street, while he was still folding the paper away into his coat, and he held on to the paper and let the hat go.
 
-He had read it on the wharf, with the mail boat's crew stepping round him, and again coming up the hill. There had been nothing in the bag from Honolulu, and he had looked again to be sure. This was from Kagoshima, by the Naha brig, and it was a report on a furnace. The lord's works had tried to draw a tube of clear glass as long as a man, and had failed at it, and somebody had put the failure into English for him. He had been getting reports from there ever since Manjirō had a school, and there used to be a missionary in them somewhere, a *verily* or a *by the blessing*. There was no missionary in this. *The tube broke at the fourth hour,* it said. *The cause is not known. The sand was washed twice, and the clay was not weighed before the firing.* And at the foot, very small, where the translator of a paper sometimes puts himself and sometimes does not, there was a name. Hikozō, who had come down with him for the mail, looked at it for some time. It was a woman's, he said. Uehara Hisa.
+He had read it on the wharf, with the mail boat's crew stepping round him, and again coming up the hill. There had been nothing in the bag from Honolulu, and he had looked again to be sure. This was from Kagoshima, by the Naha brig, and it was a report on a furnace. The lord's works had tried to draw a tube of clear glass as long as a man, and had failed at it, and somebody had put the failure into English for him. He had been getting reports from there ever since Manjirō had a school, and there used to be a missionary in them somewhere, a *verily* or a *by the blessing*. There was no missionary in this. *The tube broke at the fourth hour,* it said. *The cause is not known. The sand was washed twice, and the clay for the pot was not weighed before the firing.* And at the foot, very small, where the translator of a paper sometimes puts himself and sometimes does not, there was a name. Hikozō, who had come down with him for the mail, looked at it for some time. It was a woman's, he said. Uehara Hisa.
 
 He went up the rest of the hill bareheaded. You could see the whole of the bay from there, blown white, and Sherman's front door stood open with a crate in it.
 

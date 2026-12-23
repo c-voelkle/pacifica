@@ -280,3 +280,4 @@ B2 was run with `--window 6`.
 - **31:** the officer with the little book is French (chapter 27); one mark, not two, on his fingers; the silence comes before Mr. Clark begins to read; Ii is made Tairō three days after Hotta's return (20th to 23rd of the 4th month, 1 to 4 June; research.md corrected). "Judged the heat" is cut from the watcher's entry, since the interpreter's own report now says that judging by eye is no measure.
 
 - **Hisa's report again (12:35; ch. 30 r5, ch. 31 r4):** the author's new line, "The sand was washed twice, and the clay was not weighed before the firing", replaces the one about the heat: two facts and no maxim. With the maxim gone, the watcher's "judged the heat" is restored in chapter 31.
+- **12:36, ch. 30 r6:** "the clay for the pot" (author), so that the clay is not taken for the tube.
