@@ -45,3 +45,13 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 ## Stage 4 (23 December 2026)
 
 - **r1** (`the-koban.md`). First written at 2,840 words with "and" at 45 per 1,000, which is Abigail; rewritten and cut to about 2,380.
+- **Three fresh-context reviews of r1** (Pass A, B1, B2; packets built from `manuscript/1.1.5-brief`, with chapters 25–31 or 28–31 in full). B2 could not have its summary of 1.1.5, which is written at that section's lock, and read the last four chapters instead.
+  - **The unsaid landed.** B2 found the *we* and the missing name without being told, and never named envy. Asked what she had not told the truth about: "I caught no lie, only evasions."
+  - **Logic faults, all fixed in r2:** a woman of Naha would know Satsuma's mark very well (now: that lord had no reason to send her charcoal); too little silver for the acid to work; Mr. Thorne answered a remark about Dutch glass that she had just said she did not pass on (now he asks whose the flask is, and she can tell him); the rule about the fire came as news on the sixth night (now the furnace man laid the first five and sat them out); nothing explained why two foreigners are left alone (now the door stands open and the light can be seen from the gate); his finger found a line he could not read (he had watched it written).
+  - **Merged:** the man at the gate and the man by the door are one, the watcher of `the-edo-report`. He writes *Naha* in the first line and hears Kagoshima in the middle.
+  - **Changed on the refusal:** "They can ask you for that book" / "I'd have to" repeated Castro's scene (chapter 31, same beat, same grammar) and did not say what the danger was. Now the book is printed, as all his are ("I print mine", chapter 30), and it is her father's name too.
+  - **Cut as leaks or buttons:** "There was no one at the table I could have told"; "with room on it for a name"; "It was he who said it"; the drop on the nib (Victoria's, chapter 28); "thought the better of him".
+  - **Overruled:** the *fineness* exchange, the broken seal and "He had his answer then, and could have said it" stay.
+- **r2:** about 2,360 words, some 160 over the author's range; beat 7 with the close is about 620. All bands pass: "I, me, my" 24.2 (ceiling 35, so the band holds in a scene with much talk), "and" 33.5 (ceiling 34, the one to watch).
+- **For the amendment (CR-108-R12):** Hisa lays the fire on the sixth night; the furnace man laid the first five (L441 has her build it night after night).
+- **Open:** Q8. The draft follows CR-099 (he never asks for Manjirō), so chapter 31 contradicts it until the sentence there is changed. B1 found the contradiction on its own.
