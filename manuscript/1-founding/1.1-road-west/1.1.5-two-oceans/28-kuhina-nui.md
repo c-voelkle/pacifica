@@ -4,7 +4,7 @@ synopsis = """Kuhina Nui at sixteen, Victoria presides over the treaty: reciproc
 turn = """Someone with power tells him no across a table and makes it stand, and the one man who laughs at him wants nothing."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-112"]
 mode = "pov"
-draft = "r9"
+draft = "r10"
 mode_note = "No Chronicler: Victoria's refusal and Elias's fall in the stream, the two sides of Honolulu in 1855. The First Ministry comes after the treaty (L530, 'the next stage') and opens chapter 29 with the rising (G2, fourth outside review)."
 +++
 
@@ -41,9 +41,9 @@ The woman looked at the ground. He had won, she said, by the length of the horse
 
 She did not go in yet. She went on past the big house, as she did every morning, to where the kou trees were, very old and dark, dropping their orange flowers on the grass, and her women stopped a little way back. It was a small white house of coral with a door in it and no window. Her mother had lain in it since before Victoria could sit up, and her uncle since January, when they had carried him across from the big house under the feather standards, with the guns going a minute apart from Punchbowl, the hill behind the town, and people wailing on the roofs. The wreaths from that time had gone brown. There was a new one on the step, of maile, still wet, and nobody would ever tell her who had walked up into the mountains in the dark to get it.
 
-She did not pray. She told them what there was before the council that day, as she would have told any of her elders who had asked it over breakfast. It was timber and flour, and coal for ships, and the ships were to stay two days. There was nothing in it, she told them, that they would mind.
+She did not pray. She told them what there was before the council that day, as she would have told any of her elders who had asked it over breakfast. It was timber and flour, and coal for ships, and the ships were to go when they were asked. There was nothing in it, she told them, that they would mind.
 
-Then she came back. The top step of the big house was a hand higher than the others. She had fallen over it when she was five and the paint was wet, running in to see the rooms, and her father had picked her up and said that he would have it altered before she came to live there. She took it now without looking. In the front room, in a gilt frame that twelve French sailors had been wanted to carry, hung the king of France. She had stood on those steps to receive him, when she was nine, and he had been turned out of his own palace within a fortnight of his coming to live in this one. He was very well painted. No one had liked to take him down.
+Then she came back. The top step of the big house was a hand higher than the others. She had fallen over it when she was six and the paint was wet, running in to see the rooms, and her father had picked her up and said that he would have it altered before she came to live there. She took it now without looking. In the front room, in a gilt frame that twelve French sailors had been wanted to carry, hung the king of France. She had stood on those steps to receive him, when she was nine, and he had been turned out of his own palace within a fortnight of his coming to live in this one. He was very well painted. No one had liked to take him down.
 
 The Superintendent was early too. She saw him through the farther door, by himself on the veranda in his black coat, with a roll of paper under one arm. He had laid his other hand flat against the wall of the house, where two blocks of the coral met, and was feeling along the joint with his thumb to find how it was done. Then he saw her there, and took his hand away and put it behind him, exactly as if she had caught him at a cake.
 

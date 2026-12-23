@@ -4,7 +4,7 @@ synopsis = """At Honolulu Elias signs the Confederation after the President and 
 turn = """He is given the one chair, and the one person he cannot be given sings that she has chosen him, and still cannot have him."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
-draft = "r7"
+draft = "r8"
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
 
@@ -152,7 +152,7 @@ status: drafted
 
 The Articles were ratified at Sacramento in September, narrowly, and the votes that made the difference were Broderick's. His members were paying what they owed the government that had put the Committee out of their city, and the rest of San Francisco's voted against. The journal has no speech by Elias. Hawaii's legislature took until November, because California had named a price. It would not share a market with plantations that jailed their Chinese laborers for leaving, and the kingdom ended the penal contract in the same session, over the planters' protest.
 
-When the Confederal Council sat for the first time, at Monterey, the delegate who stood up to nominate a Chancellor was a Californian who had voted against the Articles in September. The clerk took down his reason, since somebody had asked him for it. The thing would be run by somebody, he said, and he would sooner it were the man the country already knew. A delegate from the mining counties had said very nearly that of the same man, in the same town, four years before. Elias took the one office and gave up two. Pablo de la Guerra became First Minister, the mint and the public credit went to the Confederation, and the mines and the revenue stayed California's under the deputy who had been doing the work. His critics pointed out that both chairs had gone to his own people, to the man who taught him the customs house when he was twenty and to a man he had trained himself, and that the offices had changed hands and the programme had not. His friends said that he had been called a dictator in May and had one chair by Christmas. Both observations are true. The journal does not list the guests, but Alvarado was one of them, in the town where he had once taken the presidio with a single cannon shot, and he rode home the next day.
+When the Confederal Council sat for the first time, at Monterey, the delegate who stood up to nominate a Chancellor was a Californian who had voted against the Articles in September. The clerk took down his reason, since somebody had asked him for it. The thing would be run by somebody, he said, and he would sooner it were the man the country already knew. A delegate from the mining counties had said very nearly that of the same man, in the same town, four years before. Elias took the one office and gave up two. Pablo de la Guerra became First Minister, the mint and the public credit went to the Confederation, and the mines and the revenue stayed California's under the deputy who had been doing the work. His critics pointed out that both chairs had gone to his own people, to the man who taught him the customs house when he was twenty and to a man he had trained himself, and that the offices had changed hands and the program had not. His friends said that he had been called a dictator in May and had one chair by Christmas. Both observations are true. The journal does not list the guests, but Alvarado was one of them, in the town where he had once taken the presidio with a single cannon shot, and he rode home the next day.
 
 In the winter after his death a historical society sent out its clerks to ask what was left of each party that had ever given him anything why they had done it, and printed the answers in two languages in a memorial series. I have the bound folio. The old Californios say that he was Alvarado's godson, and that one did not ask more. The miners say he gave a true weight. The Sonorans say that he kept his word about the tax. The men who had been at Olompali talk of nothing but a piece of rising ground, and which side of it the sun was on. The merchants say the coin was good, and one of the men sworn in 1851 tells about a night on a levee, in the rain, when the Director had the other end of his plank. He does not say that they spoke. No two of the accounts agree, and every one of them is sure.
 
@@ -184,7 +184,7 @@ He went up the rest of the hill bareheaded. You could see the whole of the bay f
 
 "Go round!" Sherman shouted, from inside. "No, climb over it, everybody does. You've lost your hat."
 
-The house had been stripped to the walls. There were pale squares on the paper where pictures had hung, and in the middle of the parlor floor a woman with her sleeves rolled up was kneeling at a trunk, laying sheets into it and counting them under her breath.
+The house had been stripped to the walls. There were pale squares on the paper where pictures had hung, and in the middle of the parlor floor a woman with her sleeves rolled up was kneeling at a trunk, laying sheets into it and counting them.
 
 "Fourteen," said Ellen Sherman. "How do you do, Mr. Thorne. I'd offer you a chair, but it's in the hall with a label on it. Fifteen. We are going to Lancaster, Ohio, where they have summers."
 
@@ -252,7 +252,7 @@ Her women kept the time on the matting with the flats of their hands, and Victor
 
 It was the hour after dinner, in her own house, with the lamps lit and the doors open on the street. She had made the song in a week. It was called *Pua Hau ʻo Maleka*, the hau blossom of America, and it asked, as such songs do, very innocently, where that flower grew, and who had gone over the sea to look for it, and whether a girl who had seen it could be expected to wear another. It had a tune that a child could carry. Lydia Kamakaʻeha, who was David's sister, and had no business to be so happy, sat at her elbow and came in under her on every last line a third below.
 
-David heard it through. He was one-and-twenty, and his people had stood beside her grandfather, and the king had told him that it was arranged. At the Royal School they had walked to church on Sundays two by two, eldest first, and hers had been the hand that he was given to hold. She had not disliked it. He kept his eyes on her for the first verse and on the floor for the second, and by the third his foot had begun to go, for he could no more sit still under a tune than she could, and she saw him feel it go, and leave it.
+David heard it through. He was twenty, and his people had stood beside her grandfather, and the king had told him that it was arranged. At the Royal School they had walked to church on Sundays two by two, eldest first, and hers had been the hand that he was given to hold. She had not disliked it. He kept his eyes on her for the first verse and on the floor for the second, and by the third his foot had begun to go, for he could no more sit still under a tune than she could, and she saw him feel it go, and leave it.
 
 When it was over the palms stopped all together.
 

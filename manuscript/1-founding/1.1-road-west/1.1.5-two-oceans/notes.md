@@ -288,3 +288,19 @@ B2 was run with `--window 6`.
 - **31 r5:** the Bowditch is the 'fifty-nine, and Elias sent one by the brig that he never heard of again, so he did not leave the request of 1853 (chapter 26) unanswered for seven years; an 1859 printing by E. & G. W. Blunt exists [S~]. The mate picks Elias out at the gangway beside the two swords (no hat is ever established). "He tried the name twice, carefully", so that Kalauao's "He said it over until he had it" (chapter 28) stands alone.
 - **30 r7:** two of the four "for some time" are gone (the beach, Hikozō and the signature).
 - "After that you can proceed to the read-through": **G3 passed** for chapters 28, 29, 30 and 31. Stage 5 follows.
+
+## Stage 5: the whole section (23 December 2026)
+
+Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula for `tics.toml`; finding-aid audit clean. Voice bands still out for Elias (mean 15.3 against 17–26) and the Chronicler (11.2% over forty words against 12–15%); Victoria is in. Three fresh readers: B2 over the section, Pass A over the section, the Chronicler's referee.
+
+**Applied (fact, consistency, leaks):**
+- 26 r7: the delegate lost one year's residence to the convention, not to Elias, who was not heard on it (L391).
+- 27 r4: the list goes to the Sacramento houses at noon and to the city's by the night boat.
+- 28 r10: Victoria tells the tomb that the ships are to go when they are asked (the two days are for leaving); she was six when the paint was wet (the house was begun in July 1844).
+- 29 r4: Scannell is named in the handbills passage, so that the Plaza's "Scannell's?" has something behind it.
+- 30 r8: "program"; David is twenty (born 16 November 1836); Ellen counts aloud.
+- 31 r6: the island is given up in October (the advice left Monterey in late September); "missionaries", since "mission" is the embassy there; the gangway once. In the Edo report, cut as leaning on the affair: who came and went and at what hour, and the furnace drawn at the Tiger; "no missionary in it" was Elias's phrase (chapter 30) and is now the interpreters' own, "it came out of no book they knew"; the day's work, and the good many answered queries, had no paper.
+
+**Overruled:** Coleman was president in 1851 (L535; the historical record agrees); the white mark in `nuuanu` stays (the author aligned it, 12:32); the hats, "somebody" and "nobody" wait for the trimming pass; chapters 25 and 28 are not cut (B2's list), 28's length being the author's request.
+
+**For the author:** (1) the king's hinge, "I have a son now"; (2) Victoria sent him to the old woman with the fan; (3) the courtship between chapters 29 and 30; (4) the thirtieth day, never seen to end (L544); (5) Sherman's conditions, listed in 29 and again in 30; (6) the three Chronicler passages tightened, "Both observations are true" out; (7) `the-bank` ends on Sherman's chin, not the folded paper (11 of 23 scenes end on a paper, pen or book).

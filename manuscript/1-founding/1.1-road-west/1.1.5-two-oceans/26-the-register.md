@@ -4,7 +4,7 @@ synopsis = """The constitution has carried and Elias holds the Superintendency. 
 turn = """The Republic's state is now run by other men's rules, and the one rule he writes down is older than theirs."""
 canon = ["CR-108", "CR-109", "CR-110", "CR-111", "CR-049", "CR-034"]
 mode = "pov"
-draft = "r6"
+draft = "r7"
 +++
 
 § the-yard · elias · 1852-09/1852-10
@@ -25,7 +25,7 @@ status: drafted
 
 Quiroz came down into the yard, spurs ringing, with his hat in one hand, blinking from a morning spent over small print in a room with one window. Elias came out behind him with the draft.
 
-The constitution had carried at the end of the summer, in the mining counties by more than anywhere else. At Monterey the convention had heard Elias on the mining articles and the school and on nothing else, since he was not a delegate, and had put the mines, the mint, the public credit and the works under one office, the Superintendency of Mines and Public Revenue, to turn the placers' royalty into what would outlast them. A mining-county delegate who had lost to Elias on one year's residence the week before moved the article himself; asked why, he had said that the camps knew the man. The accession men, who wanted California in the Union and saw one office holding the purse, the coin and the contracts with Elias's name as good as written on it, had called it a tyranny and lost. Elias had ridden the camps through the summer to ask for votes in person, briefly at each, and now he held the office.
+The constitution had carried at the end of the summer, in the mining counties by more than anywhere else. At Monterey the convention had heard Elias on the mining articles and the school and on nothing else, since he was not a delegate, and had put the mines, the mint, the public credit and the works under one office, the Superintendency of Mines and Public Revenue, to turn the placers' royalty into what would outlast them. A mining-county delegate who had asked for one year's residence instead of two, and lost it the week before, moved the article himself; asked why, he had said that the camps knew the man. The accession men, who wanted California in the Union and saw one office holding the purse, the coin and the contracts with Elias's name as good as written on it, had called it a tyranny and lost. Elias had ridden the camps through the summer to ask for votes in person, briefly at each, and now he held the office.
 
 The yard below the step was full. The same constitution had opened a land register in Sacramento that autumn to settle every old grant and claim, and from the clerk's window to the gate stood the people who had fought the speculators for the lots under their own roofs, come to pay the first installment on their ground: teamsters, a cooper with his apron on, a Mexican family who had come in together and stood together, a man with a child on his shoulders. The clerk at the window wore green silk garters on his sleeves to keep his cuffs out of the ink, and took each payment, and counted it, and wrote, and turned the book round for a mark or a name. Ahead of the cooper a woman with a market basket on her arm had drawn a stocking out of it and was untying the knot at its top with her teeth.
 

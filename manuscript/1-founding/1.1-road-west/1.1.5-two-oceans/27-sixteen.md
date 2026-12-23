@@ -4,7 +4,7 @@ synopsis = """In San Francisco with a Hawaiian mission, Victoria turns sixteen i
 turn = """The woman who will tell him no arrives, and the godfather he never told no is ruined by his rule."""
 canon = ["CR-027", "CR-108", "CR-109", "CR-111", "CR-112"]
 mode = "pov"
-draft = "r3"
+draft = "r4"
 mode_note = "Victoria's first chapter opens on her, with no Chronicler before her; Elias's panic follows in his POV, the price of a proof without a crowd."
 +++
 
@@ -164,4 +164,4 @@ When they rose Alvarado came round by the window, shaking hands as he came, and 
 
 "You are thin," he said in Spanish. "Come down to Monterey and eat. There is always a place laid, you know that." The hand stayed where it was. Elias looked at the papers, and across the levee a boat was blowing for the noon landing, and then the hand patted him, twice, the way one pats a horse, and was gone, and he heard Don Juan at the door asking the doorkeeper after his little girl by her name.
 
-The list went round to the houses at noon. In the morning there was a letter on his table. The clerk said that it had been under the door when he came, and that he had not heard anyone on the stairs. It was one sheet, folded once and not sealed, and it was addressed to the Council of State, in his care. He took it to the window, and through the back of the paper, where the pen had pressed, he could make out how short it was, and below it, large and plain, as he had seen it go down beside the Mexican minister's at Querétaro, the name.
+The list went round to the Sacramento houses at noon, and down to the city's by the night boat. In the morning there was a letter on his table. The clerk said that it had been under the door when he came, and that he had not heard anyone on the stairs. It was one sheet, folded once and not sealed, and it was addressed to the Council of State, in his care. He took it to the window, and through the back of the paper, where the pen had pressed, he could make out how short it was, and below it, large and plain, as he had seen it go down beside the Mexican minister's at Querétaro, the name.
