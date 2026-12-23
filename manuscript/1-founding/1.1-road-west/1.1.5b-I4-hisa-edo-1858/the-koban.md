@@ -5,7 +5,7 @@ turn = """The shogunate's men read the gap aloud for themselves, and she alters 
 canon = ["CR-027", "CR-088", "CR-099", "CR-107", "CR-108"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one night, no listener, no knowledge after June 1858; not a document the Chronicler holds. Quotation marks are English only; Japanese is reported speech (hisa.md)."
-draft = "r3"
+draft = "r4"
 +++
 
 § the-koban · hisa · 1858-06
@@ -17,7 +17,7 @@ turn: The shogunate's men read the gap aloud for themselves, and she alters one 
 synopsis: On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the mint's furnace, over a fire laid by the Californian mission's interpreter. When the mint's man draws the first cup too fast she takes the tongs from him, with a word that is not from Naha, and Mr. Thorne puts his shoulder between her hands and the watcher and says the word himself. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire and tells him to sit with it until it is out, and she passes on the fire without the foreigner. Then Mr. Thorne holds out the pen for her name, and she has him write "the mission's interpreter".
 reveals: technology: Satsuma glass and a glassmaker's fire, both unsigned, open the shogun's gold in his own mint
 weight: set-piece
-target: 2500
+target: 2600
 build: Enters on the gate's list, which has no place for a woman. Particulars: the koban cut in four, another color inside; a shoulder between her hands and the door; the pen held out. Stops on the last of the residence's charcoal going on, and her sitting down where its basket had been.
 unsaid: that she minded whose fire it was said to be
 plants: the-interpreter
@@ -25,11 +25,11 @@ note: Pays off `hisas-name`, planted in 1.1.5's `rincon-hill`; the field is adde
 status: drafted
 -->
 
-*Naha*, the man at the mint's gate wrote, for the sixth evening, and then he held his brush over the list in the same doubt as before. There was no place on it for a woman, so I was not down as one. I came from Kagoshima. In Naha I had spent nine days of my life, the time it took to be hired there as an interpreter. The lord of Satsuma had lent me to a foreigner without telling the shogun, and if that list had ever said so it would have cost him his province and me my head.
+*Naha*, the man at the mint's gate wrote, for the sixth evening, and then he held his brush over the list in the same doubt as before. There was no place on it for a woman, so I was not down as one. I came from Kagoshima. In Naha I had spent nine days of my life, the time it took to be hired there as an interpreter. The lord of Satsuma had lent me to a foreigner without telling the shogun, and if that list had ever said so it would have been the end of his house and of me.
 
-It was still light, with a little rain, and the charcoal had come. I had asked the Satsuma residence for oak, because the mint burned pine, which was good for melting but would not wait. Two bales stood under the eave of the furnace house, each with the lord's mark on the straw as big as a plate. The mint's furnace man, who had no eyebrows left, looked at the mark, then at me, and tipped the bales into two of his own baskets. The runners had to come a second time and take the straw away under their coats.
+It was still light, with a little rain, and the charcoal had come. I had asked the Satsuma residence for oak, because the mint burned pine, which was good for melting but would not wait. Two bales had come in by the back, where nobody kept a list, and stood under the eave of the furnace house, each with the lord's mark on the straw as big as a plate. The mint's furnace man, who had no eyebrows left, looked at the mark, then at me, and tipped the bales into two of his own baskets. The runners had to come a second time and take the straw away under their coats.
 
-For five nights the fire had been his, and he had sat with it afterward until it was out. This one he let me lay. I put pine at the bottom, the small stuff standing on end the way my father stood it, and then the oak, close, all round the little clay oven where the cups would go. He handed me the last pieces himself, and picked them over first.
+For five nights the fire had been his, and the sitting up with it afterward. This one he let me lay. I put pine at the bottom, the small stuff standing on end the way my father stood it, and then the oak, close, all round the little clay oven where the cups would go. The furnace man handed me the last pieces himself, and picked them over first.
 
 We lit it by the bell, at the hour of the Dog. The jail was a quarter of an hour's walk from there and went by the same bell. People said that when somebody's head was to come off the ringer was late with it, to be kind. That night he was on time.
 
@@ -37,7 +37,7 @@ Mr. Thorne came in out of the rain bent over, the lintel having been made for th
 
 The officials' names were at the head of the long paper where everything was put down, Sugita from the finance office and Ogura from the mint. I had read them there upside down, nobody having thought to tell the interpreter. The furnace man's was not on it. He was Gonji, and I had that by asking. The man by the door had not given his. He was very clean, with his wet sandals set side by side, and in six evenings I had never once caught him looking at me. He was good at his work.
 
-Their commissioner had been sent away that month to take care of a part of the castle where no one lived. Neither of them mentioned it, but Sugita had not been to the barber since, and the top of his head was coming in gray. Ogura had fresh oil on his hair and held his silk hem up out of the soot. They had thought that Mr. Thorne made up his figures on the ship. "Do it in their own furnace," I had told him, "and let their man hold the tongs." The request went up in the Chancellor's name, as was proper. So we had melted silver, then his gold, and Sugita had it all down on the paper, which he kept smoothing with his sleeve. Beside it now lay a koban, the gold of Edo.
+Their commissioner had been put out of his office that month, to take care of a part of the castle where no one lived. Neither of them mentioned it, but Sugita had not been to the barber since, and the top of his head was coming in gray. Ogura had fresh oil on his hair and held his silk hem up out of the soot. They had thought that Mr. Thorne made up his figures on the ship. "Do it in their own furnace," I had told him, "and let their man hold the tongs." The request went up in the Chancellor's name, as was proper. So we had melted silver, then his gold, and Sugita had it all down on the paper, which he kept smoothing with his sleeve. Beside it now lay a koban, the gold of Edo.
 
 He moved it toward us with one finger. The stamp was the shogun's, he said, and before the stamp it had been no more than metal.
 
@@ -53,11 +53,11 @@ The sleeve stopped. Ogura looked round to see if a woman from Naha could have fo
 
 "That was not for the table," I said.
 
-He looked at Gonji's back for a moment, and then very carefully at the floor.
+He looked at Gonji's back for a moment, and then down at his knees.
 
-The koban was weighed. It was too much for one cup and would have to be cut, which neither of them would do. Gonji waited until Sugita was looking at the paper, and put a chisel to it, across and across. Outside it was as yellow as an egg. Where it was cut it was pale, with some green in it.
+The koban was weighed. It was too much for one cup and would have to be cut, which neither of them would do. Gonji waited until Sugita was looking at the paper, then put a chisel to the coin, across and across. Outside it was as yellow as an egg. Where it was cut it was pale, with some green in it.
 
-The pieces went into four cups, with lead and more than their weight of silver, and then there was only the heat to see to. Past red there was one at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I put up my hand Gonji gave it air, when I put it down he stopped, and after a time he was not looking at my hand. The cups would have to come out by degrees. If the cold came at them all at once the silver spat, and the gold was lost with it.
+The pieces went into four cups, with lead and more than their weight of silver, and then there was only the heat to see to. Past red there was a heat at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I put up my hand Gonji gave it air, when I put it down he stopped, and after a time he was not looking at my hand. The cups would have to come out by degrees. If the cold came at them all at once the silver spat, and the gold was lost with it.
 
 Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room for one. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night I had told him to wait, and he had reached in past me for a cup all the same, having drawn his own for ten years. The heat took him across the backs of two fingers. He set the cup down where it belonged, looked at the fingers, looked at me, and moved over. No one had moved over for me at a fire before. Since then he had asked, and I had known without turning my head where that hand was.
 
@@ -65,7 +65,7 @@ Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room 
 
 "No. It's true."
 
-One cup cleared before the others. Gonji took it by the lip and brought it straight out, as he would have brought iron. I had the tongs out of his hand before he had turned round. One word was said. It was *slowly*, in the speech of Kagoshima.
+One cup cleared before the others. Gonji took it by the lip and brought it straight out, as he would have brought gold. I had the tongs out of his hand before he had turned round. One word was said. It was *slowly*, in the speech of Kagoshima.
 
 The two at the table had heard a foreign woman say something foreign. By the door the brush stopped. In that man's trade they knew what every province sounded like.
 
@@ -73,13 +73,13 @@ I had the cup back in the mouth of the oven, half in, half out. My face was a fo
 
 Mr. Thorne did not look at me. He shifted on his heels, as a man will whose foot has gone to sleep, and when he had done there was a shoulder between my hands and the door. His coat had not dried on that side, and it began to steam. Then he turned his head and said my word to Gonji. He said it loudly and very badly, pointing at the other three cups, as if it were a thing they said in California.
 
-A word that a Californian used was a Californian word. The brush was wetted, and went on.
+After a moment I heard the brush being wetted, and then it went on. I did not look round.
 
-He stayed where he was. There was a seam along the top of the shoulder, a hand's breadth from my eyes, and I went along it stitch by stitch until the iron was quiet. Gonji drew the other three himself, and took his time.
+Mr. Thorne stayed where he was. There was a seam along the top of the shoulder, a hand's breadth from my eyes, and I went along it stitch by stitch until the iron was quiet. Gonji drew the other three himself, and took his time.
 
-To get the silver out, what was left had to be boiled three times in acid, in a flask that I had brought from Kagoshima inside my clothes. There was a bubble by the neck no bigger than a mustard seed, so it could not be shown to the lord. I watched the bubble. Sugita held up his lamp and said that the Dutch made a very clear glass. I did not carry that across.
+The beads were hammered flat, rolled up and boiled three times in acid to get the silver out, in a flask that I had brought from Kagoshima inside my clothes. There was a bubble by the neck no bigger than a mustard seed, so it could not be shown to the lord. I watched the bubble. Sugita held up his lamp and said that the Dutch made a very clear glass. I did not carry that across.
 
-At the end there were four little curls of gold, yellow all the way through, that would have gone together into the bowl of a pipe. Ogura weighed them, then weighed them again.
+They came out brown, went back into the fire for a minute, and then there were four little curls of gold, yellow all the way through, that would have gone together into the bowl of a pipe. Ogura weighed them, then weighed them again.
 
 The silver bu came a hundred to the packet, with a seal across the fold. Sugita broke the seal, laid four of them in a row beside the gold, each one square to the last, and took his hand away. Four bu was a koban in every shop from there to Nagasaki.
 
@@ -115,15 +115,15 @@ Mr. Thorne picked up the flask, which I had set down to cool, and turned it in f
 
 "I wondered what you were watching," he said.
 
-I had thought that only one man in that room was watching me, and he was paid for it.
+I had thought he was watching the acid.
 
-I wrapped the flask in its cloth. He sat down on the floor against the furnace, where the clay was warm, and I sat down against it too, with a basket between us, still half full of the oak.
+I wrapped the flask in its cloth. He sat down on the floor against the furnace, beside its mouth, where the clay was warm, and I sat down against it too, with a basket between us, still half full of the oak.
 
 "What did I say?" he said. "To your man at the fire."
 
 "*Slowly.*"
 
-"I hoped it was that." He tried it again, under his breath, and it was no better. Nothing was said about the shoulder.
+"I hoped it was that." He tried it again, under his breath, and it was no better.
 
 "Is he well?" he said then.
 
@@ -133,7 +133,7 @@ It was Manjirō he meant, who had taught me. They were keeping him out of sight 
 
 He laughed, with his head back against the clay and the whole of his throat in the light. It was too loud. The yard gave it back. At the gate the lantern was lifted off its shelf and held up toward us. We sat as still as the basket. The lantern stayed up for about as long as it takes to write a line.
 
-After that he spoke so low that I had to lean over the oak to hear him. "You talk like him," he said. "*Slack.* *Short weight.* The first night I nearly looked round."
+After that he spoke so low that I had to lean over the oak to hear him. "You talk like him," he said. "*Slack.* *Short weight.* The first day I nearly looked round."
 
 He wrote up the night in his book, with the pen held well out at the ends of his fingers to keep it off the burn. He put down the weights and the hours. The oak made a small noise when it was coming down, and each time we both turned our heads. Then he wrote *Fire laid by*, and stopped. He turned the book toward me on his knee and held out the pen.
 
@@ -165,4 +165,4 @@ He looked down at the line and did not take back the pen.
 
 For a time he did nothing. Then he wrote it in. It was longer than a name and went past the end of the line, so that he had to finish it down the margin, on my side, very small. I leaned over and read it as far as the end.
 
-He wiped the pen, and after that there was nothing for our hands to do. There had been a bag that morning from Honolulu. I had seen him go through it, and then go through it again. The rain was going over. Across the yard the man could not go home until we did. The fire was down to the floor of the oven. I got up, put on the oak, all of it, and sat down again where the basket had been.
+He shut the book and wiped the pen, and after that there was nothing for our hands to do. He looked into the fire as he had looked that morning into the bag from Honolulu, when he had gone through it and then gone through it again. The rain was going over, and across the yard the man could not go home until we did. The fire was down to the floor of the oven. I got up, put on the oak, all of it, and sat down again where the basket had been.

@@ -74,3 +74,12 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Length:** about 2,600 words, over the waiver's 2,000–2,200. For the author.
 - **Not done:** no fresh-context reader has seen r3.
 - **Reading copy (r3):** Claude Doc "Pacifica I-4 · Uehara Hisa, Edo, June 1858 (r3)", https://claude.ai/artifact/J2TK88QbvgATHZWzKZ1Y2H. The r2 copy is kept for comparison.
+
+## The author on r3 (23 December 2026, 17:36), and r4
+
+- **The author:** "The length is great as is", so the waiver now covers about 2,600 words; and the Manjirō sentence in chapter 31 may change. **Q8 is closed:** done on `manuscript/1.1.5-brief` (`5ad3b5f`, 31 r9) and in its G4 reading copy. It says that none of the officials had told him, not "nobody", because Hisa does.
+- **An outside review came with it.** All applied: the watcher's conclusion is left open; no "head" before the jail; "I had thought he was watching the acid" for the joke about pay; "Nothing was said about the shoulder" cut; the Honolulu bag tied to how he looks into the fire; the beads hammered and rolled again; "very carefully" cut.
+- **Pass A and a blind reader on r4,** fresh contexts. The blind reader felt the danger at the brush and the lantern, named the quoted sentence and "no English there" as the strongest moment, and read the watcher as not fooled.
+  - **Fixed:** the crested bales passed the watcher's own gate (now they come in by the back); parted gold is brown until it is reheated; they looked into a fire that was behind them (now they sit beside its mouth); she saw the brush with her back to it (now she hears it); Gonji draws the cup as he would gold, which does not spit; "the first day", not "the first night"; six pronouns and small repeats.
+  - **Overruled:** cutting "No one had moved over for me at a fire before" (the blind reader's first moment of feeling), "He was good at his work" and "He had his answer then"; Ogura's second weighing stays, being in chapter 31.
+- **Reading copy (r4):** https://claude.ai/artifact/9kHdY3hZ7M5Tszt4ar4J1J. At the author's reading, for the lock.
