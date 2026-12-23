@@ -1,8 +1,8 @@
 # I-4 Uehara Hisa, Edo, June 1858: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter as for I-1 and I-2. **For G1.** Revised 23 December 2026 on an outside review the author forwarded (14:56) and on Stage 3's findings (`research.md`). Line numbers (`L441`) are `book-agent/revision/master_storyline.md` on `main` at `10cd0c1`. Section 1.1.5 is at G4 on `manuscript/1.1.5-brief` and is quoted from that branch at `f2c2766`; if a quoted line changes at its lock, this brief follows it.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter as for I-1 and I-2. **G1 passed** (author, 23 December 2026, 15:16; §12). Revised 23 December 2026 on an outside review the author forwarded (14:56) and on Stage 3's findings (`research.md`). Line numbers (`L441`) are `book-agent/revision/master_storyline.md` on `main` at `10cd0c1`. Section 1.1.5 is at G4 on `manuscript/1.1.5-brief` and is quoted from that branch at `f2c2766`; if a quoted line changes at its lock, this brief follows it.
 
-**The unit:** one scene, 800–1,500 words (CR-107 R3), one non-Core POV, headed by place and date; after 1.1.5 and before 1.2.1. It is the last page of Movement 1. **Form:** first person. **Length:** about 1,400 words, ceiling 1,500. **Weight:** set piece. The first of her three interchapters (I-4, I-9, I-17; her cap is three).
+**The unit:** one scene, 800–1,500 words (CR-107 R3), one non-Core POV, headed by place and date; after 1.1.5 and before 1.2.1. It is the last page of Movement 1. **Form:** first person. **Length:** about 2,000–2,200 words, by a waiver for this unit alone (author, 23 December 2026, 15:16; `notes.md`). **Weight:** set piece. The first of her three interchapters (I-4, I-9, I-17; her cap is three).
 
 ## 1. The scaled procedure
 
@@ -121,7 +121,7 @@ turn: The shogunate's men read the gap aloud for themselves, and she alters one 
 synopsis: On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the mint's furnace, over a fire laid by the Californian mission's interpreter. When the mint's man draws it too fast she takes the tongs from him, with a word that is not from Naha. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire and tells him to sit with it until it is out, and she passes on the fire without the foreigner. Then Mr. Thorne has his book open and wants to know what to put for the fire, and she has him write "the mission's interpreter".
 reveals: technology: Satsuma glass and a glassmaker's fire, both unsigned, open the shogun's gold in his own mint
 weight: set-piece
-target: 1400
+target: 2100
 build: Enters on the gate's list, which has no place for what she is. Particulars: the koban cut in four, another color inside; twelve bu laid beside the gold; his book. Stops on the last of the residence's charcoal going on a fire that has only to go out.
 unsaid: that she minded whose fire it was said to be
 plants: the-interpreter
@@ -204,7 +204,7 @@ The first five decide the scene.
 
 ## 12. Decided at G1
 
-*Open.* An outside review the author forwarded on 23 December (14:56) recommends every one of this brief's recommendations. Its corrections are applied above (the bales, beat 4, the drafting notes, the burn). One of its supports does not hold: it cites the furnace "drawn at the Tiger" from the watcher's report, and that phrase was cut from chapter 31 at r6. The decisions are the author's and wait for his word, with F1's rule about the fire (Q2) and Q15 as the two additions he has not yet seen.
+**23 December 2026, 15:16** (the author, with the plan for the draft; `notes.md`). All recommendations, Q2's rule about the fire and Q15's burn included. The length is waived for this unit alone: about 2,000–2,200 words, the extra spent on physical work, waiting and silence. Beats 3–5 gain 250–300 words, beat 7 grows to about 600–650, and about 100 more stand between the laying of the fire and "He says it is a good fire". **Open:** the sentence about Manjirō in chapter 31 (Q8).
 
 ## 13. Sources used for this brief
 

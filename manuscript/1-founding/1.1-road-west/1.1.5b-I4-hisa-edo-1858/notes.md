@@ -33,4 +33,15 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - **F3** has the koban cut in four, another color inside.
 - About fifteen web searches and pages. The Bank of Japan's paper, the Sado paper and Kuroda Seiki's article were read through summaries, not page by page.
 
-**Resume here:** G1. The author's word on Q1 to Q15; Q8 also needs it for chapter 31 before 1.1.5 locks. Then the draft.
+## G1 and the length (23 December 2026, 15:16)
+
+- **The author, asked to approve the brief and start the draft,** answered with the plan for the draft: "Try to aim for ~2,000–2,200 words, single night scene." He names the acid in the Satsuma flask, the four bu and then eight more, the book, Manjirō, her refusal of her name, the charcoal and the undeclared gap. Taken as **G1 passed**, all recommendations, Q2's rule about the fire and Q15's burn included.
+- **WAIVER (author): length.** I-4 alone may run to about 2,000–2,200 words. CR-107 R3's 800–1,500 stands for every other interchapter, and nothing in `cast.toml` or CR-107 changes. The extra 600–800 words go to physical work, waiting and silence, never to decorative atmosphere:
+  - beats 3–5, +250–300: the fire, the heat, the acid, the laying down of four bu and then eight more, in real time;
+  - beat 7, +250–350, to about 600–650: unhurried room for the book, Manjirō and her refusal;
+  - about +100 between the laying of the fire (beat 1) and "He says it is a good fire" (beat 6), so that the gap is quieter.
+- **Still open:** the sentence about Manjirō in chapter 31 (Q8). He has not said. The branch is untouched.
+
+## Stage 4 (23 December 2026)
+
+- **r1** (`the-koban.md`). First written at 2,840 words with "and" at 45 per 1,000, which is Abigail; rewritten and cut to about 2,380.
