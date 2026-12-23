@@ -252,3 +252,7 @@ B2 was run with `--window 6`.
 ### Chapter 28, r4 → r5: the author's request (23 December 2026, 07:06)
 
 - `puuloa` opens with Victoria crossing the palace yard, about 850 words before the coaling article; the council itself is unchanged but for the tomb's clause, which the crossing now carries. She tells her dead that there is nothing in the paper they would mind (Puʻuloa is not in it). The step carries the discovery that the house was built for her. The roll under his arm is planted. No fresh-context review has been run on r4 or r5.
+
+### Chapter 29, r2 → r3: the author's outside review (23 December 2026, 11:54)
+
+- The password is the river men's joke, not a precaution: Elias notes that every spy in San Francisco could have read it. The firemen cross on a bay schooner, not a lighter. "Seven months later" is "The next spring" ("late in 1855" to May 1856), and "by that spring" below it "by then". "Scannell's?" kept, as the review advised.
