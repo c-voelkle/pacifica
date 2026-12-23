@@ -4,7 +4,7 @@ synopsis = """A Japanese watcher's report records the Californian mission at Edo
 turn = """He has both oceans now, and across each of them something he cannot say."""
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
-draft = "r4"
+draft = "r5"
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
 
@@ -109,7 +109,7 @@ Elias shouted with surprise. It was the great joke of the place, and she had not
 
 "No."
 
-The water was coming off his eyebrows. He said the name over, twice, until he had it, and then he turned round and stood with his back to the wind, so that she was out of it.
+The water was coming off his eyebrows. He tried the name twice, carefully, until he had it, and then he turned round and stood with his back to the wind, so that she was out of it.
 
 "There are two things I ought to tell you," he said. "You won't hear them from anybody else."
 
@@ -262,9 +262,9 @@ Elias had it in his palm, and his palm had already told him that it was, and he 
 
 "Bowditch," he said.
 
-"It's the new one. You said that yours was in Fairhaven."
+"It's the 'fifty-nine. I sent you one by the brig, and never heard if it got past Naha."
 
-The bell went on the Carquinez boat. The engineer on the bollard drew two more links, and was called to from the rail, sharply, and drew another. And it was then, over the bell, that the Honolulu packet came in, nineteen days out, round the end of the next pier with her topsails coming down in a heap, too fast, and men running for her lines, and up on her forward house stood the mate with a speaking-trumpet. He must have seen the hat, for he put the trumpet to his mouth and swung it round, with the sun flashing in the bell of it, until Elias was looking down the middle.
+The bell went on the Carquinez boat. The engineer on the bollard drew two more links, and was called to from the rail, sharply, and drew another. And it was then, over the bell, that the Honolulu packet came in, nineteen days out, round the end of the next pier with her topsails coming down in a heap, too fast, and men running for her lines, and up on her forward house stood the mate with a speaking-trumpet. He must have picked Elias out at the foot of the gangway, beside the two swords, for he put the trumpet to his mouth and swung it round, with the sun flashing in the bell of it, until Elias was looking down the middle.
 
 "*Mister Thorne!*"
 

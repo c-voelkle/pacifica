@@ -281,3 +281,10 @@ B2 was run with `--window 6`.
 
 - **Hisa's report again (12:35; ch. 30 r5, ch. 31 r4):** the author's new line, "The sand was washed twice, and the clay was not weighed before the firing", replaces the one about the heat: two facts and no maxim. With the maxim gone, the watcher's "judged the heat" is restored in chapter 31.
 - **12:36, ch. 30 r6:** "the clay for the pot" (author), so that the clay is not taken for the tube.
+
+### The four cross-chapter points, and G3 for chapters 28 to 31 (the author, 23 December 2026, 12:50)
+
+- **28 r9:** the author's own two edits: "as if she had caught him at a cake"; the stream goes away "under some trees", without the sea.
+- **31 r5:** the Bowditch is the 'fifty-nine, and Elias sent one by the brig that he never heard of again, so he did not leave the request of 1853 (chapter 26) unanswered for seven years; an 1859 printing by E. & G. W. Blunt exists [S~]. The mate picks Elias out at the gangway beside the two swords (no hat is ever established). "He tried the name twice, carefully", so that Kalauao's "He said it over until he had it" (chapter 28) stands alone.
+- **30 r7:** two of the four "for some time" are gone (the beach, Hikozō and the signature).
+- "After that you can proceed to the read-through": **G3 passed** for chapters 28, 29, 30 and 31. Stage 5 follows.

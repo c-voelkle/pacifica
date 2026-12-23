@@ -4,7 +4,7 @@ synopsis = """At Honolulu Elias signs the Confederation after the President and 
 turn = """He is given the one chair, and the one person he cannot be given sings that she has chosen him, and still cannot have him."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
-draft = "r6"
+draft = "r7"
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
 
@@ -81,7 +81,7 @@ It stood up green. The canoe ran down the front of it with its nose out over not
 
 He cannot swim, she thought. Lot had told her, a year ago, weeping with laughter, how the Superintendent had stood in the stream to his belt with weed in his hair and said so. She had asked Lot whether anyone else had heard. They were all laughing too hard, said Lot. *Only the horse.* She had told her brother that it should stop at the horse, and it had, and so there was nobody in that canoe who knew it but the man in the coat.
 
-The outrigger came down. It came down flat, with a crack that she heard on the sand, and the white water went over all of them together, and what came out of it was still a canoe. The other one had been on the beach for some time by then. Its crew stood along the edge of the water and sang them in, a song for the last in, of which the kindest verse concerned a turtle.
+The outrigger came down. It came down flat, with a crack that she heard on the sand, and the white water went over all of them together, and what came out of it was still a canoe. The other one had been on the beach a good while by then. Its crew stood along the edge of the water and sang them in, a song for the last in, of which the kindest verse concerned a turtle.
 
 She found that she had hold of the tree.
 
@@ -178,7 +178,7 @@ status: drafted
 
 The wind took Elias's hat at the corner of Harrison Street, while he was still folding the paper away into his coat, and he held on to the paper and let the hat go.
 
-He had read it on the wharf, with the mail boat's crew stepping round him, and again coming up the hill. There had been nothing in the bag from Honolulu, and he had looked again to be sure. This was from Kagoshima, by the Naha brig, and it was a report on a furnace. The lord's works had tried to draw a tube of clear glass as long as a man, and had failed at it, and somebody had put the failure into English for him. He had been getting reports from there ever since Manjirō had a school, and there used to be a missionary in them somewhere, a *verily* or a *by the blessing*. There was no missionary in this. *The tube broke at the fourth hour,* it said. *The cause is not known. The sand was washed twice, and the clay for the pot was not weighed before the firing.* And at the foot, very small, where the translator of a paper sometimes puts himself and sometimes does not, there was a name. Hikozō, who had come down with him for the mail, looked at it for some time. It was a woman's, he said. Uehara Hisa.
+He had read it on the wharf, with the mail boat's crew stepping round him, and again coming up the hill. There had been nothing in the bag from Honolulu, and he had looked again to be sure. This was from Kagoshima, by the Naha brig, and it was a report on a furnace. The lord's works had tried to draw a tube of clear glass as long as a man, and had failed at it, and somebody had put the failure into English for him. He had been getting reports from there ever since Manjirō had a school, and there used to be a missionary in them somewhere, a *verily* or a *by the blessing*. There was no missionary in this. *The tube broke at the fourth hour,* it said. *The cause is not known. The sand was washed twice, and the clay for the pot was not weighed before the firing.* And at the foot, very small, where the translator of a paper sometimes puts himself and sometimes does not, there was a name. Hikozō, who had come down with him for the mail, looked at it closely. It was a woman's, he said. Uehara Hisa.
 
 He went up the rest of the hill bareheaded. You could see the whole of the bay from there, blown white, and Sherman's front door stood open with a crate in it.
 

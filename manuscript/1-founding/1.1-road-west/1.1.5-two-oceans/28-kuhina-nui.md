@@ -4,7 +4,7 @@ synopsis = """Kuhina Nui at sixteen, Victoria presides over the treaty: reciproc
 turn = """Someone with power tells him no across a table and makes it stand, and the one man who laughs at him wants nothing."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-112"]
 mode = "pov"
-draft = "r8"
+draft = "r9"
 mode_note = "No Chronicler: Victoria's refusal and Elias's fall in the stream, the two sides of Honolulu in 1855. The First Ministry comes after the treaty (L530, 'the next stage') and opens chapter 29 with the rising (G2, fourth outside review)."
 +++
 
@@ -45,7 +45,7 @@ She did not pray. She told them what there was before the council that day, as s
 
 Then she came back. The top step of the big house was a hand higher than the others. She had fallen over it when she was five and the paint was wet, running in to see the rooms, and her father had picked her up and said that he would have it altered before she came to live there. She took it now without looking. In the front room, in a gilt frame that twelve French sailors had been wanted to carry, hung the king of France. She had stood on those steps to receive him, when she was nine, and he had been turned out of his own palace within a fortnight of his coming to live in this one. He was very well painted. No one had liked to take him down.
 
-The Superintendent was early too. She saw him through the farther door, by himself on the veranda in his black coat, with a roll of paper under one arm. He had laid his other hand flat against the wall of the house, where two blocks of the coral met, and was feeling along the joint with his thumb to find how it was done. Then he saw her there, and took his hand away and put it behind him, exactly as if it had been a cake.
+The Superintendent was early too. She saw him through the farther door, by himself on the veranda in his black coat, with a roll of paper under one arm. He had laid his other hand flat against the wall of the house, where two blocks of the coral met, and was feeling along the joint with his thumb to find how it was done. Then he saw her there, and took his hand away and put it behind him, exactly as if she had caught him at a cake.
 
 By eleven the prayer was over, and they had got as far as the coal. A drop had gathered at the nib of her pen, so Victoria touched it off against the rim of the well and asked Mr. Wyllie to read her the coaling article once more.
 
@@ -182,7 +182,7 @@ The gray's ears went back at the edge of the bank, and he felt the whole horse g
 
 "Give him his head!" Lot called.
 
-There was no tail in front of him now, and the water came down brown between banks of red earth, not fast, and went away under some trees toward the sea. He could not see the bottom. His hands had taken up the rein without being told to, and he told them to let go, one finger and then another, and they did.
+There was no tail in front of him now, and the water came down brown between banks of red earth, not fast, and went away under some trees. He could not see the bottom. His hands had taken up the rein without being told to, and he told them to let go, one finger and then another, and they did.
 
 The gray felt it, and went in as far as the middle, where it was deepest, and stopped, and considered, and put his head down as far as the water would let him, and somebody on the far bank whooped before he had even begun.
 
