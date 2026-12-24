@@ -301,7 +301,7 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 - 30 r8: "program"; David is twenty (born 16 November 1836); Ellen counts aloud.
 - 31 r6: the island is given up in October (the advice left Monterey in late September); "missionaries", since "mission" is the embassy there; the gangway once. In the Edo report, cut as leaning on the affair: who came and went and at what hour, and the furnace drawn at the Tiger; "no missionary in it" was Elias's phrase (chapter 30) and is now the interpreters' own, "it came out of no book they knew"; the day's work, and the good many answered queries, had no paper.
 
-**Overruled:** Coleman was president in 1851 (L535; the historical record agrees); the white mark in `nuuanu` stays (the author aligned it, 12:32); the hats, "somebody" and "nobody" wait for the trimming pass; chapters 25 and 28 are not cut (B2's list), 28's length being the author's request.
+**Overruled:** Coleman was president in 1851 (L535; *corrected 24 December: the reviewer was right, see below*); the white mark in `nuuanu` stays (the author aligned it, 12:32); the hats, "somebody" and "nobody" wait for the trimming pass; chapters 25 and 28 are not cut (B2's list), 28's length being the author's request.
 
 **For the author:** (1) the king's hinge, "I have a son now"; (2) Victoria sent him to the old woman with the fan; (3) the courtship between chapters 29 and 30; (4) the thirtieth day, never seen to end (L544); (5) Sherman's conditions, listed in 29 and again in 30; (6) the three Chronicler passages tightened, "Both observations are true" out; (7) `the-bank` ends on Sherman's chin, not the folded paper (11 of 23 scenes end on a paper, pen or book).
 
@@ -329,3 +329,8 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 **The two loose facts (author, 24 December 2026).**
 - **The Treaty of Monterey of 1850** stays in canon (L368) and is handed to 1.2.1 (`1.2.1-two-columns/notes.md`). It is not put back into chapter 25.
 - **The stone jail** is the Republic's, under the Court and Amnesty Act of 1852, as chapter 25 and the Act's paper have it; the police rate is the city's ordinance. **For CR-108-R11,** one line: L547 (tagged CR-111; the plan's line 507 says the same, CR-111 itself does not) has the six serve "in the stone jail their own police rate built in 1852"; the Act built it. L386 and CR-109 D-13 already agree.
+
+**The Chronicler read alone (author, 24 December 2026).** Reading copy: https://claude.ai/artifact/5qEgvQzAkY3Krsg5V1eVrr
+- **Applied:** Coleman led the Committee of 1856, not that of 1851 (Brannan, then Payran, presided; Coleman sat on the executive); Harris's treaty exchanges coin "by weight" (its Article V); "the shogunate's interpreters"; "one of the citizens sworn in 1851".
+- **For CR-108-R11,** one line: L535 (and the integration plan's line 483) calls Coleman "its president in 1851"; read "who sat on its executive in 1851".
+- **Laid as suggestions in the reading copy,** for the author: the laborers "Chinese and Hawaiian"; the literary review's four passages, adapted. Not taken: "under a clear noon sky" and "in perfect order" for the hangings. Sherman's *Memoirs* give neither; his fine day, platoons and good order belong to the Sunday at the jail, which is where the suggestion puts the platoons.
