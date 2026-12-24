@@ -52,7 +52,7 @@ Alexander had turned round. "You did not tell me this."
 
 "Then Thorne shall show us his letters. I will tell him so now."
 
-"He would. He would send me every one. And the man after him might. They will build their navy whether we are in the room or out here, and I do not want to be shown what they have written, I want one of ours sitting there while they write it, who can say no, you will not send that." She heard what she had said, and which side of it she was on, and it made her feel a little sick. "I came out to tell you that we should stop," she said.
+"He would. He would send me every one. And the man after him might. They will build their navy whether we are in the room or out here, and I do not want to be shown what they have written, I want one of ours sitting there while they write it, who can say no, you will not send that." She heard what she had said, and which side of it she was on, and it made her feel a little sick.
 
 ʻĪʻī was looking out over the yard, where a woman was beating a mat, and past the wall, and up.
 
@@ -66,7 +66,7 @@ She opened her mouth to answer him, and there was nothing there. She had thought
 
 Lot came round the side of the house with his trousers wet to the knee, and he was not smiling. The bark was in from San Francisco, and he had a bundle of newspapers off her, and one large sheet by itself, and it was the sheet that he gave to the king. Alexander read it down to the bottom, and then he walked in past them all to the table, and moved the inkstand, and laid it down next to the fourteenth article, and squared the edges.
 
-THE ASSAYER, it said, in the largest type they had, and one of the letters had filled with ink. Victoria read the rest over her brother's sleeve, *a combined personal dictatorship*, and the two countries were in it, and so was she.
+THE ASSAYER, it said, in the largest type they had, and one of the letters had filled with ink. Victoria read the rest over her brother's sleeve, *a combined personal dictatorship*, and the two countries were in it, and so was the gossip of the Honolulu newspapers, with her name set beside his.
 
 "It is on all the walls there," said Alexander. "They have hanged two men out of a window. There are thousands of them, with muskets, and they have the town, and your President has shut himself up with the money."
 
@@ -84,16 +84,18 @@ He was gathering his papers. He did it as he had tied up the chart, giving his w
 
 "You will go and see to your own house, Mr. Thorne," said Victoria. "And then you will bring your President here. I will not sign this with a minister alone."
 
-He stopped with the papers in his hand.
+He stopped with the papers in his hand, and looked down at the fourteenth article.
 
 "With that in it?" he said. "As it stands?"
 
-"I do not like it," she said, and her voice was not quite steady. "As it stands."
+"As it stands," she said, and her voice was not quite steady. "I do not like it."
 
 Alexander said her name, low, and she did not turn round. It was ʻĪʻī who spoke. He asked her in Hawaiian, crossly, what day; and when she had none to give him he gave her one. He had stood out on the plain in the crowd, he said, on the last day of July, when the English admiral pulled down the English flag and put up theirs. If she must do this then let it be done on that day, with the guns, before everybody, so that these people would have to say aloud whose flag it was.
 
 She put it into English for them. She left out *these people*.
 
-"The thirty-first," said Thorne. He got out his pocketbook, and the pencil was not in it, and Mr. Wyllie gave him a pen, which blotted, and he wrote the day down under the blot. Then he bowed to the king, and to her, and to ʻĪʻī, and went out by the front, and they could hear Lot asking him whether he had eaten.
+"The thirty-first," said Thorne. He got out his pocketbook, and the pencil was not in it, and Mr. Wyllie gave him a pen, which blotted, and he wrote the day down under the blot. Then he bowed to the king, and to her, and to ʻĪʻī, and went out by the front.
 
-ʻĪʻī had drawn the sheet over to him, and was going along the top line with his thumb, and he wished to be told what an assayer was. She said that it was a man who found out how much of a thing was gold. ʻĪʻī asked what they did with the rest of it; and Mr. Wyllie, when he had waited as long as he could, said that there were still the tonnage dues.
+ʻĪʻī had drawn the sheet over to him, and was going along the top line with his thumb, and he wished to be told what an assayer was. She told him that it was a man who found out how much of a thing was gold.
+
+"And what do they do with the rest of it?" said ʻĪʻī.

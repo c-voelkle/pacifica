@@ -317,3 +317,9 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 **The author, 17:36 (I-4's question Q8):** the Manjirō sentence in `kanrin-maru` may change (31 r9). It had Elias ask for him by name every week, against CR-099 B (he does not ask, to spare him the suspicion) and I-4, where he asks only Hisa, alone. Now: "When Elias was at Edo he had not asked for him once, and none of the officials had told him that he was there." Not "nobody": Hisa had.
 
 **The author, 24 December 2026, 09:05 (after a blind reader on I-4):** the Manjirō sentence made exact (31 r10): "he had not once asked the officials for him, and none of them had told him that he was there." In I-4 he does ask Hisa, alone.
+
+## G4: the outside review (23–24 December 2026)
+
+- **The consent.** The review found the Confederation decided off the page. `the-articles` (Victoria, June 1856) is added to chapter 29 between `the-handbills` and `the-bank`. Its first version, a supper with a frantic Thorne, was dropped on the author's notes; the second is a live session over Article XIV, with the author's five cuts of 24 December.
+- **For CR-108-R11:** the letter to Tahiti (March 1856); the ship article suspended in a Protector's year (nothing later turns on it); ʻĪʻī naming 31 July.
+- **Too many perfect lines.** Three suggestions wait in the reading copy, all in chapter 30: Vallejo's "present", David's "bad one", the king's "It has headings".

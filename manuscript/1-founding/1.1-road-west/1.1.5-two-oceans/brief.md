@@ -52,7 +52,7 @@ The skeleton asks for vast oceanic scale, a cool, aristocratic courtship and a h
 
 The ford is met, not cured. Q12 asks how far.
 
-**What it is not:** the constitutional history of the Confederation, or a survey of the working community. The Articles' machinery (L556–L562), the Defense Law, the school's prestige and the Calculation Office are the Chronicler's to compress, or are off the page (§2). Washoe and the American campaign of 1856 are 1.2.1's.
+**What it is not:** the constitutional history of the Confederation (amended at G4, 24 December: `the-articles` dramatizes one clause, Article XIV), or a survey of the working community. The Articles' machinery (L556–L562), the Defense Law, the school's prestige and the Calculation Office are the Chronicler's to compress, or are off the page (§2). Washoe and the American campaign of 1856 are 1.2.1's.
 
 ### The relationship spine *(proposed)*
 
