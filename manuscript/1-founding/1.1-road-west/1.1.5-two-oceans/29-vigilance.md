@@ -91,9 +91,11 @@ They went across the grass as far as the kou trees, she and her brother and ʻĪ
 
 ʻĪʻī had let himself down on the grass, in the shade, by stages. "You told him that we can ask a ship to go, and cannot ask a dockyard," he said. "I was proud of you. I told everybody. Now he wants the ships, and the writing of letters to kings, all put into a room at Monterey, and we may have half the chairs. So I ask you, Kamāmalu. Can you ask a council to go? When the room is built, and we do not like it there, what do we do?"
 
-It was what she had come out to say, and she had the first words of it ready, and what she said instead was that in March their sloop had come for coal.
+It was what she had come out to say, and she had the first words of it ready.
 
-"She had two days," said ʻĪʻī.
+"I asked a ship to go in March," she said instead. "Their sloop, that came for coal. She went, and it did us no good."
+
+"She had her two days," said ʻĪʻī.
 
 "She had two days, and she asked for them. The captain brought me my own article in his hand, he was very civil, and so pleased to have got it right. He had come up from Tahiti, where he had been sent to the French governor with a letter, to say what California would allow in this ocean and what it would not. We were in it. What the French might do here, and how near they might come."
 
