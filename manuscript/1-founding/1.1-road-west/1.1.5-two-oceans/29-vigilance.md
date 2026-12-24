@@ -4,7 +4,7 @@ synopsis = """Vallejo makes Elias First Minister to bring his power into the cha
 turn = """The citizens he called retake the city for the law, and he spends their gift, for the first time, against them."""
 canon = ["CR-108", "CR-109", "CR-111"]
 mode = "mixed"
-draft = "r7"
+draft = "r8"
 mode_note = "The Chronicler gives the First Ministry and the rising as one chain; Victoria has the union's cost at the council table; Elias's three scenes are the recovery, each faster and hotter than the last."
 +++
 
@@ -227,7 +227,7 @@ Elias had reached a sheet of the bank's letter paper off the desk and was writin
 
 "Because it'll have worked."
 
-In the outer room the clerk turned his head at some feet going by in the street, and they went by. Elias had been told this once before, about a ship, in a room with the fog against the windows. He wrote it down, and put thirty days.
+In the outer room the clerk turned his head at some feet going by in the street, and they went by. Elias wrote it down, and put thirty days.
 
 Sherman had come round behind him and was reading it over his shoulder, breathing smoke. "Circuit court. Put *circuit*. The city's juries are Broderick's."
 

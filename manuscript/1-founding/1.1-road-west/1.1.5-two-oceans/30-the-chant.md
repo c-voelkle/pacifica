@@ -4,7 +4,7 @@ synopsis = """At Honolulu Elias signs the Confederation after the President and 
 turn = """He is given the one chair, and the one person he cannot be given sings that she has chosen him, and still cannot have him."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
-draft = "r10"
+draft = "r11"
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
 
@@ -39,7 +39,7 @@ He got up with the glass in his hand. He had known since the soup that it would 
 
 It was perfectly true, and they drank it. Vallejo rose, and bowed to the king, and to the queen, and lifted his own glass about an inch in the direction of Elias.
 
-"You see how he does it," he remarked in Spanish to the table at large. "I have been given my own signature as a present."
+"You see how he does it," he remarked in Spanish to the table at large, and sat down, and found that he had bowed his napkin into the butter.
 
 The choir sang after the fruit, on the steps, under the lamps. It was the choir from Kawaiahaʻo, the chiefs' church, in white, down to the size of a chair, and Victoria had left the table to lead it. The Honolulu papers had been marrying Elias to her since the spring, and he had not written in to correct them. She stood with her back to the company and beat the time with one hand, hardly moving it. There was a small boy at the end of the second row who came in late. He was not late by much. He was late by the same amount every time, in every verse, with his chin up and his eyes shut, and after the second hymn she stopped looking at him and began simply to wait for him, a hair's breadth, at the end of each line, and the rest of them learned to wait too, and by the anthem you would have said that it was written so. Elias, who had sat down expecting to be moved by the harmony, found that he was counting the boy.
 
@@ -252,7 +252,7 @@ David heard it through. He was twenty, and his people had stood beside her grand
 
 When it was over the palms stopped all together.
 
-"Well," said David. "That is a very good song." He got up, and found his hat. "I would rather have been told in a bad one."
+"Well," said David. "That is a very good song." He got up, and looked about for his hat, and it was in his hand. "It is very good," he said.
 
 "I am sorry for it, David. You are not the reason."
 
@@ -264,7 +264,7 @@ She walked across to the palace in the morning, before the heat, since it was be
 
 "Yes."
 
-"I refused you our cousin Lunalilo, whom you were promised to in the cradle, and I offered you David, and you have made David a song. I forget which of us is to be angry." He put the ruler down. "He has written to ask me for you. Did he tell you? It is an honorable letter. It has headings."
+"I refused you our cousin Lunalilo, whom you were promised to in the cradle, and I offered you David, and you have made David a song. I forget which of us is to be angry." He put the ruler down. "He has written to ask me for you. Did he tell you? It is an honorable letter."
 
 She had not known it. She looked at the shutters until she could be sure of her face.
 
