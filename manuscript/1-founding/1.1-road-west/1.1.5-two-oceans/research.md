@@ -304,7 +304,7 @@ The cards in `chronicler.toml` carry the job, the question, the papers, the coll
 - **Harris's treaty** is read as the ground the articles were drawn against (ports, consular courts, a bullion ratio), with what it lacks named once (training, a Japanese judge).
 - **The marginal query** (Satsuma's runners) is read as a watcher's suspicion, filed without conclusion. The Chronicler adds no conclusion of his own.
 - **Linger** (the card): the marginal query, filed without an answer. "Hired at Naha" is the phrase the reader carries back to `rincon-hill`.
-- **Limit:** what passed between the Chancellor and the interpreter. The report records the furnace after dark and the interpreter's hands at the tongs, and the Chronicler adds nothing. The interpreter is never named (G2).
+- **Limit:** what passed between the Chancellor and the interpreter. The report records the furnace after dark and one word out of its turn (the interpreter's hands at the tongs until 31 r12), and the Chronicler adds nothing. The interpreter is never named (G2).
 - **Referee:**
   - *Witnesses chosen to agree:* the report and the treaty are two kinds of witness, one watching and one signed, and they do not agree about what mattered.
   - *Losing side:* Harris's treaty is not mocked. Its terms were what a strong power could get.
