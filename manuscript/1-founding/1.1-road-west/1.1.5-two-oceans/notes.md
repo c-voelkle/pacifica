@@ -328,4 +328,4 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 
 **The two loose facts (author, 24 December 2026).**
 - **The Treaty of Monterey of 1850** stays in canon (L368) and is handed to 1.2.1 (`1.2.1-two-columns/notes.md`). It is not put back into chapter 25.
-- **The stone jail** is the Republic's, under the Court and Amnesty Act of 1852, as chapter 25 and the Act's paper have it; the police rate is the city's ordinance. **For CR-108-R11,** one line: L547 (and CR-111, where it says the same) has the six serve "in the stone jail their own police rate built in 1852"; the Act built it. L386 already agrees.
+- **The stone jail** is the Republic's, under the Court and Amnesty Act of 1852, as chapter 25 and the Act's paper have it; the police rate is the city's ordinance. **For CR-108-R11,** one line: L547 (tagged CR-111; the plan's line 507 says the same, CR-111 itself does not) has the six serve "in the stone jail their own police rate built in 1852"; the Act built it. L386 and CR-109 D-13 already agree.
