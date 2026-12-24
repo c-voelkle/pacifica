@@ -5,7 +5,7 @@ turn = """The shogunate's men read the gap aloud for themselves, and she alters 
 canon = ["CR-027", "CR-088", "CR-099", "CR-107", "CR-108"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one night, no listener, no knowledge after June 1858; not a document the Chronicler holds. Quotation marks are English only; Japanese is reported speech (hisa.md)."
-draft = "r8"
+draft = "r9"
 locked = 2026-12-24
 +++
 
@@ -28,11 +28,11 @@ status: locked
 
 *Naha*, the man at the mint's gate wrote, for the sixth evening, and then he held his brush over the list in the same doubt as before. There was no place on it for a woman, so I was not down as one. Naha was a port in the Ryukyu islands, which had a king of their own, and a woman from there was a foreigner of no importance. I had spent nine days of my life in it, the time it took to be hired there as an interpreter.
 
-I came from Kagoshima, the castle town of Satsuma, at the far southern end of the country, a long way from Edo and not fond of the shogun. Only the shogun might deal with foreigners. A lord who did it for himself could get guns and ships from them, and then need not be anybody's subject, which was treason. The lord of Satsuma had done it for years. California had sent him men who could build steam engines, so he wanted it to have its treaty, to bring more. The shogun's interpreters had only Dutch. The Californians had no one. So he lent them me, telling nobody in Edo.
+I came from Kagoshima, the castle town of Satsuma, at the far southern end of the country, a long way from Edo and not fond of the shogun. Only the shogun might deal with foreigners. A lord who did it for himself could get guns and ships from them, and then need not be anybody's subject, which was treason. The lord of Satsuma had done it for years. California had sent him men who could build steam engines, so he wanted it to have its treaty, to bring more. The shogun's interpreters had only Dutch. The Californians had no one who spoke Japanese. So he lent them me, and told nobody at Edo's castle.
 
 Every word between the shogun's men and the foreigner went through my mouth, and they did not know whose mouth it was. If that list had ever said Kagoshima, they would have had Satsuma's spy sitting at the shogun's own table. It would have been the end of his house, and of me.
 
-It was still light, with a little rain, and the charcoal had come. I had asked the Satsuma residence for oak, because the mint burned pine, which was good for melting but would not wait. Two bales had come in by the back, where nobody kept a list, and stood under the eave of the furnace house, each with the lord's mark on the straw as big as a plate. The mint's furnace man, who had no eyebrows left, looked at the mark, then at me, and tipped the bales into two of his own baskets. The runners had to come a second time and take the straw away under their coats.
+It was still light, with a little rain, and the charcoal had come. I had asked the Satsuma residence for oak, because the mint burned pine, which was good for melting but would not wait. Two bales had come in by the back with the mint's own pine, which nobody listed, and stood under the eave of the furnace house, each with the lord's mark on the straw as big as a plate. The mint's furnace man, who had no eyebrows left, looked at the mark, then at me, and tipped the bales into two of his own baskets. The runners had to come a second time and take the straw away under their coats.
 
 For five nights the fire had been his, and the sitting up with it afterward. This one he let me lay. I put pine at the bottom, the small stuff standing on end the way my father stood it, and then the oak, close, all round the little clay oven where the cups would go. The furnace man handed me the last pieces himself, and picked them over first.
 
@@ -66,13 +66,13 @@ He looked at Gonji's back for a moment, and then down at his knees.
 
 The koban was weighed. It was too much for one cup and would have to be cut, which neither of them would do. Gonji waited until Sugita was looking at the paper, then put a chisel to the coin, across and across. Outside it was as yellow as an egg. Where it was cut it was pale, with some green in it.
 
-The pieces went into four cups, with lead and more than their weight of silver, and then there was only the heat to see to. Past red there was a heat at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I put up my hand Gonji gave it air, when I put it down he stopped, and after a time he was not looking at my hand. The cups would have to come out by degrees. If the cold came at them all at once the silver spat, and the gold was lost with it.
+The pieces went into four cups, with lead and more than their weight of silver. The lead would soak away and leave a bead in each. Then there was only the heat to see to. Past red there was a heat at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I put up my hand Gonji gave it air, when I put it down he stopped, and after a time he was not looking at my hand. The cups would have to come out by degrees, and between one and the next an iron slide shut the mouth of the oven. If the cold came at them all at once the silver spat, and the gold was lost with it.
 
-Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room for one. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night it had been silver, their coins and his in the oven together. There was an iron slide to shut the mouth while the cups cooled, and that night it stuck halfway, with the wind coming in at the door and Gonji's tongs full. Mr. Thorne put the backs of two fingers to the edge of the iron, which was black by then and not red, and pushed until it was shut. The cup in front was one of theirs. If it had spat, their coin would have come out short on the paper, and that would have done his figures nothing but good. He knew that as well as I did. No one at the table did. The iron left a bar across both fingers, as straight as if it had been ruled. Ogura wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true. He did not say whose silver it had been, and I put across what he said.
+Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room for one. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night the work had been silver, their coins and his in the oven together. The slide stuck halfway, with the wind coming in at the door and Gonji's tongs full. Mr. Thorne put the backs of two fingers to the edge of the iron, which was black by then and not red, and pushed until it was shut. The cup in front was one of theirs. If it had spat, their coin would have come out short on the paper, and that would have done his figures nothing but good. The iron left a bar across both fingers, as straight as if it had been ruled. Ogura wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true. He did not say whose silver it had been, and I put across what he said.
 
 The hand was long, most of the length in the fingers, off a square wrist, with pale blue veins that stood up across the cords in the heat. When he closed it on a pen or a cup you could see each cord under the skin go to its own finger. It was better made than it needed to be.
 
-"Is the fire slack?"
+"Is the fire slack?" he said.
 
 "No. It's true."
 
@@ -80,13 +80,13 @@ One cup cleared before the others. Gonji took it by the lip and brought it strai
 
 The two at the table had heard a foreign woman say something foreign. By the door the brush stopped. In that man's trade they knew what every province sounded like.
 
-I had the cup back in the mouth of the oven, half in, half out. My face was a foot from the heat, and the back of my neck was cold. The brush did not go on. My hands had begun to go, and the tongs ticked against the brick. You could have heard it at the jail.
+I had the cup back in the mouth of the oven, half in, half out. My face was a foot from the heat, and the back of my neck was cold. The brush did not go on. My hands had begun to go, and the tongs ticked against the clay. You could have heard it at the jail.
 
 Mr. Thorne did not look at me. He shifted on his heels, as a man will whose foot has gone to sleep, and when he had done there was a shoulder between my hands and the door. His coat had not dried on that side, and it began to steam. Then he began to talk, in English, in the voice he kept for the table. "Slowly," he said. "That's right. Slowly, now, and the other three the same." He might have been giving me orders all along. By the time he had finished there had been a good many foreign words said at that oven, and my one word was lost in them.
 
 After a moment I heard the brush being wetted, and then it went on. I did not look round.
 
-Mr. Thorne stayed where he was. There was a seam along the top of the shoulder, a hand's breadth from my eyes, and I went along it stitch by stitch until the iron was quiet. Gonji drew the other three himself, and took his time.
+Mr. Thorne stayed where he was. There was a seam along the top of the shoulder, a hand's breadth from my eyes, and I went along it stitch by stitch until the tongs were quiet. Gonji drew the other three himself, and took his time.
 
 The beads were hammered flat, rolled up and boiled three times in acid to get the silver out, in a flask that I had brought from Kagoshima inside my clothes. There was a bubble by the neck no bigger than a mustard seed, so it could not be shown to the lord. I watched the bubble. Sugita held up his lamp and said that the Dutch made a very clear glass. I did not carry that across.
 
@@ -134,9 +134,11 @@ I wrapped the flask in its cloth. He sat down on the floor against the furnace, 
 
 "*Slowly.*"
 
-He turned that over. "So did I," he said.
+He thought about that. "So did I," he said.
 
-"Is he well?" he said then.
+The oak came down with a small noise, and we both turned our heads.
+
+"Is he well?" he said.
 
 It was Manjirō he meant, who had taught me. They were keeping him out of sight somewhere in that city. In all those weeks Mr. Thorne had not asked them for him, or asked me, which I had noticed by the end of the first.
 
@@ -146,7 +148,7 @@ He laughed, with his head back against the clay and the whole of his throat in t
 
 After that he spoke low. "You talk like him," he said. "The first day I nearly looked round."
 
-He wrote up the night in his book, with the pen held well out at the ends of his fingers to keep it off the burn. He put down the weights and the hours. The oak made a small noise when it was coming down, and each time we both turned our heads. Then he wrote *Fire laid by*, and stopped. He turned the book toward me on his knee and held out the pen.
+He wrote up the night in his book, with the pen held well out at the ends of his fingers to keep it off the burn. He put down the weights and the hours. Then he wrote *Fire laid by*, and stopped. He turned the book toward me on his knee and held out the pen.
 
 "What's that for?"
 
@@ -166,7 +168,7 @@ He went on holding out the pen.
 
 "Then they'll have it here by the spring. That's my father's name too."
 
-He looked down at the line and did not take back the pen.
+He looked down at the line and did not lower the pen.
 
 "Put *the mission's interpreter*," I said.
 
@@ -176,4 +178,4 @@ He looked down at the line and did not take back the pen.
 
 For a time he did nothing. Then he wrote it in. It was longer than a name and went past the end of the line, so that he had to finish it down the margin, on my side, very small. I leaned over and read it as far as the end.
 
-He shut the book and wiped the pen, and after that there was nothing for our hands to do. He looked into the fire as he had looked that morning into the bag from Honolulu, when he had gone through it and then gone through it again. The rain was going over, and across the yard the man could not go home until we did. The fire was down to the floor of the oven. I got up, put on the oak, all of it, and sat down again where the basket had been.
+He shut the book and wiped the pen, and after that there was nothing for our hands to do. He turned his head and looked into the fire as he had looked that morning into the bag from Honolulu, when he had gone through it and then gone through it again. The rain was going over, and across the yard the man could not go home until we did. The fire was down to the floor of the oven. I got up, put on the oak, all of it, and sat down again where the basket had been.

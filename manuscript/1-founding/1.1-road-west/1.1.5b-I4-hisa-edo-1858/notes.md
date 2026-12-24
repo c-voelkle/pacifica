@@ -125,3 +125,12 @@ Worked in the r4 reading copy, comment by comment; the doc's text is now the man
 - **Cut in the last third:** leaning over the oak to hear him; the oak coming down at her lost English; the burn opening on the knuckle. The pen held off the burn stays, as he asked.
 - **Untouched, as he asked:** the shoulder and the seam; "I had thought he was watching the acid"; the laugh and the lantern; "there was no English there"; the last sentence.
 - **Checks:** about 3,000 words; every voice band passes. `CR-108-R12` revision 3 changes A4 alone. `locked = 2026-12-24` is the relock date.
+
+## A blind reader on r8, and r9 (24 December 2026, 05:36–09:05)
+
+- **Asked for by the author.** One fresh reader with the book so far, told nothing of what had changed. The burn read as intended ("protects an honest result against his own interest and won't claim credit"), "earned by the evasive answer". Danger, the money and the last sentence landed. It skimmed the lead, the acid and some of Satsuma's politics.
+- **Applied; the author at 09:05: "I agree on all the fixes".** Two lines that explained the burn cut; the iron slide planted in the heat paragraph; the lead leaves a bead; "the work had been silver"; the oak's small noise moved between "So did I" and "Is he well?", which gives it a job and parts two speeches by one man; "did not lower the pen"; clay, not brick; "until the tongs were quiet"; "he said" at "Is the fire slack?"; "no one who spoke Japanese"; the bales in "with the mint's own pine, which nobody listed"; he turns his head to look into the fire.
+- **The author's wording:** "told nobody at Edo's castle", since Kagoshima has just been called a castle town.
+- **The drafter's:** "He thought about that", because "turned that over" would stand next to "turned our heads".
+- **Left:** "It's been weighed since"; the abacus and Ogura's second weighing; "in the Chancellor's name"; "as he would have brought gold" (the reader wanted "gold alone").
+- **Chapter 31** (on `manuscript/1.1.5-brief`, 31 r10): "he had not once asked the officials for him, and none of them had told him that he was there", because he does ask Hisa.
