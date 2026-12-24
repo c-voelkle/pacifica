@@ -63,6 +63,9 @@ A repertoire, not a checklist. A short passage uses two or three; nothing is owe
 - **Words that shout** (pp. 364-365): *in fact*, *rather*, *reveals*, *a closer look*, *yet*. Schrag does not ban them; he says use them with care. `audit` counts them.
 - **People missing from their own history** (pp. 360-363). Schrag's test, *was* and *were* at no more than one in eighty words, is a reading aid in `audit`, not a gate; Schama's passive for a man who has lost all power (p. 361) is the exception that shows why.
 - **The archive as a citation tag.** "In this archive" is never a bare tag for "I have this paper": it had become one in ten of sixteen passages, five bridges running from `pentecost` to `the-bridge`. The Thalassia Archive shows physically about once a section (the `archive_slot` in the section's `chronicler.toml`), and only where its scale, a material trace or the friction of the search gives evidence that words alone cannot: a shelf the length of a wall, a water stain, an accession card. The 2026 room itself shows only at CR-107's R7 points.
+- **Stock openings** (author, 24 December 2026). No scene-setting first sentence of the kind "X was still doing this when Y", "While …" or "By the time …". Passages in a row should not all open on a document either: four of eight had to be turned.
+- **Negative exposition** (author, 24 December 2026). Say what a thing is, once. "They were not the Senator's. They are in his daughter's letter-book" becomes "The phrase begins in his daughter's letter-book." A real silence in the record (move 8) is the exception.
+- **The telling line buried in something dull** (the one sentence between the fevers and the mule). Once per movement.
 - **Jargon of the method.** The card's words (lens, foil, collision) stay on the card.
 - **Quoting history's wording for an analogue paper,** or attributing to a `real` paper a line it does not contain. Carson could not write; he dictated.
 
