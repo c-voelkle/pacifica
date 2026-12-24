@@ -1,46 +1,62 @@
-"Can you ask a council to go?" said ʻĪʻī.
+"No," said Thorne.
 
-He had waited until the fish was finished. They were in her father's house, on the mats, with the doors open for the air, and the paper was lying among the dishes because that was where the lamp was. The Californian envoys had been over it in the council room since April, and every night what had been said there in English was brought here and said again.
+He had not raised his voice, and he had not looked at Mr. Wyllie first, or at the king. Victoria had asked for one line in the fourteenth article, and had written it out herself to save the clerk the trouble. In war, or in grave danger, the Council might name a Protector over both countries for a year. Nothing that he ordered was to be good in the islands until the Kuhina Nui had put her name under his.
 
-"You told Mr. Thorne that he could ask a ship to go, and could not ask a dockyard," he said. "I was proud of you. I told everybody. Now he does not speak of Puʻuloa, he is very careful. He wants the ships, and the customs, and the writing of letters to kings, all put into a room at Monterey, and we may have half the chairs. So I ask you. When the room is built, and we do not like it there, whom do we tell?"
+"It is what I do now," she said. "The king signs, and I sign. I am not asking you for anything new."
 
-Victoria had been going to say it herself. She had said most of it already, across the table, and had thought that she would go on saying it until Thorne was tired. She pulled the dish of salt toward her, and pushed it back.
+"I know it. It can't hang on one person, Your Highness. You might be ill. You might be at Hilo."
 
-"In March their sloop came for coal," she said.
+"Then I should be sent for."
 
-"She had two days."
+"In what? He's got the ships." They had been at the Articles since April, he and she and Mr. Wyllie and the two other Californians, and it was June now, and airless, and somebody had propped the shutters. "Say they're off Lahaina and he wants the guns moved, and there's a paper to go after you to Hilo and come back. It's a week if the wind's fair. You'd have a Protector who couldn't protect anything."
 
-"She had two days, and she asked for them. The captain came to me with my article in his hand, he was very civil. He had come up from Tahiti, where he had been sent to the French governor with a letter, to say what California would allow in this ocean and what it would not, and we were in it. What the French might do here. He told me because he thought that I would be pleased."
+"It might be met by a deputy," Mr. Wyllie began. "If Her Highness were to name some person, resident at the capital—"
 
-"What did it say?" said her father.
+"No, Mr. Wyllie," said Thorne. "Then it hangs on him." He turned back to her. "Your government says yes to it or there isn't one. King, council and legislature, on the record, before he's got so much as a hat. And in a year he's done. That's yours. But you get to say it the once, at the front. You can't be saying it every morning."
 
-"It was a good letter. I would have signed it. No one had thought to show it to me." A moth had got into the lamp, and she watched it. "He asked at the door, as the paper tells him to, and he had already been, and it was done, and I gave him his coal."
+She had been at Hilo in February. The wind had gone round, and she had sat there the better part of a fortnight looking at the rain, and every paper of the kingdom's had lain in a box in this room and waited for her. He did not know that. She could feel her face getting hot, and she looked for the answer to him, and went on looking, until the clerk's pen had caught up with them and stopped.
 
-"Then have them show you their letters," said ʻĪʻī. "Put that in the treaty."
+"And my ship?" she said. "She goes when she is asked."
 
-"I asked for it. Mr. Thorne said that he would be glad to, and so he would, he would send me every one. And the man after him might. They are building ships at Mare Island. There is going to be a navy on this sea whether we have a chair or not, and I may stand on the wharf and tell it that it has two days." She had not known until then which way she was going to come down, and it made her feel a little sick. "Half is half. They cannot send that letter without one of ours. They cannot make their Protector, for a war, unless this government says yes to it, and then only for a year. They cannot alter a word afterward unless our legislature alters it too. And the land is not in it, nor who may hold it, nor who may vote here."
+"In peace she does. That stands."
 
-"What did you give?" said her father, who had been governor a long time and liked to know what a thing had cost.
+"And in his year?"
 
-She turned the paper round to the light. Her article was there, copied small out of last year's treaty, and under it, in another hand, were three lines more.
+He could have given it to Mr. Wyllie to say. "No," said Thorne. "In his year she stays till he's done with her. You can ask."
 
-"In peace it stands," she said. "When they have a Protector it sleeps. For that year the ship comes when he says, and we may ask her to go, and she will not." She had wanted her own name under his in such a year, or nothing that he did to be good, and Thorne had said no, it could not hang on a person, she might be ill, she might be at Hilo. He had been quite right, and she had gone out and stood in the yard until she could come back in.
+"I find it very close in here," said the king, and got up, and so they all did.
 
-Her father read the three lines, and moved the lamp, and read them again.
+On the veranda there was no more air than there had been inside. Through the door they could see Thorne, who had stayed where he was with his hands in front of him, and Mr. Wyllie telling him something at length.
 
-"And the men in the fort?" he said.
+"He said no to you," said her brother, in Hawaiian. "In that room."
 
-"All to go. No one is to be locked up for leaving his master. They will not share a market with us else."
+"He is right."
 
-Mr. Wyllie had gone home with a headache. He grew coffee at Hanalei, and he had read out California's price to the council himself, the whole of it, in a steady voice, and then asked whether there was any more tea. The planters would fight it in the legislature, and they were not all wicked. They had paid the men's passage from China, and had it down in their books as a debt.
+"I know that he is right! I have been thinking for a week how to say it to you."
 
-"How many have you, for that?" she said.
+ʻĪʻī had let himself down on the top step, the high one, by stages. "You told him that he could ask a ship to go, and could not ask a dockyard," he said. "I was proud of you. I told everybody. Now he wants the ships, and the writing of letters to kings, all put into a room at Monterey, and we may have half the chairs. So I ask you, Kamāmalu. Can you ask a council to go? When the room is built, and we do not like it there, what do we do?"
 
-"Eleven," said her father. He thought. "Ten."
+It was what she had come out to say, and she had the first words of it ready, and what she said instead was that in March their sloop had come for coal.
 
-ʻĪʻī had been wiping his fingers one at a time.
+"She had two days," said ʻĪʻī.
 
-"Half the chairs," he said, quite gently. "I could fill them for you now, I could tell you the names. But when I was a boy there were fires all the way up that hill at night, Kamāmalu, you could have walked up it by them." He nodded at the door, where it was dark. "And every steamer that goes in at San Francisco is full. Who is going to sit in our half when you are as old as I am?"
+"She had two days, and she asked for them. The captain brought me my own article in his hand, he was very civil. He had come up from Tahiti, where he had been sent to the French governor with a letter, to say what California would allow in this ocean and what it would not. We were in it. What the French might do here, and how near they might come."
+
+Alexander had turned round. "You did not tell me this."
+
+"No."
+
+"In *March*?"
+
+"You would have written to somebody. It was a good letter. I would have signed it. No one had thought to show it to me." It was coming out in the wrong order, and louder than she liked, and one of the guard at the foot of the steps was studying his boots. "He did everything that the paper tells him to, and he had been there already, and it was done, and I thanked him, Alexander, and gave him his coal!"
+
+"Then Thorne shall show us his letters. I will tell him so now."
+
+"He would. He would send me every one. And the man after him might. They will build their navy whether we are in the room or out here, and I do not want to be shown what they have written, I want one of ours sitting there while they write it, who can say no, you will not send that." She heard what she had said, and which side of it she was on, and it made her feel a little sick. "I came out to tell you that we should stop," she said.
+
+ʻĪʻī was looking out over the yard, where a woman was beating a mat, and past the wall, and up.
+
+"Half the chairs," he said, quite gently. "I could fill them for you today, I could tell you the names. But when I was a boy there were fires all the way up that hill at night. You could have walked up it by them. And every steamer that goes in at San Francisco is full. Who is going to sit in our half when you are as old as I am?"
 
 She opened her mouth to answer him, and there was nothing there. She had thought about guns, and about the French. What she saw now was the delegates' sons, put to school at Monterey because it was convenient, and coming home in the summers, good boys, to see their grandmothers, and saying *we*; and it would be a long time before anybody at the table noticed which *we* it was. No one would have done anything to them. It would all have been voted.
 
@@ -48,32 +64,36 @@ She opened her mouth to answer him, and there was nothing there. She had thought
 
 "No," said ʻĪʻī. "I do not either."
 
-Feet came along the veranda, fast, and it was her brother in his shirt-sleeves, with a bundle of newspapers coming undone under his arm.
+Lot came round the side of the house with his trousers wet to the knee, and he was not smiling. The bark was in from San Francisco, and he had a bundle of newspapers off her, and one large sheet by itself, and it was the sheet that he gave to the king. Alexander read it down to the bottom, and then he walked in past them all to the table, and moved the inkstand, and laid it down next to the fourteenth article, and squared the edges.
 
-"The bark is in," said Alexander. "They have hanged two men out of a window at San Francisco. Thousands of them, with muskets, they have the whole town, and his government is sitting in the mint. And here he is, look. *Dictator.*" He had to say it in English. "He is to have California in one hand and us in the other."
+THE ASSAYER, it said, in the largest type they had, and one of the letters had filled with ink. Victoria read the rest over her brother's sleeve, *a combined personal dictatorship*, and the two countries were in it, and so was she.
 
-"And these are the people who will have the ships," said ʻĪʻī.
+"It is on all the walls there," said Alexander. "They have hanged two men out of a window. There are thousands of them, with muskets, and they have the town, and your President has shut himself up with the money."
 
-They were all looking at her. She had only to take the paper up off the mat, and say that the kingdom would wait and see, and not one of them would have thought the worse of her.
+ʻĪʻī had got as far as the long word, and tried it over in English, and asked Victoria what it was, and she told him as well as she could: a man to whom they give everything, because there is some danger, for a time. He thought about that, and put one finger on the sheet and one on the clause beside it, and looked from the one to the other, and she saw that he was not making a joke. He supposed that they had printed the same thing twice.
 
-"Has anyone told him?" she said.
+Thorne had gone perfectly still. He read it once, from the top to the bottom, at the pace at which he read everything, and when he had done he folded it along the creases that it had come with.
 
-Lot brought him. He had his coat buttoned wrong, and he read it standing, by the lamp, and when he had got to the end of the sheet he began it again. He asked what day it was. The bark would water and go back in the morning, the king said, he had spoken to the master.
+"When does she go back?" he said.
 
-"I want it signed," said Thorne. It was much too loud for the room. "Tonight. Not all of it, the heads, and your names. They're saying there's nothing in it but me. If I could land with—" He had got down on his knees among the dishes and was hunting through the sheets for the place.
+"At daylight," said Lot. "I have asked the master to keep a place."
 
-"No," said the king.
+"I'm obliged to you. I'll have to be on her." He seemed not to know where one put such a sheet, and he laid it on the table again, on his own side. One of the other Californians had begun to say something about signing the heads, and he shook his head at him, and spoke to the king, and then to her. "If you want to leave it lie, I'll tell the President so. I'd tell him I'd have done the same."
 
-"It's agreed! There's not a line in it that isn't agreed—"
+He was gathering his papers. He did it as he had tied up the chart, giving his whole mind to it, with the edges even, and he left the Articles where they were, since they were not only his. He was quite sure of what she would say, and so was she; it was sitting ready, and it was only good sense, and her brother was waiting to hear it. She thought about the captain, how pleased he had been.
 
-"You will go and see to your own house, Mr. Thorne," Victoria said. "The paper will be here."
+"You will go and see to your own house, Mr. Thorne," said Victoria. "And then you will bring your President here. I will not sign this with a minister alone."
 
-"And if it isn't? If I get back and you've all thought better of it?" He looked round at them, from one to another. It was rude, and he did not seem to know that it was. He was leaning his whole weight on one hand, on the Articles, and she saw that the hand was not steady. "I would," he said. "If I was you."
+He stopped with the papers in his hand.
 
-It was ʻĪʻī who answered him, and in English, sitting up very straight to do it. "July," said ʻĪʻī. "Thirty-one. The day the flag is come back." He looked for the rest of it, and could not find it, and gave it to Victoria in Hawaiian, crossly. If she must do this, then let her do it on that day, before everybody, so that they would have to say aloud whose flag it was.
+"With that in it?" he said. "As it stands?"
 
-She put that into English. Thorne said yes, the thirty-first, yes, and tried to write it on his cuff, and then he had gone, and Lot after him, calling out about a boat, and they heard one of them fall over something in the yard.
+"I do not like it," she said, and her voice was not quite steady. "As it stands."
 
-He had put his other hand in the poi. It was across the middle of the second sheet, all four fingers. ʻĪʻī went at it with a wet corner of his sleeve, and made it a good deal worse.
+Alexander said her name, low, and she did not turn round. It was ʻĪʻī who spoke. He asked her in Hawaiian, crossly, what day; and when she had none to give him he gave her one. He had stood out on the plain in the crowd, he said, on the last day of July, when the English admiral pulled down the English flag and put up theirs. If she must do this then let it be done on that day, with the guns, before everybody, so that these people would have to say aloud whose flag it was.
 
-"Leave it," said Victoria. "It has to be copied anyway."
+She put it into English for them. She left out *these people*.
+
+"The thirty-first," said Thorne. He got out his pocketbook, and the pencil was not in it, and Mr. Wyllie gave him a pen, which blotted, and he wrote the day down under the blot. Then he bowed to the king, and to her, and to ʻĪʻī, and went out by the front, and they could hear Lot asking him whether he had eaten.
+
+ʻĪʻī had drawn the sheet over to him, and was going along the top line with his thumb, and he wished to be told what an assayer was. She said that it was a man who found out how much of a thing was gold. ʻĪʻī asked what they did with the rest of it; and Mr. Wyllie, when he had waited as long as he could, said that there were still the tonnage dues.
