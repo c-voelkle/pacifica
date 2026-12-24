@@ -113,7 +113,7 @@ Alexander had turned round. "You did not tell me this."
 
 ʻĪʻī was looking out over the yard, where a woman was beating a mat, and past the wall, and up.
 
-"Half the chairs," he said, quite gently. "I could fill them for you today, I could tell you the names. But when I was a boy there were fires all the way up that hill at night. You could have walked up it by them. And every steamer that goes in at San Francisco is full. Who is going to sit in our half when you are as old as I am?"
+"Half the chairs," he said, quite gently. "I could fill them for you today, I could tell you the names. But when I was a boy there were fires all the way up that hill at night. You could have walked up it by them. Now I can count them from my door. The measles took those people, and then the smallpox, and every year at the church we bury more than we baptize. And every steamer that goes in at San Francisco is full. Who is going to sit in our half when you are as old as I am?"
 
 She opened her mouth to answer him, and there was nothing there. She had thought about guns, and about the French. What she saw now was the delegates' sons, put to school at Monterey because it was convenient, and coming home in the summers, good boys, to see their grandmothers, and saying *we*; and it would be a long time before anybody at the table noticed which *we* it was. No one would have done anything to them. It would all have been voted.
 
