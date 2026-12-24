@@ -1,11 +1,11 @@
 +++
 dateline = "Uehara Hisa · Edo, June 1858"
-synopsis = """On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the furnace of the shogunate's gold mint, over a fire laid by the Californian mission's interpreter. When the mint's man draws the first cup too fast she takes the tongs from him, with a word that is not from Naha, and Mr. Thorne puts his shoulder between her hands and the watcher and talks over the word in English. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire and tells him to sit with it until it is out, and she passes on the fire without the foreigner. Then Mr. Thorne holds out the pen for her name, and she has him write "the mission's interpreter"."""
+synopsis = """On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the furnace of the shogunate's gold mint, over a fire laid by the Californian mission's interpreter. When the mint's man draws the first cup too fast she keeps her hands on her knees, and one word gets out that is not from Naha. Mr. Thorne puts his shoulder between her hands and the watcher and says the word in English, so that she has something to translate. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire and tells him to sit with it until it is out, and she passes on the fire without the foreigner. Then Mr. Thorne holds out the pen for her name, and she has him write "the mission's interpreter"."""
 turn = """The shogunate's men read the gap aloud for themselves, and she alters one thing in carrying it: whose fire it was."""
 canon = ["CR-027", "CR-088", "CR-099", "CR-107", "CR-108"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one night, no listener, no knowledge after June 1858; not a document the Chronicler holds. Quotation marks are English only; Japanese is reported speech (hisa.md)."
-draft = "r11"
+draft = "r12"
 locked = 2026-12-24
 +++
 
@@ -15,7 +15,7 @@ where: the gate and the furnace room of the shogunate's gold mint, Edo, from dus
 present: CT-UEHARA-HISA, CT-ELIAS, Sugita of the finance office (crown unshaved since his chief fell), Ogura of the mint (silk, scented oil and an umbrella), Gonji the furnace man (no eyebrows left), the inspectorate's man at the gate and the door (a brush without a face)
 mentioned: CT-MANJIRO, CT-NARIAKIRA, her father, the commissioner of finance
 turn: The shogunate's men read the gap aloud for themselves, and she alters one thing in carrying it: whose fire it was.
-synopsis: On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the mint's furnace, over a fire laid by the Californian mission's interpreter. When the mint's man draws the first cup too fast she takes the tongs from him, with a word that is not from Naha, and Mr. Thorne puts his shoulder between her hands and the watcher and talks over the word in English. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire and tells him to sit with it until it is out, and she passes on the fire without the foreigner. Then Mr. Thorne holds out the pen for her name, and she has him write "the mission's interpreter".
+synopsis: On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the mint's furnace, over a fire laid by the Californian mission's interpreter. When the mint's man draws the first cup too fast she keeps her hands on her knees, and one word gets out that is not from Naha. Mr. Thorne puts his shoulder between her hands and the watcher and says the word in English, so that she has something to translate. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire and tells him to sit with it until it is out, and she passes on the fire without the foreigner. Then Mr. Thorne holds out the pen for her name, and she has him write "the mission's interpreter".
 reveals: technology: Satsuma glass and a glassmaker's fire, both unsigned, open the shogun's gold in his own mint
 weight: set-piece
 target: 3300
@@ -66,9 +66,9 @@ He looked toward the bellows for a moment, and then down at his knees.
 
 The koban was weighed. It was too much for one cup and would have to be cut, which neither of them would do. Gonji carried it off out of the light, and we heard the chisel. When he brought it back it was in four. Outside it was as yellow as an egg. Where it was cut it was pale, with some green in it, and did nothing for the lamp.
 
-The pieces went into four cups, with lead and more than their weight of silver. The lead would soak away and leave a bead in each. Then there was only the heat to see to. Past red there was a heat at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I took my eyes off it there was no room, only the two lamps, very small. When I put up my hand Gonji gave it air, when I put it down he stopped, and after a time he was not looking at my hand. The cups would have to come out by degrees, and between one and the next an iron slide shut the mouth of the oven. If the cold came at them all at once the silver spat, and the gold was lost with it.
+The pieces went into four cups, with lead and more than their weight of silver. The lead would soak away and leave a bead in each. Then there was only the heat to see to. Past red there was a heat at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I took my eyes off it there was no room, only the two lamps, very small. Mr. Thorne said when the fire wanted air and when it had enough, and I said it again for Gonji. I had it before him every time, and I waited for him to say it. The cups would have to come out by degrees, and between one and the next an iron slide, which Gonji never touched without the tongs, shut the mouth of the oven. If the cold came at them all at once the silver spat, and the gold was lost with it.
 
-Mr. Thorne had come over from the table and sat on his heels on the door side of the oven's mouth, with room left between us for Gonji and his tongs. The light took the one side of him and left out the rest. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night the work had been silver, their coins and his in the oven together. The slide stuck halfway, with the wind coming in at the door and Gonji's tongs full. Mr. Thorne put the backs of two fingers to the edge of the iron, which was black by then and not red, and pushed until it was shut. The cup in front was one of theirs. If it had spat, their coin would have come out short on the paper, and that would have done his figures nothing but good. The iron left a bar across both fingers, as straight as if it had been ruled. Ogura wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true. He did not say whose silver it had been, and I put across what he said.
+Mr. Thorne had come over from the table and sat on his heels on the door side of the oven's mouth, with room left between us for Gonji's tongs. The light took the one side of him and left out the rest. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night the work had been silver, their coins and his in the oven together. The slide stuck halfway, with the wind coming in at the door and Gonji's tongs full. Mr. Thorne made a fist, put the backs of two fingers to the edge of the iron, and leaned on it until it was shut. The cup in front was one of theirs. If it had spat, their coin would have come out short on the paper, and that would have done his figures nothing but good. The iron left a bar across both fingers, as straight as if it had been ruled. Ogura had smelled it, and wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true. He did not say whose silver it had been, and I put across what he said.
 
 The hand was long, most of the length in the fingers, off a square wrist, with pale blue veins that stood up across the cords in the heat. When he closed it on a pen or a cup you could see each cord under the skin go to its own finger. It was better made than it needed to be. Mine, on my knee, was a hand.
 
@@ -76,19 +76,19 @@ The hand was long, most of the length in the fingers, off a square wrist, with p
 
 "No. It's true."
 
-One cup cleared before the others. Gonji took it by the lip and brought it straight out, as he would have brought gold. I had the tongs out of his hand before he had turned round. One word was said. It was *slowly*, in the speech of Kagoshima.
+One cup cleared before the others. Gonji took it by the lip and was bringing it straight out, as he would have brought gold. The tongs were his. I had seen to that myself, and I kept my hands on my knees. One word was said. It was *slowly*, in the speech of Kagoshima.
 
 The two at the table had heard a foreign woman say something foreign. By the door the brush stopped. In that man's trade they knew what every province sounded like.
 
-I had the cup back in the mouth of the oven, half in, half out. My face was a foot from the heat, and the back of my neck was cold. The brush did not go on. The best of the light in that room was on my hands. They had begun to go, and the tongs ticked against the clay. You could have heard it at the jail.
+Gonji had stopped as well. The cup was in the mouth of the oven, half in, half out, which was where it ought to be. My face was a foot from the heat, and the back of my neck was cold. The brush did not go on. The cup ticked as it cooled. You could have heard it at the jail. The best of the light in that room was on my hands. They had begun to go.
 
-Mr. Thorne did not look at me. He shifted on his heels, as a man will whose foot has gone to sleep, and when he had done there was a shoulder between my hands and the door. From over there it must all have gone dark. His coat had not dried on that side, and it began to steam. Then he began to talk, in English, in the voice he kept for the table. "Slowly," he said. "That's right. Slowly, now, and the other three the same." By the time he had finished there had been a good many foreign words said at that oven, and my one word was lost in them.
+Mr. Thorne did not look at me. He shifted on his heels, as a man will whose foot has gone to sleep, and when he had done there was a shoulder between my hands and the door. From over there it must all have gone dark. His coat had not dried on that side, and it began to steam. Then he began to talk, in English, in the voice he kept for the table. "Slowly," he said. "That's right. Slowly, now, and the other three the same." I put that across for Gonji, who was doing it already. By then there had been a good many foreign words said at that oven, and my one word was lost in them.
 
 After a moment I heard the brush being wetted, and then it went on. I did not look round.
 
-Mr. Thorne stayed where he was. There was a seam along the top of the shoulder, no farther off than my own hands, and I went along it stitch by stitch until the tongs were quiet. Gonji drew the other three himself, and took his time.
+Mr. Thorne stayed where he was. There was a seam along the top of the shoulder, no farther off than my own hands, and I went along it stitch by stitch until they were quiet. Gonji drew the other three, and took his time.
 
-The beads were hammered flat, rolled up and boiled three times in acid to get the silver out, in a flask that I had brought from Kagoshima inside my clothes. There was a bubble by the neck no bigger than a mustard seed, so it could not be shown to the lord. I watched the bubble. Sugita held his lamp behind it, and there was no flask to be seen, only the acid standing up by itself. He said that the Dutch made a very clear glass. I did not carry that across.
+The beads Gonji hammered flat and rolled up. Mr. Thorne boiled them three times in acid to get the silver out, in a flask that I had brought from Kagoshima inside my clothes. There was a bubble by the neck no bigger than a mustard seed, so it could not be shown to the lord. I watched the bubble. Sugita held his lamp behind it, and there was no flask to be seen, only the acid standing up by itself. He said that the Dutch made a very clear glass. I did not carry that across.
 
 The gold came out brown, and in that room you could not have found it. It went back into the fire for a minute. Then there were four little curls of it, yellow all the way through, with as much of the light as the coin had had. Ogura weighed them, then weighed them again.
 
@@ -118,7 +118,7 @@ Mr. Thorne bowed to him from the neck, which was wrong.
 
 They took the lamp with them and left the door standing open, so that our light could be seen from the gate. We could see the gate's as well, a lantern on a shelf across forty paces of wet yard, with a sleeve beside it.
 
-Mr. Thorne picked up the flask, which I had set down to cool, and turned it in front of the fire until he found the bubble.
+Mr. Thorne picked up the flask, which he had set down to cool, and turned it in front of the fire until he found the bubble.
 
 "Whose is this?"
 

@@ -159,3 +159,22 @@ Worked in the reading copy as suggestions, which the author accepted or refused 
 - **Relocked at r11.** No canon fact changes. The author: "add to the repo and open a PR into main."
 
 **Resume here:** I-4 is finished once the pull request is merged. Still open at 1.1.5's lock: the healed mark and the Manjirō sentence in chapter 31, and `hisas-name` in this record's `pays-off`.
+
+## An outside review, and Hisa holds back: r12 (24 December 2026, 14:41–16:18)
+
+Worked in the reading copy as suggestions; the doc's text is the manuscript's.
+
+- **An outside review (14:41), two points.** (1) A man's width lay between them at the oven, and a shift on his heels could not close it. (2) How two fingers push a stuck slide. He now makes a fist, puts the backs of two fingers to the edge and leans on it. The backs stay: chapter 31's mark is "across the backs of two of his fingers".
+- **The author (15:10)** cut "which was black by then and not red": that part would never be red. The heat is shown on either side of the act: Gonji "never touched [the slide] without the tongs", and Ogura "had smelled it".
+- **Too many chefs (the author, 16:06).** Hisa is signed in as an interpreter, yet she took the tongs out of the hands of the man who was there at her own asking, and nobody remarked on what she knew. His proposal, taken: she holds herself back, sees the mistake coming, and only the word gets out.
+  - **Two reasons to sit still:** her cover, and the proof, which is worth nothing if the mission's people touch the metal.
+  - **What the table sees** is a foreigner giving orders and a woman translating them. "I had it before him every time, and I waited for him to say it." The slip is the one time she does not wait.
+  - **The cover** is now complete: Mr. Thorne says the word in English afterwards, and she translates an order that Gonji is already carrying out.
+  - **The hands:** hers stay on her knees and shake there; the cooling cup ticks, not the tongs; Gonji hammers and rolls the beads, Mr. Thorne boils the acid and sets down the flask. The first point of the review falls away: only the tongs lie between them.
+  - **Lost:** Gonji learning to trust her raised hand; the tongs ticking.
+  - **Kept:** Mr. Thorne's burn. He shuts a door while Gonji's tongs are full, and touches neither coin nor tongs. Each of the two breaks the rule once, he with a hand and she with a word.
+  - This is what the voice sheet had asked for: "In 1858 a word comes out in Satsuma."
+- **Superseded:** the brief's Q4 and beat 3 (she takes the tongs), and its account of the watcher's report.
+- **Canon:** `CR-108-R12` revision 4 (A3; one sentence in A1). The storyline never mentioned the tongs and stands.
+- **Chapter 31** (on `manuscript/1.1.5-brief`): the watcher "notes that on one night the interpreter was a word ahead of the Chancellor", for "judged the heat, and took up the tongs without asking the mint-master's leave".
+- **Relocked at r12.** Every voice band passes ("and" 33.7).

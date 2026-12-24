@@ -2133,7 +2133,7 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 - The koban's night is the sixth; the mint's furnace man laid the first five fires, Hisa this one, which an official credits to the foreigner (A1; L441).
 - The koban's gold costs four silver bu in Edo and twelve at California's price (A2; L441).
-- Hisa's one word of Kagoshima speech is covered by Elias; what the watcher concluded stays open (A3; L441).
+- In front of the officials Hisa only interprets and never touches the tongs; her one word of Kagoshima speech is covered by Elias; what the watcher concluded stays open (A3, revision 4; L441).
 - Elias's burn, a straight bar across the backs of two fingers, comes from the oven's hot iron slide, which he shut on the second night to save a cup of the officials' silver, whose loss would have flattered his own figures; he says only that it was from the furnace (A4, revision 3; L441).
 - His book of the assays names her only as 'the mission's interpreter' (A5; L441).
 - Elias does not ask the officials for Manjirō; he asks Hisa, alone (A6; L441).
