@@ -6,7 +6,7 @@ Answer to the review of all 24 passages (24 December 2026). Nothing in the manus
 
 | Point | Verdict | Why |
 |---|---|---|
-| 2. The trough in 1.1.2 to 1.1.4 | **Yes, the main job** | Names per 100 words run at 16 to 19 in `different-doors`, `five-months`, `the-bridge` and `london-and-washington`, against 4 to 11 everywhere else. |
+| 2. The trough in 1.1.2 to 1.1.4 | **Yes, the main job** | Names per 100 words run at 16 to 19 in chapter 12 (its first two passages), 13 and 14, against 4 to 11 everywhere else. |
 | 3. Let the archive speak | **Yes** | Four or five short quotations, each in someone's own voice. New wording goes in the finding aid. |
 | 4. The shrug | **Partly** | Six or seven passages end on a silence, not a dozen; the other examples close a paragraph. The best cure is the third one offered: let him be wrong. |
 | 6. Man against founder myth | **Yes, lightly** | Two or three touches. His blind spot is already canon (CR-068): he trusts procedure and misses who bore the weight. |
