@@ -8,7 +8,7 @@ He had not raised his voice, and he had not looked at Mr. Wyllie first, or at th
 
 "Then I should be sent for."
 
-"In what? He's got the ships." They had been at the Articles since April, he and she and Mr. Wyllie and the two other Californians, with ʻĪʻī to put it into Hawaiian, and it was June now, and somebody had propped the shutters. "Say they're off Lahaina and he wants the guns moved, and a paper's got to go to Hilo after you and come back. It's a week if the wind's fair. You'd have a Protector who couldn't protect anything."
+"In what?" said Thorne. "He's got the ships." They had been at the Articles since April, he and she and Mr. Wyllie and the two other Californians, with ʻĪʻī to put it into Hawaiian, and it was June now, and somebody had propped the shutters. "Say they're off Lahaina and he wants the guns moved, and a paper's got to go to Hilo after you and come back. It's a week if the wind's fair. You'd have a Protector who couldn't protect anything."
 
 "It might be met by a deputy," Mr. Wyllie began. "If Her Highness were to name some person, resident at the capital—"
 
