@@ -152,3 +152,10 @@ Worked in the reading copy as suggestions, which the author accepted or refused 
 - **The drafter's, at the merge:** one "and" out of the sentence about the two lamps, to keep the voice inside its band; made in the reading copy too.
 - **Relocked at r10; the author at 11:04:** "I like it and I think you can relock it as the latest revision." No canon fact changes; `CR-108-R12` A1–A6 stand as they are.
 - **For I-9 and I-17 (the drafter's proposal, not decided):** an arc of light over Hisa's three interchapters. In 1858 the dark goes unremarked; in 1877 she crosses by night, when a lamp could kill; in 1907 there is electric light, and only there would the essay's regret belong.
+
+## The author's last edits, r11, and the pull request (24 December 2026, 11:39)
+
+- **His own edits in the reading copy, after r10:** "Ogura's face came as far as the edge of the lamp, to see if a woman from Naha could have followed that", for "Ogura looked round to see" (under the rule of light he now comes to the edge first and into the light only at the bu); "the Californian" for "the foreigner" in Ogura's praise; a comma at the coin's cut face.
+- **Relocked at r11.** No canon fact changes. The author: "add to the repo and open a PR into main."
+
+**Resume here:** I-4 is finished once the pull request is merged. Still open at 1.1.5's lock: the healed mark and the Manjirō sentence in chapter 31, and `hisas-name` in this record's `pays-off`.

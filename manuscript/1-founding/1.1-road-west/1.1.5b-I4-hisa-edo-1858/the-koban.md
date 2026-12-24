@@ -5,7 +5,7 @@ turn = """The shogunate's men read the gap aloud for themselves, and she alters 
 canon = ["CR-027", "CR-088", "CR-099", "CR-107", "CR-108"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one night, no listener, no knowledge after June 1858; not a document the Chronicler holds. Quotation marks are English only; Japanese is reported speech (hisa.md)."
-draft = "r10"
+draft = "r11"
 locked = 2026-12-24
 +++
 
@@ -56,7 +56,7 @@ He moved it across the table with one finger, and the light came with it. The st
 
 Gonji was in the dark by the bellows. He said, not loudly, in the speech of the lower town, that they had better ask it what it was under the skin.
 
-The sleeve stopped. Ogura looked round to see if a woman from Naha could have followed that. I looked at the scales, which were good ones and hung true.
+The sleeve stopped. Ogura's face came as far as the edge of the lamp, to see if a woman from Naha could have followed that. I looked at the scales, which were good ones and hung true.
 
 "And him?" said Mr. Thorne.
 
@@ -64,7 +64,7 @@ The sleeve stopped. Ogura looked round to see if a woman from Naha could have fo
 
 He looked toward the bellows for a moment, and then down at his knees.
 
-The koban was weighed. It was too much for one cup and would have to be cut, which neither of them would do. Gonji carried it off out of the light, and we heard the chisel. When he brought it back it was in four. Outside it was as yellow as an egg. Where it was cut it was pale, with some green in it and did nothing for the lamp.
+The koban was weighed. It was too much for one cup and would have to be cut, which neither of them would do. Gonji carried it off out of the light, and we heard the chisel. When he brought it back it was in four. Outside it was as yellow as an egg. Where it was cut it was pale, with some green in it, and did nothing for the lamp.
 
 The pieces went into four cups, with lead and more than their weight of silver. The lead would soak away and leave a bead in each. Then there was only the heat to see to. Past red there was a heat at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I took my eyes off it there was no room, only the two lamps, very small. When I put up my hand Gonji gave it air, when I put it down he stopped, and after a time he was not looking at my hand. The cups would have to come out by degrees, and between one and the next an iron slide shut the mouth of the oven. If the cold came at them all at once the silver spat, and the gold was lost with it.
 
@@ -108,7 +108,7 @@ Sugita folded the packet up again along the same creases. Nobody there had the r
 
 Everything went away in a box, and Gonji to the gate to have his hair searched for gold with a thin brass rod. On his way past he looked the fire over, and nodded to it. The man by the door blew out his lamp and took his ink back out there under his sleeve.
 
-Ogura had stopped by the furnace with his umbrella. The fire had come down without a black piece in it. He told me, in small words and very loud, Naha being a long way off, that it was a handsome fire and that he would not have thought the foreigner knew charcoal. At the mint, he said, whoever laid a fire sat with it until it was out, the city having burned too often. He was sorry, on such a night, but Mr. Thorne would have to stay.
+Ogura had stopped by the furnace with his umbrella. The fire had come down without a black piece in it. He told me, in small words and very loud, Naha being a long way off, that it was a handsome fire and that he would not have thought the Californian knew charcoal. At the mint, he said, whoever laid a fire sat with it until it was out, the city having burned too often. He was sorry, on such a night, but Mr. Thorne would have to stay.
 
 "What does he say?"
 
