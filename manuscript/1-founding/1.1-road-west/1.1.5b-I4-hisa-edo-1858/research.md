@@ -78,6 +78,9 @@ Stage 3 (23 December 2026). A pantry for the drafter: sourced particulars, and w
 - The burn: black iron at a few hundred degrees, touched for a second or two, blisters in a clean line and can scar; red iron would take the fingers [V, on general guidance about contact burns]. A plate's edge pushed with the backs of two fingers gives a straight bar across both.
 - The tongs stay in the mint man's hands, as she asked.
 
+**F13. The koban's ridges** (for r10; the author's question in the reading copy, 24 December 2026, 10:13).
+- The face of a Tenpō koban carries *goza-me*, fine parallel lines like the weave of a rush mat, cut with a chisel (*tagane*). The blanks were rolled, so the face is flatter and more even than on the older coins [S~: 3rd-in pedia]. Hisa's "hammered from edge to edge in fine ridges" is the look of it, from someone who has seen a chisel struck.
+
 ## 2. The evening, in order
 
 Nothing here goes on the page as a list.
@@ -112,7 +115,7 @@ Nothing here goes on the page as a list.
 - National Archives of Japan: [the Kinza and the scroll *Kanefukikata no zu*](https://www.archives.go.jp/exhibition/digital/hatamotogokenin3/contents/43/index.html); [Kawaji Toshiakira](https://www.archives.go.jp/exhibition/digital/hatamotogokenin2/contents/33.html).
 - Kawaji's day: [a table of his offices](https://bakushindoko.jp/%E3%81%8B%E8%A1%8C/%E5%B7%9D%E8%B7%AF%E8%81%96%E8%AC%A8/); [the commissioners of finance](https://bakushindoko.jp/positionlist/%E5%8B%98%E5%AE%9A%E5%A5%89%E8%A1%8C/); [an account of his fall](https://www.yasukawa1953.net/posts/59035271).
 - [The salt parting at Sado](https://www.jstage.jst.go.jp/article/isijinternational/54/5/54_1098/_html/-char/en), *ISIJ International* 54 (2014), read in summary; [sulphur at the Edo mint](https://wako226.exblog.jp/16253001/).
-- Coins: [Tenpō koban](https://nozakicoin.jp/en/collections/293516148926); [the silver bu](https://en.wikipedia.org/wiki/Ichibuban); [four to a koban](https://online.bunka.go.jp/heritages/detail/442833).
+- Coins: [Tenpō koban](https://nozakicoin.jp/en/collections/293516148926); [its face and its rolled blanks](https://pedia.3rd-in.co.jp/wiki/天保小判); [the silver bu](https://en.wikipedia.org/wiki/Ichibuban); [four to a koban](https://online.bunka.go.jp/heritages/detail/442833).
 - Charcoal: [Forestry Agency](https://www.rinya.maff.go.jp/j/tokuyou/mokutan/syurui.html); [pine for smiths](https://yamatowa.co.jp/news/story/sumi/); [Edo's bales](https://tamaikada.hateblo.jp/entry/tamasumi); [the sellers' baskets](https://ameblo.jp/tachibana2007/entry-10328209350.html).
 - Glass: [Kuroda Seiki on Nariakira's glass](https://www.tobunken.go.jp/kuroda/archive/k_biblo/pdf/05/05-p.190-194.pdf), 1905.
 - Ryukyu: [Satsuma's dress rules](https://ddd.uab.cat/pub/caplli/2026/335197/Colfra_2026_369-393.pdf), abstract only; [Ryukyuans in Edo](https://samurairevolution.omeka.net/exhibits/show/km/ryukyu-page-1), citing Hellyer and Smits; [the hands of married women](https://ir.library.osaka-u.ac.jp/repo/ouka/all/75721/cac06_081.pdf).

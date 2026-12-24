@@ -36,7 +36,7 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 ## G1 and the length (23 December 2026, 15:16)
 
 - **The author, asked to approve the brief and start the draft,** answered with the plan for the draft: "Try to aim for ~2,000–2,200 words, single night scene." He names the acid in the Satsuma flask, the four bu and then eight more, the book, Manjirō, her refusal of her name, the charcoal and the undeclared gap. Taken as **G1 passed**, all recommendations, Q2's rule about the fire and Q15's burn included.
-- **WAIVER (author): length.** I-4 alone may run to about 3,000 words (first set at 2,000–2,200; 2,600 approved at 17:36; about 3,000 at 23:10, the record's `target`). CR-107 R3's 800–1,500 stands for every other interchapter, and nothing in `cast.toml` or CR-107 changes. The extra 600–800 words go to physical work, waiting and silence, never to decorative atmosphere:
+- **WAIVER (author): length.** I-4 alone may run to about 3,000 words (first set at 2,000–2,200; 2,600 approved at 17:36; about 3,000 at 23:10; about 3,300 at the relock of r10, the record's `target`). CR-107 R3's 800–1,500 stands for every other interchapter, and nothing in `cast.toml` or CR-107 changes. The extra 600–800 words go to physical work, waiting and silence, never to decorative atmosphere:
   - beats 3–5, +250–300: the fire, the heat, the acid, the laying down of four bu and then eight more, in real time;
   - beat 7, +250–350, to about 600–650: unhurried room for the book, Manjirō and her refusal;
   - about +100 between the laying of the fire (beat 1) and "He says it is a good fire" (beat 6), so that the gap is quieter.
@@ -134,3 +134,21 @@ Worked in the r4 reading copy, comment by comment; the doc's text is now the man
 - **The drafter's:** "He thought about that", because "turned that over" would stand next to "turned our heads".
 - **Left:** "It's been weighed since"; the abacus and Ogura's second weighing; "in the Chancellor's name"; "as he would have brought gold" (the reader wanted "gold alone").
 - **Chapter 31** (on `manuscript/1.1.5-brief`, 31 r10): "he had not once asked the officials for him, and none of them had told him that he was there", because he does ask Hisa.
+
+## The dark, the distance, and r10 (24 December 2026, 09:32–11:04)
+
+Worked in the reading copy as suggestions, which the author accepted or refused one by one; the doc's text is now the manuscript's.
+
+- **Two grafts from an opening the author brought (09:32):** "Every evening the shogun's men put their sentences into my mouth", with Naha beneath notice and Kagoshima treason; "for a breath neither of us moved".
+- **The dark (09:44–09:51, from Tanizaki's *In Praise of Shadows*, as a method and not a mood).** The rule: **after dark nothing is seen unless the oven, a lamp or the lantern reaches it.** There are two lamps, on the table and by the door; they leave one at a time, until only the oven is left, and she darkens that. The author allows the furnace house to be soot-black.
+  - *The dark removes:* the watcher's person (a hand on lit paper), Ogura until the twelfth bu, the chisel (heard, not seen).
+  - *The light does:* the koban keeps it, its cut face does not, the parted gold gives it back; the flask vanishes in front of a lamp; her hands have the best of it when they shake, and his shoulder gives her the dark.
+  - *Kept out:* nostalgia (she has nothing to compare the dark with), any theory of taste, and vagueness about facts. The politics and the sum stay lit.
+  - The waiver's "never to decorative atmosphere" (15:16) stands: each line either takes something from sight or does something in the scene.
+- **The ridges of the koban** ("the light lay down in them and stayed"): asked for by the author in a comment (10:13); `research.md` F13.
+- **The distance (10:21).** The author: the two approach "by degrees", each mention "a little bit less than before", with no jumps. The measure is what stands between them: he is the one she cannot hear; room for Gonji and his tongs; a shoulder, "no farther off than my own hands"; "nothing between us but a basket"; the low voice; the pen held out; the margin on her side; her leaning in; the place where the basket had been. The last two moves are hers. So "where there was room for one", "toward us" at the koban and "a hand's breadth from my eyes" went: the scene had reached its last distance halfway through.
+- **Refused by the author:** a sentence that gave her place behind him at the table ("overexplanation. Mr. Thorne's remark later on already settles this": "The first day I nearly looked round").
+- **Beats he had asked to leave alone, changed with his consent:** the shoulder ("From over there it must all have gone dark"; the seam's distance) and the last sentence ("and the light went. I sat down again where the basket had been").
+- **The drafter's, at the merge:** one "and" out of the sentence about the two lamps, to keep the voice inside its band; made in the reading copy too.
+- **Relocked at r10; the author at 11:04:** "I like it and I think you can relock it as the latest revision." No canon fact changes; `CR-108-R12` A1–A6 stand as they are.
+- **For I-9 and I-17 (the drafter's proposal, not decided):** an arc of light over Hisa's three interchapters. In 1858 the dark goes unremarked; in 1877 she crosses by night, when a lamp could kill; in 1907 there is electric light, and only there would the essay's regret belong.
