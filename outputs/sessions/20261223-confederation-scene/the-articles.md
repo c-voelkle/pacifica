@@ -8,13 +8,13 @@ He had not raised his voice, and he had not looked at Mr. Wyllie first, or at th
 
 "Then I should be sent for."
 
-"In what?" said Thorne. "The Protector's got the ships." They had been at the Articles since April, he and she and Mr. Wyllie and the two other Californians, with ʻĪʻī to put it into Hawaiian, and it was June now, and somebody had propped the shutters. "Say they're off Lahaina and he wants the guns moved, and a paper's got to go to Hilo after you and come back. It's a week if the wind's fair. You'd have a Protector who couldn't protect anything."
+"In what?" said Thorne. "The Protector's got the ships." They had been at the Articles since April, he and she and Mr. Wyllie and the two other Californians, with ʻĪʻī to put it into Hawaiian, and it was June now, and too hot for the council room, and the table had been carried out on the veranda, with a stone on every paper. "Say they're off Lahaina and he wants the guns moved, and a paper's got to go to Hilo after you and come back. It's a week if the wind's fair. You'd have a Protector who couldn't protect anything."
 
 "It might be met by a deputy," Mr. Wyllie began. "If Her Highness were to name some person, resident at the capital—"
 
 "No, Mr. Wyllie," said Thorne. "Then it hangs on him." He turned back to her. "Your government says yes to it or there isn't one. King, council and legislature, on the record, before he's got so much as a hat. The Assembly can strike down any order he gives, and in a year he's done. That's yours. But you get to say it the once, at the front. You can't be saying it every morning."
 
-She had been at Hilo in February. The wind had gone round, and she had sat there the better part of a fortnight looking at the rain, and every paper of the kingdom's had lain in a box in this room and waited for her. She had not told him that. She could feel her face getting hot, and she looked for the answer to him, and went on looking, until the clerk's pen had caught up with them and stopped.
+She had been at Hilo in February. The wind had gone round, and she had sat there the better part of a fortnight looking at the rain, and every paper of the kingdom's had lain in a box in the council room and waited for her. She had not told him that. She could feel her face getting hot, and she looked for the answer to him, and went on looking, until the clerk's pen had caught up with them and stopped.
 
 "And my ship?" she said. "She goes when she is asked."
 
@@ -24,17 +24,17 @@ She had been at Hilo in February. The wind had gone round, and she had sat there
 
 He could have given it to Mr. Wyllie to say. "No," said Thorne. "In his year she stays till he's done with her. You can ask."
 
-"I find it very close in here," said the king, and got up, and so they all did.
+"We will talk of it by ourselves," said Victoria, and laid down her pen.
 
-On the veranda there was no more air than there had been inside. Through the door they could see Thorne, who had sat down again with his hands in front of him, and Mr. Wyllie telling him something at length.
+They went across the grass as far as the kou trees, she and her brother and ʻĪʻī, by the small white house where her mother was, and her uncle. From there they could see Thorne at the table with his hands in front of him, and Mr. Wyllie telling him something at length.
 
-"He said no to you," said her brother Alexander, in Hawaiian. "In that room."
+"He said no to you," said Alexander, in Hawaiian. "At that table."
 
 "He is right."
 
 "I know that he is right! I have been thinking for a week how to say it to you."
 
-ʻĪʻī had let himself down on the top step, the high one, by stages. "You told him that we can ask a ship to go, and cannot ask a dockyard," he said. "I was proud of you. I told everybody. Now he wants the ships, and the writing of letters to kings, all put into a room at Monterey, and we may have half the chairs. So I ask you, Kamāmalu. Can you ask a council to go? When the room is built, and we do not like it there, what do we do?"
+ʻĪʻī had let himself down on the grass, in the shade, by stages. "You told him that we can ask a ship to go, and cannot ask a dockyard," he said. "I was proud of you. I told everybody. Now he wants the ships, and the writing of letters to kings, all put into a room at Monterey, and we may have half the chairs. So I ask you, Kamāmalu. Can you ask a council to go? When the room is built, and we do not like it there, what do we do?"
 
 It was what she had come out to say, and she had the first words of it ready, and what she said instead was that in March their sloop had come for coal.
 
@@ -48,7 +48,7 @@ Alexander had turned round. "You did not tell me this."
 
 "In *March*?"
 
-"You would have written to somebody. It was a good letter. I would have signed it. No one had thought to show it to me." It was coming out in the wrong order, and louder than she liked, and one of the guard at the foot of the steps was studying his boots. "The captain did everything that the paper tells him to, and he had been there already, and it was done, and I thanked him, Alexander, and gave him his coal!"
+"You would have written to somebody. It was a good letter. I would have signed it. No one had thought to show it to me." It was coming out in the wrong order, and louder than she liked, and one of the guard, over by the wall, was studying his boots. "The captain did everything that the paper tells him to, and he had been there already, and it was done, and I thanked him, Alexander, and gave him his coal!"
 
 "Then Thorne shall show us his letters. I will tell him so now."
 
@@ -64,7 +64,7 @@ She opened her mouth to answer him, and there was nothing there. She had thought
 
 "No," said ʻĪʻī. "I do not either."
 
-Lot came round the side of the house with his trousers wet to the knee, and he was not smiling. The bark was in from San Francisco, and he had a bundle of newspapers off her, and one large sheet by itself, and it was the sheet that he gave to the king. Alexander read it down to the bottom, and then he walked in past them all to the table, and they went in after him, and he moved the inkstand, and laid it down next to the fourteenth article, and squared the edges.
+Lot came over the grass from the gate with his trousers wet to the knee, and he was not smiling. The bark was in from San Francisco, and he had a bundle of newspapers off her, and one large sheet by itself, and it was the sheet that he gave to the king. Alexander read it down to the bottom, and then he walked back past them all to the table, and they went after him, and he moved the inkstand, and laid it down next to the fourteenth article, and squared the edges.
 
 THE ASSAYER, it said, across the top, and one of the letters had filled with ink. Victoria read the rest over her brother's sleeve, *a combined personal dictatorship*, and the two countries were in it, and so was the gossip of the Honolulu newspapers, with her name set beside his.
 
@@ -98,7 +98,7 @@ Thorne looked at the king.
 
 Alexander moved the inkstand back to where it had stood, and took some time over it. "The thirty-first," he said.
 
-Thorne got out his pocketbook, and the pencil was not in it, and Mr. Wyllie gave him a pen, which blotted, and he wrote the day down under the blot. Then he bowed to the king, and to her, and to ʻĪʻī, and went out by the front.
+Thorne got out his pocketbook, and the pencil was not in it, and Mr. Wyllie gave him a pen, which blotted, and he wrote the day down under the blot. Then he bowed to the king, and to her, and to ʻĪʻī, and went down the front steps.
 
 ʻĪʻī had drawn the sheet over to him and opened it out, and was going along the top line with his thumb, and he wished to be told what an assayer was. She told him that it was a man who found out how much of a thing was gold.
 
