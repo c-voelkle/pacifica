@@ -97,7 +97,7 @@ It was what she had come out to say, and she had the first words of it ready.
 
 "She had her two days," said ʻĪʻī.
 
-"She had two days, and she asked for them. The captain brought me my own article in his hand, he was very civil, and so pleased to have got it right. He had come up from Tahiti, where he had been sent to the French governor with a letter, to say what California would allow in this ocean and what it would not. We were in it. What the French might do here, and how near they might come."
+"She had two days, and she asked for them. The captain brought me my own article in his hand, he was very civil, and so pleased to have got it right. And he had just come up from Tahiti, where he had taken the French governor a letter from California, to settle between them how near the French may come to these islands before California will fight. It was all done before he dropped his anchor here. I could ask the ship to go, and she went, and the letter had been delivered."
 
 Alexander had turned round. "You did not tell me this."
 
