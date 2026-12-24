@@ -4,7 +4,7 @@ synopsis = """A Japanese watcher's report records the Californian mission at Edo
 turn = """He has both oceans now, and across each of them something he cannot say."""
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
-draft = "r9"
+draft = "r10"
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
 
@@ -248,7 +248,7 @@ They were standing at the foot of the gangway of the Carquinez boat, and the res
 
 Elias ought not to have been there to see it. He was to have been in Honolulu by the first of the month, and in February there had been Castro to bury, out at Carmel, in the rain, with Marcus Vance walking behind the coffin in the general's place, and after that the Council had not risen, and had gone on not rising; and he had told himself each week that there would be a packet the next.
 
-Manjirō had two swords as well, and wore them as he might have worn a coat that somebody had lent him. The front of his head was shaved, and he was thirty-three, with lines at the corners of his eyes from ten years of being careful, and his English still had Fairhaven in it. When Elias was at Edo he had not asked for him once, and none of the officials had told him that he was there.
+Manjirō had two swords as well, and wore them as he might have worn a coat that somebody had lent him. The front of his head was shaved, and he was thirty-three, with lines at the corners of his eyes from ten years of being careful, and his English still had Fairhaven in it. When Elias was at Edo he had not once asked the officials for him, and none of them had told him that he was there.
 
 "I have a thing of yours, Mr. Thorne," he said.
 

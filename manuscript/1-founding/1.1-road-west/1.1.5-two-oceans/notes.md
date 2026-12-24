@@ -315,3 +315,5 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 - **G4 reading copy** (23 December 2026): https://claude.ai/artifact/69489nYVh2hiewg37ryiiw. Chapters 25–31 in one tab, the scene records in a second, the Chronicler's four passages alone in a third.
 
 **The author, 17:36 (I-4's question Q8):** the Manjirō sentence in `kanrin-maru` may change (31 r9). It had Elias ask for him by name every week, against CR-099 B (he does not ask, to spare him the suspicion) and I-4, where he asks only Hisa, alone. Now: "When Elias was at Edo he had not asked for him once, and none of the officials had told him that he was there." Not "nobody": Hisa had.
+
+**The author, 24 December 2026, 09:05 (after a blind reader on I-4):** the Manjirō sentence made exact (31 r10): "he had not once asked the officials for him, and none of them had told him that he was there." In I-4 he does ask Hisa, alone.
