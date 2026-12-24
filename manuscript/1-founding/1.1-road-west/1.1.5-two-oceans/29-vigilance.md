@@ -121,7 +121,7 @@ She opened her mouth to answer him, and there was nothing there. She had thought
 
 "No," said ʻĪʻī. "I do not either."
 
-Lot came over the grass from the gate with his trousers wet to the knee, and he was not smiling. The bark was in from San Francisco, and he had a bundle of newspapers off her, and one large sheet by itself, and it was the sheet that he gave to the king. Alexander read it down to the bottom, and then he walked back past them all to the table, and they went after him, and he moved the inkstand, and laid it down next to the fourteenth article, and squared the edges.
+Lot came over the grass from the gate, nearly running, with his trousers wet to the knee. The bark was in from San Francisco, and he had gone out to her in a boat, as he did to every ship, and he had a bundle of newspapers off her, and one large sheet by itself, and it was the sheet that he gave to the king. Alexander read it down to the bottom, and then he walked back past them all to the table, and they went after him, and he moved the inkstand, and laid it down next to the fourteenth article, and squared the edges.
 
 THE ASSAYER, it said, across the top, and one of the letters had filled with ink. Victoria read the rest over her brother's sleeve, *a combined personal dictatorship*, and the two countries were in it, and so was the gossip of the Honolulu newspapers, with her name set beside his.
 
