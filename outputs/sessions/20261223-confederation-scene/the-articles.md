@@ -70,7 +70,7 @@ Lot came over the grass from the gate, nearly running, with his trousers wet to 
 
 THE ASSAYER, it said, across the top, and one of the letters had filled with ink. Victoria read the rest over her brother's sleeve, *a combined personal dictatorship*, and the two countries were in it, and so was the gossip of the Honolulu newspapers, with her name set beside his.
 
-"It is on all the walls there," said Lot. "They have hanged two men out of a window. There are thousands of them, with muskets, and they have the town, and your President has shut himself up with the money."
+"It is on all the walls there," said Lot to Thorne, in English. "They have hanged two men out of a window. There are thousands of them, with muskets, and they have the town, and your President has shut himself up with the money."
 
 ʻĪʻī had got as far as the long word, and tried it over in English, and asked Victoria what it was, and she told him as well as she could: a man to whom they give everything, because there is some danger, for a time. He thought about that, and put one finger on the sheet and one on the clause beside it, and looked at both. "They have printed it twice," he said.
 
