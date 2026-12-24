@@ -71,6 +71,13 @@ Stage 3 (23 December 2026). A pantry for the drafter: sourced particulars, and w
 - Tradition has the bell-ringer late on the day of an execution, so that the condemned lived a little longer [S~: Atlas Obscura]. It reaches the page as what "people said".
 - **[V]** That exposure would cost Satsuma's lord his province and her her head. The lord's private dealings with California are canon (L439, L441); the penalty is her fear, not a sourced sentence.
 
+**F12. The second night's burn** (for r8; the author, 24 December 2026, 05:17).
+- The order of the nights: silver first (theirs and his), Elias's gold on the third, the koban on the sixth [C: the scene]. So the second night is a silver night.
+- Molten silver takes up oxygen and gives it off as it sets; cooled suddenly it throws off metal, and the bead weighs short [S~: 911 Metallurgist, "Cupellation & Silver Assaying"]. The bu, at about 98.9% silver, is nearly pure, so its bead is the kind that spits. A muffle has a door, shut or opened to govern heat and air [S~: the same, and "Cupellation Furnaces"]. A sliding plate of iron, and that it sticks, are [V].
+- Which way the loss would count: a bu that assays short holds less silver than its stamp claims, so gold looks cheaper still in Edo and Elias's gap wider than it is. The loss would have been in his favor.
+- The burn: black iron at a few hundred degrees, touched for a second or two, blisters in a clean line and can scar; red iron would take the fingers [V, on general guidance about contact burns]. A plate's edge pushed with the backs of two fingers gives a straight bar across both.
+- The tongs stay in the mint man's hands, as she asked.
+
 ## 2. The evening, in order
 
 Nothing here goes on the page as a list.

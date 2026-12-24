@@ -5,8 +5,8 @@ turn = """The shogunate's men read the gap aloud for themselves, and she alters 
 canon = ["CR-027", "CR-088", "CR-099", "CR-107", "CR-108"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one night, no listener, no knowledge after June 1858; not a document the Chronicler holds. Quotation marks are English only; Japanese is reported speech (hisa.md)."
-draft = "r7"
-locked = 2026-12-23
+draft = "r8"
+locked = 2026-12-24
 +++
 
 § the-koban · hisa · 1858-06
@@ -68,9 +68,9 @@ The koban was weighed. It was too much for one cup and would have to be cut, whi
 
 The pieces went into four cups, with lead and more than their weight of silver, and then there was only the heat to see to. Past red there was a heat at which oven, cups and metal were all the same brightness, and you would have said that it was empty. That was the one I wanted. When I put up my hand Gonji gave it air, when I put it down he stopped, and after a time he was not looking at my hand. The cups would have to come out by degrees. If the cold came at them all at once the silver spat, and the gold was lost with it.
 
-Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room for one. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night Gonji had set down the last cup and was turning from the oven when his foot slipped where the rain had blown in, and the empty tongs came round at my face, still hot from the fire. Mr. Thorne put up the back of his hand and stopped them. The iron left a bar across two of his fingers, as straight as if it had been ruled. Ogura wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true, and I put that across.
+Mr. Thorne sat on his heels beside me at the oven's mouth, where there was room for one. He had turned back his cuffs, and the fire had singed the hair along his arm, on the side next to me. On the second night it had been silver, their coins and his in the oven together. There was an iron slide to shut the mouth while the cups cooled, and that night it stuck halfway, with the wind coming in at the door and Gonji's tongs full. Mr. Thorne put the backs of two fingers to the edge of the iron, which was black by then and not red, and pushed until it was shut. The cup in front was one of theirs. If it had spat, their coin would have come out short on the paper, and that would have done his figures nothing but good. He knew that as well as I did. No one at the table did. The iron left a bar across both fingers, as straight as if it had been ruled. Ogura wished to know what had happened. Mr. Thorne said that it was from the furnace, which was true. He did not say whose silver it had been, and I put across what he said.
 
-Since then I had looked at that hand whenever there was something to wait for, and at a furnace there always was. It was long, and most of the length was in the fingers. The wrist was square. The thumb stood off from it at a wide angle, and when he closed it on a pen or a cup you could see each cord under the skin go to its own finger. The veins crossed over the cords, a pale blue, and in the heat they stood up. There was ink in the side of the middle one that did not wash out. It was better made than it needed to be.
+The hand was long, most of the length in the fingers, off a square wrist, with pale blue veins that stood up across the cords in the heat. When he closed it on a pen or a cup you could see each cord under the skin go to its own finger. It was better made than it needed to be.
 
 "Is the fire slack?"
 
@@ -144,7 +144,7 @@ It was Manjirō he meant, who had taught me. They were keeping him out of sight 
 
 He laughed, with his head back against the clay and the whole of his throat in the light. It was too loud. The yard gave it back. At the gate the lantern was lifted off its shelf and held up toward us. We sat as still as the basket. The lantern stayed up for about as long as it takes to write a line.
 
-After that he spoke so low that I had to lean over the oak to hear him. "You talk like him," he said. "The first day I nearly looked round."
+After that he spoke low. "You talk like him," he said. "The first day I nearly looked round."
 
 He wrote up the night in his book, with the pen held well out at the ends of his fingers to keep it off the burn. He put down the weights and the hours. The oak made a small noise when it was coming down, and each time we both turned our heads. Then he wrote *Fire laid by*, and stopped. He turned the book toward me on his knee and held out the pen.
 
@@ -152,13 +152,13 @@ He wrote up the night in his book, with the pen held well out at the ends of his
 
 "Your name. I've seen you write it." He waited. "*The clay for the pot was not weighed before the firing.*"
 
-It was the end of a report on a broken tube, written more than a year before, and it had gone off with the others to some drawer. I could not have said it word for word myself. The oak came down, and that time neither of us turned to look. I went to answer him, and there was no English there.
+It was the end of a report on a broken tube, written more than a year before, and it had gone off with the others to some drawer. I could not have said it word for word myself. I went to answer him, and there was no English there.
 
 "It's been weighed since," I said, when there was.
 
 "I thought it might have been."
 
-He went on holding out the pen. The burn had opened across one knuckle with the writing, and he had not mentioned it.
+He went on holding out the pen.
 
 "What becomes of that book?" I said.
 

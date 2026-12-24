@@ -117,3 +117,11 @@ Worked in the r4 reading copy, comment by comment; the doc's text is now the man
 - **Checks:** `preflight.py --integration` 9 of 9.
 
 **Resume here:** I-4 is locked and integrated. Open on 1.1.5: at its lock, confirm the healed mark and the Manjirō sentence in chapter 31, and put `hisas-name` into this record's `pays-off` once it is on `main`. The branch `manuscript/I-4-brief` has no pull request yet.
+
+## Reopened by the author, r8 and the relock (24 December 2026, 05:17)
+
+- **The burn, rebuilt to his directions.** Neither r2's reach past her (an incompetent) nor r4–r7's rescue of her face (chivalry, and Gonji as slapstick). The drama is the assay: on the silver night the oven's iron slide sticks while the cups cool, and Mr. Thorne shuts it with the backs of two fingers. What sets him apart: the cup in front is theirs, and its loss would have helped his figures. He does not say so to the table; she carries across only what he said. That is a credit left unclaimed, set against her own on the sixth night (`research.md` F12).
+- **The hand** in the wording he approved; the lead-in and the ink cut.
+- **Cut in the last third:** leaning over the oak to hear him; the oak coming down at her lost English; the burn opening on the knuckle. The pen held off the burn stays, as he asked.
+- **Untouched, as he asked:** the shoulder and the seam; "I had thought he was watching the acid"; the laugh and the lantern; "there was no English there"; the last sentence.
+- **Checks:** about 3,000 words; every voice band passes. `CR-108-R12` revision 3 changes A4 alone. `locked = 2026-12-24` is the relock date.
