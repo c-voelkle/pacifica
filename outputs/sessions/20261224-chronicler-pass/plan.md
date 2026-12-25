@@ -40,3 +40,4 @@ Answer to the review of all 24 passages (24 December 2026). Nothing in the manus
 ## Notes for CR-108-R11
 
 - **The Strasbourg school** (chapter 11; author, 25 December). The Chronicler reads a charter as this school does, from the names up. Invented. Bresslau, 1870 and 1919 came out again: too far from a passage about who signs.
+- **The landing card, c. 2026** (chapter 16; author's comment, 25 December; proposed). The papers of 1848 are a punched card, in one unbroken numbering a little over a thousand million; the tradition is Hollerith's at the Office of Public Measures (L1238). Languages: English, Spanish and Hawaiian (L1302), Japanese (1927), then Chinese, Russian and Tagalog in smaller type (CR-021 C names Chinese and Russian as languages of reach; Tagalog is new). It says nothing of the Concord's form after 1932.
