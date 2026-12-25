@@ -16,3 +16,17 @@
 - **Logan Turner** is about twenty-one to twenty-three in 1861 (born c. 1838–40), and leaves with the eastern technical mission that year (exact date OPEN).
 - **The Frémont comparison** is approved in CR-110 (A2.1, D-3, D-13) and assigned to planning, not to the storyline. Dropping it wants a line in this section's canon amendment. L659, Frémont's Western Department, stands.
 - **The flag:** the comment in `section.toml` said eight white points on blue; corrected to the author's later decision of 07:06 (CR-108-R11 A19).
+
+## The author's decisions before the brief (25 December 2026, 17:00)
+
+- The gold telluride falls in this section; with Zeuner's contributions it is what puts Carquinez on the map.
+- The navy's request for the Calculation Office's people (L787) comes later.
+- The balance is agreed: two chapters at Carquinez, one for the day and one for the evening; Washoe and American politics mostly for the Chronicler.
+- The corrected flag is the right one.
+
+**The brief** (Stage 1) is drafted in `brief.md`: six chapters, about 15,900 words, sixteen questions. Found while drafting:
+- CR-075 Part I gives the sittings to Sherman's eyes and the Council's night to Baker's; CR-107 R2 allows neither (Q2).
+- The skeleton's "late June Council" with the five aims is two events in canon: closed sittings in late June, votes in early July (L646-L652).
+- "Lincoln's refused redress": in canon Lincoln offers it and Pacifica does not take it.
+
+**Resume here:** G1, the author's answers to `brief.md` §9.
