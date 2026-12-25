@@ -258,6 +258,28 @@ def report(findings: list) -> int:
     return 1 if errs else 0
 
 
+# The families whose surname alone does not say who is meant (author, 25 December 2026).
+DYNASTY = re.compile(r"\b(?:Thorne|Vance)\b")
+NAMED = re.compile(r"(?:\b(?:El[ií]as|Reuben|Hannah|Julian|Silas|Caleb|Marcus|Daniel|Jack)|\bMr\.|\bMrs\.|\bMiss)\s+$")
+ROW = re.compile(r"[A-Z][\w’'éíóáʻ-]+,? and $|[A-Z][\w’'éíóáʻ-]+, $")
+HOUSE = re.compile(r"\b[Tt]he $")
+
+
+def bare_surnames(prose: str) -> list:
+    """A bare Thorne or Vance in his own voice: quotations, italics, rows of surnames and the family's land excepted."""
+    own = "\n".join(ln for ln in prose.split("\n") if not ln.startswith(">"))
+    own = re.sub(r'"[^"]*"|“[^”]*”|\*[^*]+\*', lambda m: "·" * len(m.group(0)), own)
+    out = []
+    for m in DYNASTY.finditer(own):
+        before = own[max(0, m.start() - 60):m.start()]
+        if NAMED.search(before) or ROW.search(before):
+            continue
+        if HOUSE.search(before) and re.match(r" [a-z]", own[m.end():]):
+            continue
+        out.append(own[max(0, m.start() - 40):m.end() + 25].replace("\n", " ").strip())
+    return out
+
+
 # ---------------------------------------------------------------- catalog
 
 def cmd_catalog(book: Book, uses: bool) -> int:
@@ -293,6 +315,8 @@ def cmd_catalog(book: Book, uses: bool) -> int:
     if idle:
         print(f"Papers no `cites` line names ({len(idle)}): {', '.join(idle)}")
     stray = [(lvl, w, m) for lvl, w, m in book.findings if AID.name in w]
+    stray += [("warning", s.ref, f"a bare surname in his own voice, use the first name: {b}")
+              for s in book.chronicler_scenes() for b in bare_surnames(s.prose)]
     return report(stray)
 
 
@@ -735,6 +759,9 @@ def audit_scene(book: Book, scene, card: dict, slot=None) -> list:
     listing("First person singular", FIRST, "doubt or difference?")
     listing("First person plural", PLURAL, "whose 'we'?")
     listing("Words that shout", SHOUT)
+    bare = bare_surnames(prose)
+    out.append(f"**Bare Thorne or Vance:** {len(bare)}" + (" (use the first name)" if bare else ""))
+    out += [f"- {b}" for b in bare] + [""]
     quotes = QUOTE.findall(own) + [ln[1:].strip() for ln in prose.split("\n") if ln.startswith(">")]
     out.append(f"**Quotations:** {len(quotes)}")
     for q in quotes:

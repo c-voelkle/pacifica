@@ -233,6 +233,16 @@ class AuditTest(unittest.TestCase):
         self.assertEqual(chronicler.sentences("John C. Frémont came. He left."), ["John C. Frémont came.", "He left."])
 
 
+class SurnameTest(unittest.TestCase):
+    def test_bare_surnames(self):
+        bad = "As an earnest of it, at Thorne's asking, he sent an order. But Vance stayed."
+        self.assertEqual(len(chronicler.bare_surnames(bad)), 2)
+        good = ('There stand Castro, Alvarado, Hartnell and Thorne. Elias Thorne wrote it, and Caleb Vance. '
+                'The sheriff came out to the Thorne place, and the Thornes had creditors. '
+                'He says "I perceive that Thorne has made use of me." It was issued to *Thorne, natural*.\n> Thorne asked.')
+        self.assertEqual(chronicler.bare_surnames(good), [])
+
+
 class ReadingAidsTest(unittest.TestCase):
     TARGETS = {"share_sent_over_40w_%": [12, 15], "sent_len_mean": [21, 26]}
 

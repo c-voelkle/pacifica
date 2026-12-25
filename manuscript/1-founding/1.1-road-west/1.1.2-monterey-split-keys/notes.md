@@ -330,3 +330,5 @@ Author: the slug-only layout was "impossible to find anything in". Folders now f
 ## Change after the lock: the Chronicler pass (author, 25 December 2026, 04:41)
 
 The Chronicler passages of chapters 11 (`pentecost`) and 12 (`different-doors`, `five-months`) are rewritten and approved. No other scene changes, and `locked` keeps its date. The scene records carry the new `build` and `cites`; the new in-world wording is in the finding aid. What later sections must honor waits for `CR-108-R11` (`outputs/sessions/20261224-chronicler-pass/plan.md`).
+
+**06:17, the author:** in chapter 12's `different-doors`, "at Thorne's asking" becomes "at Elias's asking". The rule behind it is in `style/chronicler_craft.md`, section 5: the Chronicler calls every Thorne and every Vance by the first name. `chronicler.py catalog` warns of a slip; at this fix no other passage has one.
