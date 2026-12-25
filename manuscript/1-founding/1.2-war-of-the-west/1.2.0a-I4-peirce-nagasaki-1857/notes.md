@@ -66,3 +66,19 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Not taken:** "one in two" stays out. The beach is now a scene about his vanity, and Akamatsu's reading shows in the boiler room. The noisy ending stays (the author's note at 12:00 asked for the visceral version).
 - **Length:** about 4,300 words. For the author.
 - **Reading copy (r6):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r6)", https://claude.ai/artifact/MSbJcwk9qzZnuYHaydALJB. The r5 copy had no comments. At the author's reading.
+
+## r7 (25 December 2026, the author's own edit of r6)
+
+The author worked through the r6 Doc between 14:19 and 14:55: his own changes, and changes proposed there in answer to his comments and accepted by him. r7 is the text of that Doc, taken over word for word.
+
+- **The opening:** the exchange about Mr. Boole in the shirt is gone, with the stoker. The piece begins "Akamatsu and I were undressing on the coal of the steamer *Japan*", and the book comes out of the shirt inside that paragraph.
+- **Clutter cut:** the smell of paste, the smoking sandals, the knot tried at his lip and the broken nail, the front of the commander's coat, "talking out loud", the man sick down his neck.
+- **The commander's best point:** Peirce tells him so. "What would settle it?" / "To go up and look." is back, from r4.
+- **The glass and the knot (his comments):** a man who has seen the kites cut one another down knows about the glass, and would have made the loops to fit. So Peirce recognises it at once, the loops were made just wide enough and tried on the knot by hand, and his mistake is to have tried them with no kite pulling on the line and nobody in the chair. The kite maker came out because his kite was in the ship, no longer folded up in it.
+- **Language (his comment):** "she put her bow into a sea" was too nautical for a landlubber. Now "the front of the ship went down into a wave". The white line is called the wake once the smoke has covered it, and the smoke blackens because they are heaping on coal.
+- **The water and the deck:** two of the three "then" are gone.
+- **Kumazō:** each finger falls back round the rim when Peirce lets go of it. Two new paragraphs before "What was his name?": Peirce under the dead man, not able to speak, and then sitting there after two sailors have lifted him off. The question came too suddenly (his comment).
+- **The end:** nobody answers "How long is a pipe?", and the text no longer says so. The blanket lands on his head. The boatswain counting over the rail is gone.
+- **Length:** about 4,350 words. Voice check: "and" at 43.5 a thousand (band 22 to 38), "I, me, my" at 61.2 (band 30 to 60).
+- **Open, put to the author with r7, not changed:** "put on my watch" (a pocket watch; and Akamatsu has to have the coat on, since he takes it off warm in "Eleven minutes"); the button on Akamatsu's coat (he keeps the pencil in his sleeve, so he is in Japanese dress); "he'd left", the only contraction in the narration.
+- **Reading copy:** the r6 Doc itself, https://claude.ai/artifact/MSbJcwk9qzZnuYHaydALJB. Its title still says r6; its text is r7. All its comments are resolved.
