@@ -103,7 +103,7 @@ The author worked through the r6 Doc between 14:19 and 14:55: his own changes, a
 ## Integration (25 December 2026)
 
 - **`CR-049-R1`** revision 3, approved and integrated: L506 rewritten; L787 and L2397; hidden notes at L494, L447 and L965; "I-4" to "I-3" in the notes on Hisa (L437, L441, the bible and the registry, CR-107, `hisa.md`, `hisa.toml`, `AGENTS.md`); Peirce and Sylvester in the bible and the registry; three new identities (501 to 504); `canon_facts.toml`; `historical_background.md`; notes in CR-049 and CR-107; `peirce.toml`.
-- **Reader memory:** summaries of I-4 and of I-3, which had none, and the ledger extended through both. For the author's one read.
+- **Reader memory:** summaries of I-4 and of I-3, which had none, and the ledger extended through both. The author, 15:53: "The summaries are accurate."
 - **Reading copy:** the Doc https://claude.ai/artifact/MSbJcwk9qzZnuYHaydALJB holds the locked text; its title says r7.
 
-**Resume here:** I-4 is locked and integrated on `manuscript/I-4-peirce-brief`, with no pull request yet. Next in reading order: section 1.2.1, `manuscript/1-founding/1.2-war-of-the-west/1.2.1-two-columns/`.
+**Resume here:** I-4 is locked and integrated on `manuscript/I-4-peirce-brief`; pull request into `main` opened on the author's word of 15:53. Next in reading order: section 1.2.1, `manuscript/1-founding/1.2-war-of-the-west/1.2.1-two-columns/`.
