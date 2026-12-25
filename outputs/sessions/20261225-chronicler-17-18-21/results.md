@@ -11,3 +11,11 @@ First trial of the technique (`manuscript/PROCEDURE.md`, Chronicler passages, it
 All three ranked above `who-rode-ahead` and both replaced versions with every reader. `v2/` mends the places where they stumbled (the resolution's wording, the last article of the Act, the Land Fund, two stiff clauses) and was not tested again. Not in the manuscript: the author reads first.
 
 **Invented, for the author to approve:** the agent's report to London and its wording; that Pico signed the Naturalization Act; Frémont entered ninth at the Colorado crossing; the steward's visit to the recorder in June and the daybook's two lines; the Ohio copy of the gazette with its cross and "This is me"; the surveyor's notebook on K Street.
+
+## Chapter 21, a second time (25 December 2026, 05:10)
+
+The author approved 17 and 18, which are in the manuscript, and stopped at 21: "It seems to just be three self-contained paragraphs about different historical trivia", and the surveyor's quotation "doesn't tie in to anything later on". `v3` tells one errand, the American members looking for a President, from one member's letter; the pamphlet, the lots and the south come in only where the errand meets them. Place among eight: 2, 4, 3. Both readers of three versions put it first and called it one story. `v4` mends what they stumbled on (the Pico sentence, two hinges, an ending two of them misread) and was not tested again.
+
+**A lesson for the technique:** the blind readers put v2 above the old version and never said why it dragged. Asking each reader what the passage is about as a whole, "or several separate things", finds it.
+
+**Invented:** the member's visit with the pamphlet in his coat; the Director's petition with a figure against every name (it is the drawer of `the-boats`); "we took the bill"; Vallejo's question and the answer; that his later papers leave the answer out.

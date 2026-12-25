@@ -579,7 +579,8 @@ Read each passage as a reader who has bought the novel, not as an editor. Notice
 Report, for each passage:
 - a score from 1 (I would skip this) to 10 (I would read it twice), using the whole range, no more than two passages with the same score;
 - the first words of the place where you began to skim, quoted in at most eight words, or "held throughout";
-- one short sentence on why.
+- one short sentence on why;
+- in one sentence, what the passage is about as a whole, or "several separate things" if that is how it reads.
 
 Then give one ranking of all of them, from the one you would most gladly read to the one you would most readily skip, as a comma-separated list of numbers with no ties. Return only that.
 """

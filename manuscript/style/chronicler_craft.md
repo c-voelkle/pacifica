@@ -27,6 +27,7 @@ Each Chronicler scene gets a card in its section's `chronicler.toml` before it i
 - **`already_dramatized`.** What the POV scenes around it show or will show. The Chronicler names it at most; he does not tell it again.
 - **`stops_on`.** The paper, line or fact the passage ends on, one beat before it would explain itself.
 - **`hangs_on`.** The one concrete thing the second draft is told from: a sheet of signatures, two initials, a leaf with two letters on it (section 3).
+- **One errand** (author, 25 December 2026, of `the-summer`: "three self-contained paragraphs about different historical trivia"). Facts that share only a season are not a passage. Someone in it wants one thing from the first paragraph to the last, and each fact comes in where he runs into it. A detail that ties in to nothing earlier or later goes, however good it is.
 - **`must_survive`.** The few facts a later scene needs from this passage. Every other fact in the record may go.
 - **`pairs`.** Two of the approved before-and-after pairs for the packet (`style/chronicler_pairs.md`). Left out, the packet takes the two nearest in length.
 - **`exemplars`.** One or two locked Chronicler passages whose register fits the job. They go into the drafting packet.
