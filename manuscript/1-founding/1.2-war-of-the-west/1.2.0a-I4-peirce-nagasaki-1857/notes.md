@@ -39,3 +39,20 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - **Cut:** that Katsu had been warned of the weather, on its first mention. He confesses it himself.
 - **Length (r4):** about 3,300 words, some 60 over the target's ±20%. For the author.
 - **Reading copy (r4):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r4)", https://claude.ai/artifact/Hvdunt444A8CF8emz4RZ62. The r3 copy had no comments. The brief's Doc now has the corrected flags. At the author's reading.
+
+## r5 (25 December 2026, after the author's own reading of r4)
+
+- **The author's note (12:00):** the prose is sharp and "locked in like a machine"; the scenes are not embodied enough to be felt. The pipe and the eleven minutes made him wonder whether Peirce is to blame, when on the whole he probably saved thirteen lives. Five moves to consider: let the wit fail once, completely; unbutton some paragraph endings; leave some unredeemed clutter; delay the self-audit; sharpen the arithmetic of the delay and not the verdict. A little over length is fine.
+- **The wit fails:** the water, the deck after it, and the remark he has ready and cannot say. "I made no observations of the water" is gone. It was the joke that kept the reader out.
+- **Kumazō:** Peirce hauls him over the rail himself, talking to him in English, and lifts his fingers off the tub. They bend, and are no colder than his own. That is now why he asks how long ago.
+- **The arithmetic:** the ship lay stopped eleven minutes, and Peirce himself takes them off the run when he works the drift again. At the end the watch is open on Akamatsu's palm; he begins the subtraction, his stomach turns over, he asks once, and does not ask again.
+- **The other side of the account:** the living are heavy, sick, clinging and angry, and they are counted over the rail in a language he can follow as far as ten. Nobody draws the comparison.
+- **Eleven minutes belongs to Akamatsu first:** he had looked at nothing else.
+- **Vanity left standing:** the boast about the balance is withdrawn a paragraph late and in brackets. On the beach he tells the kite maker twice, the second time louder, that it was bad rope. The knot is now the kite maker's answer to that, which nobody could translate.
+- **Clutter that never comes back:** the stoker who wants his coal, the smoking sandals, the scab, the smell of paste, the tiles, the rice ball.
+- **Cut:** the three kinds of error; "one in two"; most of the Cambridge degree; the bucket; the kite maker's second thumbs held up; "what would settle it".
+- **A cold reader** (fresh context, no brief) read it before the last cuts. Felt in the body: the drowning, the sound of the glass, the fingers, the heels on the planks, the warm coat. On blame: "I don't blame him, but I am sure he always will", and "without the blue flag they would probably all have died." It named five manufactured places, all since cut or flattened, and thought the biography sagged, so that is shorter by about 130 words.
+- **Length:** about 4,200 words, 900 more than r4. For the author. First to go if it has to shrink: the paragraph on the castings and the pound, then the drift worked over again.
+- **Voice check:** "and" at 42 a thousand against 38, almost all of it in the water and at the rail. Left as it is.
+
+- **Reading copy (r5):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r5)", https://claude.ai/artifact/JshbPEqWKcSxMjnAFChQQL. At the author's reading.

@@ -40,12 +40,13 @@ Six habits. Every page of his should show at least two of them at work. The firs
 
 - **Long and then short.** A sentence runs on through two or three clauses, picking things up, and the next one is flat.
 - **The semicolon and the parenthesis are his.** He used dashes at eighteen; here they belong to Jessie and stay out, in narration and in his speech. He breaks off with a full stop.
-- **The boast withdrawn.** An extravagant claim; a full stop; about half of it honestly taken back; and on he goes with the half he has kept. Once or twice in an interchapter, in the noisy part of the day. Never aloft, and never after it.
+- **The boast withdrawn.** An extravagant claim; a full stop; about half of it honestly taken back; and on he goes with the half he has kept. Once or twice in an interchapter, in the noisy part of the day. The withdrawal may come late (author, 25 December 2026): let him stay smug or prickly for a full beat first, and take it back a paragraph on, in passing. Never aloft, and never after it.
 - **Numbers.** Seven to nine measured quantities in the scene, each spoken, read off or got wrong. Plain counts ("two flags", "the third day") are free.
 - **He names people and gives them their due.** Quick to judge, quicker to admire. Only vagueness and laziness annoy him.
 - **Similes** are rare and exact, taken from the bench, the card table or the schoolroom. Never from the sea, which he does not know, and admits.
 - **Aloft** the quarrel stops: no opponent, no "if", no parentheses. He says what he sees, in plain sentences of ordinary and varied length.
 - **At the cutter's side** the jokes have stopped. He still wants a number.
+- **The wit has to fail once, completely** (author, 25 December 2026). In one place his body has him and he cannot make a sentence of it: clauses run on without a semicolon, or stop. No joke in it and none straight after it. Elsewhere, let some paragraphs end flat or in the middle of something, and leave a detail or two that never comes back.
 
 **In speech** he is faster than on the page and does not finish. To the commander, in Dutch, he is correct and maddening. To Akamatsu he is rude and equal.
 
