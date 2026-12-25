@@ -108,7 +108,7 @@ Adopted on [date, at the author's decision]; it replaces v4.1 of 18 December 202
 | 1. The question | Stage 1, G1 | job, question, foil, one line each | the brief |
 | 2. The record | Stage 2, G2 | the papers: who made them, for whom, what they say and leave out, where they survive; in-world wording | `cards`, `sheet`, the finding aid |
 | 3. The reading | Stage 3 | how each paper is read, the collision, the limit, where he stops | the card |
-| 4. The draft | Stage 4, G3 | the passage, as the continuation of the text before | `packet` |
+| 4. The draft | Stage 4, G3 | two drafts, the record and then the telling; two blind readers before the author reads | `packet`, `blind` |
 | 5. The whole | Stage 5, G4 | the passages with the section, and alone; the movement's alone at its end | `audit`, `thread` |
 | 6. The lock | Stage 6 | the cited papers become canon | the finding aid |
 
@@ -119,3 +119,7 @@ Adopted on [date, at the author's decision]; it replaces v4.1 of 18 December 202
 5. **The referee** checks the record (the seven questions at the foot of the sheet), the reading (Stage 3) and the passage (Stage 5, item 4). Prose is judged by the author's blind ear (`claude/prose-quality-pivot-findings.md`), not by counts.
 6. **After the draft,** the scene's `cites` is updated, and every new paper or new wording goes into the finding aid.
 7. **Years outside a scene's span** are welcome for a paper's provenance, later testimony, or a deliberate echo or freeze; they are cut only where they leak into an upcoming scene's tension, steal a reserved canon beat, or deliver a hindsight verdict (author, 18 December 2026).
+8. **Two drafts, with the pairs in view** (author, 25 December 2026). The record draft is complete, checked and not shown. The telling starts afresh from the card's `hangs_on` and `must_survive`, with two approved before-and-after pairs in the packet (`style/chronicler_craft.md`, section 3; `style/chronicler_pairs.md`). An epigraph needs only the telling.
+9. **Two blind readers before G3.** `chronicler.py blind` writes their packets and prompt; each runs in a fresh context. A passage that does not hold up is told again once, then goes to the author with what the readers said. They advise; he decides.
+10. **Side by side at Stage 5.** One fresh reader gets the section's Chronicler passages in a row, with the last ones of the section before, and looks only for habits: the same opening, the same device, the same kind of ending. One passage at a time hides them.
+11. **When the author approves a rewrite of a passage,** the version it replaces goes into `style/chronicler_pairs.md` with his words.

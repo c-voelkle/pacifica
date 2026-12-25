@@ -26,12 +26,22 @@ Each Chronicler scene gets a card in its section's `chronicler.toml` before it i
 - **`speculation`.** `none`, or `marked` with the basis for the guess (section 4, move 7).
 - **`already_dramatized`.** What the POV scenes around it show or will show. The Chronicler names it at most; he does not tell it again.
 - **`stops_on`.** The paper, line or fact the passage ends on, one beat before it would explain itself.
+- **`hangs_on`.** The one concrete thing the second draft is told from: a sheet of signatures, two initials, a leaf with two letters on it (section 3).
+- **`must_survive`.** The few facts a later scene needs from this passage. Every other fact in the record may go.
+- **`pairs`.** Two of the approved before-and-after pairs for the packet (`style/chronicler_pairs.md`). Left out, the packet takes the two nearest in length.
 - **`exemplars`.** One or two locked Chronicler passages whose register fits the job. They go into the drafting packet.
 - **`waive`, `waive_note`.** A check the author has set aside for this card (`budget`), with why and on whose word.
 
 **Short form and one sheet per section.** A compression bridge or an epigraph up to about 350 words takes the short form: the question and its papers, no separate reading pass. Essays, forensic and frame passages take every layer. However many passages a section has, they share one record sheet at G2 (`chronicler.py sheet <section>`), never a document per passage.
 
 ## 3. Drafting from the packet
+
+**Two drafts** (author, 25 December 2026). The eight passages rewritten that day were written from a finished, correct account, and the rules in this guide had not saved the versions they replaced.
+
+1. **The record draft.** Plain, complete and correct, every fact with its paper. It is checked against the finding aid and canon, kept in the session's folder, and never shown to the author as prose.
+2. **The telling.** A fresh start, in a fresh context where possible: the packet, `hangs_on`, `must_survive` and the quotations. It is told from the one thing, and what does not come along is left out. Shortening the record draft sentence by sentence is not a telling.
+
+**Learn from the pairs, and leave their devices alone.** The packet shows two approved passages beside the versions they replaced. What carries over is the step from one to the other: a person wanting something in each paragraph, a paper that speaks instead of being described, a name dropped where "another commodore" will do. The joke in the letter and the red-haired deserter are used up.
 
 `python3 tools/chronicler.py packet <section> <scene>` writes the drafting packet: the scene's record and card, the papers in play in full and the rest in a line each, the silences and fences, what is already dramatized, the last few hundred words the reader has just read, the opening of the next scene, and the exemplars. The drafter writes the passage as the continuation of that text (the second change tested in `claude/prose-quality-pivot-findings.md`), not as a free-standing essay.
 
@@ -71,6 +81,10 @@ A repertoire, not a checklist. A short passage uses two or three; nothing is owe
 - **Quoting history's wording for an analogue paper,** or attributing to a `real` paper a line it does not contain. Carson could not write; he dictated.
 
 ## 6. Review
+
+**The blind reader** (tested 25 December 2026, `outputs/sessions/20261225-blind-reader-test/`). Before the author sees a new passage, two fresh readers each read it unlabeled among six known ones and mark where they begin to skim (`python3 tools/chronicler.py blind <section> <scene>`). It holds up when both rank it above the two replaced versions and above `who-rode-ahead`. If it does not, it is told again once, with the places where they skimmed in hand. Then it goes to the author with the readers' places noted, whichever way they fell. The reader never overrules him: he approved `the-gazette` and `the-summer`, which the same readers put low.
+
+**Names** at more than about 15 in 100 words are a warning that a passage may be crowded. A lower count proves nothing.
 
 At Stage 5 a fresh-context referee (Schrag ch. 16: "tough, fair, and encouraging") gets the passage, its card, the finding-aid entries for its papers and the canon it rests on, and answers:
 

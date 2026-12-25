@@ -287,5 +287,33 @@ class SheetAndThreadTest(unittest.TestCase):
         self.assertEqual(chronicler.thread(book, "9.9"), [])
 
 
+PAIRS = "# Pairs\n\n## note\n\n- **Hangs on:** the note.\n\n### Before\n\nThe old dry note.\n"
+
+
+class PairsAndBlindTest(unittest.TestCase):
+    def book(self):
+        b = build(cards=CARDS + 'pairs = ["note", "nope"]\n')
+        (b.ms / "style" / "chronicler_pairs.md").write_text(PAIRS, encoding="utf-8")
+        return b
+
+    def test_packet_carries_the_pair(self):
+        b = self.book()
+        text = chronicler.build_packet(b, b.section("sec"), b.scene("note"))
+        self.assertIn("The old dry note.", text)
+        self.assertIn("- **Hangs on:** the note.", text)
+        self.assertIn("pair 'nope' is not in", text)
+
+    def test_blind_packet_never_shows_two_versions_or_names(self):
+        b = self.book()
+        old, chronicler.BLIND_ANCHORS = chronicler.BLIND_ANCHORS, ["note:before", "gone:now"]
+        try:
+            text, key = chronicler.build_blind(b, b.scene("note"))
+        finally:
+            chronicler.BLIND_ANCHORS = old
+        self.assertEqual(key, ["1 = NEW (note)"])
+        self.assertNotIn("The old dry note.", text)
+        self.assertNotIn("sec/", text)
+
+
 if __name__ == "__main__":
     unittest.main()
