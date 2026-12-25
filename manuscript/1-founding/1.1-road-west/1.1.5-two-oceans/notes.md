@@ -359,3 +359,5 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 3. **The London debt.** Paid off in 1859 by canon (L486). The coupons run through chapters 14, 17, 18, 20 and 24, and the pages reach March 1860 without saying so.
 4. **The son's name.** Kalanimoku (CR-098), born March 1860. The pages say only "a boy".
 5. **I-3.** CR-110 D-23 leaves open how Peirce's interchapter earns its place. L506 puts the autumn journey to Nagasaki in canon and leaves its dangers OPEN; his coming west in the spring is PROPOSED. No chapter has named the Calculation Office.
+
+**06:52, the author's answers:** D-1 to D-5 approved. (1) Two flags on the day of the signing; what Pacifica's own flag looks like is to be brainstormed, without the Union Jack (CR-108-R11 A17, D-7). (2) Castro remarks on the wedding in his last scene (A18). (3) The paid debt is mentioned in 1.2.1. (4) Kalanimoku is named in his first scene. (5) I-3's details stay for its brief. The texts for (1) and (2) wait as suggestions in the G4 reading copy; the chapters are unchanged. Points 3 to 5 are noted in the two `section.toml` files.

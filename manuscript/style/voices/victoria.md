@@ -5,7 +5,7 @@ The voice sheet for Victoria Kamāmalu (`CT-KAIULANI`) in 1.1.5, where she has h
 - **Built** at Stage 3 (22 December 2026) on the model the author chose at G1 (21 December 2026, 21:38): Lady Laura Standish in Trollope's *Phineas Finn* (1869).
 - **Revised** the same morning (09:12) on the author's four primary sources and an outside review: Liliʻuokalani's *Hawaii's Story by Hawaii's Queen* (1898), *The Journal of Prince Alexander Liholiho* (written 1849–50, ed. Adler 1967), Laura Fish Judd's *Honolulu* (1880) and Harriet Beecher Stowe's *The Minister's Wooing* (1859).
 - **The revision splits the work.** Lady Laura gives the moves and nothing else. Stowe gives the spoken New England English. The three Hawaiian sources give what she knows, whom she ranks, and how a Royal School pupil wrote.
-- **Provisional:** recalibrated on the first draft of `sixteen`, as Jessie's was on I-1 and Abigail's on I-2, and goes to the author with CR-108-R11.
+- **Approved for 1854–1860** (author, 25 December 2026; CR-108-R11 D-2), measured on her seven locked scenes in 1.1.5. A later Victoria is recalibrated on her own first draft.
 
 The test: a reader who has heard her refuse Puʻuloa across the Privy Council's table should know her on the beach the next year without being told whose page it is, and should never once mistake her for an Englishwoman.
 
