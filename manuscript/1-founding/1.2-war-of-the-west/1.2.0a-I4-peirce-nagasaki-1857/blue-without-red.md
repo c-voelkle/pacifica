@@ -34,9 +34,9 @@ He got on again and did it himself, twice, once with each hand, and then looked 
 
 "Anyone would have felt it," I said. "I am the best hand with a balance in Massachusetts."
 
-"I do not know where that is," said Akamatsu. "By a pound." He got down, swept everything into the pockets of my coat, and put on my watch. He was shaking as badly as I was. "Eat nothing."
+"I do not know where that is," said Akamatsu. "By a pound." He got down, swept everything into the pockets of my coat, and put it on, watch and all. He was shaking as badly as I was. "Eat nothing."
 
-Mr. Boole had been left behind in our house, two years before, by an old friend of my father's, a Mr. Sylvester, who had stopped with us on his way out to a professor's chair at the new school at Carquinez, the English Cambridge having refused him so much as a degree because he was a Jew and declined to sign that he was something else. I had never met with such company; he could be wrong at the top of his voice, and it delighted him to be shown it. When he had gone the house was very quiet. I was at Harvard College, where my place in the class was found most quickly by starting from the bottom, and I read the book he'd left on the hall table instead of what was set.
+Mr. Boole had been left behind in our house, two years before, by an old friend of my father's, a Mr. Sylvester, who had stopped with us on his way out to a professor's chair at the new school at Carquinez, the English Cambridge having refused him so much as a degree because he was a Jew and declined to sign that he was something else. I had never met with such company; he could be wrong at the top of his voice, and it delighted him to be shown it. When he had gone the house was very quiet. I was at Harvard College, where my place in the class was found most quickly by starting from the bottom, and I read the book he had left on the hall table instead of what was set.
 
 It was an algebra of thinking, with nothing the matter with it but the plus sign. Mr. Boole would add two sorts of men together only on condition that nobody was both. Now I knew several men who were fools and also knaves. I sent twelve pages about it to Carquinez, then walked down to the post office every day for three months. *You are wrong on pages three, four and nine,* it said, when it came. *You are right about the plus. Nobody here has the time to tell you so by post. Come and be told.*
 
@@ -152,7 +152,7 @@ It was a cedar tub with a rope handle. They had bailed with it. I was underneath
 
 I left off. I sat where I was, against the rail, with the whole weight of him in my lap. I thought that I ought to tell them about him, and I opened my mouth to do it, and there was only my breath, going in and out against the back of his neck, very loud. I held it, to listen for his. Then I had to let it go.
 
-Two sailors lifted him off me and set him down on the planks, and he stayed as he was, with his knees up, holding the tub. I stayed as I was too. Akamatsu got down in front of me and said something, and said it again. I watched his mouth. There was a button gone from his coat, and I looked at the threads.
+Two sailors lifted him off me and set him down on the planks, and he stayed as he was, with his knees up, holding the tub. I stayed as I was too. Akamatsu got down in front of me and said something, and said it again. I watched his mouth. A seam had gone at his shoulder, and I looked at the threads.
 
 "What was his name?" I said, finally. My account at Carquinez would want it; one began with the names.
 
