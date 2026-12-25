@@ -79,6 +79,13 @@ The author worked through the r6 Doc between 14:19 and 14:55: his own changes, a
 - **The water and the deck:** two of the three "then" are gone.
 - **Kumazō:** each finger falls back round the rim when Peirce lets go of it. Two new paragraphs before "What was his name?": Peirce under the dead man, not able to speak, and then sitting there after two sailors have lifted him off. The question came too suddenly (his comment).
 - **The end:** nobody answers "How long is a pipe?", and the text no longer says so. The blanket lands on his head. The boatswain counting over the rail is gone.
-- **Length:** about 4,350 words. Voice check: "and" at 43.5 a thousand (band 22 to 38), "I, me, my" at 61.2 (band 30 to 60).
+- **Length:** about 4,350 words. Voice check: "and" at 43.7 a thousand (band 22 to 38), "I, me, my" at 61.0 (band 30 to 60).
 - **Three slips put to the author and fixed with his word (15:01):** "put on my watch" is now "put it on, watch and all" (a pocket watch; and Akamatsu has to have the coat on, since he takes it off warm in "Eleven minutes"); the button on Akamatsu's coat is now a seam gone at his shoulder (he is in Japanese dress, with the pencil in his sleeve); "he'd left" is "he had left", so the narration has no contraction.
 - **Reading copy:** the r6 Doc itself, https://claude.ai/artifact/MSbJcwk9qzZnuYHaydALJB, now titled r7, with the same three fixes. All its comments are resolved.
+
+## Preparing the lock (25 December 2026)
+
+- **Canon amendment:** `book-agent/revision/CR-049-R1.md`, revision 2, a draft. A1 to A8 and D-1 to D-7. `preflight.py --draft`: 0 errors, 3 expected warnings (the three new people are not in the registry until integration).
+- **Fresh-context review of revision 1:** two blocking points, ten to fix, six minor; all taken. The two: the draft said when Kumazō died, which the page does not; and it called him the first companion lost, which nothing decides. The review also corrected this log's reading of the voice check: the "and"s are spread through the piece (190 in all) and only densest in the water, at the rail and at the end.
+- **Waiting for the author:** his word for the lock, and D-1 to D-7. With them: `locked` in the chapter, the reader's summary and the ledger, the integration of `CR-049-R1`, the full checks.
+- **Found on the way:** I-3 (Hisa) is locked and has no reader's summary in `manuscript/review/memory/digest/`, and the ledger does not have her scene.
