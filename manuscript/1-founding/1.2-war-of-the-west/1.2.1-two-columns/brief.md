@@ -414,3 +414,10 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
   - *The sailor* is left unnamed by CR-075 F2.3. Naming him (Q9) amends it.
   - *The Council's night* had Baker's eyes in CR-068 B5; Q2 amends that as well as CR-075 Part I.
 - **The chapters** are the reader's 32 to 37. The stubs govern from here.
+- **After the outline review (22:40),** where the stubs now differ from the brief above:
+  - *The bill* is for the engine trials, because the mill and its royalty are California's (L568). Elias finds one mistake in it, eleven dollars, and Genth is delighted. He pays the rest.
+  - *Rafael* is fourteen, the school's age of entry (L523), not thirteen.
+  - *The packet* did carry a Confederate agent (L637), and Victoria says so.
+  - *Chr2* names Weisbach, who sent Zeuner west (L491). Nobody says that no boy came from Freiberg.
+  - *Chr5* grants Lincoln both differences: Sumter was hungry, and it was on soil the Union claimed (CR-068 K15).
+  - *The objects* gets 1,300 words, from *The star* (450) and *The first sitting* (1,250).

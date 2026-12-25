@@ -16,10 +16,10 @@ mentioned: CT-JAMES-SYLVESTER, CT-ABRAHAM-LINCOLN
 turn: The form works: two of his own men contradict each other before the Council, and it trusts them more for it.
 synopsis: Elias has ruled the sheet himself. Each man says what is established, what is conjecture and what would settle it, and then Sherman, who gave the first part, takes it to pieces. The South will not fall quickly, and whoever attacks first in Virginia will lose. Ericsson says that the Union will build armor as soon as somebody hands it a design. Marcus says that it will not send it round the Horn. The Calculation Office's paper is read aloud by the clerk, badly.
 reveals: institutions: a government lets its own plan be attacked, and writes down who said what
-build: Enters on the last shutter being closed on the daylight. Particulars: the sheet, ruled down the middle; Sherman arguing against Sherman, and winning; the lamps smoking by the second hour. Stops with the clerk turning the sheet over to go on.
+build: Enters on the last shutter being closed on the daylight. Particulars: the sheet, ruled down the middle; Sherman arguing against Sherman, and winning; the lamps smoking by the second hour. Stops with Ericsson and Marcus going out by the same door, still at it.
 unsaid: that nobody has been appointed to ask whether
 weight: set-piece
-target: 1500
+target: 1250
 pays-off: ruled-sheet
 note: L646; CR-075 D1–D3, D2.2. The echo is in the objects only: nobody mentions Carquinez, and nobody laughs. Elias speaks least and asks the questions the voters will ask. San Juan's Casey, and Port Townsend, are one exchange between Sherman and Marcus. Clock: the first battle in Virginia is three weeks off, and nobody has a date.
 status: stub
@@ -47,7 +47,7 @@ where: the Council house, Monterey, the second sitting
 present: CT-ELIAS, CT-SHERMAN, CT-RALSTON, CT-MARCUS-I, CT-VALLEJO, CT-KAIULANI
 mentioned: CT-JOHN-BURCH, CT-DAVID-BRODERICK, CT-HUNTINGTON, CT-ABRAHAM-LINCOLN
 turn: Sherman wins the one point Elias had not prepared for, and it will bind him for six years.
-synopsis: The second evening goes fast: Huntington's books, Ralston on New York's gold, Broderick's letter on how Democrats count, Burch's address asking for the Rockies. Everyone agrees that a Treasury that pays in paper cannot pay for long, and Sherman lets it go by. Then he stands up to finish. A war stays limited only if its objects are written down so that somebody can meet them. If the Council will not write them, he will report to it that its army has no orders he can inspect.
+synopsis: The second evening goes fast: Huntington's books, Ralston on New York's gold, Broderick's letter on how Democrats count, Burch's address asking for the Rockies. Everyone agrees that a Treasury that pays in paper cannot pay for long, and the talk goes on. Then Sherman stands up to finish. A war stays limited only if its objects are written down so that somebody can meet them. If the Council will not write them, he will report to it that its army has no orders he can inspect.
 reveals: character: Sherman will carry out a war he has argued against, on condition that it is written down
 build: Enters on Ralston being sworn to silence at the door, with his hat still on. Particulars: Burch's address, read flat; the cigar Sherman has not lit; the sheet's right-hand column with one line on it that nobody has touched. Stops with Elias pushing the pen across to him.
 unsaid: that the line nobody attacked is the one that is wrong

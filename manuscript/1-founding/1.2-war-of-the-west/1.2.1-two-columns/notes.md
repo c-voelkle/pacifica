@@ -37,4 +37,6 @@
 
 Twenty scenes in six chapters (32 to 37), 15,900 words in targets; five Chronicler cards; the papers in `archive/finding_aid.toml` under "1.2.1". The outline check's "in 5 places on 23 April 1861" is one day at Carquinez, scene by scene, and is expected.
 
-**Resume here:** the outline review, then G2.
+The outline review (a separate reader, 22:40) found fifteen points; all are answered, and what changed from the brief is at its end (§11).
+
+**Resume here:** G2, the author's word on the stubs and the record sheet.

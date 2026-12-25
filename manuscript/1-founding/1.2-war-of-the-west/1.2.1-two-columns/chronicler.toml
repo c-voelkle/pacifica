@@ -9,14 +9,14 @@ archive_slot = "how-they-knew-the-name"   # the school's mailing list (G1 Q16)
 
 [card.the-line]
 job = "compression"
-question = "Why did five hundred men cross a line in 1860 that their own government had asked for in 1850?"
+question = "Why did five hundred men cross a line in 1860 that their own government had signed in 1850?"
 lens = "before-and-after"
 foil = "A frontier clash over silver that nobody could have foreseen."
-docs = ["treaty-of-monterey-1850", "ott-washoe-assay-1859", "hays-report-1860", "winnemucca-life-1883"]
-background = []
-collision = "Hays's report counts the enemy's dead; Sarah Winnemucca, whose people they were, remembers how the war began, in the cellar of a trading station, and does not agree about who won it."
-linger = "The two counts of the dead."
-limit = "How many Paiute were killed. The volunteers' figures and the people's own do not meet, and he prints both."
+docs = ["chancellor-authorization-1860", "ott-washoe-assay-1859", "hays-report-1860", "winnemucca-life-1883"]
+background = ["treaty-of-monterey-1850"]
+collision = "The Chancellor's order gives two reasons, the relief of the settlements and the naval estimates. Hays's report counts the enemy's dead. Sarah Winnemucca, whose people they were, tells how it began, in a trader's cellar, and gives no number for the dead, only that they were dear."
+linger = "His number, and her phrase without one."
+limit = "How many Paiute were killed. The volunteers give a figure they had no way to check, and her book gives none."
 speculation = "none"
 already_dramatized = [
   "the ambush in the Council house (the scene before): not retold",
@@ -24,9 +24,9 @@ already_dramatized = [
 ]
 silences = ["paiute-dead-1860"]
 frame = false
-stops_on = "The two counts, side by side."
+stops_on = "Her phrase, beside his number."
 hangs_on = "The meridian, ruled on a map in 1850 by men who had never stood on it."
-must_survive = ["the line was the Republic's own request", "the silver lay east of it", "the volunteers are still across it on the day of the debate"]
+must_survive = ["the Republic signed the line", "the silver lay east of it", "the volunteers are still across it on the day of the debate"]
 exemplars = ["the-gazette"]
 note = "Chr1. L368, L596, L599, L604. Goes past the short form (450 words), so it takes every layer. The women's abduction is stated plainly, once."
 
@@ -37,9 +37,9 @@ lens = "internal-contradictions"
 foil = "Gold bought the professors, and the professors bought the name."
 docs = ["mittheilungen-mailing-list-1858", "mittheilungen-1858", "genth-report-1853", "freiberg-notice-1859", "mill-royalty-account-1859"]
 background = ["london-bond-cancelled-1859", "gazette-first-number-1849"]
-collision = "The mailing list shows a school that had to introduce itself. The notice at Freiberg shows what did it: the reviewer had checked the circles on an engine of his own, and he had noticed that the paper on the ore began by citing a report against the school's own founder."
+collision = "The mailing list shows a school that had to introduce itself, with one friend at Freiberg: Zeuner had come out on his old teacher Weisbach's word (L491). The notice at Freiberg shows what did it: the reviewer had checked the circles on an engine of his own, and he had noticed that the paper on the ore began by citing a report against the school's own founder."
 linger = "The margin of the mailing list, filling."
-limit = "Whether anyone would have written back without the 1853 report. The reviewer says only that he had read it."
+limit = "Whether Weisbach's word or the report of 1853 did more. The reviewer mentions both."
 speculation = "none"
 already_dramatized = [
   "Genth's proof and the founder's *Print it* (chapter 26): named, not retold",
@@ -75,7 +75,7 @@ note = "Chr3. L608, L610, L627; CR-068 K9-K13; CR-064. Douglas's words on the co
 
 [card.the-bankrupt]
 job = "forensic"
-question = "Why did the houses at Sacramento hear Alvarado out, find no answer to him, and vote the other way?"
+question = "Why did the houses at Sacramento hear Alvarado out, and let his condition drop without a vote?"
 lens = "competing-priorities"
 foil = "They discounted him for his grievance."
 docs = ["sacramento-journal-may-1861", "sacramento-paper-may-1861", "vallejo-assent-1861"]
@@ -109,6 +109,6 @@ silences = ["lincoln-and-the-first-shot"]
 frame = false
 stops_on = "Lincoln's own answer about the bread."
 hangs_on = "The page."
-must_survive = ["the two passages", "the storehouse sealed in Pacifica's hands", "no ships sent to it"]
+must_survive = ["the two passages", "the storehouse sealed in Pacifica's hands", "no ships sent to it", "Sumter stood on soil the Union claimed; Sausalito was a privilege in a foreign port (CR-068 K15)"]
 exemplars = ["the-gazette"]
 note = "Chr5. L627, L652; CR-068 K14, K15, M8, A6. The guess, where marked, rests on the squadron's orders. The two passages count as the page's wording."

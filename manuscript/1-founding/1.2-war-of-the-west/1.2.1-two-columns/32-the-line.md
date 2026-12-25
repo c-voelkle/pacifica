@@ -1,6 +1,6 @@
 +++
 dateline = "Monterey · August 1860"
-synopsis = """Elias walks into the Council taking his wife's arrival for a yes, and Hawaii's delegate reads one sentence that stops him. The Chronicler asks how five hundred men came to be across a line their own government had asked for. That night, in the nursery, Elias and Victoria are very polite."""
+synopsis = """Elias walks into the Council taking his wife's arrival for a yes, and Hawaii's delegate reads one sentence that stops him. The Chronicler asks how five hundred men came to be across a line their own government had signed. That night, in the nursery, Elias and Victoria are very polite."""
 turn = """The article he wrote for an emergency will not open for him, and the person who shut it is asleep in his house."""
 canon = ["CR-108", "CR-108-R11", "CR-034", "CR-075"]
 mode = "mixed"
@@ -16,7 +16,7 @@ mentioned: CT-LOST-SON, CT-WYLLIE, CT-HAYS
 turn: Hawaii withholds its assent in one sentence, and Elias finds that everyone he counted on already knew.
 synopsis: The Council meets on Article XIV, with volunteers across the line in Washoe and Washington threatening. Victoria's ship came in two days ago, and Elias has taken her coming for the kingdom's yes. ʻĪʻī stands, reads one sentence and sits down. Elias looks down the table for the man who will answer it, and each one he looks at has had a letter.
 reveals: institutions: the emergency article fails its first trial by the rule he wrote into it
-build: Enters on ʻĪʻī's spectacles coming out of their case. Particulars: the son's weight still in the crook of Elias's arm, two days old; the clerk's cuff smearing the sentence as he takes it down; Sherman looking at the ceiling. One clause in Vallejo's mouth says what the assent is for. Stops with the clerk asking, pen up, whether there is any other business.
+build: Enters on ʻĪʻī's spectacles coming out of their case. Particulars: the son's weight still in the crook of Elias's arm, two days old; the clerk's cuff smearing the sentence as he takes it down; Sherman finding something the matter with his cuff. One clause in Vallejo's mouth says what the assent is for. Stops with Vallejo asking him, kindly, how the boy stood the voyage.
 unsaid: that his wife did this
 weight: scene
 target: 900
@@ -29,12 +29,12 @@ status: stub
 where: Monterey, 1850; Nevada City, 1859; the Truckee and Pyramid Lake, May and June 1860
 present: CT-CHRONICLER
 mentioned: CT-HAYS, CT-VALLEJO, Numaga, James Ott, William Ormsby, Sarah Winnemucca
-turn: The victory that the volunteers brought home turns out to have been won beside a silver lode the Republic had signed away.
-synopsis: The Republic asked for its eastern line in 1850 and got it, along a meridian nobody had walked. In 1859 an assayer it had licensed weighed the first Washoe ore, and it was silver, and it was on the other side. The Chronicler follows five hundred men over that line in 1860, after two abducted women and Ormsby's dead, and sets Hays's count of the Paiute killed beside what Numaga's people remembered. He stops at the day of the debate.
+turn: The volunteers' victory turns out to have been won beside a silver lode the Republic had signed away ten years before.
+synopsis: The Republic signed for its eastern line in 1850, along a meridian nobody had walked. In 1859 an assayer it had licensed weighed the first Washoe ore, and it was silver, and it was on the other side. The Chronicler follows five hundred men over that line in 1860, after two abducted women and Ormsby's dead, on an order that gives the Chancellor's reasons, and sets Hays's count of the Paiute killed beside the way one of Numaga's people remembered it, without a number. He stops at the day of the debate.
 reveals: alternate history: the Comstock lies on the American side of a border the Republic drew itself
-cites: the Treaty of Monterey of 1850; Ott's assay of the Washoe ore; Colonel Hays's report from the Truckee; Sarah Winnemucca's *Life*
-build: Enters on Ott's button of silver in the pan. Particulars: the meridian on the map, ruled; the count in Hays's report; the women and children sent out into the desert before the fight. Stops on the two counts of the dead, side by side.
-unsaid: that Elias agreed to the force to keep votes for the navy (it may be said by a paper, never as a verdict)
+cites: the Treaty of Monterey of 1850; the Chancellor's authorization of the relief force; Ott's assay of the Washoe ore; Colonel Hays's report from the Truckee; Sarah Winnemucca's *Life*
+build: Enters on Ott's button of silver in the pan. Particulars: the meridian on the map, ruled; the order's two reasons, one of them about ships; the count in Hays's report. Stops on her phrase for the dead, which has no number in it, set beside his number.
+unsaid: that the order was wrong
 weight: scene
 target: 450
 note: Chr1. L368, L596, L599, L604. It is the first page in the book to name the Treaty of Monterey. It stops before the Carson Convention, which goes to `ranchero-spotty` (author, 22:12). No savagery and no scenery: Numaga by name; the women's abduction is said plainly and once.

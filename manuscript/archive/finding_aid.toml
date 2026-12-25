@@ -2062,6 +2062,26 @@ witnesses = ["committee-minute-1851", "court-amnesty-act-1852"]
 # ---------------------------------------------------------------- 1.2.1, The Two Columns (Stage 2, 25 December 2026; for the author's G2)
 
 [[doc]]
+id = "chancellor-authorization-1860"
+title = "the Chancellor's authorization of the relief force"
+aliases = ["the Chancellor's authorization"]
+kind = "workaday"
+standing = "in-world"
+date = "1860-05"
+creator = "Elias Thorne, Chancellor"
+audience = "Colonel Hays, with a copy to the Council"
+agenda = "to send help, and to be able to say afterwards how much"
+says = "Colonel Hays may cross to relieve the settlements and is to come back. A second paragraph asks the Council to take the naval estimates that week."
+omits = "The line."
+credibility = "his own hand; the second paragraph is there for anyone who looks"
+held = "the Council's papers"
+canon = ["L604"]
+
+[[doc.quote]]
+text = "You will go no farther than the relief of the settlements requires."
+first = "PROPOSED for G2; 32-the-line.md, the-line"
+
+[[doc]]
 id = "ott-washoe-assay-1859"
 title = "Ott's assay of the first Washoe ore"
 aliases = ["Ott's assay of the Washoe ore", "Ott's assay"]
@@ -2105,8 +2125,8 @@ date = "1883"
 creator = "Sarah Winnemucca Hopkins, of Numaga's people, sixteen or so in 1860"
 audience = "Americans who could change the reservation law"
 agenda = "to have her people heard before a Congress"
-says = "The war began with two girls hidden in a trader's cellar."
-omits = ""
+says = "The war began with two girls hidden in a trader's cellar. Of the dead she says only that they were a few, and dear."
+omits = "Any number."
 credibility = "written twenty years on and to persuade; on how it began, the nearest witness there is"
 held = "the printed book"
 differs = "The volunteers who came were Pacifican. Not quoted in our world's words. Stage 3 checks what she says against the edition of 1883."
@@ -2129,7 +2149,7 @@ held = "the Polytechnic's papers, Thalassia Archive"
 canon = ["L523"]
 
 [[doc.quote]]
-text = "Freiberg. Returned: no such place. Sent again."
+text = "Klausthal. Returned, carriage unpaid. Sent again, paid."
 first = "PROPOSED for G2; 33-the-works.md, how-they-knew-the-name"
 
 [[doc]]
@@ -2174,14 +2194,14 @@ date = "1859"
 creator = "a reviewer at the mining academy, unsigned"
 audience = "mining men who read German"
 agenda = "to tell them whether to bother"
-says = "He tried the circles on the academy's own engine and they were right. The paper on the ore begins from an earlier report against the same office, which he has also read."
+says = "He tried the circles on the academy's own engine and they were right. The author is known to Professor Weisbach. The paper on the ore begins from an earlier report against the same office, which the reviewer has also read."
 omits = "His surprise, except in one clause."
 credibility = "he had nothing to gain by it"
 held = "the journal's bound run, Freiberg"
 canon = ["L523"]
 
 [[doc.quote]]
-text = "The place is not on our map. The circles are correct."
+text = "We have tried the construction on the engine of the Academy, at four settings, and find it to agree with the indicator."
 first = "PROPOSED for G2; 33-the-works.md, how-they-knew-the-name"
 
 [[doc]]
@@ -2319,7 +2339,7 @@ held = "the Sherman papers"
 canon = ["L627"]
 
 [[doc.quote]]
-text = "I carried his bag. We talked about the bag."
+text = "He did not ask me and I did not ask him. I am sorry to lose the only man here who has read the same books."
 first = "PROPOSED for G2; 35-the-packet.md, ranchero-spotty"
 
 [[doc]]

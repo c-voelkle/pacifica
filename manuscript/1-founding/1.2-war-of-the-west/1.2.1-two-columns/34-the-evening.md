@@ -1,6 +1,6 @@
 +++
 dateline = "Carquinez · 23 April 1861"
-synopsis = """Genth hands Elias the school's bill over supper, and it is right to the cent. In the laboratory Kate Layne, sixteen, says that uranium does something nobody has explained, and Charles Peirce, twenty-one, is appointed to take her apart. She catches him on the hour. Afterwards everyone goes down to the water."""
+synopsis = """Genth hands Elias the school's bill over supper, and Elias finds the one mistake in it. In the laboratory Kate Layne, sixteen, says that uranium does something nobody has explained, and Charles Peirce, twenty-one, is appointed to take her apart. She catches him on the hour. Afterwards everyone goes down to the water."""
 turn = """Elias has seen a clever man beaten in front of forty people and enjoy it, and he asks for the sheet of paper."""
 canon = ["CR-049", "CR-049-R1", "CR-034"]
 mode = "pov"
@@ -13,14 +13,14 @@ draft = "stub"
 where: the tables outside the laboratory, Carquinez
 present: CT-ELIAS, CT-FREDERICK-GENTH, CT-JAMES-SYLVESTER, CT-ERICSSON, CT-CHARLES-PEIRCE, a fellow of the Calculation Office (does sums upside down)
 mentioned: CT-KATE-BRANDEGEE, CT-GUSTAV-ZEUNER
-turn: He has come to bring the bill down and he pays it.
-synopsis: They eat outdoors because the evening is warm and the hall is full of drawings. Genth passes the bill along with the bread. Elias has three objections, and Genth has the figures for all three. Sylvester takes him in to see the calculator, which has been turning out one table of tides since Friday and can do nothing else. A young man at the end of the table finishes other people's sentences, and people let him, because he gets them right.
+turn: He finds an error of eleven dollars, and Genth is delighted with him, and he pays the rest.
+synopsis: They eat outdoors because the evening is warm and the hall is full of drawings. Genth passes the bill along with the bread. It is for the trials of the harbor-defense engines, and it is the Confederation's to pay. Elias has three objections. Genth has the figures for two of them. The third is a mistake, eleven dollars charged twice, and Genth calls down the table to tell people. Sylvester takes him in to see the calculator, which has been turning out one table of tides since Friday and can do nothing else. A young man at the end of the table finishes other people's sentences, and people let him, because he gets them right.
 reveals: science: a machine that calculates, and does one table at a time and nothing more
 build: Enters on the bill arriving under a plate of bread. Particulars: the calculator's lead strip with the figures standing in it; a jar of uranium yellow from Joachimsthal holding down the tablecloth; oranges, and a Paris journal somebody has been peeling them on to. Stops with Genth wiping his knife and saying that they will begin when the light goes.
 unsaid: that he is enjoying himself
 weight: scene
 target: 700
-note: L506, L523, L526. The assistant's garlic is explained by now (Chr2), and somebody moves down the bench. The machine is not praised: its attendant is bored by it. Ericsson still has not given a date. The *Comptes rendus* is the journal under the oranges. Peirce is not named to Elias until `the-hour`.
+note: L506, L512–L518, L523, L526, L568. The bill is the Confederation's (the mill and its royalty are California's). He wins this one, so that his losses do not run three in a row before `the-hour` (outline review); and he sees someone pleased to be caught, once, in small. The assistant's garlic is explained by now (Chr2), and somebody moves down the bench. The machine is not praised: its attendant is bored by it. Ericsson still has not given a date. The *Comptes rendus* is the journal under the oranges. Peirce is not named to Elias until `the-hour`.
 status: stub
 -->
 
@@ -37,7 +37,7 @@ unsaid: what he wants the sheet for
 weight: set-piece
 target: 1800
 plants: struck-readings, ruled-sheet
-note: L526, L506; CR-049; G1 Q4, Q7. The reader of I-4 knows about the hour; Elias does not, and nobody tells him. Peirce, conceding, offers his father's rule for doubtful observations (*Hist.*, 1852) to strike out one bad reading, a dish of ground pitchblende; the ore's share of uranium is off the dealer's label; she keeps it in the book. The visitor addresses his question to Genth, and Genth looks at the ceiling until he asks her. Elias does not follow all of it, and the narration says where he stops following. Her age is given once. No *ray*, no *radioactive*. Open to 1867 and 1908; `the-right-fortnight` is touched and not paid.
+note: L526, L506; CR-049; G1 Q4, Q7. The reader of I-4 knows about the hour; Elias does not, and nobody tells him. Peirce, conceding, offers his father's rule for doubtful observations (*Hist.*, 1852) to strike out one bad reading, a dish of ground pitchblende; the ore's share of uranium is off the dealer's label; she keeps it in the book. The visitor addresses his question to Genth, and Genth goes on looking at her until he asks her. He has sat through these evenings before (CR-075 D2.1), and one clause says so; what he has not seen is anyone enjoy losing. Elias does not follow all of it, and the narration says where he stops following. Her age is given once. No *ray*, no *radioactive*. Open to 1867 and 1908; `the-right-fortnight` is touched and not paid.
 status: stub
 -->
 

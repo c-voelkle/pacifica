@@ -14,8 +14,8 @@ where: Charleston harbor; Richardson's Bay, Sausalito; Washington; San Francisco
 present: CT-CHRONICLER
 mentioned: CT-ABRAHAM-LINCOLN, William Seward, CT-ELIAS, CT-VALLEJO, Robert Anderson
 turn: The method that made the Republic's case against Lincoln, applied to him once more, makes most of his case for him.
-synopsis: A San Francisco paper prints two passages from Lincoln side by side, thirteen years apart, and says nothing. The Chronicler tries the same with two storehouses. To the one in Charleston harbor Lincoln sent ships, and to the one in Richardson's Bay he sent none, and an order to give no offense. The Democrats of 1865 said that he wanted the first shot. The storekeeper's inventory at Sausalito shows beef for a year. At Sumter there was none.
-reveals: alternate history: the Union has a second garrison it cannot hold, and lets it go in silence
+synopsis: A San Francisco paper prints two passages from Lincoln side by side, thirteen years apart, and says nothing. The Chronicler tries the same with two storehouses. To the one in Charleston harbor Lincoln sent ships. To the one in Richardson's Bay he sent none, and when it was sealed he protested and sent nothing. The storekeeper's inventory at Sausalito shows beef for a year. And one stood on soil the Union claimed, and the other on a privilege in somebody else's harbor. The Chronicler grants both differences.
+reveals: alternate history: the Union has a storehouse in the Republic's harbor, and lets it go with a protest
 cites: the page of two columns, March 1861; the speech of 12 January 1848; the first inaugural; the Sumter order of 29 March; the orders to the Pacific squadron; the Sausalito storekeeper's inventory; Lincoln's message of 4 July
 build: Enters on the page, both columns given, with nothing between them. Particulars: the page; the inventory's barrels of beef; the seal on the door in June. Stops on Lincoln's own answer about the bread.
 unsaid: that he chose his war, or that he did not
@@ -31,13 +31,13 @@ where: the Council house, Monterey, and its anteroom
 present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, CT-SHERMAN, CT-JOHN-PAPA-II, Edward Baker
 mentioned: CT-ABRAHAM-LINCOLN, CT-JOHN-BURCH
 turn: The Council turns down a fair offer with its reasons written out, and she takes his promise and makes it the kingdom's.
-synopsis: Lincoln has offered to let the men go, hold an inquiry and pay the sailor's family. Elias lays the offer before the Council whole, with his reply, and says that he will stand down if it prefers the offer. It does not. The objects are read clause by clause and voted. When they come to the islands Victoria moves the words herself. He has not told anyone what he promised her in the rain. Then he goes out to the anteroom, where Baker has been sitting since four o'clock.
+synopsis: Lincoln has offered to let the men go, hold an inquiry and pay the sailor's family. Elias lays the offer before the Council whole, with his reply, and says that he will stand down if it prefers the offer. It does not. The objects are read clause by clause and voted. When they come to the islands Victoria moves the words herself. Elias finds that he has been holding the edge of the table. Then he goes out to the anteroom, where Baker has been sitting since four o'clock.
 reveals: institutions: a war is voted with a list of what would end it
-build: Enters on the clerk reading the offer aloud, all of it. Particulars: the hands going up, eighteen; her words going into the margin in the clerk's writing; Baker's cold coffee. Stops with Baker standing up and holding out his hand.
+build: Enters on the word *regret*, in the offer, read out by a clerk who stumbles on it. Particulars: the hands going up, eighteen; her words going into the margin in the clerk's writing; Baker's cold coffee. He tells Baker that he does not expect Washington to grant what the reply asks. Stops with Baker standing up and holding out his hand.
 unsaid: whose promise the island clause is
 weight: set-piece
-target: 900
-note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. Three objects are given in words, and the other two are named. The sealed minute is one sentence. The flag resolution is here in a clause (Victoria: one flag that a boarding officer cannot say he mistook), and is shown in `the-star`.
+target: 1300
+note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. Three objects are given in words, and the other two are named. The sealed minute is one sentence. The flag is `the-star`'s.
 status: stub
 -->
 
@@ -52,7 +52,7 @@ reveals: alternate history: the Confederation has a flag of its own, five years 
 build: Enters on the boatswain turning the flag round in his arms, looking for the top. Particulars: the white edge, coarse stitching copied by a sailmaker who thought it was meant; the halyard; Victoria counting the points under her breath, in Hawaiian. Stops with the last transport's stern going into the fog.
 unsaid: that some of the men aboard are seventeen
 weight: scene
-target: 600
+target: 450
 pays-off: boat-flag
 note: CR-108-R11 A19; G1 Q8; L652 (mid-July). The king keeps his own flag at Honolulu. Nothing is compared with 1846 or 1856. Whether the crew's two fellows are aboard is not said. Stage 3: July fog, the hour, the ship's name.
 status: stub

@@ -28,16 +28,16 @@ status: stub
 § under-what-flag · elias · 1861-05
 <!--
 where: the Customs House wharf and the Chancellor's office, Monterey
-present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, Victoria's secretary (seasick; hatless)
+present: CT-ELIAS, CT-KAIULANI, Victoria's secretary (seasick; hatless)
 mentioned: the dead sailor, CT-ALEXANDER, CT-WYLLIE, Edward Baker
 turn: She has the kingdom's assent in her case, signed, and he must give her every letter before she opens it.
-synopsis: Victoria comes off the steamer and says a man's name, and it is the name of the sailor who was killed. The captain who boarded the packet had not known, he said, whose protection her flag was under. She has the assent, with her own signature on it beside the king's. She wants to read what her husband has been writing to the South before she hands it over. He puts the letters on the table. Under them is a newspaper page, and she asks whose that is, and he says that it is his.
+synopsis: Victoria comes off the steamer and says a man's name, and it is the name of the sailor who was killed. The captain who boarded the packet took a man off her, too, and she says that he was what they said he was. She wants to know who had been writing to him. The captain had not known, he said, whose protection her flag was under. She has the assent, with her own signature on it beside the king's. Before she hands it over she will read what her husband has been writing to the South. He puts the letters on the table. Under them is a newspaper page, and she asks whose that is, and he says that it is his.
 reveals: institutions: the kingdom's consent has a price, and the price is that nothing is kept from it
-build: Enters on the name, said before she has let go of the rail. Particulars: her case, and her hand flat on it while she reads; the letters, eleven of them; the page of March, folded small. Stops as she squares the letters and unlocks the case.
-unsaid: that in 1860 she would have had to ask someone else
+build: Enters on the name, said before she has let go of the rail. Particulars: her case, and her hand flat on it while she reads; the letters, eleven of them; the page of March, under the last of them. Stops as she squares the letters and unlocks the case.
+unsaid: that he had hoped she would not ask
 weight: set-piece
 target: 1000
-note: L637; CR-075 F1.3 (she signs at Honolulu and carries it); G1 Q9, Q15; CR-068 M8 (he ordered the two columns in March). By steam both ways (brief §3). The reader sees one line of one letter; Stage 3 proposes it from CR-068, with the number and the correspondents. The page is named here and shown whole in `the-two-sumters`. The sailor's name and island are Stage 3's proposal; naming him amends CR-075 F2.3, which leaves him unnamed. Baker's note of early May and the "leash" are one clause in Vallejo's mouth.
+note: L637; CR-075 F1.3 (she signs at Honolulu and carries it); G1 Q9, Q15; CR-068 M8 (he ordered the two columns in March). By steam both ways (brief §3). The reader sees one line of one letter; Stage 3 proposes it from CR-068, with the number and the correspondents. The page is named here and shown whole in `the-two-sumters`. The sailor's name and island are Stage 3's proposal; naming him amends CR-075 F2.3, which leaves him unnamed. The agent is canon's: "the intelligence has substance, but the officer exceeds his authority" (L637), and the page must be fair about it. She lands about 25 May, and Vallejo is at Sacramento before the houses about the 29th, so he is not on the wharf. Baker's note of early May is one clause of Elias's.
 status: stub
 -->
 
@@ -46,7 +46,7 @@ status: stub
 where: the two houses, Sacramento
 present: CT-CHRONICLER
 mentioned: CT-ALVARADO, CT-VALLEJO, CT-ELIAS, Solon, Pisistratus
-turn: The warning the houses would not vote on is the one line of the debate that every later quarrel over the office will quote.
+turn: The houses are warned by a man with every reason to be discounted, and they let the warning go by without discounting him.
 synopsis: Vallejo will not sign California's assent alone, and in the last days of May he asks the houses. Alvarado comes up from San Pablo, ill and sober, and names his own bankruptcy before anyone else can. He says what Solon said, and asks for one condition: that the Protector come and ask in person before any renewal. Vallejo answers him with the dead sailor. The Chronicler sets the journal beside a newspaper's account of the same hour and finds that the journal leaves out the silence.
 reveals: institutions: a power given in an emergency is kept by the givers' not asking for it back
 cites: the journal of the houses, May 1861; the Sacramento paper's report of the same sitting; Vallejo's instrument of assent
@@ -63,10 +63,10 @@ status: stub
 where: the Protector's office, Monterey
 present: CT-ELIAS, CT-MARCUS-I, the messenger from the Navy Board (salutes twice)
 mentioned: CT-ALVARADO, CT-CASTRO
-turn: He reads the only advice anyone gives him about the office, and puts it in the pocket with the sheet.
+turn: He reads the only advice anyone gives him about the office, between two people who want something signed.
 synopsis: On his first working day as Protector Elias reads Alvarado's letter in four pieces, between people who want signatures. It does not ask him to refuse. It says that when the year is out he should go to them himself, in their own house, and let them see his face while they decide. He signs three things before he gets to the end.
 reveals: character: Alvarado still writes to him as a godfather and not as a creditor
-build: Enters on somebody else's paper being laid on top of the letter. Particulars: the godfather's hand, larger than it was; the ink on Elias's thumb; the ruled sheet from Carquinez in the same pocket. Stops in the middle of a signature.
+build: Enters on somebody else's paper being laid on top of the letter. Particulars: the godfather's hand, larger than it was; the ink on Elias's thumb; the word *ahijado*. Stops with Marcus saying from the door that it can wait.
 unsaid: that he will do it by messenger
 weight: scene
 target: 450
