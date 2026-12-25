@@ -1412,3 +1412,8 @@ The G4 doc carries every change: the reader edition, the Chronicler tab's gloss,
 ## Change after the lock: the Chronicler pass (author, 25 December 2026, 04:41)
 
 The Chronicler passages of chapter 21 (`the-summer`) are rewritten and approved. No other scene changes, and `locked` keeps its date. The scene records carry the new `build` and `cites`; the new in-world wording is in the finding aid. What later sections must honor waits for `CR-108-R11` (`outputs/sessions/20261224-chronicler-pass/plan.md`).
+
+
+## Change after the lock: the Chronicler, 25 December 2026
+
+The Chronicler passages of chapter 21 (`the-summer`), told again as one errand and approved at 05:29 with the author's edits. `locked` keeps its date; the scene records, the finding aid and `style/chronicler_pairs.md` carry the change. Invented details are listed in `outputs/sessions/20261225-chronicler-17-18-21/results.md` and wait for `CR-108-R11` where later sections must honor them.

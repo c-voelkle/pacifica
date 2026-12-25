@@ -19,3 +19,7 @@ The author approved 17 and 18, which are in the manuscript, and stopped at 21: "
 **A lesson for the technique:** the blind readers put v2 above the old version and never said why it dragged. Asking each reader what the passage is about as a whole, "or several separate things", finds it.
 
 **Invented:** the member's visit with the pamphlet in his coat; the Director's petition with a figure against every name (it is the drawer of `the-boats`); "we took the bill"; Vallejo's question and the answer; that his later papers leave the answer out.
+
+## Entered
+
+17 and 18 on the author's word of 05:10, 21 on his word of 05:29, each with his edits (`final/` holds 21 as entered). To honor later: Vallejo's papers leave out the answer he was given; the petition with a figure against every name became the Occupancy Act.

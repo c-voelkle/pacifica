@@ -99,8 +99,9 @@ The first number of the Mines office's gazette came off the government's old pre
 
 ## the-summer
 
-- **Hangs on:** the blood at Sacramento, then two men's letters.
-- **What changed:** The pamphlet and the letters were paraphrased; now each is quoted once, briefly. The events run in their order. The last sentence stops on what Vallejo knew and leaves out what he felt.
+- **Hangs on:** one member's letter, and the errand it tells: who will be President.
+- **What changed:** Told three times. The first retelling quoted the papers and kept the three subjects; the second gave the land law a painted door. Both still dragged. The third gives the passage one errand, and the pamphlet, the lots and the south come in where the errand meets them.
+- **The author:** of the second, "It seems to just be three self-contained paragraphs about different historical trivia"; the surveyor's quotation "doesn't tie in to anything later on". He moved the offer of the chair behind the petition himself.
 
 ### Before
 

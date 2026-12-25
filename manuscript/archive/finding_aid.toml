@@ -1648,7 +1648,7 @@ date = "1850-09"
 creator = "an unnamed American member who sounded the Director (G2)"
 audience = "a friend in the camps (G2)"
 agenda = "to explain why the American members, having sounded the Director first, voted for Vallejo"
-says = "The members asked the Director first; he declined and named Vallejo, saying that a President the newcomers can accept must not also hold the purse."
+says = "The members went to the Director first, the writer with the pamphlet in his coat. He gave them to read, out of a drawer, the petition over the Sacramento lots, with a figure against every name; they offered him the chair; he declined and named Vallejo, saying that a President the newcomers can accept must not also hold the purse. Then they went to Vallejo, who asked whether they had come to him first, was told no, and said he would stand."
 omits = "What the members would have done had he accepted."
 credibility = "a member's own account, written to justify his vote; the Director's reason is the member's report of it, not the Director's words"
 held = "(Stage 3)"
@@ -1656,6 +1656,22 @@ canon = ["L361"]
 
 [[doc.quote]]
 text = "and he would not have it, saying that a man who keeps the royalty ought not to be President too, and that the newcomers would accept Vallejo."
+first = "21-sonora.md, the-summer"
+
+[[doc.quote]]
+text = "I had it in my coat when we went in, and he asked had I read it, and I said I had, as far as it went."
+first = "21-sonora.md, the-summer"
+
+[[doc.quote]]
+text = "and against every name he had put down what it would take to quiet him."
+first = "21-sonora.md, the-summer"
+
+[[doc.quote]]
+text = "I had sooner have had the man, but we took the bill."
+first = "21-sonora.md, the-summer"
+
+[[doc.quote]]
+text = "The General asked had we come to him first. I told him no, and he said that he would stand."
 first = "21-sonora.md, the-summer"
 
 [[doc]]
@@ -1668,13 +1684,12 @@ date = "(undated here; CR-112's later sections fix it)"
 creator = "Mariano Guadalupe Vallejo"
 audience = "posterity, and the collectors who asked the founders for their memories"
 agenda = "to leave his own account of the founding, on his own terms"
-says = "That he knew he was asked second."
-omits = "The grievance itself, which he kept as his own."
+says = "The day the members came to him in 1850, and the question he put to them: whether they had come to him first."
+omits = "The answer he was given; and the grievance, which he kept as his own."
 credibility = "his own word on what he knew; silent on what he felt"
 held = "(later sections)"
 canon = ["L361", "CR-112"]
 note = "In-world, so that nothing of our world's memoir of 1875 is quoted. Cited strictly for the 1850 fact that he knew he was asked second; it previews nothing of his later career (G2)."
-
 
 # ---------------------------------------------------------------- 1.1.5 (Stage 2, 21 December 2026)
 # Entered from the section's cards (1.1.5-two-oceans/chronicler.toml). In-world papers are drafted from

@@ -29,7 +29,9 @@ already_dramatized = [
 ]
 silences = []
 frame = false
-stops_on = "Vallejo inaugurated, knowing he was asked second."
+stops_on = "The answer that Vallejo's later papers leave out."
+hangs_on = "One member's letter, and the errand it tells: who will be President."
+must_survive = ["the charge in print, to come back whenever it is wanted (1856)", "the evictions stopped, and the plots on installments (1852)", "the chair declined, Vallejo asked second (1855)", "Pico's sentence on the treasurer"]
 exemplars = ["the-gazette", "the-passport"]
 note = "C1, decided at G1 (author, 19 December 2026, 12:22). Three pieces in 350 words (Q8). The sounding and his reason come from an American member's letter, and Vallejo's knowing he was asked second from his later papers (background, G2), since the Assembly's journal is silent on both (outline review). The election in September 1850 (Q9); the day stays open. The refusal is reported by the record, never staged as modesty (brief §2). Only the three papers in play take sentences; the background papers give provenance or a half-clause at most (G2 review)."
 

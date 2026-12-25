@@ -821,3 +821,8 @@ The move to Sacramento leaves the Chronicler's gazette passage and is told in `e
 ## Change after the lock: the Chronicler pass (author, 25 December 2026, 04:41)
 
 The Chronicler passages of chapters 13 (`the-bridge`), 14 (`london-and-washington`), 16 (`the-opening-managed`) and 18 (`the-gazette`) are rewritten and approved. No other scene changes, and `locked` keeps its date. The scene records carry the new `build` and `cites`; the new in-world wording is in the finding aid. What later sections must honor waits for `CR-108-R11` (`outputs/sessions/20261224-chronicler-pass/plan.md`).
+
+
+## Change after the lock: the Chronicler, 25 December 2026
+
+The Chronicler passages of chapters 17 (`the-landlord`) and 18 (`the-gazette`), told again and approved at 05:10. `locked` keeps its date; the scene records, the finding aid and `style/chronicler_pairs.md` carry the change. Invented details are listed in `outputs/sessions/20261225-chronicler-17-18-21/results.md` and wait for `CR-108-R11` where later sections must honor them.
