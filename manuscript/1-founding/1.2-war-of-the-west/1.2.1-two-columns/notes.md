@@ -29,4 +29,6 @@
 - The skeleton's "late June Council" with the five aims is two events in canon: closed sittings in late June, votes in early July (L646-L652).
 - "Lincoln's refused redress": in canon Lincoln offers it and Pacifica does not take it.
 
+**22:12, the author:** do not open chapter 1 or 2 on a Chronicler essay. *The assent*, Chr1, *The nursery*; *The testing floor*, Chr2, *The strait*. The Chronicler then opens only chapters 4 and 6, as "a deliberate thunderclap". Done in `brief.md` §2; the Carson Convention moves from Chr1 to Chr3, because the nursery comes before it.
+
 **Resume here:** G1, the author's answers to `brief.md` §9.

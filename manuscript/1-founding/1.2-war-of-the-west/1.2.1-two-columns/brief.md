@@ -24,6 +24,8 @@ Changed from the review:
 
 Found while checking it: under sail the calendar of May 1861 cannot be kept (§3).
 
+**Revised 25 December 2026, 22:12, on the author's note:** chapters 1 and 2 open live on Elias, and Chr1 and Chr2 move inside them (§2, *Where the Chronicler stands*). No words change hands.
+
 **Span:** summer 1860 to the third week of July 1861, with the Chronicler reaching back to 1850 and 1858. **POV:** Elias, with the Chronicler. **Length:** about 15,900 words in six chapters. **Seams:** I-4 ends off Nagasaki at dusk on 4 December 1857, with a true signal and one man dead. 1.2.1 is the first section of Movement 1.2. After it comes I-5 (Logan Turner, New Orleans, spring 1862), then 1.2.2.
 
 ## 1. What the section is about *(proposed)*
@@ -110,13 +112,19 @@ Chapters are numbered inside the section until Stage 2 assigns reader numbers. *
 
 | Ch. | Scenes (voice, date, ~words) | Words |
 |---|---|---|
-| **1. The Line** | **Chr1. The line** (compression, 1850–1860, 450). · **The assent** (Elias, Monterey, late summer 1860, 900): the Council debates Article XIV over Washoe. Victoria has come in from Honolulu that week, and Elias has taken her coming for the yes. Hawaii's delegation reads one sentence and sits down. Wyllie, the legislators and Sherman were all spoken to or written to weeks ago, and so was everyone Elias counted on. · **The nursery** (Elias, that night, 550): Victoria, the lamp, and Kalanimoku, about five months old and named here for the first time. The ship that brought the refusal brought him too, and Elias has not seen him before this week (Q17). They are very polite. He has read the article through twice looking for a way round it, and he wrote it. | 1,900 |
-| **2. The Works** | **Chr2. How they came to know the name** (essay, 1853–1860, 750): the telluride, the valve gear, the first *Mittheilungen*. · **The testing floor** (Elias, Carquinez, Tuesday 23 April 1861, day, 1,100): he comes for a date and walks into a wager. · **The strait** (Elias, the same afternoon, 850): Ericsson's yard and the wharf below it: the turret ring, Logan Turner, the skiff and its flag. He does not get his date. | 2,700 |
+| **1. The Line** | **The assent** (Elias, Monterey, late summer 1860, 900): the Council debates Article XIV over Washoe. Opens cold. Victoria's ship came in from Honolulu two days ago with a son whom Elias has now held for the first time, and he walks in taking her coming for the yes. Hawaii's delegate stands up, reads one sentence and sits down. Wyllie, the legislators and Sherman were all spoken to or written to weeks ago, and so was everyone Elias counted on. · **Chr1. The line** (compression, 1850–1860, 450): why five hundred men were across that line, what Hays did to Numaga's people, and whose silver it was. It stops at the day of the debate. · **The nursery** (Elias, that night, 550): Victoria, the lamp, and Kalanimoku, about five months old and named here for the first time. The ship that brought the refusal brought him too (Q17). They are very polite. He has read the article through twice looking for a way round it, and he wrote it. | 1,900 |
+| **2. The Works** | **The testing floor** (Elias, Carquinez, Tuesday 23 April 1861, day, 1,100): opens cold, in the wind from the open sashes. He comes for a date and walks into a wager. · **Chr2. How they came to know the name** (essay, 1853–1860, 750): the telluride, the valve gear, the first *Mittheilungen*. · **The strait** (Elias, the same afternoon, 850): Ericsson's yard and the wharf below it: the turret ring, Logan Turner, the skiff and its flag. He does not get his date. | 2,700 |
 | **3. The Evening** | **Supper** (Elias, the same day, outdoors, 700): Genth's bill, the Calculation Office's machine, the Prague yellow in a jar. · **The respondent** (Elias, evening, 1,800): Kate Layne and Genth against Peirce. · **The landing** (Elias, late, 400): the losers and winners go down to the water in the moonlight. The news of Sumter is a day away. | 2,900 |
-| **4. The Packet** | **Chr3. Ranchero Spotty** (essay, 1858–May 1861, 750). · **Under what flag** (Elias, Monterey, late May 1861, 1,000): Victoria comes ashore with the dead man's name and her demands. The price of her help is his Southern correspondence, all of it. · **Chr4. The bankrupt** (forensic, Sacramento, last days of May, 500). · **The letter** (Elias, first days of June, 450). | 2,700 |
+| **4. The Packet** | **Chr3. Ranchero Spotty** (essay, 1858–May 1861, 750), which also closes Washoe with the Carson Convention. · **Under what flag** (Elias, Monterey, late May 1861, 1,000): Victoria comes ashore with the dead man's name and her demands. The price of her help is his Southern correspondence, all of it. · **Chr4. The bankrupt** (forensic, Sacramento, last days of May, 500). · **The letter** (Elias, first days of June, 450). | 2,700 |
 | **5. The Respondent** | **The first sitting** (Elias, last days of June, 1,500): the form of the evening, in a room with the shutters closed. · **The kingdom's case** (Elias, the same week, 600): Victoria speaks. · **The summing-up** (Elias, second sitting, 800): Sherman. | 2,900 |
 | **6. Two Columns** | **Chr5. The two Sumters** (forensic, March–June 1861, 600), opening on the newspaper page. · **The objects** (Elias, early July, 900): the vote. Baker waits in the anteroom. · **The star** (Elias, mid-July, San Francisco, 600): the flag goes up. · **The answer** (Elias, third week of July, 700): the message of 4 July. | 2,800 |
 | | **Total** | **15,900** |
+
+**Where the Chronicler stands** (author, 25 December 2026, 22:12). Chapters 1, 2, 3 and 5 open live on Elias. In chapters 1 and 2 the Chronicler comes second and answers a question the scene before him has just raised. Only chapters 4 and 6 open on him, the two places where American history comes through the door.
+- *The assent* has to stand without him: one clause in somebody's mouth says what the assent is for (volunteers over the line, Washington's threat).
+- *Chr1* stops at the day of the debate, because the nursery is that same night. The Carson Convention of the autumn (L608) goes to Chr3, inside Lincoln's campaign (CR-068 K11). A clause on the testing floor tells the reader before then that the troops came home.
+- *The testing floor* may mention the bill and the garlic without explaining either. Chr2 explains them.
+- *The strait* picks up the same afternoon in motion, on the way down to the yard, so that Chr2 costs the day no momentum.
 
 **The proportions.** Carquinez has 5,600 words, about 35%, and is the largest block. The road into war (chapters 4 to 6) has 8,400. Washoe has 1,900. The Chronicler has five passages and about 3,050 words, or 19%.
 
@@ -132,7 +140,7 @@ It is his first day among people since the summer in which his own rules were us
 
 **What the reader should come away with:** it is outdoors. There is wind and salt in it. The sash windows are up, the plates and drawings are held down with bolts and lumps of ore, and there are wet boots in the corridor. The fellows are seventeen and twenty and they talk while the professors are talking. *Cool* is never said. A visitor from Freiberg would want to close a window.
 
-**Where the prestige comes from (Chr2, then the floor).** Two pieces of work, and both begin in an earlier embarrassment.
+**Where the prestige comes from (the floor, then Chr2).** Two pieces of work, and both begin in an earlier embarrassment.
 
 - **The telluride.** In chapter 26 (1853) Genth proves that the Superintendency's own mill is throwing gold away, and Elias prints the proof. Something in the Carson Hill quartz will not amalgamate, and he cannot name it. "Send me a boy who has been to Freiberg, one day … and he will find it before I do. I would like that." No boy came in time. In 1858 he names it himself: gold bound to tellurium, in pale, brassy grains that millmen had been putting on the dump with the pyrites. Roast it, give it chlorine, and the gold comes down. The mill he shamed now pays the school a royalty (L523). *Historically* Genth named calaverite from this same hill in 1868, from ore obtained in 1861; canon moves it (CR-034 A12).
   - **On the page in 1861:** Genth's bill to the government, itemized. Comedy: the roasting men's breath. Tellurium gives a man a smell of garlic that lasts for weeks, and the assistants of 1858 were not asked to dances (Stage 3 confirms for the period).
@@ -198,7 +206,7 @@ Lincoln's message of 4 July reaches Monterey in the third week of the month, aft
 
 ### Staging for Stage 2
 
-- **Temperature.** Chapters 2 and 3 are the only warm, loud chapters in the section, so chapter 1 is cold and polite and chapter 5 is close and hot.
+- **Temperature.** Chapters 2 and 3 are the only warm, loud chapters in the section, so chapter 1 is cold and polite and chapter 5 is close and hot. The cut from the nursery's lamp to the open sashes is the sharpest in the section, and nothing stands between them.
 - **No desk scenes at Carquinez.** Genth's bill is handed over at supper, outdoors.
 - **Two reading scenes** (the letter, the message) stand in chapters 4 and 6. The first is read in pieces between interruptions on the first working day of the Protectorship. The second is read standing.
 - **The dead sailor has a name,** and Victoria says it first. Everyone else calls him the sailor.
