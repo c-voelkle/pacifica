@@ -32,3 +32,10 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
   - **Also corrected:** the brief's §4, where red alone was the lie.
 - **Length (r3):** about 3,280 words, some 40 over the target's ±20%. For the author.
 - **Reading copy (r3):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r3)", https://claude.ai/artifact/Y4qP8N2V72wVj8mwDMq53Z. The r2 copy had no comments. At the author's reading.
+- **A second outside review, of r3 (11:47, forwarded by the author), and r4.**
+  - **Taken:** the commander's telescope. He sees the boy hanging by one arm and says, "I told him both hands"; then he asks for steam and has him wound in at the same time. It answers his order on deck, it is what makes the blue credible (brief §4), and it clears him of coldness. The loops go over the knot because the boys had made them wide, to run easily, and the ship puts her stern down. Peirce had told the kite maker that it was bad rope, so the one man who would have known the cut never saw it. He flies in his stockings. "Deck coal". "Stayed afloat".
+  - **Taken differently:** the seam back to the scale. The first outside review wanted the weighing named again; this one stumbled over hearing it twice. Now: "He left it to the scale which of us should go. Now I had won by a pound…" And the stakes under the biography: the fourteen men are already in the fourth paragraph, so the return picks them up by name ("The fourteen men were Captain Katsu's").
+  - **Left alone:** the kite maker's second thumbs, the hand that cannot hold a pencil and can hold a man, Kumazō's name asked for the account (the review says of the last not to soften it).
+  - **Cut:** that Katsu had been warned of the weather, on its first mention. He confesses it himself.
+- **Length (r4):** about 3,300 words, some 60 over the target's ±20%. For the author.
+- **Reading copy (r4):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r4)", https://claude.ai/artifact/Hvdunt444A8CF8emz4RZ62. The r3 copy had no comments. The brief's Doc now has the corrected flags. At the author's reading.
