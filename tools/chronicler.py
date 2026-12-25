@@ -31,10 +31,10 @@ MS = outline.MS
 CRAFT = Path("style") / "chronicler_craft.md"
 AID = Path("archive") / "finding_aid.toml"
 PAIRS = Path("style") / "chronicler_pairs.md"
-# The known passages a new one is read among: three that readers held on to, one in the middle,
-# two replaced versions. Never two versions of one passage (outputs/sessions/20261225-blind-reader-test/).
+# The known passages a new one is read among: three that readers held on to, one replaced
+# version from the middle, two from the bottom. Never two versions of one passage (outputs/sessions/20261225-blind-reader-test/).
 BLIND_ANCHORS = ["three-fires:now", "london-and-washington:now", "the-opening-managed:now",
-                 "who-rode-ahead:now", "the-bridge:before", "different-doors:before"]
+                 "who-rode-ahead:before", "the-bridge:before", "different-doors:before"]
 
 KINDS = ["letter", "diary", "memoir", "interview", "workaday", "register", "law", "court",
          "report", "petition", "treaty", "periodical", "life", "school-text", "artifact"]

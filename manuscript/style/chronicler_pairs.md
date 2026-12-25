@@ -130,3 +130,15 @@ The citizens are the Naturalization Act's business. A foreigner becomes one afte
 Frémont had begun the same year in the snow of the San Juan Mountains, at the wreck of his fourth expedition. In January he came down to Taos and Carson took him in. Carson's account, dictated years later, says little of the visit. In the spring Frémont came on into the Republic by the Gila road with a party of Sonoran miners, and the clerk at the Colorado crossing entered them all, and him beside them. His entry is a landing paper, nothing more. He never filed a first paper, and no paper I have found says why.
 
 He still held the surface of the ten leagues at Las Mariposas that Alvarado had sold him through Larkin. The district claim books that summer enter his Sonorans' placers in their own names and the quartz lodes in the names of men who had sworn the oath he would not. His steward kept a rent book, forty pages by the end of the year, of dues for surface, water, timber and mill sites, claim by claim. The license station's book has him too, in a long column of newcomers, against a few placer claims of his own at four dollars a month.
+
+## who-rode-ahead
+
+- **Hangs on:** one question on a handbill, WHO PAID THE RIDERS?
+- **What changed:** The witnesses were weighed in summary. Now each one answers the question, the second is caught out by his own roll book, and the Chronicler believes the third for the wrong reason, so the reader is a step ahead of him.
+- **The author:** accepted it as suggested, 25 December 2026.
+
+### Before
+
+A crowd that calls the Director's name over the President's is one thing if it gathers by itself, and another if someone brought it down from the hills. Both of Sacramento's papers gave the fifth anniversary of the proclamation a column when they next came out, and both are good on the thousands sworn in the square, on its languages, and on his name, which it called in English and in Spanish until he came up. Neither prints the word that, by every later account, had gone up the rivers in the days before: that he would be there, and would not put himself forward. No paper of 1851 names a rider.
+
+The accession men's handbill of 1852 called that word a claque's, and named no member of it. One of San Francisco's fire companies, printing its own history in the 1870s, when the credit was worth having, said its men had carried the word. The district recorders had answered the handbill already, in a circular of 1852: no recorder, clerk or mounted policeman of the districts had gone through the camps that week, or said what the Director would do. I can find nothing against that, but it clears only the districts' own men, and it names no one else.

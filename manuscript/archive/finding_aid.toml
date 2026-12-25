@@ -609,7 +609,7 @@ date = "1846/"
 creator = "the Republic's companies"
 audience = "the companies, read aloud"
 agenda = "commemoration"
-says = "Manuel Cantúa first: a wounded man brought in off the open grass."
+says = "Manuel Cantúa first: a wounded man brought in off the open grass. The companies still read it aloud in the Chronicler's own day."
 omits = ""
 credibility = ""
 held = ""
@@ -1593,11 +1593,15 @@ date = "1852"
 creator = "the accession men"
 audience = "American voters"
 agenda = "to make the calling of the Director's name a managed thing"
-says = "The crowd on 31 May was a claque: the word that he would be there and would not put himself forward was put about on purpose."
+says = "One line across the top asks who paid the riders. The crowd on 31 May was a claque: the word that he would be there and would not put himself forward was put about on purpose."
 omits = "Any member of the claque, or any rider."
 credibility = "a party's accusation a year after the event, naming no one"
 held = "the Thalassia Archive's bound run of pamphlets (G2)"
 canon = ["L379", "CR-111 §A0"]
+
+[[doc.quote]]
+text = "WHO PAID THE RIDERS?"
+first = "24-the-oath.md, who-rode-ahead"
 
 [[doc]]
 id = "fire-companies-claim"
@@ -1611,10 +1615,14 @@ audience = "their own members and the town"
 agenda = "to take credit for the day"
 says = "Their men carried the word through the camps that week."
 omits = "Names."
-credibility = "a claim made when the credit was worth having"
+credibility = "a claim made when the credit was worth having; the company's own roll book has every one of its men answering to his name in San Francisco on each night of that week"
 held = "(Stage 3)"
 canon = ["L379"]
 note = "Cited strictly for the retrospective claim; it previews nothing between 1851 and the 1870s (G2, author)."
+
+[[doc.quote]]
+text = "It was our boys that carried the word to the diggings, and three good horses never got over it."
+first = "24-the-oath.md, who-rode-ahead"
 
 [[doc]]
 id = "recorders-denial-1852"
@@ -1626,9 +1634,9 @@ date = "1852"
 creator = "the district recorders, in a circular of 1852 answering the accession handbill (G2)"
 audience = "the government and the papers"
 agenda = "to keep the recorders' tables out of politics"
-says = "No recorder, clerk or mounted policeman of the districts went through the camps that week, or said what the Director would do."
+says = "Forty-one signatures, each recorder for his own district; printed in the gazette's own type. No recorder, clerk or mounted policeman of the districts went through the camps that week, or said what the Director would do."
 omits = "Who did go; any office but the districts' own."
-credibility = "officers clearing their offices; true, perhaps, of the offices"
+credibility = "officers clearing their offices; true, perhaps, of the offices. The Chronicler trusts it, and the reader may ask who set the type"
 held = "the Republic's records, read in the Thalassia Archive (G2)"
 canon = ["L379", "CR-111 §A0 (no office tells a tall tale)"]
 
@@ -1896,6 +1904,10 @@ credibility = "a party's broadsides; exact about its grievance, false about its 
 held = "the broadside and ephemera boxes, Thalassia Archive; also the Mercantile Library, San Francisco (G2)"
 differs = "Our world's Committee of 1856 printed against a state's officers; Pacifica's prints the Republic's name for him. Never quoted from ours."
 canon = ["L532", "L535", "CR-111 §A3.3"]
+
+[[doc.quote]]
+text = "a combined personal dictatorship"
+first = "29-vigilance.md, the-handbills"
 
 [[doc]]
 id = "sherman-resignation-1856"

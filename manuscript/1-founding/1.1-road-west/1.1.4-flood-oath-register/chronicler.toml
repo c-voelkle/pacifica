@@ -72,6 +72,8 @@ already_dramatized = [
 ]
 silences = ["the-riders-1851"]
 frame = false
-stops_on = "The recorders' circular, which denies it and names no one."
+stops_on = "The recorders' circular, which he trusts for its forty-one names and its good printing."
+hangs_on = "One question on a handbill: WHO PAID THE RIDERS?"
+must_survive = ["the word that went up the rivers", "no paper of 1851 names a rider", "the charge of a claque", "the recorders' denial"]
 exemplars = ["three-fires"]
 note = "C3, decided at G1 (author). Short-form compression (G2 decision 10, author): it weighs witnesses as the three fires did, in 200 words, a breath between the court and the levee. The candidates are groups the reader knows; Broderick stays off the page, as in 1.1.3 (G1). CR-111 §A0: the crowd acts first; no office tells a tall tale. Between the court and the levee, the one silence of the day."

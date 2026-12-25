@@ -60,3 +60,8 @@ The scene numbers below are the Project document's (now chapters, see the table)
 - **Locked:** 01 r19, 02 r20, 03 r19, 04 r19, 05 r19, 06 r19, `locked = 2026-12-15`.
 - **Canon amendment:** `book-agent/revision/CR-108-R5.md`, revision 1, drafted and preflight clean; awaiting the author's approval to integrate.
 - **Integrated** (author, 23:06, "yes integrate and open pr"): `CR-108-R5` into storyline L174, L179, L191, L195, L201, L204, L262 (the flag sentence at the paragraph's end, so the founding settlement's ledger quotes keep their label), L264; the register entry; `approved_change_index.md` synced; `AGENTS.md`'s section line. `preflight.py --integration` 9 of 9.
+
+
+## Change after the lock: the Chronicler, 25 December 2026, 05:47
+
+In `roll-of-deeds` the companies read the roll aloud "to this day", not "in 1922"; in `carsons-letter` the accession card has "gone brown since". Both keep a reader from placing the Chronicler in the 1930s. `locked` keeps its date.

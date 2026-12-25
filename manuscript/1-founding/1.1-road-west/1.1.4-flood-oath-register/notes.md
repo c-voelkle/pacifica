@@ -1417,3 +1417,8 @@ The Chronicler passages of chapter 21 (`the-summer`) are rewritten and approved.
 ## Change after the lock: the Chronicler, 25 December 2026
 
 The Chronicler passages of chapter 21 (`the-summer`), told again as one errand and approved at 05:29 with the author's edits. `locked` keeps its date; the scene records, the finding aid and `style/chronicler_pairs.md` carry the change. Invented details are listed in `outputs/sessions/20261225-chronicler-17-18-21/results.md` and wait for `CR-108-R11` where later sections must honor them.
+
+
+## Change after the lock: the Chronicler, 25 December 2026, 05:47
+
+`who-rode-ahead` (chapter 24) is told again. `the-riders-1851` stays open. `locked` keeps its date.

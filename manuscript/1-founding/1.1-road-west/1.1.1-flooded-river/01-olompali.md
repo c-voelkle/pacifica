@@ -3,7 +3,7 @@ dateline = "Rancho Olompali, Republic of California · 24 June 1846"
 synopsis = """The novel opens cold at Olompali on 24 June 1846. Elias's plan takes the Bears in the orchard; his own run down the open slope costs the lancers, and Cantúa dies bringing Caleb in. The Chronicler files the report that says nothing about why."""
 turn = """Elias learns at the fence what the slope costs as a sum and on the grass what it costs in men; his report leaves the slope out."""
 canon = ["CR-108", "CR-108-R1", "CR-108-R2", "CR-074"]
-draft = "r19"
+draft = "r20"
 locked = 2026-12-15
 +++
 
@@ -41,18 +41,18 @@ They laid the dead in the shade of the adobe, four lancers in their blue jackets
 
 De la Torre came across the yard with his hat in his hand. He looked at Cantúa, and then at the slope, where the grass lay trodden flat in a broad lane from the shelf to the apple trees, and Elias waited for him to say something about the slope. He did not. He said that Monterey would want an account of the action by the first courier, and that Elias would write it, since he wrote a good hand. Elias said that he would. He began it in his head before he had washed his hands, standing by the wall in the sun with the flies already gathering at the lancers' faces, and he got as far as where he had stood.
 
-§ roll-of-deeds · chronicler · 1846/1922
+§ roll-of-deeds · chronicler · 1846
 <!--
-where: San Rafael; the companies' muster of 1922
+where: San Rafael
 present: CT-CHRONICLER
 mentioned: CT-ELIAS, CT-CALEB, Cantúa
 turn: Elias's report leaves out why the lancers came down the grass and is filed, thirty years on, with his Puʻuloa dispatches.
-synopsis: Cantúa is buried at San Rafael, the first name on the Roll of Deeds that the companies still read in 1922, for a wounded man brought in off the open grass, and the day's dead are counted. Elias's report, written with a surveyor's care and one silence, lies in the same box as his Puʻuloa dispatches of thirty years on.
-reveals: culture: the Pacific Companies still read the Roll of Deeds aloud in 1922, Cantúa's name first
+synopsis: Cantúa is buried at San Rafael, the first name on the Roll of Deeds that the companies still read, for a wounded man brought in off the open grass, and the day's dead are counted. Elias's report, written with a surveyor's care and one silence, lies in the same box as his Puʻuloa dispatches of thirty years on.
+reveals: culture: the Pacific Companies still read the Roll of Deeds aloud in the Chronicler's own day, Cantúa's name first
 cites: Elias's report to Monterey, 1846, filed with the Puʻuloa dispatches; the Roll of Deeds
-note: First appearance of the archive, not yet named ('this archive'). The box links Olompali to Puʻuloa (1.3.2).
+note: First appearance of the archive, not yet named ('this archive'). The box links Olompali to Puʻuloa (1.3.2). "To this day" for "in 1922" (author, 25 Dec 2026, 05:47), so that no reader takes 1922 for the Chronicler's present.
 plants: roll-of-deeds, puuloa-box
 status: locked
 -->
 
-*Alférez* Manuel Cantúa was buried the next morning under the oaks at San Rafael. His is the first name on the Roll of Deeds, which the companies still read aloud in 1922, and the deed beside it is a wounded man brought in off the open grass. The Republic lost six dead that day, four lancers and two of Ynitia's men, and nine wounded, Caleb Vance among them; the Bears lost four dead and seven taken, who were marched to Carquinez that night. Elias's report to Monterey is in this archive. It gives the ground, the hour and his own position on the slope with a surveyor's care, and it says nothing at all about why the lancers came down the grass. It is filed in the same box as his dispatches from Puʻuloa, thirty years on.
+*Alférez* Manuel Cantúa was buried the next morning under the oaks at San Rafael. His is the first name on the Roll of Deeds, which the companies still read aloud to this day, and the deed beside it is a wounded man brought in off the open grass. The Republic lost six dead that day, four lancers and two of Ynitia's men, and nine wounded, Caleb Vance among them; the Bears lost four dead and seven taken, who were marched to Carquinez that night. Elias's report to Monterey is in this archive. It gives the ground, the hour and his own position on the slope with a surveyor's care, and it says nothing at all about why the lancers came down the grass. It is filed in the same box as his dispatches from Puʻuloa, thirty years on.

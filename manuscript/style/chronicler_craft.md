@@ -83,7 +83,7 @@ A repertoire, not a checklist. A short passage uses two or three; nothing is owe
 
 ## 6. Review
 
-**The blind reader** (tested 25 December 2026, `outputs/sessions/20261225-blind-reader-test/`). Before the author sees a new passage, two fresh readers each read it unlabeled among six known ones and mark where they begin to skim (`python3 tools/chronicler.py blind <section> <scene>`). It holds up when both rank it above the two replaced versions and above `who-rode-ahead`. If it does not, it is told again once, with the places where they skimmed in hand. Then it goes to the author with the readers' places noted, whichever way they fell. The reader never overrules him: he approved `the-gazette` and `the-summer`, which the same readers put low.
+**The blind reader** (tested 25 December 2026, `outputs/sessions/20261225-blind-reader-test/`). Before the author sees a new passage, two fresh readers each read it unlabeled among six known ones and mark where they begin to skim (`python3 tools/chronicler.py blind <section> <scene>`). It holds up when both rank it above all three replaced versions among the six (`who-rode-ahead`, the middle one, is the hardest to beat). If it does not, it is told again once, with the places where they skimmed in hand. Then it goes to the author with the readers' places noted, whichever way they fell. The reader never overrules him: he approved `the-gazette` and `the-summer`, which the same readers put low.
 
 **Names** at more than about 15 in 100 words are a warning that a passage may be crowded. A lower count proves nothing.
 
