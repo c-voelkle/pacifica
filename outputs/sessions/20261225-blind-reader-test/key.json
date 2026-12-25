@@ -1,0 +1,74 @@
+{
+ "set-1": {
+  "1": "pentecost:new",
+  "2": "the-bridge:old",
+  "3": "five-months:new",
+  "4": "the-opening-managed:old",
+  "5": "different-doors:old",
+  "6": "the-gazette:new",
+  "7": "london-and-washington:new",
+  "8": "the-landlord:kept",
+  "9": "who-rode-ahead:kept",
+  "10": "three-fires:kept",
+  "11": "the-summer:old"
+ },
+ "set-2": {
+  "1": "the-gazette:old",
+  "2": "the-landlord:kept",
+  "3": "london-and-washington:old",
+  "4": "who-rode-ahead:kept",
+  "5": "three-fires:kept",
+  "6": "the-opening-managed:new",
+  "7": "different-doors:new",
+  "8": "the-summer:new",
+  "9": "pentecost:old",
+  "10": "the-bridge:new",
+  "11": "five-months:old"
+ },
+ "set-3": {
+  "1": "pentecost:new",
+  "2": "the-gazette:new",
+  "3": "who-rode-ahead:kept",
+  "4": "different-doors:old",
+  "5": "the-summer:old",
+  "6": "the-opening-managed:old",
+  "7": "three-fires:kept",
+  "8": "london-and-washington:new",
+  "9": "the-bridge:old",
+  "10": "five-months:new",
+  "11": "the-landlord:kept"
+ },
+ "set-4": {
+  "1": "london-and-washington:old",
+  "2": "the-opening-managed:new",
+  "3": "pentecost:old",
+  "4": "five-months:old",
+  "5": "who-rode-ahead:kept",
+  "6": "the-bridge:new",
+  "7": "the-summer:new",
+  "8": "different-doors:new",
+  "9": "the-landlord:kept",
+  "10": "three-fires:kept",
+  "11": "the-gazette:old"
+ },
+ "pairs-1": {
+  "1": "pentecost: A=new B=old",
+  "2": "different-doors: A=new B=old",
+  "3": "five-months: A=new B=old",
+  "4": "the-bridge: A=new B=old",
+  "5": "london-and-washington: A=new B=old",
+  "6": "the-opening-managed: A=new B=old",
+  "7": "the-gazette: A=old B=new",
+  "8": "the-summer: A=old B=new"
+ },
+ "pairs-2": {
+  "1": "pentecost: A=old B=new",
+  "2": "different-doors: A=old B=new",
+  "3": "five-months: A=old B=new",
+  "4": "the-bridge: A=old B=new",
+  "5": "london-and-washington: A=old B=new",
+  "6": "the-opening-managed: A=old B=new",
+  "7": "the-gazette: A=new B=old",
+  "8": "the-summer: A=new B=old"
+ }
+}
