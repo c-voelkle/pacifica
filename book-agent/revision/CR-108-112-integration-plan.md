@@ -632,7 +632,7 @@ In the Confederation run, the Articles' content comes before the ratification. T
 **§10, Fort Garland (`CR-110` K8):** Carson cannot read the convention he carries, and trusts it because it carries the compact's name. This was "the trust", PROPOSED by the drafter in `CR-110`; here it is APPROVED, flagged for the author.
 
 **§12:**
-- In the Party of 1866 (`CR-109` L662): Broderick has known Elias since the fire contracts of 1851; the audit of 1856 cut his repeaters loose and left him his seat.
+- In the Party of 1866 (`CR-109` L662): Broderick has known Elias since the fire contracts of the winter of 1851–52; the audit of 1856 cut his repeaters loose and left him his seat.
 - After San Miguel and Mora (October 1867):
   - Vallejo leaves the presidency in November 1867 and names no successor (`CR-112` D-8);
   - Carson dies at Taos in May 1868, a month after Josefa (`CR-110` T-2).

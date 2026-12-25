@@ -372,3 +372,5 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 - ʻĪʻī is CT-JOHN-PAPA-II in the scene records. In I-4's record, Ogura's particular is "scented oil and an umbrella", because silk belongs to the register's clerk in chapter 26.
 
 **Resume here:** the pull request for this branch, then the brief for I-3 (Charles Peirce, Japan, 1856), then 1.2.1. For 1.2.1: the paid London debt, Kalanimoku's name in his first scene, who proposes the flag and where it is first seen.
+
+**After the integration review (25 December):** three joins wait as suggestions in the G4 copy, and the locked chapters are unchanged until the author accepts them: "And in March you will be there," said Castro (31); "There was more noise by dark" (30); ʻĪʻī "pointed at the first staff and asked the President" (30).
