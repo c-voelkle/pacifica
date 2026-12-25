@@ -89,3 +89,21 @@ The author worked through the r6 Doc between 14:19 and 14:55: his own changes, a
 - **Fresh-context review of revision 1:** two blocking points, ten to fix, six minor; all taken. The two: the draft said when Kumazō died, which the page does not; and it called him the first companion lost, which nothing decides. The review also corrected this log's reading of the voice check: the "and"s are spread through the piece (190 in all) and only densest in the water, at the rail and at the end.
 - **Waiting for the author:** his word for the lock, and D-1 to D-7. With them: `locked` in the chapter, the reader's summary and the ledger, the integration of `CR-049-R1`, the full checks.
 - **Found on the way:** I-3 (Hisa) is locked and has no reader's summary in `manuscript/review/memory/digest/`, and the ledger does not have her scene.
+
+## r8 and the lock (25 December 2026)
+
+- **An outside review of r7 (15:14, forwarded by the author, who asked for its two points as line edits to approve in the Doc).**
+  - **The null sighting:** "The one sail in the south was the fishing boat, going home. A boat full of water carries no sail, and we had steamed away from her all the morning." The review's own line had the south empty, and the fishing boat of noon would still be in sight. That he can see her sail shows that he would have seen the cutter's. "Lay low" was not used, because it is a mast that gives the cutter away. Accepted.
+  - **Akamatsu and Mr. Boole:** the review's line had him not yet at the place where Peirce disagrees. The plus sign is in Boole's chapter II and the classes that would teach him to read *blue and not red* come after it, so he has to be past it. Proposed at the head of the kite paragraph; the author found that it overloaded the flashback, and it stands in the boiler room, just before he reports how he read the flag.
+  - **Left alone:** "looked at all of it, and there was nothing there" in the boiler room. The reader knows better by then, so it reads as fear.
+- **Locked** at r8 on the author's word of 15:26: "With these changes I accept I-4 as ready for lock". `locked = 2026-12-25`; about 4,400 words.
+- **D-1, D-2, D-3, D-4 and D-7** accepted. **D-5** for 1857 alone: later uses of his voice, where his life is not in danger and his wit does not fail, start again from the old bands. **D-6** for I-4; he expects that it will not be the last interchapter to need a waiver.
+- **His wording note on D-4:** "no page says it" describes I-4 and chapter 31 and is no ban, so that a meeting of Akamatsu and Peirce at Carquinez in March 1860 stays OPEN.
+
+## Integration (25 December 2026)
+
+- **`CR-049-R1`** revision 3, approved and integrated: L506 rewritten; L787 and L2397; hidden notes at L494, L447 and L965; "I-4" to "I-3" in the notes on Hisa (L437, L441, the bible and the registry, CR-107, `hisa.md`, `hisa.toml`, `AGENTS.md`); Peirce and Sylvester in the bible and the registry; three new identities (501 to 504); `canon_facts.toml`; `historical_background.md`; notes in CR-049 and CR-107; `peirce.toml`.
+- **Reader memory:** summaries of I-4 and of I-3, which had none, and the ledger extended through both. For the author's one read.
+- **Reading copy:** the Doc https://claude.ai/artifact/MSbJcwk9qzZnuYHaydALJB holds the locked text; its title says r7.
+
+**Resume here:** I-4 is locked and integrated on `manuscript/I-4-peirce-brief`, with no pull request yet. Next in reading order: section 1.2.1, `manuscript/1-founding/1.2-war-of-the-west/1.2.1-two-columns/`.

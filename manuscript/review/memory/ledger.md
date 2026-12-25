@@ -1,9 +1,9 @@
-<!-- The reader ledger, through: 1.1.5 -
+<!-- The reader ledger, through: I-4 -
 Written from the locked reader edition only: what the pages have said, never canon, records or notes. Extended at each section's lock (PROCEDURE.md, Stage 6) and read once by the author. The reviewer of Pass B1 gets it; Pass B2 never does. -->
 
 # The ledger: what the book has said so far
 
-Through chapter 31 (March 1860). Chapters are the reader's.
+Through chapter 31 (March 1860) and the two interchapters after it, I-3 (Edo, June 1858) and I-4 (off Nagasaki, December 1857), which step back in time. Chapters are the reader's.
 
 ## People
 
@@ -44,7 +44,14 @@ Through chapter 31 (March 1860). Chapters are the reader's.
 | Hikozō | Japanese castaway boy in Elias's household; works at Carquinez. | 25 |
 | Frederick Genth | Chemist at Carquinez; "They are not wrong. I made them again." | 26 |
 | William Sherman | San Francisco banker; the four conditions; refused to command; Inspector-General (1857), who will not take an army into the United States. Ellen, his wife, counts sheets. | 29 |
-| Uehara Hisa | A woman's name at the foot of a report from Kagoshima (1857). The page has not said that she is the glassmaker's daughter, or the interpreter at Edo. | 30 (named) |
+| Uehara Hisa | A woman's name at the foot of a report from Kagoshima (1857, ch. 30). In I-3 she tells it herself: glassmaker's daughter of Kagoshima, taught English by Manjirō, lent in secret by the lord of Satsuma to interpret for Elias at Edo, passing for a woman of Naha; the assays in the mint were her idea; laid the sixth fire. | 30 (named); I-3 |
+| Gonji, Sugita, Ogura | The furnace man, the finance office's man and the mint's man at the shogunate's gold mint. | I-3 |
+| Charles Peirce | From Massachusetts, eighteen in December 1857; left Harvard College; the Calculation Office's youngest computer; at Nagasaki since February 1857. Boastful, quick; wrong by nearly a third about the Japanese hour. Has not answered a letter from his father. | I-4 |
+| Akamatsu | Fifteen (seventeen as they count); taught Dutch at Edo; pupil of the naval school; reads Mr. Boole in the evenings; reads the blue flag rightly; counted the eleven minutes. | I-4 |
+| Mr. van Kattendyke | Dutch lieutenant commanding the naval school's ship; a temper he can be watched not losing; "I told him both hands." | I-4 |
+| Captain Katsu | First of the Japanese officers at the school; took the cutter farther than he was allowed and says so before the whole ship. | I-4 |
+| Kumazō of Honjima | Sailor of the cutter; found dead in the last light with a rice tub in his lap. | I-4 |
+| Mr. Sylvester | Mathematician; refused a degree at Cambridge because he was a Jew; professor at Carquinez; "Come and be told." | I-4 |
 | David Kalākaua, Lydia Kamakaʻeha | The suitor the king chose; his sister, Victoria's friend. | 30 |
 | Modesta Castro | Castro's wife. | 31 |
 | Sergeant Ortega | Olompali lancer; failed by half a carat; "I was at Olompali." | 18 |
@@ -80,6 +87,9 @@ Through chapter 31 (March 1860). Chapters are the reader's.
 | Confederation of Pacifica (California and Hawaii) | Named by Vallejo for the ocean; no flag of its own on the day. Signed at Honolulu 31 July 1856; a Council at Monterey with half the chairs Hawaii's; in war or grave danger a Protector for a year, once both governments say yes; in his year the ship need not leave. |
 | Treaty with Japan (1858) | Coin by assay; a mixed court under a Japanese president until a day in 1870; no missionaries by treaty; each side teaches the other. |
 | The eighteen treaties (1851) | Homelands never sold; goods never spirits; Native witnesses; road and flume leases at a royalty into each nation's Land Fund account. Only the Upper Mokelumne copy has the leave clause. |
+| The Calculation Office | At Carquinez; its computers do sums for others; gives a fellowship to Japan; an account begins with the names (I-4). |
+| The naval school at Nagasaki | Kept by the Dutch navy for the shogun; the steamer *Japan*; the only town in the country that would have Peirce (I-4). |
+| The shogunate's mint, Edo | Where a koban's gold is shown to cost four pieces of silver there and twelve abroad (I-3). |
 | Assay office, Clay Street | Kohler's examination; ingots stamped F. D. Kohler. |
 | Carquinez | Elias's grant on the south shore; boatyard, powder works, assay furnace; Caleb built there. |
 | Sacramento | The mission house on the fort road (the crooked rail); the flood of January 1850; the oath square; the levee. |
@@ -105,17 +115,26 @@ Through chapter 31 (March 1860). Chapters are the reader's.
 | Kalama Island | Given up by the king in autumn 1858 on Elias's advice; claimed by Americans who sailed on the Republic's license; he promises Victoria to get it back. |
 | Elias's private sheets | Written since the first winter in Sacramento, shown to no one: no one may make an officer give a false account, "not I" (ch. 26). |
 | *Pua Hau ʻo Maleka* | Victoria's song for Elias, which refused David. |
+| The bar on Elias's fingers | Two fingers burned on the mint's iron slide, saving a cup that held the officials' silver; he said only "from the furnace" (I-3; ch. 31). |
+| Elias's book of the assays | To be printed; the sixth fire is credited to "the mission's interpreter", at her wish (I-3). |
+| Mr. Boole | Peirce's copy, left behind by Sylvester; Kumazō's name and the hour on its blank last leaf, in two scripts (I-4). |
+| Peirce's new pencil | Put away in Akamatsu's sleeve, and not given back on the page (I-4). |
+| Blue without red | A signal nobody had agreed on: not seen, and north (I-4). |
 | The chant of 31 July 1856 | Elias understood one word, *rain*. |
 
-## Who knows what (end of chapter 31)
+## Who knows what (end of chapter 31, with I-3 and I-4)
 
 | Secret or fact | Knows | Does not know |
 |---|---|---|
 | Abigail's child by Elias | Abigail, Caleb (told at the gate), Henry Pruett | Elias |
 | Abigail's marriage to Pruett | Everyone concerned; Caleb told Elias (October 1851) | — |
 | That the advice on Kalama Island was Elias's, and the license the Republic's | Elias, Victoria (December 1858) | Alexander, as far as the page has shown |
-| Whose hand wrote the English of the Kagoshima report | Hikozō and Elias read the name | That she was at Edo is not said |
+| Whose hand wrote the English of the Kagoshima report | Hikozō and Elias read the name | The reader knows from I-3 that she was the interpreter at Edo; Elias can say a line of her report by heart |
 | Runners from the Satsuma residence at Edo | The watcher, who asked "On whose errand?" | No answer was written |
+| Whose fire the sixth was | Hisa, Elias, Gonji | Ogura, who praised the foreigner's |
+| That the interpreter spoke a word of Kagoshima | Hisa, Elias, Gonji; what the man at the door made of it is not said | Sugita and Ogura, who heard a foreign word |
+| Whose silver Elias's burn saved | Elias, Hisa | The officials were told it was from the furnace |
+| How long before the boats came Kumazō died, and what the eleven minutes cost | Nobody; Peirce asked how long a pipe is, and no one answered | — |
 | The Mokelumne find before the decree | Elias, Caleb, Quiroz, Tumu; Pico, Castro, Alvarado; Vallejo (told 1848) | Larkin (suspects), Sutter (until the decree) |
 | Elias's point-blank shot at Olompali | Caleb; a Bear prisoner (the stare); Sutter's men's story, Jessie Frémont (unnamed American) | Not in Elias's report |
 | Who spread the word before the oath day | Nobody named | — |

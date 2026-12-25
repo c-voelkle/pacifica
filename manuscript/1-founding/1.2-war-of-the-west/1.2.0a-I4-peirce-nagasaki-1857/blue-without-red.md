@@ -5,23 +5,24 @@ turn = """He signals the truth, that he has not seen them and that they are nort
 canon = ["CR-049", "CR-107"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one day, no listener, no knowledge after 4 December 1857; not a document the Chronicler holds. Dutch and English are quoted, Japanese is reported (peirce.md)."
-draft = "r7"
+draft = "r8"
+locked = 2026-12-25
 +++
 
 § blue-without-red · peirce · 1857-12
 <!--
 where: the steamer *Japan*, at sea between Nagasaki and the Gotō islands; the air above her; the school's cutter, at dusk
-present: CT-CHARLES-PEIRCE, Akamatsu Daizaburō, Willem Huyssen van Kattendyke, Katsu Rintarō, the kite maker (thumbs crossed with string scars), the dead sailor Kumazō (a rice tub still in his lap)
+present: CT-CHARLES-PEIRCE, CT-AKAMATSU-DAIZABURO, CT-HUYSSEN-VAN-KATTENDYKE, CT-KATSU-RINTARO, the kite maker (thumbs crossed with string scars), the dead sailor Kumazō (a rice tub still in his lap)
 mentioned: CT-JAMES-SYLVESTER, George Boole, his father
 turn: He signals the truth, that he has not seen them and that they are north, and the ship keeps north.
 synopsis: In December 1857 the naval school's cutter is overdue after a northerly gale, and the steamer *Japan* is searching south for her. Charles Peirce, eighteen, the Calculation Office's youngest computer, argues from a knot that she is holed and has stayed in the north, and goes up under a kite to look. He sees empty water. He shows the flag for north without the flag for seen, and holds it out while the kite's own glass-coated line saws through the loops his chair hangs by. They find the cutter at dusk with one man dead. He asks the man's name, and how long ago, and nobody can give him a number.
 reveals: science: a conjecture gets its trial before anyone believes it, and the boy who made it is the weight on the rope
 weight: set-piece
-target: 2700
+target: 4350
 unsaid: what the subtraction comes to. He begins it (eleven minutes, a pipe) and does not finish; nobody says that he is to blame, and nobody says that thirteen men are alive because of him
 plants: blue-without-red, the-right-fortnight
 note: `blue-without-red` pays off in 1908 (the challenge evening); `the-right-fortnight` in 1867. The pencil answers chapter 31's `kanrin-maru`. The day is Friday, 4 December 1857. Length waived for this unit (author, 25 December 2026; notes.md).
-status: drafted
+status: locked
 -->
 
 Akamatsu and I were undressing on the coal of the steamer *Japan*, in December, in a north wind, with half the crew looking on, because there were fourteen men to be looked for and the lighter of us was to go up under the kite to do it. We both intended to be the lighter. My boots were off already, and my coat; on the coat lay my watch, a new pencil, and a letter from my father that I had not answered. I had kept Mr. Boole in my shirt, all pound and a half of him, and had almost forgotten him; I took him out, put him on top of the rest, and got back onto the scale. The wind went through my shirt as if I had taken that off too. The beam stood exactly at Akamatsu's mark. I did not like the look of it; a beam ought to tremble. I felt along it to the pivot, which was packed with wet dust, and flicked it with my fingernail. It swung, then came to rest below the mark.
@@ -114,7 +115,7 @@ Then I looked for the cutter, beginning in the north and going along a piece at 
 
 I did not see them. I saw all the water there was to see, and I did not see them.
 
-I had the red in one hand and the blue in the other, and I did not want to look down. The two together would have kept her north. I had both arms half up. But then I should have had to say where, and they would have looked there, and I had not seen a cutter anywhere. I got the red down inside my shirt, where Mr. Boole had been, and held out the blue. I could see all their faces turned up to it.
+I had the red in one hand and the blue in the other, and I did not want to look down. The two together would have kept her north. I had both arms half up. But then I should have had to say where, and they would have looked there, and I had not seen a cutter anywhere. The one sail in the south was the fishing boat, going home. A boat full of water carries no sail, and we had steamed away from her all the morning. I got the red down inside my shirt, where Mr. Boole had been, and held out the blue. I could see all their faces turned up to it.
 
 Then the ship put her stern down and the hauling line jerked. The chair rose a little, and caught, and hung crooked. She did it again, harder, and first one loop and then the other came over the knot with a bump that I felt in my teeth. The knot had been as big as my fist when I tried the loops on it, but there had been no kite pulling on it then, and nobody in the chair.
 
@@ -132,7 +133,7 @@ There was a boat, and people's feet. Then there was the deck. My heels were drum
 
 They had had to cut the kite away. The kite maker stood at the rail and watched it go south, with his line hanging from it, until it was too small to see. Then he held up his thumbs to me again, across the deck, and this time I looked at them.
 
-They put me below by the boilers to thaw, where I was in everybody's way. When my hands came back they hurt so much that I cried, out loud, with my mouth open, and the stokers left off work to look. Akamatsu sat on the coal with Mr. Boole on his knee for a desk.
+They put me below by the boilers to thaw, where I was in everybody's way. When my hands came back they hurt so much that I cried, out loud, with my mouth open, and the stokers left off work to look. Akamatsu sat on the coal with Mr. Boole on his knee for a desk. He had been reading him in the evenings, with a Dutch dictionary, and had got past the plus sign without a word; I was still waiting for one.
 
 "He asked me what blue was," he said. "I said that it was not in the terms. I said, Peirce does not see them, and he says north. He said, 'No red?' I said no red. He looked at you through the telescope for a long time. He said, 'I told him both hands.' Then he asked for steam, and had them wind you in."
 

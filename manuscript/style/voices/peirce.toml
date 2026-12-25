@@ -1,7 +1,10 @@
 # Charles Sanders Peirce in the point-of-view layer: I-4 (off Nagasaki, December 1857), first person, aged
 # eighteen. Built 25 December 2026; accepted by the author the same day with the sheet, peirce.md.
 # The bands sit between his letters to pupils of 1887 (mean 18.9) and his college prose of 1857-58 (24-26,
-# written to be marked), and are to be reset on the locked I-4. The interchapter of 1908 sets its own.
+# written to be marked). APPROVED for 1857 (author, 25 December 2026, 15:26, CR-049-R1 D-5): two of them were reset on
+# the locked I-4, "and" from 22-38 and "I, me, my" from 30-60. That is for this day alone, when his life is in
+# danger and his wit fails him. Anywhere else his voice starts again from 22-38 and 30-60, and the interchapter
+# of 1908 sets its own on its draft.
 name = "Charles Sanders Peirce"
 layer = "pov"
 person = "first"
@@ -24,8 +27,8 @@ Never: a term he coined later, Kant beyond a passing joke, a sea simile, three n
 "share_sent_under_8w_%" = [15, 32]
 "semicolons_per_1k" = [3, 10]
 "dashes_per_1k" = [0, 0]
-"and_per_1k" = [22, 38]
-"i_me_my_per_1k" = [30, 60]
+"and_per_1k" = [22, 45]
+"i_me_my_per_1k" = [30, 63]
 
 [corpus]
 # Letters to pupils, 1887 (Writings 6) / college themes, 1857 / "Think Again!", 1858 (Writings 1); measured on scanned text
