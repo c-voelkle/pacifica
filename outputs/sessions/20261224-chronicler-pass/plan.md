@@ -39,4 +39,4 @@ Answer to the review of all 24 passages (24 December 2026). Nothing in the manus
 
 ## Notes for CR-108-R11
 
-- **The Strasbourg school** (chapter 11; author, 25 December). The Chronicler was trained in it and takes a charter from its names. Harry Bresslau held the Strasbourg chair of history from 1890; in our world the French expelled him on 1 December 1918. In Pacifica the armistice line keeps the French army out (CR-043) and he works there until his death in 1926. That the school reads the names first is invented.
+- **The Strasbourg school** (chapter 11; author, 25 December). The Chronicler reads a charter as this school does, from the names up. Invented. Bresslau, 1870 and 1919 came out again: too far from a passage about who signs.
