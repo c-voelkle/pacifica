@@ -198,11 +198,19 @@ date = "1847/1848"
 creator = "Jessie Benton Frémont"
 audience = "herself, as a record of letters sent"
 agenda = "to keep copies of what she sent, in the months she was defending her husband"
-says = "Her copy of Carson's letter; that she asked Vallejo to testify and gave him Carson's letter for Elias."
+says = "On one leaf, from one evening of June 1847: the end of a long letter to Benton with the phrase for the defense, and Carson's letter in the same ink. In December a letter to her sister on Vallejo's call. Her copy of Carson's letter; that she asked Vallejo to testify and gave him Carson's letter for Elias."
 omits = ""
 credibility = ""
 held = "Thalassia Archive, with her papers"
 canon = ["CR-110"]
+
+[[doc.quote]]
+text = "a renegade dragoon"
+first = "14-queretaro.md, london-and-washington (Jessie to Benton, June 1847)"
+
+[[doc.quote]]
+text = "General Vallejo was all courtesy. I said I had supposed that a gentleman who had been so long at the fort would have something to tell the court, and he considered, and said that the beef was very good."
+first = "14-queretaro.md, london-and-washington (Jessie to her sister, December 1847)"
 
 [[doc]]
 id = "spurlock-interview-1880s"
@@ -681,13 +689,21 @@ kind = "petition"
 standing = "in-world"
 date = "1846-08-20"
 creator = "the Olompali families"
-audience = "the government at Monterey"
+audience = "José Castro, Comandante General"
 agenda = "to ask why the men taken at Olompali were handed back to Frémont"
-says = ""
+says = "They ask why the prisoners were handed back to Frémont, and what was obtained for it. Castro's reply, filed with it, is all condolence."
 omits = ""
 credibility = ""
 held = "Thalassia Archive, with Castro's reply"
 canon = ["CR-108"]
+
+[[doc.quote]]
+text = "Don Guadalupe is at home in Sonoma"
+first = "12-the-gate.md, five-months"
+
+[[doc.quote]]
+text = "We have buried our sons, and we beg the Señor Comandante General to tell us what was obtained for us."
+first = "12-the-gate.md, five-months"
 
 [[doc]]
 id = "andres-pico-san-pasqual-report"
@@ -1103,7 +1119,7 @@ date = "1848-12/"
 creator = "the harbor master at San Francisco"
 audience = "the Republic"
 agenda = "to register every vessel and passenger, each beside the number of his paper (no paper, no license)"
-says = "First page: eleven vessels, every passenger by name, origin and destination, each beside the number of his paper."
+says = "The numbering of the papers runs on from this volume without a break to the Chronicler's own, which has ten digits. First page: eleven vessels, every passenger by name, origin and destination, each beside the number of his paper."
 omits = ""
 credibility = "workaday"
 held = "Thalassia Archive: the first volume on a shelf that runs the length of a wall"
@@ -1124,6 +1140,14 @@ omits = ""
 credibility = ""
 held = ""
 canon = ["L293"]
+
+[[doc.quote]]
+text = "Thos. Hurley, landsman, five feet six, red hair, much freckled."
+first = "16-sutters-fort.md, the-opening-managed (the commodore)"
+
+[[doc.quote]]
+text = "and have seen a number of persons with red hair, none of whom gave the name of Hurley."
+first = "16-sutters-fort.md, the-opening-managed (a sheriff, November 1848)"
 
 [[doc]]
 id = "naturalization-act-1849"
@@ -1248,7 +1272,7 @@ date = "1849-11/1849-12"
 creator = "the Mines office; the Spanish leading matter unsigned (G2 decision 6)"
 audience = "the public, in two languages"
 agenda = "to print what the Republic took from the miners and who they are"
-says = "The same tables in both languages: each county's receipts and spending; the names of the men who filed, under the Tuolumne resolution at the head of the first list, with the mover's name printed in full; one line on the Director's pledge returned uncalled. Different leading matter: in English the claim, the court and the date of the vote; in Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar. Neither is false. Over the tables, in both editions, the name of the Director, Elias Thorne (G4 1a). In English the leading matter is how a claim is entered, when the circuit court sits and the year a newcomer votes (G4 1b)."
+says = "The same tables in both languages: each county's receipts and spending; the names of the men who filed, under the Tuolumne resolution at the head of the first list, with the mover's name printed in full; one line on the Director's pledge returned uncalled, near the foot of both editions. Different leading matter: in English the claim, the court and the date of the vote; in Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar. Neither is false. Over the tables, in both editions, the name of the Director, Elias Thorne (G4 1a). In English the leading matter is how a claim is entered, when the circuit court sits and the year a newcomer votes (G4 1b)."
 omits = "Any portrait of the Director, the name 'the Assayer', and any account of Olompali, Providencia or the find beyond the record."
 credibility = "the office's own account; its figures are the Republic's books"
 held = "a bound run of the gazette, both languages, in the Thalassia Archive (G2 decision 2, author, 18 December 2026)"
@@ -1380,12 +1404,16 @@ date = "1850-06/1850-08"
 creator = "the accession men, printed at San Francisco, their town, not the government's (G2)"
 audience = "American voters in the camps and the towns"
 agenda = "to keep the state-secrets charge alive after the committee had heard it answered"
-says = "The charge reprinted from the committee's minutes: the Director's claims carry the priority of April 1848, six months before the decree, and the find was kept from the public that long."
+says = "Wiley Fentress reading out the Director's titles, and his charge, reprinted from the committee's minutes: the Director's claims carry the priority of April 1848, six months before the decree, and the find was kept from the public that long."
 omits = "The Director's three-part answer and Castro's, the finding of no law broken, and the pledge of the claims behind London's first coupon."
 credibility = "a party paper; its quotation from the minutes is exact and its selection is not"
 held = "the Thalassia Archive's bound run of pamphlets (G2)"
 canon = ["L309", "L353", "L356", "CR-109 A2"]
 note = "Printed title (G2, author): A Statement of Facts Relating to the Mines and Their Director, with Extracts from the Minutes. \"Extracts\" is the period's phrase and signals the selection before the Chronicler names it."
+
+[[doc.quote]]
+text = "the Director of Mines registered his claims on the secrets of the state"
+first = "21-sonora.md, the-summer (Wiley Fentress's charge, from the committee's minutes)"
 
 [[doc]]
 id = "occupancy-act-1850"
@@ -1594,9 +1622,13 @@ audience = "a friend in the camps (G2)"
 agenda = "to explain why the American members, having sounded the Director first, voted for Vallejo"
 says = "The members asked the Director first; he declined and named Vallejo, saying that a President the newcomers can accept must not also hold the purse."
 omits = "What the members would have done had he accepted."
-credibility = "a member's own account, written to justify his vote; the Director's reason is reported, not quoted"
+credibility = "a member's own account, written to justify his vote; the Director's reason is the member's report of it, not the Director's words"
 held = "(Stage 3)"
 canon = ["L361"]
+
+[[doc.quote]]
+text = "and he would not have it, saying that a man who keeps the royalty ought not to be President too, and that the newcomers would accept Vallejo."
+first = "21-sonora.md, the-summer"
 
 [[doc]]
 id = "vallejo-later-papers"

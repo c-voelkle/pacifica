@@ -1,6 +1,6 @@
 # The Chronicler in 1.1: plan for a revision pass
 
-Answer to the review of all 24 passages (24 December 2026). Nothing in the manuscript has changed.
+Answer to the review of all 24 passages (24 December 2026). The eight rewritten passages were approved on 25 December 2026, 04:41, and are in the manuscript; `r2/` holds them as inserted.
 
 ## What holds and what does not
 

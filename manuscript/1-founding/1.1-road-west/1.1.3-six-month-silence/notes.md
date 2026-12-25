@@ -816,3 +816,8 @@ The lock waits for the author's sheet.
 ## Change after the lock: chapter 18 r7 (author, 25 December 2026, 04:37)
 
 The move to Sacramento leaves the Chronicler's gazette passage and is told in `eli`: "The Assembly had voted the government upriver from Monterey, and it had been a fortnight in Sacramento, in a frame house that let in the wind at every board." `locked` stays 2026-12-21. No canon change. The rest of the gazette passage waits for the Chronicler pass (`outputs/sessions/20261224-chronicler-pass/`).
+
+
+## Change after the lock: the Chronicler pass (author, 25 December 2026, 04:41)
+
+The Chronicler passages of chapters 13 (`the-bridge`), 14 (`london-and-washington`), 16 (`the-opening-managed`) and 18 (`the-gazette`) are rewritten and approved. No other scene changes, and `locked` keeps its date. The scene records carry the new `build` and `cites`; the new in-world wording is in the finding aid. What later sections must honor waits for `CR-108-R11` (`outputs/sessions/20261224-chronicler-pass/plan.md`).

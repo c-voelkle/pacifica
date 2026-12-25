@@ -1407,3 +1407,8 @@ The G4 doc carries every change: the reader edition, the Chronicler tab's gloss,
   - to 1.1.5: the amendment becomes `CR-108-R10` (`CR-108-R9` went to chapter 18's relock, 21 December 2026); the Treaty of Monterey and the underweight coin open it (G1 Q8); the open threads `occupancy-instalments` (1852), `manjiros-passage` (the Satsuma channel and Hisa), `lot-friendship` (Honolulu), and later `charge-afterlife` and `the-assayer` (1856) and `mounted-police` (from 1854). Elias sails for Honolulu in June 1851 with leave until the autumn.
 
 **Resume here:** I-2 and section 1.1.5 start at Stage 1 (brief → G1).
+
+
+## Change after the lock: the Chronicler pass (author, 25 December 2026, 04:41)
+
+The Chronicler passages of chapter 21 (`the-summer`) are rewritten and approved. No other scene changes, and `locked` keeps its date. The scene records carry the new `build` and `cites`; the new in-world wording is in the finding aid. What later sections must honor waits for `CR-108-R11` (`outputs/sessions/20261224-chronicler-pass/plan.md`).
