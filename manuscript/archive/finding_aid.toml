@@ -1156,7 +1156,7 @@ aliases = ["the Naturalization Act of 1849", "the Naturalization Act"]
 kind = "law"
 standing = "in-world"
 date = "1849-spring"
-creator = "the Assembly of 1849 (the old electorate's)"
+creator = "the Assembly of 1849 (the old electorate's); signed by President Pico"
 audience = "every man with a landing paper"
 agenda = "The old electorate settles citizenship on the founding's terms while it still holds the Assembly: Mexican law had no color line, the first President's family had African ancestry, and the Southern men who would want a bar cannot vote until 1851."
 says = "Citizenship after two years' residence from the landing paper, a declaration and a civil oath before a circuit court; no religious test, no color bar; the vote to male citizens of twenty-one; its last article guarantees churches, lodges, fire companies, mutual societies and private schools the choice of their members."
@@ -1208,11 +1208,31 @@ date = "1849"
 creator = "the post's clerk"
 audience = "the Republic"
 agenda = "No paper, no license: a newcomer by land takes his landing paper at the first station, and his residence counts from it."
-says = "Frémont's party of Sonoran miners with their papers; his own entry beside theirs, a landing paper and nothing more."
+says = "Frémont's party of Sonoran miners with their papers; entered in the order they came, Frémont ninth, with a landing paper and nothing more."
 omits = "Any first paper for citizenship, never filed in his name."
 credibility = "workaday"
 held = ""
 canon = ["L317"]
+
+[[doc]]
+id = "bondholders-agent-report-may-1849"
+title = "the bondholders' agent's report of May 1849"
+aliases = ["the bondholders' agent's report", "the agent's next report"]
+kind = "report"
+standing = "in-world"
+date = "1849-05"
+creator = "the bondholders' agent at Monterey"
+audience = "the bondholders' committee in London"
+agenda = "to show the committee that the July coupon is covered"
+says = "A claim entered in a district book is a title; the Director's are entered, and he has accepted them against the coupon."
+omits = "The rest of the Mining Law: the gold is the state's, and the quartz lodes are for citizens."
+credibility = "a careful man reporting to his principals; exact on what he gives"
+held = "the committee's papers, London"
+canon = ["CR-109 A1.5"]
+
+[[doc.quote]]
+text = "By the Mining Law a claim entered in a district book is a title, and may be sold, mortgaged, inherited or pledged. The Director's are entered. I have accepted them."
+first = "17-the-coupon.md, the-landlord (broken there by \"it runs\")"
 
 [[doc]]
 id = "mariposa-claim-books"
@@ -1224,11 +1244,15 @@ date = "1849"
 creator = "the district recorder"
 audience = "the Republic and the circuit court"
 agenda = "to enter each claim in a day, numbered, so that a jumped claim goes back to the man on the book, whatever his language or flag"
-says = "His Sonorans' placer claims in their own names; the quartz lodes entered by men who had sworn the oath he would not."
+says = "In June 1849 Frémont's steward brings the deed and asks for the quartz in the Colonel's name; the recorder's daybook, kept with the books, has two lines on it. His Sonorans' placer claims in their own names; the quartz lodes entered by men who had sworn the oath he would not."
 omits = ""
 credibility = "workaday"
 held = ""
 canon = ["L317"]
+
+[[doc.quote]]
+text = "Asked was the Colonel a citizen. Of the United States, he said."
+first = "17-the-coupon.md, the-landlord (the recorder's daybook, June 1849)"
 
 [[doc]]
 id = "fremont-rent-book"
@@ -1275,7 +1299,7 @@ agenda = "to print what the Republic took from the miners and who they are"
 says = "The same tables in both languages: each county's receipts and spending; the names of the men who filed, under the Tuolumne resolution at the head of the first list, with the mover's name printed in full; one line on the Director's pledge returned uncalled, near the foot of both editions. Different leading matter: in English the claim, the court and the date of the vote; in Spanish the titles confirmed, the Sonora road and the law that kept a man on his bar. Neither is false. Over the tables, in both editions, the name of the Director, Elias Thorne (G4 1a). In English the leading matter is how a claim is entered, when the circuit court sits and the year a newcomer votes (G4 1b)."
 omits = "Any portrait of the Director, the name 'the Assayer', and any account of Olompali, Providencia or the find beyond the record."
 credibility = "the office's own account; its figures are the Republic's books"
-held = "a bound run of the gazette, both languages, in the Thalassia Archive (G2 decision 2, author, 18 December 2026)"
+held = "a single copy of the English edition, sent home to Ohio by a miner who put an ink cross beside his name in the third column ('This is me.'); a bound run of the gazette, both languages, in the Thalassia Archive (G2 decision 2, author, 18 December 2026)"
 canon = ["L325", "L334", "CR-109 A1.9 (D-25, D-33, D-36)"]
 
 [[doc.quote]]
@@ -1288,7 +1312,11 @@ first = "not yet printed; the Spanish edition's wording of the pledge line (G2 d
 
 [[doc.quote]]
 text = "Resolved, That as the Republic prints what it has taken from us, it print also who we are: every man who has paid."
-first = "not yet printed; the Tuolumne resolution as the first number prints it (G2 decision 7)"
+first = "18-the-window.md, the-gazette, prints only \"print also who we are\"; the rest is not yet printed (G2 decision 7)"
+
+[[doc.quote]]
+text = "This is me."
+first = "18-the-window.md, the-gazette (a miner's hand, in the margin of the Ohio copy)"
 
 [[doc]]
 id = "tuolumne-resolution-1849"

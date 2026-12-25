@@ -1,6 +1,6 @@
-# Eight Chronicler passages, before and after
+# Chronicler passages, before and after
 
-The author read all eight on 25 December 2026 and called each "a significant improvement over the original". They are the model for later passages: a drafting packet carries two of them (`pairs` on the card, or two chosen by length), each with the version it replaced and what changed. `tools/chronicler.py` takes the new version from the chapter, so only the old one is kept here.
+The author read all eight on 25 December 2026 and called each "a significant improvement over the original". `the-landlord` and a second telling of `the-gazette` joined them the same day. They are the model for later passages: a drafting packet carries two of them (`pairs` on the card, or two chosen by length), each with the version it replaced and what changed. `tools/chronicler.py` takes the new version from the chapter, so only the old one is kept here.
 
 **What they teach is the step from the first text to the second.** Their devices are used up. A letter with a joke in it, a man asked for by the color of his hair, a line buried between a fever and a mule: a later passage finds its own.
 
@@ -89,9 +89,9 @@ The squadron's correspondence for the same weeks is about something else. Sailor
 
 ## the-gazette
 
-- **Hangs on:** the name the gazette gives him, after the scene in which the queue gave him another.
-- **What changed:** The analysis ("There is no portrait", "The paper says nothing of") becomes one closing sentence.
-- **The author:** The author moved the government's journey to Sacramento into the next scene: "this line might be better in one of the narrative chapters". A fact with nothing to do in the passage may belong to someone who can live it.
+- **Hangs on:** one copy of the paper, sent home to Ohio by a man who marked his own name in it.
+- **What changed:** Told twice. The first retelling kept the shape of the old one, and the blind readers still skimmed the table of contents. The second asks who held the paper, and the contents become what two families could read.
+- **The author:** of the second, "18 and 17 are good". From the first he had moved the government's journey to Sacramento into the next scene: "this line might be better in one of the narrative chapters".
 
 ### Before
 
@@ -113,3 +113,19 @@ The election fell between the two, in September. By the letter of one American m
 Pico's rancheros, in the south, asked why the Republic's money should stay with a northerner's godson, Alvarado's. Pico, who was leaving the presidency to Vallejo, gave the south its reason in a letter to his brother Andrés: the Director had no country of his own to favor, and a treasurer with no region is safer than a rival with one.
 
 Vallejo was inaugurated that autumn, and his later papers say that he knew he had been asked second. Whatever grievance he had, he kept, so far as they show, as his own.
+
+## the-landlord
+
+- **Hangs on:** one man's name in three clerks' books.
+- **What changed:** The laws came first, clause by clause, and Frémont after them. Now each clause arrives when it stops him: at the crossing, at the recorder's counter, at the license station.
+- **The author:** "18 and 17 are good."
+
+### Before
+
+Whether they were good for July was a thing the Assembly had settled that spring. The Mining Law makes a claim entered in a district book a title, to be sold, mortgaged, inherited, or pledged. It keeps the gold under the ground for the state, as the Ordinances of 1783 had, and takes five percent at the assay office. The gravels are open to any man who registers a claim and, if he is not yet a citizen, pays a license besides, and the license follows residence, not flag: two dollars a month for a man six months on the landing register, four for the seasonal man and the newcomer. The quartz lodes it keeps for citizens, as the Ordinances had kept them for subjects.
+
+The citizens are the Naturalization Act's business. A foreigner becomes one after two years' residence from his landing paper, a declaration and a civil oath, and the Act asks his religion nowhere and his color nowhere. The Assembly that passed it was still the old electorate's. Mexican law had known no color line, though Spain's had: its census of 1790, counting settlers by casta, entered the grandmother of the Republic's own President, Pío Pico, as *mulata*. The Act's last article guarantees every church, lodge, fire company, mutual society and private school the right to choose its own members, so that the Republic was color-blind in its law and sorted in its clubs from the same afternoon.
+
+Frémont had begun the same year in the snow of the San Juan Mountains, at the wreck of his fourth expedition. In January he came down to Taos and Carson took him in. Carson's account, dictated years later, says little of the visit. In the spring Frémont came on into the Republic by the Gila road with a party of Sonoran miners, and the clerk at the Colorado crossing entered them all, and him beside them. His entry is a landing paper, nothing more. He never filed a first paper, and no paper I have found says why.
+
+He still held the surface of the ten leagues at Las Mariposas that Alvarado had sold him through Larkin. The district claim books that summer enter his Sonorans' placers in their own names and the quartz lodes in the names of men who had sworn the oath he would not. His steward kept a rent book, forty pages by the end of the year, of dues for surface, water, timber and mill sites, claim by claim. The license station's book has him too, in a long column of newcomers, against a few placer claims of his own at four dollars a month.

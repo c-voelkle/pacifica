@@ -6,7 +6,7 @@ canon = ["CR-022", "CR-034", "CR-071", "CR-094", "CR-097", "CR-108", "CR-109", "
 mode = "mixed"
 mode_note = "The ride, the window and the street are Elias's; between them the Chronicler gives the gazette, the record that carries Elias's name to Abigail."
 locked = 2026-12-21
-draft = "r7"
+draft = "r8"
 +++
 
 § lots-ride · elias · 1849-10
@@ -170,20 +170,20 @@ turn: The Republic prints its accounts, its miners' names and the Director's, an
 synopsis: The Mines office prints its first quarterly gazette in English and Spanish, each county's receipts and spending and the names of the men who filed, under the Tuolumne resolution Elias took on the creek flat, printed at the head of the list, with the Director's name among the officers. One line reports the Director's pledge returned uncalled. The camps put an earlier man's coat on him, each crowd its own, and he corrects none of them.
 reveals: culture: the Republic prints its accounts and its miners' names in two languages, under different front pages, and no portrait
 cites: the gazette's first number, English and Spanish; the Tuolumne resolution
-build: Enters on the gazette's own name for him, over the tables. Particulars: the resolution; the two front pages; the one line on the pledge, in both editions. Ends on the name it leaves out.
+build: Enters on the gazette's own name for him, over the tables. Then one copy, sent home to Ohio by a man who marked his own name in it. The two front pages are what two families could read; the one line on the pledge is in both. Ends on the name both leave out.
 unsaid: the legend
 weight: bridge
 kind: bridge
-target: 180
+target: 240
 pays-off: coupon-pledge, tuolumne-motion
 plants: first-number
-note: Author's trim: about 180 words; Brigham Young's coin and the war-damages act off the page. L325, L334, L341. The gazette prints no account of Olompali, Providencia or the find beyond the record. Drafted 18 December 2026 (r1, about 200 words) on the record sheet's recommendations, pending the author's seven decisions: the government's old press at Monterey, going upriver; the pledge line as recommended (English only, quoted); each crowd's coat in one clause as talk; the office unsigned; the mover's name printed in full but not given. r6 (author, 21 Dec 2026, 12:17): the Sonora road glossed as "the road up from Sonora by the Gila and its post at the Colorado crossing" (chapter 17; L334 unchanged). r7 (author, 25 Dec 2026, 04:37): the move to Sacramento cut; it is told in `eli`. Chronicler pass (author, 25 Dec 2026, 04:41): rewritten whole and approved; `outputs/sessions/20261224-chronicler-pass/`.
+note: Author's trim: about 180 words; Brigham Young's coin and the war-damages act off the page. L325, L334, L341. The gazette prints no account of Olompali, Providencia or the find beyond the record. Drafted 18 December 2026 (r1, about 200 words) on the record sheet's recommendations, pending the author's seven decisions: the government's old press at Monterey, going upriver; the pledge line as recommended (English only, quoted); each crowd's coat in one clause as talk; the office unsigned; the mover's name printed in full but not given. r6 (author, 21 Dec 2026, 12:17): the Sonora road glossed as "the road up from Sonora by the Gila and its post at the Colorado crossing" (chapter 17; L334 unchanged). r7 (author, 25 Dec 2026, 04:37): the move to Sacramento cut; it is told in `eli`. Chronicler pass (author, 25 Dec 2026, 04:41): rewritten whole and approved; `outputs/sessions/20261224-chronicler-pass/`. Told again (author, 25 Dec 2026, 05:10: "18 and 17 are good"); `outputs/sessions/20261225-chronicler-17-18-21/`.
 status: locked
 -->
 
-The Mines office's gazette, whose first number came off the government's old press at Monterey that November, calls him Elias Thorne, Director, over the tables, in an English edition and a Spanish one. The tables are the same in both: each county's receipts and what it spent, and the names of the men who had paid, and at the head of the first list the resolution moved at Woods Creek, with the mover's name spelled out in full.
+The Mines office's gazette, whose first number came off the government's old press at Monterey that November, calls him Elias Thorne, Director. The name stands over the tables, in an English edition and a Spanish one, and under it are each county's receipts and what it spent, and then, in small type, the names of the men who had paid. The miners had asked for those. The resolution moved at Woods Creek, that the Republic should "print also who we are," stands at the head of the list, with the mover's name spelled out in full.
 
-On the front pages an American could read how a claim is entered and the year a newcomer votes, and a Sonoran which titles were confirmed, how the road ran up by the Gila, and what law kept a man on his bar. Near the foot of both it is reported that "the pledge of his own registered claims that the Director lodged against the coupon of 1 July has been returned to him uncalled." It leaves out what the queue had begun to call him.
+The copy I use was sent home to Ohio, folded small enough to go in a letter. In the third column a man has put an ink cross beside his name, and in the margin he has written, "This is me." His people could learn from the front page how a claim is entered and the year a newcomer votes. The Spanish edition has a front page of its own, and there a family in Sonora could read which titles were confirmed, how the road ran up by the Gila, and what law kept a man on his bar. Near the foot of both it is reported that "the pledge of his own registered claims that the Director lodged against the coupon of 1 July has been returned to him uncalled." Both leave out what the queue had begun to call him.
 
 § eli · elias · 1849-12
 <!--
