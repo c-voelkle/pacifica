@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 123 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 124 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2171,6 +2171,28 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Whether Victoria ever learns more of the burn than that it was from a furnace (A4).
 - What the watcher concluded (A3).
 - Who signed the Shimoda agreement of 1855 for Japan (older than this CR).
+
+### CR-049-R1 — Interchapter I-4: Peirce goes up under a kite off Nagasaki, blue without red, and Kumazō of Honjima (1855–1857)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Sylvester leaves Boole's Laws of Thought at Benjamin Peirce's house in October 1855; Charles sends twelve pages against the plus sign and comes west in the spring of 1856, having read Boole before he joins the Office (A1, D-1; L506). The 'or' of 1863 means 'or both', which Boole refused (L787).
+- He wins the fellowship over two columns of weights for castings made in Japan: the sums are good, the pounds are not the same pound; he is told not to ask where they were made (A2; L506).
+- In February 1857 he proves that the Japanese hour is two of ours and by June is wrong by nearly a third (A3; L506, L1129).
+- 4 December 1857: the naval school's cutter is missing; he goes up under a kite, sees nobody and shows blue without red, not seen and north; the steamer keeps north and finds her at dusk (A4; L506, L494).
+- One sailor dies, Kumazō of Honjima; whether the eleven minutes the ship lay stopped for Peirce cost him his life is never settled by any later scene, voice or document (A5, D-3).
+- Peirce keeps the Boole with Kumazō's name in it; Akamatsu keeps the pencil and is the engineer of chapter 31; neither I-4 nor chapter 31 says so, and a later page may (A6, D-4; L447).
+- Akamatsu Daizaburō, Willem Huyssen van Kattendyke and Katsu Rintarō are registered (A7).
+- Hisa is I-3 and closes Movement 1.1; Peirce is I-4 and opens Movement 1.2 (A8; CR-107).
+- The fellowship runs 1856–1858, at Nagasaki (D-2, D-7; L506).
+- peirce.toml is approved for 1857 alone (D-5). The length waiver, about 4,400 words, is for I-4; later interchapters ask for their own (D-6).
+
+**Still open:**
+- Whether Peirce and Akamatsu meet at Carquinez in March 1860 (Section C).
+- The day Peirce comes home in 1858, and what he says.
+- The month Akamatsu reached Nagasaki, and his duty on the Kanrin Maru.
+- Whether Kumazō's name matches a real man on the Shiwaku rolls.
+- Peirce's months between the autumn of 1856 and February 1857.
 
 ### Author-approved editorial safeguards
 

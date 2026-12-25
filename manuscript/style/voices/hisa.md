@@ -1,6 +1,6 @@
 # Uehara Hisa: her voice
 
-The voice sheet for Uehara Hisa (`CT-UEHARA-HISA`): her **spoken English** in I-4 and wherever others hear her, and her **first-person narration** in I-4 (Edo, 1858), I-9 (Kagoshima, 1877) and I-17 (Honolulu, 1907). The measured targets are in `hisa.toml`, which `voice_check.py` reads. Built 23 December 2026 at the author's request and **approved by him the same day** (14:29), after one outside review. The measured bands are approved for 1858 on the locked I-4 (`CR-108-R12` D-2); I-9 and I-17 recalibrate on their own drafts.
+The voice sheet for Uehara Hisa (`CT-UEHARA-HISA`): her **spoken English** in I-3 and wherever others hear her, and her **first-person narration** in I-3 (Edo, 1858), I-9 (Kagoshima, 1877) and I-17 (Honolulu, 1907). The measured targets are in `hisa.toml`, which `voice_check.py` reads. Built 23 December 2026 at the author's request and **approved by him the same day** (14:29), after one outside review. The measured bands are approved for 1858 on the locked I-3 (`CR-108-R12` D-2); I-9 and I-17 recalibrate on their own drafts.
 
 Decided by the author on 23 December 2026: first person; what she speaks and what she thinks are two languages; a flaw on the scale of a deadly sin, which she never admits to herself or the reader; Kiyoshi grows up knowing whose son he is; envy, in the form of the name on the thing; the leaves put back in 1877; Kiyoshi told at six, and more than once; quotation marks for English only. Anything still marked *(proposed)* is open.
 
@@ -81,7 +81,7 @@ A reader who misses the gap loses nothing. A reader who catches it has her whole
 - The word *envy*, its synonyms, and any scene of recognition stay off the page. No one accuses her: not Elias, not Kiyoshi, not Victoria, not the Chronicler.
 - She never says that she minded. She never says that she did not mind, either, more than once in the three.
 - The `unsaid` lines, for the three records:
-  - I-4: that she minded whose fire it was said to be.
+  - I-3: that she minded whose fire it was said to be.
   - I-9: that there was time, and that she put the leaves back.
   - I-17: that her son learned from her to want it.
 - The reviewer checks for leaks, and then checks the opposite: can an attentive reader find the gap from the page alone?
@@ -136,17 +136,17 @@ The last is the sin in her speech: the name is missing, and she has seen that it
 For scenes in other points of view, where she has a line or two and no inner life.
 
 - **Elias, 1858.** He has known of her since Manjirō's letter of about 1853, and knows her name from the Satsuma channel (CR-099 A), while the shogunate takes her for a hire from Naha. **He hears Manjirō in her English:** *slack*, *cunning*, *short weight*, the verdict before the reason. It is the first thing between them, and neither remarks on it for long.
-- **1.1.5 never hears her.** It has her on paper three times: Manjirō's letter of 1853, her own report of 1857, and the watcher's report of 1858 (`the-edo-report`), which gives her no name and never says that the interpreter is a woman. Elias has no scene at Edo. What the watcher saw and could not explain, I-4 explains; it does not replay it.
+- **1.1.5 never hears her.** It has her on paper three times: Manjirō's letter of 1853, her own report of 1857, and the watcher's report of 1858 (`the-edo-report`), which gives her no name and never says that the interpreter is a woman. Elias has no scene at Edo. What the watcher saw and could not explain, I-3 explains; it does not replay it.
 - **Pacifica, 1888–1907.** To the works and the town she is the glass mistress. "Mrs. Uehara" is a courtesy, and she lets it stand *(proposed)*. She does not raise her voice over a shop floor. One sentence, if one sentence mends it. She answers what she was asked, and a careful listener hears that there was more.
 - **Quotation marks** in these scenes follow the book's ordinary practice (§6).
 
 ## 6. Register B: her narration
 
 - **It is her own language, put into plain English,** and so it is more fluent than her speech. No accent, no filler, no "honorable". Whaler and shop words stay in her mouth, not in her head.
-- **Quotation marks mean English was spoken.** The reader always knows which language is in the room without being told. I-4 moves between the two, I-9 has almost no quotation marks, and I-17 has the most.
+- **Quotation marks mean English was spoken.** The reader always knows which language is in the room without being told. I-3 moves between the two, I-9 has almost no quotation marks, and I-17 has the most.
     - Japanese is **reported speech**, with tense and person shifted: he asked what was in the bundles; he said that I should have brought the clothes. It is never a line of direct speech with its marks taken off. "He said" may come in the middle or at the end, so that a page of it does not march.
     - English is quoted, not reported.
-    - I-9 has one short line of English in quotation marks, to remind a reader who last met her at I-4. It could be Kiyoshi's, if the brief brings him to her on deck: English is what the two of them can speak there and not be followed.
+    - I-9 has one short line of English in quotation marks, to remind a reader who last met her at I-3. It could be Kiyoshi's, if the brief brings him to her on deck: English is what the two of them can speak there and not be followed.
     - **This belongs to her three interchapters only.** In Elias's, Victoria's, Kiyoshi's and everyone else's scenes, translated speech keeps its ordinary quotation marks.
 - **The performed Japanese is reported, never imitated.** In Edo she has three: Satsuma at home, the Edo speech she had from the Edo glassmaker in her father's shop, and the bad Japanese a woman from Naha is expected to speak. She tells us which she used.
 - **English words are objects.** In italics, turned over once, put down:
@@ -253,11 +253,11 @@ Measured with `voice_check.py`'s own function, with two measures added for her: 
 | Hisa, the tests together | 700 | 13.0 | 0% | 24.1% | 27.1 | 0.0 | 34.4 | 7.8% |
 
 - The targets are set on Manjirō for length, and away from Jessie and Abigail on "and" and "I". Measured as Hisa, Jessie's locked text misses seven of the eleven targets and Abigail's misses five. The targets in the first plan let Abigail through on all six of theirs.
-- **Where each age sits in the band:** I-4 in the middle, a mean of about 13–16. I-9 near the floor, 12–14. I-17 toward the ceiling, 15–18, where three long sentences in seventy are expected and allowed.
+- **Where each age sits in the band:** I-3 in the middle, a mean of about 13–16. I-9 near the floor, 12–14. I-17 toward the ceiling, 15–18, where three long sentences in seventy are expected and allowed.
 - Her sentence length is close to Caleb's (13–17). Person, eye and subject keep those two apart, not the numbers.
 - When a passage misses a band, the passage is rewritten and the band stays. That is how the passives in §3 were found: the first 1907 test had "I" at 78 per 1,000. A redraft of the 1877 test ran to 58 on "and", which is Abigail, and was cut to 27.
-- **The ceiling on "I, me, my" is close.** The tests together stand just under it. I-4's first draft will show whether 35 holds in a scene with this much talk or wants 36 or 37 (author, 23 December); it is not touched before then, and it is moved for the whole of I-4 or not at all.
-- The tests are short and mine. The bands are approved for 1858 on the locked I-4; I-9 and I-17 recalibrate on their own drafts.
+- **The ceiling on "I, me, my" is close.** The tests together stand just under it. I-3's first draft will show whether 35 holds in a scene with this much talk or wants 36 or 37 (author, 23 December); it is not touched before then, and it is moved for the whole of I-3 or not at all.
+- The tests are short and mine. The bands are approved for 1858 on the locked I-3; I-9 and I-17 recalibrate on their own drafts.
 
 ## 9. Decided, and carried on
 
@@ -270,7 +270,7 @@ Measured with `voice_check.py`'s own function, with two measures added for her: 
 
 Points 2 and 3 are new to canon. Each goes into the amendment filed at the lock of the interchapter that uses it, I-9 and I-17.
 
-**Carried to I-4's brief** (`1.1.5b-I4-hisa-edo-1858/brief.md`): the heading, the mint, its men and a woman at the furnace, the parting of the koban's gold from its silver, the split of June 1858 with 1.1.5.
+**Carried to I-3's brief** (`1.1.5a-I3-hisa-edo-1858/brief.md`): the heading, the mint, its men and a woman at the furnace, the parting of the koban's gold from its silver, the split of June 1858 with 1.1.5.
 
 **Carried to I-9's brief:** when the town burned; whether Kiyoshi is on deck; the loose Monterey leaves, which are invented. From 1872 to 1877 he is at Mare Island with his grandfather, so the last five years of leaves are the scholarship and her own keep, and not a boy's shoes (author, 23 December; CR-099 D).
 

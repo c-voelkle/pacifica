@@ -3299,3 +3299,24 @@ aliases = ["John Papa ʻĪʻī"]
 born = 1800
 died = 1870
 source = "CR-108-R11"
+
+[[person]]
+id = "CT-AKAMATSU-DAIZABURO"
+aliases = ["Akamatsu Daizaburō", "Akamatsu Noriyoshi"]
+born = 1841
+died = 1920
+source = "CR-049-R1"
+
+[[person]]
+id = "CT-HUYSSEN-VAN-KATTENDYKE"
+aliases = ["Willem Huyssen van Kattendyke", "Huyssen van Kattendyke"]
+born = 1816
+died = 1866
+source = "CR-049-R1"
+
+[[person]]
+id = "CT-KATSU-RINTARO"
+aliases = ["Katsu Rintarō", "Katsu Kaishū"]
+born = 1823
+died = 1899
+source = "CR-049-R1"
