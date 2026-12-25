@@ -4,7 +4,7 @@ synopsis = """A Japanese watcher's report records the Californian mission at Edo
 turn = """He has both oceans now, and across each of them something he cannot say."""
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
-draft = "r14"
+draft = "r15"
 locked = 2026-12-25
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
@@ -184,7 +184,7 @@ It made him cough, and it went on for some time, and in the doorway at the back 
 
 "No," said Castro. "I never asked it either. I thought it better manners." In the doorway the beads clicked, once.
 
-"And you will be there."
+"And in March you will be there," said Castro.
 
 "If the Council's up."
 

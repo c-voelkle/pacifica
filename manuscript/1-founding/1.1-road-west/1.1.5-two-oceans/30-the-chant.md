@@ -4,7 +4,7 @@ synopsis = """At Honolulu Elias signs the Confederation after the President and 
 turn = """He is given the one chair, and the one person he cannot be given sings that she has chosen him, and still cannot have him."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
-draft = "r14"
+draft = "r15"
 locked = 2026-12-25
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
@@ -34,9 +34,9 @@ He had signed a good many papers in that room by now, and knew the table, and wh
 
 "Is that all?" said Lot, behind him. "I thought there would be a noise."
 
-There was one at noon, out on the plain, where the English admiral had done it. There were two staffs, and ʻĪʻī had gone out the day before and had them measured, so that neither should be the taller. The king's flag went up on the one, with the English colors in its corner, which the consul looked at as a man looks at his own hat on somebody else, and the red star went up on the other, and the guns on Punchbowl gave each of them twenty-one. Nobody had been able to say what ought to go up on a third, and so there was no third. When the smoke had blown off, ʻĪʻī asked the President, in Hawaiian and in front of everybody, whose flag that was. Victoria put it into English. "The king's," said Vallejo; and then he saw what was wanted, and took off his hat, and said it again so that they could hear him at the back of the crowd.
+There was one at noon, out on the plain, where the English admiral had done it. There were two staffs, and ʻĪʻī had gone out the day before and had them measured, so that neither should be the taller. The king's flag went up on the one, with the English colors in its corner, which the consul looked at as a man looks at his own hat on somebody else, and the red star went up on the other, and the guns on Punchbowl gave each of them twenty-one. Nobody had been able to say what ought to go up on a third, and so there was no third. When the smoke had blown off, ʻĪʻī pointed at the first staff and asked the President, in Hawaiian and in front of everybody, whose flag that was. Victoria put it into English. "The king's," said Vallejo; and then he saw what was wanted, and took off his hat, and said it again so that they could hear him at the back of the crowd.
 
-There was more by dark. They dined in the long room with the doors thrown open, at the table of the new queen, Emma, whom the king had married in June. Lot proposed the architect of the Confederation. He did it in two languages, and there was a part in the Hawaiian that made the old chiefs hammer on the table and that nobody would translate, though Elias heard a horse in it. Then they were all on their feet, down both sides, and looking at him.
+There was more noise by dark. They dined in the long room with the doors thrown open, at the table of the new queen, Emma, whom the king had married in June. Lot proposed the architect of the Confederation. He did it in two languages, and there was a part in the Hawaiian that made the old chiefs hammer on the table and that nobody would translate, though Elias heard a horse in it. Then they were all on their feet, down both sides, and looking at him.
 
 He got up with the glass in his hand. He had known since the soup that it would come, and he knew what he would do with it.
 

@@ -371,6 +371,8 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 - CR-108-R11 integrated at revision 6. `manuscript/I-4-brief` (PR #116) is merged into this branch, so that the two pull requests cannot conflict; `hisas-name` now stands in I-4's `pays-off`.
 - ʻĪʻī is CT-JOHN-PAPA-II in the scene records. In I-4's record, Ogura's particular is "scented oil and an umbrella", because silk belongs to the register's clerk in chapter 26.
 
-**Resume here:** the pull request for this branch, then the brief for I-3 (Charles Peirce, Japan, 1856), then 1.2.1. For 1.2.1: the paid London debt, Kalanimoku's name in his first scene, who proposes the flag and where it is first seen.
+**Resume here:** the brief for I-3 (Charles Peirce, Japan, 1856), then 1.2.1. For 1.2.1: the paid London debt, Kalanimoku's name in his first scene, who proposes the flag and where it is first seen.
 
 **After the integration review (25 December):** three joins wait as suggestions in the G4 copy, and the locked chapters are unchanged until the author accepts them: "And in March you will be there," said Castro (31); "There was more noise by dark" (30); ʻĪʻī "pointed at the first staff and asked the President" (30).
+
+**07:40, the author:** "I approve your edits. Please add them to the pr then merge 116 and 117." The three joins are in chapters 30 and 31 (r15); both stay locked at 25 December.
