@@ -4,7 +4,7 @@ synopsis = """A Japanese watcher's report records the Californian mission at Edo
 turn = """He has both oceans now, and across each of them something he cannot say."""
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
-draft = "r12"
+draft = "r13"
 locked = 2026-12-25
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
@@ -29,7 +29,7 @@ status: locked
 
 "Hour of the Dog, light rain, new ink." The man who wrote that was a watcher of the shogunate's inspectorate, set in the spring of 1858 over the lodging of the Californian mission at Edo. He began every entry so, with the hour, the weather and the state of his ink. I read him in a diplomatic transcript, some hundreds of entries long. He gives the mission's names in the order of their going through the gate, and the dishes that were sent back, and in a hand that the transcriber calls small and without character he sets down what everyone said, or that he had not been near enough to hear it.
 
-The Confederation had sent its Chancellor in person for a treaty of its own, and it was a bad season to be seen talking to one. The American, Harris, was pressing for his, with the news of British and French fleets in China behind him. The minister who had gone up to Kyoto for the Emperor's leave to sign it came back in the first days of June without it, and three days later Ii Naosuke was made Tairō, chief minister over all the rest, and from about that week the watcher's entries get shorter. He stops saying that he did not hear and says that nothing was said.
+Pacifica had sent its Chancellor in person for a treaty of its own, and it was a bad season to be seen talking to one. The American, Harris, was pressing for his, with the news of British and French fleets in China behind him. The minister who had gone up to Kyoto for the Emperor's leave to sign it came back in the first days of June without it, and three days later Ii Naosuke was made Tairō, chief minister over all the rest, and from about that week the watcher's entries get shorter. He stops saying that he did not hear and says that nothing was said.
 
 The matter between the two governments was coin. In Japan five parts of silver bought one of gold, and nearly everywhere else it took fifteen, so that any foreigner who might change his dollars weight for weight could carry the country's gold off in a season and be paid for doing it. The mission said so, with figures, and the shogunate's officials, who did not believe the figures, answered with memoranda in Dutch, that being the language which both sides had somebody to read. The Chancellor would not answer the memoranda. He asked instead for the use of the mint's own furnace, after dark, and that the mint's own men should do the weighing.
 

@@ -4,7 +4,7 @@ synopsis = """At Honolulu Elias signs the Confederation after the President and 
 turn = """He is given the one chair, and the one person he cannot be given sings that she has chosen him, and still cannot have him."""
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
-draft = "r12"
+draft = "r13"
 locked = 2026-12-25
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
@@ -27,6 +27,8 @@ status: locked
 -->
 
 Vallejo's name was still wet when the pen came to Elias, and he waited for it to dry, because there was not much room under the flourish.
+
+So he read the top of the sheet, where the name was. *The Confederation of Pacifica*, it said, in English and in Spanish, and in Hawaiian as near as the Hawaiian could come to it. They had drawn up all the rest of it without one. Neither country would go under the other's name, and Mr. Wyllie had offered a list, most of it Greek, and it was the President who had come ashore with this. He was the man who had written out for the Assembly where each of California's counties got its name, and he had tried this one on Elias at the ship's rail. It was the ocean's. The first captain to sail across it had called it the peaceful sea, said Vallejo, because in three months he did not meet one storm. Victoria had wished to know whose Pacifica would be. "Nobody's, Your Highness. That is the merit of it," said the President, and she had looked out at it, over the harbor, and said that there were people living in it; and then that it would do.
 
 He had signed a good many papers in that room by now, and knew the table, and which of its legs was short. The king had signed first and then Victoria, who wrote her whole name out as she did everything, without hurry and to the end, and then Robert Wyllie, and after them the President, who had come out in the same ship as Elias less than a month after Benicia, and left Pablo de la Guerra in his chair. The British consul stood by with his seal to say that he had watched them do it. It was the last day of July, and thirteen years to the day since an English admiral had hauled down his own country's flag in Honolulu and given these people their islands back. Outside on the grass they had begun to cheer already, on the strength of a rumor. Elias wrote his name small, and under it, because the form asked for it, what he was, and gave the pen to the clerk.
 

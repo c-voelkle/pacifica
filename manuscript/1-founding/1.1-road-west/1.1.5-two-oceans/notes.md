@@ -350,3 +350,12 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 **Resume here:** the author's decisions on CR-108-R11, then its integration and a PR to `main`. After 1.1.5 come I-3, I-4 (locked on its own branch) and section 1.2.1.
 
 **06:34, after the lock:** a review of the reader summary (pasted by the author) found that the locked chapters never use the name Pacifica and never say who chose it. Canon gives the name (L549) and no author. Put to the author as CR-108-R11 D-6, with two suggestions in the G4 reading copy: a paragraph after the first of `the-toast` (chapter 30), and "Pacifica had sent its Chancellor" in `the-edo-report` (chapter 31). The chapters are unchanged until the author accepts. The summary and the ledger are corrected from the pages.
+
+**06:42, the author:** "I approve both suggestions, however I think it would be inauspicious to tie the name up with the fact that people starved on the mission." The sentence on the starving crew is out; the rest is in chapter 30 (`the-toast`, r13) and chapter 31 (`the-edo-report`, r13), both still locked at 25 December. CR-108-R11 A16 and D-6; the summary and the ledger carry the name.
+
+**Open questions put to the author at his request (06:42).** Facts the pages raise and neither they nor canon answer:
+1. **The flag.** ʻĪʻī wants 31 July "so that these people would have to say aloud whose flag it was" (chapter 29). Chapter 30 shows no flag that day. Canon has "the Confederation's flag" by 1870 (L925) and never describes it; California's is Alvarado's red star on white.
+2. **The wedding's rite.** Elias was baptized a Catholic in 1845 (chapter 9) and marries before a Protestant pastor (chapter 31). Neither canon nor the page remarks on it.
+3. **The London debt.** Paid off in 1859 by canon (L486). The coupons run through chapters 14, 17, 18, 20 and 24, and the pages reach March 1860 without saying so.
+4. **The son's name.** Kalanimoku (CR-098), born March 1860. The pages say only "a boy".
+5. **I-3.** CR-110 D-23 leaves open how Peirce's interchapter earns its place. L506 puts the autumn journey to Nagasaki in canon and leaves its dangers OPEN; his coming west in the spring is PROPOSED. No chapter has named the Calculation Office.
