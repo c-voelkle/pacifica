@@ -1,0 +1,51 @@
+# Uehara Hisa in the point-of-view layer: I-4 (Edo, 1858), I-9 (Kagoshima, 1877), I-17 (Honolulu, 1907),
+# first-person interchapters. Built 23 December 2026 at the author's request, revised on an outside review and
+# approved by him the same day (14:29). The bands are APPROVED for 1858 (author,
+# 23 December 2026, 23:24, CR-108-R12 D-2): the locked I-4 (3,017 words) sits inside every one. I-9 and I-17
+# recalibrate on their own drafts. The voice sheet, with sources,
+# her spoken English, the register tests and the rules for the sin, is hisa.md beside this file.
+# Sentence length is set on Nakahama Manjiro's own English (his letter to Captain Whitfield, Guam, 12 March 1847,
+# 572 words); "and" and "I" are set away from the locked I-1 and I-2, neither of which passes these targets.
+# Where each age sits: I-4 mid-band (mean about 13-16), I-9 near the floor (12-14), I-17 toward the ceiling (15-18).
+# i_me_my_per_1k and sent_opening_i_% need the two measures added to voice_check.py with this file; both are
+# taken on the narration only, with quoted speech cut out.
+name = "Uehara Hisa"
+layer = "pov"
+person = "first"
+character = "CT-UEHARA-HISA"
+profile = """First person, past tense, told from inside the day: no listener, no knowledge after the heading's date (the house rule for interchapters).
+
+The narration is her own language in plain English, more fluent than her speech. Quotation marks mean that English was spoken; Japanese is true reported speech, tense and person shifted (her three interchapters only; other scenes keep the ordinary practice). English words appear as objects, in italics, turned over once: two or three in 1858, one in 1877, none in 1907.
+
+What her eye goes to first: the flaw in the thing, then the person in the room who knows and has not been asked, then whose name is on it. She is a carrier, and says what she leaves behind. Under strain she gets more exact, not busier. She tells time by what is getting ready: charcoal, tide, cooling glass. Dry, and does not wait for the laugh.
+
+What she never admits: envy. She covets the name on the thing. Once in each interchapter there is a gap she does not declare, with both halves on the page and not put together. Where she is at fault she leaves the sentence, and the grammar goes passive. The word and its synonyms never appear, and nobody accuses her.
+
+How her sentences move: short to middling, few joints. Not Jessie's "for" and "although", nor Abigail's chain of "and". No dashes. "I" sees and says, does not feel, and seldom opens a sentence. 1858 quick and amused, 1877 driest and shortest, 1907 with room in it.
+
+Never: Edo courtesies, blossoms, filler Japanese, broken English, speeches on what women may do, craft as a figure of speech, Elias's words of reckoning, "ledger" (she says the books), Abigail's idiom or closing verdicts."""
+
+[targets]
+"sent_len_mean" = [12, 18]
+"share_sent_over_40w_%" = [0, 5]
+"share_sent_under_8w_%" = [18, 35]
+"semicolons_per_1k" = [0, 2]
+"dashes_per_1k" = [0, 0]
+"and_per_1k" = [20, 34]
+"but_per_1k" = [0, 6]
+"seemed_perhaps_per_1k" = [0, 1.5]
+"elias_words_per_1k" = [0, 0]
+"i_me_my_per_1k" = [15, 35]
+"sent_opening_i_%" = [0, 14]
+
+[corpus]
+# Manjiro's letter, 1847 / Jarves, main text / Jessie's I-1 (locked) / Abigail's I-2 (locked) / the register tests
+sent_len_mean = [14.0, 29.2, 22.7, 19.0, 13.0]
+"share_sent_over_40w_%" = [2.4, 20.4, 11.0, 4.1, 0.0]
+"share_sent_under_8w_%" = [24.4, 4.3, 15.1, 14.9, 24.1]
+semicolons_per_1k = [1.7, 7.0, 0.6, 0.0, 0.0]
+dashes_per_1k = [1.7, 2.4, 6.0, 0.0, 0.0]
+and_per_1k = [40.2, 32.8, 34.5, 43.3, 27.1]
+but_per_1k = [7.0, 3.7, 5.4, 0.0, 0.0]
+i_me_my_per_1k = [80.4, 0.1, 39.1, 52.3, 34.4]
+"sent_opening_i_%" = [29.3, 0.0, 21.7, 22.7, 7.8]

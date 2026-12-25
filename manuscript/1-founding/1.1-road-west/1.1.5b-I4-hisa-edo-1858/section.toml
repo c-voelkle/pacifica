@@ -1,13 +1,15 @@
 # I-4 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
-# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+# headed by place and date, one non-Core POV. Brief passed G1 on 23 December 2026 (15:16); drafted the same day; locked 23 December 2026 at r7 (23:10; canon amendment CR-108-R12), relocked 24 December at r9 and again at r11 (11:39) and r12 (16:18). Length waived for this unit to about 3,300 words (notes.md).
 kind = "interchapter"
 title = "Uehara Hisa"
-heading = "Satsuma's Edo residence, 1858"
-when = "1858"
+heading = "Edo, June 1858"
+when = "1858-06"
 person = "CT-UEHARA-HISA"
 voices = ["hisa"]
-chapters = []
+chapters = ["the-koban"]
+synopsis = """On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the mint's furnace, over a fire laid by the Californian mission's interpreter. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire, and Hisa passes it on without the foreigner. Then Mr. Thorne holds out the pen for her name, and she has him write "the mission's interpreter"."""
+turn = """The shogunate's men read the gap aloud for themselves, and she alters one thing in carrying it: whose fire it was."""
 outline_after = "1.1.5"
 aspect = "Technology: Shūseikan glass and night assays — Japanese metallurgy meeting Pacifica's assay article; Manjirō's English."
 plan = "Kiyoshi's origin with the affair off-page; the reader carries the secret Victoria learns in 1881."
-plan_source = "macro outline Rev 4 (11 December 2026)"
+plan_source = "macro outline Rev 4 (11 December 2026); heading and date corrected with the author, 23 December 2026"
