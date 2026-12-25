@@ -5,6 +5,7 @@ turn = """He has both oceans now, and across each of them something he cannot sa
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
 draft = "r12"
+locked = 2026-12-25
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
 
@@ -23,7 +24,7 @@ target: 500
 pays-off: hisas-name
 note: C7, forensic (brief §8; G1 Q16). L441, L443, L445; CR-088; CR-099. The springboard for I-4 (G1, *Preparing I-4*): the walls and the watchers felt before Hisa speaks. Manjirō is kept from the talks (L441). The marginal query is the Satsuma runners (outline review): the late hours would point at the affair. Stage 3: the genre (a *metsuke*'s report or a *bugyō*'s memorandum; the *fusetsugaki* proper were the Dutch reports) and the mint (the *Kinza*). Forensic: at least two witnesses (the report and the treaty's text). The report gives the interpreter only as entered, hired at Naha, and never names her (fourth outside review): the link to `rincon-hill` is the reader's, exact English with no missionary in it against hired at Naha and the Satsuma runners, and I-4 keeps her name.
 cites: the watcher's report; the Treaty of Edo; Harris's treaty
-status: drafted
+status: locked
 -->
 
 "Hour of the Dog, light rain, new ink." The man who wrote that was a watcher of the shogunate's inspectorate, set in the spring of 1858 over the lodging of the Californian mission at Edo. He began every entry so, with the hour, the weather and the state of his ink. I read him in a diplomatic transcript, some hundreds of entries long. He gives the mission's names in the order of their going through the gate, and the dishes that were sent back, and in a hand that the transcriber calls small and without character he sets down what everyone said, or that he had not been near enough to hear it.
@@ -51,7 +52,7 @@ weight: scene
 target: 450
 pays-off: american-river-farm
 note: L424, L426, L579; CR-075. Split from the rain at Nuʻuanu at G2 (fourth outside review): the crowded church and the wet silence are two places and two times, and the break doubles the contrast. The chiefess is a walk-on. The Rev. Ephraim W. Clark, Kawaiahaʻo's kahu 1848–63, reads the rite in Hawaiian (R8, confirmed). Liliʻuokalani, her aikāne, is at her elbow, unexplained (author, 22 December, on the outside review). Stage 3: the wedding's day.
-status: drafted
+status: locked
 -->
 
 The old woman on the aisle was counting Victoria's lands under her breath, and Victoria, going by on her brother's arm, slowed so that she might finish Kauaʻi.
@@ -94,7 +95,7 @@ weight: set-piece
 target: 600
 plants: kalama-promise
 note: L579; CR-075. "What she answers is never reported" (CR-075): the scene stops before it. After I-4 the reader knows what he did not tell her; the scene must not lean on it: his candor is exact and quiet, and the irony is the reader's. Stage 3 (research.md): an unnamed house of the Kamehamehas' in the upper valley, so no historical house is borrowed; the old Pali road drops to the Koʻolau side; the rain comes over the pali on the trades.
-status: drafted
+status: locked
 -->
 
 The rain came over the edge of the pali from below, straight up, and struck Victoria under the chin.
@@ -158,7 +159,7 @@ unsaid: what Elias owes him
 weight: scene
 target: 650
 note: L602 governs; CR-112 §A3's sample ("How deep was the Pájaro?" / "To the hub" / "I was never yours") is superseded by it; §A7.1. The ford is the lower ford of the Pájaro, crossed at dusk in 1844 with the water at the hub, and checked by a rider at first light (1.1.2 `la-brea`). Castro bears no grudge (author, 9 December). The ford closes here (G1 Q12). The answer is grounded in fact: he had crossed the ford himself at dusk, so he would have taken the rider back and shown him the bend (recommended; fourth outside review). Never "gone anyway": that is Reuben forcing the Arkansas for a note (1.1.1 `the-crossing`). Stage 4 writes the line, and CR-108-R11 records it. G2 question: the skeleton's line "How deep was the Pájaro?" / "To the hub" opens the exchange and snaps back to `la-brea`, then L602's question follows; "I was never yours" yields to L602's reason (recommended; the fourth outside review agrees). Modesta is named in L602; a walk-on with no ID unless she recurs. Stage 3: the house; the date of death.
-status: drafted
+status: locked
 -->
 
 "Marcus Vance," said Castro, before Elias had got his hat off. "There. Now you need not spend an hour coming round to it by way of my health."
@@ -233,7 +234,7 @@ weight: scene
 target: 600
 pays-off: manjiros-passage
 note: L447, L450 (PROPOSED, CR-034); the birth of Kalanimoku in March 1860. G1 Q18: Elias at San Francisco, not at Honolulu for the birth; a whereabouts pin and a line in CR-108-R11. One day, some days after the landing, so the scene needs no jump of time and the birth is said on the page (fourth outside review); the landing comes in a clause. The Kiyoshi guard: he has known of Kiyoshi since 1859 (CR-099 §C), so there is no "first son" or "his son" in his head; the mate says *a son*, and his thoughts stay on the boy and the wharf. Silas is unknown to him. The two oceans are the reader's to see. Stage 3: the ship's arrival (17 March 1860), the engineers' visit to the works, the packets from Honolulu that month, and the day of the birth, which must fall early enough in March for the packet. The engineer and the mate are walk-ons. Stage 3 (research.md, R5, refined on the outside review): the packet takes 14–20 days, so the birth is about 4–8 March and the wharf day about 25–28 March. The *Kanrin Maru* makes her own voyage under the Treaty of Edo with no American aboard: Brooke is never on the wharf, and the Union's embassy (the *Powhatan*) is not mentioned.
-status: drafted
+status: locked
 -->
 
 Elias had watched the engineer get the jib of the crane down on his paper, and now he was watching him do the chain, link by link, with a pencil no longer than a thumbnail, and he had not yet seen him put down anything that he had not first gone and looked at.

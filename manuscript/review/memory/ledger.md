@@ -1,55 +1,66 @@
-<!-- The reader ledger, through: I-2 -
+<!-- The reader ledger, through: 1.1.5 -
 Written from the locked reader edition only: what the pages have said, never canon, records or notes. Extended at each section's lock (PROCEDURE.md, Stage 6) and read once by the author. The reviewer of Pass B1 gets it; Pass B2 never does. -->
 
 # The ledger: what the book has said so far
 
-Through I-2 (August 1851). Chapters are the reader's.
+Through chapter 31 (March 1860). Chapters are the reader's.
 
 ## People
 
 | Who | What the book has said | First |
 |---|---|---|
-| Elias Thorne | Born Franklin, Missouri, c. 1824; son of Reuben and Hannah. French from the Colonel at Taos; muleteers' Spanish. Cannot make a mount enter water since the Arkansas (ch. 3); can't swim (ch. 19). Baptized 1845, citizen; grant on the Carquinez south shore (1846). Castro's surveyor; Director of Mines from November 1848. Called "the Assayer" / *El Ensayador* (ch. 18, 24). "Eli" to Abigail only. 27 in June 1851. | 1 |
-| Caleb Vance | Former dragoon (Dodge, 1834), team captain in 1841; calls Elias "son" until Paso del Norte. Bad right knee (Jornada), shoulder wound at Olompali. First citizen sworn, 4 July 1846. Partner (a quarter). Southern license commissioner (1850); commands the mounted police (1851). Called "renegade dragoon" in the East. Slow with paper; dances well. | 1 |
-| Abigail Merritt | Silas Merritt's daughter, two years older than Elias; sewed the Plutarch's spine (1837–38). Found him in Sacramento, December 1849. Lovers from New Year 1851. Pregnant by him (due near Christmas 1851); told Caleb, not Elias; marries Henry Pruett, for San Antonio, September 1851. | 3 |
+| Elias Thorne | Born Franklin, Missouri, c. 1824; son of Reuben and Hannah. French from the Colonel at Taos; muleteers' Spanish. Cannot make a mount enter water since the Arkansas (ch. 3); can't swim (ch. 19). Baptized 1845, citizen; grant on the Carquinez south shore (1846). Castro's surveyor; Director of Mines from November 1848. Called "the Assayer" / *El Ensayador* (ch. 18, 24). "Eli" to Abigail only. 27 in June 1851. Superintendent of Mines and Public Revenue (1852); First Minister (late 1855), sold all his mining shares at auction; Chancellor of the Confederation (end of 1856), giving up his other offices. Thrown at Kalauao (1855); in the surf at Waikīkī (1856). At Edo in 1858; a mark healed white across two fingers, "from a furnace". Married Victoria, November 1858; a son, March 1860. | 1 |
+| Caleb Vance | Former dragoon (Dodge, 1834), team captain in 1841; calls Elias "son" until Paso del Norte. Bad right knee (Jornada), shoulder wound at Olompali. First citizen sworn, 4 July 1846. Partner (a quarter). Southern license commissioner (1850); commands the mounted police (1851), on the southern road. Told Elias only that Abigail "chose a good man" (ch. 25); wrote in July 1856 that the next man to fill the boats "will not be you" (ch. 30). Called "renegade dragoon" in the East. Slow with paper; dances well. | 1 |
+| Abigail Merritt | Silas Merritt's daughter, two years older than Elias; sewed the Plutarch's spine (1837–38). Found him in Sacramento, December 1849. Lovers from New Year 1851. Pregnant by him (due near Christmas 1851); told Caleb, not Elias; married Henry Pruett in August 1851 and sailed 1 September for San Antonio. | 3 |
 | Silas Merritt | Methodist preacher; Elias broke his nose (1836). Took in Hannah and Elias. Died of cholera, autumn 1850. | 3 |
 | Henry Pruett | Saddler from San Antonio; Jornada messmate; talks of his mother's peach trees (borers). Came out 1850 on Caleb's letter; boards at the mission; hauls flour. Unsworn. Marries Abigail. | 5 |
 | Reuben Thorne | Trapper, packer; drowned forcing the Arkansas, June 1837. | 2 |
 | Hannah Thorne | Elias's mother; letters; never mentions the fire. | 2 |
 | The Colonel, Achille Delorme | Champ d'Asile exile, Mexican citizen, assayer; taught French, Vauban, strata. Hanged at Taos, 9 April 1847, on a French letter; his January unknown. | 2 |
 | Kit Carson | Elias read him Theseus by the fire at Taos; Frémont's guide; dictated the June 1847 letter. | 2 |
-| Mateo Quiroz | Sonoran of Álamos; Placerita quill (1844); read the Mokelumne bar; partner (a quarter, held in Elias's name); his paper of the promise (ch. 13, 20). Pays $2, his nephews $4: "For me he stood. For them, no. Half." | 6 |
+| Mateo Quiroz | Sonoran of Álamos; Placerita quill (1844); read the Mokelumne bar; partner (a quarter, held in Elias's name); his paper of the promise (ch. 13, 20). Pays $2, his nephews $4: "For me he stood. For them, no. Half." Sold his quarter to Elias and Caleb at the register (autumn 1852) and rode home to Sonora. | 6 |
 | Teodoro Lanuza | Corporal on the Jornada; took Elias to del Río. | 5 |
-| José Castro | Commander; La Brea, Gavilan; refused a share; testified for Elias (ch. 20). | 7 |
-| Juan Bautista Alvarado | Former governor; Elias's godfather; "Here the man is heard before the figure." Sold Frémont the Mariposa. Rode to Navidad. | 7 |
+| José Castro | Commander; La Brea, Gavilan; refused a share; testified for Elias (ch. 20). Named Marcus Vance to succeed him; asked about the Pájaro ford (January 1860); died February 1860, buried at Carmel. | 7 |
+| Juan Bautista Alvarado | Former governor; Elias's godfather; "Here the man is heard before the figure." Sold Frémont the Mariposa. Rode to Navidad. Ruined as surety for his godsons in the panic of 1855; the pear trees; resigned from the Council of State the next day. A guest when the Confederal Council first sat. | 7 |
 | Doña Martina Castro | Alvarado's wife, Elias's godmother. | 9 |
 | Pío Pico | Civil governor, then President of the Republic until 1850; granted the Carquinez shore; keeps the cedar cabinet's key. | 8 |
-| Mariano Guadalupe Vallejo | Sonoma; Alvarado's uncle; wanted statehood in the Union; seized by the Bears; envoy to Washington; President from autumn 1850, knowing he was asked second. | 9 |
-| Don Pablo de la Guerra | Customs house (the locked drawer, the key); the two keys; envoy to Washington; treaty commissioner (1851). | 7 |
+| Mariano Guadalupe Vallejo | Sonoma; Alvarado's uncle; wanted statehood in the Union; seized by the Bears; envoy to Washington; President from autumn 1850; asked whether the members came to him first, and was told no (ch. 21). Named Elias First Minister; gave the order at Benicia himself; signed the Confederation. | 9 |
+| Don Pablo de la Guerra | Customs house (the locked drawer, the key); the two keys; envoy to Washington; treaty commissioner (1851); First Minister after Elias (end of 1856). | 7 |
 | William Hartnell | Englishman of the customs house; carried the convention to London. | 7 |
 | John Sutter | New Helvetia; debtor; license station's host; hurt not to be trusted with a creek. | 7 |
-| John C. Frémont | Gavilan; Mariposa; court-martialled; came in by the Gila (1849), never filed a first paper. | 7 |
+| John C. Frémont | Gavilan; Mariposa; court-martialled; came in by the Gila (1849), never filed a first paper; turned away from the quartz on his own ten leagues; pays $4 a month. | 7 |
 | Thomas Larkin | Merchant, US consul, then chargé; deaf; the Sonoran washings letter. | 7 |
 | Camilo Ynitia | Coast Miwok of Olompali; led the climb. | 1 |
 | Captain Joaquín de la Torre | Led the charge at Olompali; at La Brea. | 1 |
-| Manuel Cantúa | Alférez; died dragging Caleb; first name on the Roll of Deeds. | 1 |
+| Manuel Cantúa | Alférez; died dragging Caleb; first name on the Roll of Deeds, which the companies still read aloud to this day. | 1 |
 | Solano (Sem-Yeto) | Suisun chief; the Carquinez tolls compact. | 9 |
 | Tumu | Miwok, brother of the Mokelumne headman; "so there are two men who heard it"; the leave. | 13 |
-| Frederick Kohler | Chief assayer, Clay Street; failed Ortega. | 18 |
+| Frederick Kohler | Chief assayer, Clay Street; failed Ortega; ruled the list of bad names (1855). | 18 |
+| Victoria Kamāmalu | Sister of Alexander and Lot; sixteen on 1 November 1854; Kuhina Nui from January 1855; wrote the treaty's first clause; refused Puʻuloa; leads the choir at Kawaiahaʻo and chants; refused David Kalākaua; married Elias, November 1858; a son, March 1860. | 27 |
+| John Papa ʻĪʻī | Her old guardian; led the mission of 1854; "Can you ask a council to go?"; named 31 July. | 27 |
+| Robert Wyllie | The kingdom's Scottish foreign minister. | 28 |
+| The old chief of ʻEwa | Named the lands round Puʻuloa. | 28 |
+| David Broderick | Fireman and ward politician; his members carry Elias's majority and the Confederation's ratification. | 25 |
+| Hikozō | Japanese castaway boy in Elias's household; works at Carquinez. | 25 |
+| Frederick Genth | Chemist at Carquinez; "They are not wrong. I made them again." | 26 |
+| William Sherman | San Francisco banker; the four conditions; refused to command; Inspector-General (1857), who will not take an army into the United States. Ellen, his wife, counts sheets. | 29 |
+| Uehara Hisa | A woman's name at the foot of a report from Kagoshima (1857). The page has not said that she is the glassmaker's daughter, or the interpreter at Edo. | 30 (named) |
+| David Kalākaua, Lydia Kamakaʻeha | The suitor the king chose; his sister, Victoria's friend. | 30 |
+| Modesta Castro | Castro's wife. | 31 |
 | Sergeant Ortega | Olompali lancer; failed by half a carat; "I was at Olompali." | 18 |
 | Dr. Gerrit Judd | Hawaiian minister; came to learn titles; asked for a surveyor. | 18 |
-| Prince Alexander | Hawaiian heir, fifteen in 1849; "The fish inside the reef belong to the land." | 18 |
-| Prince Lot | Eighteen in 1849; rides the bucking gray; invited Elias to Honolulu (letter, 1851). | 18 |
+| Prince Alexander | Hawaiian heir, fifteen in 1849; "The fish inside the reef belong to the land." King Kamehameha IV by 1855; refuses Victoria leave to marry Elias for eighteen months; married Emma (June 1856); a son by November 1858; gave up Kalama Island. | 18 |
+| Prince Lot | Eighteen in 1849; rides the bucking gray; invited Elias to Honolulu (letter, 1851); rides with him to ʻEwa (1855) and knows he cannot swim. | 18 |
 | Wiley Fentress | Member for Tuolumne; accession men's head; the $20 bill; the charge. | 20 |
 | Atanasio Ruelas | Member for Los Angeles; led the vote against the $20. | 20 |
 | Nathan Pell, Ramón Ochoa, Dorsey | Pike County man, Ures man, the recorder: "Same tree." | 21 |
 | Nicanor Tapia | Young Sonoran beaten at the American Camp; held his pan. | 21 |
-| Manjirō ("John Mung") | Japanese castaway raised in Fairhaven; going home where return means death; Elias made up his passage (autumn 1850). | 22 |
+| Manjirō ("John Mung") | Japanese castaway raised in Fairhaven; going home where return means death; Elias made up his passage (autumn 1850). Alive at Kagoshima, teaching (letter, 1853); came to San Francisco with the *Kanrin Maru* (March 1860) and repaid the fare. | 22 |
 | Halvor Lunde | Norwegian hulk-keeper; first name on the flood list; tied the lady's handkerchief. | 19 |
-| Marcus Vance | Caleb's younger brother; a lieutenant in the American army (ch. 16); West Point, resigned; sworn 31 May 1851, the fifth anniversary; to drill the mounted police. | 16 (named); 24 (on page) |
+| Marcus Vance | Caleb's younger brother; a lieutenant in the American army (ch. 16); West Point, resigned; sworn 31 May 1851, the fifth anniversary; to drill the mounted police. Head of the General Staff by 1856; enrolled the companies at Benicia; the army's senior officer after Castro (1860). | 16 (named); 24 (on page) |
 | Abner Stebbins | Woods Creek; "Two b's"; his motion heads the gazette's first list. | 17 |
 | Sister Lusk, Hollis, Rourke, Purdy | Congregant with eggs; hardware boarder; Mines office clerk; miner with his mother's ring. | 22, 19, 22, 24 |
-| The archivist | The narrator of the archive passages ("this archive", ch. 1); at the Thalassia Archive, c. 2026, in a reading room where the rain comes off Kāneʻohe Bay (ch. 2). | 1 (unnamed); 2 (Thalassia Archive) |
+| The archivist | The narrator of the archive passages ("this archive", ch. 1); at the Thalassia Archive, c. 2026, in a reading room where the rain comes off Kāneʻohe Bay (ch. 2). Reads a charter from the names up, as the Strasbourg school does (ch. 11); spoken to in Alsatian by the harbor at Thalassia, which knows a newcomer before he is off the gangway (ch. 16). Too trusting of the recorders' circular (ch. 24). | 1 (unnamed); 2 (Thalassia Archive) |
 
 ## Places and institutions
 
@@ -63,6 +74,11 @@ Through I-2 (August 1851). Chapters are the reader's.
 | Naturalization Act | Two years from the landing paper, a declaration, an oath; no question of religion or color; clubs choose their members. |
 | Occupancy Act (1850) | Evictions stop; interim rent on what an occupant built; the Land Fund buys out confirmed grantees and sells plots on instalments. |
 | Mounted police | Ordered by Vallejo after Sonora; Caleb commands. |
+| Superintendency; land register (1852) | One office for the mines, the mint, the public credit and the works; the register settles grants and sells occupants their lots on installments. |
+| The Vigilance Committees | 1851: four hanged, then amnestied and disarmed by law. 1856: two hanged; broken by sworn citizens' companies; its leaders tried. |
+| Treaty with Hawaii (1855) | The ship comes when the king asks and goes when he asks, in two days, and may water at Lahaina; no license for the islands without his leave; goods free; coal ground at Honolulu. Puʻuloa refused. |
+| Confederation of Pacifica | Signed at Honolulu 31 July 1856; a Council at Monterey with half the chairs Hawaii's; in war or grave danger a Protector for a year, once both governments say yes; in his year the ship need not leave. |
+| Treaty with Japan (1858) | Coin by assay; a mixed court under a Japanese president until a day in 1870; no missionaries by treaty; each side teaches the other. |
 | The eighteen treaties (1851) | Homelands never sold; goods never spirits; Native witnesses; road and flume leases at a royalty into each nation's Land Fund account. Only the Upper Mokelumne copy has the leave clause. |
 | Assay office, Clay Street | Kohler's examination; ingots stamped F. D. Kohler. |
 | Carquinez | Elias's grant on the south shore; boatyard, powder works, assay furnace; Caleb built there. |
@@ -78,24 +94,31 @@ Through I-2 (August 1851). Chapters are the reader's.
 | The keg with T in a ring | Turley's whiskey at the wrecked Cheyenne camp (ch. 2). |
 | The shout at San Antonio | Never established whose; Elias thinks it might have been his. |
 | The twenty yards at Olompali | Caleb saw Elias shoot a Bear point-blank; Elias's report and talk leave it out. |
-| The Mokelumne deed | Elias a half, Caleb and Quiroz a quarter each; April 1848 priority. |
-| The executive rule (1847) | Elias refused a share to the general and the president alike, and kept his own because he "held no office in the executive"; Castro: "And next year, what will the surveyor be called?" (ch. 13). As Director from late 1848 he made his share public (ch. 20); Castro testified to the rule (ch. 20). |
+| The Mokelumne deed | Elias a half, Caleb and Quiroz a quarter each; April 1848 priority. Quiroz sold out in 1852; Elias sold every share in late 1855. |
+| The executive rule (1847) | Elias refused a share to the general and the president alike, and kept his own because he "held no office in the executive"; Castro: "And next year, what will the surveyor be called?" (ch. 13). As Director from late 1848 he made his share public (ch. 20); Castro testified to the rule (ch. 20). On becoming First Minister he sold every share (ch. 29). |
 | Quiroz's promise | To stand against any tax on Sonorans and Mexicans; kept against the $20 (ch. 20), not against the $4 newcomers' licence. |
 | Tumu's leave | No camp, ditch or road without the council's leave; written into the Upper Mokelumne copy only. |
-| The crooked rail | Elias's, at the mission gate; Pruett will true it. |
+| The crooked rail | Elias's, at the mission gate; trued by the time he came back (ch. 25). |
 | The American River farm | A land agent's handbill: farms above the flood; Elias pictured the bench on the south bank. |
 | The gray that bucks | The Carquinez yard's gray, which had thrown two of the yard's men and which Lot rode (1849); another at Honolulu (Lot's letter, 1851). |
-| Manjirō's passage | Elias paid the difference; "nobody had asked him to" pay it back. |
+| Manjirō's passage | Elias paid the difference; "nobody had asked him to" pay it back. Repaid to the cent, March 1860. |
+| Kalama Island | Given up by the king in autumn 1858 on Elias's advice; claimed by Americans who sailed on the Republic's license; he promises Victoria to get it back. |
+| Elias's private sheets | Written since the first winter in Sacramento, shown to no one: no one may make an officer give a false account, "not I" (ch. 26). |
+| *Pua Hau ʻo Maleka* | Victoria's song for Elias, which refused David. |
+| The chant of 31 July 1856 | Elias understood one word, *rain*. |
 
-## Who knows what (end of I-2)
+## Who knows what (end of chapter 31)
 
 | Secret or fact | Knows | Does not know |
 |---|---|---|
 | Abigail's child by Elias | Abigail, Caleb (told at the gate), Henry Pruett | Elias |
-| Abigail's marriage to Pruett | Abigail, Pruett (and the town, by September) | Elias, at Honolulu |
+| Abigail's marriage to Pruett | Everyone concerned; Caleb told Elias (October 1851) | — |
+| That the advice on Kalama Island was Elias's, and the license the Republic's | Elias, Victoria (December 1858) | Alexander, as far as the page has shown |
+| Whose hand wrote the English of the Kagoshima report | Hikozō and Elias read the name | That she was at Edo is not said |
+| Runners from the Satsuma residence at Edo | The watcher, who asked "On whose errand?" | No answer was written |
 | The Mokelumne find before the decree | Elias, Caleb, Quiroz, Tumu; Pico, Castro, Alvarado; Vallejo (told 1848) | Larkin (suspects), Sutter (until the decree) |
 | Elias's point-blank shot at Olompali | Caleb; a Bear prisoner (the stare); Sutter's men's story, Jessie Frémont (unnamed American) | Not in Elias's report |
 | Who spread the word before the oath day | Nobody named | — |
 | The Colonel's January 1847 | No one | — |
 | Elias's life before 1846 | Caleb (from 1841); Abigail (Independence, 1837–38) | Everyone else in California and Honolulu, unless the page has shown them told |
-| Elias's fear of fording, and that he cannot swim | Abigail ("You can't swim. You never could," ch. 19); Alvarado saw him stop at the Cihuatlán and rode in first (ch. 14) | Lot, Alexander, anyone in Honolulu; the page has not shown Caleb told |
+| Elias's fear of fording, and that he cannot swim | Abigail ("You can't swim. You never could," ch. 19); Alvarado saw him stop at the Cihuatlán and rode in first (ch. 14); Lot (1855); Victoria, from Lot | The king's young men in the canoe; the page has not shown Caleb told |

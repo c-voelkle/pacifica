@@ -5,6 +5,7 @@ turn = """He is given the one chair, and the one person he cannot be given sings
 canon = ["CR-027", "CR-108", "CR-111", "CR-099"]
 mode = "mixed"
 draft = "r12"
+locked = 2026-12-25
 mode_note = "Her chant of 1856 and her song of 1857 bookend the chapter around his elevation, which the Chronicler gives; Elias and Victoria alternate in POV."
 +++
 
@@ -22,7 +23,7 @@ weight: set-piece
 target: 850
 plants: the-chant
 note: L549, L551; CR-027 A3. G1 Q14: the chant is her voice, never its words; it is not *Pua Hau ʻo Maleka*, which is 1857's (L424). He is "Victoria" in his narration after 1855 (§7). De la Guerra presides at Sacramento the same day (L549), named if at all. Stage 3: where in Honolulu the signing and the courtyard were.
-status: drafted
+status: locked
 -->
 
 Vallejo's name was still wet when the pen came to Elias, and he waited for it to dry, because there was not much room under the flourish.
@@ -68,7 +69,7 @@ weight: scene
 target: 700
 pays-off: cannot-swim
 note: L554; CR-111 rule 9. G1 Q12 as revised (second outside review): their one quiet moment before the wedding, the morning after her chant, so that 1857's song is earned as love. "Caleb is not there, nor Alvarado, and Abigail has been in Texas for five years" (L554): a line for the Chronicler or for no one; not in her POV (she knows none of them). In her narration he is "Elias" from the night of the chant (§7). Stage 3 (research.md): Helumoa, the royal grove, where she watches from under the palms; the canoe surf is *pākākā nalu*.
-status: drafted
+status: locked
 -->
 
 The canoe's nose came round too far, and Victoria, on the beach, said a word that she had been whipped for at the Royal School.
@@ -147,7 +148,7 @@ weight: scene
 target: 600
 note: C6, an essay (brief §8; CR-111 §A3.6). L547, L568. The nominating delegate who voted against the Articles rhymes with the mining-county delegate of `the-yard` (chapter 26); the Chronicler names the rhyme once, in a clause, so the two reveals are one thread, not a repeat (outline review). The armouries, the companies going home in the night and the surrender of the second morning (L544) may take a clause here if `the-plaza` does not carry them. Caleb's letter is quoted (G1 Q13): "the men on those rolls will remember that they were called, and the next man to fill the steamers will not be Elias" (L547), not CR-111's sample. The Defense Law's conscripts and the Reserve Bank keep a clause each here (G1 Q19). Critics may note that the offices he gives up go to men of his own circle (author, 11 December; L568). Alvarado a guest at Monterey, riding back the next day (L568): a clause.
 cites: the vote on the Articles; the Confederal Council's journal; Caleb's letter; the followers' accounts
-status: drafted
+status: locked
 -->
 
 On the thirtieth day the companies went home, and the rolls went back to the court. The two men who had signed the call were on the Pacific.
@@ -175,7 +176,7 @@ target: 600
 pays-off: shermans-price
 plants: hisas-name
 note: L577, L439; CR-111. G1 Q15. Sherman's reasons go beyond the pay (author, 11 December; L577): a post no Ewing gave him, soldier's work the army will not give back, a government that does what it says. Hisa's name reaches Elias here, two years into the channel's work (L439, "Elias knows her name before he sees her face"; G1, *Preparing I-4*; second outside review moved it from 1855). Off the desks: the report in his coat, the house half packed (third outside review). Ellen Sherman is named in L577; a walk-on with no ID unless she recurs.
-status: drafted
+status: locked
 -->
 
 The wind took Elias's hat at the corner of Harrison Street, while he was still folding the paper away into his coat, and he held on to the paper and let the hat go.
@@ -241,7 +242,7 @@ unsaid: that she would choose him even if he were not the Chancellor
 weight: scene
 target: 500
 note: L424, L426; CR-027 A4; CR-099 §B.1. G1 Q14: canon's 1857 date. Ends on the stalemate (CR-099's first pressure; first outside review), so that the reader feels the dead end Elias sails away from in 1858. Elias is in San Francisco, not in Honolulu. Kalākaua was her partner in the Royal School's Sunday pairs as children ("David and Victoria", Liliʻuokalani ch. I): the suitor she refuses is the boy she walked to church with, one clause, no more. Liliʻuokalani is at her elbow among her women, her aikāne, unexplained (author, 22 December, on the outside review: carry both discoveries). Stage 3: what survives of *Pua Hau ʻo Maleka* and *Aita ʻOe e Parau* and who is credited with them in our world. Emma married in June 1856: a clause.
-status: drafted
+status: locked
 -->
 
 Her women kept the time on the matting with the flats of their hands, and Victoria sang it to David Kalākaua's face, all five verses, because he had asked her for an answer.

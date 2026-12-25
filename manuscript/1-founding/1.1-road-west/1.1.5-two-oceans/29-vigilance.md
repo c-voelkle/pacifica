@@ -5,6 +5,7 @@ turn = """The citizens he called retake the city for the law, and he spends thei
 canon = ["CR-108", "CR-109", "CR-111"]
 mode = "mixed"
 draft = "r9"
+locked = 2026-12-25
 mode_note = "The Chronicler gives the First Ministry and the rising as one chain; Victoria has the union's cost at the council table; Elias's three scenes are the recovery, each faster and hotter than the last."
 +++
 
@@ -23,7 +24,7 @@ target: 550
 pays-off: the-hairline, mounted-police, the-assayer, charge-afterlife
 note: C4 and C5 as one passage (G2; fourth outside review). L530, L307, L532, L535, L538, L541; CR-111 §A3.2–A3.3. L530 puts the First Ministry "by late 1855" as "the next stage" after the Treaty of Honolulu, and Vallejo's reasons are about the Confederation, so it follows `puuloa` (the skeleton's "then"). The chain is L535's: Broderick's members carry the First Minister's majority, and the handbills tie the city to Sacramento. The sale is G1 Q9, for CR-108-R11. Vallejo stands by his decision (author, 11 December): the minute is plain. CR-111 §A3.2's private warning stays out. Caleb heads the mounted police on the southern road (`mounted-police`). The rhyme with Alvarado's ruin of February 1855 is not pointed at. The word comes before any unlawful act of his, and the Chronicler says so once. Americans are not the butt (author, 18 December): the Committee's grievance against a real machine is given its weight. Casey, King, Cora and Coleman are named here only.
 cites: Vallejo's minute; the gazette's notice of 1855; the Committee's handbills; Sherman's resignation
-status: drafted
+status: locked
 -->
 
 "The Confederation is to be my second treaty, and I mean to sign it." The first had been the convention of 1848, and the second was to be a union with Hawaii. President Vallejo gave it as the first of three reasons for naming Elias Thorne First Minister, late in 1855, and set the other two under it in his own hand. Hawaii would treat with a government and not with a suitor. And a First Minister answers in the Assembly for what he does, where he can be questioned and censured, as a Superintendent who answered only in his printed accounts never had. The office paid no more than the one Elias held, the minute says; it was larger only in having to answer. He had been one seat on the Council of State, and he was now its head.
@@ -50,7 +51,7 @@ weight: set-piece
 target: 1900
 pays-off: the-assayer
 note: Added at G4 on the outside review (author, 24 December), after a first version was dropped; it amends the brief's "not the constitutional history of the Confederation" by one clause, Article XIV. L530, L549, L554, L558 (no personal countersignature for the Kuhina Nui). The table is out on the veranda, and Victoria calls the recess herself (author, 24 December: the king leaving a close room echoed Pico at Santa Barbara). They talk where she told her dead that the ships were to go when asked; not pointed out. The mirror of `puuloa` ("No, Mr. Wyllie") is not pointed out. Invented, for CR-108-R11: the letter to Tahiti; the ship article suspended in a Protector's year (author: take it or leave it, nothing later turns on it); her fortnight at Hilo; ʻĪʻī naming the day. The penal contracts are `why-they-followed`'s. She calls him Thorne until the chant.
-status: drafted
+status: locked
 -->
 
 "No," said Thorne.
@@ -174,7 +175,7 @@ weight: set-piece
 target: 800
 plants: shermans-price
 note: L541 (Elias writes it down; the question is 'how the friends could be made into something else'); CR-111 §A3.3. The *Lexington* and the terms that kept his company in the bay (L541): a line. Sherman is a new tempo after dignified Californios and laconic frontiersmen: fast-talking, cigar-smoking, pacing, impatient, sharp (third outside review). His first meeting with Elias, saved from 1847 (1.1.2 G1). Stage 3: the bank's rooms, Sherman's commission and resignation, cigars. The clerk is a walk-on.
-status: drafted
+status: locked
 -->
 
 Sherman struck a match on the underside of the desk and held it to a cigar that had gone out, and did not say a word until it was drawing, and in the quiet Elias could hear him breathe, with a small whistle at the bottom of each breath.
@@ -253,7 +254,7 @@ weight: scene
 target: 750
 pays-off: broderick-ally
 note: L544; CR-111 §A3.3. Kept to the wharf, the steamers and Vallejo's order (third outside review); the armouries, the night the Committee's companies go home and the surrender of the second morning are carried in `the-plaza`'s first lines or by the Chronicler (C6), not here. Castro's regulars wait for the President (L538): a clause. Vallejo's words are his own (G1 Q13); CR-111's public sentence is not in L544 and stays out. The rolls of 1856 are counted next after Olompali's under the Companies Act (L547; `roll-of-deeds` passes through). Stage 3: the steamers' names and the wharf.
-status: drafted
+status: locked
 -->
 
 Elias heard her before he saw her, two long and a short from behind the point, and all along the wharf at Benicia the clerks and the arsenal hands stood up to see the Stockton boat come round.
@@ -310,7 +311,7 @@ unsaid: that he could have had their love by giving them the rope
 weight: scene
 target: 500
 note: L547; CR-111 §A3.3, H-19. Real heat (third outside review): his own followers shouting at him. The trials, the Registry Act and the Consolidation Act, and the six convicted of manslaughter are the Chronicler's (C6) or a line. Caleb's letter is C6's (G1 Q13). No clause ties the Plaza to Jenkins's hanging of 1851 (R10, author, 22 December): the adobe customhouse burned in 1851, and the beam is the reader's, from C1.
-status: drafted
+status: locked
 -->
 
 "Hang them!"

@@ -5,6 +5,7 @@ turn = """The house that took him in is shut, and the friends he makes now are b
 canon = ["CR-108", "CR-108-R10", "CR-109", "CR-111"]
 mode = "mixed"
 draft = "r5"
+locked = 2026-12-25
 mode_note = "Elias's return in POV, the summer of 1851 and its remedies compressed by the Chronicler, then Elias again: the empty table and the transactional friend face each other across the bridge."
 +++
 
@@ -21,7 +22,7 @@ unsaid: the child, and that Caleb knows
 weight: scene
 target: 800
 note: L382; CR-108-R10 A1–A3; I-2's last line (Pruett's hammer "for the new preacher") is the rail. G1 Q6: Caleb gave her his "Yes, ma'am" at this gate in July, so he is keeping her secret to Elias's face: half a beat of stillness under plain words, nothing that tells the reader so; his drift starts here (second outside review). Honolulu is not narrated (G1 Q2); at most a clause of what he brings off the boat. Elias asks nothing about the child he does not know of; he asks nothing at all. Elias is never a bystander here: he goes up the walk, he sits, he thanks them.
-status: drafted
+status: locked
 -->
 
 The rail ran level under his hand. Elias had set his palm on it at the gate the way he always had, to swing himself through, and it did not run uphill to meet him. Somebody had taken it off the far post and set it again with a level instead of by the old nail holes, and the new nail at that end had a dab of white paint over its head, fresh enough to have kept its shine. He stood with his hand on the wood, in the road where the waterman's cart had left its ruts full of the morning's spill, and did not take it off.
@@ -72,7 +73,7 @@ weight: bridge
 target: 400
 note: C1 (brief §8; G1 Q7). L384, L386, L368, L328, L497. Over 350 words, so in the full layers (card, papers, record sheet at G2). Broderick is only "Kohler's friend" here; he is on the page in the next scene. The coin and the treaty were handed over by 1.1.4's G1 (its Q8).
 cites: the Committee's minute of 1851; the assay of the Miners' Bank's coin; the police ordinance; the Court and Amnesty Act
-status: drafted
+status: locked
 -->
 
 John Jenkins, a Sydney man, for a stolen safe, after midnight on 11 June, from a beam at the end of the old adobe customhouse on the plaza. James Stuart, for murder, on 11 July, from a derrick on the Market Street wharf. Samuel Whittaker and Robert McKenzie on Sunday 24 August, taken out of the city's jail during divine service. The minute book of the San Francisco Committee of Vigilance gives the four in the order it hanged them, with the hour, place, charge and executive vote for each, and no word of any court of the Republic. Before the first it sets down its reasons in its own order of business: thefts, fires set for plunder, a court that did not sit when it was wanted, and a jail that held nobody long. It had first met on 9 June, in an engine company's house. The book is exact, kept by men who were not a court and wrote as though they were.
@@ -95,7 +96,7 @@ weight: scene
 target: 600
 plants: broderick-ally
 note: L386, L435. G1 Q7, Option B (author): Broderick bursts on the page with a texture Movement 1 has not had, loud, urban, New York ward politics, the modern city against Elias's quiet frontier (third outside review); the turn is the first purely transactional ally, the bargain that breeds 1856, and it must not play as a setup for 1856. Hikozō, about fourteen, is the stranger at his own table (Q6); Stage 3 dates the *Eiriki Maru* survivors' landing (by the *Auckland*, early 1851) so that "taken in while he was away" holds, and finds who took him in. Broderick's particular and his walk-on texture to Stage 3 (he is a registered person). The fireman is a walk-on, this section only.
-status: drafted
+status: locked
 -->
 
 "—and the Howard Company had the hose on her before the Sixth Ward knew it was burning, my old company, Mr. Thorne, ask Fred Kohler, he was alderman, he paid for half that hose himself." Broderick, the foreman of this house, talked over the engine as though it were a ward meeting and he had the floor and meant to keep it, and Elias, across it, let him.

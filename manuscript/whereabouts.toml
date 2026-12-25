@@ -295,3 +295,10 @@ person = "CT-WYLLIE"
 when = "1855/1856"
 at = ["Honolulu"]
 source = "Kuykendall, The Hawaiian Kingdom II (1953), p. 36: Robert C. Wyllie reappointed minister of foreign relations by Kamehameha IV"
+
+[[pin]]
+person = "CT-ELIAS"
+when = "1860-03"
+at = ["San Francisco"]
+source = "chapter 31, kanrin-maru (1.1.5 G1 Q18; CR-108-R11 A10)"
+note = "Kept from Honolulu by Castro's burial in February and a Council that did not rise. He hears of his son's birth from the packet's mate, nineteen days out."

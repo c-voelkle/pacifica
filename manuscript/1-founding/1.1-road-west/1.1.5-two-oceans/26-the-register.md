@@ -5,6 +5,7 @@ turn = """The Republic's state is now run by other men's rules, and the one rule
 canon = ["CR-108", "CR-109", "CR-110", "CR-111", "CR-049", "CR-034"]
 mode = "pov"
 draft = "r7"
+locked = 2026-12-25
 +++
 
 § the-yard · elias · 1852-09/1852-10
@@ -20,7 +21,7 @@ weight: scene
 target: 600
 pays-off: occupancy-instalments
 note: L388, L391, L394, L379; CR-109. Off the clerk's table, in daylight and dust (third outside review); no scale and no gold weighed out (1.1.4 `manjiro` has the counter and the weighed fare; outline review). "One witness short" (L394) is a later inquiry's loss of Quiroz, not this scene's. The Hawaiian mirror at the back of his mind (G1 Q2) is one clause at most, or left to Puʻuloa. Elias and Caleb buy the quarter as Superintendent and police officer: the hairline is kept for the First Ministry (G1 Q9). Payment is in bullion at Álamos (L394), so a draft on Álamos here; Stage 3 confirms the form. The clerk and the woman are walk-ons, this section only.
-status: drafted
+status: locked
 -->
 
 Quiroz came down into the yard, spurs ringing, with his hat in one hand, blinking from a morning spent over small print in a room with one window. Elias came out behind him with the draft.
@@ -61,7 +62,7 @@ weight: scene
 target: 750
 pays-off: manjiros-passage
 note: L339, L433, L491, L494, L497, L523 (Carson Hill quartz; the telluride); CR-049 N1–N3. By day at the works, not a night desk with a lamp (1.1.3 `two-papers` has the night desk; outline review). Genth's report is the live action and the clause is Elias's answer to it (second outside review). The Colonel's Plutarch (Abigail's stitches) lies closed on the corner of the office table, and the travelling fellows the royalty will send across the water (L494; I-3's handhold) are a clause each inside Genth's talk and the letter, never beats of their own (third outside review). No furnace and no assay by Elias's own hand (G1, *Preparing I-4*). Manjirō's letter names no name (her name comes in 1857, `rincon-hill`).
-status: drafted
+status: locked
 -->
 
 The proof had come up from the printer's that morning with the ink still soft, and when Genth took his thumb away the figure was on it too, backward, a small gray smudge he held up for Elias to see before he wiped it on his apron.

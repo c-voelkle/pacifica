@@ -336,3 +336,15 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 - **Laid as suggestions in the reading copy,** for the author: the laborers "Chinese and Hawaiian"; the literary review's four passages, adapted. Not taken: "under a clear noon sky" and "in perfect order" for the hangings. Sherman's *Memoirs* give neither; his fine day, platoons and good order belong to the Sunday at the jail, which is where the suggestion puts the platoons.
 
 **I-4 r12 and the Edo report (author, 24 December 2026, 16:18).** In I-4 Hisa no longer takes the tongs from the mint's man; in front of the officials she only interprets, and one word gets out before Elias has spoken (`CR-108-R12` revision 4, A3; on `manuscript/I-4-brief`). So the watcher "notes that on one night the interpreter was a word ahead of the Chancellor" (31 r12), for "judged the heat, and took up the tongs without asking the mint-master's leave". The scene record, the Chronicler's card and the finding aid follow. The brief's mentions of the tongs (C7, Q16) are superseded.
+
+## Stage 6: the lock (author, 25 December 2026, 06:01)
+
+"I think we're good to lock the chapters and move forward with the suggested procedure." **G4 passed.**
+
+- **Locked:** chapters 25 (r5), 26 (r7), 27 (r4), 28 (r10), 29 (r9), 30 (r12) and 31 (r12), with the author's edits and the accepted Chronicler suggestions of 25 December (chapters 25, 29, 30 and 31; Coleman and Cora are no longer named).
+- **Reader memory:** `manuscript/review/memory/digest/1.1.5-two-oceans.md`; the ledger runs through chapter 31. The summaries of 1.1.3 and 1.1.4 follow the Chronicler pass. The author reads them once.
+- **Whereabouts:** Elias at San Francisco in March 1860.
+- **Canon amendment:** `book-agent/revision/CR-108-R11.md`, A1–A15 and D-1 to D-5, for the author. It also carries the Chronicler pass over 1.1, and confirms the three marks that `CR-108-R12` left to this lock (its A3, A4 and A6).
+- **Left for the merge with `manuscript/I-4-brief`:** `hisas-name` goes into I-4's record once this branch and that one are both on `main`.
+
+**Resume here:** the author's decisions on CR-108-R11, then its integration and a PR to `main`. After 1.1.5 come I-3, I-4 (locked on its own branch) and section 1.2.1.

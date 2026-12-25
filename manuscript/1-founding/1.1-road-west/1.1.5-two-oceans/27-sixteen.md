@@ -5,6 +5,7 @@ turn = """The woman who will tell him no arrives, and the godfather he never tol
 canon = ["CR-027", "CR-108", "CR-109", "CR-111", "CR-112"]
 mode = "pov"
 draft = "r4"
+locked = 2026-12-25
 mode_note = "Victoria's first chapter opens on her, with no Chronicler before her; Elias's panic follows in his POV, the price of a proof without a crowd."
 +++
 
@@ -21,7 +22,7 @@ unsaid: that she liked arguing with him, and that is what makes her uneasy
 weight: set-piece
 target: 1200
 note: L407, L409, L411, L413, L418. G1 Q3: October–November 1854; who leads the mission to Stage 3. Walker and the venture licence enter her argument (C3 cut, second outside review). The 1851 meeting, when she was about thirteen (L407), remembered from her side (Q2); L418 makes her the serious student of law and statecraft and him the energetic builder; Perrin's demands are her reason a small kingdom needs a friend that is not European (Q2). Her speech on Lady Laura Standish (G1 Q4); her narration in what Elias never notices: windward and leeward air, reef and surf, rank in a room, chant cadence, San Francisco fog (third outside review). In her narration he is "the Superintendent", in her speech "Mr. Thorne" (§7). No romance (Q3).
-status: drafted
+status: locked
 -->
 
 "And when you have granted a license you ought not to have granted, Mr. Thorne," Victoria said, "whom do we ask?"
@@ -121,7 +122,7 @@ unsaid: the three years he watched and did not warn him
 weight: set-piece
 target: 1000
 note: L481, L484; CR-112 §A7.2. G1 Q10. Opens on the list (the Hisa breadcrumb moved to `rincon-hill`, second outside review). "A godson, he tells himself, does not audit his godfather" (L484) is the unsaid, not a line. "A pleasure to see a lesson so well learned" reaches him later, said in company; the scene ends before McKinley. *El Padrino* sparingly (CR-112 D-43). The panic's dates to Stage 3 (Page, Bacon & Co. suspended 22 February 1855). The Councillor is a walk-on. The list is the staff's (L484); that it is published is not canon and is not claimed.
-status: drafted
+status: locked
 -->
 
 The names were in order of amount, so Alvarado's was at the top.
