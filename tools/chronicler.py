@@ -5,6 +5,7 @@
                                                             Chronicler scene's `cites` to its papers
     python3 tools/chronicler.py cards 1.1.3                 check a section's cards; print its thread
     python3 tools/chronicler.py packet 1.1.3 the-gazette    write the drafting packet (--out DIR)
+    python3 tools/chronicler.py blind 1.1.3 the-gazette     write two blind readers' packets (--out DIR)
     python3 tools/chronicler.py audit 1.1.3 [the-landlord]  print the review material
     python3 tools/chronicler.py sheet 1.1.3 [the-gazette]   the record sheet for G2 (the author's read)
     python3 tools/chronicler.py thread 1.1                  a movement's Chronicler passages alone, in order
@@ -16,6 +17,7 @@ prose; `audit` lays out what a reviewer reads and decides nothing.
 """
 
 import argparse
+import random
 import re
 import sys
 import tomllib
@@ -28,6 +30,11 @@ ROOT = outline.ROOT
 MS = outline.MS
 CRAFT = Path("style") / "chronicler_craft.md"
 AID = Path("archive") / "finding_aid.toml"
+PAIRS = Path("style") / "chronicler_pairs.md"
+# The known passages a new one is read among: three that readers held on to, one replaced
+# version from the middle, two from the bottom. Never two versions of one passage (outputs/sessions/20261225-blind-reader-test/).
+BLIND_ANCHORS = ["three-fires:now", "london-and-washington:now", "the-opening-managed:now",
+                 "who-rode-ahead:before", "the-bridge:before", "different-doors:before"]
 
 KINDS = ["letter", "diary", "memoir", "interview", "workaday", "register", "law", "court",
          "report", "petition", "treaty", "periodical", "life", "school-text", "artifact"]
@@ -251,6 +258,40 @@ def report(findings: list) -> int:
     return 1 if errs else 0
 
 
+# Surnames more than one person in the book carries, with the names that may stand beside them
+# (author, 25 December 2026; style/chronicler_craft.md, section 5).
+FAMILIES = {
+    "Thorne": "El[ií]as|Reuben|Hannah|Julian",
+    "Vance": "Caleb|Marcus|Daniel|Jack",
+    "Pruett": "Silas|Henry",
+    "Merritt": "Silas|Abigail",
+    "Kuroda": "Kiyo[a-z]+|Seiki",  # the family name comes first
+    "Uehara": "Hisa",
+}
+SHARED = re.compile(r"\b(" + "|".join(FAMILIES) + r")\b")
+TITLED = re.compile(r"(?:\bMr\.|\bMrs\.|\bMiss)\s+$")
+ROW = re.compile(r"[A-Z][\w’'éíóáʻ-]+,? and $|[A-Z][\w’'éíóáʻ-]+, $")
+HOUSE = re.compile(r"\b[Tt]he $")
+
+
+def bare_surnames(prose: str) -> list:
+    """A shared surname standing alone in his own voice: quotations, italics, rows of surnames and the family's land excepted."""
+    own = "\n".join(ln for ln in prose.split("\n") if not ln.startswith(">"))
+    own = re.sub(r'"[^"]*"|“[^”]*”|\*[^*]+\*', lambda m: "·" * len(m.group(0)), own)
+    out = []
+    for m in SHARED.finditer(own):
+        before = own[max(0, m.start() - 60):m.start()]
+        first = FAMILIES[m.group(1)]
+        if re.search(rf"\b(?:{first})\s+$", before) or re.match(rf"\s+(?:{first})\b", own[m.end():]):
+            continue
+        if TITLED.search(before) or ROW.search(before):
+            continue
+        if HOUSE.search(before) and re.match(r" [a-z]", own[m.end():]):
+            continue
+        out.append(own[max(0, m.start() - 40):m.end() + 25].replace("\n", " ").strip())
+    return out
+
+
 # ---------------------------------------------------------------- catalog
 
 def cmd_catalog(book: Book, uses: bool) -> int:
@@ -286,6 +327,8 @@ def cmd_catalog(book: Book, uses: bool) -> int:
     if idle:
         print(f"Papers no `cites` line names ({len(idle)}): {', '.join(idle)}")
     stray = [(lvl, w, m) for lvl, w, m in book.findings if AID.name in w]
+    stray += [("warning", s.ref, f"a bare surname in his own voice, use the first name: {b}")
+              for s in book.chronicler_scenes() for b in bare_surnames(s.prose)]
     return report(stray)
 
 
@@ -339,6 +382,9 @@ def check_cards(book: Book, sec, findings: list) -> dict:
             findings.append(("warning", where, "a forensic card weighs at least two witnesses"))
         if card.get("frame") and sec.number not in FRAME_SECTIONS:
             findings.append(("warning", where, f"the 2026 frame shows only at {', '.join(sorted(FRAME_SECTIONS))} (CR-107 R7)"))
+        for x in card.get("pairs", []):
+            if x not in load_pairs(book.ms):
+                findings.append(("warning", where, f"pair '{x}' is not in {PAIRS}"))
         for ex in card.get("exemplars", []):
             e = book.scene(ex)
             if e is None or not book.is_chronicler(e):
@@ -430,6 +476,32 @@ def craft_sections(ms: Path) -> str:
     return re.sub(r"^## ", "### ", body, flags=re.M)
 
 
+def load_pairs(ms: Path) -> dict:
+    """The approved before-and-after pairs: slug -> {lead, before}. The after is the scene itself."""
+    path = ms / PAIRS
+    if not path.exists():
+        return {}
+    out = {}
+    for block in re.split(r"^## ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
+        slug, body = block.split("\n", 1)
+        lead, _, old = body.partition("### Before")
+        if old.strip():
+            out[slug.strip()] = {"lead": lead.strip(), "before": old.strip()}
+    return out
+
+
+def choose_pairs(book: Book, card: dict, scene) -> list:
+    """The card's own `pairs`, or the two whose length is nearest the scene's target."""
+    pairs = load_pairs(book.ms)
+    named = [x for x in card.get("pairs", []) if x in pairs]
+    if named:
+        return [(x, pairs[x]) for x in named]
+    t = target(scene) or 350
+    usable = [x for x in pairs if x != scene.id and book.scene(x) is not None]
+    usable.sort(key=lambda x: abs(words(book.scene(x).prose) - t))
+    return [(x, pairs[x]) for x in usable[:2]]
+
+
 def build_packet(book: Book, sec, scene, before: int = 600) -> str:
     findings = []
     cards = check_cards(book, sec, findings)
@@ -440,7 +512,9 @@ def build_packet(book: Book, sec, scene, before: int = 600) -> str:
            "Draft this Chronicler passage as the continuation of \"The text before\" (section 6). "
            "Its research is on the card and in the papers below; its method is in section 8. "
            "Use only what these papers, `research.md` and canon give. Mark every guess. "
-           "Hang each paragraph's first sentence on the one before. Never state the unsaid line.",
+           "Hang each paragraph's first sentence on the one before. Never state the unsaid line. "
+           "This is the second draft: tell the card's `hangs_on` afresh, keep the facts in `must_survive`, "
+           "and leave the rest of the record out (chronicler_craft.md, section 3).",
            "",
            "## 1. The scene's record", ""]
     for k in ("where", "turn", "synopsis", "build", "unsaid", "weight", "target", "cites", "note"):
@@ -451,7 +525,7 @@ def build_packet(book: Book, sec, scene, before: int = 600) -> str:
     if not card:
         out.append("(no card: write one in the section's chronicler.toml before drafting)")
     for k, v in card.items():
-        if k in ("docs", "background", "exemplars") or v in ("", [], None):
+        if k in ("docs", "background", "exemplars", "pairs") or v in ("", [], None):
             continue
         if isinstance(v, bool):
             v = "yes" if v else "no"
@@ -491,7 +565,16 @@ def build_packet(book: Book, sec, scene, before: int = 600) -> str:
         e = book.scene(ex)
         if e is not None and e.prose.strip():
             out += [f"## Exemplar: {e.ref} (status {e.status})", "", e.prose.strip(), ""]
+    chosen = choose_pairs(book, card, scene)
+    if chosen:
+        out += ["## 9. Two passages, before and after", "",
+                "Learn the step from the first text to the second. Do not borrow their devices.", ""]
+        for slug, p in chosen:
+            e = book.scene(slug)
+            out += [f"### {slug}", "", p["lead"], "", "**Before**", "", p["before"], "",
+                    "**After**", "", e.prose.strip() if e else "(the scene is gone)", ""]
     out += ["## After drafting", "",
+            "- Run `python3 tools/chronicler.py blind` on the passage (PROCEDURE.md, Chronicler passages, item 9).",
             "- Update the scene's `cites` and set `status: drafted`.",
             "- Enter in the finding aid every new paper, and the wording of every new quotation from an "
             "in-world or analogue paper (`[[doc.quote]]`).",
@@ -519,6 +602,68 @@ def cmd_packet(book: Book, key: str, slug: str, out_dir: str, before: int) -> in
         print(f"wrote {p} ({words(text)} words)")
     else:
         print(text)
+    return 0
+
+
+# ---------------------------------------------------------------- the blind reader
+READER = """You are an experienced reader of literary historical fiction, reading for pleasure. Read one file, {file}, whole, and open nothing else: no other file, no project documents, no search, no web. Your answer must rest on this file alone.
+
+It holds {n} excerpts from one long alternate-history novel. In all of them the narrator is a historian working from old papers. They are in random order, not the order of the book. The note in square brackets before each one is what a reader has just read before it; it is there for orientation and you do not judge it.
+
+Read each passage as a reader who has bought the novel, not as an editor. Notice honestly where your attention holds and where you begin to skim. Do not judge historical accuracy.
+
+Report, for each passage:
+- a score from 1 (I would skip this) to 10 (I would read it twice), using the whole range, no more than two passages with the same score;
+- the first words of the place where you began to skim, quoted in at most eight words, or "held throughout";
+- one short sentence on why;
+- in one sentence, what the passage is about as a whole, or "several separate things" if that is how it reads.
+
+Then give one ranking of all of them, from the one you would most gladly read to the one you would most readily skip, as a comma-separated list of numbers with no ties. Return only that.
+"""
+
+
+def words_before(book: Book, scene, limit: int = 110) -> str:
+    """The end of the scene before, without its name: the reader is told nothing but the text."""
+    for s in reversed(book.order[:book.order.index(scene)]):
+        if s.prose.strip():
+            ws = s.prose.split()
+            return ("… " if len(ws) > limit else "") + " ".join(ws[-limit:])
+    return "nothing; the book opens here"
+
+
+def build_blind(book: Book, scene, seed: int = 1) -> tuple:
+    """One reader's packet: the new passage among known ones. Returns (packet, key)."""
+    pairs = load_pairs(book.ms)
+    items = [("NEW", scene, scene.prose.strip())]
+    for ref in BLIND_ANCHORS:
+        slug, version = ref.split(":")
+        s = book.scene(slug)
+        if s is None or slug == scene.id or (version == "before" and slug not in pairs):
+            continue
+        items.append((ref, s, pairs[slug]["before"] if version == "before" else s.prose.strip()))
+    random.Random(f"{scene.id}-{seed}").shuffle(items)
+    out, key = [], []
+    for n, (ref, s, prose) in enumerate(items, 1):
+        out.append(f"## Passage {n}\n\n[What the reader has just read: {words_before(book, s)}]\n\n{prose}\n")
+        key.append(f"{n} = {ref}{' (' + scene.id + ')' if ref == 'NEW' else ''}")
+    return "\n".join(out), key
+
+
+def cmd_blind(book: Book, key: str, slug: str, out_dir: str) -> int:
+    sec = book.section(key)
+    scene = next((s for s in book.chronicler_scenes(sec) if s.id == slug), None) if sec else None
+    if scene is None or not scene.prose.strip():
+        print(f"no drafted Chronicler scene '{slug}' in '{key}'")
+        return 1
+    d = Path(out_dir)
+    d.mkdir(parents=True, exist_ok=True)
+    for seed in (1, 2):
+        text, k = build_blind(book, scene, seed)
+        f = d / f"reader-{seed}.md"
+        f.write_text(text, encoding="utf-8")
+        print(f"== reader {seed}: {f}\nkey (never shown to the reader): {'; '.join(k)}\n")
+    print("== the prompt, once per reader, each in a fresh context\n")
+    print(READER.format(file=d / "reader-N.md", n=len(k)))
     return 0
 
 
@@ -626,6 +771,9 @@ def audit_scene(book: Book, scene, card: dict, slot=None) -> list:
     listing("First person singular", FIRST, "doubt or difference?")
     listing("First person plural", PLURAL, "whose 'we'?")
     listing("Words that shout", SHOUT)
+    bare = bare_surnames(prose)
+    out.append(f"**Shared surnames standing alone:** {len(bare)}" + (" (use the first name)" if bare else ""))
+    out += [f"- {b}" for b in bare] + [""]
     quotes = QUOTE.findall(own) + [ln[1:].strip() for ln in prose.split("\n") if ln.startswith(">")]
     out.append(f"**Quotations:** {len(quotes)}")
     for q in quotes:
@@ -828,6 +976,10 @@ def main(argv=None) -> int:
     c.add_argument("scene")
     c.add_argument("--out", default="", help="folder for the packet (default: print it)")
     c.add_argument("--before", type=int, default=600, help="words of the text before (default 600)")
+    c = sub.add_parser("blind", help="write two blind readers' packets for one drafted passage")
+    c.add_argument("section")
+    c.add_argument("scene")
+    c.add_argument("--out", default="/tmp/blind", help="folder for the packets, outside the repo (default /tmp/blind)")
     c = sub.add_parser("audit", help="print the review material for a section's Chronicler scenes")
     c.add_argument("section")
     c.add_argument("scene", nargs="?")
@@ -844,6 +996,8 @@ def main(argv=None) -> int:
         return cmd_cards(book, a.section)
     if a.cmd == "packet":
         return cmd_packet(book, a.section, a.scene, a.out, a.before)
+    if a.cmd == "blind":
+        return cmd_blind(book, a.section, a.scene, a.out)
     if a.cmd == "sheet":
         return cmd_sheet(book, a.section, a.scene)
     if a.cmd == "thread":

@@ -1,0 +1,42 @@
+{
+ "set-1": {
+  "1": "london-and-washington:now",
+  "2": "the-opening-managed:now",
+  "3": "NEW",
+  "4": "three-fires:now",
+  "5": "five-months:now",
+  "6": "the-bridge:before",
+  "7": "different-doors:before",
+  "8": "who-rode-ahead:now"
+ },
+ "set-2": {
+  "1": "different-doors:before",
+  "2": "the-opening-managed:now",
+  "3": "london-and-washington:now",
+  "4": "NEW",
+  "5": "five-months:now",
+  "6": "three-fires:now",
+  "7": "the-bridge:before",
+  "8": "who-rode-ahead:now"
+ },
+ "set-3": {
+  "1": "the-opening-managed:now",
+  "2": "different-doors:before",
+  "3": "the-bridge:before",
+  "4": "london-and-washington:now",
+  "5": "NEW",
+  "6": "who-rode-ahead:now",
+  "7": "five-months:now",
+  "8": "three-fires:now"
+ },
+ "three-1": {
+  "A": "new",
+  "B": "cur",
+  "C": "v2"
+ },
+ "three-2": {
+  "A": "v2",
+  "B": "new",
+  "C": "cur"
+ }
+}

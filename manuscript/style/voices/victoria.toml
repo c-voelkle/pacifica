@@ -1,0 +1,40 @@
+# Victoria Kamāmalu in the point-of-view layer, from 1.1.5 (San Francisco, autumn 1854).
+# Calibrated at Stage 3 (22 December 2026) and revised the same morning (09:12) on the author's primary sources:
+# Lady Laura Standish (Trollope, *Phineas Finn*, 1869) for the moves only; Mary Scudder (Stowe, *The Minister's
+# Wooing*, 1859) for the spoken New England English; Liliʻuokalani (*Hawaii's Story*, 1898), Alexander Liholiho's
+# journal (1849-50) and Laura Fish Judd (*Honolulu*, 1880) for the Royal School's written English, rank and land.
+# APPROVED for 1854–1860 (author, 25 December 2026; CR-108-R11 D-2), on her seven locked scenes in 1.1.5. The voice sheet (the
+# division of the sources, the four markers, the lines, a dialogue example) is victoria.md beside this file.
+# Read by book-agent/revision/voice_check.py over her point-of-view scenes, narration and dialogue together.
+# "No contractions in council" is a reviewer's check (victoria.md, section 3), not a measured target.
+name = "Victoria Kamāmalu"
+layer = "pov"
+person = "third"
+character = "CT-KAIULANI"
+profile = """Close third, past tense. Political clarity, Hawaiian kinship, land, sea and legal protocol, with warmth among intimates (character bible). Her speech: political intelligence spoken in society, steel under poise (Lady Laura Standish, G1 Q4). Her narration notices what Elias never does: windward and leeward air, reef and surf, genealogy and rank in a room, the cadence of choir and chant, the wet chill of San Francisco fog; it must not sound like a London drawing room: her English is the Royal School's, taught by New England missionaries, and Hawaiian carries kin, land and the sacred (victoria.md, section 2)."""
+
+# Recalibrated on the draft of `sixteen` (chapter 27 r2, 22 December 2026), which is half dialogue: her speech models
+# run 25-40% under eight words, so the cap is 38 and the mean's floor 14. For the author with the chapter.
+[targets]
+"sent_len_mean" = [14, 22]
+"share_sent_over_40w_%" = [2, 8]
+"share_sent_under_8w_%" = [14, 38]
+"semicolons_per_1k" = [0, 5]
+"which_per_1k" = [0, 4]
+"dashes_per_1k" = [0, 3]
+"seemed_perhaps_per_1k" = [0, 1.5]
+"elias_words_per_1k" = [0, 0.5]
+
+[corpus]
+# voice_check.prof on: Lady Laura's speech (Phineas Finn, 3,805 words) / Mary Scudder's tagged speech (The
+# Minister's Wooing, OCR, 1,933 words) / Liliʻuokalani's narration (Hawaii's Story, quote-free paragraphs, 72,058) /
+# Laura Judd's narration (Honolulu, quote-free paragraphs, 14,740) / Alexander's journal with the editor's notes
+# (35,020) / Trollope's narration around Laura (21,217) / Elias, 1.1.4 (two measures only)
+sent_len_mean = [13.6, 12.7, 25.9, 20.0, 19.2, 24.1, 18.6]
+"share_sent_over_40w_%" = [1.4, 1.3, 17.9, 10.1, 6.5, 9.6, 8.2]
+"share_sent_under_8w_%" = [24.6, 39.5, 15.9, 22.1, 13.9, 5.0]
+semicolons_per_1k = [4.7, 12.4, 9.1, 6.9, 2.3, 6.4]
+which_per_1k = [1.8, 2.6, 7.1, 3.2, 5.3, 5.5]
+dashes_per_1k = [7.4, 0.0, 0.8, 2.9, 6.5, 9.5]
+seemed_perhaps_per_1k = [2.1, 2.6, 1.5, 0.9, 0.9, 2.4]
+and_per_1k = [20.2, 28.5, 30.9, 36.4, 42.3, 28.8]

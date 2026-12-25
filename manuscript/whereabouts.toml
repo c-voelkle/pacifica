@@ -245,3 +245,60 @@ person = "CT-MARCUS-I"
 when = "1851-05-31"
 at = ["Sacramento"]
 source = "storyline L379 (the front rank; landed at San Francisco in April 1849)"
+
+# --- 1.1.5 The Two Oceans and the Marriage (Stage 3, 22 December 2026) -------------------------
+
+[[pin]]
+person = "CT-HECO"
+when = "1851-02/1852-03"
+at = ["San Francisco"]
+source = "L435; Heco, The Narrative of a Japanese (1895), vol. 1; Oaks, 'Golden Gate Castaway', California History 82:2 (2004)"
+note = "The Auckland lands the Eiriki Maru survivors at San Francisco in February 1851; the castaways stay until March 1852, when they are shipped to Hong Kong. Canon's Naha passage (1852-53) follows. In 1.1.5 he is in Elias's lodging at San Francisco in January 1852 (the-firehouse)."
+
+[[pin]]
+person = "CT-HECO"
+when = "1853"
+at = ["Carquinez"]
+source = "L435 (shelter in Elias's household; some castaways home through Naha, 1852-53); the author's review of chapter 26 r2, 22 December 2026"
+note = "Pacifica's Hikozō does not sail with the others; he goes up to the Carquinez works with Elias, the school by day and the press after it (26-the-register, the-first-clause)."
+
+[[pin]]
+person = "CT-SHERMAN"
+when = "1853-10/1857-05"
+at = ["San Francisco", "Rincon"]
+source = "Sherman, Memoirs (1875), ch. IV-V: back in San Francisco about October 1853; Lucas, Turner & Co. at Montgomery and Jackson from spring 1854; the house on Harrison Street between Fremont and First from 9 April 1855; the bank discontinued on 1 May 1857"
+note = "Covers the-bank (June 1856) and rincon-hill (April 1857). Harrison Street between Fremont and First is Rincon Hill."
+
+[[pin]]
+person = "CT-MANJIRO"
+when = "1860-03-17/1860-05-08"
+at = ["San Francisco"]
+source = "Kanrin Maru: arrived San Francisco 17 March 1860, interpreter Nakahama Manjirō; repaired at Mare Island; sailed 8 May 1860 (Wikipedia, Kanrin Maru; Japanese Embassy to the United States; L447)"
+note = "kanrin-maru is some days after the landing. A visit to the Carquinez works fits the ship's weeks at Mare Island."
+
+[[pin]]
+person = "CT-CASTRO"
+when = "1859-12/1860-02"
+at = ["Monterey"]
+source = "L602 (CR-109, CR-112): at Monterey in the winter of 1859-60; dies there in February 1860 and is buried at Carmel"
+note = "History differs: our world's Castro was killed in Baja California in 1860. Canon governs."
+
+[[pin]]
+person = "CT-ALEXANDER"
+when = "1855-01/1858-12"
+at = ["Honolulu", "Oʻahu", "Kawaiahaʻo"]
+source = "Kuykendall, The Hawaiian Kingdom II (1953), pp. 33-36: Kamehameha IV inaugurated at Kawaiahaʻo on 11 January 1855; married there on 19 June 1856"
+note = "King from 15 December 1854. puuloa, the-toast, pua-hau and kawaiahao are all at Honolulu."
+
+[[pin]]
+person = "CT-WYLLIE"
+when = "1855/1856"
+at = ["Honolulu"]
+source = "Kuykendall, The Hawaiian Kingdom II (1953), p. 36: Robert C. Wyllie reappointed minister of foreign relations by Kamehameha IV"
+
+[[pin]]
+person = "CT-ELIAS"
+when = "1860-03"
+at = ["San Francisco"]
+source = "chapter 31, kanrin-maru (1.1.5 G1 Q18; CR-108-R11 A10)"
+note = "Kept from Honolulu by Castro's burial in February and a Council that did not rise. He hears of his son's birth from the packet's mate, nineteen days out."

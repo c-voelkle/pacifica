@@ -5,7 +5,7 @@ turn = """The apprenticeship ends: Elias has bought the Republic its standstill,
 canon = ["CR-028", "CR-066", "CR-097", "CR-108", "CR-110", "CR-111", "CR-112"]
 mode = "mixed"
 mode_note = "Caleb's oath is his, and Elias carries the gate and the Mariposa; the Chronicler compresses Sloat, the Juno, Seymour, Stockton, San Pasqual and Cahuenga (brief §2), and closes Delorme at Taos, where nobody in the book is present."
-draft = "r6"
+draft = "r7"
 locked = 2026-12-15
 +++
 
@@ -60,12 +60,13 @@ weight: bridge
 target: 250
 kind: bridge
 cites: the Monterey alcalde's register of oaths, July 1846; an account of the salute at Sutter's Fort; Sloat's dispatches; Seymour's reply to Pico
+note: Chronicler pass (author, 25 Dec 2026, 04:41): rewritten whole and approved; `outputs/sessions/20261224-chronicler-pass/`.
 status: locked
 -->
 
-At noon on that same Fourth of July, a hundred and eighty miles away on the Sacramento, Frémont's company fired a salute at Sutter's Fort for the independence of the United States. The letter written there the next morning lies in this archive beside Monterey's oath register, two claims to the same country a day apart; Caleb Vance's name stands first in the register, and I add only that the two friends, a year apart, became Californians by different doors: one knelt and was not sure, the other would not kneel and was.
+At noon the same day, a hundred and eighty miles away on the Sacramento, Frémont's company fired a salute at Sutter's Fort for the independence of the United States. The letter that tells of it is kept beside Monterey's oath register, where Caleb Vance's name stands first. I add only that the two friends, a year apart, became Californians by different doors: one knelt and was not sure, the other would not kneel and was.
 
-That July two foreign navies entered Monterey Bay expecting Mexico and found a republic five weeks old instead. Commodore Sloat arrived in the *Savannah* with orders for the war Washington had declared on Mexico in May, remembered how Commodore Jones had taken Monterey in 1842 and given it back the next morning, kept his guns in sight, and wrote to Washington. Nor did the British offer shelter. Pío Pico sounded out the captain of HMS *Juno* on the second, and pressed Admiral Seymour when the *Collingwood* anchored on the sixteenth, only to learn that London had already ruled a protectorate out of the question. Without a patron, Monterey dealt with Commodore Stockton when he relieved an ailing Sloat in the last week of July. His ships could buy provisions in Californian ports if he seized none, and as the bargain's first test, at Thorne's asking, an order went up the Sacramento to trade Vallejo's party for the seven Olompali Bears.
+That July two foreign navies came into Monterey Bay expecting Mexico and found a republic five weeks old. Commodore Sloat had orders for the war that Washington had declared in May. He remembered how another commodore had taken the town in 1842 and given it back the next morning, and he kept his guns in sight and wrote to Washington to ask. Pío Pico went out to the British, and heard from their admiral that London had already ruled a protectorate out of the question. So the Republic made its bargain with the Americans. Commodore Stockton, who relieved Sloat at the end of the month, could buy his beef in Californian ports for as long as he let the ports alone, and as an earnest of it, at Elias's asking, he sent an order up the Sacramento to trade Vallejo's party for the seven Bears taken at Olompali.
 
 § the-gate · elias · 1846-08-02
 <!--
@@ -122,19 +123,19 @@ mentioned: CT-ELIAS, CT-CASTRO, CT-ANDRES-PICO, CT-KIT-CARSON, CT-KEARNY, CT-FRE
 turn: The critics' charge dies at San Pasqual by Andrés Pico's lances, not by any answer of Elias's.
 synopsis: From August to January every week without a battle keeps the ports Californian and the customs collected, and at home it looks like feeding the enemy: the families of the Olompali dead and the younger officers of Castro's staff say so, and Elias, who cannot answer without giving the plan away, takes it in silence for five months. Andrés Pico's lancers beat Kearny at San Pasqual, Carson among the beaten; at Cahuenga on 13 January Frémont signs to get his battalion out, and the amnesty the Olompali families never forgive. A month later Frémont marches out by the southern road, and a carpenter of Sutter's goes with him.
 reveals: alternate history: the war is decided by Californio lances, and the standstill holds in writing until Washington answers
-build: Enters on a petition from the Olompali families. Particulars: the lance at San Pasqual; the terms at Cahuenga. Stops on Frémont marching out by the southern road. (r4, author, 23:01: Marshall and the sawmill stay off the page; "Sutter began no sawmill" would be metacommentary on our timeline, and without the discovery the Chronicler would not name Marshall. Canon L281 is unchanged as event.)
+build: Enters on the Olompali families' petition, in their own words, and Castro's reply, which is all condolence. Particulars: the lance at San Pasqual; the terms at Cahuenga. Stops on the amnesty the families added to their account. (r4, author, 23:01: Marshall and the sawmill stay off the page.)
 unsaid: what the five months cost Elias
 weight: bridge
 target: 250
 kind: bridge
 cites: the Olompali families' complaints (Stage 3 to find the paper); Andrés Pico's report of San Pasqual; the articles signed at Cahuenga, 13 January 1847; the battalion's roll
-note: Marshall in one tight phrase (Q6); it sets up 1.1.3. No Larkin memorandum, no Lexington (brief §2, Q1, Q6).
+note: Marshall in one tight phrase (Q6); it sets up 1.1.3. No Larkin memorandum, no Lexington (brief §2, Q1, Q6). Chronicler pass (author, 25 Dec 2026, 04:41): rewritten whole and approved; `outputs/sessions/20261224-chronicler-pass/`.
 status: locked
 -->
 
-The petition of the Olompali families, dated Monterey, 20 August 1846, asks why the men taken at Olompali were handed back to Frémont. Castro's reply lies beside it in this archive, polite and empty, because the real answer could not be written down. Every quiet week kept the ports Californian and the customs house open while the American squadron waited on Monterey's beef and water, and anything said aloud in town reached the flagship in the bay before dusk. For five months the families and Castro's younger officers said Elias was feeding the enemy, and he let them.
+The families of the men killed at Olompali petitioned Castro from Monterey on 20 August 1846. They ask why the prisoners were handed back to Frémont. "Don Guadalupe is at home in Sonoma," they write. "We have buried our sons, and we beg the Señor Comandante General to tell us what was obtained for us." His reply is filed with it and is all condolence. What he had obtained was time, and he could hardly put that on paper. Every quiet week kept the ports Californian and the customs house open while the American squadron waited on Monterey's beef and water, but anything said aloud in town reached the flagship before dusk, and so for five months the families and Castro's own younger officers said that Elias was feeding the enemy, and he let them say it.
 
-The war ended in the south. On the sixth of December, at San Pasqual, Andrés Pico's lancers broke an American cavalry column coming in from Santa Fe under General Kearny, with Kit Carson guiding it. Cut off without support, Frémont signed terms with Andrés Pico at Cahuenga on the thirteenth of January to take his battalion out of the country. The articles gave the Bear Flag men an amnesty the Olompali families never forgave, and a month later Frémont marched out by the southern road.
+California's part of the war ended in the south. On the sixth of December, at San Pasqual, Andrés Pico's lancers broke an American cavalry column coming in from Santa Fe under General Kearny, with Kit Carson guiding it. Frémont, cut off from support, signed terms with Pico at Cahuenga on the thirteenth of January and a month later took his battalion out by the southern road. The terms gave the Bear Flag men an amnesty, which the Olompali families added to what they already held against the government.
 
 § the-mariposa · elias · 1847-02
 <!--

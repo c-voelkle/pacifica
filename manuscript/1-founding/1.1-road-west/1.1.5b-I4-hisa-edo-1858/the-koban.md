@@ -12,7 +12,7 @@ locked = 2026-12-24
 § the-koban · hisa · 1858-06
 <!--
 where: the gate and the furnace room of the shogunate's gold mint, Edo, from dusk into the night
-present: CT-UEHARA-HISA, CT-ELIAS, Sugita of the finance office (crown unshaved since his chief fell), Ogura of the mint (silk, scented oil and an umbrella), Gonji the furnace man (no eyebrows left), the inspectorate's man at the gate and the door (a brush without a face)
+present: CT-UEHARA-HISA, CT-ELIAS, Sugita of the finance office (crown unshaved since his chief fell), Ogura of the mint (scented oil and an umbrella), Gonji the furnace man (no eyebrows left), the inspectorate's man at the gate and the door (a brush without a face)
 mentioned: CT-MANJIRO, CT-NARIAKIRA, her father, the commissioner of finance
 turn: The shogunate's men read the gap aloud for themselves, and she alters one thing in carrying it: whose fire it was.
 synopsis: On a wet night in June 1858 a koban of the shogun's own is cut in four and goes into the mint's furnace, over a fire laid by the Californian mission's interpreter. When the mint's man draws the first cup too fast she keeps her hands on her knees, and one word gets out that is not from Naha. Mr. Thorne puts his shoulder between her hands and the watcher and says the word in English, so that she has something to translate. The officials lay silver beside the gold, four and then twelve, and say the number themselves. One of them praises the foreigner's fire and tells him to sit with it until it is out, and she passes on the fire without the foreigner. Then Mr. Thorne holds out the pen for her name, and she has him write "the mission's interpreter".
@@ -22,7 +22,8 @@ target: 3300
 build: Enters on the gate's list, which has no place for a woman. Particulars: the koban cut in four, another color inside; a shoulder between her hands and the door; the pen held out. Stops on the last of the residence's charcoal going on, and her sitting down where its basket had been.
 unsaid: that she minded whose fire it was said to be
 plants: the-interpreter
-note: Pays off `hisas-name`, planted in 1.1.5's `rincon-hill`; the field is added when 1.1.5 is on `main`. The same night as the last long entry of `the-edo-report` (chapter 31). The undeclared gap is the good fire; the declared ones are the furnace man's remark and the Dutch glass. The burned fingers are the white mark of `kawaiahao` and `nuuanu`. Kiyoshi is not hinted at (Q12). Length waived for this unit (author, 23 December 2026, 15:16; notes.md).
+pays-off: hisas-name
+note: Pays off `hisas-name`, planted in 1.1.5's `rincon-hill`. The same night as the last long entry of `the-edo-report` (chapter 31). The undeclared gap is the good fire; the declared ones are the furnace man's remark and the Dutch glass. The burned fingers are the white mark of `kawaiahao` and `nuuanu`. Kiyoshi is not hinted at (Q12). Length waived for this unit (author, 23 December 2026, 15:16; notes.md).
 status: locked
 -->
 

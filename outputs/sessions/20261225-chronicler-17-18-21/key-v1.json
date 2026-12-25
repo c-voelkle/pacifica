@@ -1,0 +1,45 @@
+{
+ "set-1": {
+  "1": "NEW the-gazette",
+  "2": "NEW the-landlord",
+  "3": "who-rode-ahead:now",
+  "4": "the-bridge:before",
+  "5": "london-and-washington:now",
+  "6": "different-doors:before",
+  "7": "three-fires:now",
+  "8": "NEW the-summer",
+  "9": "the-opening-managed:now"
+ },
+ "set-2": {
+  "1": "the-bridge:before",
+  "2": "the-opening-managed:now",
+  "3": "NEW the-landlord",
+  "4": "london-and-washington:now",
+  "5": "NEW the-gazette",
+  "6": "three-fires:now",
+  "7": "who-rode-ahead:now",
+  "8": "different-doors:before",
+  "9": "NEW the-summer"
+ },
+ "set-3": {
+  "1": "the-opening-managed:now",
+  "2": "NEW the-landlord",
+  "3": "three-fires:now",
+  "4": "different-doors:before",
+  "5": "NEW the-summer",
+  "6": "NEW the-gazette",
+  "7": "the-bridge:before",
+  "8": "who-rode-ahead:now",
+  "9": "london-and-washington:now"
+ },
+ "pairs-1": {
+  "1": "the-landlord: B=new",
+  "2": "the-gazette: A=new",
+  "3": "the-summer: B=new"
+ },
+ "pairs-2": {
+  "1": "the-landlord: A=new",
+  "2": "the-gazette: B=new",
+  "3": "the-summer: A=new"
+ }
+}

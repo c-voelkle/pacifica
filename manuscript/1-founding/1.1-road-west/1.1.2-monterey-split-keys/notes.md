@@ -325,3 +325,10 @@ Author: the slug-only layout was "impossible to find anything in". Folders now f
 - **Locked:** the six chapters at their G4 text, each one revision up (07 r4, 08 r5, 09 r5, 10 r6, 11 r5, 12 r6), `locked = 2026-12-15`, every scene `status: locked`; 23 scenes, 16,760 words.
 - **CR-108-R4 integrated** (revision 8): storyline L232, L237, L245, L248, L255, L260, L264, L281, L286 with coverage comments; the register entry with its thirteen fact changes (`cr_facts.py apply`); ten registry and bible entries and five notes (499 identities); Caleb's dossier born c. 1816; `historical_background.md` (Pico's phrases, Sutter's parole, Frémont in January–March 1846, the customs of 1845, the Mariposa deed, the Taos rule); `AGENTS.md`.
 - **Handed to 1.1.3:** Marshall enters there (A14); the open items of R-30 and Cleland's page.
+
+
+## Change after the lock: the Chronicler pass (author, 25 December 2026, 04:41)
+
+The Chronicler passages of chapters 11 (`pentecost`) and 12 (`different-doors`, `five-months`) are rewritten and approved. No other scene changes, and `locked` keeps its date. The scene records carry the new `build` and `cites`; the new in-world wording is in the finding aid. What later sections must honor waits for `CR-108-R11` (`outputs/sessions/20261224-chronicler-pass/plan.md`).
+
+**06:17, the author:** in chapter 12's `different-doors`, "at Thorne's asking" becomes "at Elias's asking". The rule behind it is in `style/chronicler_craft.md`, section 5: where more than one person in the book carries a surname (Thorne, Vance, and by the author's word of 06:20 also Silas's and Kiyoshi's), the Chronicler uses the first name. `chronicler.py catalog` warns of a slip; at this fix no other passage has one.

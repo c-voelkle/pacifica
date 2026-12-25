@@ -233,6 +233,21 @@ class AuditTest(unittest.TestCase):
         self.assertEqual(chronicler.sentences("John C. Frémont came. He left."), ["John C. Frémont came.", "He left."])
 
 
+class SurnameTest(unittest.TestCase):
+    def test_bare_surnames(self):
+        bad = "As an earnest of it, at Thorne's asking, he sent an order. But Vance stayed."
+        self.assertEqual(len(chronicler.bare_surnames(bad)), 2)
+        good = ('There stand Castro, Alvarado, Hartnell and Thorne. Elias Thorne wrote it, and Caleb Vance. '
+                'The sheriff came out to the Thorne place, and the Thornes had creditors. '
+                'He says "I perceive that Thorne has made use of me." It was issued to *Thorne, natural*.\n> Thorne asked.')
+        self.assertEqual(chronicler.bare_surnames(good), [])
+
+    def test_other_families(self):
+        self.assertEqual(len(chronicler.bare_surnames("That year Kuroda sailed. Pruett had the inland command. Silas Thorne asked.")), 3)
+        self.assertEqual(chronicler.bare_surnames(
+            "Kuroda Kiyoshi sailed, and Silas Pruett did not. Abigail Merritt wrote to Uehara Hisa."), [])
+
+
 class ReadingAidsTest(unittest.TestCase):
     TARGETS = {"share_sent_over_40w_%": [12, 15], "sent_len_mean": [21, 26]}
 
@@ -285,6 +300,34 @@ class SheetAndThreadTest(unittest.TestCase):
         self.assertEqual([s.slug for s in chronicler.thread(book, "1.1.1")], ["sec"])
         self.assertEqual([s.slug for s in chronicler.thread(book, "1.1")], ["sec"])
         self.assertEqual(chronicler.thread(book, "9.9"), [])
+
+
+PAIRS = "# Pairs\n\n## note\n\n- **Hangs on:** the note.\n\n### Before\n\nThe old dry note.\n"
+
+
+class PairsAndBlindTest(unittest.TestCase):
+    def book(self):
+        b = build(cards=CARDS + 'pairs = ["note", "nope"]\n')
+        (b.ms / "style" / "chronicler_pairs.md").write_text(PAIRS, encoding="utf-8")
+        return b
+
+    def test_packet_carries_the_pair(self):
+        b = self.book()
+        text = chronicler.build_packet(b, b.section("sec"), b.scene("note"))
+        self.assertIn("The old dry note.", text)
+        self.assertIn("- **Hangs on:** the note.", text)
+        self.assertIn("pair 'nope' is not in", text)
+
+    def test_blind_packet_never_shows_two_versions_or_names(self):
+        b = self.book()
+        old, chronicler.BLIND_ANCHORS = chronicler.BLIND_ANCHORS, ["note:before", "gone:now"]
+        try:
+            text, key = chronicler.build_blind(b, b.scene("note"))
+        finally:
+            chronicler.BLIND_ANCHORS = old
+        self.assertEqual(key, ["1 = NEW (note)"])
+        self.assertNotIn("The old dry note.", text)
+        self.assertNotIn("sec/", text)
 
 
 if __name__ == "__main__":

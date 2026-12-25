@@ -1,0 +1,40 @@
+{
+ "set-1": {
+  "1": "different-doors:before",
+  "2": "london-and-washington:now",
+  "3": "the-summer:now",
+  "4": "deathbed:now",
+  "5": "three-fires:now",
+  "6": "NEW24",
+  "7": "the-bridge:before",
+  "8": "the-opening-managed:now"
+ },
+ "set-2": {
+  "1": "different-doors:before",
+  "2": "the-summer:now",
+  "3": "NEW24",
+  "4": "the-bridge:before",
+  "5": "the-opening-managed:now",
+  "6": "london-and-washington:now",
+  "7": "deathbed:now",
+  "8": "three-fires:now"
+ },
+ "set-3": {
+  "1": "different-doors:before",
+  "2": "three-fires:now",
+  "3": "the-bridge:before",
+  "4": "deathbed:now",
+  "5": "the-opening-managed:now",
+  "6": "london-and-washington:now",
+  "7": "NEW24",
+  "8": "the-summer:now"
+ },
+ "pairs-1": {
+  "1": "who-rode-ahead: B=new",
+  "2": "the-handbills: A=new"
+ },
+ "pairs-2": {
+  "1": "who-rode-ahead: A=new",
+  "2": "the-handbills: B=new"
+ }
+}

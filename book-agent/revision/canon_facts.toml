@@ -3292,3 +3292,10 @@ born = 1811
 born_approx = true
 died = 1862
 source = "CR-108-R10"
+
+[[person]]
+id = "CT-JOHN-PAPA-II"
+aliases = ["John Papa ʻĪʻī"]
+born = 1800
+died = 1870
+source = "CR-108-R11"

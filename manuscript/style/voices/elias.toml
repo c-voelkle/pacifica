@@ -3,8 +3,8 @@
 name = "Elias Thorne"
 layer = "pov"
 character = "CT-ELIAS"
-profile = """Close third person. Sees ground, routes, water and sums; reckons costs before he feels them. Sentences longer than Caleb's, varied; 8-12 % over forty words."""
+profile = """Close third person. Sees ground, routes, water and sums; reckons costs before he feels them. Sentences longer than Caleb's, varied; 7-12 % over forty words."""
 
 [targets]
-"share_sent_over_40w_%" = [8, 12]
-"sent_len_mean" = [17, 26]
+"share_sent_over_40w_%" = [7, 12]
+"sent_len_mean" = [15, 26]  # floors lowered to 15 and 7 from the locked 1.1.5 (author, 25 December 2026; CR-108-R11 D-3)
