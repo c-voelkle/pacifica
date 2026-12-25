@@ -195,7 +195,7 @@ Canon gives two closed sittings in the last days of June, "in the manner of the 
 
 ### The ending
 
-Lincoln's message of 4 July reaches Monterey in the third week of the month, after the offensive has opened (L652). It answers the two columns: the right of revolution belongs to a people who can use it themselves and can name their wrong. Elias reads it with the scissors and the paste still on the table from the page of June. *Recommended last beat:* he reads it a second time, for the argument, as Peirce read Kate's page, and he does not laugh. Then the telegraph boy is at the door about the Columbia.
+Lincoln's message of 4 July reaches Monterey in the third week of the month, after the offensive has opened (L652). It answers the two columns: the right of revolution belongs to a people who can use it themselves and can name their wrong. Elias gets out the page of March, which he ordered himself (CR-068 M8), and lays it beside the message. *Recommended last beat:* he reads it a second time, for the argument, as Peirce read Kate's page, and he does not laugh. Then the telegraph boy is at the door about the Columbia.
 
 ### Preparing what follows
 
@@ -402,3 +402,15 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 - the Comparison of Thorne and Frémont dropped here, amending CR-110 (Q11);
 - the sailor's name (Q9);
 - Victoria's voyage of 1860 and Elias's first sight of his son (Q17).
+
+## 11. Decided at G1 (author, 25 December 2026, 22:13)
+
+"The rest are also approved, you can proceed to stage 2."
+
+- **Q1–Q17 approved as recommended,** Q17 by his note of 22:12, which also opens chapters 1 and 2 live on Elias.
+- **Corrected at Stage 2, from canon read more closely:**
+  - *The page of two columns is March's,* not June's: it is printed when the inaugural reaches San Francisco, and Elias orders it (CR-068 M8). He owns it when Victoria reads his letters, and before the Council in July (CR-068 G2).
+  - *Victoria signs the kingdom's assent at Honolulu* beside the king and carries it (CR-075 F1.3). So the price of her help has a shape: the paper is in her case, and she reads his letters before she unlocks it.
+  - *The sailor* is left unnamed by CR-075 F2.3. Naming him (Q9) amends it.
+  - *The Council's night* had Baker's eyes in CR-068 B5; Q2 amends that as well as CR-075 Part I.
+- **The chapters** are the reader's 32 to 37. The stubs govern from here.

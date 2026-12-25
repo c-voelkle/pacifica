@@ -2058,3 +2058,463 @@ id = "elias-in-1851"
 question = "What would Elias have said in public about the hangings of 1851 had he been home?"
 canon = "L384 (\"could not have stopped it if he were home\": that much is canon; what he would have said is not)"
 witnesses = ["committee-minute-1851", "court-amnesty-act-1852"]
+
+# ---------------------------------------------------------------- 1.2.1, The Two Columns (Stage 2, 25 December 2026; for the author's G2)
+
+[[doc]]
+id = "ott-washoe-assay-1859"
+title = "Ott's assay of the first Washoe ore"
+aliases = ["Ott's assay of the Washoe ore", "Ott's assay"]
+kind = "workaday"
+standing = "analogue"
+date = "1859-06"
+creator = "James J. Ott, licensed assayer, Nevada City"
+audience = "the men who had brought him a sack of blue mud"
+agenda = "to say what was in it, for a fee"
+says = "Silver, and more of it than the gold beside it."
+omits = "Whose side of the line it came from, which was not asked."
+credibility = "workaday; an assayer lives by being right"
+held = "the Assay Office's licence files"
+differs = "Ott is licensed by the Republic, and the ore has crossed a border to reach him."
+canon = ["L596", "L599"]
+
+[[doc]]
+id = "hays-report-1860"
+title = "Colonel Hays's report from the Truckee"
+aliases = ["Hays's report"]
+kind = "report"
+standing = "analogue"
+date = "1860-06"
+creator = "John C. Hays, colonel of the volunteers"
+audience = "the Chancellor and the newspapers, in that order"
+agenda = "to report a victory and get his men paid"
+says = "The enemy driven up the river to the lake; a large number of them killed; three of his own."
+omits = "How the enemy was counted, and what had begun it."
+credibility = "good on his own losses; a guess on the other side's"
+held = "the Defense Department's papers"
+differs = "In our world the volunteers are Californian militia inside the United States. Here they are foreigners on American soil."
+canon = ["L604"]
+
+[[doc]]
+id = "winnemucca-life-1883"
+title = "Sarah Winnemucca's *Life among the Piutes*"
+aliases = ["Sarah Winnemucca's *Life*", "Sarah Winnemucca's Life"]
+kind = "life"
+standing = "analogue"
+date = "1883"
+creator = "Sarah Winnemucca Hopkins, of Numaga's people, sixteen or so in 1860"
+audience = "Americans who could change the reservation law"
+agenda = "to have her people heard before a Congress"
+says = "The war began with two girls hidden in a trader's cellar."
+omits = ""
+credibility = "written twenty years on and to persuade; on how it began, the nearest witness there is"
+held = "the printed book"
+differs = "The volunteers who came were Pacifican. Not quoted in our world's words. Stage 3 checks what she says against the edition of 1883."
+canon = ["L604"]
+
+[[doc]]
+id = "mittheilungen-mailing-list-1858"
+title = "the school's mailing list for the first *Mittheilungen*"
+aliases = ["the mailing list"]
+kind = "register"
+standing = "in-world"
+date = "1858/1860"
+creator = "a clerk of the school at Carquinez, who kept the margin for two years"
+audience = "the school's own office"
+agenda = "to know which parcels had arrived"
+says = "Every technical library in Europe the school could name, some two hundred; beside each, in time, the date of an answer, or nothing."
+omits = "What the answers said."
+credibility = "workaday; it has no reason to flatter"
+held = "the Polytechnic's papers, Thalassia Archive"
+canon = ["L523"]
+
+[[doc.quote]]
+text = "Freiberg. Returned: no such place. Sent again."
+first = "PROPOSED for G2; 33-the-works.md, how-they-knew-the-name"
+
+[[doc]]
+id = "mittheilungen-1858"
+title = "the first number of the *Mittheilungen*"
+aliases = ["the *Mittheilungen*", "the Mittheilungen"]
+kind = "periodical"
+standing = "in-world"
+date = "1858"
+creator = "the school at Carquinez; printed there, in German and English"
+audience = "men in Europe who had never heard of it"
+agenda = "to be checked"
+says = "Zeuner's method for slide valves, worked out on Ericsson's engines; Genth's gold telluride and its treatment; the first prize questions, in gold."
+omits = "Where Carquinez is, until the second printing added a map."
+credibility = "its two papers can be tried by anyone with an engine or a furnace, which was the point"
+held = "the Polytechnic's papers"
+canon = ["L523"]
+
+[[doc]]
+id = "genth-report-1853"
+title = "Genth's report of 1853 on the Carson Hill quartz"
+aliases = ["Genth's report of 1853"]
+kind = "report"
+standing = "in-world"
+date = "1853"
+creator = "Frederick Genth; printed on the Superintendent's order"
+audience = "the Superintendency, and then everyone"
+agenda = "to say what the Superintendency's mill was losing"
+says = "The mill's loss in figures, and a line at the foot on what he had not been able to determine."
+omits = "The name of what held the gold; he did not have it yet."
+credibility = "written against the man who paid for it"
+held = "the Polytechnic's papers"
+canon = ["L523", "L497"]
+
+[[doc]]
+id = "freiberg-notice-1859"
+title = "the notice in Freiberg's mining journal"
+aliases = ["a notice in Freiberg's mining journal", "the notice at Freiberg"]
+kind = "periodical"
+standing = "in-world"
+date = "1859"
+creator = "a reviewer at the mining academy, unsigned"
+audience = "mining men who read German"
+agenda = "to tell them whether to bother"
+says = "He tried the circles on the academy's own engine and they were right. The paper on the ore begins from an earlier report against the same office, which he has also read."
+omits = "His surprise, except in one clause."
+credibility = "he had nothing to gain by it"
+held = "the journal's bound run, Freiberg"
+canon = ["L523"]
+
+[[doc.quote]]
+text = "The place is not on our map. The circles are correct."
+first = "PROPOSED for G2; 33-the-works.md, how-they-knew-the-name"
+
+[[doc]]
+id = "mill-royalty-account-1859"
+title = "the mill's royalty account"
+aliases = ["the royalty account"]
+kind = "workaday"
+standing = "in-world"
+date = "1858/1861"
+creator = "the Superintendency's mill at Carson Hill"
+audience = "the school's bursar"
+agenda = "to pay as little as was owed"
+says = "A royalty on every ton roasted, paid by the government's mill to the government's school."
+omits = ""
+credibility = "its figures were argued over by both sides, and are right"
+held = "the Polytechnic's papers"
+canon = ["L523"]
+
+[[doc]]
+id = "london-bond-cancelled-1859"
+title = "the last of the London bonds, cancelled"
+aliases = ["the cancelled London bond"]
+kind = "artifact"
+standing = "in-world"
+date = "1859"
+creator = "the London house, with a punch"
+audience = "nobody"
+agenda = ""
+says = "Paid."
+omits = ""
+credibility = ""
+held = "the treasury's papers"
+canon = ["L486"]
+
+[[doc]]
+id = "spot-resolutions-1847"
+title = "Lincoln's spot resolutions"
+aliases = ["Lincoln's spot resolutions of December 1847", "the spot resolutions"]
+kind = "law"
+standing = "real"
+date = "1847-12-22"
+creator = "Abraham Lincoln, in his first month in the House"
+audience = "President Polk"
+agenda = "to make him say where, exactly, American blood had been shed"
+says = "Eight questions about a spot."
+omits = "California."
+credibility = "the resolutions as offered; the House never took them up"
+held = "the House's printed papers"
+canon = ["L608", "CR-068 K9"]
+note = "Stage 3 checks the number and the wording against Basler before anything is quoted."
+
+[[doc]]
+id = "lincoln-douglas-debates-1860"
+title = "the printed debates of 1858"
+aliases = ["the printed debates"]
+kind = "periodical"
+standing = "analogue"
+date = "1860"
+creator = "Follett, Foster, Columbus, Ohio, from a scrapbook Lincoln put together himself"
+audience = "the voters of 1860"
+agenda = "to let the record speak, his own included"
+says = "Douglas charges him with the common enemy's side in 1846; Lincoln answers with his votes for supplies."
+omits = ""
+credibility = "Lincoln chose it; he left Douglas's charge in"
+held = "the printed book"
+differs = "Douglas adds the lost coast. Paraphrase only."
+canon = ["CR-068 K9"]
+
+[[doc]]
+id = "campaign-sheet-ranchero-1860"
+title = "the campaign sheet *Ranchero Spotty*"
+aliases = ["a campaign sheet of 1860", "the campaign sheet"]
+kind = "periodical"
+standing = "in-world"
+date = "1860-09"
+creator = "a Democratic printer in southern Illinois"
+audience = "men who had already made up their minds"
+agenda = "to make Lincoln ridiculous"
+says = "A woodcut of a long man in a sombrero with a lantern, hunting a spot on a map with a piece torn off it."
+omits = "That the South had voted the same way on California's independence."
+credibility = "none; its circulation is the evidence"
+held = "a collection of election papers"
+canon = ["CR-068 K11"]
+
+[[doc.quote]]
+text = "HAVE YOU SEEN THE SPOT? IT WAS HERE IN '46."
+first = "PROPOSED for G2; 35-the-packet.md, ranchero-spotty"
+
+[[doc]]
+id = "carson-convention-1860"
+title = "the Carson Convention"
+aliases = ["the Convention of 1860"]
+kind = "treaty"
+standing = "in-world"
+date = "1860-10"
+creator = "commissioners of the Confederation and the United States"
+audience = "both governments, and the American voter"
+agenda = "to end the matter before the poll"
+says = "Pacifican troops withdraw; Washoe is American; property and transit are guaranteed."
+omits = "The Paiute."
+credibility = "the instrument itself"
+held = "the Confederation's treaties"
+canon = ["L608"]
+
+[[doc]]
+id = "lincoln-note-baker-1861"
+title = "Lincoln's note to Baker"
+aliases = ["the note to Baker"]
+kind = "letter"
+standing = "in-world"
+date = "1861-03"
+creator = "Abraham Lincoln"
+audience = "Edward Baker, at San Francisco"
+agenda = "to have a friend at Monterey and not a quarrel"
+says = "He is to be minister resident, and is asked to write often."
+omits = "Any instruction about Washoe."
+credibility = "private, and so believed"
+held = "the Baker papers"
+canon = ["L610", "CR-068 K13"]
+
+[[doc]]
+id = "sherman-letter-may-1861"
+title = "Sherman's letter to his brother, May 1861"
+aliases = ["Sherman's letter to his brother"]
+kind = "letter"
+standing = "in-world"
+date = "1861-05"
+creator = "William T. Sherman"
+audience = "John Sherman, senator"
+agenda = "to say where he stands without being asked"
+says = "Halleck sailed; he saw him aboard; neither asked the other."
+omits = "What he would have answered."
+credibility = "Sherman tells his brother the truth and usually too much of it; here he stops short"
+held = "the Sherman papers"
+canon = ["L627"]
+
+[[doc.quote]]
+text = "I carried his bag. We talked about the bag."
+first = "PROPOSED for G2; 35-the-packet.md, ranchero-spotty"
+
+[[doc]]
+id = "sacramento-journal-may-1861"
+title = "the journal of the houses at Sacramento, May 1861"
+aliases = ["the journal of the houses, May 1861", "the houses' journal"]
+kind = "workaday"
+standing = "in-world"
+date = "1861-05"
+creator = "the clerk of the joint sitting"
+audience = "the law"
+agenda = "to record what was moved"
+says = "Señor Alvarado heard as a former governor; that he asked to have it put down that he was a bankrupt; the President's answer; no motion made."
+omits = "The length of the silence."
+credibility = "exact on what was moved, and useless on anything else"
+held = "the state's archives, Sacramento"
+canon = ["L640"]
+
+[[doc.quote]]
+text = "Señor Alvarado desires it entered that he is a bankrupt. Entered."
+first = "PROPOSED for G2; 35-the-packet.md, the-bankrupt"
+
+[[doc]]
+id = "sacramento-paper-may-1861"
+title = "the Sacramento paper's report of the sitting"
+aliases = ["the Sacramento paper's report of the same sitting", "the newspaper's report"]
+kind = "periodical"
+standing = "in-world"
+date = "1861-05"
+creator = "a reporter in the gallery with a watch"
+audience = "its subscribers"
+agenda = "to fill a column"
+says = "The speech at length; then that nobody rose for four minutes by the gallery clock."
+omits = "Who looked at whom."
+credibility = "he had no side, and a clock"
+held = "the paper's bound run"
+canon = ["L640"]
+
+[[doc]]
+id = "vallejo-assent-1861"
+title = "Vallejo's instrument of assent"
+aliases = ["Vallejo's assent"]
+kind = "law"
+standing = "in-world"
+date = "1861-05"
+creator = "Mariano Guadalupe Vallejo, President of California"
+audience = "the Confederal Council"
+agenda = "to give what was asked for, on advice he had taken care to have"
+says = "California assents to the appointment for one year; the houses have been consulted."
+omits = "That a condition was asked for."
+credibility = "the instrument itself"
+held = "the Council's papers"
+canon = ["L640"]
+
+[[doc]]
+id = "two-columns-page-1861"
+title = "the page of two columns"
+aliases = ["the page of two columns, March 1861"]
+kind = "periodical"
+standing = "in-world"
+date = "1861-03"
+creator = "a San Francisco paper; ordered by the Chancellor, who owned it in July"
+audience = "Americans in the West, Oregon's above all"
+agenda = "to let Lincoln argue with Lincoln"
+says = "His inaugural on the perpetual Union in one column, his speech of 1848 on the right of revolution in the other."
+omits = "Any comment, and who had ordered it."
+credibility = "every word in it is Lincoln's"
+held = "the paper's bound run"
+canon = ["L652", "CR-068 M8"]
+
+[[doc]]
+id = "lincoln-speech-january-1848"
+title = "Lincoln's speech of 12 January 1848"
+aliases = ["the speech of 12 January 1848"]
+kind = "periodical"
+standing = "real"
+date = "1848-01-12"
+creator = "Abraham Lincoln, member for Illinois"
+audience = "the House, and his district"
+agenda = "to show that the war with Mexico was begun wrongly"
+says = "Any people with the will and the power may rise up and shake off the existing government."
+omits = ""
+credibility = "the printed speech"
+held = "the pamphlet printed by Gideon, Washington, 1848"
+canon = ["CR-068 M8"]
+note = "Checked against the House Divided text (Basler) and the Papers of Abraham Lincoln, 25 December 2026. The passage speaks of Texas and Mexico, and stands in Pacifica's 1848 as in ours."
+
+[[doc.quote]]
+text = "Any people anywhere, being inclined and having the power, have the right to rise up, and shake off the existing government, and form a new one that suits them better."
+first = "PROPOSED for G2; 37-two-columns.md, the-two-sumters"
+
+[[doc]]
+id = "lincoln-inaugural-1861"
+title = "Lincoln's first inaugural"
+aliases = ["the first inaugural"]
+kind = "periodical"
+standing = "real"
+date = "1861-03-04"
+creator = "Abraham Lincoln"
+audience = "the South, and the border"
+agenda = "to keep the Union without firing first"
+says = "The Union is perpetual."
+omits = ""
+credibility = "the printed address"
+held = "the newspapers of March 1861"
+canon = ["CR-068 M8"]
+note = "Checked against the American Presidency Project, 25 December 2026. Canon has this sentence as in history (CR-068 G1)."
+
+[[doc.quote]]
+text = "I hold that in contemplation of universal law and of the Constitution the Union of these States is perpetual."
+first = "PROPOSED for G2; 37-two-columns.md, the-two-sumters"
+
+[[doc]]
+id = "sumter-order-1861"
+title = "the Sumter order of 29 March 1861"
+aliases = ["the Sumter order of 29 March"]
+kind = "workaday"
+standing = "real"
+date = "1861-03-29"
+creator = "Abraham Lincoln"
+audience = "the Secretary of War"
+agenda = "to have ships ready without saying that they would sail"
+says = "An expedition, to move by sea, to be got ready to sail as early as 6 April."
+omits = "Where to."
+credibility = "the order itself"
+held = "the Official Records"
+canon = ["CR-068 K15"]
+note = "Stage 3 checks the wording against the Official Records before any of it is quoted."
+
+[[doc]]
+id = "pacific-squadron-orders-1861"
+title = "the orders to the Pacific squadron, spring 1861"
+aliases = ["the orders to the Pacific squadron"]
+kind = "workaday"
+standing = "in-world"
+date = "1861-04"
+creator = "the Navy Department"
+audience = "its flag officer in the Pacific"
+agenda = "to have one war at a time"
+says = "He is to give Monterey no grievance of any kind."
+omits = "What to do about a neutral packet."
+credibility = "orders; one of his captains did not follow them"
+held = "the Navy Department's letter-books"
+canon = ["CR-068 K15"]
+
+[[doc]]
+id = "sausalito-inventory-1861"
+title = "the Sausalito storekeeper's inventory"
+aliases = ["the inventory at Sausalito"]
+kind = "workaday"
+standing = "in-world"
+date = "1861-06"
+creator = "the American storekeeper, on the day the door was sealed; countersigned by the Republic's officer"
+audience = "whoever would one day have to pay"
+agenda = "to have every barrel admitted"
+says = "Coal, cordage, and salt beef enough for the squadron for a year."
+omits = "Any opinion."
+credibility = "two enemies signed it"
+held = "the interned stores' file"
+canon = ["L627"]
+
+[[doc.quote]]
+text = "Beef, salt, 340 barrels, sound."
+first = "PROPOSED for G2; 37-two-columns.md, the-two-sumters"
+
+[[doc]]
+id = "lincoln-message-july-1861"
+title = "Lincoln's message of 4 July 1861"
+aliases = ["the message of 4 July"]
+kind = "report"
+standing = "analogue"
+date = "1861-07-04"
+creator = "Abraham Lincoln"
+audience = "Congress, and everyone else"
+agenda = "to say who had begun it"
+says = "That Charleston had been told only bread would be sent. That the right of revolution belongs to a people who can use it themselves and can name their wrong."
+omits = "Monterey, and the page he was answering."
+credibility = "a lawyer's brief, and he knew it would be read as one"
+held = "the message as printed"
+differs = "The passage on revolution, and the report of the packet, are Pacifica's: paraphrase only. The passage on the bread is history's."
+canon = ["L652", "CR-068 G1"]
+note = "The bread passage checked against the American Presidency Project, 25 December 2026."
+
+[[doc.quote]]
+text = "the giving of bread to the few brave and hungry men of the garrison"
+first = "PROPOSED for G2; 37-two-columns.md, the-two-sumters"
+
+[[silence]]
+id = "paiute-dead-1860"
+question = "How many of Numaga's people were killed at Pyramid Lake and on the Truckee in June 1860?"
+canon = "L604 gives no figure; the accounts do not agree"
+witnesses = ["hays-report-1860", "winnemucca-life-1883"]
+
+[[silence]]
+id = "lincoln-and-the-first-shot"
+question = "Did Lincoln send the ships to Charleston in the hope that it would fire?"
+canon = "CR-068 K15 (the contrast suggests a choice; it does not prove that he wanted the war)"
+witnesses = ["sumter-order-1861", "pacific-squadron-orders-1861", "lincoln-message-july-1861"]

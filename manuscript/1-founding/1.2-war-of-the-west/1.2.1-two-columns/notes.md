@@ -31,4 +31,10 @@
 
 **22:12, the author:** do not open chapter 1 or 2 on a Chronicler essay. *The assent*, Chr1, *The nursery*; *The testing floor*, Chr2, *The strait*. The Chronicler then opens only chapters 4 and 6, as "a deliberate thunderclap". Done in `brief.md` §2; the Carson Convention moves from Chr1 to Chr3, because the nursery comes before it.
 
-**Resume here:** G1, the author's answers to `brief.md` §9.
+**22:13, the author:** "The rest are also approved, you can proceed to stage 2." G1 passed; the decisions are in `brief.md` §11.
+
+## Stage 2 (25 December 2026)
+
+Twenty scenes in six chapters (32 to 37), 15,900 words in targets; five Chronicler cards; the papers in `archive/finding_aid.toml` under "1.2.1". The outline check's "in 5 places on 23 April 1861" is one day at Carquinez, scene by scene, and is expected.
+
+**Resume here:** the outline review, then G2.

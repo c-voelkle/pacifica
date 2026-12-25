@@ -1,0 +1,57 @@
++++
+dateline = "Carquinez · 23 April 1861"
+synopsis = """Genth hands Elias the school's bill over supper, and it is right to the cent. In the laboratory Kate Layne, sixteen, says that uranium does something nobody has explained, and Charles Peirce, twenty-one, is appointed to take her apart. She catches him on the hour. Afterwards everyone goes down to the water."""
+turn = """Elias has seen a clever man beaten in front of forty people and enjoy it, and he asks for the sheet of paper."""
+canon = ["CR-049", "CR-049-R1", "CR-034"]
+mode = "pov"
+mode_note = "Elias throughout, so that the evening and the sittings of chapter 36 are seen by the same man (G1 Q2)."
+draft = "stub"
++++
+
+§ supper · elias · 1861-04-23
+<!--
+where: the tables outside the laboratory, Carquinez
+present: CT-ELIAS, CT-FREDERICK-GENTH, CT-JAMES-SYLVESTER, CT-ERICSSON, CT-CHARLES-PEIRCE, a fellow of the Calculation Office (does sums upside down)
+mentioned: CT-KATE-BRANDEGEE, CT-GUSTAV-ZEUNER
+turn: He has come to bring the bill down and he pays it.
+synopsis: They eat outdoors because the evening is warm and the hall is full of drawings. Genth passes the bill along with the bread. Elias has three objections, and Genth has the figures for all three. Sylvester takes him in to see the calculator, which has been turning out one table of tides since Friday and can do nothing else. A young man at the end of the table finishes other people's sentences, and people let him, because he gets them right.
+reveals: science: a machine that calculates, and does one table at a time and nothing more
+build: Enters on the bill arriving under a plate of bread. Particulars: the calculator's lead strip with the figures standing in it; a jar of uranium yellow from Joachimsthal holding down the tablecloth; oranges, and a Paris journal somebody has been peeling them on to. Stops with Genth wiping his knife and saying that they will begin when the light goes.
+unsaid: that he is enjoying himself
+weight: scene
+target: 700
+note: L506, L523, L526. The assistant's garlic is explained by now (Chr2), and somebody moves down the bench. The machine is not praised: its attendant is bored by it. Ericsson still has not given a date. The *Comptes rendus* is the journal under the oranges. Peirce is not named to Elias until `the-hour`.
+status: stub
+-->
+
+§ the-hour · elias · 1861-04-23
+<!--
+where: the Laboratory of Light, Electricity and Matter, Carquinez
+present: CT-ELIAS, CT-KATE-BRANDEGEE, CT-CHARLES-PEIRCE, CT-FREDERICK-GENTH, CT-JAMES-SYLVESTER, CT-ERICSSON, a visitor from Freiberg (muffler, indoors, in April)
+mentioned: Niépce de Saint-Victor, Benjamin Peirce
+turn: Peirce takes away half of her rule with an average, and she gives him back the hours he averaged.
+synopsis: Genth reads out what is established, what is conjecture and what would settle it. Kate Layne shows a plate with her mother's door key on it, taken in the dark through black paper, and says that this is not stored light and belongs to the uranium. Peirce, appointed to answer her, says that the leaves of her electroscope fall because of the fog, and he has worked out from her own book how fast. She asks him which hours he used. He looks at the page for some time and laughs.
+reveals: science: uranium acts by itself, always, and nobody in the room can say what it is that acts
+build: Enters on a sash going up. Particulars: the key on the plate, going from hand to hand; the gold leaves coming down together with nobody touching them; her book, with an empty dish read beside every full one. Stops with Elias asking whether he may have the ruled sheet off the wall.
+unsaid: what he wants the sheet for
+weight: set-piece
+target: 1800
+plants: struck-readings, ruled-sheet
+note: L526, L506; CR-049; G1 Q4, Q7. The reader of I-4 knows about the hour; Elias does not, and nobody tells him. Peirce, conceding, offers his father's rule for doubtful observations (*Hist.*, 1852) to strike out one bad reading, a dish of ground pitchblende; the ore's share of uranium is off the dealer's label; she keeps it in the book. The visitor addresses his question to Genth, and Genth looks at the ceiling until he asks her. Elias does not follow all of it, and the narration says where he stops following. Her age is given once. No *ray*, no *radioactive*. Open to 1867 and 1908; `the-right-fortnight` is touched and not paid.
+status: stub
+-->
+
+§ the-landing · elias · 1861-04-23
+<!--
+where: the landing below the school, Carquinez
+present: CT-ELIAS, CT-CHARLES-PEIRCE, CT-KATE-BRANDEGEE, CT-ERICSSON
+turn: He stops asking Ericsson for the date and stays on for the last boat.
+synopsis: The moon is nearly full and everybody goes down to the water, the winners and the losers. Peirce is carrying the electroscope's case for her and arguing. Somebody goes in off the end of the landing in his clothes. Elias has Ericsson alone at last, and they watch, and he does not ask.
+reveals: character: he can let a thing go, for the length of an evening
+build: Enters on a splash. Particulars: the case held up level out of the wet; Elias's boots, which he does not take off; the ruled sheet rolled in his coat. Stops with the skiff coming in across the moon and somebody in it calling for a line.
+unsaid: that he cannot swim, and that the news is already on the road
+weight: bridge
+target: 400
+note: The news of Sumter reached San Francisco on 24 April (*Hist.*). The scene does not hint at it and no line leans on it. The water is `the-surf`'s (chapter 30): a man who has been in it once. Stage 3: moonrise and tide.
+status: stub
+-->

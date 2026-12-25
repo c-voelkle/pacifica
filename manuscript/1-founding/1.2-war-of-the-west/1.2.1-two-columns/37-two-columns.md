@@ -1,0 +1,75 @@
++++
+dateline = "Charleston, Sausalito, Monterey and San Francisco · March – July 1861"
+synopsis = """The Chronicler reads the newspaper page that set Lincoln against Lincoln, and asks why he sent ships to one storehouse and none to the other. The Council votes its objects in July, and Victoria moves two of them. The boat's flag goes up over the expedition. Lincoln's message comes, and it answers the page."""
+turn = """The war has begun, with its reasons in print, and the best answer to them has been printed too."""
+canon = ["CR-068", "CR-075", "CR-108-R11"]
+mode = "mixed"
+mode_note = "The Chronicler opens it: the second and last place in the section where American history comes through the door."
+draft = "stub"
++++
+
+§ the-two-sumters · chronicler · 1861-03/1861-06
+<!--
+where: Charleston harbor; Richardson's Bay, Sausalito; Washington; San Francisco
+present: CT-CHRONICLER
+mentioned: CT-ABRAHAM-LINCOLN, William Seward, CT-ELIAS, CT-VALLEJO, Robert Anderson
+turn: The method that made the Republic's case against Lincoln, applied to him once more, makes most of his case for him.
+synopsis: A San Francisco paper prints two passages from Lincoln side by side, thirteen years apart, and says nothing. The Chronicler tries the same with two storehouses. To the one in Charleston harbor Lincoln sent ships, and to the one in Richardson's Bay he sent none, and an order to give no offense. The Democrats of 1865 said that he wanted the first shot. The storekeeper's inventory at Sausalito shows beef for a year. At Sumter there was none.
+reveals: alternate history: the Union has a second garrison it cannot hold, and lets it go in silence
+cites: the page of two columns, March 1861; the speech of 12 January 1848; the first inaugural; the Sumter order of 29 March; the orders to the Pacific squadron; the Sausalito storekeeper's inventory; Lincoln's message of 4 July
+build: Enters on the page, both columns given, with nothing between them. Particulars: the page; the inventory's barrels of beef; the seal on the door in June. Stops on Lincoln's own answer about the bread.
+unsaid: that he chose his war, or that he did not
+weight: set-piece
+target: 600
+note: Chr5, forensic. L627, L652; CR-068 K14, K15, M8, A6; G1 Q3, Q10. The two passages are real and are quoted (short). The answer about bread is in the message as history has it. The invented passage of the message is not quoted. The verdict: the contrast suggests that Sumter was a choice, and does not prove that he wanted a war.
+status: stub
+-->
+
+§ the-objects · elias · 1861-07
+<!--
+where: the Council house, Monterey, and its anteroom
+present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, CT-SHERMAN, CT-JOHN-PAPA-II, Edward Baker
+mentioned: CT-ABRAHAM-LINCOLN, CT-JOHN-BURCH
+turn: The Council turns down a fair offer with its reasons written out, and she takes his promise and makes it the kingdom's.
+synopsis: Lincoln has offered to let the men go, hold an inquiry and pay the sailor's family. Elias lays the offer before the Council whole, with his reply, and says that he will stand down if it prefers the offer. It does not. The objects are read clause by clause and voted. When they come to the islands Victoria moves the words herself. He has not told anyone what he promised her in the rain. Then he goes out to the anteroom, where Baker has been sitting since four o'clock.
+reveals: institutions: a war is voted with a list of what would end it
+build: Enters on the clerk reading the offer aloud, all of it. Particulars: the hands going up, eighteen; her words going into the margin in the clerk's writing; Baker's cold coffee. Stops with Baker standing up and holding out his hand.
+unsaid: whose promise the island clause is
+weight: set-piece
+target: 900
+note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. Three objects are given in words, and the other two are named. The sealed minute is one sentence. The flag resolution is here in a clause (Victoria: one flag that a boarding officer cannot say he mistook), and is shown in `the-star`.
+status: stub
+-->
+
+§ the-star · elias · 1861-07
+<!--
+where: the Navy Board's wharf, San Francisco
+present: CT-ELIAS, CT-KAIULANI, CT-MARCUS-I, the flagship's boatswain (blue knuckles)
+mentioned: the dead sailor
+turn: What two boys sewed to be seen at two hundred yards goes up over an army.
+synopsis: Victoria wanted one flag that no captain could say he had mistaken, and Elias had seen one. On a morning in the middle of July it goes up on the expedition's flagship, red and white-edged on the blue. The boatswain has never seen it before and wants to know which way is up. It has eight points, so it does not matter. The troopships begin to move.
+reveals: alternate history: the Confederation has a flag of its own, five years after its founding
+build: Enters on the boatswain turning the flag round in his arms, looking for the top. Particulars: the white edge, coarse stitching copied by a sailmaker who thought it was meant; the halyard; Victoria counting the points under her breath, in Hawaiian. Stops with the last transport's stern going into the fog.
+unsaid: that some of the men aboard are seventeen
+weight: scene
+target: 600
+pays-off: boat-flag
+note: CR-108-R11 A19; G1 Q8; L652 (mid-July). The king keeps his own flag at Honolulu. Nothing is compared with 1846 or 1856. Whether the crew's two fellows are aboard is not said. Stage 3: July fog, the hour, the ship's name.
+status: stub
+-->
+
+§ the-answer · elias · 1861-07
+<!--
+where: the Protector's office, Monterey
+present: CT-ELIAS, the telegraph boy (out of breath)
+mentioned: CT-ABRAHAM-LINCOLN, Edward Baker, CT-ALVARADO
+turn: Lincoln has read the page more closely than the man who printed it, and Elias sees where.
+synopsis: The message of 4 July comes with the eastern papers in the third week of the month. Elias reads it standing. It concedes the right of 1848, whole, and then says whose right it is: a people's who can use it themselves, and can name their wrong. He gets the page of March out and lays it beside the message, and reads both again. The boy is at the door with a telegram about the Columbia.
+reveals: character: he can tell when he has been answered
+build: Enters on the wrapper torn off the eastern papers. Particulars: the page of March, gone soft at the folds; his own pencil in the margin of the message, *yes*; the boy's breathing. Stops with his hand out for the telegram and his eyes still on the column.
+unsaid: that he does not laugh
+weight: scene
+target: 700
+note: L652; CR-068 G1, PP2; G1 Q3, Q10. The invented passage is paraphrased and never set in quotation marks as Lincoln's. The message names no country and was written before the crossing. Stage 3: the overland time of the message; the telegram's news (the crossing; Astoria's day is OPEN, CR-068 K18). End of the section; I-5 follows.
+status: stub
+-->

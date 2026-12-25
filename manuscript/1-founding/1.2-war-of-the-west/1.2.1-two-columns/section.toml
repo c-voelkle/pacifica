@@ -1,13 +1,14 @@
-# 1.2.1 in the macro outline. Planned: no chapters yet. Write synopsis and turn
-# when the section is stubbed; `plan` is the outline's material, not canon.
+# 1.2.1. Stubbed at Stage 2 (manuscript/PROCEDURE.md) from brief.md, which passed G1 on
+# 25 December 2026 (22:13): six chapters, twenty scenes, 15,900 words in targets. `plan` is the
+# macro outline's material, kept for reference; the stubs govern.
 title = "The Two Columns"
 span = "1860–1861"
 when = "1860/1861"
 voices = ["elias"]
 pov_note = "Elias"
-synopsis = ""
-turn = ""
-chapters = []
+synopsis = """In 1860 Victoria beats Elias by the rules he wrote, and Hawaii withholds its assent to a war over Washoe. In April 1861 he goes up to Carquinez for a date and a smaller bill, and sees a girl of sixteen take apart the cleverest young man in the country, who enjoys it. A Union captain boards a Hawaiian packet. Elias is made Protector with his wife's help and his godfather's warning, puts the war through the form of a challenge evening, and wins it on every point but one, which Sherman takes. Lincoln answers him in July."""
+turn = """The Republic goes to war lawfully, with its reasons in print, by a form that tested everything except whether to go."""
+chapters = ["the-line", "the-works", "the-evening", "the-packet", "the-respondent", "two-columns"]
 # Author, 25 December 2026, 06:52, for the brief: the London debt, paid off in 1859 (L486), is mentioned here;
 # Kalanimoku, born March 1860 (CR-098), is named in the first scene that shows him; the common flag
 # is the navigator's star, one star of eight points in California's red, edged in white, on ocean blue (CR-108-R11 A19, D-7;

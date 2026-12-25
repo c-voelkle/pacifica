@@ -1,0 +1,114 @@
+# Chronicler cards for 1.2.1 (PROCEDURE.md, "Chronicler passages"). One card per Chronicler
+# scene, keyed by the scene's slug. Check with: python3 tools/chronicler.py cards 1.2.1
+#
+# Written at Stage 2, 25 December 2026, from the brief's §8 as decided at G1 (22:13). Five passages:
+# one compression, two essays, two forensic. Their papers are in archive/finding_aid.toml under
+# "1.2.1"; the author decides them on the record sheet at G2.
+
+archive_slot = "how-they-knew-the-name"   # the school's mailing list (G1 Q16)
+
+[card.the-line]
+job = "compression"
+question = "Why did five hundred men cross a line in 1860 that their own government had asked for in 1850?"
+lens = "before-and-after"
+foil = "A frontier clash over silver that nobody could have foreseen."
+docs = ["treaty-of-monterey-1850", "ott-washoe-assay-1859", "hays-report-1860", "winnemucca-life-1883"]
+background = []
+collision = "Hays's report counts the enemy's dead; Sarah Winnemucca, whose people they were, remembers how the war began, in the cellar of a trading station, and does not agree about who won it."
+linger = "The two counts of the dead."
+limit = "How many Paiute were killed. The volunteers' figures and the people's own do not meet, and he prints both."
+speculation = "none"
+already_dramatized = [
+  "the ambush in the Council house (the scene before): not retold",
+  "the withdrawal and the Carson Convention: kept for `ranchero-spotty`",
+]
+silences = ["paiute-dead-1860"]
+frame = false
+stops_on = "The two counts, side by side."
+hangs_on = "The meridian, ruled on a map in 1850 by men who had never stood on it."
+must_survive = ["the line was the Republic's own request", "the silver lay east of it", "the volunteers are still across it on the day of the debate"]
+exemplars = ["the-gazette"]
+note = "Chr1. L368, L596, L599, L604. Goes past the short form (450 words), so it takes every layer. The women's abduction is stated plainly, once."
+
+[card.how-they-knew-the-name]
+job = "essay"
+question = "Why did Freiberg believe a journal from a place its librarians could not find?"
+lens = "internal-contradictions"
+foil = "Gold bought the professors, and the professors bought the name."
+docs = ["mittheilungen-mailing-list-1858", "mittheilungen-1858", "genth-report-1853", "freiberg-notice-1859", "mill-royalty-account-1859"]
+background = ["london-bond-cancelled-1859", "gazette-first-number-1849"]
+collision = "The mailing list shows a school that had to introduce itself. The notice at Freiberg shows what did it: the reviewer had checked the circles on an engine of his own, and he had noticed that the paper on the ore began by citing a report against the school's own founder."
+linger = "The margin of the mailing list, filling."
+limit = "Whether anyone would have written back without the 1853 report. The reviewer says only that he had read it."
+speculation = "none"
+already_dramatized = [
+  "Genth's proof and the founder's *Print it* (chapter 26): named, not retold",
+  "the wager and the garlic (the scene before): explained in passing, not retold",
+]
+silences = []
+frame = false
+stops_on = "The address in the list that never answered."
+hangs_on = "Two hundred addresses in a clerk's hand and an empty margin."
+must_survive = ["Zeuner's circles", "the telluride, won by roasting and chlorine", "the founder's own mill pays the royalty", "the London debt is paid"]
+exemplars = ["the-gazette"]
+note = "Chr2 and the archive slot. L486, L523; CR-034 A12, A19, A22."
+
+[card.ranchero-spotty]
+job = "essay"
+question = "Why did the name that should have finished Lincoln in 1860 do him no harm where he needed votes, and what did he do about California once he had them?"
+lens = "competing-priorities"
+foil = "A President with a grudge against the country that had made him a joke."
+docs = ["spot-resolutions-1847", "lincoln-douglas-debates-1860", "campaign-sheet-ranchero-1860", "carson-convention-1860", "lincoln-note-baker-1861", "sherman-letter-may-1861"]
+background = []
+collision = "The campaign sheet says that he lost the coast; his own party's speakers say that the South did, which preferred a foreign California to a free State. Both rest on the same resolutions."
+linger = "The woodcut."
+limit = "What Lincoln thought of the name. He referred those who asked to his printed record."
+speculation = "none"
+already_dramatized = ["the Council's refusal (chapter 32): one clause"]
+silences = []
+frame = false
+stops_on = "The rail of the Panama steamer, with the question neither man asked."
+hangs_on = "A long man in a sombrero, hunting for a spot with a lantern."
+must_survive = ["the Carson Convention and the withdrawal", "Lincoln President, the South gone, Sumter", "Baker at Monterey", "Halleck gone east, Sherman stayed"]
+exemplars = ["why-they-followed"]
+note = "Chr3. L608, L610, L627; CR-068 K9-K13; CR-064. Douglas's words on the coast are paraphrased only."
+
+[card.the-bankrupt]
+job = "forensic"
+question = "Why did the houses at Sacramento hear Alvarado out, find no answer to him, and vote the other way?"
+lens = "competing-priorities"
+foil = "They discounted him for his grievance."
+docs = ["sacramento-journal-may-1861", "sacramento-paper-may-1861", "vallejo-assent-1861"]
+background = ["dacier-plutarch-vol-2"]
+collision = "The journal records a speech, an answer and no motion. The newspaper records that after the speech nobody spoke for some time, and how long."
+linger = "Alvarado asking the clerk to put down that he is a bankrupt."
+limit = "What the members said to one another afterwards. No paper has it."
+speculation = "none"
+already_dramatized = []
+silences = []
+frame = false
+stops_on = "The journal's entry that no motion was made."
+hangs_on = "The blot where the clerk stopped."
+must_survive = ["he asks that the Protector come in person before any renewal", "the condition is not voted", "Vallejo signs"]
+exemplars = ["the-gazette"]
+note = "Chr4. L640; CR-112. Vallejo's answer gets its full weight; the losing side is not made foolish, and neither is the winning one."
+
+[card.the-two-sumters]
+job = "forensic"
+question = "Did Lincoln, who sent ships to one storehouse he could not hold and none to the other, choose his war?"
+lens = "opposing-forces"
+foil = "Yes, says the Republic's schoolbook; no, says the Union's."
+docs = ["two-columns-page-1861", "sumter-order-1861", "pacific-squadron-orders-1861", "sausalito-inventory-1861", "lincoln-message-july-1861"]
+background = ["lincoln-speech-january-1848", "lincoln-inaugural-1861", "buchanan-vallejo-convention-1848"]
+collision = "The orders to the squadron show that he knew how to avoid a war. The inventory shows that Sausalito was not hungry, and the message says that Sumter was."
+linger = "The page, both columns, with nothing between them."
+limit = "Whether he hoped that Charleston would fire. The papers show a man who had weighed it and do not show which way he wished it."
+speculation = "marked"
+already_dramatized = ["the page among the letters (`under-what-flag`): recognized, not explained"]
+silences = ["lincoln-and-the-first-shot"]
+frame = false
+stops_on = "Lincoln's own answer about the bread."
+hangs_on = "The page."
+must_survive = ["the two passages", "the storehouse sealed in Pacifica's hands", "no ships sent to it"]
+exemplars = ["the-gazette"]
+note = "Chr5. L627, L652; CR-068 K14, K15, M8, A6. The guess, where marked, rests on the squadron's orders. The two passages count as the page's wording."

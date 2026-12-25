@@ -1,0 +1,76 @@
++++
+dateline = "Monterey and Sacramento · May – June 1861"
+synopsis = """The Chronicler follows a nickname from a speech of 1848 to the White House, by way of the Carson Convention. A Union captain has boarded a Hawaiian packet, a sailor is dead, and Victoria comes ashore with the kingdom's assent already signed and will not hand it over until she has read her husband's Southern letters. At Sacramento Alvarado warns the houses and loses. Elias reads his godfather's letter on his first morning as Protector."""
+turn = """He has the office, lawfully and with her help, and one man has told him what is wrong with it."""
+canon = ["CR-068", "CR-075", "CR-112", "CR-064"]
+mode = "mixed"
+mode_note = "The Chronicler opens it: the first of the two places in the section where American history comes through the door."
+draft = "stub"
++++
+
+§ ranchero-spotty · chronicler · 1858/1861-05
+<!--
+where: Ottawa and Chicago, Illinois; Carson Valley; Washington; San Francisco
+present: CT-CHRONICLER
+mentioned: CT-ABRAHAM-LINCOLN, Stephen Douglas, Edward Baker, CT-HENRY-HALLECK, CT-SHERMAN, CT-ELIAS
+turn: The man the papers mocked for losing California is President, and his first word to it is an old friend.
+synopsis: In 1848 Lincoln asked a President to show him the spot, and the name stuck. Douglas used it in 1858, and in 1860, with Pacifican volunteers in Washoe, the papers made it *Ranchero Spotty*. The Chronicler shows why it did him no harm where he needed votes, and how the troops came home under the Carson Convention before the poll. The South left. Lincoln sent Edward Baker to Monterey, and in May Halleck took the steamer the other way and Sherman saw him aboard.
+reveals: alternate history: the lost coast becomes a Republican exhibit against the Slave Power
+cites: Lincoln's spot resolutions of December 1847; the printed debates of 1858; a campaign sheet of 1860; the Carson Convention; Lincoln's note to Baker; Sherman's letter to his brother, May 1861
+build: Enters on the woodcut in the campaign sheet, a long man in a sombrero hunting for a spot with a lantern. Particulars: the woodcut; the date of the Convention set beside the date of the poll; Sherman's one line on Halleck. Stops at the rail of the steamer, with neither man having asked.
+unsaid: that either of them was wrong to go or to stay
+weight: scene
+target: 750
+note: Chr3. L608, L610, L627; CR-068 K9–K13; CR-064; G1 Q14. It closes Washoe. Douglas's added words are paraphrased only (CR-068 K9). One errand: the nickname, from the first paragraph to the last. The secession winter is one sentence, and so is Sumter.
+status: stub
+-->
+
+§ under-what-flag · elias · 1861-05
+<!--
+where: the Customs House wharf and the Chancellor's office, Monterey
+present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, Victoria's secretary (seasick; hatless)
+mentioned: the dead sailor, CT-ALEXANDER, CT-WYLLIE, Edward Baker
+turn: She has the kingdom's assent in her case, signed, and he must give her every letter before she opens it.
+synopsis: Victoria comes off the steamer and says a man's name, and it is the name of the sailor who was killed. The captain who boarded the packet had not known, he said, whose protection her flag was under. She has the assent, with her own signature on it beside the king's. She wants to read what her husband has been writing to the South before she hands it over. He puts the letters on the table. Under them is a newspaper page, and she asks whose that is, and he says that it is his.
+reveals: institutions: the kingdom's consent has a price, and the price is that nothing is kept from it
+build: Enters on the name, said before she has let go of the rail. Particulars: her case, and her hand flat on it while she reads; the letters, eleven of them; the page of March, folded small. Stops as she squares the letters and unlocks the case.
+unsaid: that in 1860 she would have had to ask someone else
+weight: set-piece
+target: 1000
+note: L637; CR-075 F1.3 (she signs at Honolulu and carries it); G1 Q9, Q15; CR-068 M8 (he ordered the two columns in March). By steam both ways (brief §3). The reader sees one line of one letter; Stage 3 proposes it from CR-068, with the number and the correspondents. The page is named here and shown whole in `the-two-sumters`. The sailor's name and island are Stage 3's proposal; naming him amends CR-075 F2.3, which leaves him unnamed. Baker's note of early May and the "leash" are one clause in Vallejo's mouth.
+status: stub
+-->
+
+§ the-bankrupt · chronicler · 1861-05
+<!--
+where: the two houses, Sacramento
+present: CT-CHRONICLER
+mentioned: CT-ALVARADO, CT-VALLEJO, CT-ELIAS, Solon, Pisistratus
+turn: The warning the houses would not vote on is the one line of the debate that every later quarrel over the office will quote.
+synopsis: Vallejo will not sign California's assent alone, and in the last days of May he asks the houses. Alvarado comes up from San Pablo, ill and sober, and names his own bankruptcy before anyone else can. He says what Solon said, and asks for one condition: that the Protector come and ask in person before any renewal. Vallejo answers him with the dead sailor. The Chronicler sets the journal beside a newspaper's account of the same hour and finds that the journal leaves out the silence.
+reveals: institutions: a power given in an emergency is kept by the givers' not asking for it back
+cites: the journal of the houses, May 1861; the Sacramento paper's report of the same sitting; Vallejo's instrument of assent
+build: Enters on Alvarado asking the clerk to put down that he is a bankrupt. Particulars: the clerk's hesitation, a blot in the journal; the length of the silence, which only the newspaper gives; Vallejo's signature. Stops on the entry that no motion was made.
+unsaid: that Alvarado was right
+weight: scene
+target: 500
+note: Chr4, forensic. L640; CR-112 D-27, D-36; G1 Q13. Solon's line is paraphrased from the Life. He does not say that the man is dangerous. His son Valentín's death (L662) is 1.2.2's.
+status: stub
+-->
+
+§ the-letter · elias · 1861-06
+<!--
+where: the Protector's office, Monterey
+present: CT-ELIAS, CT-MARCUS-I, the messenger from the Navy Board (salutes twice)
+mentioned: CT-ALVARADO, CT-CASTRO
+turn: He reads the only advice anyone gives him about the office, and puts it in the pocket with the sheet.
+synopsis: On his first working day as Protector Elias reads Alvarado's letter in four pieces, between people who want signatures. It does not ask him to refuse. It says that when the year is out he should go to them himself, in their own house, and let them see his face while they decide. He signs three things before he gets to the end.
+reveals: character: Alvarado still writes to him as a godfather and not as a creditor
+build: Enters on somebody else's paper being laid on top of the letter. Particulars: the godfather's hand, larger than it was; the ink on Elias's thumb; the ruled sheet from Carquinez in the same pocket. Stops in the middle of a signature.
+unsaid: that he will do it by messenger
+weight: scene
+target: 450
+plants: ask-in-person
+note: L640; CR-112. 1 June 1861 was a Saturday, so his first working day is Monday the third. The letter's words are Stage 3's to propose, one or two sentences on the page. Castro is dead and Quiroz has gone: nobody else calls him *ahijado*.
+status: stub
+-->
