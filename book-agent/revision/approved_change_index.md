@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 122 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 123 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2126,6 +2126,33 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - Whether Pruett knew of the back stair before August 1851, and whether he ever spoke of it (A4, D-6).
 - L366 states the deathbed wish as fact against L197 and CR-107 rule 3 (older than this CR).
 - When and where Hannah Thorne died, and why her letters never reached her son (for the 1863 brief).
+
+### CR-108-R11 — Section 1.1.5, "Two Oceans": the ship that goes when she is asked, the price of Article XIV, the name and flag of Pacifica, and the Chronicler's present (1851–1860; frame c. 2026)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- John Papa ʻĪʻī leads the Hawaiian mission of autumn 1854 with Wyllie's sealed instructions; the first article of the Treaty of Honolulu is Victoria's: a ship comes when the king asks and goes when he asks, two days, and no venture licensed to the islands without his leave (A1; L418, L420).
+- Elias asks for Puʻuloa in full council in July 1855 and Victoria refuses it: a ship can be asked to go, and a dockyard cannot (A2; L420).
+- On becoming First Minister Elias sells every share he holds in the Mokelumne claims at public auction (A3; L530).
+- June 1856: Victoria asks for a signature over a Protector's orders and is refused; in a Protector's year the treaty's ship stays; ʻĪʻī names 31 July and she signs only with the President. In March 1856 California had settled by letter with the French governor at Tahiti how near the French may come, without telling Honolulu (A4, D-5; L549, L558).
+- Corrections: Coleman sat on the executive of 1851; the fire contracts are of the winter of 1851–52; the government has no militia but the Committee's; the stone jail came of the settlement of 1852; the choir sings at the dinner; Vallejo signs a month after Benicia (A5; L535, L541, L547, L551, L554, L832).
+- Sherman will not lead the Republic's men into the country he served (A6; L577).
+- Under the Treaty of Edo California learns the smiths' laid steel and the carpenters' framing without nails (A7; L445).
+- The lands are recited at the wedding and Elias claims none; he is a Catholic by baptism and is married by a Protestant, which Castro remarks on in January 1860 (A8, A18; L426).
+- Castro's question about the Pájaro and its answer (A9; L602). Elias is at San Francisco, not Honolulu, when his son is born in March 1860 (A10; L447). CR-108-R12's three marks stand in chapter 31 (A11).
+- The Chronicler's century may show with no quota where it does work for the passage, with no event after 1932 beyond the archive openings and nothing on the crown, the Concord or borders; the companies still read the Roll of Deeds aloud (A12, D-1; L264, CR-107).
+- Who rode through the camps in May 1851 stays unsettled (A13; L379); how Vallejo was asked in 1850 and how the petition became the Occupancy Act (A14; L361, L363); Frémont's steward at the recorder's counter in June 1849 (A15; L317, L320).
+- Vallejo names Pacifica in July 1856 for the ocean, which belongs to neither country; the name is never tied to the hunger of Magellan's crew (A16, D-6; L549).
+- On 31 July 1856 the king's flag and California's red star go up side by side, and there is no common flag yet (A17; L549).
+- The flag of Pacifica is the navigator's star: one star of eight points in California's red, edged in white, on ocean blue, without the Union Jack; the kingdom keeps its own flag at home (A19, D-7; L549).
+- John Papa ʻĪʻī is registered as CT-JOHN-PAPA-II (D-4). victoria.toml is approved for 1854–1860 (D-2) and elias.toml's floors are 15 words and 7% (D-3).
+
+**Still open:**
+- Who rode through the camps in May 1851 (A13).
+- What the watcher at Edo concluded (A11).
+- What Victoria answered at the head of Nuʻuanu (CR-075).
+- Who signed the letter to Tahiti (D-5).
+- Who proposes the common flag and where it is first seen (A19; for the brief of 1.2.1).
 
 ### CR-108-R12 — Interchapter I-4: Hisa's night in the shogun's mint, the burn and the unwritten name (1858)
 

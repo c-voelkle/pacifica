@@ -363,3 +363,12 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 **06:52, the author's answers:** D-1 to D-5 approved. (1) Two flags on the day of the signing; what Pacifica's own flag looks like is to be brainstormed, without the Union Jack (CR-108-R11 A17, D-7). (2) Castro remarks on the wedding in his last scene (A18). (3) The paid debt is mentioned in 1.2.1. (4) Kalanimoku is named in his first scene. (5) I-3's details stay for its brief. The texts for (1) and (2) wait as suggestions in the G4 reading copy; the chapters are unchanged. Points 3 to 5 are noted in the two `section.toml` files.
 
 **07:01, the author on the flag:** "I like C because it's exotic and unusual yet easy to remember and it suits an ocean empire." C is the navigator's star: a white star of eight points on blue, a red star in the middle. Recorded in CR-108-R11 D-7; the finer points of the design and its first appearance are open.
+
+**07:06, the author:** "Yes c2 looks better as well. I approve 2, 3 (all wording changes). Please integrate and open the pr."
+
+- The flag is C2: one eight-pointed star in red, edged in white, on blue (CR-108-R11 A19).
+- Chapter 30 (`the-toast`, the two flags) and chapter 31 (`the-pajaro`, Castro on the wedding) at r14; `locked` stays 25 December.
+- CR-108-R11 integrated at revision 6. `manuscript/I-4-brief` (PR #116) is merged into this branch, so that the two pull requests cannot conflict; `hisas-name` now stands in I-4's `pays-off`.
+- ʻĪʻī is CT-JOHN-PAPA-II in the scene records. In I-4's record, Ogura's particular is "scented oil and an umbrella", because silk belongs to the register's clerk in chapter 26.
+
+**Resume here:** the pull request for this branch, then the brief for I-3 (Charles Peirce, Japan, 1856), then 1.2.1. For 1.2.1: the paid London debt, Kalanimoku's name in his first scene, who proposes the flag and where it is first seen.

@@ -12,7 +12,7 @@ mode_note = "No Chronicler: Victoria's refusal and Elias's fall in the stream, t
 § puuloa · victoria · 1855-05/1855-07
 <!--
 where: the palace yard and the Privy Council's room, Honolulu
-present: CT-KAIULANI, CT-ELIAS, CT-WYLLIE, CT-ALEXANDER, John Papa ʻĪʻī, her guardian, the chiefs of the Privy Council (one, tattooed, dozes till Puʻuloa is named)
+present: CT-KAIULANI, CT-ELIAS, CT-WYLLIE, CT-ALEXANDER, CT-JOHN-PAPA-II, the chiefs of the Privy Council (one, tattooed, dozes till Puʻuloa is named)
 mentioned: CT-LOT
 turn: She refuses him Puʻuloa across the table, and he accepts it, and both know what it cost him.
 synopsis: Victoria presides over the Privy Council as Kuhina Nui, and no public paper is valid without her signature. The Republic's treaty, brought by its Superintendent at the head of its envoys, is reciprocity and a coaling station, and she grants both. Then he asks for Puʻuloa, and she refuses: the lochs belong to their lands, and the fish inside the reef belong to the land. He accepts it, and she sees what it costs him.

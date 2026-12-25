@@ -4,7 +4,7 @@ synopsis = """A Japanese watcher's report records the Californian mission at Edo
 turn = """He has both oceans now, and across each of them something he cannot say."""
 canon = ["CR-027", "CR-075", "CR-088", "CR-099", "CR-108", "CR-112"]
 mode = "mixed"
-draft = "r13"
+draft = "r14"
 locked = 2026-12-25
 mode_note = "The Chronicler sees Edo from outside, so that Elias is never in Edo in POV; then Victoria's wedding and the rain above it, Elias with Castro, and Elias at the wharf, the section's last scene."
 +++
@@ -177,6 +177,12 @@ It made him cough, and it went on for some time, and in the doorway at the back 
 "He never has. Ask him about his wife, that is what one asks." The general got his breath. "When?"
 
 "March," said Elias.
+
+"Then there will be a font, and I should like to know whose. My wife has not forgiven you the wedding. A Protestant, in a church made of coral, and you baptized in our own chapel with Doña Martina's hand on your shoulder."
+
+"Nobody asked me what I was," said Elias.
+
+"No," said Castro. "I never asked it either. I thought it better manners." In the doorway the beads clicked, once.
 
 "And you will be there."
 

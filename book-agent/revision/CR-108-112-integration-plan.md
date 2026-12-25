@@ -480,7 +480,7 @@ The author raised five concerns:
 - **Why the remedies of 1851–52 don't prevent it:**
   - They gave the merchants the police board and the grand jury, but not the ballot, the sheriff, the jail or the trial juries, which the sheriff draws.
   - In January 1856 the jury hangs in the trial of Charles Cora, who shot a marshal of the circuit court. To the merchants that proves the juries are packed, and Casey in Scannell's jail is Cora again.
-  - The men of the police board reconvene the Committee under William T. Coleman, its president in 1851.
+  - The men of the police board reconvene the Committee under William T. Coleman, who sat on its executive in 1851 (corrected by CR-108-R11).
   - The handbills connect the city to Sacramento: Broderick's members carry the First Minister's majority, hence the "combined personal dictatorship".
 - **Before Elias lands:**
   - The Committee takes Casey and Cora from the jail on 18 May and hangs them on 22 May.
@@ -504,7 +504,7 @@ The author raised five concerns:
   - **Broderick:** he is not touched. His own seat was honest, and he cuts loose the men the audit names.
 - **The Plaza and the trial:**
   - Elias refuses the crowd its hangings with an argument that works: they will be tried as Casey should have been, and a Republic that hangs the hangers without a court has made the Committee's case for it.
-  - In August the six members of the executive committee who voted the hangings are convicted of manslaughter. They serve two years in the stone jail their own police rate built in 1852.
+  - In August the six members of the executive committee who voted the hangings are convicted of manslaughter. They serve two years in the stone jail that the settlement of 1852 gave them (corrected by CR-108-R11).
   - The rest of the executive is fined and barred from office and militia commissions for ten years. The rank and file take the oath again under an act of oblivion.
 - **Caleb's letter:** it says the next man to fill the steamers will not be Elias, so let the rolls go back to the court on the day.
 - **Sherman's quarrel:** it is with the call. Elias answers it with the dated rolls, and Sherman is not wholly answered.

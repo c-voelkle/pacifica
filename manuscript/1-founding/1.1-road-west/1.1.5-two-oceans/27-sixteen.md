@@ -12,7 +12,7 @@ mode_note = "Victoria's first chapter opens on her, with no Chronicler before he
 § sixteen · victoria · 1854-10/1854-11
 <!--
 where: a house in San Francisco taken for the Hawaiian mission
-present: CT-KAIULANI, CT-ELIAS, John Papa ʻĪʻī, her guardian, who leads the mission (Wyllie's sealed instructions), a Californian merchant at the table (a sugar planter's agent)
+present: CT-KAIULANI, CT-ELIAS, CT-JOHN-PAPA-II, a Californian merchant at the table (a sugar planter's agent)
 mentioned: CT-WYLLIE, CT-KAMEHAMEHA-III, CT-LOT, CT-ALEXANDER
 turn: Victoria wins her first argument with him and leaves it uneasy: he is certain, and she has watched French officers be certain.
 synopsis: Victoria, fifteen, then sixteen on 1 November, is in San Francisco with a Hawaiian mission while at home the annexation treaty is drafted and the king fails; she is herself an increasingly serious student of law and statecraft. She enters in the middle of an argument she is winning, about what a small nation can keep and from whom: the French demands of 1851, the filibusters, the Republic that cut off Walker's supplies and licenses its ventures. Mr. Thorne is an astonishingly energetic builder. She remembers him from when she was about thirteen, the Californian who asked about the land surveys and could not ride Lot's gray.

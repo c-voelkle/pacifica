@@ -704,6 +704,7 @@ parties = ["HI", "PAC"]
 from = 1855
 owes = [
   { by = "HI", to = "PAC", what = "a Californian coaling station at Honolulu" },
+  { by = "PAC", to = "HI", what = "first article (CR-108-R11): a Californian ship comes when the king asks and goes when he asks, two days, and may water at Lahaina; no venture licensed to the islands without his leave; suspended for ships in a Protector's year by Article XIV (1856)" },
   { by = "HI", to = "PAC", what = "customs reciprocity" },
   { by = "PAC", to = "HI", what = "customs reciprocity" },
 ]
@@ -829,7 +830,7 @@ quote = "His commission comes from the President of California, and he answers t
 more_quotes = [
   "No volunteer company holds its arms at home: the militia's arms stay in the state's armouries, its companies are drawn by district from the rolls of the Defense Law, and its officers are commissioned on examination.",
   "His inspection reports are printed, the bad ones with the good.",
-  "And he will not command an army in the United States: he will train the Republic's men and defend its ground, and he will not lead them against the flag he served.",
+  "And he will not command an army in the United States: he will train the Republic's men and defend its ground, and he will not lead them into the country he served.",
   "Sherman swears his oath of citizenship at Monterey that summer.",
 ]
 open = "His later confederal offices (CR-068 and after) are not this entry's; under the statute of 1888 he keeps the Commissions Board for his term (CR-112)."

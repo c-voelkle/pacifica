@@ -40,7 +40,7 @@ Vallejo, who had hesitated in 1851, put his regulars into four places, Benicia, 
 § the-articles · victoria · 1856-06
 <!--
 where: the veranda of the big house and the kou trees by the tomb, Honolulu
-present: CT-KAIULANI, CT-ELIAS, CT-WYLLIE, CT-ALEXANDER, CT-LOT, John Papa ʻĪʻī, two other Californian envoys, the clerk
+present: CT-KAIULANI, CT-ELIAS, CT-WYLLIE, CT-ALEXANDER, CT-LOT, CT-JOHN-PAPA-II, two other Californian envoys, the clerk
 mentioned: CT-VALLEJO
 turn: She goes out to stop the Articles, and comes back to keep them alive, with the clause she lost still in them.
 synopsis: In early June the two governments have been at the Articles since April. Victoria asks that nothing a Protector orders be good in the islands without her name under his; Thorne tells her no across her own table, and she sees that he is right. In a Protector's year her ship article is suspended too. Under the kou trees ʻĪʻī asks whether one can ask a council to go, and she finds herself arguing for the union: in March a Californian sloop had already carried a letter about Hawaii to the French at Tahiti, and nobody had shown it to her. ʻĪʻī asks who will sit in Hawaii's half, and she does not know. Lot brings the handbills off the bark, and the king lays one beside Article XIV. Thorne expects them to walk away. She sends him home and asks for his President, with the clause as it stands, and ʻĪʻī names the day, 31 July.
