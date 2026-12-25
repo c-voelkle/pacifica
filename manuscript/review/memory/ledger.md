@@ -77,7 +77,7 @@ Through chapter 31 (March 1860). Chapters are the reader's.
 | Superintendency; land register (1852) | One office for the mines, the mint, the public credit and the works; the register settles grants and sells occupants their lots on installments. |
 | The Vigilance Committees | 1851: four hanged, then amnestied; its companies went into the militia. 1856: two hanged; broken by sworn citizens' companies; its leaders tried. |
 | Treaty with Hawaii (1855) | The ship comes when the king asks and goes when he asks, in two days, and may water at Lahaina; no license for the islands without his leave; goods free; coal ground at Honolulu. Puʻuloa refused. |
-| Confederation of Pacifica | Signed at Honolulu 31 July 1856; a Council at Monterey with half the chairs Hawaii's; in war or grave danger a Protector for a year, once both governments say yes; in his year the ship need not leave. |
+| The Confederation (California and Hawaii) | Signed at Honolulu 31 July 1856; a Council at Monterey with half the chairs Hawaii's; in war or grave danger a Protector for a year, once both governments say yes; in his year the ship need not leave. |
 | Treaty with Japan (1858) | Coin by assay; a mixed court under a Japanese president until a day in 1870; no missionaries by treaty; each side teaches the other. |
 | The eighteen treaties (1851) | Homelands never sold; goods never spirits; Native witnesses; road and flume leases at a royalty into each nation's Land Fund account. Only the Upper Mokelumne copy has the leave clause. |
 | Assay office, Clay Street | Kohler's examination; ingots stamped F. D. Kohler. |

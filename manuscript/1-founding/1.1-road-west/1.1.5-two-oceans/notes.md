@@ -348,3 +348,5 @@ Scripts: outline 0 errors; canon lint clean; walk-ons 0 over; tics: no formula f
 - **Left for the merge with `manuscript/I-4-brief`:** `hisas-name` goes into I-4's record once this branch and that one are both on `main`.
 
 **Resume here:** the author's decisions on CR-108-R11, then its integration and a PR to `main`. After 1.1.5 come I-3, I-4 (locked on its own branch) and section 1.2.1.
+
+**06:34, after the lock:** a review of the reader summary (pasted by the author) found that the locked chapters never use the name Pacifica and never say who chose it. Canon gives the name (L549) and no author. Put to the author as CR-108-R11 D-6, with two suggestions in the G4 reading copy: a paragraph after the first of `the-toast` (chapter 30), and "Pacifica had sent its Chancellor" in `the-edo-report` (chapter 31). The chapters are unchanged until the author accepts. The summary and the ledger are corrected from the pages.
