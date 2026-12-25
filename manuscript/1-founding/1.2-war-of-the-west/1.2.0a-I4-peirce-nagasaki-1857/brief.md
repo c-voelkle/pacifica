@@ -74,7 +74,7 @@ Page numbers are the printed ones of the 1860 edition.
 
 **The danger is in the signal** *(new)*. When the first rope of his chair goes, he needs both hands to hold on. If he lets the blue flag drop, the signal becomes "nothing there", and the ship turns south. So he holds it out until the wake tells him that they have read it.
 
-**Why the commander obeys it** *(new)*. Akamatsu reads the signal to him: he does not see them, and he still says north. Red would have turned the ship for certain, and nobody could have contradicted it for hours. A boy who wanted only to win would have shown it, so the missing red is what makes the blue worth something. Through his glass the commander also sees one hand on the rope and one on the flag. The south has been searched and is empty. He keeps north. Peirce, aloft, knows none of this. He has it afterwards from Akamatsu, in a sentence or two, and nobody draws the moral.
+**Why the commander obeys it** *(new)*. Akamatsu reads the signal to him: he does not see them, and he still says north. Red *with* the blue would have kept the ship north for certain, and nobody could have contradicted it for hours *(corrected at r2: red alone meant elsewhere)*. A boy who wanted only to win would have shown both, so the missing red is what makes the blue worth something. Through his glass the commander also sees one hand on the rope and one on the flag. The south has been searched and is empty. He keeps north. Peirce, aloft, knows none of this. He has it afterwards from Akamatsu, in a sentence or two, and nobody draws the moral.
 
 ## 5. The beats
 
@@ -85,7 +85,7 @@ Page numbers are the printed ones of the 1860 edition.
 | 3 | The chest, the guess, and the commander against it. He has been eight weeks at Nagasaki and thirty years at sea; the boy has been there since February. He makes him say what is known, what is guessed and what would settle it, and what it will cost if he is wrong. The terms and the flags | 450 |
 | 4 | The kite maker points at the top of the line and says something, twice. Akamatsu is from Edo and gets only that it is the best he has. The knot that is to stop the block. Up through the funnel smoke | 230 |
 | 5 | The air. The ship the size of a shoe. He is entirely happy. Then he looks, and there is nobody there | 300 |
-| 6 | Red in one hand and blue in the other. Blue. The block rides over the knot; the glitter overhead; the sack of rice, in one clause; the first rope, the flag held out, the wake | 420 |
+| 6 | Red in one hand and blue in the other. Blue alone. The loops are dragged over the knot; the glitter overhead; the sack of rice, in one clause; the first rope, the flag held out, the wake | 420 |
 | 7 | He cannot slide down the line as he had planned, so they wind him down, and the second rope goes above the water. The ship stops for him. Akamatsu, who has his watch, says eleven minutes *(new)* | 150 |
 | 8 | Dusk. The cutter. Katsu says that it was his own fault, and that she would not have floated until the moon was up. The commander laughs, and stops. The dead sailor. His name, the pencil. The pipe. The ship gets back to work | 475 |
 
@@ -100,7 +100,7 @@ Page numbers are the printed ones of the 1860 edition.
 - He never puts the eleven minutes and the pipe in the same paragraph, or the same thought.
 - **Both sides stay on the page.** Without the guess, and without the blue flag held out, every man in the cutter dies in the dark. And the ship stopped for eleven minutes. Katsu's remark about the moon carries the first, as a plain fact about his boat. Nobody thanks Peirce, blames him or comforts him.
 - The Harvard joke is on the benches and on his own place on them. It is not a joke on Americans.
-- Red is a real temptation. What decides him is practical: they would search where he had said, and not where the men were. No principle is quoted.
+- Adding the red to the blue is a real temptation. What decides him is practical: they would search where he had pointed, and not where the men were. No principle is quoted.
 - The commander's search was reasonable, and Katsu is brave and foolish and tells the truth. Nobody on the ship is there to be laughed at, the narrator excepted.
 - No bow, no sword and no blossom.
 
@@ -124,7 +124,7 @@ Page numbers are the printed ones of the 1860 edition.
 ### How his mind moves
 
 1. **He starts from what does not fit.** He does not survey a scene. One detail contradicts the accepted story, and he pulls the thread from there: a rope untied and not cut, an hour that no longer matches, a glitter on hemp.
-2. **He tests an idea by what follows from it and what it costs to act on it.** If this were so, what else would have to be so? That is why he rejects red, and why in 1908 he says to act as if the chain were possible. The method is never named.
+2. **He tests an idea by what follows from it and what it costs to act on it.** If this were so, what else would have to be so? That is why he keeps the red back, and why in 1908 he says to act as if the chain were possible. The method is never named.
 3. **He argues with an opponent inside his own sentences.** A concession, then a physical reduction to absurdity. He enjoys a worthy opponent, and only vagueness and laziness irritate him.
 4. **He divides in order to see.** "There are three kinds of …", said outright, and the third is where the assumption breaks. Never a rhythm of three in the prose (S09).
 5. **He reports his ignorance as exactly as his knowledge.** This is the turn of the scene.

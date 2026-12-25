@@ -24,3 +24,11 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Numbers:** nine (a pound and a half; a pound; two of ours; nearly a third; two miles and a half; four hours and a half; fifty feet; three hundred feet; eleven minutes).
 - **Not done:** no fresh reader has seen r2.
 - **Reading copy (r2):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r2)", https://claude.ai/artifact/5pGYEzFzutaUEPr3LeyooS (heading and prose only). At the author's reading.
+- **An outside review of r2 (10:22, forwarded by the author without comment), and r3.**
+  - **Taken:** the fighting line is no longer named on deck. He gets "a reel of his own", and finds out aloft what is on it. The hauling line runs through a ring at the kite; from the deck alone it could not have pulled anything up. The smoke lies low over the water and hides the ship and her wake, so that he cannot see which way she has turned. "So Akamatsu and I went to the coal" closes the frame.
+  - **Taken differently:** the review would explain the kite fights at the moment the line glitters. They are now planted in a parenthesis when the kite is built, well away from the line, so that the moment aloft needs half a clause.
+  - **Kept:** Captain Katsu "emptying his sleeves onto the deck". Chapter 28 has the water running out of Elias's sleeves while he stands there; this is a man doing something, and the pencil goes into a sleeve a few lines later. The kite maker takes Peirce by the wrist now, so that there are two sleeves on the page and not three.
+  - **No change needed:** semicolons were at 4.3 a thousand in r2, inside the band.
+  - **Also corrected:** the brief's §4, where red alone was the lie.
+- **Length (r3):** about 3,280 words, some 40 over the target's ±20%. For the author.
+- **Reading copy (r3):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r3)", https://claude.ai/artifact/Y4qP8N2V72wVj8mwDMq53Z. The r2 copy had no comments. At the author's reading.

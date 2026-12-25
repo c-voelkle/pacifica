@@ -5,7 +5,7 @@ turn = """He signals the truth, that he has not seen them and that they are nort
 canon = ["CR-049", "CR-107"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one day, no listener, no knowledge after 4 December 1857; not a document the Chronicler holds. Dutch and English are quoted, Japanese is reported (peirce.md)."
-draft = "r2"
+draft = "r3"
 +++
 
 § blue-without-red · peirce · 1857-12
@@ -52,7 +52,7 @@ At Carquinez no one asked me where I had sat. I was the youngest computer in the
 
 So I went out to learn what a pound was, as far as Nagasaki, which was the only town in the country that would have me, and I had been there a fortnight when I reported to the Office, with a table, that the Japanese hour was two of ours exactly. There are three kinds of error in an observation. The first is the instrument's, and mine was sound; the second is the observer's, which I had taken care of; the third is to have made no error whatever, in February. They had six hours to the day and six to the night, whatever the season (nobody mentioned it; they supposed that I had noticed the summer coming). By June the thing I had proved was wrong by nearly a third.
 
-Akamatsu and I had built the kite that autumn, with a kite maker of the town, for no better reason than to see how large one could be. We sent up a sack of rice in a chair, twice. Once it came down whole. The other time the rope parted, being bad rope, and when I offered to go up in place of a third sack I was held by the collar.
+Akamatsu and I had built the kite that autumn, with a kite maker of the town, for no better reason than to see how large one could be (a kite in Nagasaki was otherwise for cutting down somebody else's, and now and then a man was killed over it). We sent up a sack of rice in a chair, twice. Once it came down whole. The other time the rope parted, being bad rope, and when I offered to go up in place of a third sack I was held by the collar.
 
 "One in two," said Akamatsu, who had been at my Mr. Boole. "That is an even chance."
 
@@ -106,7 +106,7 @@ Two flags made four signals, and he had used three. I mentioned it.
 
 "Then there is one too many," said Mr. van Kattendyke.
 
-I had won by a pound, and was going aft with my flags, when the kite maker took me by the sleeve. He had come out in the ship without anybody's leave, folded up, so far as I could learn, in the kite. The chair was a plank on two ropes. Each rope ended in a loop, the loops ran on the kite's own line, and a second line was to haul them up it until they came to a knot as big as my fist. Above the knot the line was his, our good hemp having given out in the autumn, and he had made up the last fifty feet of it from what the town used for its kite fights, in which one street cut down the kites of another and now and then a man was killed. He pointed up past the knot and said something, and then said it again. Then he held up both his thumbs, which were crossed all over with old scars from string. I thought it very friendly, and held up mine.
+So Akamatsu and I went to the coal, and I won by a pound; and I was going aft with my flags when the kite maker took me by the wrist. He had come out in the ship without anybody's leave, folded up, so far as I could learn, in the kite. The chair was a plank on two ropes. Each rope ended in a loop, the loops ran on the kite's own line, and a second line, through a ring at the kite, was to haul them up it until they came to a knot as big as my fist. Above the knot the line was his. Our good hemp had given out in the autumn, and he had made up the last fifty feet from a reel of his own. He pointed up past the knot and said something, and then said it again. Then he held up both his thumbs, which were crossed all over with old scars from string. I thought it very friendly, and held up mine.
 
 "He is from Nagasaki," said Akamatsu, who was from Edo. "I think he says that it is the best he has."
 
@@ -124,9 +124,9 @@ I did not see them. I saw all the water there was to see, and I did not see them
 
 I had the red in one hand and the blue in the other. The two together would have kept her north. But they would have had me point, and looked where I pointed, and I had not seen a cutter anywhere. I had only worked out where the water went. I pushed the red down inside my shirt, where Mr. Boole had been, and held out the blue. I could see all their faces turned up to it.
 
-Then the hauling line jerked. The chair rose a little, and stopped, and rose again. The loops had been pulled over the knot. I looked up to see what they were running on, and the line above me glittered. It was very pretty, all the way to the kite. It was powdered glass, stuck to the string to cut with, and it was working to and fro in my two loops. I thought of the sack of rice, and of the end of its rope, which I had held in my hand on the beach. It had been as clean as if it had been done with a razor, and I had said that it was bad rope.
+Then the hauling line jerked. The chair rose a little, and stopped, and rose again. The loops had been pulled over the knot. I looked up to see what they were running on, and the line above me glittered. It was very pretty, all the way to the kite. It was powdered glass, stuck to the string, which was how they cut one another's down, and it was working to and fro in my two loops. I thought of the sack of rice, and of the end of its rope, which I had held in my hand on the beach. It had been as clean as a razor cut, and I had said that it was bad rope.
 
-One of the two went. The chair fell away on that side and I hung in what was left of it by the crook of my arm. I wanted both hands. The other had the blue in it, and with no flag showing they would go back to the south. I kept it out. It was a piece of kite cotton on a stick, and it pulled. I looked at the ship, which did nothing. I looked at the loop I had, where the glass was going through it. Then the funnel turned black. The smoke came back all round me until I could not see my own arm, and when it had gone by, the white line was longer than it had been, quite straight, and still growing.
+One of the two went. The chair fell away on that side and I hung in what was left of it by the crook of my arm. I wanted both hands. The other had the blue in it, and with no flag showing they would go back to the south. I kept it out. It was a piece of kite cotton on a stick, and it pulled. I looked at the ship, which did nothing. Then the funnel turned black. The smoke came back low over the water and covered the ship and the white line behind her, so that I could not see which way she was going, and there was nothing to look at but the loop I had, with the glass going through it. When it thinned, the white line was longer than it had been, quite straight, and still growing.
 
 The loop would not come down again over the knot, so they had to wind in the kite and the whole of the line with me on it, like a bucket. I had got near enough to see that Akamatsu was wearing my coat when she put her bow into a sea and the other loop went.
 
