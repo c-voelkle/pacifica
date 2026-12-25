@@ -242,6 +242,11 @@ class SurnameTest(unittest.TestCase):
                 'He says "I perceive that Thorne has made use of me." It was issued to *Thorne, natural*.\n> Thorne asked.')
         self.assertEqual(chronicler.bare_surnames(good), [])
 
+    def test_other_families(self):
+        self.assertEqual(len(chronicler.bare_surnames("That year Kuroda sailed. Pruett had the inland command. Silas Thorne asked.")), 3)
+        self.assertEqual(chronicler.bare_surnames(
+            "Kuroda Kiyoshi sailed, and Silas Pruett did not. Abigail Merritt wrote to Uehara Hisa."), [])
+
 
 class ReadingAidsTest(unittest.TestCase):
     TARGETS = {"share_sent_over_40w_%": [12, 15], "sent_len_mean": [21, 26]}

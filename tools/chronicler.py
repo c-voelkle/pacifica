@@ -258,21 +258,33 @@ def report(findings: list) -> int:
     return 1 if errs else 0
 
 
-# The families whose surname alone does not say who is meant (author, 25 December 2026).
-DYNASTY = re.compile(r"\b(?:Thorne|Vance)\b")
-NAMED = re.compile(r"(?:\b(?:El[ií]as|Reuben|Hannah|Julian|Silas|Caleb|Marcus|Daniel|Jack)|\bMr\.|\bMrs\.|\bMiss)\s+$")
+# Surnames more than one person in the book carries, with the names that may stand beside them
+# (author, 25 December 2026; style/chronicler_craft.md, section 5).
+FAMILIES = {
+    "Thorne": "El[ií]as|Reuben|Hannah|Julian",
+    "Vance": "Caleb|Marcus|Daniel|Jack",
+    "Pruett": "Silas|Henry",
+    "Merritt": "Silas|Abigail",
+    "Kuroda": "Kiyo[a-z]+|Seiki",  # the family name comes first
+    "Uehara": "Hisa",
+}
+SHARED = re.compile(r"\b(" + "|".join(FAMILIES) + r")\b")
+TITLED = re.compile(r"(?:\bMr\.|\bMrs\.|\bMiss)\s+$")
 ROW = re.compile(r"[A-Z][\w’'éíóáʻ-]+,? and $|[A-Z][\w’'éíóáʻ-]+, $")
 HOUSE = re.compile(r"\b[Tt]he $")
 
 
 def bare_surnames(prose: str) -> list:
-    """A bare Thorne or Vance in his own voice: quotations, italics, rows of surnames and the family's land excepted."""
+    """A shared surname standing alone in his own voice: quotations, italics, rows of surnames and the family's land excepted."""
     own = "\n".join(ln for ln in prose.split("\n") if not ln.startswith(">"))
     own = re.sub(r'"[^"]*"|“[^”]*”|\*[^*]+\*', lambda m: "·" * len(m.group(0)), own)
     out = []
-    for m in DYNASTY.finditer(own):
+    for m in SHARED.finditer(own):
         before = own[max(0, m.start() - 60):m.start()]
-        if NAMED.search(before) or ROW.search(before):
+        first = FAMILIES[m.group(1)]
+        if re.search(rf"\b(?:{first})\s+$", before) or re.match(rf"\s+(?:{first})\b", own[m.end():]):
+            continue
+        if TITLED.search(before) or ROW.search(before):
             continue
         if HOUSE.search(before) and re.match(r" [a-z]", own[m.end():]):
             continue
@@ -760,7 +772,7 @@ def audit_scene(book: Book, scene, card: dict, slot=None) -> list:
     listing("First person plural", PLURAL, "whose 'we'?")
     listing("Words that shout", SHOUT)
     bare = bare_surnames(prose)
-    out.append(f"**Bare Thorne or Vance:** {len(bare)}" + (" (use the first name)" if bare else ""))
+    out.append(f"**Shared surnames standing alone:** {len(bare)}" + (" (use the first name)" if bare else ""))
     out += [f"- {b}" for b in bare] + [""]
     quotes = QUOTE.findall(own) + [ln[1:].strip() for ln in prose.split("\n") if ln.startswith(">")]
     out.append(f"**Quotations:** {len(quotes)}")
