@@ -35,7 +35,6 @@ synopsis = "Elias Thorne comes west with a borrowed Plutarch and helps found a r
     "flood-oath-register",
     "abigail-sacramento-1850",
     "two-oceans",
-    "peirce-japan-1856",
     "hisa-edo-1858",
   ]
 
@@ -46,6 +45,7 @@ synopsis = "Elias Thorne comes west with a borrowed Plutarch and helps found a r
   span = "1861–1867"
   synopsis = "Pacifica fights the Union for five stated aims, takes no one by decree and pays for what it keeps: the war of 1861–65, the peace, the Enabling Law and the paid cession of 1867."
   sections = [
+    "peirce-nagasaki-1857",
     "two-columns",
     "logan-new-orleans-1862",
     "wrong-hour",

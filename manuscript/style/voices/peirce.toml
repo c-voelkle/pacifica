@@ -1,0 +1,36 @@
+# Charles Sanders Peirce in the point-of-view layer: I-4 (off Nagasaki, December 1857), first person, aged
+# eighteen. Built 25 December 2026; accepted by the author the same day with the sheet, peirce.md.
+# The bands sit between his letters to pupils of 1887 (mean 18.9) and his college prose of 1857-58 (24-26,
+# written to be marked), and are to be reset on the locked I-4. The interchapter of 1908 sets its own.
+name = "Charles Sanders Peirce"
+layer = "pov"
+person = "first"
+character = "CT-CHARLES-PEIRCE"
+profile = """First person, past tense, told from inside the day: no listener, no knowledge after the heading's date (the house rule for interchapters).
+
+He starts from the one detail that does not fit and pulls the thread. He asks what else would have to be so, and what it costs to act on it. He quarrels with an opponent inside his own sentences, grants the best point flatly and goes on harder. He divides in order to see: "There are three kinds of", said outright, at most twice, and the third is where the assumption breaks. He reports what he does not know as exactly as what he does. He finds out with his hands: the touch comes first and the theory after it. Once or twice he makes an extravagant boast, stops, honestly takes half of it back, and goes on.
+
+Quotation marks are for what he understands, Dutch and English. Japanese is reported, through Akamatsu or Katsu. His Dutch to the commander is stiff and whole, without contractions; with Akamatsu it is short and quick.
+
+What he does not notice: he has wanted to go up in the kite since September, and he is the one who finds the reason. Both halves are on the page, never in one paragraph, and nobody says so.
+
+How his sentences move: long through two or three clauses, then a flat short one. The semicolon and the parenthesis are his; no dashes, and he breaks off with a full stop. Reasons run on "if", "then", "now" and "very well", not on Jessie's "for" and "although" or Abigail's "and". Aloft the quarrel stops and he says what he sees, in plain sentences of varied length. At the cutter's side the jokes have stopped.
+
+Never: a term he coined later, Kant beyond a passing joke, a sea simile, three nouns for the music, a moral."""
+
+[targets]
+"sent_len_mean" = [14, 20]
+"share_sent_over_40w_%" = [3, 12]
+"share_sent_under_8w_%" = [15, 32]
+"semicolons_per_1k" = [3, 10]
+"dashes_per_1k" = [0, 0]
+"and_per_1k" = [22, 38]
+"i_me_my_per_1k" = [30, 60]
+
+[corpus]
+# Letters to pupils, 1887 (Writings 6) / college themes, 1857 / "Think Again!", 1858 (Writings 1); measured on scanned text
+sent_len_mean = [18.9, 25.6, 24.0]
+"share_sent_over_40w_%" = [8.1, 18.3, 14.7]
+"share_sent_under_8w_%" = [18.0, 10.8, 8.0]
+semicolons_per_1k = [3.9, 10.5, 5.6]
+dashes_per_1k = [0.2, 3.8, 4.5]
