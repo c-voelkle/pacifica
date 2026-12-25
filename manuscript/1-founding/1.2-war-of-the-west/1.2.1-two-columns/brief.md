@@ -11,6 +11,19 @@ Stage 1 of `manuscript/PROCEDURE.md`, for G1. This file governs canon, cast, voi
 - Washoe and American politics go mostly to the Chronicler.
 - The flag is one star of eight points in California's red, edged in white, on ocean blue (CR-108-R11 A19).
 
+**Revised 25 December 2026, 17:20, after an outside review (the author forwarded it).** Adopted:
+- Elias has an errand at Carquinez, and he does not get what he came for (§2);
+- the rule Peirce offers is his father's, of 1852, and the pitchblende is one piece of raw ore (§2, Q4);
+- chapter 2 plays in two places and not at six stops;
+- in chapter 3 the evening gives 400 words to the supper and the landing;
+- Victoria's whereabouts in 1860 are settled before Stage 2 (Q17, new).
+
+Changed from the review:
+- the ore's share of uranium is not unknown but taken from the dealer's label. With no figure at all, nobody could say that the reading was too strong;
+- the rule of 1867 stays Peirce's own, as canon has it (L506), built on his father's.
+
+Found while checking it: under sail the calendar of May 1861 cannot be kept (§3).
+
 **Span:** summer 1860 to the third week of July 1861, with the Chronicler reaching back to 1850 and 1858. **POV:** Elias, with the Chronicler. **Length:** about 15,900 words in six chapters. **Seams:** I-4 ends off Nagasaki at dusk on 4 December 1857, with a true signal and one man dead. 1.2.1 is the first section of Movement 1.2. After it comes I-5 (Logan Turner, New Orleans, spring 1862), then 1.2.2.
 
 ## 1. What the section is about *(proposed)*
@@ -97,9 +110,9 @@ Chapters are numbered inside the section until Stage 2 assigns reader numbers. *
 
 | Ch. | Scenes (voice, date, ~words) | Words |
 |---|---|---|
-| **1. The Line** | **Chr1. The line** (compression, 1850–1860, 450). · **The assent** (Elias, Monterey, summer 1860, 900): the Council debates Article XIV over Washoe. Hawaii's delegation reads one sentence and sits down. Wyllie, the legislators and Sherman have each been spoken to beforehand, and so has everyone Elias counted on. · **The nursery** (Elias, that night, 550): Victoria, the lamp, and Kalanimoku, a few months old, named here for the first time. They are very polite. He has read the article through twice looking for a way round it, and he wrote it. | 1,900 |
-| **2. The Works** | **Chr2. How they came to know the name** (essay, 1853–1860, 750): the telluride, the valve gear, the first *Mittheilungen*. · **The testing floor** (Elias, Carquinez, Tuesday 23 April 1861, day, 1,100). · **The strait** (Elias, the same afternoon, 850): the yard, the turret ring cooling, Logan Turner, the boats, the fellows' flag. | 2,700 |
-| **3. The Evening** | **Supper** (Elias, the same day, 500): Genth's bill, the Calculation Office's machine, the Prague yellow in a jar. · **The respondent** (Elias, evening, 2,200): Kate Layne and Genth against Peirce. · **The landing** (Elias, late, 200): the losers and winners go down to the water in the moonlight. The news of Sumter is a day away. | 2,900 |
+| **1. The Line** | **Chr1. The line** (compression, 1850–1860, 450). · **The assent** (Elias, Monterey, late summer 1860, 900): the Council debates Article XIV over Washoe. Victoria has come in from Honolulu that week, and Elias has taken her coming for the yes. Hawaii's delegation reads one sentence and sits down. Wyllie, the legislators and Sherman were all spoken to or written to weeks ago, and so was everyone Elias counted on. · **The nursery** (Elias, that night, 550): Victoria, the lamp, and Kalanimoku, about five months old and named here for the first time. The ship that brought the refusal brought him too, and Elias has not seen him before this week (Q17). They are very polite. He has read the article through twice looking for a way round it, and he wrote it. | 1,900 |
+| **2. The Works** | **Chr2. How they came to know the name** (essay, 1853–1860, 750): the telluride, the valve gear, the first *Mittheilungen*. · **The testing floor** (Elias, Carquinez, Tuesday 23 April 1861, day, 1,100): he comes for a date and walks into a wager. · **The strait** (Elias, the same afternoon, 850): Ericsson's yard and the wharf below it: the turret ring, Logan Turner, the skiff and its flag. He does not get his date. | 2,700 |
+| **3. The Evening** | **Supper** (Elias, the same day, outdoors, 700): Genth's bill, the Calculation Office's machine, the Prague yellow in a jar. · **The respondent** (Elias, evening, 1,800): Kate Layne and Genth against Peirce. · **The landing** (Elias, late, 400): the losers and winners go down to the water in the moonlight. The news of Sumter is a day away. | 2,900 |
 | **4. The Packet** | **Chr3. Ranchero Spotty** (essay, 1858–May 1861, 750). · **Under what flag** (Elias, Monterey, late May 1861, 1,000): Victoria comes ashore with the dead man's name and her demands. The price of her help is his Southern correspondence, all of it. · **Chr4. The bankrupt** (forensic, Sacramento, last days of May, 500). · **The letter** (Elias, first days of June, 450). | 2,700 |
 | **5. The Respondent** | **The first sitting** (Elias, last days of June, 1,500): the form of the evening, in a room with the shutters closed. · **The kingdom's case** (Elias, the same week, 600): Victoria speaks. · **The summing-up** (Elias, second sitting, 800): Sherman. | 2,900 |
 | **6. Two Columns** | **Chr5. The two Sumters** (forensic, March–June 1861, 600), opening on the newspaper page. · **The objects** (Elias, early July, 900): the vote. Baker waits in the anteroom. · **The star** (Elias, mid-July, San Francisco, 600): the flag goes up. · **The answer** (Elias, third week of July, 700): the message of 4 July. | 2,800 |
@@ -108,6 +121,14 @@ Chapters are numbered inside the section until Stage 2 assigns reader numbers. *
 **The proportions.** Carquinez has 5,600 words, about 35%, and is the largest block. The road into war (chapters 4 to 6) has 8,400. Washoe has 1,900. The Chronicler has five passages and about 3,050 words, or 19%.
 
 ### The Carquinez chapters
+
+**What Elias comes for.** He has two pieces of business.
+1. *A date.* He wants Ericsson to tell him when the first turret ship will float. Seven states have left the Union since the winter, his friend Baker has become Lincoln's minister (L610), and he has learned at Washoe what he can do without a navy and without his wife's consent.
+2. *A bill.* The school wants its royalty on the telluride, and the government's mill owes it. He means to have the figure down.
+
+He leaves with neither. Ericsson will discuss anything but a date and quarrels with Logan about coal instead. Genth's figures are right to the cent, and Elias pays. Nobody is rude to him, and nobody stops what he is doing. He stays for the evening only because Ericsson is going, and might be caught on the way out.
+
+It is his first day among people since the summer in which his own rules were used on him, and that is not said. He is short with the first person who contradicts him, and less so with the fourth.
 
 **What the reader should come away with:** it is outdoors. There is wind and salt in it. The sash windows are up, the plates and drawings are held down with bolts and lumps of ore, and there are wet boots in the corridor. The fellows are seventeen and twenty and they talk while the professors are talking. *Cool* is never said. A visitor from Freiberg would want to close a window.
 
@@ -120,7 +141,9 @@ Chapters are numbered inside the section until Stage 2 assigns reader numbers. *
   - Zeuner himself (barricades, 1849; barred from teaching in Saxony; here since 1854, L491) is sour, exact and enjoying it. He bets against his own method if the odds are good.
 - **Why it traveled (Chr2's question).** A journal from nowhere was believed because its first famous result had started as a report against its owner, printed by its owner.
 
-**The day also holds:** Hallidie's wire rope pulled to breaking on the testing machine, with money on the weight; a fellow from Oahu College and a Californio fellow who row for the school; the strait and the grain schooners; Ericsson's yard, with the first turret's ring cooling in the sand (L512–L518). Ericsson wants to talk about what the ship will be. A tall young man beside him wants to know what happens to it on bad coal with a tired crew. Ericsson shouts at him by name, *Turner*, and answers the question. That is all of Logan (Q6).
+**Two places, one scene each.**
+- **The testing floor.** Hallidie's wire rope is on the testing machine in the same room as the two engines. He holds the stakes for the wager and will not stop his own test for it, so the rope is creeping toward its breaking weight while the boy reads the drawing.
+- **The yard and the wharf.** Ericsson's yard runs down to the water. The first turret's ring is cooling in the sand (L512–L518), and the skiff is tied up below it, with a fellow from Oahu College and a Californio fellow at work on her flag. Elias asks for his date. Ericsson talks about what the ship will be. A tall young man beside him wants to know what happens to her on bad coal with a tired crew. Ericsson shouts at him by name, *Turner*, and answers the question, which is more than Elias gets. That is all of Logan (Q6).
 
 **The London debt,** paid off in 1859 (L486), belongs in Chr2 as one sentence: the coupons that ran through Movement 1 stop.
 
@@ -141,7 +164,9 @@ Chapters are numbered inside the section until Stage 2 assigns reader numbers. *
 He looks at the page for some time and then he laughs, and concedes in front of forty people. The reader of I-4 knows why this one goes home: he was wrong about the Japanese hour for the same reason (L506). Elias only sees that the man is pleased.
 
 **What it plants.**
-- *1867* (L506; CR-049): Peirce, conceding, offers her a rule for striking out readings that stand too far from the rest. One of hers does: a dish of pitchblende, much too strong. She says that it is in the book, and it stays in the book. Nobody follows it up tonight (Q4).
+- *1867* (L506; CR-049): Peirce, conceding, does her a kindness and offers his father's rule for doubtful observations. One of her readings is far off the line: a dish of pitchblende, much too strong. His father's rule would strike it out. She says that it is in the book, and it stays in the book (Q4).
+  - *Hist.*: Benjamin Peirce published his criterion for rejecting doubtful observations in the *Astronomical Journal* in July 1852, and it was used at the Coast Survey for decades. One phrase on the page, no lecture. The reader of I-4 has met the father's house.
+  - *Why nobody follows it up:* her line is drawn through manufactured salts. The pitchblende is one lump of raw ore from the cabinet, ground up, and its share of uranium is off the dealer's label. Everybody in the room can think of a dull reason, and L526 keeps the discovery for 1864.
 - *1908 and 1909*: the form itself, and Peirce as its respondent.
 
 **What Elias takes.** The sheet pinned up at the end with a line ruled down it. He asks Genth if he may have it. He does not say what for.
@@ -217,7 +242,7 @@ Lincoln's message of 4 July reaches Monterey in the third week of the month, aft
 1. **Whose eyes (Q2).** CR-075 Part I gave the sittings to Sherman's eyes and left the Council's night to Baker's. CR-107 R2 came later: outside an interchapter only the twelve Core POVs hold one, and neither man is among them.
 2. **June or July.** The skeleton puts the five aims in the closed Council of late June. Canon takes evidence then and votes early in July (L652). The brief follows canon.
 3. **"Lincoln's refused redress"** (skeleton). In canon Lincoln *offers* release, an inquiry and compensation, and the Republic answers with conditions that he cannot grant (L644–L652). It is Pacifica that does not take the offer. The page must be plain about that.
-4. **The boarding's date.** The proclamation of 19 April reaches San Francisco about 1 May (CR-068 K16), then Honolulu by ship. Victoria is at Monterey in the last days of May. That leaves about a week in the middle of the month for the boarding. Stage 3 checks passages; the page gives no date.
+4. **The boarding's date.** The proclamation of 19 April reaches San Francisco about 1 May (CR-068 K16), then Honolulu by ship. Victoria is at Monterey in the last days of May. Chapter 31's packet takes nineteen days from Honolulu, and at that rate the calendar cannot be kept: news out, boarding and voyage back need more than the month. With steam both ways, at about ten days a passage, it just fits, with a few days in the middle of May for the boarding. *Recommended:* the news goes out and Victoria comes back by steamer. Stage 3 confirms a plausible ship; the page gives no date for the boarding.
 
 ### Author stances that bind the section
 
@@ -233,7 +258,7 @@ Lincoln's message of 4 July reaches Monterey in the third week of the month, aft
 | Person | ID | Born | Age in the span | Notes |
 |---|---|---|---|---|
 | Elias Thorne | CT-ELIAS | c. 1824 | 36–37 | POV. Chancellor; Protector from 1 June 1861 |
-| Victoria Kamāmalu | CT-KAIULANI | 1 Nov 1838 | 21–22 | Kuhina Nui; at Honolulu in the spring; Monterey from the last days of May |
+| Victoria Kamāmalu | CT-KAIULANI | 1 Nov 1838 | 21–22 | Kuhina Nui. Honolulu until the summer of 1860; Monterey from late summer to the Carson Convention (Q17); Honolulu in the spring of 1861; Monterey again from the last days of May |
 | Kalanimoku | CT-LOST-SON | Mar 1860 | infant | named in *The nursery* |
 | William T. Sherman | CT-SHERMAN | 1820 | 40–41 | Inspector-General; respondent |
 | Mariano G. Vallejo | CT-VALLEJO | 1807 | 53–54 | President of California |
@@ -326,7 +351,7 @@ Chr1 runs a little over the short form's 350 words and takes the full layers wit
 
 **Q3. What the title means.** *Recommended:* the newspaper's two columns, Lincoln against Lincoln (L652), with the school's ruled sheet as its echo.
 
-**Q4. The pitchblende.** Canon has it found too strong by 1864 (L526). *Recommended:* one stray reading in 1861, blamed on the apparatus and kept in the book. It plants the new elements and 1867 without moving either. *Alternative:* leave it out, and let the struck-out reading be an ordinary one.
+**Q4. The pitchblende.** Canon has it found too strong by 1864 (L526). *Recommended:* one stray reading in 1861, from a single piece of raw ore, which Peirce would strike out by his father's rule of 1852 and she keeps in the book. It plants the new elements, and it plants 1867, when the rule that goes wrong is his own (L506). *Alternative:* leave it out, and let the struck-out reading be an ordinary one.
 
 **Q5. Rafael Soberanes.** Canon has him at the school in 1861 (L523). *Recommended:* he is the boy with the valve drawing. It gives the prestige a face and puts a future member of the Five on the page as a child, unmarked. *Alternative:* an unnamed boy.
 
@@ -357,6 +382,8 @@ It makes the Confederation's flag something two boys sewed to win a race. *Alter
 
 **Q16. The archive slot.** *Recommended:* the mailing list, in Chr2 (§8).
 
+**Q17. Victoria in 1860** *(new)*. Chapter 31 leaves her in Honolulu in March 1860 with the child just born, and Elias in San Francisco. L606 has her organizing the opposition in the Hawaiian government, which sits at Honolulu. *Recommended:* she does her work there through the early summer, then sails for Monterey with the child and the government's refusal, and arrives in the week of the debate. Elias has not left the mainland since March, because of Washoe, and sees his son for the first time in the week that he is beaten. The same ship brings both. It also gives the section two arrivals: in 1860 she comes from the sea with a no, and in 1861 with a yes and its price. *Alternative:* she has been at Monterey since June and works by letter, which makes the defeat quieter and leaves the assent to Wyllie.
+
 ## 10. For the section's canon amendment
 
 If §9 is approved as recommended, the amendment (after G1, with a fresh-context review) carries:
@@ -365,4 +392,5 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 - the flag's origin, mover and first hoisting (Q8);
 - the sittings and the Council's night in Elias's eyes, amending CR-075 Part I (Q2);
 - the Comparison of Thorne and Frémont dropped here, amending CR-110 (Q11);
-- the sailor's name (Q9).
+- the sailor's name (Q9);
+- Victoria's voyage of 1860 and Elias's first sight of his son (Q17).

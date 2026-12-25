@@ -24,7 +24,7 @@
 - The balance is agreed: two chapters at Carquinez, one for the day and one for the evening; Washoe and American politics mostly for the Chronicler.
 - The corrected flag is the right one.
 
-**The brief** (Stage 1) is drafted in `brief.md`: six chapters, about 15,900 words, sixteen questions. Found while drafting:
+**The brief** (Stage 1) is drafted in `brief.md`: six chapters, about 15,900 words, seventeen questions (the last added at 17:20 after an outside review, which the author forwarded without comment; what was adopted and changed is at the head of `brief.md`). Found while drafting:
 - CR-075 Part I gives the sittings to Sherman's eyes and the Council's night to Baker's; CR-107 R2 allows neither (Q2).
 - The skeleton's "late June Council" with the five aims is two events in canon: closed sittings in late June, votes in early July (L646-L652).
 - "Lincoln's refused redress": in canon Lincoln offers it and Pacifica does not take it.
