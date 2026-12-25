@@ -36,3 +36,7 @@ Answer to the review of all 24 passages (24 December 2026). Nothing in the manus
 1. **The method.** Is the chapter 14 sample the right direction?
 2. **The locks.** May I reopen chapters 11, 12, 13, 14, 16, 18 and 21, for their Chronicler passages only?
 3. **His present.** May he be glimpsed twice more in Book I, in a clause each, so that a reader can tell he writes a long century later? This amends CR-107, which allows only chapter 2 before Book II. I would not add a story of someone hiding boxes: that belongs to the sealed cylinders of 1932.
+
+## Notes for CR-108-R11
+
+- **The Strasbourg school** (chapter 11; author, 25 December). The Chronicler was trained in it and takes a charter from its names. Harry Bresslau held the Strasbourg chair of history from 1890; in our world the French expelled him on 1 December 1918. In Pacifica the armistice line keeps the French army out (CR-043) and he works there until his death in 1926. That the school reads the names first is invented.
