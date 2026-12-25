@@ -5,7 +5,7 @@ turn = """He signals the truth, that he has not seen them and that they are nort
 canon = ["CR-049", "CR-107"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside one day, no listener, no knowledge after 4 December 1857; not a document the Chronicler holds. Dutch and English are quoted, Japanese is reported (peirce.md)."
-draft = "r5"
+draft = "r6"
 +++
 
 § blue-without-red · peirce · 1857-12
@@ -30,27 +30,27 @@ status: drafted
 
 "Out."
 
-We were undressing on the deck coal of the steamer *Japan*, in December, in a north wind, with half the crew looking on, because there were fourteen men to be looked for and the lighter of us was to go up under the kite to do it. We both intended to be the lighter. The coal came through my stockings. A stoker stood by with his basket the whole time, since we were standing on what he had been sent for, and whenever we stopped he said something. My boots were off already, and my coat; on the coat lay my watch, a new pencil, and a letter from my father that I had not answered. I got Mr. Boole out, quite warm, put him on top of it all, and stepped back onto the scale with my arms round myself. The beam stood exactly at Akamatsu's mark. I did not like the look of it; a beam ought to tremble. I felt along it to the pivot, which was packed with wet dust, and flicked it, and it came to rest below the mark.
+We were undressing on the deck coal of the steamer *Japan*, in December, in a north wind, with half the crew looking on, because there were fourteen men to be looked for and the lighter of us was to go up under the kite to do it. We both intended to be the lighter. The coal came through my stockings. A stoker stood by with his basket the whole time, since we were standing on what he had been sent for, and whenever we stopped he said something. My boots were off already, and my coat; on the coat lay my watch, a new pencil, and a letter from my father that I had not answered. I got Mr. Boole out, quite warm, put him on top of it all, and stepped back onto the scale with my arms round myself. The beam stood exactly at Akamatsu's mark. I did not like the look of it; a beam ought to tremble. I felt along it to the pivot, which was packed with wet dust, and flicked it with my fingernail. It swung, then came to rest below the mark.
 
 "You touched it."
 
 "I freed it. It was stuck. You stood on it for a whole minute and never noticed that it was stuck." My teeth were knocking, which spoiled this a little. "Get on again. Do it yourself."
 
-He got on again and did it himself, twice, once with each hand, and looked at the beam for some time. He was fifteen (seventeen, as they reckoned it) to my eighteen, gooseflesh to the shoulders, with a scab on one knee. He had taught Dutch at Edo before they sent him to the school that the Dutch navy kept at Nagasaki, to be made a sailor for the shogun, and it was Dutch we talked. He was better at it than I was and had never once mentioned it, and I thought that he might have.
+He got on again and did it himself, twice, once with each hand, and then looked at the beam as one looks at a bad card one has dealt oneself. He was fifteen (seventeen, as they reckoned it) to my eighteen, gooseflesh to the shoulders, with a scab on one knee and no expression whatever. He had taught Dutch at Edo before they sent him to the school that the Dutch navy kept at Nagasaki, to be made a sailor for the shogun, and it was Dutch we talked. He was better at it than I was and had never once mentioned it, which I held against him.
 
 "Anyone would have felt it," I said. "I am the best hand with a balance in Massachusetts."
 
-"I do not know where that is," said Akamatsu. "By a pound." He got down and put on my coat, which came over his hands, with my watch and Mr. Boole in the pockets of it. He was shaking as badly as I was. "Eat nothing."
+"I do not know where that is," said Akamatsu. "By a pound." He got down, swept everything into the pockets of my coat, and put it on. It came over his hands. He was shaking as badly as I was. "Eat nothing."
 
-Mr. Boole had been left behind in my father's house (which was where the balance was; there was only the one) two years before, by an old friend of his, a Mr. Sylvester, who had stopped with us on his way out to a professor's chair at the new school at Carquinez, the English Cambridge having refused him a degree for being a Jew. I had never met with such company; he could be wrong at the top of his voice, and it delighted him to be shown it. When he had gone the house was very quiet. There was a book on the hall table that he had forgotten. I was at Harvard College, where my place in the class was found most quickly by starting from the bottom, and I read it instead of what was set.
+Mr. Boole had been left behind in our house, two years before, by an old friend of my father's, a Mr. Sylvester, who had stopped with us on his way out to a professor's chair at the new school at Carquinez, the English Cambridge having refused him so much as a degree because he was a Jew and declined to sign that he was something else. I had never met with such company; he could be wrong at the top of his voice, and it delighted him to be shown it. When he had gone the house was very quiet. There was a book on the hall table that he had forgotten. I was at Harvard College, where my place in the class was found most quickly by starting from the bottom, and I read it instead of what was set.
 
 It was an algebra of thinking, with nothing the matter with it but the plus sign. Mr. Boole would add two sorts of men together only on condition that nobody was both. Now I knew several men who were fools and also knaves. I sent twelve pages about it to Carquinez, then walked down to the post office every day for three months. *You are wrong on pages three, four and nine,* it said, when it came. *You are right about the plus. Nobody here has the time to tell you so by post. Come and be told.*
 
-At Carquinez I was the youngest computer in the Calculation Office, and very likely the worst, for a computer's business was to do the sum he was given, and I would keep doing the next man's. That autumn they had two columns of weights that would not agree, for some castings made in Japan (I was told not to ask where), weighed once there and once with us, and three of us who wanted the fellowship to Japan were told to find the mistake. The other two found several. I said that the sums were good; it was the pounds that were not the same pound, and somebody would have to go and stand on their scales.
+At Carquinez no one asked me where I had sat. I was the youngest computer in the Calculation Office, and very likely the worst, for a computer's business was to do the sum he was given, and I would keep doing the next man's. That autumn they had two columns of weights that would not agree, for some castings made in Japan (I was told not to ask where), weighed once there and once with us, and three of us who wanted the fellowship to Japan were told to find the mistake. The other two found several. I said that the sums were good; it was the pounds that were not the same pound, and somebody would have to go and stand on their scales.
 
 "Then go and stand on them," said Mr. Sylvester.
 
-So I went out to learn what a pound was, as far as Nagasaki, which was the only town in the country that would have me, and in my first fortnight I proved to them at home, with a table, that the Japanese hour was two of ours exactly. That was in February. They had six hours to the day there, whatever the season (nobody mentioned it; they supposed that I had noticed the summer coming), and by June I was wrong by nearly a third. I had written to Mr. Sylvester to say so. I had not had an answer to that yet.
+So I went out to learn what a pound was, as far as Nagasaki, which was the only town in the country that would have me, and in my first fortnight I proved to them at home, with a table, that the Japanese hour was two of ours exactly. There are three kinds of error in an observation. The first is the instrument's, and mine was sound; the second is the observer's, which I had taken care of; the third is to have made no error whatever, in February. They had six hours to the day there, whatever the season (nobody mentioned it; they supposed that I had noticed the summer coming), and by June I was wrong by nearly a third. I had written to Mr. Sylvester to say so. I had not had an answer to that yet.
 
 Akamatsu and I had built the kite in the autumn, with a kite maker of the town, for no better reason than to see how large one could be (in the town they flew them small, off the roofs, to cut one another's down, and betted on it). We sent up a sack of rice in a chair, twice, from the beach. The second time the chair's rope parted; the rice burst on the shingle, and women ran down with brooms. I held up the end of the rope in front of the kite maker and told him that it was bad rope. He looked at it, and then he looked at me. I said it again, louder. He had a good deal to say to that, but he was a Nagasaki man and Akamatsu was from Edo, and all that Akamatsu could get out of it was that he wished to put a knot in the line. I said that he might put in as many as he liked. I had wanted to go up myself, that same afternoon, and had been held by the collar.
 
@@ -116,7 +116,7 @@ I did not see them. I saw all the water there was to see, and I did not see them
 
 I had the red in one hand and the blue in the other, and I did not want to look down. The two together would have kept her north. I had both arms half up. But then I should have had to say where, and they would have looked there, and I had not seen a cutter anywhere. I had only worked out where the water went. I got the red down inside my shirt, where Mr. Boole had been, and held out the blue. I could see all their faces turned up to it.
 
-Then the ship put her stern down and the hauling line jerked. The chair rose a little, and stopped, and rose again. The loops had gone over the knot, one and then the other, quite easily. I looked up to see what they were running on, and the line above me glittered. It was very pretty, all the way to the kite. It was powdered glass, stuck to the string. I could hear it going to and fro in my two loops, a small dry sound like a pen. So that was how they did it. The end of that rope on the beach had been as clean as a razor cut, and I had held it in front of his face.
+Then the ship put her stern down and the hauling line jerked. The chair rose a little, and caught, and hung crooked. She did it again, harder, and first one loop and then the other came over the knot with a bump that I felt in my teeth. I looked up to see what they were running on, and the line above me glittered. It was very pretty, all the way to the kite. It was powdered glass, stuck to the string. I could hear it going to and fro in my two loops, a small dry sound like a pen. So that was how they did it. The end of that rope on the beach had been as clean as a razor cut, and I had held it in front of his face.
 
 One of the two went. The plank dropped away on that side with my legs after it, and I came up short on the crook of my elbow and yelled. I wanted both hands. I had never wanted anything so much. The other hand had the blue in it, and with no flag showing they would go back to the south. I kept it out. It pulled; my whole arm shook, and the flag with it. They all stood there. I said please to them, in English, several times. Then the funnel turned black. The smoke came back low over the water and covered the ship and the white line behind her, so that I could not see which way she was going, and there was nothing to look at but the loop I had, with the glass going through it. When it thinned, the white line was longer than it had been, quite straight, and still growing.
 
@@ -128,13 +128,13 @@ Then there was a boat, and people's feet. Then there was the deck. My heels were
 
 "Eleven minutes," said Akamatsu. It was he who was hitting me. He had my watch in his other fist, and he pushed it in front of my eyes as if I had asked to see it. "We stopped eleven minutes. I looked at nothing else. I thought." He hit me again. Then he took off my coat and put it on me, all wet as I was, and it was warm from him.
 
-They had had to cut the kite away. The kite maker squatted down in front of me and took my arm, where the rope had had the skin off inside the elbow, and laid one of his thumbs along the place. He said what he had said before. I knew the sound of it by then.
+They had had to cut the kite away. The kite maker stood at the rail and watched it go south, with his line hanging from it, until it was too small to see. Then he held up his thumbs to me again, across the deck, and this time I looked at them.
 
 They put me below by the boilers to thaw, where I was in everybody's way. When my hands came back they hurt so much that I cried, out loud, with my mouth open, and the stokers left off work to look. Akamatsu sat on the coal with Mr. Boole on his knee for a desk.
 
 "He asked me what blue was," he said. "I said that it was not in the terms. I said, Peirce does not see them, and he says north. He said, 'No red?' I said no red. He looked at you through the telescope for a long time. He said, 'I told him both hands.' Then he asked for steam, and had them wind you in."
 
-I wanted the drift worked over again. I could not hold the pencil, so I said the figures and he put them down: so long, at so many knots, less eleven minutes that she had lain stopped for me. It came out where it had before. It was bound to, but I had wanted to see it done. He put the pencil away in his sleeve. It was my pencil.
+I wanted the drift worked over again. I could not hold the pencil, so I said the figures and he wrote them down. It came out the same, which was no comfort, since they were the same figures. Then he worked out when we ought to be up with her. It came to a little before dark; and there were the eleven minutes that we had lain stopped, and he added those on at the end. He put the pencil away in his sleeve. It was my pencil.
 
 After that I was warm enough to think. I had been higher than anybody and looked at all of it, and there was nothing there. I had held out a flag, and he had turned his back on the whole of the south on account of it. I was sick again, into the ashes.
 
@@ -142,9 +142,9 @@ There was nothing at two o'clock, or at three. Someone gave me a ball of cold ri
 
 What he had seen was a mast. There was no cutter under it that I could make out, only men in the sea to their thighs, with one rope round all of them. By the time our boats had got to them I could not tell one from another. But I could hear Captain Katsu, who had begun to talk before anybody had hold of him, in very good Dutch, and loudly enough for the whole ship. It was his fault. He had been told of the weather, and told how far he might go; he had gone farther. She had struck on the first night, and they had got a sail under the hole and bailed for a day and a half, until that morning the sail had carried away. She would not have stayed afloat, he said, until the moon was up.
 
-Mr. van Kattendyke laughed. It came out of him all at once and very loud, and he had to take hold of the rail.
+Mr. van Kattendyke laughed. It came out of him all at once and very loud, as it does when a man is struck on the back.
 
-I had been put at the side to pull. They came up by the wrists, by the hair, by the clothes, and they weighed more than men, for the water came up with them. One was sick down my neck. One got his arms round me and would not let go and had to be peeled off. The next one did not help. I had him under the arms, with his head back against my collarbone, and I said, "Come on, come on," to him, in English. I got my foot against the rail and hauled, and he came over on top of me, sitting, with his knees up and a rice tub in his lap. Mr. van Kattendyke had stopped laughing.
+I had got in at the rail between two sailors, to pull, and nobody turned me out. They came up by the wrists, by the hair, by the clothes, and they weighed more than men, for the water came up with them. One was sick down my neck. One got his arms round me and would not let go and had to be peeled off. The next one did not help. I had him under the arms, with his head back against my collarbone, and I said, "Come on, come on," to him, in English. I got my foot against the rail and hauled, and he came over on top of me, sitting, with his knees up and a rice tub in his lap. Mr. van Kattendyke had stopped laughing.
 
 It was a cedar tub with a rope handle. They had bailed with it. I was underneath him and wanted to get out, and I took hold of his fingers to get them off the rim. They had to be lifted one at a time, and kept lifted. They were wrinkled at the ends, like mine. They were no colder than mine. They bent.
 
@@ -158,7 +158,7 @@ I asked Akamatsu for my pencil. He saw my hand, and did not give it to me. He op
 
 Captain Katsu asked a sailor who still had the end of the rope round him, and put it into Dutch for me. Kumazō had stood up to see us come, and sat down again. They had supposed that he was tired. That was about a pipe ago.
 
-The watch was open on Akamatsu's palm. I had begun the subtraction before I knew that it was one, and my stomach turned over.
+The watch was open on Akamatsu's palm, as he had held it out to me before. I looked at the minute hand, and my stomach turned over.
 
 "How long is a pipe?"
 

@@ -40,7 +40,7 @@ Six habits. Every page of his should show at least two of them at work. The firs
 
 - **Long and then short.** A sentence runs on through two or three clauses, picking things up, and the next one is flat.
 - **The semicolon and the parenthesis are his.** He used dashes at eighteen; here they belong to Jessie and stay out, in narration and in his speech. He breaks off with a full stop.
-- **The boast withdrawn.** An extravagant claim; a full stop; about half of it honestly taken back; and on he goes with the half he has kept. Once or twice in an interchapter, in the noisy part of the day. The withdrawal may come late (author, 25 December 2026): let him stay smug or prickly for a full beat first, and take it back a paragraph on, in passing. Never aloft, and never after it.
+- **The boast withdrawn.** An extravagant claim; a full stop; about half of it honestly taken back; and on he goes with the half he has kept. Once or twice in an interchapter, in the noisy part of the day. The withdrawal may come late (author, 25 December 2026): let him stay smug or prickly first. Where someone else has already punctured it, he need not take it back at all. Never aloft, and never after it.
 - **Numbers.** Seven to nine measured quantities in the scene, each spoken, read off or got wrong. Plain counts ("two flags", "the third day") are free.
 - **He names people and gives them their due.** Quick to judge, quicker to admire. Only vagueness and laziness annoy him.
 - **Similes** are rare and exact, taken from the bench, the card table or the schoolroom. Never from the sea, which he does not know, and admits.

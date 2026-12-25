@@ -56,3 +56,13 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Voice check:** "and" at 42 a thousand against 38, almost all of it in the water and at the rail. Left as it is.
 
 - **Reading copy (r5):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r5)", https://claude.ai/artifact/JshbPEqWKcSxMjnAFChQQL. At the author's reading.
+
+## r6 (25 December 2026, after a third outside review and the author's note on the boast)
+
+- **The author (12:52):** trust Akamatsu's counter to the boast. The callback in brackets is out; nothing takes the boast back.
+- **Put back from r3/r4, in the calm half only:** the three kinds of error; "no one asked me where I had sat"; the full reason Cambridge refused Sylvester his degree; the bad card and "no expression whatever"; the fingernail; the laugh like a man struck on the back; the kite maker at the rail watching his kite out of sight, and his thumbs.
+- **Mechanics:** the loops catch on the knot and are jerked over it (a fist-sized knot does not let anything past "quite easily"); the eleven minutes no longer touch the drift, which they could not. Akamatsu adds them to the time at which they ought to be up with her, "a little before dark". The coat's contents are swept into its pockets. Peirce gets in at the rail by himself.
+- **The last sum:** the word "subtraction" is gone. The watch is open on Akamatsu's palm "as he had held it out to me before"; he looks at the minute hand and his stomach turns over.
+- **Not taken:** "one in two" stays out. The beach is now a scene about his vanity, and Akamatsu's reading shows in the boiler room. The noisy ending stays (the author's note at 12:00 asked for the visceral version).
+- **Length:** about 4,300 words. For the author.
+- **Reading copy (r6):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r6)", https://claude.ai/artifact/MSbJcwk9qzZnuYHaydALJB. The r5 copy had no comments. At the author's reading.
