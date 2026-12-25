@@ -26,7 +26,7 @@ Stage 3, 25 December 2026. Marks: **[S]** a source read; **[S~]** a secondary or
 
 Now he is on his way to Carquinez by Boston and the Panama steamer, and stays four nights [V]. He finds the infant he remembers six weeks into Harvard and bored. The father has trained the boy hard, playing cards with him late into the night and pointing out every mistake [S~]. Sylvester does what the father never does. He argues with him, is wrong about something, loses his temper and is delighted. When he has gone, there is a copy of Boole's *Laws of Thought* on the hall table. Charles says that he forgot it.
 
-**The winter. A quarrel with Mr. Boole.** He reads it instead of what was set. By January he has found the thing he cannot forgive. Boole will add two classes together only if nobody belongs to both [S: *Laws of Thought*, ch. II, §11]. Charles knows several men who are fools and knaves at once, and Mr. Boole will not let him count them until he has struck them off one list. He writes eleven pages about it to Carquinez and does not tell his father.
+**The winter. A quarrel with Mr. Boole.** He reads it instead of what was set. By January he has found the thing he cannot forgive. Boole will add two classes together only if nobody belongs to both [S: *Laws of Thought*, ch. II, §11]. Charles knows several men who are fools and knaves at once, and Mr. Boole will not let him count them until he has struck them off one list. He writes twelve pages about it to Carquinez and does not tell his father.
 
 In the same weeks Jem and Mr. Eliot set the class a written paper. Charles spends the hour proving that the second question was badly put, and answers no others [V].
 
@@ -40,11 +40,11 @@ The boy's is short:
 
 **The terms.** His father says yes. He thinks the boy has a better head than his own and that the college is wasting it. His mother says no. Jem says that he will not finish it, because he does not finish things. It is settled as one year's leave from Harvard, with chemistry under Dr. Genth so that it can be called study. He sails in the first days of May, aged sixteen.
 
-He believes he was chosen for the eleven pages. He will also tell you that Mr. Sylvester was an old friend of his father's who came to stay, and he does not hear what he has said. It is the same blindness as the kite.
+He believes he was chosen for the twelve pages. He will also tell you that Mr. Sylvester was an old friend of his father's who came to stay, and he does not hear what he has said. It is the same blindness as the kite.
 
 **The summer of 1856. The Calculation Office.** He lands in San Francisco in the first days of June, while the Committee of Vigilance has the streets [C], and is across the bay by dark. He is the Office's youngest computer and a bad one. A computer does what he is told. Charles checks other people's sums without being asked, and is right often enough to be hated.
 
-**September 1856. Why Japan.** The works at Kagoshima send castings to Carquinez, weighed at both ends, and the two columns never agree [V]. Sylvester gives the papers to the three candidates for the Japan fellowship and asks them to find the error. Two of them find slips in the arithmetic and mend them. Charles says that the arithmetic is sound and the pounds are not the same pound; nobody can find that out from a desk; somebody will have to go and stand on their scales.
+**September 1856. Why Japan.** The works at Kagoshima send castings to Carquinez, weighed at both ends, and the two columns never agree [V]. (On the page he is told not to ask where they were made: the shogun's school must not hear of it from him, and the reader has just learned from Hisa what it would cost.) Sylvester gives the papers to the three candidates for the Japan fellowship and asks them to find the error. Two of them find slips in the arithmetic and mend them. Charles says that the arithmetic is sound and the pounds are not the same pound; nobody can find that out from a desk; somebody will have to go and stand on their scales.
 
 "Then go and stand on them," says Sylvester. Charles is seventeen that week. No older man wanted a year of weighing other people's pounds, and the Office expects to be quieter.
 
@@ -60,7 +60,7 @@ About 120 words, all of them in beats 1 and 2, and nothing explained.
 
 - **Beat 1:** the letter comes out of the coat with the watch and the pencil, and goes on the coal with the rest. One line, and it is never mentioned again. A reader who knows Peirce's life will see what he has just put down in order to fly. Everyone else sees a boy who has not written home.
 - **Beat 1 again:** "go and stand on their scales" is why the scene can open on him standing on one.
-- **Beat 2:** the guest who "forgot" his book, the eleven pages, the fools and the knaves, and the pound set beside the hour.
+- **Beat 2:** the guest who "forgot" his book, the twelve pages, the fools and the knaves, and the pound set beside the hour.
 - **Kept off the page:** the uncle, Eliot's name, the Committee, Albany, and the whole of §1.
 
 **One uncomfortable fact.** The Peirces were pro-slavery, and biographers say that Charles shared the family's prejudices [S~]. Sylvester had a horror of slavery [S~]. *Recommended:* nothing on the page here, where it would turn a rescue into a lesson. The drafter should know it, though. This boy is being out-argued by a Japanese boy two years younger, who has already been a teacher of the language Charles is still learning, and he likes it.
@@ -80,7 +80,7 @@ About 120 words, all of them in beats 1 and 2, and nothing explained.
 | **The odds** | Boole says that the chance of a hypothesis cannot be stated without an arbitrary number put in by hand [S: p. 365, as Peirce read it out in 1865] | This is the page Akamatsu can hold up to him |
 | **The hour** | A Japanese hour at Nagasaki was within two and a half minutes of two of ours from about 5 to 20 February. At midsummer the day hour was 155 minutes and the night hour 85 (calculated) | The joke is sound: wrong by *nearly* a third. Corrected in the voice sheet |
 
-**The rig, settled** [V]. Good hemp gave out about fifty feet below the kite, so the kite maker finished the line with his own best, several fighting lines laid up together, glass and all. The chair hangs by two ropes from a block that runs on the line, and a knot is meant to stop the block short of the glass. In the gusts it rides over the knot. The line then works to and fro through the ropes. One goes while he is holding the flag, the other as they wind him down.
+**The rig, settled** [V] *(changed at r2, after the reviews)*. The chair is a plank on two ropes. Each rope ends in a loop, the loops run on the kite's own line, and a second line hauls them up it as far as a knot. Good hemp gave out about fifty feet below the kite, so above the knot the line is the kite maker's own, from the fighting kites, glass and all. In a pitch the hauling line drags the loops over the knot, and the glass works to and fro in them. One goes while he is holding the flag. The other cannot come back over the knot, so they have to wind in the whole line with him on it, and it goes on the way down. (The first version had a pulley that ran upward by itself, which it would not.)
 
 **The sack of rice** *(accepted)*. This explains the trial that failed. The rope had parted, and Charles put it down to bad rope. He is the boy who reads the knot on the chest, and he did not look at the end of his own rope. He sees it when he looks up and the line glitters. One clause in beat 2, one in beat 6, and no comment.
 

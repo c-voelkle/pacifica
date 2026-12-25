@@ -10,3 +10,17 @@ Decisions, waivers, review rounds and the lock log for this interchapter (`manus
 - **Stage 3 and the backstory (09:30):** `research.md`, all four questions answered as recommended.
 - **Reading copies:** brief, https://claude.ai/artifact/92zdgbciSH4gV7UUxuxTds; voice sheet, https://claude.ai/artifact/AgxN8iDvDbAnm7VPgnrHkX; backstory and research, https://claude.ai/artifact/Fuc6VzzMb49zXkMAPQx97G.
 - **For the amendment at the lock (`CR-049-R1`):** the danger of the first expedition; Akamatsu, Kattendyke and Katsu in 1857 registered; Sylvester's offer and the boy's coming west moved from PROPOSED; the stay to December 1857; Katsu's two groundings made one; the pencil and the man on the bollard (chapter 31).
+
+## Stage 4 (25 December 2026)
+
+- **r1** (`blue-without-red.md`), about 3,370 words. **Three fresh-context reviews** (Pass A, B1, B2), then **r2**.
+  - **The unsaid landed.** B2, unprompted: "did Peirce's eleven minutes in the water cost Kumazō his pipe's length? Nobody says it, and nobody should." Pass A found no leak of the other two lines. B2 also recognised the engineer's pencil of chapter 31, and thought of Elias's cart at La Brea.
+  - **Logic faults, all fixed in r2:** by the commander's terms the lie needs *both* flags and not the red alone (all three reviewers; the brief's §4 has the same slip); a loaded pulley does not run up a line (now two loops and a hauling line); the chest was found in the south, which is the commander's best evidence, and nobody said so ("The chest does not leak"); Akamatsu had been weighed on the same stuck beam and has to get on again; "the wind had gone south" could mean a south wind.
+  - **Against Hisa:** a boy who talks of castings from Kagoshima in the shogun's own school would hang her lord. He was told not to ask where they were made.
+  - **Cut:** the clock-winder's "beautifully ruled" (a third joke in one paragraph, and Hisa's cadence); "I remembered his thumbs"; sliding down the line; "I could not have said how long I looked at it" (Elias at the chant, chapter 30); water running out of sleeves (Elias at Kalauao, chapter 28); an engine that "caught".
+  - **Twelve pages, not eleven:** the number eleven belongs to the minutes.
+  - **Overruled:** both B1 and B2 wanted the father's letter to come back (B1: the name written on the back of it). The author decided on 25 December that it is named once. The name goes on the blank leaf at the end of Mr. Boole.
+- **Length:** r2 is a little over 3,200 words, at the top of the target's ±20%.
+- **Numbers:** nine (a pound and a half; a pound; two of ours; nearly a third; two miles and a half; four hours and a half; fifty feet; three hundred feet; eleven minutes).
+- **Not done:** no fresh reader has seen r2.
+- **Reading copy (r2):** Claude Doc "Pacifica I-4 · Charles Peirce, off Nagasaki, December 1857 (r2)", https://claude.ai/artifact/5pGYEzFzutaUEPr3LeyooS (heading and prose only). At the author's reading.
