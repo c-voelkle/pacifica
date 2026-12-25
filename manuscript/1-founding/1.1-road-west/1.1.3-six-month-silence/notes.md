@@ -812,3 +812,7 @@ The lock waits for the author's sheet.
 - **Kept on the author's word:** Elias's laugh in `eli` and the ambiguity of "El Ensayador".
 
 **Resume here:** I-2 and section 1.1.5 start at Stage 1 (brief → G1); 1.1.5's amendment is `CR-108-R10`.
+
+## Change after the lock: chapter 18 r7 (author, 25 December 2026, 04:37)
+
+The move to Sacramento leaves the Chronicler's gazette passage and is told in `eli`: "The Assembly had voted the government upriver from Monterey, and it had been a fortnight in Sacramento, in a frame house that let in the wind at every board." `locked` stays 2026-12-21. No canon change. The rest of the gazette passage waits for the Chronicler pass (`outputs/sessions/20261224-chronicler-pass/`).
