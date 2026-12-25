@@ -118,7 +118,7 @@ Vallejo was inaugurated that autumn, and his later papers say that he knew he ha
 
 - **Hangs on:** one man's name in three clerks' books.
 - **What changed:** The laws came first, clause by clause, and Frémont after them. Now each clause arrives when it stops him: at the crossing, at the recorder's counter, at the license station.
-- **The author:** "18 and 17 are good."
+- **The author:** "18 and 17 are good." On the way there: "careful that we don't reintroduce him here as though he had never appeared on page before"; and that "the Colonel" is already Delorme.
 
 ### Before
 

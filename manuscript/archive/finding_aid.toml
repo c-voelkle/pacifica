@@ -1208,7 +1208,7 @@ date = "1849"
 creator = "the post's clerk"
 audience = "the Republic"
 agenda = "No paper, no license: a newcomer by land takes his landing paper at the first station, and his residence counts from it."
-says = "Frémont's party of Sonoran miners with their papers; entered in the order they came, Frémont ninth, with a landing paper and nothing more."
+says = "Frémont's party of Sonoran miners with their papers; entered in the order they came, Frémont among them, with a landing paper and nothing more."
 omits = "Any first paper for citizenship, never filed in his name."
 credibility = "workaday"
 held = ""
@@ -1244,14 +1244,14 @@ date = "1849"
 creator = "the district recorder"
 audience = "the Republic and the circuit court"
 agenda = "to enter each claim in a day, numbered, so that a jumped claim goes back to the man on the book, whatever his language or flag"
-says = "In June 1849 Frémont's steward brings the deed and asks for the quartz in the Colonel's name; the recorder's daybook, kept with the books, has two lines on it. His Sonorans' placer claims in their own names; the quartz lodes entered by men who had sworn the oath he would not."
+says = "In June 1849 Frémont's steward brings the deed and asks for the quartz in Frémont's name; the recorder's daybook, kept with the books, has two lines on it. His Sonorans' placer claims in their own names; the quartz lodes entered by men who had sworn the oath he would not."
 omits = ""
 credibility = "workaday"
 held = ""
 canon = ["L317"]
 
 [[doc.quote]]
-text = "Asked was the Colonel a citizen. Of the United States, he said."
+text = "Asked was he a citizen. Of the United States, he said."
 first = "17-the-coupon.md, the-landlord (the recorder's daybook, June 1849)"
 
 [[doc]]
