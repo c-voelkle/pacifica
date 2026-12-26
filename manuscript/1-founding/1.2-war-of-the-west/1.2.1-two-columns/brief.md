@@ -35,7 +35,7 @@ A republic becomes admired and goes to war inside the same twelve months, and it
 **The foundation: Kalama Island** (author, 26 December 2026). *"The US's annexation of Johnston Atoll only a few weeks after the Hawaiian flag went up there, the subject of Elias' promise to Victoria after their wedding … should be the foundation upon which this entire section builds."*
 
 What the reader brings from chapter 31:
-- In June 1858 the *Kalama* put the king's flag up on a rock. Within weeks the Americans were back. In September the Council advised the king to yield, because there was no ship to spare. Elias wrote the advice.
+- In June 1858 the *Kalama* sailed, and in July the king's flag was up on a rock. Within weeks the Americans were back. In September the Council advised the king to yield, because there was no ship to spare. Elias wrote the advice.
 - The Americans had sailed on the Republic's own licence, on a form he had drawn.
 - He told her both things in the rain, said that it was the right advice and he would give it again, and promised her the island back.
 
@@ -414,12 +414,14 @@ It makes the Confederation's flag something two boys sewed to win a race. *Alter
 If §9 is approved as recommended, the amendment (after G1, with a fresh-context review) carries:
 - the evening of 23 April 1861: claim, attack and answer; the stray reading (Q4);
 - Kate Layne's examination (Q7) and Halleck's farewell (Q14) from PROPOSED to APPROVED;
-- the flag's origin, mover and first hoisting (Q8);
-- the sittings and the Council's night in Elias's eyes, amending CR-075 Part I (Q2);
+- the flag's origin, mover and first hoisting, and the captain's excuse that he did not know whose protection the packet's flag was under, beside CR-068 K16 (Q8);
+- the sittings and the Council's night in Elias's eyes, amending CR-075 Part I and CR-068 B5 (Q2);
 - the Comparison of Thorne and Frémont dropped here, amending CR-110 (Q11);
 - the sailor's name (Q9);
 - Victoria's voyage of 1860 and Elias's first sight of his son (Q17);
-- L608 amended (26 December 2026): no marital resentment yet—Victoria argues her Washoe case hard beside Kalanimoku's lamp and convinces Elias, becoming Pacifica's fierce constitutional defender after her own lights.
+- L608 amended (26 December 2026): no marital resentment yet—Victoria argues her Washoe case hard beside Kalanimoku's lamp and convinces Elias, becoming Pacifica's fierce constitutional defender after her own lights. The terms of the Carson Convention are her case (new);
+- the storehouse at Sausalito sealed in June 1861 (canon gives no month);
+- Edward Baker registered as CT-EDWARD-BAKER.
 
 ## 11. Decided at G1 (author, 25 December 2026, 22:13)
 
@@ -475,6 +477,8 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 
 **Asked in the Doc, and closed there without a word on it:** "iron going on to two hulls" in 1860 (*The nursery*) stays marked PROPOSED.
 
-**Before the lock (10:47):** the author asked for one fresh-context canon check of the outline.
+**Before the lock (10:47):** the author asked for one fresh-context canon check of the outline. Done, 26 December: sixteen findings, each checked against its source; fourteen fixed in the stubs, the records and §10. **Two wait for the author:**
+- *Under what flag:* the kingdom's assent of 1861 needs its legislature as well as king and council (chapter 29, locked; CR-108-R11 A4). The stub has only the king's signature and hers. Recommended: a special session in May, one clause.
+- *The objects:* "the hands going up, eighteen" is unanimous, and CR-075 C8 (PROPOSED) has two of Hawaii's mission-family members vote against the fourth object. Recommended: keep the two.
 
 **G2 is not locked.** The author holds it. Nothing of Stage 3 starts before his word.
