@@ -98,4 +98,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 - *Not taken:* cutting the empty place beside *Cambridge* (one reader heard the Edo watcher's blank in it; two put the passage first because of it).
 - *Watch:* scenes that open on a line of speech; the dry last sentence of a paragraph, which Elias and the Chronicler now share.
 
+**13:51, the author, on chapter 32: the comparison with an invented person** ("like someone who has …", "the faces of people who have …", "as if somebody might …") is becoming a tic. Three were in one scene, and all three are out. In their place: say it straight, or give the thing to an object. Victoria now has the paper's leather case across her knees, which Elias carried up from the wharf himself; it is the case her hand lies flat on in chapter 35. In the chapters to come, one a chapter at most.
+
 **Resume here:** the author's notes on chapter 33, then chapter 34.
