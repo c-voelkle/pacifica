@@ -222,7 +222,7 @@ It was past ten. The whole evening had come down the hill to the water, the winn
 
 He had the sheet inside his coat, rolled up, and it made him stand straight. The city boat had blown for him an hour ago, and he had told her mate that he would take the last one.
 
-Peirce came by, with the case that the gold leaves lived in. He was carrying it for Kate Layne, and he had it up level in front of him on both palms, out of the way of the splashing, so that he could not use his hands to talk, and it hampered him. "Then it runs down," he was saying. "It must. You can't have a thing giving and giving and never sent for more. Where's it get it?"
+Peirce came by, with the case that the gold leaves lived in. He was carrying it for Kate Layne, and he had it up level in front of him on both palms, out of the way of the splashing, so that he could not use his hands to talk, and it hampered him. "Then it runs down," he was saying. "It must. You can't have a thing giving and giving and never taking any in. Where's it get it?"
 
 "I don't know," said Kate Layne.
 
