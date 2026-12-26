@@ -115,7 +115,7 @@ She had an instrument by her under a cloth. It was a glass jar with the bottom c
 
 "It's dry tonight," said Kate Layne. "You don't always get that." She took the tray out and slid in the black dish.
 
-Nobody spoke. Elias looked at the lamp, but the flame was standing straight up. The two gold leaves were coming down. They came down together, no faster than the hand of a watch, and there was nothing touching them, and when they hung side by side again somebody by the wall let out his breath.
+Nobody spoke. Elias looked at the lamp, but the flame was standing straight up. The two gold leaves were coming down. They came down together, so slowly that one saw it best by looking away and back, and there was nothing touching them, and when they hung side by side again somebody by the wall let out his breath.
 
 "The more uranium there is in it, the faster they come," said Kate Layne. "I've got it for thirty-one salts. That's the rule."
 
