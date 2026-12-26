@@ -61,4 +61,14 @@ The outline review (a separate reader, 22:40) found fifteen points; all are answ
 
 R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five readings. `CR-075-R1` drafted; revision 2 after its fresh-context review.
 
+**12:10, a review of the twenty unsaid lines, forwarded by the author:** eight sharpened (*the-nursery*, *the-line*, *the-strait*, *supper*, *the-hour*, *the-landing*, *the-letter*, *the-star*).
+
+**For the leak check (Pass A sees the unsaid lines and never the notes).** These went out of the unsaid lines because Elias cannot know them or because a stronger line took their place. They still must not be on the page, so they go into the packet with the unsaid lines:
+- *the-strait*: that the boat's flag will be the Confederation's.
+- *the-landing*: that the news of Sumter is on the road.
+- *the-hour*: what he wants the sheet for.
+- *the-letter*: that he will send for the renewal in 1862 by messenger.
+- *the-nursery*: what the ships are for.
+- *the-line*: any verdict on the order of 1860.
+
 **Resume here:** the author's answers on `CR-075-R1` D-1 to D-5, on four proposed papers (finding aid, marked PROPOSED at Stage 3) and on the end of `ranchero-spotty`. Then the stub of `the-objects` takes D-1, and Stage 4 can begin.
