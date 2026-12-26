@@ -57,4 +57,6 @@ The outline review (a separate reader, 22:40) found fifteen points; all are answ
 
 ## Stage 3 (26 December 2026)
 
-**Resume here:** Stage 3, `research.md`.
+`research.md` written; pins in `whereabouts.toml`. Books from the author's library read on his computer (Kuykendall II, Hunt, the *Sherman Letters*, Lavender, Masters, Miller, Burlingame).
+
+**Resume here:** eight decisions for the author (`research.md` §4, R1–R8). After them: put them into the stubs; the referee's check of the five Chronicler readings; the section's canon amendment (`brief.md` §10) with its own fresh-context review. No prose before that.
