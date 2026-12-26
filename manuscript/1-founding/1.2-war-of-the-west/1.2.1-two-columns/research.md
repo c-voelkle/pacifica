@@ -9,6 +9,7 @@ Stage 3 of `manuscript/PROCEDURE.md`, begun 26 December 2026 (11:00) after G2. T
 - **[C]** canon (storyline line, CR or locked chapter); the alternate history's, not history's.
 - **[M]** calculated (`ephem`, local mean time); the instrument, not a source.
 - **[V]** not found in a source; do not state it as fact until it is.
+- **[G]** general knowledge of the period's apparatus; no source was opened for it. Safe for a gesture, not for a figure.
 
 **The sources**
 
@@ -67,6 +68,8 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 
 **`the-nursery`** (scene)
 - The child is five months old: born about 4–8 March 1860 [C]. At that age he can hold on to a thumb.
+- **Her words to him:** *kuʻu lei*, my lei, a loved child, who is carried round the neck like one [S~: Hawaiian names; Pukui-Elbert gives *kama lei*, "beloved child"]; *e hiamoe*, sleep [S~: Pukui-Elbert]. One of them once is enough. **Not *hiapo*,** first-born: it is true for her and not for him, and the section gives no hint of Kiyoshi.
+- **The name** is *Ka lani moku*. How he says it wrong: see R9.
 - **The French list of wrongs:** Tromelin's ten demands and the fort, August 1849 [C: L405; chapter 27].
 - **The fleet:** three older steam warships in service, and two new hulls building [C: brief §12; the model's *Navy plan*].
 - **States:** *two hulls*; Midway, Palmyra.
@@ -76,20 +79,24 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 **`the-testing-floor`** (set piece)
 1. **Zeuner's circles.** On one sheet the crank's path is a large circle about the shaft's centre. The valve's travel appears as two smaller circles that pass through that centre, one for each side of the piston. Lay a ruler from the centre at the crank's angle, and the length cut off by the small circle is how far the valve has moved. An arc struck at the width of the lap shows where the port opens and where it shuts [S~: the later textbooks; Redtenbacher set out the theory in 1863]. A boy can do it with a pencil, a ruler and a pair of compasses.
 2. **By ear:** the foreman listens for the four beats of the exhaust and moves the eccentric until they are even.
-3. **What proves it:** the indicator's card, a pencil line that closes on itself. An even engine draws the same loop at each end. [V: which indicator the floor has; *the indicator* is enough.]
+3. **What proves it:** the indicator, McNaught's of Glasgow, which had replaced Watt's sliding board with a turning drum about 1825. It is brass and as long as a hand. It screws to the cylinder; a string from the crosshead turns the drum to and fro; a pencil on an arm rises and falls with the steam, against a small spring that is changed for the pressure [S~: Science Museum, London; its history in the marine engineers' transactions]. The card is a loop that closes on itself, and an even engine draws the same loop at each end. Richards's quicker instrument is of 1862–63, so nobody has one.
 4. **Hallidie's rope.** In 1856, at a mine on the American River, the hemp ropes that let down the ore cars wore out in seventy-five days. His first wire rope lasted two years [S~]. This is what he would say if somebody asked why iron.
 5. **He came at sixteen** and had fallen off a suspension bridge by twenty-five [S~]. Canon has him come in 1852 [C: L491].
 6. **The mine.** By the autumn of 1860 the Ophir had followed the ore to 180 feet, where it was forty to fifty feet wide and the timbers would not hold [S~]. Philip Deidesheimer's square sets answered it that fall [S: Lavender, p. 145].
 7. **The rope is an early one.** Wire hoisting rope on the Comstock is usually dated later in the sixties [S~]. In Pacifica it can come sooner, because Hallidie's works does [C: L491]. Keep it *a* shaft, and name no mine.
 8. **The garlic:** a trace of tellurium on the skin or breathed in comes out on the breath as garlic, for days, and washing does not help [S~]. Everybody near him knows it, and he does not smell it himself.
-- **States:** five dollars; fourteen; the breaking weight [V: no table found; the drafter writes *well over the weight in the contract* and Hallidie writes the figure down unseen].
+9. **What the rope bears.** Iron rope of six strands: three-quarters of an inch, about eight to twelve tons; one inch, about fifteen to twenty-one. [M: worked from two later rules, Luce's *Seamanship*, by the weight of the fathom, and an American table for Swedes iron; an 1861 table was not reached.] A shaft would work it at a fifth of that or less. The drafter may write a contract of *eight tons* for a one-inch rope. Hallidie writes the breaking figure down and the page does not give it.
+10. **The machine:** two sets of wedges grip the length; a long iron beam pulls on one, with weights hung or shifted on its far end; it groans before anything shows [G]. A strand goes first, with a crack, and then the rest.
+11. **Zeuner** is a joiner by trade. He learned it before he studied, and studied against his parents' wish. In 1849 he was in the Dresden civic guard and fought with it, and for years afterwards Saxony would give him no post. At Freiberg Weisbach made a friend of him. In 1851 he went to Paris to see Poncelet and Regnault [S~: *Sächsische Biografie*; TU Freiberg; *Dictionary of Scientific Biography*]. *For the page:* he handles the drawing-board as a man does who could have made it, and sights along an edge.
+- **States:** five dollars; fourteen.
 - **Fort Churchill does not lie on this road.** See R1.
 
 **`how-they-knew-the-name`** (Chronicler, 525): canon's papers. See §3.
 
 **`the-strait`** (scene)
 - **The day:** sunrise 5:13, sunset 6:43 [M]. A Tuesday.
-- **The ring:** a cast ring of that size stays too hot to touch for days, and its sand steams when it is broken out.
+- **The ring** is **bronze**, broad and flat, and is let into the deck. The turret rests on it by its own weight, and the ring's upper face is made so smooth that the joint keeps water out with no packing [S~: the description of the *Monitor*'s turret from Ericsson's own circle, 1876]. Later a dockyard put rope under the turret all the same, and it leaked. The turret itself is wrought plates bolted together, not a casting. A ring of that size stays too hot to touch for days, and the sand steams when it is broken out [G].
+- **Ericsson.** *Hist.:* he had no curiosity to see a machine once it had left his drawing-table, or to hear how it did; he took no criticism from men he thought unqualified; he worked every day of the year, often far into the night [S~: *Beacon Lights of History* XIV]. About fifty he gave up drink; he hated tobacco; every morning he did gymnastics and scrubbed himself with cold water; he was strong and had been an athlete [S~: *Svenskt biografiskt lexikon*, seen only in extract]. *For the page:* he is standing over the ring, and he never does that. At supper he takes water, and moves away from somebody's pipe.
 - **Coal:** the steamers burn what comes by sea [C: L612, "dangerously dependent on foreign fuels"].
 - **The eight islands,** as the islander counts them: Hawaiʻi, Maui, Kahoʻolawe, Lānaʻi, Molokaʻi, Oʻahu, Kauaʻi, Niʻihau.
 
@@ -98,20 +105,29 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 **`supper`** (scene)
 - **The moon is up before the sun is down.** It rises at 5:46, east-southeast, which is up the strait, and at half past six stands a hand's breadth over the water while the sun is still on the other end of the table [M]. It is a day short of full (full on the 24th at about two in the afternoon). Nobody need remark on it.
 - **Joachimsthal's uranium yellow** has been sold since 1853 [C: L526].
+- **Sylvester** at forty-six is short, quick and vain, fluent in five languages, and a bad poet who loves verse. He never finished a paper without footnotes to it and notes to those. In 1841 at a Virginia college a student whom he had mocked struck him with a stick, and he drew a sword-cane. He is a barrister as well as an actuary. Taken anywhere, he makes for the library and the last *Comptes rendus* [S~: MacFarlane, *Ten British Mathematicians*; Higham]. The gray beard is of the 1880s. *For the page:* the *Comptes rendus* under the oranges is his, and he wants it back.
+- **Genth.** A pupil of Liebig and Bunsen's assistant [S: ch. 26 has it]. He was "merciless upon evasive, and especially upon fraudulent, work", with no patience for idle students, and the good ones were his friends for life. His arguments were about facts and never opinions. He told others his results before he printed them. He collected shells [S~: Barker's memoir, 1901, pp. 202–221]. He grew stout and asthmatic later, not yet. *For the page:* the eleven dollars delight him because they are a fact. A shell on the bill would hold it as well as a jar.
 - **The Scheutz calculator** stamps its results into a strip of lead or papier-mâché, from which the page is cast [S~].
 - **States:** eleven dollars; *two, whom the professor chooses*.
 
 **`the-hour`** (set piece)
 1. **The light goes** at about a quarter past seven (civil dusk 7:12) [M].
 2. **The order of an evening:** what is established, what is conjecture, what would settle it [C: L526].
-3. **The key:** a plate wrapped in black paper, a brass key laid on it, a dish of uranium salt on the key, and a drawer. The key comes out pale on a dark ground.
-4. **The leaves:** two strips of gold foil hang from a rod inside a glass. Rub sealing wax, touch the rod, and they stand apart. In dry air they stay apart for a long time. Near uranium they come down.
-5. **Peirce's attack:** damp air lets a charge leak away, and this is a strait with fog. He has her readings and the fog's hours, and averages them.
-6. **Her answer:** she read an empty dish beside every full one, at the same hours. The fog takes both leaves down together. The average has mixed foggy hours with dry ones.
-7. **His father's rule** for rejecting doubtful observations: Benjamin Peirce, in Gould's *Astronomical Journal*, 1852 [S~].
-8. **Niépce's explanation** is light that has been stored [C: L526]. Hers is that months in the dark make no difference.
-9. **The moon** is over the hills to the south-east by half past eight [M], so a sash put up lets in moonlight as well as air.
-- **States:** sixteen; the hours; no element's name but uranium.
+3. **The plate.** Not wet collodion, which has to be used within a quarter of an hour or so, and not gelatin, which is of the 1870s. It is **collodio-albumen**, Taupenot's dry process of 1855: glass, a yellowish film, prepared in advance and kept in a tin box. Sensitized plates keep about **three weeks** to their development, a few much longer, and are brought out in gallic acid and a little silver, in half an hour to an hour [S~: *Photographic News*, 10 December 1858]. So she leaves the key in the drawer for three weeks because that is as long as a plate will wait. It is the best fact in the scene: the length of her patience is the life of the plate.
+4. **The order in the drawer:** the plate; black paper round it; the key; over the key a **paper tray** of the salt. A glass or china dish would stop most of what comes out [G]. The key comes out pale on a dark ground, with a soft edge.
+5. **What Niépce did** (1857–58): card soaked in uranium nitrate or tartaric acid, set in the sun, and laid on silver-chloride paper in the dark. It printed at two or three centimetres, and a sealed tube of it still worked after months. He called it light, laid up. It would not go through glass [S~: Martins's study of the memoirs, pp. 70–75]. Others blamed heat, damp or a vapor, and some got nothing.
+6. **What Kate has that he had not:**
+   - it goes through black paper, and through thin glass as well [the physics is right for uranium];
+   - a salt that has seen no light since the autumn does as well as a fresh one;
+   - the **black oxide**, which never glows, does as well as the yellow nitrate, which glows green [G]. So it isn't light, and it isn't glowing.
+7. **The substances** on the table, by color: the nitrate, lemon-yellow crystals with a green light in them; the works' *Urangelb*, a yellow powder; the black oxide; raw pitchblende, black, heavy, greasy to look at [G; the works: C].
+8. **The electroscope:** a brass rod through a varnished glass neck, with two strips of gold leaf hanging inside. Rub sealing wax, touch the knob, and they stand apart. A paper scale behind them is read against a watch [G].
+9. **Peirce's attack has a real edge:** a charge creeps away along a damp glass neck, and this is a strait with fog. He has her readings and the fog's hours, and averages them.
+10. **Her answer:** she read an empty tray beside every full one, at the same hours. The fog takes both down together, and the full one goes faster every time. His average has mixed foggy hours with dry ones.
+11. **Kate Layne.** *Hist.*, all from later life: a prodigious memory; plants kept under watch for years, and nothing published until she was sure; an "uncompromising rebel", to one colleague; seen at work by a visitor in old leather [S~: *Fremontia* 32:2; Carter, *Journal of San Diego History* 55:4, seen only in extract]. Second of ten children, a farmer's, whose schooling was broken by moving [S~]. *For the page:* she does not look at her book to answer him. She knows the hours.
+12. **His father's rule** for rejecting doubtful observations: Benjamin Peirce, in Gould's *Astronomical Journal*, 1852 [S~].
+13. **The moon** is over the hills to the south-east by half past eight [M], so a sash put up lets in moonlight as well as air.
+- **States:** sixteen; three weeks; the hours; no element's name but uranium.
 
 **`the-landing`** (bridge)
 - **Ten to eleven at night:** the moon stands south to south-southeast, a third of the way up the sky [M]. Carquinez is on the **south** shore [C: chapter 11, locked], so it is behind them, over the hills, and lights the water and the faces of anybody coming in. See R2.
@@ -148,6 +164,7 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 - **States:** the parts of CR-075 D3.1 and D3.2; the first battle, and nobody's date for it.
 
 **`the-kingdoms-case`** (scene)
+- **The room:** see R10.
 - Her argument is history turned round. In our world Wyllie told the American commissioner that the king had no force to make his neutrality respected, and that Honolulu needed an American warship [S: Kuykendall II, p. 66].
 
 **`the-summing-up`** (scene)
@@ -172,6 +189,11 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 
 **`the-answer`** (scene)
 - The message went to Congress on 5 July. In April the eastern news took twelve days to San Francisco [S~]. The third week of July fits [C: L652].
+
+### The Council house (chapters 32, 36, 37)
+
+- **What is on the page already:** only its name and place. In February 1860 Elias walks *up the hill* from it to Castro's house, near the Calle Principal [chapter 31, locked]. In 1848 the executive sat in the upper story of the *cuartel* on the plaza: a long table, an inkstand, a window on the plaza, an outside stair, a plain cedar press with a Boston lock [chapter 15, locked]. The Council of State's room at Sacramento is another room: a doorkeeper, a window on the levee [chapter 27, locked].
+- **What the three chapters need:** a table for eighteen, nine from each side; the Chancellor's place; the resident clerk; shutters and lamps; seats behind the delegation, where Victoria is in 1860; an anteroom with a door that shuts. See R10.
 
 ## 3. The Chronicler's readings (layer 3)
 
@@ -214,4 +236,11 @@ A separate referee checked these against Schrag's four errors on 26 December 202
 
 **No conflict, recorded:** the ages; the weekdays; *seven states gone* at Carquinez on 23 April (Virginia seceded on the 17th, and nobody there can know it); the six sloops; Sumter's news on 24 April; Deidesheimer's timbering in the fall of 1860.
 
-**Not found** [V]: the breaking weight of iron rope in 1861 (Hallidie's own catalogue is online at UC San Diego, but the site would not serve it to me); the tide on 23 April.
+**For the author, after the second pass (12:18):**
+
+- **R9. How he says the name wrong.** Spanish has taught him the vowels and the stress, so he would not swallow them. *Recommended:* he makes the first two long, *Kālā-nimoku*, and *kālā* is Hawaiian for a dollar [G: the word is *dollar* itself, taken over; a Hawaiian reader should confirm]. She tells him, whispering, that he has called his son a dollar. He mends it, and a minute later, tired, does it again. It is the one laugh in the scene, and it is about him. *Alternative:* he breaks it in the wrong place and she only says it again.
+- **R10. The Council house.** *Recommended:* the old *cuartel*'s upper story, enlarged for the Confederation in 1856. The long table is the one of chapter 15 with a second put to its end, so that there is a seam where the two delegations meet; the windows are on the plaza, with inside shutters; the cedar press is still against the wall; the outside stair comes up into the anteroom, where Baker sits. Elias once held the edge of that table over a secret (1848), and does it again in *The objects*. Nobody remarks on any of it. *Alternative:* a new building, described from nothing.
+
+**Not reached** [V]: an 1861 table for iron rope; Church's life of Ericsson and Zeuner's own book, in their text; Carter's article on Kate Brandegee, whole; the tide on 23 April.
+
+**The Hawaiian reader's list:** Nāone (*Hist.:* the name is attested; Pilipo Naone, a pastor, died in 1882 aged sixty-four [S~]); *kuʻu lei*; *e hiamoe*; *kālā*; the count from *ʻekahi* to *ʻewalu*.

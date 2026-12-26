@@ -71,4 +71,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 - *the-nursery*: what the ships are for.
 - *the-line*: any verdict on the order of 1860.
 
-**Resume here:** the author's answers on `CR-075-R1` D-1 to D-5, on four proposed papers (finding aid, marked PROPOSED at Stage 3) and on the end of `ranchero-spotty`. Then the stub of `the-objects` takes D-1, and Stage 4 can begin.
+**12:18, the author:** "I approve all five" (the line read to the Council; L608's wording; the signature of 1854; the four papers; *Cambridge* in Sylvester's hand), and the research to be deepened after a review before the stage closes. Done: the plate, the electroscope, the ring, the indicator, the rope, five people, the Hawaiian words, the Council house.
+
+**Resume here:** R9 and R10 (`research.md` §4) for the author. Then Stage 3 is closed and chapter 32 is drafted.
