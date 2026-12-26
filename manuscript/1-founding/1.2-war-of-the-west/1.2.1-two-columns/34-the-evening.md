@@ -175,9 +175,9 @@ Then he laughed. It began somewhere low down and it got away from him, and he ha
 
 "It's all in here!" said Peirce, when he could. He was wiping his eyes on his cuff, and it left chalk on them. "The empty one's the slower, look, every time, you've only to read across. I've gone and charged the noon ones for the fog. And I had it a week, and never looked across!" He turned round to the fellow at the wall. "Put it down. The respondent gives back the noon. All of it. No, on the left. That's established."
 
-"After February," said Ericsson.
+"Less forty-four," said Ericsson.
 
-"After February," said Peirce.
+"Less forty-four," said Peirce.
 
 Elias had seen a man own to it that same morning, with a screwdriver in his teeth. He had not known that it could be enjoyed.
 
