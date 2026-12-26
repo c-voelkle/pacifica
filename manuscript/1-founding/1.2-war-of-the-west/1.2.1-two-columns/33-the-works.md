@@ -144,7 +144,7 @@ He came round the sand in a black frock coat and a velvet waistcoat, in the midd
 
 "I'd take a month. I'd take a bad one." The wind was blowing grit along the yard, and he had to raise his voice. "I've got two steamers with iron on them, just about ready. The engines came from New York, and a part for them's two months coming. The coal's whatever a ship'll bring. And I can't spare either of them from the Bay. There are seven states gone out of the Union, Captain, and I don't know from one mail to the next who it is I've got a treaty with."
 
-"You want a date!" shouted Ericsson. "Washington also wanted dates! I will tell you what there is instead. On Thursday I dig up that ring, and I go over it with a lamp and a hammer, every inch. And if there is in it one hole, so big, like a pea, then I break it. I do it myself. And we melt it, and cast another, and you may come back and ask me." He had flung out his right hand at the sand, and there was a finger gone from the middle of it.
+"You want a date!" shouted Ericsson. "I will tell you what there is instead. On Thursday I dig up that ring, and I go over it with a lamp and a hammer, every inch. And if there is in it one hole, so big, like a pea, then I break it. I do it myself. And we melt it, and cast another, and you may come back and ask me." He had flung out his right hand at the sand, and there was a finger gone from the middle of it.
 
 "And if there isn't a hole?"
 
@@ -164,7 +164,7 @@ He did it low and fast, and drew it in the sand with his heel. The turret had a 
 
 The two of them had squatted down over it, and Elias might have been one of the dogs. He asked whether the captain was going up to the laboratory tonight.
 
-"Naturally I am going. There is a girl there with a salt that does not behave itself," said Ericsson, without lifting his head, "and nobody asks me when."
+"Naturally I am going. They are going to have an argument," said Ericsson, without lifting his head, "and nobody asks me when."
 
 "Then I'll see you at supper," said Elias.
 
