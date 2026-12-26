@@ -110,4 +110,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **Ch. 34, r2 (author, 20:15 and 20:20):** at r1 Kate Layne made the claim, ran the demonstration and lost no point, which read as wish fulfillment, twice over on the day of Rafael's win. Now it is Genth's evening and she is the recorder who took the readings. Two fresh readers on r2: one instrument can't read two trays at once (now *straight after*); a new coat of varnish would not have spoiled paired readings (now a coat that was coming off); Genth must not forget the control that he ordered; the work in October was his idea and she asked for the job; the salt was made at night, from the ore. *Canon unchanged:* she asked to follow Niépce up, and Genth publishes under both names (CR-049).
 
+**22:19, the author, on `the-hour`:** Elias does not know her age, so what does he see? **Open in the Doc:** he takes her for somebody's daughter, allowed to sit up (braid, burned apron, ink, short of sleep), and his neighbor tells him who she is; *sixteen* goes from the page. If accepted, mirror it here.
+
 **Resume here:** the author's comments on chapter 34 (r2, in its Doc), then chapter 35.
