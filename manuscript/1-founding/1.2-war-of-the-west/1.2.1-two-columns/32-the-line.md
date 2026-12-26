@@ -109,9 +109,9 @@ note: Author, 26 December 2026: the loss of Kalama Island is the foundation of t
 status: reviewed
 -->
 
-"Shut the door," whispered Victoria. "He has only this minute gone off."
+"Softly," whispered Victoria. "He has only this minute gone off."
 
-Elias shut it, on the voices downstairs. She was sitting up on their bed, and the boy lay on his back in the hollow beside her, with his arms flung up on either side of his head. Elias had the article in his hand. He had carried it home, and then once round the house, and he could not have said what he meant to do with it here. She turned the lamp down until there was just enough of it left to see each other by, and moved her feet along the bed to make room for him, and he sat down where they had been, and it was warm.
+Elias drew the door to behind him. She was sitting up on their bed, and the boy lay on his back in the hollow beside her, with his arms flung up on either side of his head. Elias had the article in his hand. He had carried it home, and then once round the house, and he could not have said what he meant to do with it here. She turned the lamp down until there was just enough of it left to see each other by, and moved her feet along the bed to make room for him, and he sat down where they had been, and it was warm.
 
 "You had all of them," said Elias. "You had *Vallejo*."
 
