@@ -107,7 +107,7 @@ There was an instrument on the table, under a cloth. It was a glass jar with the
 
 "It's a dry night," she told Genth, not very loud. She took the tray out, and slid in the black dish. "Now."
 
-Nobody spoke. Elias looked at the lamp, but the flame was standing straight up. The two gold leaves were coming down. They came down together, so slowly that one saw it best by looking away and back, and there was nothing touching them, and when they hung side by side again somebody by the wall let out his breath. Kate Layne wrote down how long it had been.
+Nobody spoke. The two gold leaves were coming down. They came down together, so slowly that one saw it best by looking away and back, and there was nothing touching them, and when they hung side by side again somebody by the wall let out his breath. Kate Layne wrote down how long it had been.
 
 "The richer the salt is in uranium," said Genth, "the faster they fall. We have it for thirty-one salts. That is the rule."
 
@@ -179,7 +179,7 @@ Then he laughed. It began somewhere low down and it got away from him, and he ha
 
 "Less forty-four," said Peirce.
 
-Elias had seen a man own to it that same morning, with a screwdriver in his teeth. He had not known that it could be enjoyed.
+Elias had seen a man own to it that same morning, with a screwdriver in his teeth. He had not known that it could be enjoyed so thoroughly.
 
 "Let me do you one good turn, though." Peirce had taken the book over to the window, and he was off as fast as before. "There's a bad one here. The rest go as straight as a string, and then there's this fellow sitting up by himself, two or three times too strong. What is he?"
 
