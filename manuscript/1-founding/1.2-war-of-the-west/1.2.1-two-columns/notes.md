@@ -102,4 +102,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **14:49, the author, on `the-nursery`:** after "What have you now", the state of the army was missing, which bears on Washoe more than the hulls do. Added: he could hold Washoe, and she knows it; they will come by sea.
 
+**Ch. 33, for `supper` (ch. 34):** Zeuner now tells Elias to come early and see first where Genth's assistant sits. The supper's seating must agree with that.
+
 **Resume here:** the author's notes on chapter 33, then chapter 34.
