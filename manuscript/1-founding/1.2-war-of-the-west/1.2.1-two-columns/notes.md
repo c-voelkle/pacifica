@@ -59,4 +59,6 @@ The outline review (a separate reader, 22:40) found fifteen points; all are answ
 
 `research.md` written; pins in `whereabouts.toml`. Books from the author's library read on his computer (Kuykendall II, Hunt, the *Sherman Letters*, Lavender, Masters, Miller, Burlingame).
 
-**Resume here:** eight decisions for the author (`research.md` §4, R1–R8). After them: put them into the stubs; the referee's check of the five Chronicler readings; the section's canon amendment (`brief.md` §10) with its own fresh-context review. No prose before that.
+R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five readings. `CR-075-R1` drafted; revision 2 after its fresh-context review.
+
+**Resume here:** the author's answers on `CR-075-R1` D-1 to D-5, on four proposed papers (finding aid, marked PROPOSED at Stage 3) and on the end of `ranchero-spotty`. Then the stub of `the-objects` takes D-1, and Stage 4 can begin.
