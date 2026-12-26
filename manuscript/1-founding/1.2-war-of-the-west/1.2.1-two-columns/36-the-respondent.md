@@ -34,7 +34,7 @@ turn: She carries the Council from the kingdom's weakness, on ground where he wo
 synopsis: Victoria stands and says that Hawaii has no navy because it gave it to them. It did so in order never again to ask a great power for a warship, and the warship Washington would send to protect Honolulu is the kind that boarded the packet. Then the king's letter is read, refusing to recognize the South, and that refusal is his own. Elias watches faces along the table and has nothing to add.
 reveals: alternate history: a kingdom makes its weakness the reason why others are bound to it
 build: Enters on her taking off her gloves. Particulars: the gloves laid on the clerk's paper, so that he has to stop; ʻĪʻī with his eyes shut, listening; the king's seal. Stops as someone down the table begins to answer her and thinks better of it.
-unsaid: that she has made Pacifica hers as completely as his
+unsaid: that she had bet on peace and is standing up to vote for the war
 weight: scene
 target: 600
 note: L646; CR-075 F2.2, F1.1, I-B4 (Elias's eyes by canon). The room is the room of `the-assent`. Her island clause is `the-objects`'.

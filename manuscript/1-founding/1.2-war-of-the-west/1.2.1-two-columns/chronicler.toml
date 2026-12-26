@@ -32,12 +32,12 @@ note = "Chr1. L368, L596, L599, L604. Goes past the short form (450 words), so i
 
 [card.how-they-knew-the-name]
 job = "essay"
-question = "How did Europe's exiles land on a California strait, and why did Freiberg believe a journal from a place its librarians could not find?"
+question = "Why did Freiberg believe a journal from a place its librarians could not find, written by men whom Europe had not wanted?"
 lens = "internal-contradictions"
 foil = "Gold bought the professors, and the professors bought the name."
-docs = ["mittheilungen-mailing-list-1858", "mittheilungen-1858", "genth-report-1853", "freiberg-notice-1859", "mill-royalty-account-1859"]
+docs = ["carquinez-chair-terms-1854", "mittheilungen-mailing-list-1858", "mittheilungen-1858", "genth-report-1853", "freiberg-notice-1859", "mill-royalty-account-1859"]
 background = ["london-bond-cancelled-1859", "gazette-first-number-1849"]
-collision = "From 1854 a Carquinez chair carried a share of the royalty, two chosen assistants, and citizenship with no religious or national oath—catching Europe's 1848–49 exiles and barred scholars. The mailing list shows a school that still had to introduce itself, with one friend at Freiberg: Zeuner had come out on his old teacher Weisbach's word (L491). The notice at Freiberg shows what did it: the reviewer had checked the circles on an engine of his own, and he had noticed that the paper on the ore began by citing a report against the school's own founder."
+collision = "The terms of a chair show whom the school was willing to take. The mailing list shows a school that still had to introduce itself, with one friend at Freiberg: Zeuner had come out on his old teacher Weisbach's word (L491). The notice at Freiberg shows what did it: the reviewer had checked the circles on an engine of his own, and he had noticed that the paper on the ore began by citing a report against the school's own founder."
 linger = "The margin of the mailing list, filling."
 limit = "Whether Weisbach's word or the report of 1853 did more. The reviewer mentions both."
 speculation = "none"
@@ -49,7 +49,7 @@ silences = []
 frame = false
 stops_on = "The address in the list that never answered."
 hangs_on = "Two hundred addresses in a clerk's hand and an empty margin."
-must_survive = ["citizenship with no religious or national oath drew Europe's exiles", "Zeuner's circles", "the telluride, won by roasting and chlorine (and Washoe's refractory silver ore echoing it)", "the founder's own mill pays the royalty", "the London debt is paid"]
+must_survive = ["a chair brought citizenship with no religious or national test", "Zeuner's circles", "the telluride, won by roasting and chlorine", "the founder's own mill pays the royalty", "the London debt is paid"]
 exemplars = ["the-gazette"]
 note = "Chr2 and the archive slot. L486, L523; CR-034 A12, A19, A22."
 

@@ -46,3 +46,7 @@ The outline review (a separate reader, 22:40) found fifteen points; all are answ
 4. **Victoria & Elias's marriage (amends L608):** No resentment between them yet—debating good governance is their love language. In `the-nursery` (target bumped 550 → 650) they argue Washoe hard beside Kalanimoku's lamp and she convinces him of her Carson Convention plan (which pays off in ch. 33). Victoria is Herbert's book-Chani (fierce, loyal defender of Pacifica after her own lights), not Villeneuve's. Add L608 ("and increasingly resent") to this section's canon amendment.
 
 **Resume here:** G2 sign-off on the patched stubs, then Stage 3 research.
+
+**26 December 2026, 09:52, the author, on Claude's review of `5bb7504`:** all fixes agreed except the first. "The arc hasn't gone flat, it's just a bigger arc than this section covers … The fix is to show the stakes of getting it wrong … Their uncertainty and gambling is what keeps the payoff rewarding and the tension high, even if they aren't yet in opposition to each other." Done: `brief.md` §1 and §11, chapters 32 to 36.
+
+**Resume here:** G2. Still open: D1 (ʻĪʻī reads the sentence), D5 (the invented papers' wording), D6 (the lengths).

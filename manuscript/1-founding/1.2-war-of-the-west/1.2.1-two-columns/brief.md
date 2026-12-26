@@ -26,16 +26,19 @@ Found while checking it: under sail the calendar of May 1861 cannot be kept (§3
 
 **Revised 25 December 2026, 22:12, on the author's note:** chapters 1 and 2 open live on Elias, and Chr1 and Chr2 move inside them (§2, *Where the Chronicler stands*). No words change hands.
 
-**Span:** summer 1860 to the third week of July 1861, with the Chronicler reaching back to 1850 and 1858. **POV:** Elias, with the Chronicler. **Length:** about 15,900 words in six chapters. **Seams:** I-4 ends off Nagasaki at dusk on 4 December 1857, with a true signal and one man dead. 1.2.1 is the first section of Movement 1.2. After it comes I-5 (Logan Turner, New Orleans, spring 1862), then 1.2.2.
+**Span:** summer 1860 to the third week of July 1861, with the Chronicler reaching back to 1850 and 1858. **POV:** Elias, with the Chronicler. **Length:** about 16,000 words in six chapters. **Seams:** I-4 ends off Nagasaki at dusk on 4 December 1857, with a true signal and one man dead. 1.2.1 is the first section of Movement 1.2. After it comes I-5 (Logan Turner, New Orleans, spring 1862), then 1.2.2.
 
 ## 1. What the section is about *(proposed)*
 
 A republic becomes admired and goes to war inside the same twelve months, and it uses the same instrument for both. At Carquinez Elias watches a girl of sixteen beat the cleverest young man in the country in front of everyone, and watches him laugh and give way. He takes the form of that evening back to Monterey and puts a war through it.
 
-**The hidden spine: arguing good governance in the open** *(an instinct, not a checklist)*.
-- In 1860 Victoria stops a Washoe border war by the rules he wrote, argues her better plan down to the bone beside their son's lamp, and convinces him—no resentment, a sound marriage where arguing good governance is how they love each other.
-- In April 1861 he sees that same open-table habit institutionalized at Carquinez—where the scholars he recruited treat him as an equal, their Washoe hoist cable proves Victoria's Carson Convention bargain right, and a clever young man laughs when beaten in public.
-- In June he brings the habit into the Council and appoints Sherman to attack him. Sherman wins a point against him, and it is the best thing in the war resolution.
+**The hidden spine: what it costs to be wrong** *(an instinct, not a checklist)*.
+- *In 1860* Elias and Victoria are on the same side and afraid of the same thing. Both remember the French at Honolulu in 1849 (ch. 27): the paper of demands, the answer wanted by three o'clock, her father in a fort he had been told not to defend. He concludes that a small country must be able to fight. She concludes that it must never hand a hungry one a grievance. Both are good readings. They take her bet, and neither knows whether it will hold.
+- *In April 1861* the bet is holding, so far. The rope for the Washoe shaft goes over the pass with an American fort's stamp on its tag. At Carquinez people argue the way the two of them do, and Peirce is wrong in front of forty people and laughs, because it has cost him an evening.
+- *In May* a Union captain boards a Hawaiian ship. She bet on a treaty and he wrote to the South, and neither can tell which of them was wrong.
+- *In June* he takes the form of the evening into the Council, where nobody will be able to laugh. Sherman wins a point against him, and it is the best thing in the war resolution.
+
+**The arc is longer than this section** (author, 26 December 2026). Their opposition comes later, and nothing here should reach for it. What keeps these chapters tight is that every choice in them is a gamble, made by two people who have seen a small country walked into. **The rule for the drafter:** no scene lets a character, or the narration, know that a choice was right.
 
 He has learned something real. What he has not noticed is what the form leaves out. At Carquinez the claim itself was on trial. At Monterey only the plan is: the respondent tests how the war will go, and nobody is appointed to ask whether to have it. Alvarado asked that in May, in another town, and Elias has the letter in his pocket.
 
@@ -58,7 +61,7 @@ I-4 has already shown the reader two columns of weights that did not agree becau
 
 | With | From | To |
 |---|---|---|
-| **Victoria** | She stops a Washoe war by his own rules, argues her case through the night, and wins him over—fierce partner inside Pacifica (Herbert's book-Chani, not icy opposition; amends L608) | She brings him a dead sailor and the signed assent, demanding full honesty between partners before unlocking the case (L637); in June he watches her carry the Council as Pacifica's fiercest defender after her own lights (L646) |
+| **Victoria** | His partner, who stops him by his own rule and asks him to take her bet instead of his (L606; amends L608) | The bet looks lost, and she reads his Southern letters before she unlocks the kingdom's assent (L637); in June she carries the Council for a war she had tried to prevent (L646) |
 | **Sherman** | One of the critics who helped to beat him in 1860 | The man he appoints to attack him |
 | **Alvarado** | Seen last at the panic of 1855, ruined by the rule | The only man who tells him the truth about the office, once, by letter (L640) |
 | **Genth** | *I would like that*, on the mill's proof in 1853 (ch. 26) | He has done it himself, and sends in the bill |
@@ -66,7 +69,7 @@ I-4 has already shown the reader two columns of weights that did not agree becau
 
 ### Elias's arc *(proposed)*
 
-He is 36 at the opening and 37 at the close. He begins as a man whose wife stops his worst impulse over Washoe and convinces him of a better bargain; their marriage is sound, and he watches her plan pay off at Carquinez among the scholars he recruited himself. He ends as Protector, lawfully, with her fierce partnership, for a year. Every step in between is correct. At the end the page he most admires answers him, and the answer is good.
+He is 36 at the opening and 37 at the close. He begins by giving up his own plan for his wife's, without knowing whether she is right, and never tells the Council that he was persuaded. He ends as Protector, lawfully, with her beside him, for a year. Every step in between is defensible, and at no point does he know that it was right. At the end the page he most admires answers him, and the answer is good.
 
 ## 2. What goes on the page *(proposed)*
 
@@ -112,13 +115,13 @@ Chapters are numbered inside the section until Stage 2 assigns reader numbers. *
 
 | Ch. | Scenes (voice, date, ~words) | Words |
 |---|---|---|
-| **1. The Line** | **The assent** (Elias, Monterey, late summer 1860, 900): the Council debates Article XIV over Washoe. Opens cold. Victoria's ship came in from Honolulu two days ago with a son whom Elias has now held for the first time, and he walks in taking her coming for the yes. Hawaii's delegate stands up, reads one sentence and sits down. Wyllie, the legislators and Sherman were all spoken to or written to weeks ago, and so was everyone Elias counted on. · **Chr1. The line** (compression, 1850–1860, 450): why five hundred men were across that line, what Hays did to Numaga's people, and whose silver it was. It stops at the day of the debate. · **The nursery** (Elias, that night, 550): Victoria, the lamp, and Kalanimoku, about five months old and named here for the first time. The ship that brought the refusal brought him too (Q17). They are very polite. He has read the article through twice looking for a way round it, and he wrote it. | 1,900 |
+| **1. The Line** | **The assent** (Elias, Monterey, late summer 1860, 900): the Council debates Article XIV over Washoe. Opens cold. Victoria's ship came in from Honolulu two days ago with a son whom Elias has now held for the first time, and he walks in taking her coming for the yes. Hawaii's delegate stands up, reads one sentence and sits down. Wyllie, the legislators and Sherman were all spoken to or written to weeks ago, and so was everyone Elias counted on. · **Chr1. The line** (compression, 1850–1860, 450): why five hundred men were across that line, what Hays did to Numaga's people, and whose silver it was. It stops at the day of the debate. · **The nursery** (Elias, that night, 650): Victoria, the lamp, and Kalanimoku, about five months old and named here for the first time (Q17). They argue from the same memory of 1849 to opposite conclusions, and he takes her bet. | 2,000 |
 | **2. The Works** | **The testing floor** (Elias, Carquinez, Tuesday 23 April 1861, day, 1,100): opens cold, in the wind from the open sashes. He comes for a date and walks into a wager. · **Chr2. How they came to know the name** (essay, 1853–1860, 750): the telluride, the valve gear, the first *Mittheilungen*. · **The strait** (Elias, the same afternoon, 850): Ericsson's yard and the wharf below it: the turret ring, Logan Turner, the skiff and its flag. He does not get his date. | 2,700 |
 | **3. The Evening** | **Supper** (Elias, the same day, outdoors, 700): Genth's bill, the Calculation Office's machine, the Prague yellow in a jar. · **The respondent** (Elias, evening, 1,800): Kate Layne and Genth against Peirce. · **The landing** (Elias, late, 400): the losers and winners go down to the water in the moonlight. The news of Sumter is a day away. | 2,900 |
 | **4. The Packet** | **Chr3. Ranchero Spotty** (essay, 1858–May 1861, 750), which also closes Washoe with the Carson Convention. · **Under what flag** (Elias, Monterey, late May 1861, 1,000): Victoria comes ashore with the dead man's name and her demands. The price of her help is his Southern correspondence, all of it. · **Chr4. The bankrupt** (forensic, Sacramento, last days of May, 500). · **The letter** (Elias, first days of June, 450). | 2,700 |
 | **5. The Respondent** | **The first sitting** (Elias, last days of June, 1,500): the form of the evening, in a room with the shutters closed. · **The kingdom's case** (Elias, the same week, 600): Victoria speaks. · **The summing-up** (Elias, second sitting, 800): Sherman. | 2,900 |
 | **6. Two Columns** | **Chr5. The two Sumters** (forensic, March–June 1861, 600), opening on the newspaper page. · **The objects** (Elias, early July, 900): the vote. Baker waits in the anteroom. · **The star** (Elias, mid-July, San Francisco, 600): the flag goes up. · **The answer** (Elias, third week of July, 700): the message of 4 July. | 2,800 |
-| | **Total** | **15,900** |
+| | **Total** | **16,000** |
 
 **Where the Chronicler stands** (author, 25 December 2026, 22:12). Chapters 1, 2, 3 and 5 open live on Elias. In chapters 1 and 2 the Chronicler comes second and answers a question the scene before him has just raised. Only chapters 4 and 6 open on him, the two places where American history comes through the door.
 - *The assent* has to stand without him: one clause in somebody's mouth says what the assent is for (volunteers over the line, Washington's threat).
@@ -126,24 +129,24 @@ Chapters are numbered inside the section until Stage 2 assigns reader numbers. *
 - *The testing floor* may mention the bill and the garlic without explaining either. Chr2 explains them.
 - *The strait* picks up the same afternoon in motion, on the way down to the yard, so that Chr2 costs the day no momentum.
 
-**The proportions.** Carquinez has 5,600 words, about 35%, and is the largest block. The road into war (chapters 4 to 6) has 8,400. Washoe has 1,900. The Chronicler has five passages and about 3,050 words, or 19%.
+**The proportions.** Carquinez has 5,600 words, about 35%, and is the largest block. The road into war (chapters 4 to 6) has 8,400. Washoe has 2,000. The Chronicler has five passages and about 3,050 words, or 19%.
 
 ### The Carquinez chapters
 
 **What Elias comes for.** He has two pieces of business.
-1. *A date.* He wants Ericsson to tell him when the first turret ship will float. Seven states have left the Union since the winter, his friend Baker has become Lincoln's minister (L610), and he has learned at Washoe what he can do without a navy and without his wife's consent.
-2. *A bill.* The school wants its royalty on the telluride, and the government's mill owes it. He means to have the figure down.
+1. *A date.* He wants Ericsson to tell him when the first turret ship will float. Seven states have left the Union since the winter, his friend Baker has become Lincoln's minister (L610), and he has a treaty with a government that may not outlast the summer.
+2. *A bill.* The school has charged the Confederation for the trials of the harbor-defense engines, and he has read it.
 
-He leaves with neither. Ericsson will discuss anything but a date and quarrels with Logan about coal instead. Genth's figures are right to the cent, and Elias pays. Nobody is rude to him, and nobody stops what he is doing. He stays for the evening only because Ericsson is going, and might be caught on the way out.
+He leaves without the date. Ericsson quarrels with Logan about coal instead. On the bill he finds one mistake, eleven dollars, and Genth is delighted; he pays the rest. Nobody is rude to him, and nobody stops what he is doing. He stays for the evening only because Ericsson is going, and might be caught on the way out.
 
-It is his first day among people since the summer in which his own rules were used on him, and that is not said. He is short with the first person who contradicts him, and less so with the fourth.
+**What he is afraid of,** in one clause at the yard: if the Americans come by sea this year, nothing in the Bay can meet them.
 
 **What the reader should come away with:** it is outdoors. There is wind and salt in it. The sash windows are up, the plates and drawings are held down with bolts and lumps of ore, and there are wet boots in the corridor. The fellows are seventeen and twenty and they talk while the professors are talking. *Cool* is never said. A visitor from Freiberg would want to close a window.
 
 **Where the prestige comes from (the floor, then Chr2).** Two pieces of work, and both begin in an earlier embarrassment.
 
 - **The telluride.** In chapter 26 (1853) Genth proves that the Superintendency's own mill is throwing gold away, and Elias prints the proof. Something in the Carson Hill quartz will not amalgamate, and he cannot name it. "Send me a boy who has been to Freiberg, one day … and he will find it before I do. I would like that." No boy came in time. In 1858 he names it himself: gold bound to tellurium, in pale, brassy grains that millmen had been putting on the dump with the pyrites. Roast it, give it chlorine, and the gold comes down. The mill he shamed now pays the school a royalty (L523). *Historically* Genth named calaverite from this same hill in 1868, from ore obtained in 1861; canon moves it (CR-034 A12).
-  - **On the page in 1861:** Genth's bill to the government, itemized. Comedy: the roasting men's breath. Tellurium gives a man a smell of garlic that lasts for weeks, and the assistants of 1858 were not asked to dances (Stage 3 confirms for the period).
+  - **On the page in 1861:** the roasting men's breath, which is comedy. Tellurium gives a man a smell of garlic that lasts for weeks, and the assistants of 1858 were not asked to dances (Stage 3 confirms for the period).
 - **Zeuner's valve gear.** Until Zeuner, a slide valve was set by ear, by trying it and by an old man's thumb. He draws two circles on a sheet and reads off the point at which the steam is let in and cut off, for any position of the crank (L523; his *Schiebersteuerungen*, 1858).
   - **On the page in 1861:** a wager. An engine stands on the testing floor with its chest open. Ericsson's foreman sets the valve by ear. A boy of thirteen or fourteen, who came in on this spring's examination, sets the other from the drawing. He is **Rafael Soberanes** of Monterey (L523; Q5). The reader is told his name and nothing else.
   - Zeuner himself (barricades, 1849; barred from teaching in Saxony; here since 1854, L491) is sour, exact and enjoying it. He bets against his own method if the odds are good.
@@ -206,7 +209,7 @@ Lincoln's message of 4 July reaches Monterey in the third week of the month, aft
 
 ### Staging for Stage 2
 
-- **Temperature.** Chapters 2 and 3 are the only warm, loud chapters in the section, so chapter 1 is cold and polite and chapter 5 is close and hot. The cut from the nursery's lamp to the open sashes is the sharpest in the section, and nothing stands between them.
+- **Temperature.** Chapters 2 and 3 are the only warm, loud chapters in the section, so chapter 1 is low-voiced and frightened and chapter 5 is close and hot. The cut from the nursery's lamp to the open sashes is the sharpest in the section, and nothing stands between them.
 - **No desk scenes at Carquinez.** Genth's bill is handed over at supper, outdoors.
 - **Two reading scenes** (the letter, the message) stand in chapters 4 and 6. The first is read in pieces between interruptions on the first working day of the Protectorship. The second is read standing.
 - **The dead sailor has a name,** and Victoria says it first. Everyone else calls him the sailor.
@@ -414,11 +417,15 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
   - *Victoria signs the kingdom's assent at Honolulu* beside the king and carries it (CR-075 F1.3). So the price of her help has a shape: the paper is in her case, and she reads his letters before she unlocks it.
   - *The sailor* is left unnamed by CR-075 F2.3. Naming him (Q9) amends it.
   - *The Council's night* had Baker's eyes in CR-068 B5; Q2 amends that as well as CR-075 Part I.
-- **The author's G2 revisions (26 December 2026):**
-  - *Recruitment and Elias's magnetism:* Chr2 explains how Europe's exiles and barred scholars ended up at Carquinez (royalty share, chosen assistants, citizenship with no religious or national oath; L491, L502). Across ch. 33–34 Elias is not a stodgy paymaster brushed off by bohemians, but the man who recruited them (extending his training under the Colonel), backed Ericsson through a failure, reads Genth's bills closely enough to catch $11, and draws genuine equal respect precisely because they stay free to tell him no.
-  - *Distinct historical personalities:* Genth (quiet, acid-stained, dryly mischievous center), Zeuner (32, brisk, ironical 1849 Dresden radical), Ericsson (57, imperious, volcanic lion), Sylvester (46, upgraded from one line—booming, theatrical, poetic, pacing Londoner), Hallidie (25, soft-spoken, grease-handed Gold Rush builder), Peirce (21, rapid-fire dialectician), Kate Layne (16, plain, immovable Folsom recorder).
-  - *Washoe → Carquinez lock:* Hallidie's wire rope on `the-testing-floor` is an iron hoisting cable ordered for a Washoe shaft (moving under the Carson Convention's transit terms), with Washoe's refractory silver sulphides ("blue stuff") echoed beside Genth's telluride in Chr2 and `supper`—locking ch. 32's lost border directly into ch. 33's working floor.
-  - *Victoria and Elias's marriage (amends L608):* No resentment between them yet. Debating good governance is their love language; in `the-nursery` (now 650w) they have it out hard beside Kalanimoku's lamp (weaker bonds would crack, theirs holds), Victoria convinces him of her better Carson Convention bargain, and she becomes Pacifica's fiercest defender after her own lights (Herbert's book-Chani, not Villeneuve's). `under-what-flag` and `the-kingdoms-case` follow this framing, and this section's CR amends L608 ("and increasingly resent").
+- **The chapters** are the reader's 32 to 37. The stubs govern from here.
+- **The author's revisions of 26 December 2026** (commit `5bb7504`, 09:07; and in chat, 09:52):
+  - *The marriage (amends L608).* No resentment between them yet. They argue about how to govern because they both care about it. She is Herbert's Chani in the book: loyal, inside the project, and arguing.
+  - *The tension is in the stakes.* The arc is longer than this section. What makes it tight is that they may be wrong, with the French landing of 1849 in both their minds and a hungry Union next door. §1 is rewritten on this.
+  - *How Europe's barred scholars came to Carquinez* goes into Chr2: two assistants of the professor's choosing, and citizenship with no religious or national test (L491, L503). The royalty share pays the school. New citizens do swear a civil oath.
+  - *The people of the school are distinct.* Genth (quiet, acid-stained, dryly mischievous); Zeuner (32, brisk, ironical); Ericsson (57, imperious, loud, no bohemian); Sylvester (46, theatrical, more than one line); Hallidie (25, soft-spoken, grease-handed); Peirce (21, fast); Kate Layne (16, plain, immovable). These are for the drafter and never the narration's adjectives.
+  - *Elias at Carquinez* knows the work and is argued with because of it. He paid Ericsson through a failure. He did not himself recruit Zeuner or Hallidie.
+  - *Washoe reaches Carquinez once,* in Hallidie's rope: a test length, which beats its weight. Its tag carries the Republic's mark and an American fort's.
+  - *Kiyoshi.* In May 1861 Victoria asks for everything he has written to the South, and he answers "That is all of those." It is true. Nothing marks it.
 - **After the outline review (22:40),** where the stubs now differ from the brief above:
   - *The bill* is for the engine trials, because the mill and its royalty are California's (L568). Elias finds one mistake in it, eleven dollars, and Genth is delighted. He pays the rest.
   - *Rafael* is fourteen, the school's age of entry (L523), not thirteen.

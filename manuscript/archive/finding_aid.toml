@@ -2133,6 +2133,26 @@ differs = "The volunteers who came were Pacifican. Not quoted in our world's wor
 canon = ["L604"]
 
 [[doc]]
+id = "carquinez-chair-terms-1854"
+title = "the terms of a chair at Carquinez"
+aliases = ["the terms of a chair at Carquinez, 1854", "the terms of a chair"]
+kind = "law"
+standing = "in-world"
+date = "1854"
+creator = "the Superintendency, for the school"
+audience = "men in Europe who had been refused elsewhere, and whoever was asked to forward it to them"
+agenda = "to get teachers the Republic could not otherwise have paid for"
+says = "A salary; two paid assistants, whom the professor chooses; citizenship on appointment, with no question about religion or birth."
+omits = "The wind."
+credibility = "the instrument itself; the men who took it up held the Republic to it"
+held = "the Polytechnic's papers"
+canon = ["L491", "L503"]
+
+[[doc.quote]]
+text = "The holder shall not be asked of what church he is, nor of what nation he was."
+first = "PROPOSED for G2; 33-the-works.md, how-they-knew-the-name"
+
+[[doc]]
 id = "mittheilungen-mailing-list-1858"
 title = "the school's mailing list for the first *Mittheilungen*"
 aliases = ["the mailing list"]
