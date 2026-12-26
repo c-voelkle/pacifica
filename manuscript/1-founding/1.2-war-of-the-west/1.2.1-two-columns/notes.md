@@ -77,4 +77,13 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **12:41, the author:** the dollar and the Council house approved. **Stage 3 is closed.** He asks whether the Confederation is a monetary union. Canon: yes (L556, the common currency; L575, the Reserve Bank of 1857). Open: what changes in Hawaii (coin, notes, the king's head, the Honolulu counter, the mint's profit). A proposal was put to him in the conversation; nothing is entered in canon.
 
-**Resume here:** his answer on the money, then draft chapter 32.
+**12:47, the author:** the five points on the money, the Bank in `the-summing-up`, and the kingdom's customs in Victoria and Elias's talk ("we can see how it fits"). "Let's get to drafting." Canon in `CR-057-R1`.
+
+## Stage 4
+
+**Chapter 32, r1** (26 December 2026). Drafted, then Pass A, B1, B2 and two blind readers of the Chronicler passage (ranked first and second of seven). Changed on their findings: the article went to Honolulu in June, before the note; Elias had not seen his son before; one hot sentence of his; Chr1 shortened by about a hundred words; Sherman's condition of 1857; Victoria on Numaga's people; the ending is a gesture (two readers heard Nuʻuanu's withheld answer again). Not taken: naming Kalanimoku before the joke; a hint at the promise.
+- The unsaid lines: `the-assent` landed; `the-line` landed ("love or guilt may lie between the two papers"); `the-nursery` landed (B2 named the promise).
+- **Watch for the next chapters** (readers' findings): street noise under a silence; the archivist who has looked for a paper and found none; Elias learning a Hawaiian word; a scene that ends on a question nobody answers.
+- For the author: Victoria's line on Numaga's people is new, and so is his silence after it.
+
+**Resume here:** the author's notes on chapter 32 (G3), then chapter 33.

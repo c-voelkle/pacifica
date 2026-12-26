@@ -64,6 +64,8 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 4. **Down the river:** the Truckee runs north into Pyramid Lake, and the Paiute village stood at its mouth. The women and children had been sent toward the Black Rock Desert [S~].
 5. **Winnemucca on the cause:** two girls of about twelve, who had gone to dig roots, were found under a trap-door in a trader's house [S~: her ch. IV].
 6. **Winnemucca on the dead:** the war "lasted about three months", and it cost "a few precious ones of my people" [S~: ch. IV]. She gives no number. A brother who had tried to spare Ormsby was killed by another man's shot, she says.
+7. **Ormsby's column:** about a hundred men, most of them killed, 12 May 1860 [G: general histories; not opened here].
+8. **The trader's house** stood on the Carson River; its people were killed and the house burned [G].
 - **States:** June and July 1858; *some five hundred*; three of his own; her phrase.
 
 **`the-nursery`** (scene)

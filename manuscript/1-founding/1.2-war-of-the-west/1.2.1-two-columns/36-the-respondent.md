@@ -47,13 +47,13 @@ where: the Council house, Monterey, the second sitting
 present: CT-ELIAS, CT-SHERMAN, CT-RALSTON, CT-MARCUS-I, CT-VALLEJO, CT-KAIULANI
 mentioned: CT-JOHN-BURCH, CT-DAVID-BRODERICK, CT-HUNTINGTON, CT-ABRAHAM-LINCOLN
 turn: Sherman wins the one point Elias had not prepared for, and it will bind him for six years.
-synopsis: The second evening goes fast: Huntington's books, Ralston on New York's gold, Broderick's letter on how Democrats count, Burch's address asking for the Rockies. Everyone agrees that a Treasury that pays in paper cannot pay for long, and the talk goes on. Then Sherman stands up to finish. A war stays limited only if its objects are written down so that somebody can meet them. If the Council will not write them, he will report to it that its army has no orders he can inspect.
+synopsis: The second evening goes fast: Huntington's books, Ralston on New York's gold and on their own (a Reserve Bank note, a gold piece and a small coin with the king's head on it, laid down in a row), Broderick's letter on how Democrats count, Burch's address asking for the Rockies. Everyone agrees that a Treasury that pays in paper cannot pay for long, and the talk goes on. Then Sherman stands up to finish. A war stays limited only if its objects are written down so that somebody can meet them. If the Council will not write them, he will report to it that its army has no orders he can inspect.
 reveals: character: Sherman will carry out a war he has argued against, on condition that it is written down
-build: Enters on Ralston being sworn to silence at the door, with his hat still on. Particulars: Burch's address, read flat; the cigar Sherman has not lit; the sheet's right-hand column with one line on it that nobody has touched. Stops with Elias pushing the pen across to him.
+build: Enters on Ralston being sworn to silence at the door, with his hat still on. Particulars: the note and the two coins; Sherman, who was a banker in the run of 1855, saying in a sentence or two where the Bank came from: Elias took the gold out of his own office and gave it to a bank that may lend him no more than the year's taxes repay; Burch's address, read flat; the cigar Sherman has not lit; the sheet's right-hand column with one line on it that nobody has touched. Stops with Elias pushing the pen across to him.
 unsaid: that the line nobody attacked is the one that is wrong
 weight: scene
-target: 800
+target: 900
 plants: the-paper-money
-note: L646, L656; CR-075 D3.3–D3.5, D4, D5. Ralston's rule (ask the houses, do not order them) is one sentence and pays in 1862. Elias's own part (D3.7) is off the page. "We cannot have two kings" is available and optional. The minutes are sealed at the end of `the-objects`.
+note: L646, L656; CR-075 D3.3–D3.5, D4, D5. Ralston's rule (ask the houses, do not order them) is one sentence and pays in 1862. Elias's own part (D3.7) is off the page. "We cannot have two kings" is available and optional. The minutes are sealed at the end of `the-objects`. The Bank's first full appearance on the page (author, 26 December 2026, 12:47; CR-057-R1): about 100 words, in things and not in explanation. Nobody has to take the note, and the Bank pays gold for it at San Francisco or Honolulu. Nobody points out that Elias cannot print his way through this war. Plants 3.3.4, the refusal to print.
 status: stub
 -->
