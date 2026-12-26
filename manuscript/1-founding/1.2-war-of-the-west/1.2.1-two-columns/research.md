@@ -208,6 +208,8 @@ A separate referee checks these against Schrag's four errors before the drafting
 - **R7. Winnemucca's words.** The record sheet paraphrases her as "a few, and dear". *Recommended:* the Chronicler quotes the real phrase, "a few precious ones of my people". It is of 1883 and free to quote.
 - **R8. The Paiute dead.** *Recommended:* the Chronicler says that later counts run from twenty-five to a hundred and sixty, and does not choose.
 
+**Decided** (author, 26 December 2026, 11:18): all eight as recommended.
+
 **No conflict, recorded:** the ages; the weekdays; *seven states gone* at Carquinez on 23 April (Virginia seceded on the 17th, and nobody there can know it); the six sloops; Sumter's news on 24 April; Deidesheimer's timbering in the fall of 1860.
 
 **Not found** [V]: the breaking weight of iron rope in 1861 (Hallidie's own catalogue is online at UC San Diego, but the site would not serve it to me); the tide on 23 April; the exact sentence about bread in the message of 4 July.

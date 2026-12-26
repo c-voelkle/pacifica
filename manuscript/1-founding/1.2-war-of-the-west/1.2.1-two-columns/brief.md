@@ -484,3 +484,5 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 - *The objects:* "the hands going up, eighteen" is unanimous, and CR-075 C8 (PROPOSED) has two of Hawaii's mission-family members vote against the fourth object. Recommended: keep the two.
 
 **G2 is locked** (author, 26 December 2026, 11:00): "We're good to lock the outline now and proceed to stage 3." He also approved the two hulls, the correction to *The strait*, the two hands and the session in May.
+
+**Stage 3 decisions (author, 26 December 2026, 11:18), "yes to all the recommendations":** R1–R8 of `research.md` §4. The Fort Churchill stamp becomes a permit; the moon stands behind the watchers; Hawaii's houses were already sitting; she comes on the navy's old steamer; the sailor is Nāone, of Molokaʻi; Elias's line to Montgomery, after it had been explained to him; Winnemucca's own words; both counts of the Paiute dead.
