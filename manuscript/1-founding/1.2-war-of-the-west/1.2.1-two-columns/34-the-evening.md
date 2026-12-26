@@ -87,7 +87,7 @@ status: reviewed
 
 The man in the muffler got up and put the sash down again. He was a visitor, from Freiberg, and as soon as he had settled himself a girl on the window seat leaned over without turning her head and put it up. Elias moved his stool. He had been given the one by the stove, and he was roasting on that side of him, and on the other there was a draft with salt in it.
 
-There were forty people in there, on benches and along the wall on the floor, and one lamp. *Laboratory of Light, Electricity and Matter,* it said over the door, and most of what he could see of it was matter: jars, to the ceiling, and a sink. It smelled of ether and wet wool. He had sat through some of these evenings before. On the wall behind the long table they had pinned up a sheet of drawing paper with a line ruled down the middle, and a fellow stood by it with a pencil.
+There were forty people in there, on benches and along the wall on the floor, and one lamp. *Laboratory of Light, Electricity and Matter,* it said over the door, and most of what he could see of it was matter: jars, to the ceiling, and a sink. It smelled of ether and warm wool. He had sat through some of these evenings before. On the wall behind the long table they had pinned up a sheet of drawing paper with a line ruled down the middle, and a fellow stood by it with a pencil.
 
 "Established," Genth read out, and the fellow wrote it on the left. "There are salts of uranium which will blacken a photographic plate in the dark. This is from M. Niépce de Saint-Victor, in Paris, four years ago, and nobody has got him to take it back. Conjecture." The fellow crossed over to the right. "That this is light. The salt drinks it from the sun, and keeps it, and gives it out again when it likes. That is M. Niépce also. And conjecture, that it is not light, and was never the sun's. That is ours." He turned his paper over, and there was nothing on the back. "What would settle it. For this we have put out the benches."
 
@@ -123,7 +123,7 @@ Up to there Elias had followed it. After that they all went at Genth together, a
 
 Genth looked at Kate Layne. "In February," she said. "The old coat was coming off."
 
-"Coming off!" said Ericsson. "Then it leaks at six o'clock one way, and at five minutes past six it leaks another. Since when?"
+"Coming off!" said Ericsson. "Then it leaks at nine o'clock one way, and at five minutes past nine it leaks another. Since when?"
 
 "About Christmas."
 
@@ -145,7 +145,7 @@ She had to go and look. It took her some time to find the place, and to count, a
 
 "Walks," said the girl with the slate, from the testing floor.
 
-"Walks off! Down the outside, by itself. You needn't put a thing underneath. An empty tray will do it. And I needn't prove that, because it's in here. There's an empty tray beside every full one, a hundred and forty of them, with the day and the hour, and I never saw a book so well kept, I wish mine were." He had begun to write on the board with his left hand while he talked, and the right had got tired of waiting and was ruling a line. "Only, one empty tray by itself is no use to anybody. They wander. One'll stand you an hour, and the next one ten minutes. So I sorted them by the clock, all the sixes together, and all the sevens, and so on up to midnight, and struck a mean for each. There, you can see the fog come in. That's how fast they come down at such an hour for no reason. Now I take that off every one of the others, each at its own hour, and see what the uranium's got left to do. For the strong salts, there's something. All right. For the weak ones—" The chalk went down the board. "Nothing. Nothing. Nothing. And here's two that come down slower with uranium under them than with nothing." There was a laugh. "I'm not saying there's nothing in it. I'm saying that half the rule is weather."
+"Walks off! Down the outside, by itself. You needn't put a thing underneath. An empty tray will do it. And I needn't prove that, because it's in here. There's an empty tray beside every full one, a hundred and forty of them, with the day and the hour, and I never saw a book so well kept, I wish mine were." He had begun to write on the board with his left hand while he talked, and the right had got tired of waiting and was ruling a line. "Only, one empty tray by itself is no use to anybody. They wander. One'll stand you an hour, and the next one ten minutes. So I sorted them by the clock, all the sixes together, and all the sevens, and so on up to midnight, and struck a mean for each. Strike out the captain's forty-four, if you like, and it hardly shifts. There, you can see the fog come in. That's how fast they come down at such an hour for no reason. Now I take that off every one of the others, each at its own hour, and see what the uranium's got left to do. For the strong salts, there's something. All right. For the weak ones—" The chalk went down the board. "Nothing. Nothing. Nothing. And here's two that come down slower with uranium under them than with nothing." There was a laugh. "I'm not saying there's nothing in it. I'm saying that half the rule is weather."
 
 He put the chalk down. It was as clean as a blow with an axe, and there wasn't a scrap of spite in it. On the left side of the sheet the pencil had come to a stop over a line that it had written half an hour ago.
 
@@ -173,13 +173,13 @@ The fingers got to the bottom, and Peirce turned over, and did the next page. Th
 
 Then he laughed. It began somewhere low down and it got away from him, and he had to put the book on the table and hold on to the edge. "Six o'clock!" he said. "Oh, Lord. I took an hour for an hour. I've done it again!" Nobody told Elias what was so funny about that. But Sylvester had shouted aloud, and was beating his neighbor on the back, and it went round the room to people who could not have known either. The girl with the slate had her apron over her face.
 
-"It's all in here!" said Peirce, when he could. He was wiping his eyes on his cuff, and it left chalk on them. "I've struck one mean for December and April. I've charged the spring for the winter's fog! And there's every one of them with its own empty beside it, the same evening, and the empty's the slower, look, every time, and I threw that away because it wandered!" He turned round to the fellow at the wall. "Put it down. The respondent gives back April. All of it. No, on the left. That's established."
+"It's all in here!" said Peirce, when he could. He was wiping his eyes on his cuff, and it left chalk on them. "I've struck one mean for December and April. I've charged the spring for the winter's fog! And there's every one of them with its own empty beside it, the same evening, first one and then the other, turn about, and the empty's the slower, look, every time, and I threw that away because it wandered!" He turned round to the fellow at the wall. "Put it down. The respondent gives back April, and the rule with it. All of it. No, on the left. That's established."
 
 "Less forty-four," said Ericsson.
 
 "Less forty-four," said Peirce.
 
-Elias had seen a man own to it that same morning, with a screwdriver in his teeth. He had not known that it could be enjoyed so thoroughly.
+Elias had seen a man own himself beaten that same morning, with a screwdriver in his teeth. He had not known that it could be enjoyed so thoroughly.
 
 "Let me do you one good turn, though." Peirce had taken the book over to the window, and he was off as fast as before. "There's a bad one here. The rest go as straight as a string, and then there's this fellow sitting up by himself, two or three times too strong. What is he?"
 
@@ -268,4 +268,4 @@ When the shouting was over there was another sound behind it, out in the strait,
 
 "A line!" somebody sang out from the bow. "Throw us a line!"
 
-There was one lying by Elias's boot. He picked it up, and felt for the end of it, and went to the edge and threw. It went out over the water, uncoiling, with the moon on it, and in the bow somebody put up a hand.
+There was one lying by Elias's boot. He picked it up, and felt for the end of it, and went to the edge and threw. It went out over the water, uncoiling, and in the bow somebody put up a hand.
