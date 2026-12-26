@@ -261,6 +261,10 @@ A separate referee checked these against Schrag's four errors on 26 December 202
 - **R9. How he says the name wrong.** Spanish has taught him the vowels and the stress, so he would not swallow them. *Recommended:* he makes the first two long, *Kālā-nimoku*, and *kālā* is Hawaiian for a dollar [G: the word is *dollar* itself, taken over; a Hawaiian reader should confirm]. She tells him, whispering, that he has called his son a dollar. He mends it, and a minute later, tired, does it again. It is the one laugh in the scene, and it is about him. *Alternative:* he breaks it in the wrong place and she only says it again.
 - **R10. The Council house.** *Recommended:* the old *cuartel*'s upper story, enlarged for the Confederation in 1856. The long table is the one of chapter 15 with a second put to its end, so that there is a seam where the two delegations meet; the windows are on the plaza, with inside shutters; the cedar press is still against the wall; the outside stair comes up into the anteroom, where Baker sits. Elias once held the edge of that table over a secret (1848), and does it again in *The objects*. Nobody remarks on any of it. *Alternative:* a new building, described from nothing.
 
+**R9 and R10 decided** (author, 26 December 2026, 12:41): both as recommended. Stage 3 is closed.
+
+*On R9:* the kingdom's code of 1846 writes the word *dala* [S~: Hawaiian coin histories]; *kālā* is the same word as it is said, and as it is spelled now. Elias has met it in print as *dala*, so he does not hear what he has said. A Hawaiian reader should confirm this.
+
 **Not reached** [V]: Church's second volume; how a testing machine of 1861 was built; the tide on 23 April. The six titles that the author supplied on 26 December 2026, 12:35 have been used. Zeuner's book was read in Part One, to p. 64, and not beyond.
 
 **The Hawaiian reader's list:** Nāone (*Hist.:* the name is attested; Pilipo Naone, a pastor, died in 1882 aged sixty-four [S~]); *kuʻu lei*; *e hiamoe*; *kālā*; the count from *ʻekahi* to *ʻewalu*.

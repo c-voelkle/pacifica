@@ -75,4 +75,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **12:35, the author** supplied Church vol. I, Zeuner (1869 English), Hallidie's guide of 1863, Carter, *Fremontia* 32:2 and the Swedish biographical article. Read and entered. Withdrawn: that Ericsson never went to look at his work (Church, p. 260). Replaced: the rope's strength, now from Hallidie's own table.
 
-**Resume here:** R9 and R10 (`research.md` §4) for the author. Then Stage 3 is closed and chapter 32 is drafted.
+**12:41, the author:** the dollar and the Council house approved. **Stage 3 is closed.** He asks whether the Confederation is a monetary union. Canon: yes (L556, the common currency; L575, the Reserve Bank of 1857). Open: what changes in Hawaii (coin, notes, the king's head, the Honolulu counter, the mint's profit). A proposal was put to him in the conversation; nothing is entered in canon.
+
+**Resume here:** his answer on the money, then draft chapter 32.
