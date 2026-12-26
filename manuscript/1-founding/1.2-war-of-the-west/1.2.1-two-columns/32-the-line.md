@@ -5,7 +5,7 @@ turn = """Two years ago he told her kingdom to yield Kalama Island, and now she 
 canon = ["CR-108", "CR-108-R11", "CR-034", "CR-075"]
 mode = "mixed"
 mode_note = "Opens live on Elias (author, 25 December 2026, 22:12). The Chronicler answers, second, the question the ambush has raised."
-draft = "stub"
+draft = "r1"
 +++
 
 § the-assent · elias · 1860-08
@@ -28,7 +28,7 @@ John Papa ʻĪʻī kept his spectacles in a case of koa wood, and he was having 
 
 Elias waited for him with perfect good will. His wife's ship had come in two days ago, with a son on it five months old whom he had never seen, and for the better part of both days he had walked up and down with him in the crook of his arm. This morning, when he put the boy down and came to the Council, the weight had come with him, so that he sat at the head of the table with his left elbow held a little out from his side, as if somebody might jog it.
 
-It was two tables. The old one had been in this room when there was a president in it and no kingdom, and in 'fifty-six another had been set against the end for the kingdom's nine members, and the joiner had never got the two to lie level. A pencil put down among the Californians would roll as far as the crack. The windows stood open on the plaza and the heat, and under President Vallejo's hand, where it had lain for nine days, the note from Washington stirred whenever the air did. It was very civil. It wished to know by what right five hundred armed men of the Confederation were encamped upon the soil of the United States, in the silver district called Washoe, and it wished to know by the first of October. Somebody had drawn a line under the date, and he had leaned on the pen, for you could feel the line from the back.
+It was two tables. The old one had been in this room when there was a president in it and no kingdom, and in 'fifty-six another had been set against the end for the kingdom's nine members, and the joiner had never got the two to lie level. A pencil put down among the Californians would roll as far as the crack. The windows stood open on the plaza and the heat, and under President Vallejo's hand, where it had lain for nine days, the note from Washington stirred whenever the air did. It was very civil. It asked by what right five hundred armed men of the Confederation were encamped upon the soil of the United States, in the silver district called Washoe, and it wished an answer by the first of October. Somebody had drawn a line under the date, and he had leaned on the pen, for you could feel the line from the back.
 
 The French had wished an answer by three o'clock. Victoria had been fifteen when she told him that.
 
@@ -50,7 +50,7 @@ The Council's clerk was left-handed, and pulled his cuff through everything he w
 
 Elias's first thought was that it had been badly translated.
 
-His second was to see who would answer it. That was how it went in this room. Somebody put up a thing and somebody knocked it down, and toward the end, when they were tired, he came in himself. He looked at Pablo de la Guerra, who had made a speech for the relief force in May, and de la Guerra was reading the note from Washington, which from where he sat was upside down. The member for the northern counties had out a penknife and was seeing to a pencil. Elias went on down the Californian side, and he had got to about the fifth man before it struck him that none of them was surprised. They had the faces of people who have had a letter, and have answered it. Over by the wall, beside the old cedar press, where the officers sat, was William Sherman, who had never in his life let a silence alone. He had told Elias once that he would not take an army into the United States, and Elias had not asked him about this one. He was looking closely at a button.
+His second was to see who would answer it. That was how it went in this room. Somebody put up a thing and somebody knocked it down, and toward the end, when they were tired, he came in himself. He looked at Pablo de la Guerra, who had made a speech for the relief force in May, and de la Guerra was reading the note from Washington, which from where he sat was upside down. The member for the northern counties had out a penknife and was seeing to a pencil. Elias went on down the Californian side, and he had got to about the fifth man before it struck him that none of them was surprised. They had the faces of people who have had a letter, and have answered it. Over by the wall, beside the old cedar press, where the officers sat, was William Sherman, who had never in his life let a silence alone. He had told Elias once that he would not take an army into the United States, and Elias had not asked him about Washoe. He was looking closely at a button.
 
 Elias had written the thing himself. *Assent, formally recorded, by both member governments.* He had argued it on a veranda in Honolulu, with a stone on every paper, and told Victoria that she got to say it the once, at the front.
 

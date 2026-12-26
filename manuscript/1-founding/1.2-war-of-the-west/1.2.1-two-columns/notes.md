@@ -86,4 +86,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 - **Watch for the next chapters** (readers' findings): street noise under a silence; the archivist who has looked for a paper and found none; Elias learning a Hawaiian word; a scene that ends on a question nobody answers.
 - For the author: Victoria's line on Numaga's people is new, and so is his silence after it.
 
+**13:01, a review of chapter 32 forwarded by the author, who had not read the chapter yet:** pass, with three small points, all applied (Sherman and Washoe; the echo of *wished*, thinned so that the two answers with a deadline are the ones that chime; the front matter). It would keep Victoria's line on Numaga's people. It asks that Chr2 to Chr5 be held to Chr1's lean standard: its leanness, and not its devices (the missing paper is used up).
+
 **Resume here:** the author's notes on chapter 32 (G3), then chapter 33.
