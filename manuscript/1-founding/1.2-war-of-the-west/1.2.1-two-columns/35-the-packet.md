@@ -46,7 +46,7 @@ status: stub
 where: the two houses, Sacramento
 present: CT-CHRONICLER
 mentioned: CT-ALVARADO, CT-VALLEJO, CT-ELIAS, Solon, Pisistratus
-turn: The houses are warned by a man with every reason to be discounted, and they let the warning go by; no paper says that they discounted him.
+turn: The houses are warned by a man with every reason to be discounted, and they let the warning go by.
 synopsis: Vallejo will not sign California's assent alone, and in the last days of May he asks the houses. Alvarado comes up from San Pablo, ill and sober, and names his own bankruptcy before anyone else can. He says what Solon said, and asks for one condition: that the Protector come and ask in person before any renewal. Vallejo gives him three answers, and the dead sailor is the first. The Chronicler sets the journal beside a newspaper's account of the same hour and finds that the journal leaves out the silence.
 reveals: institutions: a power given in an emergency has a term, and who asks at the end of it is left open
 cites: the journal of the houses, May 1861; the Sacramento paper's report of the same sitting; Vallejo's instrument of assent
