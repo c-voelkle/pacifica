@@ -50,7 +50,7 @@ turn: What two boys sewed to be seen at two hundred yards goes up over an army.
 synopsis: Victoria wanted one flag that no captain could say he had mistaken, and Elias had seen one. On a morning in the middle of July it goes up on the expedition's flagship, red and white-edged on the blue. The boatswain has never seen it before and wants to know which way is up. It has eight points, so it does not matter. The troopships begin to move.
 reveals: alternate history: the Confederation has a flag of its own, five years after its founding
 build: Enters on the boatswain turning the flag round in his arms, looking for the top. Particulars: the white edge, coarse stitching copied by a sailmaker who thought it was meant; the halyard; Victoria counting the points under her breath, in Hawaiian, and not taking her eyes off the halyard until it is made fast. Stops with the last transport's stern going into the fog.
-unsaid: that some of the men aboard are seventeen
+unsaid: that the two boys who sewed this flag to win a boat race are old enough to be on that ship
 weight: scene
 target: 450
 pays-off: boat-flag

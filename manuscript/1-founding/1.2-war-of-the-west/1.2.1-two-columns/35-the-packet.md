@@ -67,10 +67,10 @@ turn: He reads the only advice anyone gives him about the office, between two pe
 synopsis: On his first working day as Protector Elias reads Alvarado's letter in four pieces, between people who want signatures. It does not ask him to refuse. It says that when the year is out he should go to them himself, in their own house, and let them see his face while they decide. He signs three things before he gets to the end.
 reveals: character: Alvarado still writes to him as a godfather and not as a creditor
 build: Enters on somebody else's paper being laid on top of the letter. Particulars: the godfather's hand, larger than it was; the ink on Elias's thumb; the word *ahijado*. Stops with Marcus saying from the door that it can wait.
-unsaid: that he will do it by messenger
+unsaid: that the office already feels too busy to walk away from, and he has had it since Saturday
 weight: scene
 target: 450
 plants: ask-in-person
-note: L640; CR-112. 1 June 1861 was a Saturday, so his first working day is Monday the third. The letter's words are Stage 4's to propose, one or two sentences on the page. It is a godfather's: no argument from Sacramento comes back, no Solon, no article, no condition. The one counsel is all that the two have in common (review forwarded by the author, 26 December 2026, 11:52). Castro is dead and Quiroz has gone: no other man calls him *ahijado* (Martina lives until 1875, L1064).
+note: L640; CR-112. 1 June 1861 was a Saturday, so his first working day is Monday the third. What he does with the counsel in 1862 is not foreshadowed. The letter's words are Stage 4's to propose, one or two sentences on the page. It is a godfather's: no argument from Sacramento comes back, no Solon, no article, no condition. The one counsel is all that the two have in common (review forwarded by the author, 26 December 2026, 11:52). Castro is dead and Quiroz has gone: no other man calls him *ahijado* (Martina lives until 1875, L1064).
 status: stub
 -->
