@@ -422,7 +422,7 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 - L608 amended (26 December 2026): no marital resentment yet—Victoria argues her Washoe case hard beside Kalanimoku's lamp and convinces Elias, becoming Pacifica's fierce constitutional defender after her own lights. The terms of the Carson Convention are her case (new);
 - the storehouse at Sausalito sealed in June 1861 (canon gives no month);
 - Edward Baker registered as CT-EDWARD-BAKER;
-- the fleet of 1861: three older steam warships and two new steamers with iron plate, finished in 1861, which are L612's "some armored warships" and the two frigates Honolulu gets in July (L648); the first turret ship is finished in 1862. The financial model's note on lever L02 (she gets them after the war) is corrected to L648;
+- the fleet of 1861: three older steam warships and two new steamers with iron plate, finished in 1861, which are L612's "some armored warships" and which are pledged to Honolulu in July and serve the war until it is won (author, 26 December, 11:28; amends L648, agrees with the financial model's note); the first turret ship is finished in 1862;
 - CR-075 C8's two votes against the fourth object, and the session of Hawaii's legislature in May 1861, to APPROVED.
 
 ## 11. Decided at G1 (author, 25 December 2026, 22:13)
