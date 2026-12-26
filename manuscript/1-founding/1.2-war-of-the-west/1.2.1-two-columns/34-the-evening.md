@@ -73,8 +73,8 @@ Ericsson was down there too, drinking water. He had changed his seat twice to ge
 where: the Laboratory of Light, Electricity and Matter, Carquinez
 present: CT-ELIAS, CT-KATE-BRANDEGEE, CT-CHARLES-PEIRCE, CT-FREDERICK-GENTH, CT-JAMES-SYLVESTER, CT-ERICSSON, a visitor from Freiberg (muffler, indoors, in April)
 mentioned: Niépce de Saint-Victor, Benjamin Peirce
-turn: Peirce takes away half of the rule with an average, Genth cannot answer him, and the girl who took the readings can, because she knows which hours they were.
-synopsis: The claim is Genth's and the readings are Kate Layne's. He shows a plate with her mother's door key on it, which lay three weeks in a drawer, wrapped in black paper, under a salt that had been in the dark since the autumn, and he makes the gold leaves fall while she changes the trays. Ericsson finds that the glass neck was varnished afresh in February, and forty-four of her readings are to be taken again before he prints. Peirce, appointed to answer, says that the leaves fall because of the fog, and he has worked out from the book how fast. Genth cannot answer: he was in bed. She says which hours they were. Peirce looks at the book for some time, sees the rest for himself, and laughs.
+turn: Peirce takes away half of the rule with an average, Genth cannot answer him, and the girl who took the readings can, because she knows what the light was like at six.
+synopsis: The claim is Genth's and the readings are Kate Layne's. He shows a plate with her mother's door key on it, which lay three weeks in a drawer, wrapped in black paper, under a salt that had been in the dark since the autumn, and he makes the gold leaves fall while she changes the trays. Ericsson finds that the glass neck was losing its varnish from Christmas to February, and forty-four of her readings are to be taken again before he prints. Peirce, appointed to answer, says that the leaves fall because of the fog, and he has worked out from the book how fast, for every hour of the evening. Genth cannot answer: at six he is at his supper. She says that it is light at six now; the mean had December in it. Peirce looks at the book for some time, sees the rest for himself, and laughs. At the end the man from Freiberg writes on the sheet and signs it.
 reveals: science: uranium acts by itself, always, and nobody in the room can say what it is that acts
 build: Enters on a sash going up. Particulars: the key on the plate, going from hand to hand; the gold leaves coming down together with nobody touching them; her book, with an empty dish read beside every full one. Stops with Elias asking whether he may have the ruled sheet off the wall.
 unsaid: that Peirce can laugh because being wrong here costs him an evening, and not a country
@@ -145,35 +145,35 @@ She had to go and look. It took her some time to find the place, and to count, a
 
 "Walks," said the girl with the slate, from the testing floor.
 
-"Walks off! Down the outside, by itself. You needn't put a thing underneath. An empty tray will do it. And I needn't prove that, because it's in here. There's an empty tray been read a hundred and forty times, and I'll make the captain a present of his forty-four. I never saw a book so well kept, I wish mine were." He had begun to write on the board with his left hand while he talked, and the right had got tired of waiting and was ruling a line. "So I took the lot, and struck the mean. That's how fast they come down for no reason. Now I take that off every one of the others, and see what the uranium's got left to do. For the strong salts, there's something. All right. For the weak ones—" The chalk went down the board. "Nothing. Nothing. Nothing. And here's two that come down slower with uranium under them than with nothing." There was a laugh. "I'm not saying there's nothing in it. I'm saying that half the rule is weather."
+"Walks off! Down the outside, by itself. You needn't put a thing underneath. An empty tray will do it. And I needn't prove that, because it's in here. There's an empty tray beside every full one, a hundred and forty of them, with the day and the hour, and I never saw a book so well kept, I wish mine were." He had begun to write on the board with his left hand while he talked, and the right had got tired of waiting and was ruling a line. "Only, one empty tray by itself is no use to anybody. They wander. One'll stand you an hour, and the next one ten minutes. So I sorted them by the clock, all the sixes together, and all the sevens, and so on up to midnight, and struck a mean for each. There, you can see the fog come in. That's how fast they come down at such an hour for no reason. Now I take that off every one of the others, each at its own hour, and see what the uranium's got left to do. For the strong salts, there's something. All right. For the weak ones—" The chalk went down the board. "Nothing. Nothing. Nothing. And here's two that come down slower with uranium under them than with nothing." There was a laugh. "I'm not saying there's nothing in it. I'm saying that half the rule is weather."
 
 He put the chalk down. It was as clean as a blow with an axe, and there wasn't a scrap of spite in it. On the left side of the sheet the pencil had come to a stop over a line that it had written half an hour ago.
 
 Genth went up to the board, and read it from the top. He took his time. He got to the foot, and went back to one of the nothings, and put his finger on it.
 
-"That is good," he said. "That I cannot answer. I know what I told her to do. What she did, I do not know. At night I am in bed." He rubbed his chin, and left some chalk there. "Miss Layne?"
+"That is how I should have done it," he said. "I cannot answer that." He rubbed his chin, and left some chalk there. "But I did not take them. At six o'clock I am at my supper. Miss Layne?"
 
 It was plain that nobody had told her there would be this. She got up. She looked for somewhere to put her pencil, and in the end she held on to it.
 
-"Which hours did you use, Mr. Peirce?" said Kate Layne.
+"Those are all at six," said Kate Layne. She was looking at the nothings.
 
-"All of them. One mean for the lot."
+"They are," said Peirce.
 
-"Only they weren't all at night," she said. "The weak ones take so long, and you can't have people walking about. I did those at noon, when they were all at dinner."
+"I left the weak ones till the end, because they take so long. I've only got to them this month."
 
 "Well?" said Peirce.
 
-"There isn't any fog at noon."
+"It's light at six now," she said.
 
-Nobody said anything, and she seemed to think that she had better go on. "Dr. Genth said to do an empty one with every one, so I did. Straight after. It's on the page across." She thought again, and there was no more. "That's all," she said, and sat down.
+Nobody said anything, and she seemed to think that she had better go on. "The fog comes in when it gets dark. When I began, I wanted the lamp at six. I don't want it now." She thought again, and there was no more. "That's all," she said, and sat down.
 
-Peirce had stopped listening. He had the book open, and he had laid a finger on one page and another on the page across from it, and he was moving the two of them down side by side. It was so quiet that Elias could hear the stove tick. He had been waiting since August to be told whether he was wrong about something, and he noticed that he had hold of the stool with both hands.
+Peirce had stopped listening. He had the book open, and he had laid one finger on the column of hours and another on the column of days, and he was moving the two of them down side by side. It was so quiet that Elias could hear the stove tick. He had been waiting since August to be told whether he was wrong about something, and he noticed that he had hold of the stool with both hands.
 
 The fingers got to the bottom, and Peirce turned over, and did the next page. The back of his neck had gone red.
 
-Then he laughed. It began somewhere low down and it got away from him, and he had to put the book on the table and hold on to the edge. "An hour!" he said. "Oh, Lord. I took an hour for an hour. I've done it again!" Nobody told Elias what was so funny about that. But Sylvester had shouted aloud, and was beating his neighbor on the back, and it went round the room to people who could not have known either. The girl with the slate had her apron over her face.
+Then he laughed. It began somewhere low down and it got away from him, and he had to put the book on the table and hold on to the edge. "Six o'clock!" he said. "Oh, Lord. I took an hour for an hour. I've done it again!" Nobody told Elias what was so funny about that. But Sylvester had shouted aloud, and was beating his neighbor on the back, and it went round the room to people who could not have known either. The girl with the slate had her apron over her face.
 
-"It's all in here!" said Peirce, when he could. He was wiping his eyes on his cuff, and it left chalk on them. "The empty one's the slower, look, every time, you've only to read across. I've gone and charged the noon ones for the fog. And I had it a week, and never looked across!" He turned round to the fellow at the wall. "Put it down. The respondent gives back the noon. All of it. No, on the left. That's established."
+"It's all in here!" said Peirce, when he could. He was wiping his eyes on his cuff, and it left chalk on them. "I've struck one mean for December and April. I've charged the spring for the winter's fog! And there's every one of them with its own empty beside it, the same evening, and the empty's the slower, look, every time, and I threw that away because it wandered!" He turned round to the fellow at the wall. "Put it down. The respondent gives back April. All of it. No, on the left. That's established."
 
 "Less forty-four," said Ericsson.
 
@@ -203,9 +203,13 @@ She did not give it to him. She looked across at Genth. "I'd sooner leave it in,
 
 Genth considered the two of them. "Leave it in," he said. "Put a query. When I have an afternoon I will look at that lump." So she took the book back from Peirce, and wrote one in the margin, quite small.
 
-They were a long time going. They went down the stairs still at it, and some of them came up again to say one thing more. The man from Freiberg had got his muffler off altogether, and was asking Genth about the varnish. Elias stood in front of the sheet. It was full on both sides, and there were lines on the right that had been struck out and written in again on the left, and *half the rule is weather* had been there for a time and had a stroke through it. Somebody had drawn a key in the corner.
+They were a long time going. They went down the stairs still at it, and some of them came up again to say one thing more. Elias stood in front of the sheet. It was full on both sides, and there were lines on the right that had been struck out and written in again on the left, and *half the rule is weather* had been there for a time and had a stroke through it. Somebody had drawn a key in the corner.
 
-"What do you do with this?" he said.
+The man from Freiberg came and stood beside him, with the muffler over his arm, and read both columns from the top. Then he asked for the pencil. At the foot, where there was room, he wrote in a small, neat hand, *To be tried at Freiberg.* He considered it.
+
+"At home we do not sign," he told Elias, and signed it.
+
+"What do you do with this?" Elias asked Genth, when the man had gone down.
 
 "It is copied fair, for the book," said Genth. "Then it lights the stove."
 
@@ -220,7 +224,7 @@ present: CT-ELIAS, CT-CHARLES-PEIRCE, CT-KATE-BRANDEGEE, CT-ERICSSON, CT-GUSTAV-
 turn: He stops asking Ericsson for the date and stays on for the last boat.
 synopsis: The moon is nearly full and everybody goes down to the water, the winners and the losers. Peirce is carrying the electroscope's case for her and arguing. Somebody goes in off the end of the landing in his clothes. Elias has Ericsson alone at last, and they watch, and he does not ask.
 reveals: character: he can let a thing go, for the length of an evening
-build: Enters on a splash. Particulars: the case held up level out of the wet; Elias's boots, which he does not take off; the ruled sheet rolled in his coat. Stops with the skiff coming in, the moon full on the faces in it, and somebody in it calling for a line.
+build: Enters on a splash. Particulars: the case held up level out of the wet; Elias's boots, which he does not take off; the ruled sheet rolled in his coat. Stops with the skiff coming in, the moon full on the faces in it, somebody calling for a line, and Elias throwing one (author, 26 December 2026, 22:44 and 22:50).
 unsaid: that he cannot swim, and that he is taking one more hour before he goes back to being Chancellor
 weight: bridge
 target: 400
@@ -264,4 +268,4 @@ When the shouting was over there was another sound behind it, out in the strait,
 
 "A line!" somebody sang out from the bow. "Throw us a line!"
 
-There was one lying by Elias's boot.
+There was one lying by Elias's boot. He picked it up, and felt for the end of it, and went to the edge and threw. It went out over the water, uncoiling, with the moon on it, and in the bow somebody put up a hand.
