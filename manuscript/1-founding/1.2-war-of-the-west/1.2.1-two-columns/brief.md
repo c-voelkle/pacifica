@@ -444,7 +444,7 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
   - *How Europe's barred scholars came to Carquinez* goes into Chr2: two assistants of the professor's choosing, and citizenship with no religious or national test (L491, L503). The royalty share pays the school. New citizens do swear a civil oath.
   - *The people of the school are distinct.* Genth (quiet, acid-stained, dryly mischievous); Zeuner (32, brisk, ironical); Ericsson (57, imperious, loud, no bohemian); Sylvester (46, theatrical, more than one line); Hallidie (25, soft-spoken, grease-handed); Peirce (21, fast); Kate Layne (16, plain, immovable). These are for the drafter and never the narration's adjectives.
   - *Elias at Carquinez* knows the work and is argued with because of it. He paid Ericsson through a failure. He did not himself recruit Zeuner or Hallidie.
-  - *Washoe reaches Carquinez once,* in Hallidie's rope: a test length, which beats its weight. Its tag carries the Republic's mark and an American fort's.
+  - *Washoe reaches Carquinez once,* in Hallidie's rope: a test length, which beats its weight. Its tag carries the Confederation's mark and an American fort's.
   - *Kiyoshi.* In May 1861 Victoria asks for everything he has written to the South, and he answers "That is all of those." It is true. Nothing marks it.
 - **After the outline review (22:40),** where the stubs now differ from the brief above:
   - *The bill* is for the engine trials, because the mill and its royalty are California's (L568). Elias finds one mistake in it, eleven dollars, and Genth is delighted. He pays the rest.
