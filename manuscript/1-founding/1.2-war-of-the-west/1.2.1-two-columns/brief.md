@@ -174,6 +174,8 @@ He leaves without the date. Ericsson quarrels with Logan about coal instead. On 
 
 ### The evening *(PROPOSED in its inner details)*
 
+*Changed at drafting (author, 26 December 2026, 20:20): the claim and the demonstration are Genth's; Kate Layne is the recorder and answers for the hours. The record in `34-the-evening.md` holds.*
+
 **The custom** (L526): a claimant states what is established, what is conjecture and what would settle it. An appointed respondent attacks. Then the room does, including the people who built the apparatus. The result goes to the journal only afterward.
 
 **The claim.** Niépce de Saint-Victor in Paris has reported that uranium salts darken a photographic plate in the dark, and he calls it stored light. Kate Layne, sixteen, says that it is not stored and is not light. It belongs to uranium. She has:

@@ -1,11 +1,11 @@
 +++
 dateline = "Carquinez · 23 April 1861"
-synopsis = """Genth hands Elias the school's bill over supper, and Elias finds the one mistake in it. In the laboratory Kate Layne, sixteen, says that uranium does something nobody has explained, and Charles Peirce, twenty-one, is appointed to take her apart. She catches him on the hour. Afterwards everyone goes down to the water."""
+synopsis = """Genth hands Elias the school's bill over supper, and Elias finds the one mistake in it. In the laboratory Genth says that uranium does something nobody has explained, and Charles Peirce, twenty-one, is appointed to take the claim apart. He is caught on the hour by the recorder, Kate Layne, sixteen, who took the readings. Afterwards everyone goes down to the water."""
 turn = """Elias has seen a place where being wrong costs a man nothing but his evening, and he asks for the sheet of paper."""
 canon = ["CR-049", "CR-049-R1", "CR-034"]
 mode = "pov"
 mode_note = "Elias throughout, so that the evening and the sittings of chapter 36 are seen by the same man (G1 Q2)."
-draft = "r1"
+draft = "r2"
 +++
 
 § supper · elias · 1861-04-23
@@ -73,15 +73,15 @@ Ericsson was down there too, drinking water. He had changed his seat twice to ge
 where: the Laboratory of Light, Electricity and Matter, Carquinez
 present: CT-ELIAS, CT-KATE-BRANDEGEE, CT-CHARLES-PEIRCE, CT-FREDERICK-GENTH, CT-JAMES-SYLVESTER, CT-ERICSSON, a visitor from Freiberg (muffler, indoors, in April)
 mentioned: Niépce de Saint-Victor, Benjamin Peirce
-turn: Peirce takes away half of her rule with an average, and she gives him back the hours he averaged.
-synopsis: Genth reads out what is established, what is conjecture and what would settle it. Kate Layne shows a plate with her mother's door key on it. It lay three weeks in a drawer, wrapped in black paper, under a salt that had been in the dark since the autumn, and the black oxide, which has never glowed at anything, does it as well as the yellow. She says that this is not stored light and belongs to the uranium. Peirce, appointed to answer her, says that the leaves of her electroscope fall because of the fog, and he has worked out from her own book how fast. She asks him which hours he used. He looks at the page for some time and laughs.
+turn: Peirce takes away half of the rule with an average, Genth cannot answer him, and the girl who took the readings can, because she knows which hours they were.
+synopsis: The claim is Genth's and the readings are Kate Layne's. He shows a plate with her mother's door key on it, which lay three weeks in a drawer, wrapped in black paper, under a salt that had been in the dark since the autumn, and he makes the gold leaves fall while she changes the trays. Ericsson finds that the glass neck was varnished afresh in February, and forty-four of her readings are to be taken again before he prints. Peirce, appointed to answer, says that the leaves fall because of the fog, and he has worked out from the book how fast. Genth cannot answer: he was in bed. She says which hours they were. Peirce looks at the book for some time, sees the rest for himself, and laughs.
 reveals: science: uranium acts by itself, always, and nobody in the room can say what it is that acts
 build: Enters on a sash going up. Particulars: the key on the plate, going from hand to hand; the gold leaves coming down together with nobody touching them; her book, with an empty dish read beside every full one. Stops with Elias asking whether he may have the ruled sheet off the wall.
 unsaid: that Peirce can laugh because being wrong here costs him an evening, and not a country
 weight: set-piece
 target: 1800
 plants: struck-readings, ruled-sheet
-note: L526, L506; CR-049; G1 Q4, Q7. The reader of I-4 knows about the hour; Elias does not, and nobody tells him. (The plate is dry collodio-albumen and not wet collodion or gelatin; three weeks is as long as it keeps, so it is as long as she can wait; the salt lies in a paper tray, since glass or a dish would stop most of it: research.md.) Peirce, conceding, offers his father's rule for doubtful observations (*Hist.*, 1852) to strike out one bad reading, a dish of ground pitchblende; the ore's share of uranium is off the dealer's label; she keeps it in the book. The visitor addresses his question to Genth, and Genth goes on looking at her until he asks her. He has sat through these evenings before (CR-075 D2.1), and one clause says so; he does not say what he wants the sheet for; he yielded to Victoria in the nursery and has not told the Council; and what holds him tonight is that Peirce can be wrong and laugh. Elias has been waiting since August to find out whether he was wrong, and it will not be funny (author, 26 December 2026: the stakes carry the tension). Elias does not follow all of it, and the narration says where he stops following. Her age is given once. No *ray*, no *radioactive*. Open to 1867 and 1908; `the-right-fortnight` is touched and not paid.
+note: L526, L506; CR-049; G1 Q4, Q7. R2, the author, 26 December 2026, 20:15 and 20:20: at r1 she made the claim, ran the demonstration and never lost a point, on the day a boy of fourteen beats a foreman; it read as wish fulfillment. She is a recorder, and what she has is what she was there for. The reader of I-4 knows about the hour; Elias does not, and nobody tells him. (The plate is dry collodio-albumen and not wet collodion or gelatin; three weeks is as long as it keeps, so it is as long as she can wait; the salt lies in a paper tray, since glass or a dish would stop most of it: research.md.) Peirce, conceding, offers his father's rule for doubtful observations (*Hist.*, 1852) to strike out one bad reading, a dish of ground pitchblende; the ore's share of uranium is off the dealer's label; she would sooner leave it in, and Genth lets her. He has sat through these evenings before (CR-075 D2.1), and one clause says so; he does not say what he wants the sheet for; he yielded to Victoria in the nursery and has not told the Council; and what holds him tonight is that Peirce can be wrong and laugh. Elias has been waiting since August to find out whether he was wrong, and it will not be funny (author, 26 December 2026: the stakes carry the tension). Elias does not follow all of it, and the narration says where he stops following. Her age is given once. No *ray*, no *radioactive*. Open to 1867 and 1908; `the-right-fortnight` is touched and not paid.
 status: reviewed
 -->
 
@@ -89,89 +89,103 @@ The man in the muffler got up and put the sash down again. He was a visitor, fro
 
 There were forty people in there, on benches and along the wall on the floor, and one lamp. *Laboratory of Light, Electricity and Matter,* it said over the door, and most of what he could see of it was matter: jars, to the ceiling, and a sink. It smelled of ether and wet wool. He had sat through some of these evenings before. On the wall behind the long table they had pinned up a sheet of drawing paper with a line ruled down the middle, and a fellow stood by it with a pencil.
 
-"Established," Genth read out, and the fellow wrote it on the left. "There are salts which will blacken a photographic plate in the dark. This is from M. Niépce de Saint-Victor, in Paris, four years ago, and nobody has got him to take it back. Conjecture." The fellow crossed over to the right. "That this is light. The salt drinks it from the sun, and keeps it, and gives it out again when it likes. That is M. Niépce also. And conjecture, that it is not light, and was never the sun's. That is Miss Layne, who keeps our readings." He turned his paper over, and there was nothing on the back. "What would settle it. For this we have put out the benches."
+"Established," Genth read out, and the fellow wrote it on the left. "There are salts of uranium which will blacken a photographic plate in the dark. This is from M. Niépce de Saint-Victor, in Paris, four years ago, and nobody has got him to take it back. Conjecture." The fellow crossed over to the right. "That this is light. The salt drinks it from the sun, and keeps it, and gives it out again when it likes. That is M. Niépce also. And conjecture, that it is not light, and was never the sun's. That is ours." He turned his paper over, and there was nothing on the back. "What would settle it. For this we have put out the benches."
 
-The girl got down off the window seat. She was sixteen. She had on a man's canvas apron, with holes burned in it, that came to her shoes, and she walked up to the lamp as if she had been called in to see to it.
-
-"It's my mother's door key," said Kate Layne, and gave somebody a piece of glass.
+He took a piece of glass out of his apron and gave it to the nearest man.
 
 It went from hand to hand. When it got to the stove Elias held it up against the lamp, as he had seen the others do. The glass was dark all over, except in the middle, and there, pale, and a little soft at the edges, was a common key to a common door. He could have cut another from it.
 
-"That's a dry plate," she said. "I put it in a drawer, in the dark. Then black paper round it, twice. Then the key, and the salt over that, in a paper tray. I left it three weeks."
+"That is the key of Miss Layne's mother," said Genth, "who would like it back. First a dry plate, in a drawer. Then black paper, twice. Then the key, and over the key our salt, in a paper tray. We left it three weeks, because the plate will not keep any longer. Now, M. Niépce puts his salt first out in the sun. In October I wished to try it with one that had never been. That is slow work, and it is dull, and Miss Layne asked me whether she might have it." He drew a dish into the light, and what was in it was black, and as fine as soot. "So these were made fresh, from the ore, at night, and they have been since then in a tin, in the coal hole. And this one is the black oxide, which does not shine even while the sun is on it. It does it as well as the yellow. We have tried everything in the house that has uranium in it, and they all do it, and we have tried what stands next to them on the shelf, and that does not."
 
-"Why three?" said someone on the floor.
+"Has one considered a vapor?" said the man in the muffler.
 
-"The plate won't keep any longer." She waited, to see whether there was any more of that. "Mr. Niépce puts his out in the sun first. I had this in a tin, in the coal hole, since October. It hasn't seen any. It does it just as well." She drew a dish into the light, and what was in it was black, and as fine as soot. "And this is the black oxide. The yellow will shine a bit, green, while the sun's on it. This doesn't. It never shone at anything. It does it as well as the yellow does. I've tried everything we have with uranium in it, and they all do it. I tried what was next to them on the shelf, and that didn't. So I say it isn't stored. And I say it isn't light. It belongs to the uranium."
+"It goes through window glass," said Genth, "if it is thin." The man from Freiberg thought about this, and undid one turn of the muffler.
 
-The man in the muffler had his hand up. "Herr Professor," he said to Genth. "Has one considered a vapor?"
+Miss Layne had come down off the window seat to help him. She was the laboratory's recorder, and sixteen, and she had come in on the examination a year ago to copy figures. She had on a man's canvas apron, with holes burned in it, that reached to her shoes. She shut the sash behind her, and the man from Freiberg looked round at everybody.
 
-Genth was looking at Kate Layne. He went on looking at her, with great interest, and said nothing at all. Someone coughed. The man from Freiberg turned as far round as his muffler would let him.
+There was an instrument on the table, under a cloth. It was a glass jar with the bottom cut out of it, up on blocks, with a brass rod let down through the neck, and from the end of the rod, inside, two strips of gold leaf hung side by side. Genth rubbed a stick of sealing wax on his sleeve and touched it to the knob, and the leaves sprang apart. She slid an empty tray in underneath, and looked at a watch, and they all sat and looked at the leaves, which stood where they were.
 
-"Miss Layne," he said. "Has one?"
+"It's a dry night," she told Genth, not very loud. She took the tray out, and slid in the black dish. "Now."
 
-"It goes through window glass, if it's thin," she said. "I don't know of a vapor that will."
+Nobody spoke. Elias looked at the lamp, but the flame was standing straight up. The two gold leaves were coming down. They came down together, so slowly that one saw it best by looking away and back, and there was nothing touching them, and when they hung side by side again somebody by the wall let out his breath. Kate Layne wrote down how long it had been.
 
-She had an instrument by her under a cloth. It was a glass jar with the bottom cut out of it, up on blocks, with a brass rod let down through the neck, and from the end of the rod, inside, two strips of gold leaf hung side by side. She rubbed a stick of sealing wax on her sleeve and touched it to the knob, and the leaves sprang apart. She slid an empty tray in underneath, and they all sat and looked at it. The leaves stood where they were.
-
-"It's dry tonight," said Kate Layne. "You don't always get that." She took the tray out and slid in the black dish.
-
-Nobody spoke. Elias looked at the lamp, but the flame was standing straight up. The two gold leaves were coming down. They came down together, so slowly that one saw it best by looking away and back, and there was nothing touching them, and when they hung side by side again somebody by the wall let out his breath.
-
-"The more uranium there is in it, the faster they come," said Kate Layne. "I've got it for thirty-one salts. That's the rule."
+"The richer the salt is in uranium," said Genth, "the faster they fall. We have it for thirty-one salts. That is the rule."
 
 "But what is it that comes out?" said Sylvester. He was on his feet; he had been for some time.
 
-"I don't know," she said.
+"I do not know."
 
 "What do you suppose?"
 
-"I don't," said Kate Layne, and the fellow with the pencil, after thinking about it, wrote something on the right.
+"I do not," said Genth, and the fellow with the pencil, after thinking about it, wrote something on the right.
 
-Up to there Elias had followed it. After that they all went at her together.
+Up to there Elias had followed it. After that they all went at Genth together, about the brass, and the paper scale, and how one knew that the tin had been shut, and Ericsson, who had the best chair, wanted to know when the glass neck had been varnished.
 
-"It is the table," said Ericsson, from the best chair. "The table shakes."
+Genth looked at Kate Layne. "In February," she said. "The old coat was coming off."
 
-"It's bolted to the wall," said Kate Layne. "You bolted it."
+"Coming off!" said Ericsson. "Then it leaks at six o'clock one way, and at five minutes past six it leaks another. Since when?"
 
-They wanted to know about the brass, and the paper scale, and what she varnished the neck with, and how many coats, and somewhere in the varnish Elias lost his footing. When he found it again Genth had said, "The respondent. Mr. Peirce has had the book for a week," and the young man from the end of the table was up at the front, with a piece of chalk in each hand. So this was the one who had lost last March.
+"About Christmas."
 
-"I had four pages on stored light," said Charles Peirce. "She's burned them. Nobody told me about the coal hole. So we'll leave Paris out of it. What comes in at that window five nights in the week?"
+"And how many have you from Christmas to February?"
+
+She had to go and look. It took her some time to find the place, and to count, and everybody waited, and her ears went red. "Forty-four," she said.
+
+"Those are all to do again," said Ericsson.
+
+"Yes," said Genth. "Before I print." The fellow put it down. It had been a wet winter, and Elias wondered how many nights that was. She left the book on the table, and went back to the window seat, and looked at the floor.
+
+"The respondent," said Genth. "Mr. Peirce has had the book for a week." And the young man from the end of the table was up at the front, with the book under his arm and a piece of chalk in each hand. So this was the one who had lost last March.
+
+"I had four pages on stored light," said Charles Peirce, "and you've burned them. Nobody told me about the coal hole. So we'll leave Paris out of it. What comes in at that window five nights in the week?"
 
 "Fog," said several people.
 
-"And what's she got her gold leaf hanging from? A glass neck. Put a charge on dry glass and it stays where it's put, and put it on damp glass, and it—"
+"And what's the gold leaf hanging from? A glass neck. Put a charge on dry glass and it stays where it's put, and put it on damp glass, and it—"
 
 "Walks," said the girl with the slate, from the testing floor.
 
-"Walks off! Down the outside, by itself. You needn't put a thing underneath. An empty tray will do it. And I needn't prove that, because she has. She's read an empty tray a hundred and forty times, it's all in here, I wish I had the patience." He had begun to write on the board with his left hand while he talked, and the right had got tired of waiting and was ruling a line. "So I took the lot, and struck the mean. That's how fast they come down for no reason. Now I take that off every one of hers, and see what the uranium's got left to do. For the strong salts, there's something. All right. For the weak ones—" The chalk went down the board. "Nothing. Nothing. Nothing. And here's two that come down slower with uranium under them than with nothing." There was a laugh. "I'm not saying there's nothing in it. I'm saying that half the rule is weather."
+"Walks off! Down the outside, by itself. You needn't put a thing underneath. An empty tray will do it. And I needn't prove that, because it's in here. There's an empty tray been read a hundred and forty times, and I'll make the captain a present of his forty-four. I never saw a book so well kept, I wish mine were." He had begun to write on the board with his left hand while he talked, and the right had got tired of waiting and was ruling a line. "So I took the lot, and struck the mean. That's how fast they come down for no reason. Now I take that off every one of the others, and see what the uranium's got left to do. For the strong salts, there's something. All right. For the weak ones—" The chalk went down the board. "Nothing. Nothing. Nothing. And here's two that come down slower with uranium under them than with nothing." There was a laugh. "I'm not saying there's nothing in it. I'm saying that half the rule is weather."
 
-He put the chalk down. It was as clean as a blow with an axe, and there wasn't a scrap of spite in it. People had turned round to look at one another, and Ericsson grunted. On the left side of the sheet the pencil had come to a stop over a line that it had written a quarter of an hour ago. Elias looked at Kate Layne.
+He put the chalk down. It was as clean as a blow with an axe, and there wasn't a scrap of spite in it. On the left side of the sheet the pencil had come to a stop over a line that it had written half an hour ago.
 
-She had not asked for her book. "Which hours did you use?" said Kate Layne.
+Genth went up to the board, and read it from the top. He took his time. He got to the foot, and went back to one of the nothings, and put his finger on it.
 
-"All of them. The mean of the day."
+"That is good," he said. "That I cannot answer. I know what I told her to do. What she did, I do not know. At night I am in bed." He rubbed his chin, and left some chalk there. "Miss Layne?"
+
+It was plain that nobody had told her there would be this. She got up. She looked for somewhere to put her pencil, and in the end she held on to it.
+
+"Which hours did you use, Mr. Peirce?" said Kate Layne.
+
+"All of them. One mean for the lot."
+
+"Only they weren't all at night," she said. "The weak ones take so long, and you can't have people walking about. I did those at noon, when they were all at dinner."
+
+"Well?" said Peirce.
 
 "There isn't any fog at noon."
 
-"No, but taking the day as a—" said Peirce, and did not finish it.
+Nobody said anything, and she seemed to think that she had better go on. "Dr. Genth said to do an empty one with every one, so I did. Straight after. It's on the page across." She thought again, and there was no more. "That's all," she said, and sat down.
 
-"You're right about the fog," she said. "That's why there's an empty one at all. It comes in after sundown, and the leaves won't stand up a quarter of an hour. At noon they'll stand till you've had your dinner. So I do the weak ones at noon, because they take so long. And I read an empty beside every one, the same hour. It's on the facing page, and the empty's slower, every time. You've charged the noon ones for the fog."
-
-Peirce opened the book. He laid his finger on one page, and then he laid another on the page across from it, and he moved the two of them down side by side. Nobody helped him. It was so quiet that Elias could hear the stove tick. He had been waiting since August to be told whether he was wrong about something, and he noticed that he had hold of the stool with both hands.
+Peirce had stopped listening. He had the book open, and he had laid a finger on one page and another on the page across from it, and he was moving the two of them down side by side. It was so quiet that Elias could hear the stove tick. He had been waiting since August to be told whether he was wrong about something, and he noticed that he had hold of the stool with both hands.
 
 The fingers got to the bottom, and Peirce turned over, and did the next page. The back of his neck had gone red.
 
-Then he laughed. It began somewhere low down and it got away from him, and he had to put the book on the table and hold on to the edge. "An hour!" he said. "Oh, Lord. I took an hour for an hour. I've done it again!" Nobody told Elias what was so funny about that. But Sylvester had shouted aloud, and was beating his neighbor on the back, and it went round the room to people who could not have known either. The girl with the slate had her apron over her face. Kate Layne waited until they had done.
+Then he laughed. It began somewhere low down and it got away from him, and he had to put the book on the table and hold on to the edge. "An hour!" he said. "Oh, Lord. I took an hour for an hour. I've done it again!" Nobody told Elias what was so funny about that. But Sylvester had shouted aloud, and was beating his neighbor on the back, and it went round the room to people who could not have known either. The girl with the slate had her apron over her face.
 
-"Put it down," said Peirce to the fellow at the wall. He was wiping his eyes on his cuff, and it left chalk on them. "The respondent gives her back the noon. All of it. No, on the left. That's established."
+"It's all in here!" said Peirce, when he could. He was wiping his eyes on his cuff, and it left chalk on them. "The empty one's the slower, look, every time, you've only to read across. I've gone and charged the noon ones for the fog. And I had it a week, and never looked across!" He turned round to the fellow at the wall. "Put it down. The respondent gives back the noon. All of it. No, on the left. That's established."
+
+"After February," said Ericsson.
+
+"After February," said Peirce.
 
 Elias had seen a man own to it that same morning, with a screwdriver in his teeth. He had not known that it could be enjoyed.
 
-"Let me do you one good turn, though," said Peirce. He had the book again, and he was off as fast as before. "There's a bad one here. You've a rule as straight as a string, thirty-one of them, and then there's this fellow sitting up by himself, two or three times too strong. What is it?"
+"Let me do you one good turn, though." Peirce had taken the book over to the window, and he was off as fast as before. "There's a bad one here. The rest go as straight as a string, and then there's this fellow sitting up by himself, two or three times too strong. What is he?"
 
-"Pitchblende," said Kate Layne. "It's the raw ore. I ground up a lump out of the cabinet."
+"That's pitchblende," said Kate Layne. "The raw ore. It was a lump out of the cabinet."
 
-"How do you know what's in it?"
+"How d'you know what's in it?"
 
 "It says on the label."
 
@@ -179,15 +193,17 @@ Elias had seen a man own to it that same morning, with a screwdriver in his teet
 
 "I expect so," she said.
 
-"Well, my father's got a rule for those," said Peirce. "You reckon up how far off an honest reading can be, and when it's further off than that you strike it out, and nobody thinks the worse of you. They do it at the Coast Survey. This one's twice as far off as that. Strike it out, and you've the prettiest line in the room."
+"Well, my father's got a rule for those. You reckon up how far off an honest reading can be, and when it's further off than that you strike it out, and nobody thinks the worse of you. They do it at the Coast Survey. This one's twice as far off as that." He held out his hand for her pencil. "Strike him out, and you've the prettiest line in the room."
 
-"No," said Kate Layne.
+She did not give it to him. She looked across at Genth. "I'd sooner leave it in, sir," she said.
 
-"It's spoiling the rest."
+"Why?" said Peirce, who seemed to want to know.
 
-"I read it," she said. "It's in the book." And she took it out of his hand, and went back and sat in the window.
+"It did come down like that."
 
-They were a long time going. They went down the stairs still at it, and some of them came up again to say one thing more. The man from Freiberg had got his muffler off, and was asking Miss Layne, and nobody else, whether she would show him how one varnished the neck. Elias stood in front of the sheet. It was full on both sides, and there were lines on the right that had been struck out and written in again on the left, and *half the rule is weather* had been there for a time and had a stroke through it. Somebody had drawn a key in the corner.
+Genth considered the two of them. "Leave it in," he said. "Put a query. When I have an afternoon I will look at that lump." So she took the book back from Peirce, and wrote one in the margin, quite small.
+
+They were a long time going. They went down the stairs still at it, and some of them came up again to say one thing more. The man from Freiberg had got his muffler off altogether, and was asking Genth about the varnish. Elias stood in front of the sheet. It was full on both sides, and there were lines on the right that had been struck out and written in again on the left, and *half the rule is weather* had been there for a time and had a stroke through it. Somebody had drawn a key in the corner.
 
 "What do you do with this?" he said.
 
@@ -195,7 +211,7 @@ They were a long time going. They went down the stairs still at it, and some of 
 
 "I'd like to have it."
 
-Genth looked at him, and then round at the fellow with the pencil, who was at the table with his tongue between his teeth, and who wrote one line more and blotted it. Genth reached up and took out the pins, one after another, and put them between his lips, and when he had all four he rolled the thing up and gave it to him. "The pins stay here," said Genth.
+Genth looked at him, and then round at the table, where Kate Layne was copying it, with her tongue between her teeth. She wrote one line more and blotted it. Genth reached up and took out the pins, one after another, and put them between his lips, and when he had all four he rolled the thing up and gave it to him. "The pins stay here," said Genth.
 
 § the-landing · elias · 1861-04-23
 <!--
@@ -222,7 +238,7 @@ It was past ten. The whole evening had come down the hill to the water, the winn
 
 He had the sheet inside his coat, rolled up, and it made him stand straight. The city boat had blown for him an hour ago, and he had told her mate that he would take the last one.
 
-Peirce came by, with the case that the gold leaves lived in. He was carrying it for Kate Layne, and he had it up level in front of him on both palms, out of the way of the splashing, so that he could not use his hands to talk, and it hampered him. "Then it runs down," he was saying. "It must. You can't have a thing giving and giving and never taking any in. Where's it get it?"
+Peirce came by, with the case that the gold leaves lived in. It went home with Kate Layne at night, so that nobody should dust it, and he was carrying it for her, and he had it up level in front of him on both palms, out of the way of the splashing, so that he could not use his hands to talk, and it hampered him. "Then it runs down," he was saying. "It must. You can't have a thing giving and giving and never taking any in. Where's it get it?"
 
 "I don't know," said Kate Layne.
 
