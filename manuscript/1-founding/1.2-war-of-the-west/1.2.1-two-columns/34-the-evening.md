@@ -101,7 +101,7 @@ It went from hand to hand. When it got to the stove Elias held it up against the
 
 "It goes through window glass," said Genth, "if it is thin." The man from Freiberg thought about this, and undid one turn of the muffler.
 
-Miss Layne had come down off the window seat to help him. She was the laboratory's recorder, and sixteen, and she had come in on the examination a year ago to copy figures. She had on a man's canvas apron, with holes burned in it, that reached to her shoes. She shut the sash behind her, and the man from Freiberg looked round at everybody.
+Miss Layne had come down off the window seat to help him. She wore her hair in a braid down her back, and she had on a man's canvas apron, with holes burned in it, that reached to her shoes. There was ink on her wrist, and she looked short of sleep. She was the laboratory's recorder, his neighbor told him, and had come in on the examination a year ago to copy figures. She shut the sash behind her, and the man from Freiberg looked round at everybody.
 
 There was an instrument on the table, under a cloth. It was a glass jar with the bottom cut out of it, up on blocks, with a brass rod let down through the neck, and from the end of the rod, inside, two strips of gold leaf hung side by side. Genth rubbed a stick of sealing wax on his sleeve and touched it to the knob, and the leaves sprang apart. She slid an empty tray in underneath, and looked at a watch, and they all sat and looked at the leaves, which stood where they were.
 
