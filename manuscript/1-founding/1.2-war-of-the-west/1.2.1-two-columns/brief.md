@@ -471,6 +471,10 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 
 **Corrected on the author's comment (10:26):** the outline had said that Elias had no ship in 1860. Canon has him building through 1859–60, with "some armored warships" by April 1861 (L514, L518, L612). *The nursery*, *The assent* and *The strait* now say so.
 
-**Not on the decision list, and still open:** "iron going on to two hulls" in 1860; Washington's note with a named day (*The assent*); the Fort Churchill stamp (*The testing floor*); "he never asked her" (*The nursery*).
+**Approved by the author (10:47), "Yes to all three":** Washington's note with a named day (*The assent*); the Fort Churchill stamp (*The testing floor*); "he never asked her" (*The nursery*). His own edits to *The assent* in the outline Doc are in the stub: the son is two days off the ship, not two days old, and the clerk's smeared cuff is cut.
+
+**Asked in the Doc, and closed there without a word on it:** "iron going on to two hulls" in 1860 (*The nursery*) stays marked PROPOSED.
+
+**Before the lock (10:47):** the author asked for one fresh-context canon check of the outline.
 
 **G2 is not locked.** The author holds it. Nothing of Stage 3 starts before his word.

@@ -11,16 +11,16 @@ draft = "stub"
 § the-assent · elias · 1860-08
 <!--
 where: the Council house, Monterey
-present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, CT-SHERMAN, CT-JOHN-PAPA-II, the Council's clerk (smears his own minutes)
+present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, CT-SHERMAN, CT-JOHN-PAPA-II, the Council's clerk
 mentioned: CT-LOST-SON, CT-WYLLIE, CT-HAYS
 turn: Hawaii withholds its assent in one sentence, and Elias meets his wife's eyes across the table and knows she organized it.
 synopsis: The Council meets on Article XIV, with volunteers across the line in Washoe and a note from Washington on the table that wants an answer by a day it names. Everyone in the room can count the American sloops in the Pacific, and knows how many ships Washington has that are not in the Pacific. Victoria's ship came in two days ago, and Elias has taken her coming for the kingdom's yes and has not asked. ʻĪʻī stands, reads one sentence and sits down. Elias looks down the table for the man who will answer it, and each one he looks at has had a letter. Then he looks at Victoria, and she looks back, without apology and without triumph.
 reveals: institutions: the emergency article fails its first trial by the rule he wrote into it
-build: Enters on ʻĪʻī's spectacles coming out of their case. Particulars: the son's weight still in the crook of Elias's arm, two days old; the clerk's cuff smearing the sentence as he takes it down; the note, with its date underlined by somebody in Washington; Sherman finding something the matter with his cuff. One clause in Vallejo's mouth says what the assent is for. Stops with Vallejo asking him, kindly, how the boy stood the voyage.
+build: Enters on ʻĪʻī's spectacles coming out of their case. Particulars: the weight of his son, two days off the ship, still in the crook of Elias's arm; the note, with its date underlined by somebody in Washington; Sherman finding something the matter with his cuff. One clause in Vallejo's mouth says what the assent is for. Stops with Vallejo asking him, kindly, how the boy stood the voyage.
 unsaid: that the last time this Council was asked to stand up to Washington it was for her island, and he wrote the answer
 weight: scene
 target: 900
-note: L604, L606, L558, L562; G1 Q17. ʻĪʻī as the delegate who reads is approved by the author, 26 December 2026 (10:05) (he led the mission of 1854 and measured the two staffs, chapter 30). The sentence itself is for Stage 3; it is not quoted from canon, which has none. She sits behind the delegation and does not speak. The child is "his son" at most and unnamed here: the naming is `the-nursery`'s. Kiyoshi guard: never "first son" (1.1.5 brief, Q18). The note with a date is PROPOSED (L606: Washington threatens retaliation); it rhymes with the French paper of 1849 (chapter 27), and only the two of them hear it. Kalama Island is not named here. The reader of chapter 31 may think of it when the note is read, and Elias does not until the sentence is.
+note: L604, L606, L558, L562; G1 Q17. ʻĪʻī as the delegate who reads is approved by the author, 26 December 2026 (10:05) (he led the mission of 1854 and measured the two staffs, chapter 30). The sentence itself is for Stage 3; it is not quoted from canon, which has none. She sits behind the delegation and does not speak. The child is "his son" at most and unnamed here: the naming is `the-nursery`'s. Kiyoshi guard: never "first son" (1.1.5 brief, Q18). The note with a date is approved by the author, 26 December 2026 (10:47) (L606: Washington threatens retaliation); it rhymes with the French paper of 1849 (chapter 27), and only the two of them hear it. Kalama Island is not named here. The reader of chapter 31 may think of it when the note is read, and Elias does not until the sentence is.
 status: stub
 -->
 
