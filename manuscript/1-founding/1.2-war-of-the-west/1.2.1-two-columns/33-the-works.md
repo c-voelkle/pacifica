@@ -88,7 +88,7 @@ The foreman took the slips out of Zeuner's hand, and stood with his back to the 
 
 "I have made forty cents," said Zeuner.
 
-There was a pineapple on the bench under the sashes, off yesterday's Honolulu boat. He took the top off it with a joiner's chisel, and gave the first slice to the boy, and the second to the foreman, and the third to Elias. "In Dresden the king had one every summer, under glass," he said, "and the newspaper told us how it was." He ate his own leaning out over the sill, with his eyes shut. "The newspaper did not know."
+There was a pineapple on the bench under the sashes, off yesterday's Honolulu boat. He took the top off it with a joiner's chisel, and gave the first slice to the boy, and the second to the foreman, and the third to Elias. "At home the great houses grow them under glass," he said. "I made the window frames for one. I was permitted to smell it." He ate his own leaning out over the sill, with his eyes shut. "It is not the same."
 
 Elias ate his beside him. It was the first time that he had stood still since the landing. The juice ran down to his elbow, and the wind dried it there. Below them the strait was all white tops, with a hay scow beating up through it, and the hills on the far side were green yet, and orange with poppies down to the rocks. Between one groan of the beam and the next he could hear the water working in among the piles.
 
