@@ -124,7 +124,7 @@ unsaid: that the ship will not be ready if Washington comes this summer, and bot
 weight: scene
 target: 950
 plants: bad-coal, boat-flag
-note: L512–L518; G1 Q6, Q8; CR-108-R11 A19; author G2 directives (26 December 2026). Ericsson is NOT a sunny campus bohemian—he is a 57-year-old imperious, volcanic Swedish ironmaster who respects only people who can stand up to him on iron and steam (Elias, who funded him through a failure, L512, and Turner). *Turner* by surname only, and one exchange; his departure is not mentioned. The red star is the Californio's, the points are the islander's. Elias asks what it is and is told that it's for the boat. What the flag becomes is not hinted at, by him or by the narration. He says why he wants a date, and Ericsson why he will not give one; neither says *this summer*. Ericsson is going up to the laboratory that evening, so Elias will. He will not name a day because, if the ring has a flaw, he will break it himself and cast another; he has done it before, with one hand (*Hist.*; research.md). The second finger of his right hand is gone, and that is seen once, when he points. The turret's wall is wrought plates and is not here; only the ring is cast.
+note: L512–L518; G1 Q6, Q8; CR-108-R11 A19; author G2 directives (26 December 2026). Ericsson is NOT a sunny campus bohemian—he is a 57-year-old imperious, volcanic Swedish ironmaster who respects only people who can stand up to him on iron and steam (Elias, who funded him through a failure, L512, and Turner). *Turner* by surname only, and one exchange; his departure is not mentioned. The red star is California's and the eight points are the islands; nobody says so, and the islander's count shows it (author's comment, 26 December 2026). Elias asks what it is and is told that it's for the boat. What the flag becomes is not hinted at, by him or by the narration. He says why he wants a date, and Ericsson why he will not give one; neither says *this summer*. Ericsson is going up to the laboratory that evening, so Elias will. He will not name a day because, if the ring has a flaw, he will break it himself and cast another; he has done it before, with one hand (*Hist.*; research.md). The second finger of his right hand is gone, and that is seen once, when he points. The turret's wall is wrought plates and is not here; only the ring is cast.
 status: reviewed
 -->
 
@@ -172,13 +172,11 @@ He went on down to the water, since that was where the yard went. There was a sk
 
 "What is it?" said Elias.
 
-"It is for the boat," said the Californian. It was a star, a red one. "The red is mine."
+"It's for the boat," said the Californian. It was California's star, the red one, but it had too many points.
 
-"The points are ours," said the islander.
+"Why the white?" There was a white edge half the way round it, with the thread still hanging.
 
-"And the white?" There was a white edge half the way round it, with the thread still hanging.
-
-"That is his cousin's," said the Californian. "We put him on the headland on Sunday, two hundred yards off, to tell us how she looked. He said it was a very nice blue flag, and who had burned the hole in it?"
+"His cousin," said the Californian. "We put him on the headland on Sunday, two hundred yards off, to tell us how she looked. He said it was a very nice blue flag, and who had burned the hole in it?"
 
 Somebody bawled up at them from the skiff that they were losing the tide. The islander wanted to be sure of his points first. He went round them with the needle, one after another, pressing each of them flat with his thumb as he came to it. "Hawaiʻi," he said. "Maui. Kahoʻolawe, Lānaʻi, Molokaʻi. Oʻahu. Kauaʻi. Niʻihau." It came out at eight, and there were eight. He stuck the needle in his collar, and the two of them went down the ladder with the flag between them.
 
