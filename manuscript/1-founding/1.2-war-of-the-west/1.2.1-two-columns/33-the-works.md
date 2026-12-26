@@ -172,7 +172,7 @@ He went on down to the water, since that was where the yard went. There was a sk
 
 "What is it?" said Elias.
 
-"It's for the boat," said the Californian and held up the flag they were working on. It was California's star, the red one, but set against a blue background. It had eight points instead of five. Half the way round it there was a white edge with the thread still hanging.
+"It's for the boat," said the Californian and held up the flag they were working on. It was California's star, the red one, but set against a blue background. It had eight points instead of five. Half the way round it there was a white edge, about two fingers wide, with the thread still hanging.
 
 "His cousin," said the Californian, by way of explanation. "We put him on the headland on Sunday, two hundred yards off, to tell us how she looked. He said it was a very nice blue flag, and who had burned the hole in it?"
 
