@@ -164,7 +164,7 @@ He did it low and fast, and drew it in the sand with his heel. The turret had a 
 
 The two of them had squatted down over it, and Elias might have been one of the dogs. He asked whether the captain was going up to the laboratory tonight.
 
-"Naturally I am going. They are going to have an argument," said Ericsson, without lifting his head, "and nobody asks me when."
+"Naturally I am going," said Ericsson, without lifting his head. "They are going to have an argument."
 
 "Then I'll see you at supper," said Elias.
 
