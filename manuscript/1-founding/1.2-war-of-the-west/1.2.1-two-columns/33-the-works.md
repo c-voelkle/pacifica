@@ -88,7 +88,7 @@ The foreman took the slips out of Zeuner's hand, and stood with his back to the 
 
 "I have made forty cents," said Zeuner.
 
-There was a pineapple on the bench under the sashes, off yesterday's Honolulu boat. He took the top off it with a joiner's chisel, and gave the first slice to the boy, and the second to the foreman, and the third to Elias. "At home the great houses grow them under glass," he said. "I made the window frames for one. I was permitted to smell it." He ate his own leaning out over the sill, with his eyes shut. "It is not the same."
+There was a pineapple on the bench under the sashes, off yesterday's Honolulu boat. He took the top off it with a joiner's chisel, and gave the first slice to the boy, and the second to the foreman, and the third to Elias. "At home the great houses grow them under glass," he said. "I made the window frames for one. I was permitted to smell it." He ate his own leaning out over the sill, with his eyes shut. "I would have come here for this alone."
 
 Elias ate his beside him. It was the first time that he had stood still since the landing. The juice ran down to his elbow, and the wind dried it there. Below them the strait was all white tops, with a hay scow beating up through it, and the hills on the far side were green yet, and orange with poppies down to the rocks. Between one groan of the beam and the next he could hear the water working in among the piles.
 
@@ -178,7 +178,7 @@ The two of them had squatted down over it, and Elias might have been one of the 
 
 "Then I'll see you at supper," said Elias.
 
-He went on down to the water, since that was where the yard went. There was a skiff tied up below the wharf, and on the stringpiece over her two of the fellows had their legs hanging down and a piece of blue bunting across their knees. The one with the needle had a sailmaker's leather strapped on his palm, and he was from Oahu College. The other was a Californian of the old sort, with a silver button in his ear, and he was wet through, and dripping on the part that he was supposed to be holding flat.
+He went on down to the water, since that was where the yard went. The Sacramento boat had just gone by, and her wash was coming in on the bit of beach there in long brown waves. Three islanders from the school had been waiting for it with a plank. One of them got to his knees on it, and then to his feet, and came in standing, with his arms out, and the whole wharf shouted at him until he went in headfirst. There was a skiff tied up below the wharf, and on the stringpiece over her two of the fellows had their legs hanging down and a piece of blue bunting across their knees. The one with the needle had a sailmaker's leather strapped on his palm, and he was from Oahu College. The other was a Californian of the old sort, with a silver button in his ear, and he was wet through, and dripping on the part that he was supposed to be holding flat.
 
 "What is it?" said Elias.
 
