@@ -59,7 +59,7 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 **`the-line`** (Chronicler, 550)
 1. **The dates in our world:** Ormsby's defeat in May 1860; Hays's fight on the Truckee, 2–4 June [S~].
 2. **The force:** 544 volunteers and 207 regulars in our world [S~]. Pacifica's Hays has *some five hundred* and no regulars [C: L604].
-3. **The dead.** Three of Hays's men, or four [S~]. For the Paiute the figures run from 25 to a claimed 160 [S~]. The distance between them is the subject. See R8.
+3. **The dead.** Three of Hays's men, or four [S~]. For the Paiute the figures run from 25 to a claimed 160 [S~]. These counts stay off the page.
 4. **Down the river:** the Truckee runs north into Pyramid Lake, and the Paiute village stood at its mouth. The women and children had been sent toward the Black Rock Desert [S~].
 5. **Winnemucca on the cause:** two girls of about twelve, who had gone to dig roots, were found under a trap-door in a trader's house [S~: her ch. IV].
 6. **Winnemucca on the dead:** the war "lasted about three months", and it cost "a few precious ones of my people" [S~: ch. IV]. She gives no number. A brother who had tried to spare Ormsby was killed by another man's shot, she says.
@@ -85,7 +85,7 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 - **States:** five dollars; fourteen; the breaking weight [V: no table found; the drafter writes *well over the weight in the contract* and Hallidie writes the figure down unseen].
 - **Fort Churchill does not lie on this road.** See R1.
 
-**`how-they-knew-the-name`** (Chronicler, 750): canon's papers. See §3.
+**`how-they-knew-the-name`** (Chronicler, 525): canon's papers. See §3.
 
 **`the-strait`** (scene)
 - **The day:** sunrise 5:13, sunset 6:43 [M]. A Tuesday.
@@ -209,6 +209,8 @@ A separate referee checked these against Schrag's four errors on 26 December 202
 - **R8. The Paiute dead.** *Recommended:* the Chronicler says that later counts run from twenty-five to a hundred and sixty, and does not choose.
 
 **Decided** (author, 26 December 2026, 11:18): all eight as recommended.
+
+**R8 superseded:** the review forwarded by the author, 26 December 2026, 11:52, takes the two counts off the page, so that the passage ends on the two phrases alone.
 
 **No conflict, recorded:** the ages; the weekdays; *seven states gone* at Carquinez on 23 April (Virginia seceded on the 17th, and nobody there can know it); the six sloops; Sumter's news on 24 April; Deidesheimer's timbering in the fall of 1860.
 

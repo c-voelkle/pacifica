@@ -4,6 +4,10 @@
 # Written at Stage 2, 25 December 2026, from the brief's §8 as decided at G1 (22:13). Five passages:
 # one compression, two essays, two forensic. Their papers are in archive/finding_aid.toml under
 # "1.2.1"; the author decides them on the record sheet at G2.
+#
+# How to read `limit` and `note` in Stage 4 (reader's review, forwarded by the author, 26 December
+# 2026, 11:52): they bind what he may claim, and are not lines for the page. His fairness is in what
+# he sets beside what. A passage says one doubt aloud at most, once, in a short sentence.
 
 archive_slot = "how-they-knew-the-name"   # the school's mailing list (G1 Q16)
 
@@ -14,9 +18,9 @@ lens = "internal-contradictions"
 foil = "Silver: a rock was worth nothing, and Washoe was worth a great deal."
 docs = ["council-advice-kalama-1858", "chancellor-authorization-1860", "ott-washoe-assay-1859", "hays-report-1860", "winnemucca-life-1883"]
 background = ["treaty-of-monterey-1850", "honolulu-shipping-1858"]
-collision = "The advice of 1858 and the order of 1860 are in one hand, and they argue opposite cases. The order gives one reason, the relief of the settlements, and makes one request, the naval estimates. The reason does not answer the advice. The request may answer half of it, since the advice had said that there was no ship to spare. Hays's report of a few days' fighting gives a large number and no count; Sarah Winnemucca, whose people they were, gives no number for them: \"a few precious ones of my people\". Hers is the whole war and his the fight on the Truckee, and the Chronicler says so. Later counts run from twenty-five to a hundred and sixty, and he does not choose."
+collision = "The advice of 1858 and the order of 1860 are in one hand, and they argue opposite cases. The order gives one reason, the relief of the settlements, and makes one request, the naval estimates. The reason does not answer the advice. The request may answer half of it, since the advice had said that there was no ship to spare. Hays's report of a few days' fighting gives a large number and no count; Sarah Winnemucca, whose people they were, gives no number for them: \"a few precious ones of my people\". The two phrases stand bare beside each other. That his is one fight and hers the war is four words in passing."
 linger = "The draft of 1858, with *a rock* struck out."
-limit = "What changed the man's mind. No paper says. The Chronicler notes that he had married in the meantime, and goes no further. He does not know either how many Paiute were killed."
+limit = "What changed the man's mind. No paper says. The Chronicler notes that he had married in the meantime, and goes no further. This is the doubt he says aloud. (How many Paiute were killed is not known either; the modern counts, from twenty-five to a hundred and sixty, stay in research.md and off the page.)"
 speculation = "none"
 already_dramatized = [
   "the ambush in the Council house (the scene before): not retold",
@@ -33,14 +37,14 @@ note = "Chr1. L368, L579, L596, L599, L604; CR-075 F5.2-F5.3. 550 words, so it t
 
 [card.how-they-knew-the-name]
 job = "essay"
-question = "Why did Freiberg believe a journal from a place it had to look for on a map, with a man barred at home among its authors?"
+question = "How did two men whom Europe's schools had shut out make those schools read them?"
 lens = "internal-contradictions"
 foil = "Gold bought the professors, and the professors bought the name."
-docs = ["carquinez-chair-terms-1854", "mittheilungen-mailing-list-1858", "mittheilungen-1858", "genth-report-1853", "freiberg-notice-1859", "mill-royalty-account-1859"]
-background = ["london-bond-cancelled-1859", "gazette-first-number-1849"]
-collision = "The terms of a chair show whom the school was willing to take. The mailing list shows a school that still had to introduce itself, with one friend at Freiberg: Zeuner had come out on his old teacher Weisbach's word (L491). The notice at Freiberg gives the reviewer's own grounds: he had checked the circles on an engine of his own, and he had noticed that the paper on the ore began by citing a report against the school's own founder."
+docs = ["carquinez-chair-terms-1854", "mittheilungen-mailing-list-1858", "mittheilungen-1858", "genth-report-1853", "freiberg-notice-1859"]
+background = ["mill-royalty-account-1859", "london-bond-cancelled-1859", "gazette-first-number-1849"]
+collision = "Dresden is in Saxony and so is Freiberg: the kingdom that barred Zeuner from teaching is the first to try his circles, and finds them right. Cambridge, which would not give Sylvester his degree, does not answer. The terms of a chair show whom the school was willing to take. The mailing list shows a school that still had to introduce itself, with one friend at Freiberg: Zeuner had come out on his old teacher Weisbach's word (L491). The notice at Freiberg gives the reviewer's own grounds: he had checked the circles on an engine of his own, and he had noticed that the paper on the ore began by citing a report against the school's own founder."
 linger = "The margin of the mailing list, filling."
-limit = "Whether Weisbach's word or the report of 1853 did more. The reviewer mentions both."
+limit = "Why Cambridge did not answer. A blank says nothing, and he does not say what he thinks of it. Which of the reviewer's grounds weighed most is not raised."
 speculation = "none"
 already_dramatized = [
   "Genth's proof and the founder's *Print it* (chapter 26): named, not retold",
@@ -48,22 +52,22 @@ already_dramatized = [
 ]
 silences = []
 frame = false
-stops_on = "The address in the list that never answered."
+stops_on = "The last line of the list, added in another hand: *Cambridge*. The margin beside it is empty."
 hangs_on = "Two hundred addresses in a clerk's hand and an empty margin."
 must_survive = ["a chair brought citizenship with no religious or national test", "Zeuner's circles", "the telluride, won by roasting and chlorine", "the founder's own mill pays the royalty", "the London debt is paid"]
 exemplars = ["the-gazette"]
-note = "Chr2 and the archive slot. L486, L523; CR-034 A12, A19, A22."
+note = "Chr2 and the archive slot. L486, L491, L503, L523; CR-034 A12, A19, A22. 525 words (review forwarded by the author, 26 December 2026, 11:52). The centre is the two men and the closed doors, not the review. The telluride, the royalty and the last London bond share one sentence. Nobody gloats and nothing is called a revenge; the hand is Sylvester's, and the page may say that it is known from the Office's papers and no more."
 
 [card.ranchero-spotty]
 job = "essay"
 question = "Why did the name that should have finished Lincoln in 1860 do him no harm where he needed votes, and what did he do about California once he had them?"
 lens = "competing-priorities"
 foil = "A President with a grudge against the country that had made him a joke."
-docs = ["morgan-county-resolution-1848", "republican-speech-1860", "lincoln-douglas-debates-1860", "campaign-sheet-ranchero-1860", "lincoln-note-baker-1861", "sherman-letter-may-1861"]
-background = ["spot-resolutions-1847", "carson-convention-1860"]
-collision = "The campaign sheet says that he lost the coast; a Republican speaker says that the South did, which preferred a foreign California to a free State. The Democrats have a fair question too: would the man who called the last war unconstitutional defend Washoe? Both rest on the same resolutions."
+docs = ["campaign-sheet-ranchero-1860", "lincoln-note-baker-1861", "sherman-letter-may-1861"]
+background = ["spot-resolutions-1847", "morgan-county-resolution-1848", "lincoln-douglas-debates-1860", "republican-speech-1860", "carson-convention-1860"]
+collision = "The campaign sheet says that he lost the coast; the Republicans say that the South did, which preferred a foreign California to a free State. The Democrats have a fair question too: would the man who called the last war unconstitutional defend Washoe? Both rest on the same resolutions."
 linger = "The woodcut."
-limit = "What Lincoln thought of the name: he referred those who asked to his printed record. And whether it cost him votes: he won without the voters it was printed for, and the returns say no more than that."
+limit = "What Lincoln thought of the name: he referred those who asked to his printed record. (That he won without the voters it was printed for may be said; that it cost or won him any may not.)"
 speculation = "none"
 already_dramatized = ["the Council's refusal (chapter 32): one clause"]
 silences = []
@@ -72,7 +76,7 @@ stops_on = "The rail of the Panama steamer, with the question neither man asked.
 hangs_on = "A long man in a sombrero, hunting for a spot with a lantern."
 must_survive = ["the Carson Convention and the withdrawal", "Lincoln President, the South gone, Sumter", "Baker at Monterey", "Halleck gone east, Sherman stayed"]
 exemplars = ["why-they-followed"]
-note = "Chr3. L608, L610, L627; CR-068 K9-K13; CR-064. Douglas's words on the coast are paraphrased only."
+note = "Chr3. L608, L610, L627; CR-068 K9-K13; CR-064. Douglas's words on the coast are paraphrased only. The history of the name is two brisk sentences and shows no paper but the woodcut; the space goes to Sherman and Halleck at the rail, which cuts to Victoria's steamer (review forwarded by the author, 26 December 2026, 11:52; the author's ending kept)."
 
 [card.the-bankrupt]
 job = "forensic"
@@ -92,7 +96,7 @@ stops_on = "The journal's entry that no motion was made on the condition."
 hangs_on = "The blot where the clerk stopped."
 must_survive = ["he asks that the Protector come in person before any renewal", "the condition is not voted", "Vallejo signs"]
 exemplars = ["the-gazette"]
-note = "Chr4. L640; CR-112. Vallejo's answer gets its full weight, all three parts of it: the sailor is dead; the article already gives the renewal to the houses, here and at Honolulu; a condition on California's assent alone would bind Hawaii's ally in the middle of Hawaii's quarrel; the losing side is not made foolish, and neither is the winning one."
+note = "Chr4. L640; CR-112. Vallejo's answer gets its full weight in one rolling sentence that holds all three parts: the sailor is dead; the article already gives the renewal to the houses, here and at Honolulu; a condition on California's assent alone would bind Hawaii's ally in the middle of Hawaii's quarrel; the losing side is not made foolish, and neither is the winning one."
 
 [card.the-two-sumters]
 job = "forensic"
@@ -101,7 +105,7 @@ lens = "opposing-forces"
 foil = "Yes, says the Republic's schoolbook; no, says the Union's."
 docs = ["two-columns-page-1861", "sumter-order-1861", "pacific-squadron-orders-1861", "sausalito-inventory-1861", "lincoln-message-july-1861"]
 background = ["lincoln-speech-january-1848", "lincoln-inaugural-1861", "buchanan-vallejo-convention-1848", "lincoln-protest-sausalito-1861"]
-collision = "The orders to the squadron show that his government knew how to avoid giving offence. The inventory shows that Sausalito was not hungry, but it was drawn up in June, and he had chosen in March. The message says that Sumter was hungry, and the message is his own brief; Charleston, which had been told that only food was coming, had its own reasons for not believing it."
+collision = "The orders to the squadron show that his government knew how to avoid giving offence. First the bare contrast: two columns; ships to Charleston; to Sausalito a protest, and no ship. Then his two real distinctions in one stroke: one storehouse stood on soil the Union claimed and the other in somebody else's harbor; one garrison was nearly out of food, and the other had 340 barrels of beef. Charleston had been told, and fired."
 linger = "The page, both columns, with nothing between them."
 limit = "Whether he hoped that Charleston would fire. The papers do not show which way he wished it."
 speculation = "marked"
@@ -112,4 +116,4 @@ stops_on = "Lincoln's own answer about the bread."
 hangs_on = "The page."
 must_survive = ["the two passages", "the storehouse sealed in Pacifica's hands", "no ships sent to it", "Sumter stood on soil the Union claimed; Sausalito was a privilege in a foreign port (CR-068 K15)"]
 exemplars = ["the-gazette"]
-note = "Chr5. L627, L652; CR-068 K14, K15, M8, A6. The guess, where marked, rests on the squadron's orders. The two passages count as the page's wording."
+note = "Chr5. L627, L652; CR-068 K14, K15, M8, A6. The guess, where marked, rests on the squadron's orders. The inventory is of June and Lincoln chose in March, so the page never says that he *knew* Sausalito was stocked; it only says that it was. No comment on whether Charleston believed him (review forwarded by the author, 26 December 2026, 11:52). The two passages count as the page's wording."

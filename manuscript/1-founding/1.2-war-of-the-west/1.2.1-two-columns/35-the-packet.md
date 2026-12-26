@@ -14,14 +14,14 @@ where: Ottawa and Chicago, Illinois; Carson Valley; Washington; San Francisco
 present: CT-CHRONICLER
 mentioned: CT-ABRAHAM-LINCOLN, Stephen Douglas, Edward Baker, CT-HENRY-HALLECK, CT-SHERMAN, CT-ELIAS
 turn: The man the papers mocked for losing California is President, and his first word to it is an old friend.
-synopsis: In December 1847 Lincoln asked a President to show him the spot, and by the next summer he was *Ranchero Spotty* at home. Douglas used the charge in 1858, and in 1860, with Pacifican volunteers in Washoe, the papers brought it back. The Chronicler shows why it did him no harm where he needed votes, and how the troops came home under the Carson Convention before the poll. The South left. Lincoln sent Edward Baker to Monterey, and in May Halleck took the steamer the other way and Sherman saw him aboard.
+synopsis: A woodcut of 1860 has a long man in a sombrero hunting for a spot with a lantern. The Chronicler gives the joke its history in two sentences, from the question Lincoln asked a President in December 1847 to the volunteers in Washoe. He shows why it did him no harm where he needed votes, and how the troops came home under the Carson Convention before the poll. The South left. Lincoln sent Edward Baker to Monterey. In May Halleck took the steamer the other way, and Sherman went down with him to the wharf and as far as the rail.
 reveals: alternate history: the lost coast becomes a Republican exhibit against the Slave Power
 cites: Lincoln's spot resolutions of December 1847; the printed debates of 1858; a campaign sheet of 1860; the Carson Convention; Lincoln's note to Baker; Sherman's letter to his brother, May 1861
 build: Enters on the woodcut in the campaign sheet, a long man in a sombrero hunting for a spot with a lantern. Particulars: the woodcut; the date of the Convention set beside the date of the poll; Sherman's one line on Halleck. Stops at the rail of the steamer, with neither man having asked.
 unsaid: that either of them was wrong to go or to stay
 weight: scene
 target: 650
-note: Chr3. L608, L610, L627; CR-068 K9–K13; CR-064; G1 Q14. It closes Washoe. Douglas's added words are paraphrased only (CR-068 K9). One errand: the nickname, from the first paragraph to the last. The secession winter is one sentence, and so is Sumter.
+note: Chr3. L608, L610, L627; CR-068 K9–K13; CR-064; G1 Q14. It closes Washoe. Douglas's added words are paraphrased only (CR-068 K9). One errand: the nickname, from the first paragraph to the last. The secession winter is one sentence, and so is Sumter. About a third of the passage is the rail, so that Halleck's steamer going out cuts to Victoria's coming in (review forwarded by the author, 26 December 2026, 11:52).
 status: stub
 -->
 
@@ -47,7 +47,7 @@ where: the two houses, Sacramento
 present: CT-CHRONICLER
 mentioned: CT-ALVARADO, CT-VALLEJO, CT-ELIAS, Solon, Pisistratus
 turn: The houses are warned by a man with every reason to be discounted, and they let the warning go by.
-synopsis: Vallejo will not sign California's assent alone, and in the last days of May he asks the houses. Alvarado comes up from San Pablo, ill and sober, and names his own bankruptcy before anyone else can. He says what Solon said, and asks for one condition: that the Protector come and ask in person before any renewal. Vallejo gives him three answers, and the dead sailor is the first. The Chronicler sets the journal beside a newspaper's account of the same hour and finds that the journal leaves out the silence.
+synopsis: Vallejo will not sign California's assent alone, and in the last days of May he asks the houses. Alvarado comes up from San Pablo, ill and sober, and names his own bankruptcy before anyone else can. He says what Solon said, and asks for one condition: that the Protector come and ask in person before any renewal. Vallejo gives him three answers in one breath, and the dead sailor is the first. The Chronicler sets the journal beside a newspaper's account of the same hour and finds that the journal leaves out the silence.
 reveals: institutions: a power given in an emergency has a term, and who asks at the end of it is left open
 cites: the journal of the houses, May 1861; the Sacramento paper's report of the same sitting; Vallejo's instrument of assent
 build: Enters on Alvarado asking the clerk to put down that he is a bankrupt. Particulars: the clerk's hesitation, a blot in the journal; the length of the silence, which only the newspaper gives; Vallejo's signature. Stops on the entry that no motion was made on the condition.
@@ -71,6 +71,6 @@ unsaid: that he will do it by messenger
 weight: scene
 target: 450
 plants: ask-in-person
-note: L640; CR-112. 1 June 1861 was a Saturday, so his first working day is Monday the third. The letter's words are Stage 3's to propose, one or two sentences on the page. Castro is dead and Quiroz has gone: no other man calls him *ahijado* (Martina lives until 1875, L1064).
+note: L640; CR-112. 1 June 1861 was a Saturday, so his first working day is Monday the third. The letter's words are Stage 4's to propose, one or two sentences on the page. It is a godfather's: no argument from Sacramento comes back, no Solon, no article, no condition. The one counsel is all that the two have in common (review forwarded by the author, 26 December 2026, 11:52). Castro is dead and Quiroz has gone: no other man calls him *ahijado* (Martina lives until 1875, L1064).
 status: stub
 -->

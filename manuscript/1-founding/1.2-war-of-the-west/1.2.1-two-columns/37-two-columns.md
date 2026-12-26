@@ -21,7 +21,7 @@ build: Enters on the page, both columns given, with nothing between them. Partic
 unsaid: that he wanted the war, or that he did not
 weight: set-piece
 target: 600
-note: Chr5, forensic. L627, L652; CR-068 K14, K15, M8, A6; G1 Q3, Q10. The two passages are real and are quoted (short). The answer about bread is in the message as history has it. The invented passage of the message is not quoted. The verdict: the contrast suggests that Sumter was a choice, and does not prove that he wanted a war.
+note: Chr5, forensic. L627, L652; CR-068 K14, K15, M8, A6; G1 Q3, Q10. The two passages are real and are quoted (short). The answer about bread is in the message as history has it. The invented passage of the message is not quoted. He says his doubt once. The verdict: the contrast suggests that Sumter was a choice, and does not prove that he wanted a war.
 status: stub
 -->
 
