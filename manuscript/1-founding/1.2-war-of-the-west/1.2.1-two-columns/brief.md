@@ -41,7 +41,7 @@ What the reader brings from chapter 31:
 
 What it does here:
 - **It turns 1860 round.** He told her country to yield a rock. Now she tells his to yield a mountain, in his own words.
-- **It is evidence for both of them.** She says that there was no ship then and there is none now. He says that yielding bought them one summer, since Americans claimed Midway and Palmyra the next.
+- **It is evidence for both of them.** She says that there was no ship to spare in 1858 and that what he has built since cannot yet keep the sea off Honolulu, so yielding buys the time to finish it. He says that yielding bought them one summer, since Americans claimed Midway and Palmyra the next.
 - **It is why he wants a ship.**
 - **It is a private reason for a public war.** He is the only one in the Council who has made a promise about it, and she is the only one who knows.
 
@@ -153,7 +153,7 @@ Chapters are numbered inside the section until Stage 2 assigns reader numbers. *
 
 He leaves without the date. Ericsson quarrels with Logan about coal instead. On the bill he finds one mistake, eleven dollars, and Genth is delighted; he pays the rest. Nobody is rude to him, and nobody stops what he is doing. He stays for the evening only because Ericsson is going, and might be caught on the way out.
 
-**What he is afraid of,** in one clause at the yard: if the Americans come by sea this year, nothing in the Bay can meet them.
+**What he is afraid of,** in one clause at the yard: the armored ships he has can hold the Bay (L612), and none could be sent to Honolulu and stay.
 
 **What the reader should come away with:** it is outdoors. There is wind and salt in it. The sash windows are up, the plates and drawings are held down with bolts and lumps of ore, and there are wet boots in the corridor. The fellows are seventeen and twenty and they talk while the professors are talking. *Cool* is never said. A visitor from Freiberg would want to close a window.
 
@@ -469,6 +469,8 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 - *Chr2 and Supper* show Elias's hand in the terms of a chair, once each and without praise.
 - *The answer* has a note that keeps its irony unsaid.
 
-**Not on the decision list, and still open:** Washington's note with a named day (*The assent*); the Fort Churchill stamp (*The testing floor*); "he never asked her" (*The nursery*).
+**Corrected on the author's comment (10:26):** the outline had said that Elias had no ship in 1860. Canon has him building through 1859–60, with "some armored warships" by April 1861 (L514, L518, L612). *The nursery*, *The assent* and *The strait* now say so.
+
+**Not on the decision list, and still open:** "iron going on to two hulls" in 1860; Washington's note with a named day (*The assent*); the Fort Churchill stamp (*The testing floor*); "he never asked her" (*The nursery*).
 
 **G2 is not locked.** The author holds it. Nothing of Stage 3 starts before his word.
