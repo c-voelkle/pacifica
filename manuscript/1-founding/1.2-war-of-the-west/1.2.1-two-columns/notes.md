@@ -73,4 +73,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **12:18, the author:** "I approve all five" (the line read to the Council; L608's wording; the signature of 1854; the four papers; *Cambridge* in Sylvester's hand), and the research to be deepened after a review before the stage closes. Done: the plate, the electroscope, the ring, the indicator, the rope, five people, the Hawaiian words, the Council house.
 
+**12:35, the author** supplied Church vol. I, Zeuner (1869 English), Hallidie's guide of 1863, Carter, *Fremontia* 32:2 and the Swedish biographical article. Read and entered. Withdrawn: that Ericsson never went to look at his work (Church, p. 260). Replaced: the rope's strength, now from Hallidie's own table.
+
 **Resume here:** R9 and R10 (`research.md` §4) for the author. Then Stage 3 is closed and chapter 32 is drafted.
