@@ -70,6 +70,6 @@ build: Enters on the wrapper torn off the eastern papers. Particulars: the page 
 unsaid: that he can name his wrong, and that it is in the minute he had sealed
 weight: scene
 target: 700
-note: L652; CR-068 G1, PP2; G1 Q3, Q10. The invented passage is paraphrased and never set in quotation marks as Lincoln's. The message names no country and was written before the crossing. Stage 3: the overland time of the message; the telegram's news (the crossing; Astoria's day is OPEN, CR-068 K18). End of the section; I-5 follows.
+note: **For Stage 4:** the message asks a people to name its wrong in public, and the deepest wrong Elias can name is the one he has just sealed in a minute. The irony stays in the *unsaid*; no line points at it. L652; CR-068 G1, PP2; G1 Q3, Q10. The invented passage is paraphrased and never set in quotation marks as Lincoln's. The message names no country and was written before the crossing. Stage 3: the overland time of the message; the telegram's news (the crossing; Astoria's day is OPEN, CR-068 K18). End of the section; I-5 follows.
 status: stub
 -->

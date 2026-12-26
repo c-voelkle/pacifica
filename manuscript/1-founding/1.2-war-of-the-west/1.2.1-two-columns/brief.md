@@ -50,7 +50,7 @@ What it does here:
 - *April 1861:* at Carquinez Peirce is wrong in front of forty people and laughs, because it has cost him an evening.
 - *June and July:* Elias takes the form of that evening into the Council, where nobody will be able to laugh. Sherman makes him write the objects down. Victoria writes the island into them.
 
-**Where Kalama is named.** In *The line*, *The nursery*, *Under what flag* and *The kingdom's case* it is spoken of, and in *The objects* it is written, as a clause and a minute. Elsewhere it is only in things: the line for *bound to* on a freight tag, *no ship to spare*, eight islands *with people on*, a halyard watched until it is fast. The promise itself is never mentioned by either of them. It is kept in 1867 (CR-075 F5.6), so `kalama-promise` stays open.
+**Where Kalama is named.** In *The line*, *The nursery*, *Under what flag* and *The kingdom's case* it is spoken of, and in *The objects* it is written, as a clause and a minute. Elsewhere it is only in things: the line for *bound to* on a freight tag, *no ship to spare*, a halyard watched until it is fast. The promise itself is never mentioned by either of them. It is kept in 1867 (CR-075 F5.6), so `kalama-promise` stays open.
 
 **The arc is longer than this section** (author, 09:52). Their opposition comes later, and nothing here should reach for it. **The rule for the drafter:** no scene lets a character, or the narration, know that a choice was right.
 
@@ -462,5 +462,13 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 | D6 | the lengths; 16,000 words | approved |
 | D7 | Chr1's new question: the island given up in 1858, the line crossed in 1860 | approved |
 | D8 | Sherman asks "what islands?" when the minute is read | approved |
+
+**Strengthened after an outside review the author forwarded (10:16):**
+- *The strait:* the boat flag loses its hint of a ninth island. Eight points, eight islands.
+- *The nursery* has a warmth note, and ends with the two of them close. She says that he never asked how the kingdom would vote, so the Council is no ambush of hers.
+- *Chr2 and Supper* show Elias's hand in the terms of a chair, once each and without praise.
+- *The answer* has a note that keeps its irony unsaid.
+
+**Not on the decision list, and still open:** Washington's note with a named day (*The assent*); the Fort Churchill stamp (*The testing floor*); "he never asked her" (*The nursery*).
 
 **G2 is not locked.** The author holds it. Nothing of Stage 3 starts before his word.
