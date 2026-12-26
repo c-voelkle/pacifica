@@ -32,10 +32,10 @@ Found while checking it: under sail the calendar of May 1861 cannot be kept (§3
 
 A republic becomes admired and goes to war inside the same twelve months, and it uses the same instrument for both. At Carquinez Elias watches a girl of sixteen beat the cleverest young man in the country in front of everyone, and watches him laugh and give way. He takes the form of that evening back to Monterey and puts a war through it.
 
-**The hidden spine: who is allowed to beat him** *(an instinct, not a checklist)*.
-- In 1860 his wife beats him by the rules he wrote, and he takes it badly.
-- In April 1861 he sees people beaten in the open who go down to the water together afterward.
-- In June he arranges to be attacked. Sherman, whom he appoints for it, wins a point against him, and it is the best thing in the war resolution.
+**The hidden spine: arguing good governance in the open** *(an instinct, not a checklist)*.
+- In 1860 Victoria stops a Washoe border war by the rules he wrote, argues her better plan down to the bone beside their son's lamp, and convinces him—no resentment, a sound marriage where arguing good governance is how they love each other.
+- In April 1861 he sees that same open-table habit institutionalized at Carquinez—where the scholars he recruited treat him as an equal, their Washoe hoist cable proves Victoria's Carson Convention bargain right, and a clever young man laughs when beaten in public.
+- In June he brings the habit into the Council and appoints Sherman to attack him. Sherman wins a point against him, and it is the best thing in the war resolution.
 
 He has learned something real. What he has not noticed is what the form leaves out. At Carquinez the claim itself was on trial. At Monterey only the plan is: the respondent tests how the war will go, and nobody is appointed to ask whether to have it. Alvarado asked that in May, in another town, and Elias has the letter in his pocket.
 
@@ -58,7 +58,7 @@ I-4 has already shown the reader two columns of weights that did not agree becau
 
 | With | From | To |
 |---|---|---|
-| **Victoria** | She organizes his first defeat, and goes on living in the same house (L606, L608) | She brings him a dead sailor and the price of her help, which is his Southern letters (L637); in June he watches her win an argument he could not have made (L646) |
+| **Victoria** | She stops a Washoe war by his own rules, argues her case through the night, and wins him over—fierce partner inside Pacifica (Herbert's book-Chani, not icy opposition; amends L608) | She brings him a dead sailor and the signed assent, demanding full honesty between partners before unlocking the case (L637); in June he watches her carry the Council as Pacifica's fiercest defender after her own lights (L646) |
 | **Sherman** | One of the critics who helped to beat him in 1860 | The man he appoints to attack him |
 | **Alvarado** | Seen last at the panic of 1855, ruined by the rule | The only man who tells him the truth about the office, once, by letter (L640) |
 | **Genth** | *I would like that*, on the mill's proof in 1853 (ch. 26) | He has done it himself, and sends in the bill |
@@ -66,7 +66,7 @@ I-4 has already shown the reader two columns of weights that did not agree becau
 
 ### Elias's arc *(proposed)*
 
-He is 36 at the opening and 37 at the close. He begins as a man who has been stopped by his own constitution, respects his wife for it and resents her (L608). He ends as Protector, lawfully, with her help, for a year. Every step in between is correct. At the end the page he most admires answers him, and the answer is good.
+He is 36 at the opening and 37 at the close. He begins as a man whose wife stops his worst impulse over Washoe and convinces him of a better bargain; their marriage is sound, and he watches her plan pay off at Carquinez among the scholars he recruited himself. He ends as Protector, lawfully, with her fierce partnership, for a year. Every step in between is correct. At the end the page he most admires answers him, and the answer is good.
 
 ## 2. What goes on the page *(proposed)*
 
@@ -401,7 +401,8 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 - the sittings and the Council's night in Elias's eyes, amending CR-075 Part I (Q2);
 - the Comparison of Thorne and Frémont dropped here, amending CR-110 (Q11);
 - the sailor's name (Q9);
-- Victoria's voyage of 1860 and Elias's first sight of his son (Q17).
+- Victoria's voyage of 1860 and Elias's first sight of his son (Q17);
+- L608 amended (26 December 2026): no marital resentment yet—Victoria argues her Washoe case hard beside Kalanimoku's lamp and convinces Elias, becoming Pacifica's fierce constitutional defender after her own lights.
 
 ## 11. Decided at G1 (author, 25 December 2026, 22:13)
 
@@ -413,7 +414,11 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
   - *Victoria signs the kingdom's assent at Honolulu* beside the king and carries it (CR-075 F1.3). So the price of her help has a shape: the paper is in her case, and she reads his letters before she unlocks it.
   - *The sailor* is left unnamed by CR-075 F2.3. Naming him (Q9) amends it.
   - *The Council's night* had Baker's eyes in CR-068 B5; Q2 amends that as well as CR-075 Part I.
-- **The chapters** are the reader's 32 to 37. The stubs govern from here.
+- **The author's G2 revisions (26 December 2026):**
+  - *Recruitment and Elias's magnetism:* Chr2 explains how Europe's exiles and barred scholars ended up at Carquinez (royalty share, chosen assistants, citizenship with no religious or national oath; L491, L502). Across ch. 33–34 Elias is not a stodgy paymaster brushed off by bohemians, but the man who recruited them (extending his training under the Colonel), backed Ericsson through a failure, reads Genth's bills closely enough to catch $11, and draws genuine equal respect precisely because they stay free to tell him no.
+  - *Distinct historical personalities:* Genth (quiet, acid-stained, dryly mischievous center), Zeuner (32, brisk, ironical 1849 Dresden radical), Ericsson (57, imperious, volcanic lion), Sylvester (46, upgraded from one line—booming, theatrical, poetic, pacing Londoner), Hallidie (25, soft-spoken, grease-handed Gold Rush builder), Peirce (21, rapid-fire dialectician), Kate Layne (16, plain, immovable Folsom recorder).
+  - *Washoe → Carquinez lock:* Hallidie's wire rope on `the-testing-floor` is an iron hoisting cable ordered for a Washoe shaft (moving under the Carson Convention's transit terms), with Washoe's refractory silver sulphides ("blue stuff") echoed beside Genth's telluride in Chr2 and `supper`—locking ch. 32's lost border directly into ch. 33's working floor.
+  - *Victoria and Elias's marriage (amends L608):* No resentment between them yet. Debating good governance is their love language; in `the-nursery` (now 650w) they have it out hard beside Kalanimoku's lamp (weaker bonds would crack, theirs holds), Victoria convinces him of her better Carson Convention bargain, and she becomes Pacifica's fiercest defender after her own lights (Herbert's book-Chani, not Villeneuve's). `under-what-flag` and `the-kingdoms-case` follow this framing, and this section's CR amends L608 ("and increasingly resent").
 - **After the outline review (22:40),** where the stubs now differ from the brief above:
   - *The bill* is for the engine trials, because the mill and its royalty are California's (L568). Elias finds one mistake in it, eleven dollars, and Genth is delighted. He pays the rest.
   - *Rafael* is fourteen, the school's age of entry (L523), not thirteen.

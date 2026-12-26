@@ -39,4 +39,10 @@ Twenty scenes in six chapters (32 to 37), 15,900 words in targets; five Chronicl
 
 The outline review (a separate reader, 22:40) found fifteen points; all are answered, and what changed from the brief is at its end (§11).
 
-**Resume here:** G2, the author's word on the stubs and the record sheet.
+**26 December 2026 (author G2 revisions, patched into stubs, `chronicler.toml`, `section.toml` and `brief.md`):**
+1. **Recruitment & Elias's magnetism:** `Chr2` explains how Europe's exiles landed at Carquinez (citizenship with no religious/national oath, royalty share, chosen assistants); Elias in ch. 33–34 is the magnetic recruiter who understands the work and made them free to tell him no (extension of the Colonel's training), not a stodgy paymaster.
+2. **Distinct historical personalities:** Genth (quiet, dryly mischievous), Zeuner (32, brisk 1849 radical), Ericsson (57, imperious volcanic lion), Sylvester (46, theatrical poetic showman, upgraded from one line), Hallidie (25, soft-spoken Gold Rush builder), Peirce (21, rapid-fire), Kate Layne (16, plain and immovable).
+3. **Washoe → Carquinez lock:** Hallidie's wire rope on `the-testing-floor` is a hoist order for a Washoe shaft (moving under Carson Convention transit terms), with Washoe's refractory silver sulphides echoed in `Chr2` and `supper`.
+4. **Victoria & Elias's marriage (amends L608):** No resentment between them yet—debating good governance is their love language. In `the-nursery` (target bumped 550 → 650) they argue Washoe hard beside Kalanimoku's lamp and she convinces him of her Carson Convention plan (which pays off in ch. 33). Victoria is Herbert's book-Chani (fierce, loyal defender of Pacifica after her own lights), not Villeneuve's. Add L608 ("and increasingly resent") to this section's canon amendment.
+
+**Resume here:** G2 sign-off on the patched stubs, then Stage 3 research.
