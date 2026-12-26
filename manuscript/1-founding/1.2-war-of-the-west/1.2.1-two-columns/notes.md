@@ -90,4 +90,12 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **13:25, the author, on chapter 32: italics for stress in dialogue** are for rare situations and must not become a tic. One in this chapter (*Vallejo*) is right; two more came out. In the chapters to come, one a chapter at most, and none is better. (Quoted words, foreign words and ships are not meant.)
 
-**Resume here:** the author's notes on chapter 32 (G3), then chapter 33.
+**13:38, the author, on chapter 32:** "it's really tight. We can move on to ch 33 after locking in those light edits I made." G3 passed; his edits are in the text, with Ormsby's citizenship and Victoria's line on Numaga's people as they stand in the reading copy.
+
+**Chapter 33, r1** (26 December 2026). Drafted, then Pass A, B1, B2 and two blind readers of the Chronicler passage (both ranked it first of seven). Changed on their findings: the wager's terms and the cards (mirrored, one round to a turn); the contract's eleven tons on the tag; Turner is one of Ericsson's apprentices, and no longer sounds like chapter 25's preacher; the citizenship of 1854 is by an act of its own, since Elias had refused to shorten the two years; the ending, which was chapter 31's again.
+- *Changed from the stub:* Elias does not tell Ericsson that he once had to write that there was no ship to spare. Two readers found that it said aloud what the count of the islands leaves unsaid. The foreman's engine is shut and running, since an ear needs that.
+- *New facts, for the author:* the act for the school's citizens; Hallidie's wire works on the strait; Zürich's letter (a private joke: history's Zeuner went to Zürich in 1855); the engine of 1857 that burned out.
+- *Not taken:* cutting the empty place beside *Cambridge* (one reader heard the Edo watcher's blank in it; two put the passage first because of it).
+- *Watch:* scenes that open on a line of speech; the dry last sentence of a paragraph, which Elias and the Chronicler now share.
+
+**Resume here:** the author's notes on chapter 33, then chapter 34.
