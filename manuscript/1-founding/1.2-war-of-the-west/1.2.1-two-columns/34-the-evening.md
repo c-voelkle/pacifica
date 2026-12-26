@@ -5,7 +5,7 @@ turn = """Elias has seen a place where being wrong costs a man nothing but his e
 canon = ["CR-049", "CR-049-R1", "CR-034"]
 mode = "pov"
 mode_note = "Elias throughout, so that the evening and the sittings of chapter 36 are seen by the same man (G1 Q2)."
-draft = "stub"
+draft = "r1"
 +++
 
 § supper · elias · 1861-04-23
@@ -21,8 +21,52 @@ unsaid: that the place runs without him now, and he wishes for an hour that he s
 weight: scene
 target: 700
 note: L506, L512–L518, L523, L526, L568; author G2 directives (26 December 2026). Distinct personalities: Genth (40–41, quiet, meticulous, dryly mischievous center), Sylvester (46, rescued from a one-line cameo—booming, poetic, theatrical, pacing Londoner who hates mechanical plodding and loves a bright fight). No Washoe ore here: the rope has carried it. The bill is the Confederation's (the mill and its royalty are California's). He wins the eleven-dollar point because he reads the accounts he signs, and nobody says so. Genth had asked for assistants of his own choosing in 1851, and Elias agreed by the next mail (chapter 26); the terms of 1854 went out over Elias's signature (approved, author, 26 December 2026, 12:18), and Genth's quoting them is the only place where his hand in the school shows; it is a joke at his expense, never a compliment. The assistant's garlic is explained by now (Chr2), and somebody moves down the bench. The machine is not praised: its attendant is bored by it. Ericsson still has not given a date. The *Comptes rendus* is the journal under the oranges. Peirce is not named to Elias until `the-hour`.
-status: stub
+status: drafted
 -->
+
+There was something under the bread. Elias had taken two slices off the plate before he saw the edge of it, and it was a bill.
+
+"Eat first," said Frederick Genth. "It will not run away."
+
+They were at one long table, out of doors, because the hall was full of drawings and nobody would move them. The wind had dropped. The sun was still on the far end of the cloth, and at this end the moon was up already over the strait. Elias had not come early. There had been one place left on the bench, across from Genth, and he had thought himself lucky to get it, and then the pale assistant next to him had passed him the butter, with his face turned considerately away.
+
+The bill was for the trials of the two engines, and it was the Confederation's to pay. He read it down and he read it up again, and he had three objections.
+
+The first was the coal. Genth had the coal with him, in his apron pocket, by the scuttle, with the hours.
+
+"Then there's a wage here for a second assistant," said Elias.
+
+"Yes."
+
+"To stand by and watch a pencil that goes by itself."
+
+Genth put his knife down. His fingers were stained to the second joint, and he folded them. "'A salary,'" he said, in the voice in which other people say grace. "'And two paid assistants, whom the professor chooses.' It does not say what for. That is out of the terms of a chair, of 1854, and there is a name at the foot. I can send up for it, if you do not remember whose."
+
+Somebody down the bench had stopped chewing. "I remember," said Elias. He reached for the mustard.
+
+"That's not mustard, sir," said the assistant.
+
+It was a jar of something yellow, a good deal yellower than mustard when one looked, and it was there to hold down the cloth. *Joachimsthal,* it said on the label. He put it back.
+
+"Eleven dollars," said Elias. He turned the bill round and laid his finger on it. "That's sperm oil, on the ninth. And there it is on the twelfth, under sundries."
+
+Genth took the paper from him. His thumb went down it, and stopped, and went up, and came down again to the same place. "It is there twice," he said. Something was happening to his face, very slowly, and it was a moment before Elias saw that it was joy. He got to his feet with the bill in his hand. He never raised his voice, and they had to hush one another all the way down the table before anybody could hear him. "The Chancellor has found eleven dollars," said Genth. "In my arithmetic."
+
+They beat on the boards with their knife handles. A fellow across the way, who had been reading the thing upside down, told Elias what it came to now, and Elias wrote that at the foot, and his name.
+
+"Who has done this?" cried somebody behind him. "Who has given Paris an orange?"
+
+It was a short, quick man with a napkin still in his collar, and he had snatched a journal off the table, out from under a heap of peel, and was shaking it, so that the juice flew. That was James Sylvester. He got the *Comptes rendus* from France before anybody else on this coast, and mourned over it, and put it inside his coat, wet as it was. Then he had Elias by the sleeve. "You are fond of a sum, Chancellor. Come and see the stupidest creature in California."
+
+She lived in the next room but one, and she was as big as a piano. She was all brass wheels, in columns. A boy sat at the end of her, turning a crank with one hand and holding a novel open with the other, and she clicked, and considered, and stamped one row of figures into a strip of lead.
+
+"Tides!" said Sylvester, walking round her. "The tides on the Bar for 1863! Since Friday! She has never once been wrong, and she has never once been interested! And when she has done it, she must be taken to pieces with a wrench before she can be got to think of anything else." He had to raise his voice above her, and did not seem to mind. "Now, I have a computer out there who is twenty-one. He is late. He is insolent. He has lost me the whole of last March. And I would not give you his little finger for a shipload of these." The boy turned over a page.
+
+When they came out again the sun was off the table. Down at the end where it had been, a young man with his mouth full was finishing other people's sentences. Someone would begin to say that when the load came off her all at once, and he would say, "she'd race, yes, so you hang a heavier ball on the governor," and the other would nod and go on from there. Elias waited for somebody to hit him. But he got them right, every time, and nobody at that end seemed to have noticed that there was anything to forgive. Elias moved along the bench a little, to hear better, and that brought him back to the garlic.
+
+Ericsson was down there too, drinking water. He had changed his seat twice to get away from a pipe, and he had not looked at Elias once.
+
+"Eleven dollars," said Genth to himself. He wiped his knife on the last of his bread, both sides, and ate the bread, and shut the knife. "We begin when the light goes," he said.
 
 § the-hour · elias · 1861-04-23
 <!--
@@ -38,8 +82,114 @@ weight: set-piece
 target: 1800
 plants: struck-readings, ruled-sheet
 note: L526, L506; CR-049; G1 Q4, Q7. The reader of I-4 knows about the hour; Elias does not, and nobody tells him. (The plate is dry collodio-albumen and not wet collodion or gelatin; three weeks is as long as it keeps, so it is as long as she can wait; the salt lies in a paper tray, since glass or a dish would stop most of it: research.md.) Peirce, conceding, offers his father's rule for doubtful observations (*Hist.*, 1852) to strike out one bad reading, a dish of ground pitchblende; the ore's share of uranium is off the dealer's label; she keeps it in the book. The visitor addresses his question to Genth, and Genth goes on looking at her until he asks her. He has sat through these evenings before (CR-075 D2.1), and one clause says so; he does not say what he wants the sheet for; he yielded to Victoria in the nursery and has not told the Council; and what holds him tonight is that Peirce can be wrong and laugh. Elias has been waiting since August to find out whether he was wrong, and it will not be funny (author, 26 December 2026: the stakes carry the tension). Elias does not follow all of it, and the narration says where he stops following. Her age is given once. No *ray*, no *radioactive*. Open to 1867 and 1908; `the-right-fortnight` is touched and not paid.
-status: stub
+status: drafted
 -->
+
+Somebody put up a sash, and a man in a muffler rose from his chair and put it down again. He was a visitor, from Freiberg. When he had got himself settled a girl on the window seat leaned over without turning her head and put it up.
+
+There were forty people in there, on benches and stools and on the floor along the wall, and there was one lamp. *Laboratory of Light, Electricity and Matter,* it said over the door, and most of what Elias could see of it was matter: jars, to the ceiling, and a sink. He had a stool by the stove. He had sat through some of these evenings before. On the wall behind the long table they had pinned up a sheet of drawing paper with a line ruled down the middle, and a fellow stood by it with a pencil.
+
+"Established," Genth read out, and the fellow wrote it on the left. "There are salts which will blacken a photographic plate in the dark. This is from M. Niépce de Saint-Victor, in Paris, four years ago, and nobody has got him to take it back. Conjecture." The fellow crossed over to the right. "That this is light. The salt drinks it from the sun, and keeps it, and gives it out again when it likes. That is M. Niépce also. And conjecture, that it is not light, and was never the sun's. That is Miss Layne." He turned his paper over, and there was nothing on the back. "What would settle it. For this we have put out the benches."
+
+The girl got down off the window seat. She was sixteen. She had on a man's canvas apron, with holes burned in it, that came to her shoes, and she walked up to the lamp as if she had been called in to see to it.
+
+"It's my mother's door key," said Kate Layne, and gave somebody a piece of glass.
+
+It went from hand to hand. When it got to the stove Elias held it up against the lamp, as he had seen the others do. The glass was dark all over, except in the middle, and there, pale, and a little soft at the edges, was a common key to a common door. He could have cut another from it.
+
+"That's a dry plate," she said. "I put it in a drawer, in the dark. Then black paper round it, twice. Then the key, and the salt over that, in a paper tray. I left it three weeks."
+
+"Why three?" said someone on the floor.
+
+"The plate won't keep any longer." She waited, to see whether there was any more of that. "Mr. Niépce puts his out in the sun first. I had this in a tin, in the coal hole, since October. It hasn't seen any. It does it just as well." She drew a dish into the light, and what was in it was black, and as fine as soot. "And this is the black oxide. The yellow will shine a bit, green, if you've had it in the sun. This doesn't. It never shone at anything. It does it as well as the yellow does. I've tried everything we have with uranium in it, and they all do it. I tried what was next to them on the shelf, and that didn't. So I say it isn't stored. And I say it isn't light. It belongs to the uranium."
+
+The man in the muffler had his hand up. "Herr Professor," he said to Genth. "Has one considered a vapor?"
+
+Genth was looking at Kate Layne. He went on looking at her, with great interest, and said nothing at all. Someone coughed. The man from Freiberg turned as far round as his muffler would let him.
+
+"Miss Layne," he said. "Has one?"
+
+"It goes through window glass, if it's thin," she said. "I don't know of a vapor that will."
+
+She had an instrument by her under a cloth. It was a glass jar with a brass rod let down through the neck, and from the end of the rod, inside, two strips of gold leaf hung side by side. She rubbed a stick of sealing wax on her sleeve and touched it to the knob, and the leaves sprang apart, and stayed there. Then she slid the black dish in beneath them and took her hand away.
+
+Nobody spoke. Elias looked at the lamp, but the flame was standing straight up. The two gold leaves were coming down. They came down together, slowly and quite steadily, and there was nothing touching them, and when they hung side by side again somebody by the wall let out his breath.
+
+"The more uranium there is in it, the faster they come," said Kate Layne. "I've got it for thirty-one salts. That's the rule."
+
+"But what is it that comes out?" said Sylvester. He was on his feet; he had been for some time.
+
+"I don't know," she said.
+
+"What do you suppose?"
+
+"I don't," said Kate Layne, and the fellow with the pencil, after thinking about it, wrote something on the right.
+
+Up to there Elias had followed it. After that they all went at her together, Ericsson too, from his chair, about the brass and the varnish and the paper scale, and she answered what she was asked and did not answer what she wasn't, and he lost his footing somewhere in the varnish. When he found it again Genth had said, "The respondent," and the young man from the end of the table was up at the front, with a piece of chalk in each hand.
+
+So that was Charles Peirce. Elias had had the name shouted at him across the brass wheels. He'd been given her book a week ago to find out what was wrong with it.
+
+"I had four pages on stored light," said Peirce, "and I've been sitting there watching her burn them, so we'll leave Paris out of it. What comes in at that window every night of the week?"
+
+"Fog," said several people.
+
+"And what's she got her gold leaf hanging from? A glass neck. Put a charge on dry glass and it stays where it's put, and put it on damp glass, and it—"
+
+"Walks," said the girl with the slate, from the testing floor.
+
+"Walks off! Down the outside, by itself. You needn't put a thing underneath. An empty tray will do it. And I needn't prove that, because she has. She's read an empty tray a hundred and forty times, it's all in here, I wish I had the patience." He had begun to write on the board with his left hand while he talked, and the right had got tired of waiting and was ruling a line. "So I took the lot, and struck the mean. That's how fast they come down for no reason. Now I take that off every one of hers, and see what the uranium's got left to do. For the strong salts, there's something. All right. For the weak ones—" The chalk went down the board. "Nothing. Nothing. Nothing. And here are two where the leaves would seem to be held up." There was a laugh. "I'm not saying there's nothing in it. I'm saying that half the rule is weather."
+
+He put the chalk down. It was as clean as a blow with an axe, and there wasn't a scrap of spite in it. People had turned round to look at one another, and Ericsson grunted. On the left side of the sheet the pencil had come to a stop over a line that it had written a quarter of an hour ago. Elias looked at the girl. He knew something about standing there.
+
+She had not opened her book. "Which hours did you use?" said Kate Layne.
+
+"All of them. The mean of the day."
+
+"There isn't any fog at noon."
+
+"No, but taking the day as a—" said Peirce, and did not finish it.
+
+"You're right about the fog," she said. "That's why there's an empty one at all. It comes in after sundown, and the leaves won't stand up a quarter of an hour. At noon they'll stand till you've had your dinner. So I do the weak ones at noon, because they take so long. And I read an empty beside every one, the same hour. It's on the facing page. You've taken the night off the noon ones."
+
+Peirce opened the book. He laid his finger on one page, and then he laid another on the page across from it, and he moved the two of them down side by side. Nobody helped him. It was so quiet that Elias could hear the water, down among the piles. He had been waiting since August to be told whether he was wrong about something, and he noticed that he had hold of the stool with both hands.
+
+The fingers got to the bottom, and Peirce turned over, and did the next page. The back of his neck had gone red.
+
+Then he laughed. It began somewhere low down and it got away from him, and he had to put the book on the table and hold on to the edge. "An hour!" he said. "Oh, Lord. I took an hour for an hour. I've done it again!" Nobody told Elias what was so funny about that. But Sylvester had shouted aloud, and was beating his neighbor on the back, and it went round the room to people who could not have known either. The girl with the slate had her apron over her face. Kate Layne waited until they had done.
+
+"Put it down," said Peirce to the fellow at the wall. He was wiping his eyes on his cuff, and it left chalk on them. "The respondent gives her back the noon. All of it. No, on the left. That's established."
+
+Elias tried to think when he had last seen a man do that. He got as far back as Caleb.
+
+"Let me do you one good turn, though," said Peirce. He had the book again, and he was off as fast as before. "There's a bad one here. You've a rule as straight as a string, thirty-one of them, and then there's this fellow sitting up by himself, two or three times too strong. What is it?"
+
+"Pitchblende," said Kate Layne. "It's the raw ore. I ground up a lump out of the cabinet."
+
+"How do you know what's in it?"
+
+"It says on the label."
+
+"Then the label's wrong!" said five or six people.
+
+"I expect so," she said.
+
+"Well, my father's got a rule for those," said Peirce. "You reckon up how far off an honest reading can be, and when it's further off than that you strike it out, and nobody thinks the worse of you. They do it at the Coast Survey. This one would go twice over. Strike it out, and you've the prettiest line in the room."
+
+"No," said Kate Layne.
+
+"It's spoiling the rest."
+
+"I read it," she said. "It's in the book." And she took it out of his hand, and went back and sat in the window.
+
+They were a long time going. They went down the stairs still at it, and some of them came up again to say one thing more. The man from Freiberg had got his muffler off, and was asking Miss Layne, and nobody else, whether she would show him how one varnished the neck. Elias stood in front of the sheet. It was full on both sides, and there were lines on the right that had been struck out and written in again on the left, and *half the rule is weather* had been there for a time and had a stroke through it. Somebody had drawn a key in the corner.
+
+"What do you do with this?" he said.
+
+"We copy it fair," said Genth. "Then it lights the stove."
+
+"I'd like to have it. When you've copied it."
+
+Genth looked at him, and at the sheet. "It is copied," he said. He reached up and took out the pins, one after another, and put them between his lips, and when he had all four he rolled the thing up and gave it to him. "The pins stay here," said Genth.
 
 § the-landing · elias · 1861-04-23
 <!--
@@ -53,5 +203,43 @@ unsaid: that he cannot swim, and that he is taking one more hour before he goes 
 weight: bridge
 target: 400
 note: The news of Sumter reached San Francisco on 24 April (*Hist.*). The scene does not hint at it and no line leans on it. The water is `the-surf`'s (chapter 30): a man who has been in it once. The moon is behind the watchers, over the hills: Carquinez is on the south shore (chapter 11) (author, 26 December 2026, 11:18; `research.md` R2).
-status: stub
+status: drafted
 -->
+
+Someone went in off the end of the landing with all his clothes on, and came up yelling that it was warm. It was not. Two more went in after him to tell him so.
+
+It was past ten. The whole evening had come down the hill to the water, the winners and the losers, and there was a row of boots along the stringpiece. The moon stood over the hills behind them, all but full, and laid their shadows out in front of them across the planks. Elias had his boots on.
+
+"Come in, Chancellor!" they called up to him. "It's only to your neck!"
+
+"I'm very well here," said Elias.
+
+He had the sheet inside his coat, rolled up, and it made him stand straight. The city boat had blown for him an hour ago, and he had told her mate that he would take the last one.
+
+Peirce came by, with the case that the gold leaves lived in. He was carrying it for Kate Layne, and he had it up level in front of him on both palms, out of the way of the splashing, so that he could not use his hands to talk, and it hampered him. "Then it runs down," he was saying. "It must. You can't have a thing giving and giving and never sent for more. Where's it get it?"
+
+"I don't know," said Kate Layne.
+
+"But you must think something!"
+
+"I think there's a step there," she said.
+
+He stopped with his foot in the air. Then he felt for it, and went down, still arguing, and she came after him with her shoes in her hand and her eyes on the case.
+
+John Ericsson was sitting on a bollard with his hat on and his back to the moon. There was no one near him. It was what Elias had stayed for, all day, a quarter of an hour of him with nobody else by, and he went over and stood at the next pile. Ericsson had seen him coming. He had his chin up already, and his chest out.
+
+They watched them swim. A boy had climbed to the top of the crane post, and was being dared, and was taking his time. Somewhere on the far shore a dog had heard it all and was giving his opinion.
+
+"You do not ask me," said Ericsson at last.
+
+"No," said Elias.
+
+Ericsson turned this over. By and by his chest went down. He took off the hat and set it on his knee, and one could see that the hair under it was no great match for the rest. "She shall have two fans," he said. "Each with its own engine. So if there is one dead, there is one." He looked at the water. "He is quite right, that long devil. I would not tell him."
+
+The boy on the crane post held his nose and let go.
+
+When the shouting was over there was another sound behind it, out in the strait, a knock and a drip and a knock, all together, and then the skiff came in out of the dark into the moonlight with six of them in her. It was full in their faces. They were tired out and soaking, and every one of them was grinning, and at her stern, too wet to fly, hung the flag. She was coming in a good deal too fast.
+
+"A line!" somebody sang out from the bow. "Throw us a line!"
+
+There was one lying by Elias's boot.
