@@ -48,13 +48,13 @@ Andrew Hallidie was at the far end of the floor, where the testing machine was. 
 
 "Nothing, sir, it's sold. This is only off the end of it. It's hoisting rope, for a shaft." He hung another weight, and the beam groaned. "Nine tons," he said to a girl with a slate.
 
-The rest of it lay in a coil by the door, two and a half inches round and smelling of tar, and there was a tag on it. It was sold to bear eleven. Elias turned the tag to the light. He looked first for the line that said where the thing was bound, and somebody had filled it in, all of it, the town, and the district of Washoe, and the pass that it would go over. The soldiers had been home since November. There was a convention, and what went across the line now went on two papers. The Confederation's customs mark was there. Next to it was pasted a printed slip that had been sent down beforehand, and he had not seen one before. *Passed by order of the commanding officer, Fort Churchill.* It was the United States Army's, over the line in Washoe, and a year ago there had been no such fort. He let go of it, and the wind turned it over.
+The rest of it lay in a coil by the door, two and a half inches round and smelling of tar, and there was a tag on it. It was warranted to eleven. Elias turned the tag to the light. He looked first for the line that said where the thing was bound, and somebody had filled it in, all of it, the town, and the district of Washoe, and the pass that it would go over. The soldiers had been home since November. There was a convention, and what went across the line now went on two papers. The Confederation's customs mark was there. Next to it was pasted a printed slip that had been sent down beforehand, and he had not seen one before. *Passed by order of the commanding officer, Fort Churchill.* It was the United States Army's, over the line in Washoe, and a year ago there had been no such fort. He let go of it, and the wind turned it over.
 
 By the second engine stood a pale person with a notebook, and all round him, in that crowd, there was a space the size of a supper table. Then the draft dropped, and Elias found out why. It was garlic.
 
 "That is Dr. Genth's assistant," said Zeuner. "He is quite well. He cannot smell it. Dr. Genth asks me to say that there is a bill, for the trials of these two, and that there is also supper. Come early, and see first where he sits."
 
-The boy was on his knees, with a drawing in front of him that had a bolt on it. Two circles of one size touched at a point, like an eight that had been pushed over, and a line was ruled through the place where they touched. The line was the crank, Zeuner said, and wherever it stood, the piece of it inside the circle was how far that plate had slid. The boy laid his rule along the line, and pinched off that much of it with his thumbnail. Then he carried his thumb across to the engine, without breathing, and set it against the iron.
+The boy was on his knees, with a drawing in front of him that had a bolt on it. Two equal circles touched at a point, like an eight pushed over on its side, and a line was ruled through the place. The line was the crank, Zeuner said, and wherever it stood, as much of it as lay inside a circle was how far the plate had slid. The boy laid his rule along the line, and pinched off that much of it with his thumbnail. Then he carried his thumb across to the engine, without breathing, and set it against the iron.
 
 "It is drawn as large as life," said Zeuner. "So he need not do any arithmetic. He needs a clean thumb."
 
@@ -68,7 +68,7 @@ The boy got up, and put his shoulder to the flywheel, and brought the crank roun
 
 "Monterey," said the boy to the valve, and moved it by the thickness of a card.
 
-They put her lid on, and gave both of them steam and the same load to pull against. A brass thing as long as a hand was screwed to the end of each cylinder in turn, with a string on it, and a pencil, and a slip of paper wrapped round a drum. It was the steam itself that did the drawing. At every turn the pencil went out along the top and came home along the bottom, and what it left on the paper was the outline of a shoe. There was one for the front of the piston and one for the back, and if the valve was right they would be a pair.
+They put her lid on, and gave both of them steam and the same load to pull against. A brass thing as long as a hand was screwed to the end of each cylinder in turn, and in it the steam pushed a pencil over a slip of paper on a drum. Every turn of the engine drew the outline of a shoe. There was one for the front of the piston and one for the back, and if the valve was right they would be a pair.
 
 Nobody was talking now. Zeuner took the foreman's two, laid one face down upon the other, and held them up against the window. There were two lines, and they ran so close all the way round that it looked like a road where a wagon had gone down twice. He held up the boy's, and there was one line.
 
@@ -88,11 +88,11 @@ The foreman took the slips out of Zeuner's hand, and stood with his back to the 
 
 "I have made forty cents," said Zeuner.
 
-There was a pineapple on the bench under the sashes, off yesterday's Honolulu boat. He took the top off it with a joiner's chisel, and gave the first slice to the boy, and the second to the foreman, and the third to Elias. "At home the great houses grow them under glass," he said. "I made the window frames for one. I was permitted to smell it." He ate his own leaning out over the sill, with his eyes shut. "I would have come here for this alone."
+Elias had lost five dollars, and it was the man at the mill that he was thinking about, lying in his bed and hearing the stamps go.
 
-Elias ate his beside him. It was the first time that he had stood still since the landing. The juice ran down to his elbow, and the wind dried it there. Below them the strait was all white tops, with a hay scow beating up through it, and the hills on the far side were green yet, and orange with poppies down to the rocks. Between one groan of the beam and the next he could hear the water working in among the piles.
+There was a pineapple on the bench under the sashes, off yesterday's Honolulu boat. Zeuner took the top off it with a joiner's chisel, and gave the first slice to the boy, and the second to the foreman, and the third to Elias. "At home the great houses grow them under glass," he said. "I made the window frames for one. I was permitted to smell it." He ate his own leaning out over the sill, with his eyes shut. "I would have come here for this alone."
 
-Elias had lost five dollars, and it was the man at the mill that he was thinking about, lying in his bed and hearing the stamps go. Down at the end the beam had been groaning for some time on one low note. It was a long while since Hallidie had said eleven, and he was still hanging weights.
+Elias ate his beside him. It was the first time that he had stood still since the landing. The juice ran down to his elbow, and the wind dried it there. Below them the strait was all white tops, with a hay scow beating up through it, and the hills on the far side were green yet, and orange with poppies down to the rocks. Behind them Hallidie was still hanging weights, and between one groan of the beam and the next Elias could hear the water working in among the piles.
 
 It went like a rifle. Something passed through the place where Elias had been standing to begin with, and rang on the far wall, and he was the only person in the room who had ducked. Hallidie bent down and looked at the broken end, strand by strand. He asked the girl for the slate, and wetted the pencil, and wrote the figure down.
 
@@ -182,9 +182,9 @@ He went on down to the water, since that was where the yard went. The Sacramento
 
 "What is it?" said Elias.
 
-"It's for the boat," said the Californian and held up the flag they were working on. It was California's star, the red one, but set against a blue background. It had eight points instead of five. Half the way round it there was a white edge, about two fingers wide, with the thread still hanging.
+"It's for the boat," said the Californian and held up the flag they were working on. It was California's star, the red one, but on a blue ground. It had eight points instead of five. Half the way round it there was a white edge, about two fingers wide, with the thread still hanging.
 
-"His cousin," said the Californian, by way of explanation. "We put him on the headland on Sunday, two hundred yards off, to tell us how she looked. He said it was a very nice blue flag, and who had burned the hole in it?"
+"That's on account of his cousin," said the Californian. "We put him on the headland on Sunday, two hundred yards off, to tell us how she looked. He said it was a very nice blue flag, and who had burned the hole in it?"
 
 "Why eight?" said Elias.
 
