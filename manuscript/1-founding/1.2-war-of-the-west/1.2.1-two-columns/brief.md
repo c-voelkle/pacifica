@@ -153,7 +153,7 @@ Chapters are numbered inside the section until Stage 2 assigns reader numbers. *
 
 He leaves without the date. Ericsson quarrels with Logan about coal instead. On the bill he finds one mistake, eleven dollars, and Genth is delighted; he pays the rest. Nobody is rude to him, and nobody stops what he is doing. He stays for the evening only because Ericsson is going, and might be caught on the way out.
 
-**What he is afraid of,** in one clause at the yard: the armored ships he has can hold the Bay (L612), and none could be sent to Honolulu and stay.
+**What he is afraid of,** in one clause at the yard: the two new armored steamers are only just ready, and the Bay cannot spare them for Honolulu.
 
 **What the reader should come away with:** it is outdoors. There is wind and salt in it. The sash windows are up, the plates and drawings are held down with bolts and lumps of ore, and there are wet boots in the corridor. The fellows are seventeen and twenty and they talk while the professors are talking. *Cool* is never said. A visitor from Freiberg would want to close a window.
 
@@ -421,7 +421,9 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 - Victoria's voyage of 1860 and Elias's first sight of his son (Q17);
 - L608 amended (26 December 2026): no marital resentment yet—Victoria argues her Washoe case hard beside Kalanimoku's lamp and convinces Elias, becoming Pacifica's fierce constitutional defender after her own lights. The terms of the Carson Convention are her case (new);
 - the storehouse at Sausalito sealed in June 1861 (canon gives no month);
-- Edward Baker registered as CT-EDWARD-BAKER.
+- Edward Baker registered as CT-EDWARD-BAKER;
+- the fleet of 1861: three older steam warships and two new steamers with iron plate, finished in 1861, which are L612's "some armored warships" and the two frigates Honolulu gets in July (L648); the first turret ship is finished in 1862. The financial model's note on lever L02 (she gets them after the war) is corrected to L648;
+- CR-075 C8's two votes against the fourth object, and the session of Hawaii's legislature in May 1861, to APPROVED.
 
 ## 11. Decided at G1 (author, 25 December 2026, 22:13)
 
@@ -475,10 +477,10 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
 
 **Approved by the author (10:47), "Yes to all three":** Washington's note with a named day (*The assent*); the Fort Churchill stamp (*The testing floor*); "he never asked her" (*The nursery*). His own edits to *The assent* in the outline Doc are in the stub: the son is two days off the ship, not two days old, and the clerk's smeared cuff is cut.
 
-**Asked in the Doc, and closed there without a word on it:** "iron going on to two hulls" in 1860 (*The nursery*) stays marked PROPOSED.
+**Approved at 11:00:** "iron going on to two hulls" in 1860 (*The nursery*).
 
-**Before the lock (10:47):** the author asked for one fresh-context canon check of the outline. Done, 26 December: sixteen findings, each checked against its source; fourteen fixed in the stubs, the records and §10. **Two wait for the author:**
+**Before the lock (10:47):** the author asked for one fresh-context canon check of the outline. Done, 26 December: sixteen findings, each checked against its source; fourteen fixed in the stubs, the records and §10. **Two went to the author, who approved both (11:00):**
 - *Under what flag:* the kingdom's assent of 1861 needs its legislature as well as king and council (chapter 29, locked; CR-108-R11 A4). The stub has only the king's signature and hers. Recommended: a special session in May, one clause.
 - *The objects:* "the hands going up, eighteen" is unanimous, and CR-075 C8 (PROPOSED) has two of Hawaii's mission-family members vote against the fourth object. Recommended: keep the two.
 
-**G2 is not locked.** The author holds it. Nothing of Stage 3 starts before his word.
+**G2 is locked** (author, 26 December 2026, 11:00): "We're good to lock the outline now and proceed to stage 3." He also approved the two hulls, the correction to *The strait*, the two hands and the session in May.

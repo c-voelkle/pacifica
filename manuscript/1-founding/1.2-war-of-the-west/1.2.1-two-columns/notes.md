@@ -53,4 +53,8 @@ The outline review (a separate reader, 22:40) found fifteen points; all are answ
 
 **10:05, the author:** "Yes to all the recommendations. You can mark them down as such and then hold before locking." Recorded in `brief.md` §12.
 
-**Resume here:** on hold. All G2 decisions are approved; G2 itself is **not locked**. Wait for the author's word before locking it or starting Stage 3.
+**11:00, the author:** G2 locked, after the fresh-context canon check (`brief.md` §12).
+
+## Stage 3 (26 December 2026)
+
+**Resume here:** Stage 3, `research.md`.
