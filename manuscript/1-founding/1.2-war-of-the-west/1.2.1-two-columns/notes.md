@@ -88,4 +88,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **13:01, a review of chapter 32 forwarded by the author, who had not read the chapter yet:** pass, with three small points, all applied (Sherman and Washoe; the echo of *wished*, thinned so that the two answers with a deadline are the ones that chime; the front matter). It would keep Victoria's line on Numaga's people. It asks that Chr2 to Chr5 be held to Chr1's lean standard: its leanness, and not its devices (the missing paper is used up).
 
+**13:25, the author, on chapter 32: italics for stress in dialogue** are for rare situations and must not become a tic. One in this chapter (*Vallejo*) is right; two more came out. In the chapters to come, one a chapter at most, and none is better. (Quoted words, foreign words and ships are not meant.)
+
 **Resume here:** the author's notes on chapter 32 (G3), then chapter 33.

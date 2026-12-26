@@ -117,7 +117,7 @@ Elias drew the door to behind him. She was sitting up on their bed, and the boy 
 
 "I wrote to them. In June, as soon as we knew about the soldiers."
 
-"You let me sit there and wait for his *spectacles*, Victoria."
+"You let me sit there and wait for his spectacles, Victoria."
 
 "I waited for you to ask me how the kingdom would answer," she said. "On the wharf, and all yesterday. You asked me if he always made that noise."
 
@@ -147,7 +147,7 @@ It was his word. He had struck it out of the letter, and it had got to Honolulu 
 
 "And you told me afterward, in the rain, that it was good advice, and you would give it again." She was whispering still, with her eyes on the boy. "So give it."
 
-"We gave the thing *up*," said Elias. "And it bought us one winter. Then it was Midway, and then it was Palmyra. If we give them Washoe it'll be the Bay." It had come out too loud, and they both held still, and looked down, until the small mouth had finished working and gone slack again. She drew the sheet up straight, though it was straight already.
+"We gave the thing up," said Elias. "And it bought us one winter. Then it was Midway, and then it was Palmyra. If we give them Washoe it'll be the Bay." It had come out too loud, and they both held still, and looked down, until the small mouth had finished working and gone slack again. She drew the sheet up straight, though it was straight already.
 
 "What have you now," she said, "that you had not then?"
 
