@@ -106,4 +106,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **Ch. 33, 16:33-16:59, the author:** the boy's win was unearned and the place thin. Five suggestions accepted (redwood; Zeuner's warning before the bet; the boy's figures; the card; the pineapple). The boat's wash and the plank, and the stronger praise, accepted too. **Open in the Doc (18:15, from an outside review):** the circles, the indicator, the seam at the pineapple, *warranted to eleven*, *on a blue ground*, *on account of his cousin*. The Dresden line is replaced; it was wrong history (pineapple houses were common on estates by then: Klose, Silesia, over 100; Schwerin 1818 and 1832).
 
-**Resume here:** the author's notes on chapter 33, then chapter 34.
+**Ch. 33 closed** (author, 18:41, all suggestions accepted). **Ch. 34, r1:** drafted, Pass A, B1, B2, one fix list. Changed by the readers: an empty tray is tried first in the demonstration (it was after dark, and by her own words might have been fog); she says that the empty is always the slower; the rowers turn round to have the moon in their faces; Peirce is no longer said to have been named at supper. *New, for the author:* Ericsson bolted the laboratory's table; the first ship gets two fans, each with its own engine; Zeuner goes into the water; the sheet is copied for the book before Elias has it. *Kept against advice:* the August clause (his direction), eleven dollars, and Peirce's joke left unexplained to Elias.
+
+**Resume here:** the author's comments on chapter 34 (r1, in its Doc), then chapter 35.
