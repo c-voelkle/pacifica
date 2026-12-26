@@ -85,7 +85,9 @@ The king had asked for a ship. Two Americans had claimed a bank of sand and seab
 
 The paper that I keep beside it is an order, in the same hand, a little larger, from May of 1860. A sack of blue mud had been carried over the mountains the year before to Nevada City, because it was clogging somebody's rocker, and James Ott, who assayed there on the Republic's license, had found that it was full of silver. It is not on his sheet that it came from Washoe, on the American side of a line that the Republic had agreed to at Monterey in 1850, when there was nothing beyond it but sagebrush. He had not been asked. By spring there were Californians in every gulch.
 
-That May two Paiute girls were taken, and hidden under the floor of a trader's house on the Carson River. Their people found them, and killed the men of the house; and a hundred volunteers rode out to punish it, the Republic's citizens and Washington's mixed together, as they were in the diggings, under William Ormsby, a Pennsylvanian who had done business at Sacramento for years and never taken the oath. They met Numaga, a chief who had argued against a war until there was one, and Ormsby and most of the men behind him were killed. The miners sent to California for help, since it was nearer than Washington. "You will go no farther," the Chancellor wrote to Colonel Hays, who had the volunteers, "than the relief of the settlements requires." The order does not mention that there is a border. It has a second paragraph, for the Council, which asks it to take the naval estimates that week.
+That May two Paiute girls were taken, and hidden under the floor of a trader's house on the Carson River. Their people found them, and killed the men of the house; and a hundred volunteers rode out to punish it, the Republic's citizens and Washington's mixed together, as they were in the diggings, under William Ormsby, a Pennsylvanian who had done business at Sacramento for years and never taken the oath.
+
+They met Numaga, a chief who had argued against a war until it broke out, and Ormsby and most of the men behind him were killed. The miners sent to California for help, since it was nearer than Washington. "You will go no farther," the Chancellor wrote to Colonel Hays, who had the volunteers, "than the relief of the settlements requires." The order does not mention that there is a border. It has a second paragraph, for the Council, which asks it to take the naval estimates that week.
 
 Silver is the easy answer, and it is in neither of them. The ships are in both. For what had become, in twenty months, of *cannot advise*, I have looked for a paper, and there is none. He had married in the meantime.
 
@@ -109,7 +111,7 @@ status: reviewed
 
 "Shut the door," whispered Victoria. "He has only this minute gone off."
 
-Elias shut it. He had the article in his hand. He had carried it home, and then once round the house, and he could not have said what he meant to do with it here. She turned the lamp down until there was just enough of it left to see each other by, and moved her feet along the bed to make room for him, and he sat down where they had been, and it was warm. The boy lay on his back in the hollow beside her, with his arms flung up on either side of his head.
+Elias shut it, on the voices downstairs. She was sitting up on their bed, and the boy lay on his back in the hollow beside her, with his arms flung up on either side of his head. Elias had the article in his hand. He had carried it home, and then once round the house, and he could not have said what he meant to do with it here. She turned the lamp down until there was just enough of it left to see each other by, and moved her feet along the bed to make room for him, and he sat down where they had been, and it was warm.
 
 "You had all of them," said Elias. "You had *Vallejo*."
 
