@@ -37,7 +37,7 @@ build: Enters on the word *regret*, in the offer, read out by a clerk who stumbl
 unsaid: that one of the objects of the war is a promise he made to his wife
 weight: set-piece
 target: 1300
-note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. Three objects are given in words, and the other two are named. The sealed minute is the promise made binding (CR-075 F5.6: "He does not tell her that is what it is. She knows."); Sherman's question is new and PROPOSED: the respondent gets nearer to it than anyone and does not know it. The flag is `the-star`'s.
+note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. Three objects are given in words, and the other two are named. The sealed minute is the promise made binding (CR-075 F5.6: "He does not tell her that is what it is. She knows."); Sherman's question is new, approved by the author, 26 December 2026 (10:05): the respondent gets nearer to it than anyone and does not know it. The flag is `the-star`'s.
 status: stub
 -->
 

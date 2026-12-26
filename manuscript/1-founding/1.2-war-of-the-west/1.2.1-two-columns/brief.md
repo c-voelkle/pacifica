@@ -433,7 +433,7 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
   - *The Council's night* had Baker's eyes in CR-068 B5; Q2 amends that as well as CR-075 Part I.
 - **The chapters** are the reader's 32 to 37. The stubs govern from here.
 - **The author's revisions of 26 December 2026** (commit `5bb7504`, 09:07; and in chat, 09:52):
-  - *Sherman's question about the islands* (*The objects*) is new, and PROPOSED.
+  - *Sherman's question about the islands* (*The objects*) is new, and approved (10:05).
   - *The marriage (amends L608).* No resentment between them yet. They argue about how to govern because they both care about it. She is Herbert's Chani in the book: loyal, inside the project, and arguing.
   - *Kalama Island is the foundation* (09:57). §1 is rebuilt on it, with chapters 32, 33, 35, 36 and 37 and the question of Chr1. Checked against CR-075 F5: the *Kalama* sails in June 1858, the *Palestine* is back in July, the Council advises yielding in September, the king withdraws in the autumn.
   - *The tension is in the stakes.* The arc is longer than this section. What makes it tight is that they may be wrong, with the French landing of 1849 in both their minds and a hungry Union next door. §1 is rewritten on this.
@@ -449,3 +449,18 @@ If §9 is approved as recommended, the amendment (after G1, with a fresh-context
   - *Chr2* names Weisbach, who sent Zeuner west (L491). Nobody says that no boy came from Freiberg.
   - *Chr5* grants Lincoln both differences: Sumter was hungry, and it was on soil the Union claimed (CR-068 K15).
   - *The objects* gets 1,300 words, from *The star* (450) and *The first sitting* (1,250).
+
+## 12. The G2 decisions (author, 26 December 2026, 10:05)
+
+"Yes to all the recommendations. You can mark them down as such and then hold before locking."
+
+| | Decision | |
+|---|---|---|
+| D1 | ʻĪʻī reads Hawaii's sentence in 1860 | approved |
+| D2–D4 | the eleven dollars; Rafael is fourteen; the packet's Confederate agent | stand, kept in the author's revision of 26 December |
+| D5 | the invented papers and their wording, as on the record sheet | approved |
+| D6 | the lengths; 16,000 words | approved |
+| D7 | Chr1's new question: the island given up in 1858, the line crossed in 1860 | approved |
+| D8 | Sherman asks "what islands?" when the minute is read | approved |
+
+**G2 is not locked.** The author holds it. Nothing of Stage 3 starts before his word.

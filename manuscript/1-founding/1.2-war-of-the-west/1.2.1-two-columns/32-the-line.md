@@ -20,7 +20,7 @@ build: Enters on ʻĪʻī's spectacles coming out of their case. Particulars: th
 unsaid: that the last time this Council was asked to stand up to Washington it was for her island, and he wrote the answer
 weight: scene
 target: 900
-note: L604, L606, L558, L562; G1 Q17. ʻĪʻī as the delegate who reads is PROPOSED (he led the mission of 1854 and measured the two staffs, chapter 30). The sentence itself is for Stage 3; it is not quoted from canon, which has none. She sits behind the delegation and does not speak. The child is "his son" at most and unnamed here: the naming is `the-nursery`'s. Kiyoshi guard: never "first son" (1.1.5 brief, Q18). The note with a date is PROPOSED (L606: Washington threatens retaliation); it rhymes with the French paper of 1849 (chapter 27), and only the two of them hear it. Kalama Island is not named here. The reader of chapter 31 may think of it when the note is read, and Elias does not until the sentence is.
+note: L604, L606, L558, L562; G1 Q17. ʻĪʻī as the delegate who reads is approved by the author, 26 December 2026 (10:05) (he led the mission of 1854 and measured the two staffs, chapter 30). The sentence itself is for Stage 3; it is not quoted from canon, which has none. She sits behind the delegation and does not speak. The child is "his son" at most and unnamed here: the naming is `the-nursery`'s. Kiyoshi guard: never "first son" (1.1.5 brief, Q18). The note with a date is PROPOSED (L606: Washington threatens retaliation); it rhymes with the French paper of 1849 (chapter 27), and only the two of them hear it. Kalama Island is not named here. The reader of chapter 31 may think of it when the note is read, and Elias does not until the sentence is.
 status: stub
 -->
 

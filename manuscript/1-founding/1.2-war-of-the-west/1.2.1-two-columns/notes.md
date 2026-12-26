@@ -51,4 +51,6 @@ The outline review (a separate reader, 22:40) found fifteen points; all are answ
 
 **09:57, the author:** the loss of Kalama Island "should be the foundation upon which this entire section builds." Done: `brief.md` §1; chapters 32, 33, 35, 36, 37; Chr1's question and papers.
 
-**Resume here:** G2. Still open: Chr1's new question, Sherman's question about the islands, D1 (ʻĪʻī reads the sentence), D5 (the invented papers' wording), D6 (the lengths).
+**10:05, the author:** "Yes to all the recommendations. You can mark them down as such and then hold before locking." Recorded in `brief.md` §12.
+
+**Resume here:** on hold. All G2 decisions are approved; G2 itself is **not locked**. Wait for the author's word before locking it or starting Stage 3.
