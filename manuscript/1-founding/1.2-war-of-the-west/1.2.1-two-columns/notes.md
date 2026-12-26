@@ -100,4 +100,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **13:51, the author, on chapter 32: the comparison with an invented person** ("like someone who has …", "the faces of people who have …", "as if somebody might …") is becoming a tic. Three were in one scene, and all three are out. In their place: say it straight, or give the thing to an object. Victoria now has the paper's leather case across her knees, which Elias carried up from the wharf himself; it is the case her hand lies flat on in chapter 35. In the chapters to come, one a chapter at most.
 
+**14:49, the author, on `the-nursery`:** after "What have you now", the state of the army was missing, which bears on Washoe more than the hulls do. Added: he could hold Washoe, and she knows it; they will come by sea.
+
 **Resume here:** the author's notes on chapter 33, then chapter 34.

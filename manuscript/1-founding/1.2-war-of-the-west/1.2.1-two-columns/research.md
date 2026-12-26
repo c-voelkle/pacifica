@@ -74,7 +74,8 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 - **The name** is *Ka lani moku*. How he says it wrong: see R9.
 - **The French list of wrongs:** Tromelin's ten demands and the fort, August 1849 [C: L405; chapter 27].
 - **The fleet:** three older steam warships in service, and two new hulls building [C: brief §12; the model's *Navy plan*].
-- **States:** *two hulls*; Midway, Palmyra.
+- **The army** (author, 26 December 2026, 14:49: more germane to Washoe than the hulls). About 20,000 regulars and 90,000 trained reservists by 1861 [C, MODEL: CR-067 B1; `approved_change_index.md`], under the Defense Law of 1855; for August 1860 the page says *twenty thousand* and *four times as many*. *Hist.:* the whole United States Army had about 16,000 men in 1860, in small posts [G: general histories; no source opened]. So on land he can hold what he has taken, and the danger is at sea.
+- **States:** *twenty thousand*; *four times as many*; *sixteen thousand*; *two hulls*; Midway, Palmyra.
 
 ### 33 · The Works
 

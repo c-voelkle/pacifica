@@ -99,7 +99,7 @@ where: the Thornes' house, Monterey, the same night
 present: CT-ELIAS, CT-KAIULANI, CT-LOST-SON
 mentioned: CT-ALEXANDER, CT-WYLLIE
 turn: She asks him to give again the advice he gave about her island, and he does, not knowing whether it works.
-synopsis: Elias comes into the nursery with the article in his hand and does not pretend that nothing has happened. She says that he never asked her how the kingdom would vote, and he sees that he did not. They argue low, so as not to wake the child. Victoria says that he told her brother a rock was not worth a quarrel with Washington, and that he told her afterwards, in the rain, that it was the right advice and he would give it again. So give it. Elias says that they did give up Kalama, and it bought one winter: then it was Midway, and then Palmyra. If they give up Washoe it will be the Bay. She asks what he has now that he did not have then, and he tells her, and it is more than she knew: guns for the Bay, and iron going on to two hulls. None of it could keep the sea off Honolulu yet. Then he must give them no reason to come before it can, she says. She says that the French came with a list of wrongs, and that five hundred men over a line is a list. They will bring the men home and take property and passage for it. He asks what happens if the Americans come anyway, and she does not know.
+synopsis: Elias comes into the nursery with the article in his hand and does not pretend that nothing has happened. She says that he never asked her how the kingdom would vote, and he sees that he did not. They argue low, so as not to wake the child. Victoria says that he told her brother a rock was not worth a quarrel with Washington, and that he told her afterwards, in the rain, that it was the right advice and he would give it again. So give it. Elias says that they did give up Kalama, and it bought one winter: then it was Midway, and then Palmyra. If they give up Washoe it will be the Bay. She asks what he has now that he did not have then, and he tells her, and it is more than she knew: an army larger than Washington's, which could hold Washoe; guns for the Bay, and iron going on to two hulls. None of it could keep the sea off Honolulu yet. Then he must give them no reason to come before it can, she says. She says that the French came with a list of wrongs, and that five hundred men over a line is a list. They will bring the men home and take property and passage for it. He asks what happens if the Americans come anyway, and she does not know.
 reveals: character: they are on the same side and afraid of the same thing, and this is how they talk about it
 build: Enters on the lamp being turned down so as not to wake him, and her moving her feet along the bed to make room for him. Particulars: the word *rock*, which she uses first; the name, Kalanimoku, said wrong and mended, and said wrong again; the dollar, and where the kingdom's others go; the child's hand shut on his thumb and not to be got out of it. Stops on his question, with nobody answering it: he has come down beside her with his thumb still held, and her head is against his shoulder.
 unsaid: the promise in the rain; neither names it, and each notices that the other has not
@@ -151,7 +151,13 @@ It was his word. He had struck it out of the letter, and it had got to Honolulu 
 
 "What have you now," she said, "that you had not then?"
 
-So he told her. The guns for the Bay were landed, and were waiting for their carriages. And there were two hulls building that stood in the estimates as steamers, and so they were, and since June there had been iron going on to them, in plates, from the rail to below the water. She had not known about the iron. He saw her take it in and put it somewhere. "That's where your dollars went," he said.
+So he told her. There were twenty thousand men with the colors, and four times as many who had served their time and gone home to their farms, and Sherman had been round them all and put it in print that they could march. Washington had sixteen thousand in the whole of its army, strung out in little posts from Florida to the Columbia.
+
+"I could hold Washoe," said Elias.
+
+"I know that you could," said Victoria. "They will not come to you over the mountains. They will come by sea."
+
+He told her about that too. The guns for the Bay were landed, and were waiting for their carriages. And there were two hulls building that stood in the estimates as steamers, and so they were, and since June there had been iron going on to them, in plates, from the rail to below the water. She had not known about the iron. He saw her take it in and put it somewhere. "That's where your dollars went," he said.
 
 "And if they came tomorrow to Honolulu? Could your two ships keep them off?"
 
