@@ -13,12 +13,12 @@ draft = "stub"
 where: Charleston harbor; Richardson's Bay, Sausalito; Washington; San Francisco
 present: CT-CHRONICLER
 mentioned: CT-ABRAHAM-LINCOLN, William Seward, CT-ELIAS, CT-VALLEJO, Robert Anderson
-turn: The method that made the Republic's case against Lincoln, applied to him once more, makes most of his case for him.
+turn: The method that made the Republic's case against Lincoln, applied to him once more, makes a good part of his case for him.
 synopsis: A San Francisco paper prints two passages from Lincoln side by side, thirteen years apart, and says nothing. The Chronicler tries the same with two storehouses. To the one in Charleston harbor Lincoln sent ships. To the one in Richardson's Bay he sent none, and when it was sealed he protested and sent nothing. The storekeeper's inventory at Sausalito shows beef for a year. And one stood on soil the Union claimed, and the other on a privilege in somebody else's harbor. The Chronicler grants both differences.
 reveals: alternate history: the Union has a storehouse in the Republic's harbor, and lets it go with a protest
 cites: the page of two columns, March 1861; the speech of 12 January 1848; the first inaugural; the Sumter order of 29 March; the orders to the Pacific squadron; the Sausalito storekeeper's inventory; Lincoln's message of 4 July
 build: Enters on the page, both columns given, with nothing between them. Particulars: the page; the inventory's barrels of beef; the seal on the door in June. Stops on Lincoln's own answer about the bread.
-unsaid: that he chose his war, or that he did not
+unsaid: that he wanted the war, or that he did not
 weight: set-piece
 target: 600
 note: Chr5, forensic. L627, L652; CR-068 K14, K15, M8, A6; G1 Q3, Q10. The two passages are real and are quoted (short). The answer about bread is in the message as history has it. The invented passage of the message is not quoted. The verdict: the contrast suggests that Sumter was a choice, and does not prove that he wanted a war.

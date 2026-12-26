@@ -2149,7 +2149,7 @@ says = "The war began with two girls hidden in a trader's cellar. Of the dead sh
 omits = "Any number."
 credibility = "written twenty years on and to persuade; on how it began, the nearest witness there is"
 held = "the printed book"
-differs = "The volunteers who came were Pacifican. Not quoted in our world's words. Stage 3 checks what she says against the edition of 1883."
+differs = "The volunteers who came were Pacifican. Her phrase for the dead is quoted as in the edition of 1883 (author, 26 December 2026, 11:18); nothing else is."
 canon = ["L604"]
 
 [[doc]]
@@ -2162,7 +2162,7 @@ date = "1854"
 creator = "the Superintendency, for the school"
 audience = "men in Europe who had been refused elsewhere, and whoever was asked to forward it to them"
 agenda = "to get teachers the Republic could not otherwise have paid for"
-says = "A salary; two paid assistants, whom the professor chooses; citizenship on appointment, with no question about religion or birth."
+says = "A salary; two paid assistants, whom the professor chooses; citizenship on appointment, with no question about religion or birth. Signed by the Superintendent."
 omits = "The wind."
 credibility = "the instrument itself; the men who took it up held the Republic to it"
 held = "the Polytechnic's papers"
@@ -2392,7 +2392,7 @@ date = "1861-05"
 creator = "the clerk of the joint sitting"
 audience = "the law"
 agenda = "to record what was moved"
-says = "Señor Alvarado heard as a former governor; that he asked to have it put down that he was a bankrupt; the President's answer; no motion made."
+says = "Señor Alvarado heard as a former governor; that he asked to have it put down that he was a bankrupt, with a blot after the word; the President's answer under three heads; no motion made on the condition."
 omits = "The length of the silence."
 credibility = "exact on what was moved, and useless on anything else"
 held = "the state's archives, Sacramento"
@@ -2412,7 +2412,7 @@ date = "1861-05"
 creator = "a reporter in the gallery"
 audience = "its subscribers"
 agenda = "to fill a column"
-says = "The speech at length; then that nobody rose for four minutes by the gallery clock."
+says = "The speech at length, and that the speaker was ill and quite sober; then that nobody rose for four minutes by the gallery clock."
 omits = "Who looked at whom."
 credibility = "he had no side, and a clock"
 held = "the paper's bound run"
@@ -2566,6 +2566,76 @@ note = "The bread passage checked against the American Presidency Project, 25 De
 [[doc.quote]]
 text = "the giving of bread to the few brave and hungry men of the garrison"
 first = "approved 26 December 2026 (10:05); 37-two-columns.md, the-two-sumters"
+
+[[doc]]
+id = "honolulu-shipping-1858"
+title = "the shipping column of the Honolulu paper, May to October 1858"
+aliases = ["the Honolulu shipping column"]
+kind = "periodical"
+standing = "analogue"
+date = "1858"
+creator = "the *Pacific Commercial Advertiser*"
+audience = "merchants and captains"
+agenda = "to say what had come in and gone out"
+says = "The *Kalama* sails in June; the island is proclaimed the king's in July; in the autumn a line that the claim is withdrawn."
+omits = "Who had advised it."
+credibility = "workaday"
+held = "the paper's bound run"
+differs = "CR-075 I-B1 sets this column as a page of its own."
+canon = ["L579", "CR-075 F5.2"]
+note = "PROPOSED at Stage 3 on the referee's finding, 26 December 2026; for the author."
+
+[[doc]]
+id = "morgan-county-resolution-1848"
+title = "the Morgan County meeting's resolution of 1848"
+aliases = ["the resolution of 1848"]
+kind = "periodical"
+standing = "analogue"
+date = "1848"
+creator = "a Democratic meeting in Lincoln's district"
+audience = "the district"
+agenda = "to see that he had one term"
+says = "That he will be known there only as the Ranchero Spotty of one term."
+omits = "His votes for supplies."
+credibility = "a party meeting; it shows the name's age and nothing else"
+held = "the Illinois papers of 1848"
+differs = "In our world the phrase is real (Burlingame)."
+canon = ["CR-068 K3"]
+note = "PROPOSED at Stage 3 on the referee's finding, 26 December 2026; for the author."
+
+[[doc]]
+id = "republican-speech-1860"
+title = "a Republican speech at Peoria, 1860"
+aliases = ["a Republican speech of 1860"]
+kind = "speech"
+standing = "in-world"
+date = "1860-10"
+creator = "a party speaker, reported by a party paper"
+audience = "farmers who had heard the name"
+agenda = "to turn the joke round"
+says = "That the South lost the coast, because it would sooner see California foreign than free."
+omits = "That Lincoln had asked for the spot before California left."
+credibility = "a stump speech"
+held = "a Peoria paper's bound run"
+canon = ["CR-068 K11"]
+note = "PROPOSED at Stage 3 on the referee's finding, 26 December 2026; for the author."
+
+[[doc]]
+id = "lincoln-protest-sausalito-1861"
+title = "the American protest over Sausalito, summer 1861"
+aliases = ["the protest over the storehouse"]
+kind = "letter"
+standing = "in-world"
+date = "1861-07"
+creator = "the State Department, for the President"
+audience = "the Protector"
+agenda = "to give nothing up, and to send nothing"
+says = "The United States protests the sealing of its storehouse and reserves its rights."
+omits = "Any ship."
+credibility = "a form of words, and meant as one"
+held = "the Confederation's foreign papers"
+canon = ["CR-068 K15"]
+note = "PROPOSED at Stage 3 on the referee's finding, 26 December 2026; for the author."
 
 [[silence]]
 id = "paiute-dead-1860"

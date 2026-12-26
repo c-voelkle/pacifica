@@ -14,7 +14,7 @@ where: Ottawa and Chicago, Illinois; Carson Valley; Washington; San Francisco
 present: CT-CHRONICLER
 mentioned: CT-ABRAHAM-LINCOLN, Stephen Douglas, Edward Baker, CT-HENRY-HALLECK, CT-SHERMAN, CT-ELIAS
 turn: The man the papers mocked for losing California is President, and his first word to it is an old friend.
-synopsis: In December 1847 Lincoln asked a President to show him the spot, and by the next summer he was *Ranchero Spotty* at home. Douglas used it in 1858, and in 1860, with Pacifican volunteers in Washoe, the papers brought it back. The Chronicler shows why it did him no harm where he needed votes, and how the troops came home under the Carson Convention before the poll. The South left. Lincoln sent Edward Baker to Monterey, and in May Halleck took the steamer the other way and Sherman saw him aboard.
+synopsis: In December 1847 Lincoln asked a President to show him the spot, and by the next summer he was *Ranchero Spotty* at home. Douglas used the charge in 1858, and in 1860, with Pacifican volunteers in Washoe, the papers brought it back. The Chronicler shows why it did him no harm where he needed votes, and how the troops came home under the Carson Convention before the poll. The South left. Lincoln sent Edward Baker to Monterey, and in May Halleck took the steamer the other way and Sherman saw him aboard.
 reveals: alternate history: the lost coast becomes a Republican exhibit against the Slave Power
 cites: Lincoln's spot resolutions of December 1847; the printed debates of 1858; a campaign sheet of 1860; the Carson Convention; Lincoln's note to Baker; Sherman's letter to his brother, May 1861
 build: Enters on the woodcut in the campaign sheet, a long man in a sombrero hunting for a spot with a lantern. Particulars: the woodcut; the date of the Convention set beside the date of the poll; Sherman's one line on Halleck. Stops at the rail of the steamer, with neither man having asked.
@@ -46,11 +46,11 @@ status: stub
 where: the two houses, Sacramento
 present: CT-CHRONICLER
 mentioned: CT-ALVARADO, CT-VALLEJO, CT-ELIAS, Solon, Pisistratus
-turn: The houses are warned by a man with every reason to be discounted, and they let the warning go by without discounting him.
-synopsis: Vallejo will not sign California's assent alone, and in the last days of May he asks the houses. Alvarado comes up from San Pablo, ill and sober, and names his own bankruptcy before anyone else can. He says what Solon said, and asks for one condition: that the Protector come and ask in person before any renewal. Vallejo answers him with the dead sailor. The Chronicler sets the journal beside a newspaper's account of the same hour and finds that the journal leaves out the silence.
-reveals: institutions: a power given in an emergency is kept by the givers' not asking for it back
+turn: The houses are warned by a man with every reason to be discounted, and they let the warning go by; no paper says that they discounted him.
+synopsis: Vallejo will not sign California's assent alone, and in the last days of May he asks the houses. Alvarado comes up from San Pablo, ill and sober, and names his own bankruptcy before anyone else can. He says what Solon said, and asks for one condition: that the Protector come and ask in person before any renewal. Vallejo gives him three answers, and the dead sailor is the first. The Chronicler sets the journal beside a newspaper's account of the same hour and finds that the journal leaves out the silence.
+reveals: institutions: a power given in an emergency has a term, and who asks at the end of it is left open
 cites: the journal of the houses, May 1861; the Sacramento paper's report of the same sitting; Vallejo's instrument of assent
-build: Enters on Alvarado asking the clerk to put down that he is a bankrupt. Particulars: the clerk's hesitation, a blot in the journal; the length of the silence, which only the newspaper gives; Vallejo's signature. Stops on the entry that no motion was made.
+build: Enters on Alvarado asking the clerk to put down that he is a bankrupt. Particulars: the clerk's hesitation, a blot in the journal; the length of the silence, which only the newspaper gives; Vallejo's signature. Stops on the entry that no motion was made on the condition.
 unsaid: that Alvarado was right
 weight: scene
 target: 500

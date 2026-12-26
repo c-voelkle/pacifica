@@ -158,9 +158,9 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 
 **`the-two-sumters`** (Chronicler, 600)
 1. **1848:** "Any people anywhere, being inclined and having the power, have the right to rise up, and shake off the existing government, and form a new one that suits them better" [S: Burlingame; `CR-068-sources.md`].
-2. **1861:** "I hold, that in contemplation of universal law, and of the Constitution, the Union of these States is perpetual" [`CR-068-sources.md`, no. 32, checked].
+2. **1861:** "I hold that in contemplation of universal law and of the Constitution the Union of these States is perpetual" [finding aid, checked 25 December].
 3. **The Sumter order,** 29 March: "an expedition, to move by sea, be got ready to sail as early as the 6th of April next" [S: Masters, pp. 394–395]. The order names no place.
-4. **The bread:** he told Charleston beforehand that he was sending food and not troops [S: Burlingame]. The message's sentence about it is in Basler vol. 4, which is not in the library [V: the exact words].
+4. **The bread:** he told Charleston beforehand that he was sending food and not troops [S: Burlingame]. The message's words, "the giving of bread to the few brave and hungry men of the garrison", were checked on 25 December against the American Presidency Project (finding aid, `lincoln-message-july-1861`).
 - **States:** thirteen years; a year's beef.
 
 **`the-objects`** (set piece): canon's (CR-075 Part C). Eighteen members, nine from each side; on the fourth object two of Hawaii's hands stay down.
@@ -178,12 +178,12 @@ Pinned in `whereabouts.toml` (1.2.1 block).
 The papers, their collision, the place where the words linger and the limit are on the cards (`chronicler.toml`). What the reading adds:
 
 - **Chr1, `the-line`.** Hays writes to be paid, so his number is large and has no source. Winnemucca writes to be believed by Boston, so she gives the cause exactly and the loss without a count. He doesn't ask which of them is right. He sets *a large number* beside *a few precious ones* and sees that they may be the same people. **Not to conclude:** that silver explains the order. It came after the ore, and that is all the dates show.
-- **Chr2, `how-they-knew-the-name`.** The chair's terms are a recruiting paper, and leave out the wind. The notice from Freiberg is a rival's, which is why it counts. **Not to conclude:** that printing the report of 1853 was meant to win Freiberg. In 1853 nobody was thinking of it.
+- **Chr2, `how-they-knew-the-name`.** The chair's terms are a recruiting paper, and leave out the wind. The notice comes from the academy of Zeuner's own teacher, so the reviewer is half a friend; it counts because he tried the engine. **Not to conclude:** that printing the report of 1853 was meant to win Freiberg. In 1853 nobody was thinking of it.
 - **Chr3, `ranchero-spotty`.** The campaign sheet and the Republican speakers use the same resolutions to opposite ends. The losing side has a reason: a coast had been lost, and he had said that the war for it was wrong. **Not to conclude:** that he was elected because of California. Pennsylvania and Indiana voted on the tariff and the territories [C: K11].
-- **Chr4, `the-bankrupt`.** The journal is a clerk's and records acts; a silence is not an act. The reporter is paid by the column and has room for one. **Not to conclude:** that the houses were cowed. The sailor was a good answer, and the passage must let him be one.
+- **Chr4, `the-bankrupt`.** The journal is a clerk's and records acts; a silence is not an act. The reporter is paid by the column and has room for one. **Not to conclude:** that the houses were cowed. Vallejo's three answers were good ones, and the passage must let them be.
 - **Chr5, `the-two-sumters`.** The page of March is an advocate's, and its owner sat at Monterey. The Chronicler borrows the method and has to grant what it leaves out: whose soil it was, and who was hungry. **Not to conclude:** that he wanted the war.
 
-A separate referee checks these against Schrag's four errors before the drafting begins (PROCEDURE.md, Stage 3).
+A separate referee checked these against Schrag's four errors on 26 December 2026 and asked for a fix in each; the cards, the stubs and this section carry them.
 
 ## 4. Decisions before drafting
 
@@ -212,4 +212,4 @@ A separate referee checks these against Schrag's four errors before the drafting
 
 **No conflict, recorded:** the ages; the weekdays; *seven states gone* at Carquinez on 23 April (Virginia seceded on the 17th, and nobody there can know it); the six sloops; Sumter's news on 24 April; Deidesheimer's timbering in the fall of 1860.
 
-**Not found** [V]: the breaking weight of iron rope in 1861 (Hallidie's own catalogue is online at UC San Diego, but the site would not serve it to me); the tide on 23 April; the exact sentence about bread in the message of 4 July.
+**Not found** [V]: the breaking weight of iron rope in 1861 (Hallidie's own catalogue is online at UC San Diego, but the site would not serve it to me); the tide on 23 April.
