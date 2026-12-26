@@ -104,4 +104,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **Ch. 33, for `supper` (ch. 34):** Zeuner now tells Elias to come early and see first where Genth's assistant sits. The supper's seating must agree with that.
 
+**Ch. 33, 16:33-16:59, the author:** the boy's win was unearned and the place thin. Five suggestions accepted (redwood; Zeuner's warning before the bet; the boy's figures; the card; the pineapple). **Open in the Doc:** the boat's wash and the plank; and the Dresden line, which is wrong history (pineapple houses were common on estates by then: Klose, Silesia, over 100; Schwerin 1818 and 1832), with a replacement suggested.
+
 **Resume here:** the author's notes on chapter 33, then chapter 34.

@@ -30,9 +30,9 @@ status: reviewed
 
 "On whom. You may choose between two. I have a little on each of them myself, so that nobody can accuse me of an opinion." The professor of engineering was thirty-two, and he had his cuffs turned back and a joiner's pencil behind his ear, for he had been a joiner before he was anything else. "Good morning, Chancellor."
 
-Elias had left Monterey on Sunday, with his son going round the parlor on his feet, holding on to the chairs, and that morning he had come up from the city by the early boat to get a date out of John Ericsson. At the landing they had told him that the captain was down at his ring and not to be spoken to before noon, and he had followed the noise up here instead. Every sash on the strait side of the testing floor was up. The wind came in at one wall and went out at the other, and whatever was made of paper in between had a lump of iron on top of it. There were twenty people or so in there, most of them young, and none of them had left off talking.
+Elias had left Monterey on Sunday, with his son going round the parlor on his feet, holding on to the chairs, and that morning he had come up from the city by the early boat to get a date out of John Ericsson. At the landing they had told him that the captain was down at his ring and not to be spoken to before noon, and he had followed the noise up here instead. Every sash on the strait side of the testing floor was up. The place was built of redwood, floor and walls and roof, and the sun was on it, and it smelled of that and of hot oil. The wind came in at one wall with the salt on it and went out at the other, and whatever was made of paper in between had a lump of iron on top of it. There were twenty people or so in there, most of them young, and none of them had left off talking.
 
-"They are sisters," said Zeuner. In the middle of the floor two small engines were bolted down side by side. One of them was running, and the other had the lid off her steam chest and her insides showing. "They will turn your guns for you, at the Bay. There is a plate in there which lets the steam in and shuts it out, and the whole of an engine's temper is in the when. That one has been set by Captain Ericsson's foreman, who has done it for twenty-six years by ear. This one is for the boy. He heard an engine run for the first time last Tuesday, and on Wednesday he bent it. The one that pulls alike at both ends has won."
+"They are sisters," said Zeuner. In the middle of the floor two small engines were bolted down side by side. One of them was running, and the other had the lid off her steam chest and her insides showing. "They will turn your guns for you, at the Bay. There is a plate in there which lets the steam in and shuts it out, and the whole of an engine's temper is in the when. That one has been set by Captain Ericsson's foreman, who has done it for twenty-six years by ear. This one is for the boy. He heard an engine run for the first time last Tuesday, and on Wednesday he bent it. Since then he has had that lid off every day, Sunday also. He has no ear, and he will tell you so. He has a drawing, which is mine, and a rule. I say this before you pay, so that you cannot tell me afterward that I did not. The one that pulls alike at both ends has won."
 
 The foreman had put the blade of a long screwdriver to the running engine's side and taken the handle between his teeth, and he was listening to her through his jaw, with his eyes shut. There were two beats to every turn, and one was a hair longer than the other, or Elias thought that it was. The foreman held up a finger, and she was stopped. He gave something on her shaft a tap that would not have cracked an egg, and the finger went round, and she was let go again.
 
@@ -58,6 +58,8 @@ The boy was on his knees, with a drawing in front of him that had a bolt on it. 
 
 "It is drawn as large as life," said Zeuner. "So he need not do any arithmetic. He needs a clean thumb."
 
+The boy got up, and put his shoulder to the flywheel, and brought the crank round by hand to the other end of its stroke, and knelt down and measured there as well. It was out by the thickness of two playing cards. He wrote that on a sheet of paper beside the drawing. The sheet was nearly full. It began on Thursday, and the first of the figures were out by the width of a finger, and from there they came down, line after line, all in the same round hand. He halved the two cards on his rule, and bent to the iron again.
+
 "What do they call you?" said Elias.
 
 "Rafael Soberanes, sir." He was fourteen or so, and he did not look round, because he had the length in his thumb.
@@ -74,13 +76,21 @@ Nobody was talking now. Zeuner took the foreman's two, laid one face down upon t
 
 The foreman took the slips out of Zeuner's hand, and stood with his back to the wind and looked at them for a good while. Then he crossed to the other engine. He put the blade to her side and the handle in his teeth, and shut his eyes, and the boy, who had not got up yet, looked up at him with his mouth open.
 
-"She sounds wrong," said the foreman.
+"How much did you move her, that last time?" said the foreman, round the handle.
+
+"A card, sir."
+
+"I'd never have heard a card." He went on listening. "She sounds wrong," he said.
 
 "She is right," said Zeuner.
 
 "I can see she's right." He listened to her a little longer. "So that's what it sounds like," he said.
 
 "I have made forty cents," said Zeuner.
+
+There was a pineapple on the bench under the sashes, off yesterday's Honolulu boat. He took the top off it with a joiner's chisel, and gave the first slice to the boy, and the second to the foreman, and the third to Elias. "In Dresden the king had one every summer, under glass," he said, "and the newspaper told us how it was." He ate his own leaning out over the sill, with his eyes shut. "The newspaper did not know."
+
+Elias ate his beside him. It was the first time that he had stood still since the landing. The juice ran down to his elbow, and the wind dried it there. Below them the strait was all white tops, with a hay scow beating up through it, and the hills on the far side were green yet, and orange with poppies down to the rocks. Between one groan of the beam and the next he could hear the water working in among the piles.
 
 Elias had lost five dollars, and it was the man at the mill that he was thinking about, lying in his bed and hearing the stamps go. Down at the end the beam had been groaning for some time on one low note. It was a long while since Hallidie had said eleven, and he was still hanging weights.
 
