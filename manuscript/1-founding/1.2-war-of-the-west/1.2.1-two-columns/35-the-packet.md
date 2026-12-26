@@ -22,22 +22,22 @@ unsaid: that either of them was wrong to go or to stay
 weight: scene
 target: 650
 note: Chr3. L608, L610, L627; CR-068 K9–K13; CR-064; G1 Q14. It closes Washoe. Douglas's added words are paraphrased only (CR-068 K9). One errand: the nickname, from the first paragraph to the last. The secession winter is one sentence, and so is Sumter. About a third of the passage is the rail, so that Halleck's steamer going out cuts to Victoria's coming in (review forwarded by the author, 26 December 2026, 11:52).
-status: drafted
+status: reviewed
 -->
 
 The man in the woodcut has got hold of a lantern, and is bending down with it to look at a map. He is a good deal too long for the block. Somebody in southern Illinois who had never seen a sombrero has cut him one, about the size of a washtub, and there is a piece torn off the map on the left-hand side. "HAVE YOU SEEN THE SPOT?" says the sheet, which is from September of 1860. "IT WAS HERE IN '46."
 
-*Spot* was Lincoln's own word. He had stood up in Congress at the end of 1847, a new man, in the middle of a war, and asked the President in eight questions to show him the spot where it began, and his neighbors in Morgan County met and resolved that he would be known there from now on as the Ranchero Spotty of one term. Then the war was over and California was not in the Union, and he went home and practiced law, and the name was there whenever anybody wanted it. Douglas wanted it in 1858. By the summer of 1860 there were five hundred Californians across the line in Washoe, and every Democratic paper in the West had the same question, which was a fair one: would the man who had called the last war with that country unconstitutional fight the next?
+*Spot* was Abraham Lincoln's own word. He had stood up in Congress at the end of 1847, a new man, in the middle of a war, and asked the President in eight questions to show him the spot where it began, and his neighbors in Morgan County met and resolved that he would be known there from now on as the Ranchero Spotty of one term. Then the war was over and California was not in the Union, and he went home and practiced law, and the name was there whenever anybody wanted it. Stephen Douglas had the vote out again in 1858, when the two of them were after the same seat in the Senate. By the summer of 1860 there were five hundred Californians across the line in Washoe, and every Democratic paper in the West had the same question, which was a fair one: would the man who had called the last war over that country unconstitutional fight the next?
 
-He referred them to his printed record. His friends had more to say. A Republican told a crowd at Peoria that it was the South that had lost the coast, because it would sooner see California foreign than see it free, and had voted so in the Senate. Some of the votes had been like that. Nobody at Peoria seems to have asked about the others, and the thing went round from one county to the next until people were rather proud of him for having seen it coming. The sheet with the lantern was printed for the counties along the Ohio, which would not have voted for him in any hat.
+He referred them to his printed record. His friends had more to say. A Republican told a crowd at Peoria that it was the South that had lost the coast, because it would sooner see California foreign than see it free, and had voted so in the Senate. Some of the votes had been like that. The Republican did not go into the others, and the thing went round from one county to the next until people were rather proud of him for having seen it coming. The sheet with the lantern was printed for the counties along the Ohio, which would not have voted for him in any hat.
 
-At Carson, that October, the Republic agreed to go home. Washoe was American. Whoever had dug there might keep what he had, and there would be a road to bring it out by, and the Democrats said that they had frightened Pacifica off, and the Republicans that it ought never to have been let in. The poll was on the sixth of November. By the time that the volunteers were back over the summit, the man in the woodcut was going to be President.
+At Carson, that October, Pacifica agreed to go home. Washoe was American. Whoever had dug there might keep what he had, and there would be a road to bring it out by, and the Democrats said that they had frightened Pacifica off, and the Republicans that it ought never to have been let in. The last of the volunteers were over the summit, going west, before the poll, which was on the sixth of November, and which the man in the woodcut won.
 
-Seven states had left the Union before he took the oath, and in April they fired on Fort Sumter. In between he had found a minute for California. It is a short note, and it is to Edward Baker, a lawyer at San Francisco whom he had known since they were both young and poor and in debt, and after whom he had named a son. Baker is to go down to Monterey as minister, and he is to write often. There is not a word about Washoe in it. There isn't one about spots.
+Seven states had left the Union before he took the oath, and in April they fired on Fort Sumter, in the harbor at Charleston. In between he had found time for California. It is a short note, and it is to Edward Baker, a lawyer at San Francisco whom he had known since they were both young and poor and in debt, and after whom he had named a son. Baker is to go down to Monterey as minister, and he is to write often. There is not a word about Washoe in it.
 
-In May another lawyer left San Francisco, by a longer road. Henry Halleck had taken half the old Mexican grants through the Republic's register, for American buyers, and he was president of the railroad to San José. He had also written the book out of which the American army learned its business. In all his years there he had never sworn the Republic's oath, or said that he would, and he had his trunks on the first steamer for Panama after the news of Sumter. No law could have kept him. Nobody at Monterey had looked for one.
+In May another lawyer left San Francisco, by a longer road. Henry Halleck had taken half the old Mexican grants through the Republic's register, for American buyers, and he was president of the railroad to San José. He had also written the book out of which the American army learned its business. In all his years there he had never sworn the Republic's oath, or said that he would, and he had his trunks on the first steamer for Panama after the news of Sumter. The Republic had no law that could have kept him, and Monterey did not ask for one.
 
-William Sherman went down to the wharf with him. The two of them had come out to that coast together in the first place, round the Horn, as lieutenants, in the winter of 'forty-seven, and Sherman had taken the oath ten years after that, and was Inspector General of the army that Halleck knew as much about as anyone living who did not belong to it. He wrote to his brother the senator that week. As a rule he told his brother everything, and more than was good for either of them. "I am sorry to lose the only man here who has read the same books," he says. He had gone on board with him, as far as the rail. "He did not ask me and I did not ask him."
+William Sherman went down to the wharf with him. The two of them had come out to that coast together in the first place, round the Horn, as lieutenants, in the winter of 'forty-seven, and Sherman had taken the oath ten years after that, and was Inspector General of Pacifica's army. Outside of that army there was no one who knew more about it than Halleck. Sherman wrote to his brother the senator that week. As a rule he told his brother everything, and more than was good for either of them. "I am sorry to lose the only man here who has read the same books," he says. He had gone on board with him, as far as the rail. "He did not ask me and I did not ask him."
 
 § under-what-flag · elias · 1861-05
 <!--
@@ -52,14 +52,14 @@ unsaid: that they have now yielded twice, and neither can tell whether it was th
 weight: set-piece
 target: 1000
 note: L637; CR-075 F1.3 (she signs at Honolulu and carries it); the legislature's session is the author's, 26 December 2026 (11:00), one clause; it was already sitting over the kingdom's neutrality when the packet was boarded (R3), since the assent is given by king, council and legislature (chapter 29; CR-108-R11 A4). G1 Q9, Q15; CR-068 M8 (he ordered the two columns in March). By steam both ways (brief §3). The reader sees the one line and no more: eleven letters, January to May 1861, his own copies among them, to a commission house at New Orleans and to one gentleman at Montgomery, who is not named (author, 26 December 2026, 11:18; `research.md` R6). The line is lawful, it is like him, and it is nearly an invitation. It half answers whether he gave the captain his excuse; nobody on the page says *half*. The page is named here and shown whole in `the-two-sumters`. The sailor is Nāone, of Molokaʻi (author, 26 December 2026, 11:18; `research.md` R5; a Hawaiian reader is to confirm the name); naming him amends CR-075 F2.3, which leaves him unnamed. The steamer is one of the navy's three old ships, unnamed on the page (R4). The agent is canon's: "the intelligence has substance, but the officer exceeds his authority" (L637), and the page must be fair about it. The proclamation: CR-068 K16. The law is Washington's guano law (L579). She lands about 25 May, and Vallejo is at Sacramento before the houses about the 29th, so he is not on the wharf. Baker's note of early May is one clause of Elias's. "That is all of those" is exact: he answers about the South, and has known of Kiyoshi since 1859 (1.1.5 brief, Q18). The narration gives no hint and no pause (author, 26 December 2026).
-status: drafted
+status: reviewed
 -->
 
 She said it before she had let go of the rail. Elias had his hand out to help her down, and he thought that it was something she wanted.
 
 "Nāone," said Victoria again. "It is a name. He was from Molokaʻi."
 
-She came down on to the wharf without the hand. The navy had three old steamers, and this was the oldest of them, and she had gone out in it a month ago with the news of Sumter. Behind her two sailors were getting her secretary over the side, green, and without his hat. She had the flat leather case against her chest, with both arms round it, and she had not asked about the boy.
+She came down on to the wharf without the hand. The navy had three old steamers, and this was the oldest of them, and she had gone out in it a month ago with the news of Sumter, to sit down over it with her brother. Behind her two sailors were getting her secretary over the side, green, and without his hat. She had the flat leather case against her chest, with both arms round it, and she had not asked about the boy.
 
 "Who is he?" said Elias.
 
@@ -67,7 +67,7 @@ She came down on to the wharf without the hand. The navy had three old steamers,
 
 She told him there where they stood, with a winch going, and she told it in order. It was the Honolulu packet, a day out, in nobody's water. An American sloop of war had put a shot across her and sent a boat. They wanted one man, a passenger, and they had his name.
 
-"And he was what they said he was," said Victoria. "You will hear that he was in cotton. He had a commission from Mr. Davis sewn in his coat, with a blank in it for a ship. They could have asked us for him. We have had a law about such people since 'fifty-four, and my brother would have put him off the island himself." She stopped until the winch had done. "So they took him, and they took five of ours who had been standing near him. And they told Nāone to leave the wheel. He did not know who they were. He held on to it. They say that he fell."
+"And he was what they said he was," said Victoria. "You will hear that he was in cotton. He had a paper from Montgomery sewn in his coat, and it promised him a commission to take American ships, with a blank for the name of his own. They could have asked us for him. We have had a law about such people since 'fifty-four, and my brother would have put him off the island himself." She stopped until the winch had done. "So they took him, and they took five of ours who had been standing near him. And they told Nāone to leave the wheel. He did not know who they were. He held on to it. They say that he fell."
 
 "What does their captain say?"
 
@@ -77,25 +77,33 @@ She told him there where they stood, with a winch going, and she told it in orde
 
 "I know what we did," said Victoria.
 
+"And the five?"
+
+"He has sent them to the north, to be asked questions."
+
+"And this man," said Elias. "The sailor. Has he got people?"
+
+"Nāone," said Victoria. "He has a mother."
+
 He put out his hand for the case, to carry it, and she did not seem to see that either.
 
-In the office she sat down in his chair, since it was the nearest, and laid the case on his table in front of her and her hand flat on the lid. The secretary had been given a basin, and a bench in the passage.
+The shutters were closed in the office, against the sun, and it was hot. She sat down in his chair, since it was the nearest, and laid the case on his table in front of her and her hand flat on the lid. The secretary had been given a basin, and a bench in the passage.
 
-"It is in there," she said. "My brother had called the houses about the other thing, and they were sitting when the packet came back. A year, by the fourteenth article. They have voted it, and he has signed it, and I have signed it under him."
+"It is in there," she said. "My brother had called the houses about Sumter, and they were sitting when the packet came back. A year, by the fourteenth article. They have voted it, and he has signed it, and I have signed it under him."
 
-"Then there's only Vallejo," said Elias. He had come round the corner of the table. "Baker was in here the first week of the month. He says Lincoln doesn't want a quarrel."
+"Then there's only Vallejo, and the Council," said Elias. He had come round the corner of the table. "Baker was in here the first week of the month. He says Lincoln doesn't want a quarrel."
 
 "Nor did the captain."
 
-Her hand had not moved. There was a white mark across the back of it, from the edge of the case.
+Her hand had not moved. There was a red mark across the back of it, from the edge of the case.
 
 "I want to see what you have written to the South," said Victoria.
 
-He might have asked her which of it. He went over to the press and unlocked it, and moved the estimates, and got them out from behind, and put them down by her other hand. There were eleven of them, and he had tied them up himself. Nobody else had seen them in one place.
+He had not told her that he had written anything. He went over to the press and unlocked it, and moved the estimates, and got them out from behind, and put them down by her other hand. There were eleven of them, and he had tied them up himself. Nobody else had seen them in one place.
 
-She read with the one hand and kept the other where it was. They began in January. There was a commission house at New Orleans that wanted bullion, and did not much mind what it was asked for it. There was a gentleman at Montgomery, who had wanted ships, and then a loan, and then to be called a government, and he wrote beautifully. In among them were Elias's answers, in his own copies. When she had finished with one she put it on her left and made it square with the last. She did not hurry, and she did not say anything, and he stood and read the backs of them. Out in the passage somebody was fetched a glass of water.
+She read with the one hand and kept the other where it was. They began in January. There was a commission house at New Orleans that wanted bullion, and did not much mind the price. There was a gentleman at Montgomery, who had wanted ships, and then a loan, and then to be called a government, and he wrote beautifully. In among them were Elias's answers, in his own copies. When she had finished with one she put it on her left and took up the next. She did not hurry, and she did not say anything, and he stood across from her and read them upside down. Out in the passage somebody was fetched a glass of water.
 
-At the eighth she got to the foot, and went back to the top. It was one of his, from March. He knew which it was from the length. *We cannot send for such a gentleman,* it said. *If one came, we should not ask him his business.*
+At the eighth she got to the foot, and went back to the top. It was one of Elias's, from March, to the gentleman at Montgomery, who had thought of sending out somebody who understood about ships. He knew which it was from the length. *We cannot send for such a gentleman,* it said. *If one came, we should not ask him his business.*
 
 She laid it on the others, face down.
 
@@ -103,13 +111,13 @@ She laid it on the others, face down.
 
 "Yes. It is very well written."
 
-She was looking at the wall, and her thumb had begun to go along the edge of the table, a little at a time, and stop, and go on, and he saw that it was weeks. It was so many to Montgomery, and so many for a man to pack, and so many from there. He had done it himself, just now, on the wharf. It could be made to come out. So could a good many things.
+She was looking at the wall, and her thumb had begun to go along the edge of the table, a little at a time, and stop, and go on, and he saw that it was weeks. It was so many to Montgomery, and so many for a man to pack, and so many from there. He had done it himself, just now, on the wharf, and he had not got it to come out, quite.
 
-"He may never have seen it," said Elias. "They'd have been sending people anyhow."
+"He may never have seen it," said Elias.
 
-"They may," said Victoria, and took up the ninth.
+"No," said Victoria. "He may not," and she took up the ninth.
 
-Under the last one there was half a page of a newspaper. It had two columns on it and no name. She read down the one and then down the other, and then she read them across.
+Under the last one there was half a page of a newspaper. It had two columns on it, both of them Lincoln, thirteen years apart, and no name. She read down the one and then down the other, and then she read them across.
 
 "Whose is this?"
 
@@ -119,7 +127,7 @@ She put it with the rest. "And that is all?"
 
 "That is all of those," he said.
 
-She turned the eighth one over again, so that it lay like the others, and squared the edges with both hands, all eleven, and the page. Then she got a small key out of her sleeve, and unlocked the case.
+She felt down through them for the eighth, and turned it over, so that it lay like the others, and squared the edges with both hands, all eleven, and the page. Then she got a small key out of her sleeve, and unlocked the case.
 
 § the-bankrupt · chronicler · 1861-05
 <!--
@@ -135,18 +143,18 @@ unsaid: that Alvarado was right
 weight: scene
 target: 500
 note: Chr4, forensic. L640; CR-112 D-27, D-36; G1 Q13. Solon's line is paraphrased from the Life. He does not say that the man is dangerous. His son Valentín's death (L662) is 1.2.2's.
-status: drafted
+status: reviewed
 -->
 
-Before anyone else could say it, Alvarado asked the clerk to put down that he was a bankrupt. "Señor Alvarado desires it entered," says the journal of the houses at Sacramento, and then there is a blot. I take it that the clerk had looked up. "Entered," it goes on, with a better pen.
+Before anyone else could say it, Alvarado asked the clerk to put down that he was a bankrupt. "Señor Alvarado desires it entered that he is a bankrupt," says the journal of the houses at Sacramento, and after the word there is a blot. I take it that the clerk had looked up. "Entered," it goes on, with a better pen.
 
-Vallejo need not have asked them at all. What the article wanted was the assent of California's government, and he was its President, and the Council had Honolulu's already, with two names on it. He would not put his own there by himself. In the last days of May he laid the thing before both houses and asked to be advised, and a former governor, who was his nephew, sent in a note to say that he would like to be heard. He had come up from San Pablo by the night boat. He was ill, says the Sacramento paper, "and entirely sober," which it seems to have thought its subscribers would want to know. It was six years since he had spoken in public. In 1855 his notes had been protested, under a rule of his godson's, and he had given up his seat and gone home. The rule was just, he told the houses, and they might take off as much for it from what he was going to say as they thought right.
+Vallejo need not have asked them at all. What the article wanted was the assent of California's government, and he was its President, and the Council had its twelve votes, and Honolulu's assent already, with two names on it. He would not put his own there by himself. In the last days of May he laid the thing before both houses and asked to be advised, and a former governor, who was his nephew, sent in a note to say that he would like to be heard. He had come up from San Pablo by the night boat. He was ill, says the Sacramento paper, "and quite sober," which it seems to have thought its subscribers would want to know. It was six years since he had spoken in public. In 1855 his notes had been protested, under a rule of his godson's, and he had given up his seat and gone home. The rule was just, he told the houses, and they might take off as much for it from what he was going to say as they thought right.
 
-The journal gives that a line, and the reporter in the gallery gives it a column and a half. There was not a man in the room, Alvarado said, who would not think twice by himself about giving any one person what they were all going to give him together. He had it from Solon, who said it at Athens, to people who were voting somebody a bodyguard, and they voted it. He himself had been made governor in 1836, by a few friends and one cannon shot, on account of an emergency. The next year there was another. There was one every year, and he had believed in them all. Nobody ever came and asked him to give it back, and if they had, he said, he would not have known how it was done. So he asked for one thing. Let California's assent run out with the year, unless the Protector came up to Sacramento, and stood where he was standing, and asked for it again.
+The journal gives that a line, and the reporter in the gallery gives it a column and a half. There was not a man in the room, Alvarado said, who would not think twice, by himself, before he gave one man what they were all about to give him together. He had it from Solon, who said it at Athens, to people who were voting somebody a bodyguard, and they voted it, and he was their master with it. He had made himself governor in 1836, with a few friends and one cannon shot, on account of an emergency. The next year there was another. There was one every year, and he had believed in them all. Not one of the men who had given it to him ever asked to have it back, and if they had, he said, he would not have known how it was done. The article let the houses renew the thing by a vote, and they need never see who it was for. So he asked for one thing. Let California's assent run out with the year, unless the Protector came up to Sacramento, and stood where he was standing, and asked for it again.
 
 After that the journal goes straight on to the President's answer. The reporter had a clock opposite him, and he says that for four minutes nobody got up.
 
-Then Vallejo did. A Hawaiian was dead, he said, on the deck of his own ship, under somebody else's flag; and the article gave the renewal to these houses already, and to the houses at Honolulu, who had not asked for anybody to be brought before them; and a condition on California's assent alone would be a condition laid upon Hawaii, by its ally, in the middle of Hawaii's quarrel. Nobody has ever found much wrong with it. What the members said to each other on the stairs, and how many of them had taken the bankrupt at his word and made the deduction, is in neither paper. Vallejo signed. California assents for one year, says the instrument, the houses having been consulted, and so they had been. "On Señor Alvarado's condition," says the journal, "no motion was made."
+Then Vallejo did. A Hawaiian was dead, he said, on the deck of his own ship, and five more were prisoners; and the article gave the renewal to these houses already, and to the houses at Honolulu, who had not asked for anybody to be brought before them; and a condition on California's assent alone would be a condition laid upon Hawaii's ally, in the middle of Hawaii's quarrel. I have never found much wrong with it myself. The reporter did not follow the members out on to the stairs, and I cannot say how many of them had taken the bankrupt at his word, and made the deduction. Vallejo signed. California assents for one year, says the instrument, the houses having been consulted, and so they had been. "On Señor Alvarado's condition," says the journal, "no motion was made."
 
 § the-letter · elias · 1861-06
 <!--
@@ -162,25 +170,25 @@ weight: scene
 target: 450
 plants: ask-in-person
 note: L640; CR-112. 1 June 1861 was a Saturday, so his first working day is Monday the third. What he does with the counsel in 1862 is not foreshadowed. The letter's words are Stage 4's to propose, one or two sentences on the page. It is a godfather's: no argument from Sacramento comes back, no Solon, no article, no condition. The one counsel is all that the two have in common (review forwarded by the author, 26 December 2026, 11:52). Castro is dead and Quiroz has gone: no other man calls him *ahijado* (Martina lives until 1875, L1064).
-status: drafted
+status: reviewed
 -->
 
-A requisition for coal came down on top of it, and Elias had got as far as *Ahijado*.
+*Ahijado,* it said, and a requisition for coal came down on top of it.
 
 "From the Navy Board, sir," said the messenger, and saluted. He thought about it, and saluted again. It was Monday, and there had been a Protector since Saturday, and nobody had laid down how many he was to get.
 
-Elias signed for the coal. When he lifted it off there was a thumb on the margin of the letter, in ink, and it was his. *Ahijado*. There had been a time when half the coast had called him that, for a joke, and there was one man left who was entitled to. It was the first that he had had from San Pablo in six years. He would have known the hand anywhere. It had been the best in the country, small and very quick, a government secretary's, and it had got large. There were five or six words to the line, and the lines went downhill.
+Elias signed for the coal. When he lifted it off there was a thumbprint on the margin of the letter, in ink, and it was his. *Ahijado*. Godson. There had been a time when half the coast had called him that, for a joke, and there was one man left who was entitled to. It was the first that he had had from San Pablo in six years. He would have known the hand anywhere. It had been the best in the country, small and very quick, a government secretary's, and it had got large. There were five or six words to the line, and the lines went downhill.
 
-He was to forgive the paper. The vines had come right over the arbor, and it was dark in the house at noon, and Martina sent him her blessing and a cheese, but the cheese had met with some of the family on the road. Valentín had been put up on the gray mare, and had ridden her round the yard by himself, and could not be got down.
+He was to forgive the paper. The vines had come right over the arbor, and it was dark in the house at noon, and Martina sent him her blessing and a cheese, but the cheese had met with some of the family before it got as far as the gate. Valentín, who was seven, had been put up on the gray mare, and had ridden her round the yard by himself, and could not be got down. He did not say that he had been up to Sacramento, or what for.
 
-"Three of these," said Marcus Vance. He had them under his arm, for the batteries, and he laid them in front of Elias one after another, and held each by the corner until it was signed, because the wind was getting in. Elias wrote his name. He had been told on Saturday what he was to write after it, and he remembered at the second one, and went back and put it on the first. Marcus blotted them. He had seen what was underneath, and he took his papers to the door, and somebody was waiting for him there with more.
+"Three of these," said Marcus Vance. He had them under his arm, for the batteries, and he laid them in front of Elias one after another, and held each by the corner until it was signed, because the wind was getting in off the bay. Elias wrote his name. He had been told what he was to write after it now, and he remembered at the second one, and went back and put it on the first. Marcus blotted them. He had seen what was underneath, and he took his papers to the door, and somebody was waiting for him there with more.
 
-There was not very much left. He asked after the boy, who must be walking. Then there was a space, as if he had put down the pen and gone out to look at something, and the line that came after it was straighter than the rest.
+There was not very much left. He asked after Elias's boy, who must be walking. Then there was a space, as if he had put down the pen and gone out to look at something, and the line that came after it was straighter than the rest.
 
 *When the year is out, do not send for it. Go to them yourself, in their own house, and let them look at your face while they make up their minds.*
 
-That was all that it said about that. There was a *God keep you*, and the name, with the whole of the flourish. Elias turned the sheet over. He turned it back again, and read down to the mare.
+There was a *God keep you*, and the name, which had always been large. Elias went back to the top, and read down as far as the mare.
 
 Boots had stopped outside. There were four or five pairs of them, by the sound, and a cough. Marcus had put his head round the door, and he looked at Elias, and at the letter, and at whoever it was that was behind him in the passage.
 
-"It can wait," he said.
+"It can wait," said Marcus.
