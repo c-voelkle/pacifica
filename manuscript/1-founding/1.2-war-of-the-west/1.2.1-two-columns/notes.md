@@ -49,4 +49,6 @@ The outline review (a separate reader, 22:40) found fifteen points; all are answ
 
 **26 December 2026, 09:52, the author, on Claude's review of `5bb7504`:** all fixes agreed except the first. "The arc hasn't gone flat, it's just a bigger arc than this section covers … The fix is to show the stakes of getting it wrong … Their uncertainty and gambling is what keeps the payoff rewarding and the tension high, even if they aren't yet in opposition to each other." Done: `brief.md` §1 and §11, chapters 32 to 36.
 
-**Resume here:** G2. Still open: D1 (ʻĪʻī reads the sentence), D5 (the invented papers' wording), D6 (the lengths).
+**09:57, the author:** the loss of Kalama Island "should be the foundation upon which this entire section builds." Done: `brief.md` §1; chapters 32, 33, 35, 36, 37; Chr1's question and papers.
+
+**Resume here:** G2. Still open: Chr1's new question, Sherman's question about the islands, D1 (ʻĪʻī reads the sentence), D5 (the invented papers' wording), D6 (the lengths).

@@ -2062,6 +2062,26 @@ witnesses = ["committee-minute-1851", "court-amnesty-act-1852"]
 # ---------------------------------------------------------------- 1.2.1, The Two Columns (Stage 2, 25 December 2026; for the author's G2)
 
 [[doc]]
+id = "council-advice-kalama-1858"
+title = "the Council's advice to the king on Kalama Island"
+aliases = ["the Council's advice on Kalama Island, 1858", "the advice of 1858"]
+kind = "workaday"
+standing = "in-world"
+date = "1858-09"
+creator = "Elias Thorne, Chancellor, four days home from Edo; sent over the clerk's name"
+audience = "Kamehameha IV"
+agenda = "to keep the convention of 1848 and avoid a quarrel nobody could win"
+says = "The claim is just and cannot be held. There is no ship to spare."
+omits = "That the Americans had sailed on the Republic's own licence."
+credibility = "the fair copy says what the Council advised; the draft says who advised the Council"
+held = "the Council's papers, the draft and the fair copy together"
+canon = ["L579", "CR-075 F5.3"]
+
+[[doc.quote]]
+text = "The Council cannot advise His Majesty to quarrel with the United States for so remote an island."
+first = "PROPOSED for G2; 32-the-line.md, the-line"
+
+[[doc]]
 id = "chancellor-authorization-1860"
 title = "the Chancellor's authorization of the relief force"
 aliases = ["the Chancellor's authorization"]

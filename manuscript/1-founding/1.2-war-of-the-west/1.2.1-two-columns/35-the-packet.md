@@ -20,7 +20,7 @@ cites: Lincoln's spot resolutions of December 1847; the printed debates of 1858;
 build: Enters on the woodcut in the campaign sheet, a long man in a sombrero hunting for a spot with a lantern. Particulars: the woodcut; the date of the Convention set beside the date of the poll; Sherman's one line on Halleck. Stops at the rail of the steamer, with neither man having asked.
 unsaid: that either of them was wrong to go or to stay
 weight: scene
-target: 750
+target: 650
 note: Chr3. L608, L610, L627; CR-068 K9–K13; CR-064; G1 Q14. It closes Washoe. Douglas's added words are paraphrased only (CR-068 K9). One errand: the nickname, from the first paragraph to the last. The secession winter is one sentence, and so is Sumter.
 status: stub
 -->
@@ -31,10 +31,10 @@ where: the Customs House wharf and the Chancellor's office, Monterey
 present: CT-ELIAS, CT-KAIULANI, Victoria's secretary (seasick; hatless)
 mentioned: the dead sailor, CT-ALEXANDER, CT-WYLLIE, Edward Baker
 turn: The Union they bet on has boarded a Hawaiian ship, and she must know whether he gave it the excuse.
-synopsis: Victoria comes off the steamer and says a man's name, and it is the name of the sailor who was killed. The captain who boarded the packet took another man off her, and she says plainly that he was what they said he was. The Convention that she argued for is seven months old. She has the kingdom's assent with her, with her own signature on it beside the king's, and her hand stays flat on the case. In the nursery she told him never to write out the list of wrongs for them, and she wants to see everything he has written to the South. He puts the letters on the table. Under them is a newspaper page, and she asks whose that is, and he says that it is his. She asks whether that is all. "That is all of those," he says.
+synopsis: Victoria comes off the steamer and says a man's name, and it is the name of the sailor who was killed. The captain who boarded the packet took another man off her, and she says plainly that he was what they said he was. He had not known, he said, whose protection her flag was under. They said the same of the island, she tells Elias. The Convention that she argued for is seven months old. She has the kingdom's assent with her, with her own signature on it beside the king's, and her hand stays flat on the case. In the nursery she told him never to write out the list of wrongs for them, and she wants to see everything he has written to the South. He puts the letters on the table. Under them is a newspaper page, and she asks whose that is, and he says that it is his. She asks whether that is all. "That is all of those," he says.
 reveals: institutions: the kingdom's consent is given by a partner who has read the file
 build: Enters on the name, said before she has let go of the rail. Particulars: her case, and her hand flat on it while she reads; the letters, eleven of them; one that she reads twice and turns face down; the page of March, under the last of them. Stops as she squares the letters and unlocks the case.
-unsaid: that her bet has failed, or that his letters broke it, and neither can tell which
+unsaid: that they have now yielded twice, and neither can tell whether it was the yielding or his letters that brought the Americans aboard
 weight: set-piece
 target: 1000
 note: L637; CR-075 F1.3 (she signs at Honolulu and carries it); G1 Q9, Q15; CR-068 M8 (he ordered the two columns in March). By steam both ways (brief §3). The reader sees one line of one letter; Stage 3 proposes it from CR-068, with the number and the correspondents. The page is named here and shown whole in `the-two-sumters`. The sailor's name and island are Stage 3's proposal; naming him amends CR-075 F2.3, which leaves him unnamed. The agent is canon's: "the intelligence has substance, but the officer exceeds his authority" (L637), and the page must be fair about it. She lands about 25 May, and Vallejo is at Sacramento before the houses about the 29th, so he is not on the wharf. Baker's note of early May is one clause of Elias's. "That is all of those" is exact: he answers about the South, and has known of Kiyoshi since 1859 (1.1.5 brief, Q18). The narration gives no hint and no pause (author, 26 December 2026).

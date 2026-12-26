@@ -30,14 +30,14 @@ status: stub
 where: the Council house, Monterey, and its anteroom
 present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, CT-SHERMAN, CT-JOHN-PAPA-II, Edward Baker
 mentioned: CT-ABRAHAM-LINCOLN, CT-JOHN-BURCH
-turn: The Council turns down a fair offer with its reasons written out, and she takes his promise and makes it the kingdom's.
-synopsis: Lincoln has offered to let the men go, hold an inquiry and pay the sailor's family. Elias lays the offer before the Council whole, with his reply, and says that he will stand down if it prefers the offer. It does not. The objects are read clause by clause and voted. When they come to the islands Victoria moves the words herself. Elias finds that he has been holding the edge of the table. Then he goes out to the anteroom, where Baker has been sitting since four o'clock.
+turn: She writes the island into the war's objects, he puts it into a sealed minute, and neither says that it was promised.
+synopsis: Lincoln has offered to let the men go, hold an inquiry and pay the sailor's family. Elias lays the offer before the Council whole, with his reply, and says that he will stand down if it prefers the offer. It does not. The objects are read clause by clause and voted. When they come to the islands Victoria moves the words herself. *Or on any island of the Pacific.* Elias finds that he has been holding the edge of the table. After the vote he has a minute read that is not to be printed: at the peace the Council will support the kingdom's claims to its islands. Sherman asks what islands, and is told, and writes it down. Then he goes out to the anteroom, where Baker has been sitting since four o'clock.
 reveals: institutions: a war is voted with a list of what would end it
 build: Enters on the word *regret*, in the offer, read out by a clerk who stumbles on it. Particulars: the hands going up, eighteen; her words going into the margin in the clerk's writing; Baker's cold coffee. He tells Baker that he does not expect Washington to grant what the reply asks. Stops with Baker standing up and holding out his hand.
-unsaid: whose promise the island clause is
+unsaid: that one of the objects of the war is a promise he made to his wife
 weight: set-piece
 target: 1300
-note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. Three objects are given in words, and the other two are named. The sealed minute is one sentence. The flag is `the-star`'s.
+note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. Three objects are given in words, and the other two are named. The sealed minute is the promise made binding (CR-075 F5.6: "He does not tell her that is what it is. She knows."); Sherman's question is new and PROPOSED: the respondent gets nearer to it than anyone and does not know it. The flag is `the-star`'s.
 status: stub
 -->
 
@@ -49,7 +49,7 @@ mentioned: the dead sailor
 turn: What two boys sewed to be seen at two hundred yards goes up over an army.
 synopsis: Victoria wanted one flag that no captain could say he had mistaken, and Elias had seen one. On a morning in the middle of July it goes up on the expedition's flagship, red and white-edged on the blue. The boatswain has never seen it before and wants to know which way is up. It has eight points, so it does not matter. The troopships begin to move.
 reveals: alternate history: the Confederation has a flag of its own, five years after its founding
-build: Enters on the boatswain turning the flag round in his arms, looking for the top. Particulars: the white edge, coarse stitching copied by a sailmaker who thought it was meant; the halyard; Victoria counting the points under her breath, in Hawaiian. Stops with the last transport's stern going into the fog.
+build: Enters on the boatswain turning the flag round in his arms, looking for the top. Particulars: the white edge, coarse stitching copied by a sailmaker who thought it was meant; the halyard; Victoria counting the points under her breath, in Hawaiian, and not taking her eyes off the halyard until it is made fast. Stops with the last transport's stern going into the fog.
 unsaid: that some of the men aboard are seventeen
 weight: scene
 target: 450
@@ -67,7 +67,7 @@ turn: Lincoln has read the page more closely than the man who printed it, and El
 synopsis: The message of 4 July comes with the eastern papers in the third week of the month. Elias reads it standing. It concedes the right of 1848, whole, and then says whose right it is: a people's who can use it themselves, and can name their wrong. He gets the page of March out and lays it beside the message, and reads both again. The boy is at the door with a telegram about the Columbia.
 reveals: character: he can tell when he has been answered
 build: Enters on the wrapper torn off the eastern papers. Particulars: the page of March, gone soft at the folds; his own pencil in the margin of the message, *yes*; the boy's breathing. Stops with his hand out for the telegram and his eyes still on the column.
-unsaid: that he does not laugh
+unsaid: that he can name his wrong, and that it is in the minute he had sealed
 weight: scene
 target: 700
 note: L652; CR-068 G1, PP2; G1 Q3, Q10. The invented passage is paraphrased and never set in quotation marks as Lincoln's. The message names no country and was written before the crossing. Stage 3: the overland time of the message; the telegram's news (the crossing; Astoria's day is OPEN, CR-068 K18). End of the section; I-5 follows.

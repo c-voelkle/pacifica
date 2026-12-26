@@ -30,14 +30,14 @@ status: stub
 where: the Council house, Monterey
 present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, CT-JOHN-PAPA-II, CT-SHERMAN
 mentioned: CT-ALEXANDER, CT-WYLLIE, the dead sailor
-turn: She carries the Council from the kingdom's weakness, on ground where he would have argued from strength and lost.
-synopsis: Victoria stands and says that Hawaii has no navy because it gave it to them. It did so in order never again to ask a great power for a warship, and the warship Washington would send to protect Honolulu is the kind that boarded the packet. Then the king's letter is read, refusing to recognize the South, and that refusal is his own. Elias watches faces along the table and has nothing to add.
+turn: She carries the Council from the kingdom's weakness, with the history of an island, and keeps his name out of it.
+synopsis: Victoria stands and says that Hawaii has no navy because it gave it to them, in order never again to ask a great power for a warship. In 1858 it asked its friends for one, for an island, and they advised it that there was no ship to spare. She does not say who wrote the advice, and she does not look at him. The kingdom took the advice. It has now taken it twice, and a man is dead on one of its ships. Then the king's letter is read, refusing to recognize the South, and that refusal is his own.
 reveals: alternate history: a kingdom makes its weakness the reason why others are bound to it
 build: Enters on her taking off her gloves. Particulars: the gloves laid on the clerk's paper, so that he has to stop; ʻĪʻī with his eyes shut, listening; the king's seal. Stops as someone down the table begins to answer her and thinks better of it.
-unsaid: that she had bet on peace and is standing up to vote for the war
+unsaid: whose advice it was
 weight: scene
 target: 600
-note: L646; CR-075 F2.2, F1.1, I-B4 (Elias's eyes by canon). The room is the room of `the-assent`. Her island clause is `the-objects`'.
+note: L646; CR-075 F2.2, F1.1, I-B4 (Elias's eyes by canon). The room is the room of `the-assent`. Her island clause is `the-objects`'. Kalama Island is the evidence (author, 26 December 2026; L579). ʻĪʻī knows whose advice it was, and so may Vallejo. Her second bet, on the Convention, was peace, and she is standing up to vote for the war.
 status: stub
 -->
 

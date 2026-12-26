@@ -9,26 +9,27 @@ archive_slot = "how-they-knew-the-name"   # the school's mailing list (G1 Q16)
 
 [card.the-line]
 job = "compression"
-question = "Why did five hundred men cross a line in 1860 that their own government had signed in 1850?"
-lens = "before-and-after"
-foil = "A frontier clash over silver that nobody could have foreseen."
-docs = ["chancellor-authorization-1860", "ott-washoe-assay-1859", "hays-report-1860", "winnemucca-life-1883"]
+question = "Why did the Chancellor who gave up an island in 1858 rather than quarrel with Washington let five hundred men cross its line in 1860?"
+lens = "internal-contradictions"
+foil = "Silver: a rock was worth nothing, and Washoe was worth a great deal."
+docs = ["council-advice-kalama-1858", "chancellor-authorization-1860", "ott-washoe-assay-1859", "hays-report-1860", "winnemucca-life-1883"]
 background = ["treaty-of-monterey-1850"]
-collision = "The Chancellor's order gives two reasons, the relief of the settlements and the naval estimates. Hays's report counts the enemy's dead. Sarah Winnemucca, whose people they were, tells how it began, in a trader's cellar, and gives no number for the dead, only that they were dear."
-linger = "His number, and her phrase without one."
-limit = "How many Paiute were killed. The volunteers give a figure they had no way to check, and her book gives none."
+collision = "The advice of 1858 and the order of 1860 are in one hand, and they argue opposite cases. The order gives two reasons, the relief of the settlements and the naval estimates, and neither answers the advice. Hays's report counts the enemy's dead; Sarah Winnemucca, whose people they were, gives no number for them, only that they were dear."
+linger = "The draft of 1858, with *a rock* struck out."
+limit = "What changed the man's mind. No paper says. The Chronicler notes that he had married in the meantime, and goes no further. He does not know either how many Paiute were killed."
 speculation = "none"
 already_dramatized = [
   "the ambush in the Council house (the scene before): not retold",
+  "the promise in the rain (chapter 31): the Chronicler does not have it",
   "the withdrawal and the Carson Convention: kept for `ranchero-spotty`",
 ]
 silences = ["paiute-dead-1860"]
 frame = false
 stops_on = "Her phrase, beside his number."
-hangs_on = "The meridian, ruled on a map in 1850 by men who had never stood on it."
-must_survive = ["the Republic signed the line", "the silver lay east of it", "the volunteers are still across it on the day of the debate"]
+hangs_on = "Two papers in one hand, twenty months apart."
+must_survive = ["Kalama Island: the flag up, the Americans back within weeks, the advice to yield", "no ship to spare", "the silver lay east of a line the Republic had signed", "the volunteers are still across it on the day of the debate"]
 exemplars = ["the-gazette"]
-note = "Chr1. L368, L596, L599, L604. Goes past the short form (450 words), so it takes every layer. The women's abduction is stated plainly, once."
+note = "Chr1. L368, L579, L596, L599, L604; CR-075 F5.2-F5.3. 550 words, so it takes every layer. The question was changed after G1, on the author's word of 26 December 2026 that Kalama Island is the section's foundation. The women's abduction is stated plainly, once."
 
 [card.how-they-knew-the-name]
 job = "essay"
