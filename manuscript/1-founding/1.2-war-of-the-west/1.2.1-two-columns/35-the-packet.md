@@ -173,7 +173,7 @@ note: L640; CR-112. 1 June 1861 was a Saturday, so his first working day is Mond
 status: reviewed
 -->
 
-The messenger saluted, thought about it, and saluted again. It was Monday, and there had been a Protector since Saturday, and nobody had laid down how many he was to get.
+The messenger saluted, thought about it, and saluted again. It was Monday, and there had been a Protector since Saturday, and nobody had laid down how many he was to get. Behind him the office door stood open, and out on the bench in the passage sat four or five officers with papers on their knees, waiting for Elias to sign them. Marcus Vance had the other end of the table, and was letting them in one at a time.
 
 "From the Navy Board, sir," he said, handing him the letter and a requisition for coal on top of it.
 
@@ -181,7 +181,7 @@ Elias signed for the coal. When he lifted it off there was a thumbprint on the m
 
 He was to forgive the paper. The vines had come right over the arbor, and it was dark in the house at noon, and Martina sent him her blessing and a cheese, but the cheese had met with some of the family before it got as far as the gate. Valentín, who was seven, had been put up on the gray mare, and had ridden her round the yard by himself, and could not be got down. He did not say that he had been up to Sacramento, or what for.
 
-"Three of these," said Marcus Vance. He had them under his arm, for the batteries, and he laid them in front of Elias one after another, and held each by the corner until it was signed, because the wind was getting in off the bay. Elias wrote his name. He had been told what he was to write after it now, and he remembered at the second one, and went back and put it on the first. Marcus blotted them. He had seen what was underneath, and he took his papers to the door, and somebody was waiting for him there with more.
+"Three for the batteries," said Marcus, from the other end of the table. He had waited until Elias turned the sheet over. He slid them across one after another, and held each by the corner until it was signed, because the wind was getting in off the bay. Elias wrote his name. He had been told what he was to write after it now, and he remembered at the second one, and went back and put it on the first. Marcus blotted them. He had seen what was underneath, and he took the three over to the door himself, so that nobody need come in for them.
 
 There was not very much left. He asked after Elias's boy, who must be walking. Then there was a space, as if he had put down the pen and gone out to look at something, and the line that came after it was straighter than the rest.
 
@@ -189,6 +189,6 @@ There was not very much left. He asked after Elias's boy, who must be walking. T
 
 There was a *God keep you*, and the name. Elias went back to the top, and read down as far as the mare.
 
-Boots had stopped outside. There were four or five pairs of them, by the sound, and a cough. Marcus had put his head round the door, and he looked at Elias, and at the letter, and at whoever it was that was behind him in the passage.
+Out on the bench somebody coughed, and got up. It was a major of artillery, with his return in his hand, and he already had one boot over the sill. Marcus looked at Elias, and at the letter, and went out to him.
 
-"It can wait," said Marcus.
+"It can wait," Elias heard him say, and the door closed.

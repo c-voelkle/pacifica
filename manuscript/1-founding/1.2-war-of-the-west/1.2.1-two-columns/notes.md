@@ -128,6 +128,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **07:55, the author:** he remembers another description of Alvarado's signature. Right: *a large plain hand* (chapter 14, line 71). **Accepted:** the name was always large and plain, and now the whole letter is as large as the name. The author's own new opening of `the-letter` is mirrored.
 
-**08:02, the author, on `the-letter`:** Marcus enters too abruptly, the place is unclear until he does, and nobody knows what the boots want. **Open in the Doc, one suggestion:** the office, the officers on the bench and Marcus at the other end of the table are there from the first paragraph; at the end Marcus goes out to a major of artillery, says that it can wait, and closes the door.
+**08:02, the author, on `the-letter`:** Marcus enters too abruptly, the place is unclear until he does, and nobody knows what the boots want. **Accepted (08:05; chapter 35 is closed):** the office, the officers on the bench and Marcus at the other end of the table are there from the first paragraph; at the end Marcus goes out to a major of artillery, says that it can wait, and closes the door.
 
-**Resume here:** the author's comments on chapter 35 (r1, in its Doc), then chapter 36.
+**Resume here:** draft chapter 36.
