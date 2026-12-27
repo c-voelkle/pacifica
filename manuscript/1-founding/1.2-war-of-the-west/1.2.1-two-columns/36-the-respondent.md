@@ -29,7 +29,7 @@ The last shutter stuck, and the Council's clerk had to put his shoulder to it. F
 
 On the old cedar press, where all of them could see it, Elias had pinned up a sheet of drawing paper. He had ruled the line down the middle himself. He had not had a ruler long enough, and it had a jog in it halfway.
 
-There was no war yet. There might be one by August, and he wanted them to have seen the inside of it before anybody asked them to vote. What a man knew would go up on the left. What he only supposed would go on the right, with whatever would settle it. They did it that way at Carquinez on Thursdays, and there was always one man named beforehand to take the thing to pieces, who was called the respondent. Here it was William Sherman. Nothing was going to be voted on tonight.
+The war was still on the other side of the mountains. It might be theirs too by August, and he wanted the Council to have seen the inside of it before anybody asked them to vote. There were eighteen of them at the tables, nine from California and nine from the islands, and along the wall behind them sat the men whom he had sent for. What a man knew would go up on the left. What he only supposed would go on the right, with whatever would settle it. They did it that way at Carquinez on Thursdays, and there was always one man named beforehand to take the thing to pieces, who was called the respondent. Here it was William Sherman.
 
 "And who begins?" said Vallejo.
 
@@ -41,7 +41,7 @@ There was no war yet. There might be one by August, and he wanted them to have s
 
 Vallejo looked at Elias. Elias nodded, and the clerk dipped his pen.
 
-"All right. It'll be long," said Sherman. He had been sitting by the press, and he was off down the room before he was properly on his feet. "I was at the Academy with half of both armies, and I've got a brother in the Senate who writes me what they had for breakfast. Washington thinks it's ninety days. It isn't. There's going to be a battle in Virginia. I can't tell you when, some Congressman'll make them fight it, and whoever goes at the other fellow first is going to lose it. He'll have thirty thousand boys who've never been shot at, and you can't walk boys up to a fence with people behind it until they have. Then they'll go home and get serious. Whichever side it is that's lost will raise an army like nothing you ever saw. And Washington can't fight two wars at once, so it's the South first and then us. Put that on the left."
+"All right. It'll be long," said Sherman. He had been sitting by the press, and he was off down the room before he was properly on his feet. "I was at the Academy with half of both armies, and I've got a brother in the Senate who writes me what they had for breakfast. Washington thinks it's ninety days. It isn't. There's going to be a battle in Virginia. I can't tell you when, some Congressman'll make them fight it, and whoever goes at the other fellow first is going to lose it. He'll have thirty thousand boys who've never been shot at, and you can't walk boys up to a fence with people behind it until they have. Then they'll go home and get serious. Whichever side it is that's lost will raise an army like nothing you ever saw. Now say we go in. Washington can't fight two wars at once, so it'll finish with the South first, and then it'll see to us. Put that on the left."
 
 "Do you know it?" said Elias.
 
@@ -53,7 +53,7 @@ Sherman stopped. He looked at the sheet, and at the line down it. "On the right,
 
 He had got to the far wall. He turned round there, and put his hands in his pockets, and looked with great contempt at the place that he had come from.
 
-"Now, that's all very pretty," he said to it. "Say they win in Virginia. Say it's over by Christmas. Then they've got a big army with nothing to do, and a bill for it, and here's a rich country on their left hand that they've been sore about for thirteen years. Say they lose. Then they've got the biggest army in the hemisphere, and does that fellow suppose it's going to stop when it gets to Richmond? He tells you it's the South first, and he thinks he's told you something nice. What he's told you is that you're second. He gives you two years. I'd want to know what he means you to do with them."
+"Now, that's all very pretty," he said to it. "Say you go in, and that fellow's wrong. The North wins that battle in Virginia, and the South gives up, and it's all over by Christmas. Then they've got a big army with nothing to do, and a bill for it, and a second war all ready for them out here, that they never asked for and you gave them. Now say he's right, and they lose it. Then they've got the biggest army in the hemisphere, and does he suppose it's going to stop when it gets to Richmond? He gives you two years. I'd want to know what he means you to do with them."
 
 One of the kingdom's members, a young man, was looking from the one end of the room to the other, where nobody was standing now.
 
@@ -69,7 +69,7 @@ The Calculation Office had sent a paper on that, and the clerk had to read it ou
 
 The clerk went back and looked. "Now," he said.
 
-John Ericsson had put on his velvet waistcoat for them. In this ocean, he said, the Union had six ships, and all of them were wood. That was known. It had no armored ship in any ocean, and that was known also, and he saw both of them go up on the left before he would go on. He had offered his own to the Emperor of the French, in 'fifty-four, and the Emperor had sent him a medal.
+John Ericsson had put on his velvet waistcoat for them. The Union had no armored ship, he said, in this ocean or in any other. That was known, and he saw it go up on the left before he would go on. He had offered his own to the Emperor of the French, in 'fifty-four, and the Emperor had sent him a medal.
 
 "But they have the yards," said Ericsson. "They have good engines, I know it, I have built one of them, and they did not pay. One thing only they have not got, and this is a drawing. So! In at the door comes some man with a drawing under his arm. And in one hundred days they have a ship, and she makes firewood out of everything that floats. Out of mine too!"
 
@@ -83,7 +83,7 @@ John Ericsson had put on his velvet waistcoat for them. In this ocean, he said, 
 
 "Would you take her round?"
 
-"I would take her to the moon!" shouted Ericsson.
+"With coal at Rio, and at Valparaíso, yes!" shouted Ericsson.
 
 "In what month?" said Marcus.
 
@@ -93,11 +93,11 @@ They had both forgotten the Council. Elias let them go on. He looked down the ta
 
 "What would settle it?" said de la Guerra.
 
-"The first troopship at Panama," said Marcus.
+"Somebody buying coal for her at Valparaíso," said Marcus.
 
-"One hundred days!" said Ericsson.
+"The New York papers! In one hundred days!" said Ericsson.
 
-"They're both right," said Sherman. "He's right about the ship and he's right about the men, and it doesn't do us a bit of good." He had stopped in front of Marcus. "I'm not going up there with you. He knows why. But I can tell you who you'll meet. They've got a regiment on the Sound now, and it's Silas Casey's."
+"They're both right," said Sherman. "He's right about the ship and he's right about the men, and it doesn't do us a bit of good." He had stopped in front of Marcus. "I'm not going up there with you." He jerked his thumb at the head of the table. "He knows why. But I can tell you who you'll meet. They've got a regiment on the Sound now, and it's Silas Casey's."
 
 "It's at Steilacoom," said Marcus. "That's sixty miles from where I want to land. He's got his stores there, and his headquarters. He'll stay and look after them. I would."
 
@@ -155,9 +155,9 @@ She did not say the rest of it. They all knew the rest.
 
 She sat down then, in the chair behind ʻĪʻī, and he got up, since there was a letter. It had the king's seal on it, and he broke it in front of them.
 
-"'Mr. Wyllie advises the King,'" he read, "'that the Southern States will make good their independence, and that it would be well to be among the first to say so. The King does not say so. Their Vice President has made a speech, and says that the corner stone of it is that the negro is not the equal of the white man. When the King was sixteen he travelled in the United States by railroad, and the conductor told him to get out of the carriage.'"
+"'Mr. Wyllie advises the King,'" he read, "'that the Southern States will make good their independence, and that it would be well to be among the first to say so. The King does not say so. It makes little difference to him whether they are independent or not. He has been in America, and North and South alike set him and his people below the white man. He has one thing to ask of the Council. There is to be a warship at Honolulu, and it is not to be an American one. He will have it come from California, where the oath asks no man's color.'"
 
-There was only the name after that, and he read the name.
+"Signed, Kamehameha," he read, at the foot of it, and sat down.
 
 It was hot, with the shutters closed. The kingdom's nine members sat with their hands in front of them. On the other side the member for the northern counties, who had been on his feet twice that day about the price of flour, had put his palms on the table and begun to get up. He looked at her, and at the gloves on the clerk's paper, and let himself down again.
 
@@ -169,7 +169,7 @@ mentioned: CT-JOHN-BURCH, CT-DAVID-BRODERICK, CT-HUNTINGTON, CT-ABRAHAM-LINCOLN
 turn: Sherman wins the one point Elias had not prepared for, and it will bind him for six years.
 synopsis: The second evening goes fast: Huntington's books, Ralston on New York's gold and on their own (a Reserve Bank note, a gold piece and a small coin with the king's head on it, laid down in a row), Broderick's letter on how Democrats count, Burch's address asking for the Rockies. Everyone agrees that a Treasury that pays in paper cannot pay for long, and the talk goes on. Then Sherman stands up to finish. A war stays limited only if its objects are written down so that somebody can meet them. If the Council will not write them, he will report to it that its army has no orders he can inspect.
 reveals: character: Sherman will carry out a war he has argued against, on condition that it is written down
-build: Enters on Ralston being sworn to silence at the door, with his hat still on. Particulars: the note and the two coins; Sherman, who was a banker in the run of 1855, saying in a sentence or two where the Bank came from: Elias took the gold out of his own office and gave it to a bank that may lend him no more than the year's taxes repay; Burch's address, read flat; the cigar Sherman has not lit; the sheet's right-hand column with one line on it that nobody has touched. Stops with Elias pushing the pen across to him.
+build: Enters on Ralston being sworn to silence at the door, with his hat still on. Particulars: the note and the two coins; Sherman, who was a banker in the run of 1855, saying in a sentence or two where the Bank came from: Elias took the gold out of his own office and gave it to a bank that may lend him no more than the year's taxes repay; Burch's address, read flat; the cigar Sherman has not lit; the sheet's right-hand column with one line on it that nobody has touched. Stops with Elias pushing a clean sheet and the pen across to Vallejo: it is the Council that has to write the objects (author, 27 December 2026).
 unsaid: that the line nobody attacked is the one that is wrong
 weight: scene
 target: 900
@@ -182,17 +182,17 @@ status: reviewed
 
 "That is not quite the wording," said the clerk.
 
-He got the wording, a piece at a time, and was let in, and then he remembered the hat. He was thirty-five, big and fresh-faced. He swam in the bay every morning of his life, and one could see it. He was partner in a bank at San Francisco and in a good many other things, and he had been seven years on that coast and never got round to being a citizen of anything. They had already had Huntington, the hardware merchant from Sacramento, with his ledgers under his arm. The silver camps over the Sierra stood on American ground, and he had shown them, page by page, that there was not a shovel or a sack of flour in them that had not come from his side of the mountains, and that they paid for it in his side's money.
+He got the wording, a piece at a time, and was let in, and then he remembered the hat. He was thirty-five, big and fresh-faced. He swam in the bay every morning of his life, and one could see it. He was partner in a bank at San Francisco and in a good many other things, and he had been seven years on that coast and had never got round to being a citizen of the Republic. The Council had already heard from Huntington, who kept a hardware house at Sacramento, with his ledgers under his arm. The silver camps over the Sierra stood on American ground, and he had shown them, page by page, that there was not a shovel or a sack of flour in them that had not come from his side of the mountains, and that they paid for it in his side's money.
 
-Ralston did not give a speech. He went through his pockets, and put down three things on the table in a row.
+Ralston went through his pockets, and put down three things on the table in a row.
 
-"That's five dollars," he said. It was a note on the Reserve Bank, where the government kept its gold. The next was a gold piece. "That's five dollars. And this one's what they'll give you for change at Honolulu," and he turned up the little coin with the king's head on it. "Now, there's no law says you have to take the paper. I never met a man who wouldn't, and that's because he can walk up to the counter with it, here or in the islands, and they'll push him the other one across. That's all there is to a bank."
+"That's five dollars," he said. It was a note on the Reserve Bank, where the government had kept its gold since 'fifty-seven. The next was a gold piece. "That's five dollars. And this one's what they'll give you for change at Honolulu," and he turned up the little coin with the king's head on it. "Now, there's no law says you have to take the paper. I never met a man who wouldn't, and that's because he can walk up to the counter with it, here or in the islands, and they'll push him the other one across. That's all there is to a bank."
 
 "There was somewhat less to it in 'fifty-five," said Sherman, from beside the press. "I had one. I had a line round the block, and there was nothing at the back of me but the government's gold, and at the back of that there was him." He pointed at Elias with a cigar. "He could have built harbors with that gold. He could have bought himself a hat like Santa Anna's. He took it out of his own office and gave it to a bank, and he fixed it so the bank can't lend him a cent more than the year's taxes will pay off. I thought that he was sick."
 
 Several people looked at Elias. Elias looked at the coin.
 
-"Well, New York's got the paper," said Ralston. "It gets the other thing from us. Forty millions a year, by the Panama steamer. If there's a war you stop that boat, and they'll be paying their soldiers in paper with nothing behind it inside of a twelvemonth, and nobody ever paid an army that way for long." He put the note away, and then the gold. "Only don't you order the houses to keep it home. You ask them. Order a banker, and it'll be in London before you've blotted the thing. Ask him, and he'll do it, and tell his grandchildren."
+"Well, New York's got the paper," said Ralston. "It gets the other thing from us. Forty millions a year, by the Panama steamer. If there's a war you stop that boat, and they'll be paying their soldiers in paper with nothing behind it inside of a twelvemonth, and nobody ever paid an army that way for long." He put the note away, and the two coins after it. "Only don't you order the houses to keep it home. You ask them. Order a banker, and it'll be in London before you've blotted the thing. Ask him, and he'll do it, and tell his grandchildren."
 
 There were heads nodding down both sides of the table. Elias had it put up on the right: *A Treasury that pays in paper cannot pay for long.* Sherman read it, with his head on one side, and went on to the next.
 
@@ -204,7 +204,7 @@ The last was Mr. Burch's. He sat in the Assembly for Trinity, and he had moved a
 
 "That's it," said Sherman. "That's the whole thing. Can I finish?"
 
-It was the custom at Carquinez that the respondent finished. He came out from beside the press with the cigar in his hand. He had had it there since seven o'clock and had not lit it.
+It was the custom that the respondent finished. He came out from beside the press with the cigar in his hand. He had had it there since seven o'clock and had not lit it.
 
 "I've been at this two nights," he said, "and I've knocked some of the plaster off, and it's still standing up. I'll say that for it. Now here's what I can't get round. You've all just sat and listened to a man ask for the Rocky Mountains. There's nobody at this table wants the Rocky Mountains. And I tell you that by next summer somebody will. It'll be going well, and you'll want the next thing over. Or it'll be going badly, and you'll want something to show for it." He had begun to walk. "I'm not a politician. I can hold a thing if you'll tell me what it is. You asked me once how you make soldiers out of your friends," he said to Elias, "and I gave you four rules, and the fourth was a date. The day they go home. You put thirty days, and you kept it. Well, you can't put a day on this one. I know that. So write down what you want. One, two, three, in plain English, so that some fellow in Washington can pick it up and say, there, that's been met, and that one, and now you can go home. If it isn't on there, we don't fight for it, I don't care if it's him that wants it." He meant Elias. "The Council says what it's for, and the man who's got the army does that and not one thing over. You can't have two kings—"
 
@@ -220,10 +220,10 @@ It was the custom at Carquinez that the respondent finished. He came out from be
 
 Elias had come with an answer ready for the ships, and one for the winter, and one for what it would cost. He looked up at the sheet. On the left there was not much. The right was black to the bottom, with Sherman's objections written in between the lines, and only Ralston's stood there clean, as it had gone up. There was no room on it anywhere for this.
 
-He reached over and took a clean sheet from in front of the clerk, and laid it on the table on Sherman's side.
+He reached over and took a clean sheet from in front of the clerk.
 
 "How many?" he said.
 
 "As few as you can stand," said Sherman.
 
-Elias dipped the pen, and wiped it on the edge of the well, and then he pushed it across to him.
+Elias laid the pen on the sheet, and pushed it across to Vallejo.
