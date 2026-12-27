@@ -150,6 +150,8 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **27 December 2026, 16:35, SECTION LOCKED (G4).** The author keeps *nearly to the end of the salt pork*, sends an outside review of the summary (*if those are all right, please make the necessary revisions. Then we can consider the chapters locked*), and the six chapters are locked. The review's points are taken into the summary or the ledger, except where the page does not say it: Kiyoshi's name (the ledger records only that *That is all of those* leaves something out), what Ralston's rule does in 1862, the makers' name of the calculating machine, and Valentín's surname. `CR-075-R1` and `CR-057-R1` are integrated with the lock.
 
+**16:56–16:59, chapter 34 reopened and relocked for one change.** The author: the calculating machine is brought in with a joke and never explained. **Accepted:** in *supper* Sylvester says where she came from, who thought of her and why, and that she can only add. The eleven crates are invented; the misprints as the printer's motive are an inference. The rest of her story, with the relays of 1863, goes to the plan of 1.2.3, and the checking rule of 1867 to 1.2.6; neither had a place in the outline.
+
 **Open, not holding the lock:** a Hawaiian reader for Nāone, *kuʻu lei*, *e hiamoe*, *kālā*/*dala* and the count.
 
 **Resume here:** the pull request into `main`, on the author's word. Then interchapter I-5 (Logan Turner, New Orleans, spring 1862) or section 1.2.2.

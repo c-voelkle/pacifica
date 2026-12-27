@@ -116,6 +116,7 @@ Through chapter 37 (July 1861). The two interchapters after chapter 31, I-3 (Edo
 | The Confederation's flag | A red star of eight points, white-edged, on blue; from a boat flag sewn at Carquinez; first flown mid-July 1861. Asked for by Victoria because the American captain said that he had seen only the king's flag, and nothing to make the packet Pacifica's business. The king and the Republic keep their own. |
 | Treaty with Japan (1858) | Coin by assay; a mixed court under a Japanese president until a day in 1870; no missionaries by treaty; each side teaches the other. |
 | The eighteen treaties (1851) | Homelands never sold; goods never spirits; Native witnesses; road and flume leases at a royalty into each nation's Land Fund account. Only the Upper Mokelumne copy has the leave clause. |
+| The adding machine | At Carquinez, two rooms past the hall; from Stockholm, thought of by a printer and his boy, against misprints. It can only add: it is given the first figures and goes on until it is stopped, and stamps them in lead. In April 1861 it is doing San Francisco's tides for 1863 (ch. 34). |
 | The Calculation Office | At Carquinez; its computers do sums for others; gives a fellowship to Japan; an account begins with the names (I-4). |
 | The naval school at Nagasaki | Kept by the Dutch navy for the shogun; the steamer *Japan*; the only town in the country that would have Peirce (I-4). |
 | The shogunate's mint, Edo | Where a koban's gold is shown to cost four pieces of silver there and twelve abroad (I-3). |
