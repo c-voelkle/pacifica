@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 124 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 126 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2193,6 +2193,44 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - The month Akamatsu reached Nagasaki, and his duty on the Kanrin Maru.
 - Whether Kumazō's name matches a real man on the Shiwaku rolls.
 - Peirce's months between the autumn of 1856 and February 1857.
+
+### CR-075-R1 — Section 1.2.1, The Two Columns: Washoe as yielding, the evening at Carquinez, Nāone, the line to Montgomery and the flag (1860–1861)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Washoe is the second yielding, on Victoria's argument; there is no resentment between them yet (A1, D-2; L606, L608).
+- Two new armored steamers beside three older steam warships; the two are pledged to Honolulu in July 1861, serve the war until it is won, and sail with the expedition (A2, D-3; L612, L648, L666).
+- The evening of 23 April 1861 at Carquinez: Soberanes, Kate Layne and Peirce; the pitchblende is kept with a query (A3; L526).
+- The common flag is first seen as a boat flag at Carquinez, proposed by Victoria and first hoisted on the flagship in July (A4; L549).
+- The sailor is Nāone, of Molokaʻi; the captain says that he saw only the king's flag (A5; L637).
+- Eleven Southern letters, and the line to Montgomery; nobody can show that the agent came because of it (A6; L637). Elias reads it to the Council himself; it is not printed and does not reach Baker (D-1, D-5; L648).
+- King, council and legislature assent for Hawaii (A7; L637).
+- The concurrence fails at nine votes, on de la Guerra's argument, and passes at fifteen after ʻĪʻī's; two mission-family members vote against the fourth object (A8; L648, L650).
+
+**Still open:**
+- The name and the later life of the gentleman at Montgomery.
+- When and how the pledge of the two steamers is kept.
+- Whether anybody ever proves that the agent came on the strength of the line.
+- A Hawaiian reader is to confirm Nāone's name.
+
+### CR-057-R1 — The common dollar, the Reserve Bank in the islands and Honolulu's customs (1856–1865)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- One gold dollar from 1857; the kingdom gives up its right to coin, and its small coin has the king's head (L575).
+- The Reserve Bank's notes are taken by choice and paid in gold at San Francisco and, from 1858, at Charles Bishop's counter at Honolulu (L575).
+- The kingdom's own collectors take the duties at Honolulu for the Confederation; Monterey pays a fixed quarterly sum, set in 1856 on the harbor's best year under the old duty of five per cent (A6; L575).
+- The common tariff is higher and California's goods come in free; in 1859 the kingdom has no tariff to raise and taxes property; in the war the payment stays at 1856's figure (A6; L575).
+- The payment stands in the yearly estimates, where California has the numbers in the Assembly (A6; L575).
+- From 1865 it is a first charge on the customs, measured every five years; it may rise and fall, but neither the measure nor the floor of 1865 is lowered without the kingdom's consent (A7; L822).
+- The duty on drink collected in Hawaii goes to the Confederation like any other (amends CR-076).
+
+**Still open:**
+- The payment's amount.
+- The coins' metal and names.
+- The Bank's governor.
+- Whether the Territorial Council of 1876 can give the kingdom's consent.
+- What becomes of the payment when the Enabling Law's delegation lapses in 1887.
 
 ### Author-approved editorial safeguards
 

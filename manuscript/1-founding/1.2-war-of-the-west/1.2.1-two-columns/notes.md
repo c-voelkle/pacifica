@@ -148,4 +148,8 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **16:20, before the lock.** The Chronicler's five passages read alone by the author (Doc https://claude.ai/artifact/EXBPXzDdmPQsg54t2AvqKf): two edits, both in *the-two-sumters* (more than half of South Carolina's people were slaves and had no vote; the salt pork), and nothing more. `CR-057-R1` reviewed in a fresh context, decided by the author and revised (r2). The section's summary and the readers' ledger are drafted for his one read.
 
-**Resume here:** the author reads the summary and approves the lock with `CR-075-R1` and `CR-057-R1`; then both are integrated.
+**27 December 2026, 16:35, SECTION LOCKED (G4).** The author keeps *nearly to the end of the salt pork*, sends an outside review of the summary (*if those are all right, please make the necessary revisions. Then we can consider the chapters locked*), and the six chapters are locked. The review's points are taken into the summary or the ledger, except where the page does not say it: Kiyoshi's name (the ledger records only that *That is all of those* leaves something out), what Ralston's rule does in 1862, the makers' name of the calculating machine, and Valentín's surname. `CR-075-R1` and `CR-057-R1` are integrated with the lock.
+
+**Open, not holding the lock:** a Hawaiian reader for Nāone, *kuʻu lei*, *e hiamoe*, *kālā*/*dala* and the count.
+
+**Resume here:** the pull request into `main`, on the author's word. Then interchapter I-5 (Logan Turner, New Orleans, spring 1862) or section 1.2.2.

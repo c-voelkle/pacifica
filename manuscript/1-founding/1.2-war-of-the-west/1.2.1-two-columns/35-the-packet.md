@@ -6,6 +6,7 @@ canon = ["CR-068", "CR-075", "CR-112", "CR-064"]
 mode = "mixed"
 mode_note = "The Chronicler opens it: the first of the two places in the section where American history comes through the door."
 draft = "r1"
+locked = 2026-12-27
 +++
 
 § ranchero-spotty · chronicler · 1858/1861-05
@@ -22,7 +23,7 @@ unsaid: that either of them was wrong to go or to stay
 weight: scene
 target: 650
 note: Chr3. L608, L610, L627; CR-068 K9–K13; CR-064; G1 Q14. It closes Washoe. Douglas's added words are paraphrased only (CR-068 K9). One errand: the nickname, from the first paragraph to the last. The secession winter is one sentence, and so is Sumter. About a third of the passage is the rail, so that Halleck's steamer going out cuts to Victoria's coming in (review forwarded by the author, 26 December 2026, 11:52).
-status: reviewed
+status: locked
 -->
 
 The man in the woodcut has got hold of a lantern, and is bending down with it to look at a map. He is a good deal too long for the block. Somebody in southern Illinois who had never seen a sombrero has cut him one, about the size of a washtub, and there is a piece torn off the map on the left-hand side. "HAVE YOU SEEN THE SPOT?" says the sheet, which is from September of 1860. "IT WAS HERE IN '46."
@@ -52,7 +53,7 @@ unsaid: that they have now yielded twice, and neither can tell whether it was th
 weight: set-piece
 target: 1000
 note: L637; CR-075 F1.3 (she signs at Honolulu and carries it); the legislature's session is the author's, 26 December 2026 (11:00), one clause; it was already sitting over the kingdom's neutrality when the packet was boarded (R3), since the assent is given by king, council and legislature (chapter 29; CR-108-R11 A4). G1 Q9, Q15; CR-068 M8 (he ordered the two columns in March). By steam both ways (brief §3). The reader sees the one line and no more: eleven letters, January to May 1861, his own copies among them, to a commission house at New Orleans and to one gentleman at Montgomery, who is not named (author, 26 December 2026, 11:18; `research.md` R6). The line is lawful, it is like him, and it is nearly an invitation. It half answers whether he gave the captain his excuse; nobody on the page says *half*. The page is named here and shown whole in `the-two-sumters`. The sailor is Nāone, of Molokaʻi (author, 26 December 2026, 11:18; `research.md` R5; a Hawaiian reader is to confirm the name); naming him amends CR-075 F2.3, which leaves him unnamed. The steamer is one of the navy's three old ships, unnamed on the page (R4). The agent is canon's: "the intelligence has substance, but the officer exceeds his authority" (L637), and the page must be fair about it. The proclamation: CR-068 K16. The law is Washington's guano law (L579). She lands about 25 May, and Vallejo is at Sacramento before the houses about the 29th, so he is not on the wharf. Baker's note of early May is one clause of Elias's. "That is all of those" is exact: he answers about the South, and has known of Kiyoshi since 1859 (1.1.5 brief, Q18). The narration gives no hint and no pause (author, 26 December 2026).
-status: reviewed
+status: locked
 -->
 
 She said it before she had let go of the rail. Elias had his hand out to help her down, and he thought that it was something she wanted.
@@ -143,7 +144,7 @@ unsaid: that Alvarado was right
 weight: scene
 target: 500
 note: Chr4, forensic. L640; CR-112 D-27, D-36; G1 Q13. Solon's line is paraphrased from the Life. He does not say that the man is dangerous. His son Valentín's death (L662) is 1.2.2's.
-status: reviewed
+status: locked
 -->
 
 "Señor Alvarado desires it entered that he is a bankrupt," says the journal of the houses at Sacramento, and after the word there is a blot. I take it that the clerk had looked up. "Entered," it goes on, with a better pen. Alvarado had said it before anyone else could.
@@ -170,7 +171,7 @@ weight: scene
 target: 450
 plants: ask-in-person
 note: L640; CR-112. 1 June 1861 was a Saturday, so his first working day is Monday the third. What he does with the counsel in 1862 is not foreshadowed. The letter's words are Stage 4's to propose, one or two sentences on the page. It is a godfather's: no argument from Sacramento comes back, no Solon, no article, no condition. The one counsel is all that the two have in common (review forwarded by the author, 26 December 2026, 11:52). Castro is dead and Quiroz has gone: no other man calls him *ahijado* (Martina lives until 1875, L1064).
-status: reviewed
+status: locked
 -->
 
 The messenger saluted, thought about it, and saluted again. It was Monday, and there had been a Protector since Saturday, and nobody had laid down how many he was to get. Behind him the office door stood open, and out on the bench in the passage sat four or five officers with papers on their knees, waiting for Elias to sign them. Marcus Vance had the other end of the table, and was letting them in one at a time.

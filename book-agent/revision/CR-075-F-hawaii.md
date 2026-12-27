@@ -49,14 +49,14 @@ The *Palestine* sails from San Francisco under a Republic venture licence (F5.3,
 
 | Body | What it decides | When | Who |
 |---|---|---|---|
-| The king's government (Kamehameha IV, Victoria as Kuhina Nui, Wyllie, Lot) | Assent to Article XIV; the king's own refusals | May 1861 | Victoria carries the authorization and takes responsibility for it (canon §9) |
+| The king's government (Kamehameha IV, Victoria as Kuhina Nui, Wyllie, Lot) | Assent to Article XIV; the king's own refusals | May 1861 | Victoria carries the authorization and takes responsibility for it (canon §9) *(CR-075-R1, A7: king, council and legislature assent; the houses were sitting in May 1861.)* |
 | Hawaii's delegation in the Confederal Council | Concurrence; the war resolution and its preamble; Hawaii's price | Early July 1861 | "Victoria's party" (CR-068 G2) |
 | Hawaii's legislature (nobles and representatives) | The renewals | 1862, 1863, 1864 | With conditions in 1862 and 1864; delayed and narrow in 1863 (CT16) |
 | The public | Opinion in two languages | From 1861 | The mission and English-language press; the Hawaiian-language press (CR-068) |
 
 - F1.1 **The king.** Hist.: Kamehameha IV refused in 1861 anything that looked like recognition of the South. Wyllie wanted to grant belligerent rights, and the king privately called him an old woman for it (KUYK 65–66). PROPOSED: the king does the same in Pacifica. He lets Victoria carry the authorization, as canon has it, and keeps for himself the one refusal that is his to make: no recognition of Richmond. Kamehameha IV dies on 30 November 1863 (Hist.), and from Lot's accession the refusal is Lot's (F-7). It holds until May 1865 (canon).
 - F1.2 **Victoria's office.** Hist.: Kamehameha IV made her Kuhina Nui in 1855, and Wyllie's constitutional amendments of 1860–62 aimed to reduce the office's power (KUYK 36, 121–123). In Pacifica she keeps the office under Lot (CR-014). In 1861 she is the kingdom's officer who can sign beside the king, and Wyllie's wish to reduce the office (Hist.) is a pressure she has to answer by using it well.
-- F1.3 **Where she is in 1861 (D-9, APPROVED).** She comes to Monterey in May with Hawaii's demands and stays through the Council's night. The calendar works like this (PROPOSED):
+- F1.3 **Where she is in 1861 (D-9, APPROVED).** She comes to Monterey in May with Hawaii's demands and stays through the Council's night. The calendar works like this (PROPOSED): *(CR-075-R1, A7: she sails about 15 May, when the houses have voted, and lands about the 25th.)*
   - Baker's note is delivered in the first week of May (Part E, E4).
   - The packet affair falls in the first half of the month.
   - Victoria signs the kingdom's assent to Article XIV at Honolulu before she sails, beside the king, since no Hawaiian public document is valid without her signature (canon §6). She carries it with Hawaii's demands, and asks Wyllie for his estimate as she leaves (Part D, D1.2).
@@ -75,7 +75,7 @@ The *Palestine* sails from San Francisco under a Republic venture licence (F5.3,
   - the warship that Washington would send to "protect" Honolulu is the kind that boarded its packet and killed its sailor;
   - so a kingdom that cannot make its neutrality respected must either have the Confederation's navy do it or have the Union's navy do it for its own purposes.
   This is the third reason, given in her own terms. It is why the third object stands by Hawaii's name (Part C, C3.3).
-- F2.3 **Who the sailor was (Hist. as the measure).** Hawaii's part in the whaling trade was to supply the ships and to man them. Thousands of young Hawaiian men went to sea on whaleships and merchantmen (KUYK 138). PROPOSED: the sailor killed in the boarding is one of them, serving on a Hawaiian packet. The canon sailor stays unnamed (CR-062 T9). His death makes the boarding a matter for the families of the coast as well as for the court.
+- F2.3 **Who the sailor was (Hist. as the measure).** Hawaii's part in the whaling trade was to supply the ships and to man them. Thousands of young Hawaiian men went to sea on whaleships and merchantmen (KUYK 138). PROPOSED: the sailor killed in the boarding is one of them, serving on a Hawaiian packet. The canon sailor stays unnamed (CR-062 T9). His death makes the boarding a matter for the families of the coast as well as for the court. *Amended by CR-075-R1 (A5): he is Nāone, of Molokaʻi.*
 
 ## F3. Wyllie (P9)
 
@@ -102,7 +102,7 @@ The *Palestine* sails from San Francisco under a Republic venture licence (F5.3,
 
 - F5.1 **What Hawaii wants for itself:**
   1. *The islands:* Johnston back, Palmyra held, the American guano claims gone, Midway kept from becoming an American coaling station.
-  2. *A navy at Honolulu.* Canon's price (two frigates, the second turret ship, the shore batteries; CR-068 G2) is more than safety. It makes Honolulu the Confederation's second naval base, and the kingdom a naval power in its own right.
+  2. *A navy at Honolulu.* Canon's price (two frigates, the second turret ship, the shore batteries; CR-068 G2) is more than safety. It makes Honolulu the Confederation's second naval base, and the kingdom a naval power in its own right. *(CR-075-R1: the frigates come after the war.)*
   3. *Honolulu as the North Pacific's harbour.* In the later 1850s the New England owners sent out their own supplies, agents and money to cut Honolulu's merchants out of the whaling profits (KUYK 139). A Pacific with no American station leaves Honolulu as the only port of refit and coal between the coast and Asia.
   4. *Weight inside the Confederation.* California grows on land by the fourth object, so Hawaii wants a sphere at sea to balance it: the land to California, the sea to Hawaii. It is Lot's fear of 1865 (canon §12), met in advance.
 

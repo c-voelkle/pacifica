@@ -6,6 +6,7 @@ canon = ["CR-034", "CR-049", "CR-108-R11"]
 mode = "mixed"
 mode_note = "Opens live on Elias, in wind and noise. The Chronicler comes second and explains what the floor has left as a puzzle (author, 25 December 2026, 22:12)."
 draft = "r1"
+locked = 2026-12-27
 +++
 
 § the-testing-floor · elias · 1861-04-23
@@ -21,7 +22,7 @@ unsaid: that the same tag shows her bargain holding and shows who could stop it
 weight: set-piece
 target: 1200
 note: L491, L494, L523, L608, L686 (Fort Churchill); G1 Q5; author, 26 December 2026. The rope is the section's one payoff for Washoe, and it is provisional: the goods go over on the word of an American fort that was not there a year ago. The fort lies east of the mines and not on the road, so the tag has its permit and no stamp of passage (author, 26 December 2026, 11:18; `research.md` R1). A test length is broken, not the order. Round iron rope, two and a half inches round, eleven tons in the contract (Hallidie's own table; research.md). Zeuner's circles are drawn full size, so the boy carries the length from the paper to the iron with a rule. Elias loses because he backs experience. Hallidie (25), Zeuner (32). They treat him without deference; nobody explains why. He did not recruit Zeuner (Weisbach sent him, L491) or Hallidie (came as a boy). Rafael gives his name and his town when he is asked, and that is all. The garlic (tellurium) is noticed and not explained; the bill is mentioned and not explained. Nobody praises anything. Stage 3: Zeuner's diagram, period indicator cards, the testing machine, hoisting rope on the Comstock in 1861 (Ophir, Gould & Curry), breaking weights, the garlic. The line on the tag is the *Palestine*'s form (chapter 31: "there's a line for where she's bound, and it said, *the Pacific*"). He looks at that line on every paper now, and it is not explained.
-status: reviewed
+status: locked
 -->
 
 "Five dollars," said Gustav Zeuner, and held out his hand for it, flat, as if he were feeling for rain.
@@ -110,7 +111,7 @@ unsaid: that this was good policy
 weight: scene
 target: 525
 note: Chr2 and the section's archive slot (G1 Q16; author G2 directives, 26 December 2026). L486, L491 (Weisbach, chairs and citizenship), L502 (Sylvester), L523, L568 (the mill is California's under its deputy, not the Chancellor's); CR-034 A12, A19, A22; CR-049 N1. Pays the ore of `the-first-clause` (chapter 26), which carries no thread slug because the chapter is locked. The royalty share pays the school, not the chair (L491). New citizens do swear a civil oath (Naturalization Act of 1849; Ralston, L684), so nobody says *no oath*: the test that is missing is of religion and nation. The London debt shares its sentence with the royalty. Cambridge in Sylvester's hand is approved (author, 26 December 2026, 12:18). Freiberg is in Saxony, as Dresden is. The prize questions of 1858 are one clause. No mineral name (brief §7).
-status: reviewed
+status: locked
 -->
 
 The garlic was tellurium. If a man gets a trace of it on his skin it comes out on his breath for weeks, and washing does no good. Genth had taken gold ore from Carson Hill that no mill could get the gold out of, and in 1858 he found what was holding it, and that if you roasted the stuff and gave it chlorine it let go. He printed this in the first number of the school's own journal, the *Mittheilungen*, in German and in English, and a clerk at Carquinez posted the number to every technical library in Europe that anybody could think of. His list is in the Thalassia Archive. It has two hundred addresses, and down the right-hand side he ruled a wide margin for the answers. For four months there is nothing in it but his own trouble with the mails. "Klausthal. Returned, carriage unpaid. Sent again, paid."
@@ -135,7 +136,7 @@ weight: scene
 target: 950
 plants: bad-coal, boat-flag
 note: L512–L518; G1 Q6, Q8; CR-108-R11 A19; author G2 directives (26 December 2026). Ericsson is NOT a sunny campus bohemian—he is a 57-year-old imperious, volcanic Swedish ironmaster who respects only people who can stand up to him on iron and steam (Elias, who funded him through a failure, L512, and Turner). *Turner* by surname only, and one exchange; his departure is not mentioned. The red star is California's and the eight points are the islands; nobody says so, and the islander's count shows it (author's comment, 26 December 2026). Elias asks what it is and is told that it's for the boat. What the flag becomes is not hinted at, by him or by the narration. He says why he wants a date, and Ericsson why he will not give one; neither says *this summer*. Ericsson is going up to the laboratory that evening, so Elias will. He will not name a day because, if the ring has a flaw, he will break it himself and cast another; he has done it before, with one hand (*Hist.*; research.md). The second finger of his right hand is gone, and that is seen once, when he points. The turret's wall is wrought plates and is not here; only the ring is cast.
-status: reviewed
+status: locked
 -->
 
 "You are standing on my ship!"

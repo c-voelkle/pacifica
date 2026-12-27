@@ -6,6 +6,7 @@ canon = ["CR-108", "CR-108-R11", "CR-034", "CR-075"]
 mode = "mixed"
 mode_note = "Opens live on Elias (author, 25 December 2026, 22:12). The Chronicler answers, second, the question the ambush has raised."
 draft = "r1"
+locked = 2026-12-27
 +++
 
 § the-assent · elias · 1860-08
@@ -21,7 +22,7 @@ unsaid: that the last time this Council was asked to stand up to Washington it w
 weight: scene
 target: 900
 note: L604, L606, L558, L562; G1 Q17. ʻĪʻī as the delegate who reads is approved by the author, 26 December 2026 (10:05) (he led the mission of 1854 and measured the two staffs, chapter 30). The sentence itself is for Stage 3; it is not quoted from canon, which has none. She sits behind the delegation and does not speak. The child is "his son" at most and unnamed here: the naming is `the-nursery`'s. Kiyoshi guard: never "first son" (1.1.5 brief, Q18). The note with a date is approved by the author, 26 December 2026 (10:47) (L606: Washington threatens retaliation); it rhymes with the French paper of 1849 (chapter 27), and only the two of them hear it. Kalama Island is not named here. The reader of chapter 31 may think of it when the note is read, and Elias does not until the sentence is.
-status: reviewed
+status: locked
 -->
 
 John Papa ʻĪʻī kept his spectacles in a case of koa wood, and he was having some trouble with the lid.
@@ -76,7 +77,7 @@ unsaid: that the missing paper is a promise made in the rain, which no archive h
 weight: scene
 target: 550
 note: Chr1. L368, L579, L596, L599, L604; CR-075 F5.2, F5.3 (step 3; Midway and Palmyra, 1859). Rebuilt on the author's word of 26 December 2026 (09:57). The Chronicler has the draft and does not have the rain: he can find no paper that says why the man changed. The reader was at the head of Nuʻuanu (chapter 31) and knows. It is recalled in a sentence or two and not retold. He does not wink at it: he looks for a paper, finds none, and says so once. He gives no verdict on the order either. First page in the book to name the Treaty of Monterey. It stops before the Carson Convention (`ranchero-spotty`). No savagery and no scenery: Numaga by name; the women's abduction is said plainly and once.
-status: reviewed
+status: locked
 -->
 
 Elias wrote *a rock* first. It is there in the draft, in September of 1858, with one stroke through it, and over it, smaller, he has put *so remote an island*. The fair copy went to Honolulu over the clerk's name. "The Council cannot advise His Majesty to quarrel with the United States for so remote an island."
@@ -106,7 +107,7 @@ unsaid: the promise in the rain; neither names it, and each notices that the oth
 weight: scene
 target: 800
 note: Author, 26 December 2026: the loss of Kalama Island is the foundation of the section (09:57); no resentment between them yet (amends L608, "and increasingly resent"); the tension is that they may be wrong, and the arc is longer than this section (09:52). Chapter 31: "It was the right advice. We couldn't have held it, and I'd give it again." He has been building for the harbor since 1859 (L514; by April 1861 the Confederation has "some armored warships", L612), so she never says that he has nothing: her case is that yielding buys time for the ships (author's comment, 26 December 2026, 10:26). "Two hulls" is approved by the author, 26 December 2026 (11:00): the two new steamers with iron plate that are finished in 1861, beside three older wooden ones; the turret ship is separate. Nobody says what the ships are for. (Unsaid lines: review forwarded by the author, 26 December 2026, 12:10.) L579, L604, L608; CR-075 F5.3 (Midway and Palmyra, 1859). The French landing (chapter 27) gets one particular, since Kalama carries the scene. She is Herbert's Chani in the book: loyal, inside the project, and arguing. **Warmth (for Stage 4):** she uses his advice of 1858 because she trusts the man she married to hear it from her, when nobody else at Monterey can say it to him. It is never a score. They are close enough to whisper from the first line, and end closer. No line explains this. CR-098 (the name; first naming on the page). Victoria's Hawaiian to the child is Stage 3's. No hint of Kiyoshi, and none of Mōkapu or Hilo. The cut from this lamp to chapter 33's open sashes has nothing in between. He says his son's name wrong, *Kālā-nimoku*, and she tells him that he has called the child a dollar; he mends it and does it again (author, 26 December 2026, 12:41; `research.md` R9). The joke carries the kingdom's customs: they go to the Confederation, and Monterey pays back a fixed sum (author, 26 December 2026, 12:47; CR-057-R1). Target raised from 650 to 800 for the two.
-status: reviewed
+status: locked
 -->
 
 "Softly," whispered Victoria. "He has only this minute gone off."

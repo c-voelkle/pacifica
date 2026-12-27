@@ -6,6 +6,7 @@ canon = ["CR-068", "CR-075", "CR-108-R11"]
 mode = "mixed"
 mode_note = "The Chronicler opens it: the second and last place in the section where American history comes through the door."
 draft = "r1"
+locked = 2026-12-27
 +++
 
 § the-two-sumters · chronicler · 1861-03/1861-06
@@ -22,7 +23,7 @@ unsaid: that he wanted the war, or that he did not
 weight: set-piece
 target: 600
 note: Chr5, forensic. L627, L652; CR-068 K14, K15, M8, A6; G1 Q3, Q10. The two passages are real and are quoted (short). The answer about bread is in the message as history has it. The invented passage of the message is not quoted. He says his doubt once. The verdict: the contrast suggests that Sumter was a choice, and does not prove that he wanted a war.
-status: reviewed
+status: locked
 -->
 
 "I hold that in contemplation of universal law and of the Constitution the Union of these States is perpetual."
@@ -54,7 +55,7 @@ unsaid: that one of the objects of the war is a promise he made to his wife
 weight: set-piece
 target: 1300
 note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. He reads the line because Victoria has made him tell the Council in particular (CR-075 E4.3; CR-075-R1 D-1, author, 26 December 2026, 12:18); it is not printed and Baker is not told. The two are mission-family members of Hawaii's delegation (CR-075 C8; author, 26 December 2026, 11:00), and nobody remarks on it; it is no longer the night's one division (author, 27 December 2026, 15:19). Three objects are given in words, and the other two are named. The sealed minute is the promise made binding (CR-075 F5.6: "He does not tell her that is what it is. She knows."); Sherman's question is new, approved by the author, 26 December 2026 (10:05): the respondent gets nearer to it than anyone and does not know it. The flag is `the-star`'s.
-status: reviewed
+status: locked
 -->
 
 The clerk stumbled on *regret*. He had come through *release* well enough, and *inquiry*, and a sum of money for the mother of the man who had been killed on the packet, and then he saw what the next word was, and that it was the President of the United States who was saying it. He went back and took it again.
@@ -223,7 +224,7 @@ weight: scene
 target: 450
 pays-off: boat-flag
 note: CR-108-R11 A19; G1 Q8; L652 (mid-July). The king keeps his own flag at Honolulu. Nothing is compared with 1846 or 1856. Whether the crew's two fellows are aboard is not said. Stage 3: July fog, the hour, the ship's name.
-status: reviewed
+status: locked
 -->
 
 The boatswain had the flag in his arms, and was turning it round and round, looking for the top.
@@ -267,7 +268,7 @@ unsaid: that he can name his wrong, and that it is in the minute he had sealed
 weight: scene
 target: 700
 note: **For Stage 4:** the message asks a people to name its wrong in public, and the deepest wrong Elias can name is the one he has just sealed in a minute. The irony stays in the *unsaid*; no line points at it. L652; CR-068 G1, PP2; G1 Q3, Q10. The invented passage is paraphrased and never set in quotation marks as Lincoln's. The message names no country and was written before the crossing. Stage 3: the overland time of the message; the telegram's news (the crossing; Astoria's day is OPEN, CR-068 K18). End of the section; I-5 follows.
-status: reviewed
+status: locked
 -->
 
 The wrapper had torn across, and there was Lincoln's name with half of New York's hotel advertisements on top of it. Elias pulled the rest off and let it fall. It was the message to Congress, of the fourth of July. It had been better than a fortnight on the road, and had lost a corner in some river, and it filled the front of the paper and went over.

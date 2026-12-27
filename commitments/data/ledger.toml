@@ -712,7 +712,25 @@ conditions = ["Victoria refuses a permanent Californian base at Pearl Harbor"]
 status = "CANON"
 section = 6
 quote = "In the **Treaty of Honolulu**, negotiated in 1855, she agrees to customs reciprocity and a Californian coaling station at Honolulu while refusing Elias's wish for a permanent base at Pearl Harbor."
-open = "Term not stated; whether customs reciprocity is absorbed by the 1856 confederal customs union is not stated. Year given as negotiation, not ratification."
+open = "Term not stated. The customs reciprocity is absorbed by the customs union of 1856 (CR-057-R1; C-1856-HAWAII-CUSTOMS). Year given as negotiation, not ratification."
+
+[[commitment]]
+id = "C-1856-HAWAII-CUSTOMS"
+name = "The quarterly payment for Honolulu's duties"
+kind = "guarantee"
+parties = ["PAC", "HI"]
+from = 1856
+until = 1865
+owes = [
+  { by = "HI", to = "PAC", what = "the duties taken at Honolulu, collected by the kingdom's own officers" },
+  { by = "PAC", to = "HI", what = "a fixed sum every quarter for the kingdom's courts and schools, set on the harbor's best year under the old duty of five per cent" },
+]
+conditions = ["voted in the Confederal Assembly's yearly estimates"]
+status = "APPROVED"
+cr = "CR-057-R1"
+section = 8
+quote = "The duties that the kingdom's collectors take at Honolulu go to the Confederation, and Monterey sends the king a fixed sum every quarter for his courts and schools."
+open = "The amount is not stated. From 1865 the payment is carried by C-1865-HI-GUARANTEES."
 
 [[commitment]]
 id = "C-1855-SHIMODA"
@@ -979,6 +997,7 @@ conditions = [
   "California's side: the President's assent, given on the advice of the two houses after a hearing at Sacramento in the last days of May 1861, where Alvarado asks that the assent lapse unless the Protector asks again in person; the condition is not voted (CR-112 D-27, D-36)",
 ]
 status = "CANON"
+label_note = "Unlabelled base text; CR-075-R1's two sentences on the letters stand before it in the same paragraph."
 section = 9
 quote = "The Council invokes Article XIV with formal assent from both member governments and appoints Elias Protector for one year."
 more_quotes = [
@@ -1249,6 +1268,7 @@ parties = ["PAC", "HI"]
 from = 1865
 owes = [
   { by = "PAC", to = "HI", what = "protection of Hawaiian kingship, the Kuhina Nui, local institutions and agreed revenues, as protected provisions that cabinet legislation may not touch" },
+  { by = "PAC", to = "HI", what = "the agreed revenues: the payment for Honolulu's duties, a first charge on the customs outside the yearly vote, measured every five years by Honolulu's returns; neither the measure nor the floor, the sum of 1865, is lowered without the kingdom's consent (CR-057-R1)" },
 ]
 conditions = [
   "protected provisions of the Enabling Law, whose later breach cannot be justified by the authority it grants",
@@ -1259,10 +1279,27 @@ section = 12
 quote = "The form of the law and the protection of Hawaiian kingship, the Kuhina Nui and local institutions were promised by the Council's resolution of November 1864."
 more_quotes = [
   "Hawaii now bargains for the agreed revenues and for the list of protected provisions that cabinet legislation may not touch, and wins both.",
+  "It is taken out of the Assembly's yearly vote and becomes the first thing that the customs pay.",
   "The cabinet may legislate around specified provisions, but the Hawaiian crown, Kuhina Nui and local institutions are protected.",
   "The guarantees become protected provisions of the Enabling Law, whose later breach cannot be justified by the authority it grants.",
 ]
-open = "Promised by the Council's resolution of 12 November 1864 (CR-068) and won at Monterey in the summer of 1865. The amount of the agreed revenues and whether the guarantees survive the 1887 lapse of the enabling delegation are not stated."
+open = "Promised by the Council's resolution of 12 November 1864 (CR-068) and won at Monterey in the summer of 1865. The amount of the agreed revenues, whether the appointed Territorial Council of 1876 can give the kingdom's consent, and whether the guarantees survive the 1887 lapse of the enabling delegation are not stated."
+
+[[commitment]]
+id = "C-1861-HONOLULU-STEAMERS"
+name = "The pledge of the two armored steamers"
+kind = "guarantee"
+parties = ["PAC", "HI"]
+from = 1861
+owes = [
+  { by = "PAC", to = "HI", what = "the two armored steamers, when the war is over" },
+]
+conditions = ["they serve the war until it is won"]
+status = "APPROVED"
+cr = "CR-075-R1"
+section = 9
+quote = "The two armored steamers are pledged to Honolulu. They serve the war until it is won, and are Honolulu's when it is over."
+open = "When and how the pledge is kept is not stated."
 
 # ---------------------------------------------------------------------------
 # The Western peace (1865–1871)

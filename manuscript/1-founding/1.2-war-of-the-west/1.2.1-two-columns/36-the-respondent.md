@@ -6,6 +6,7 @@ canon = ["CR-075", "CR-068", "CR-067", "CR-069"]
 mode = "pov"
 mode_note = "Elias throughout: he saw the evening, and he has built this (G1 Q2; amends CR-075 Part I, I-B5)."
 draft = "r1"
+locked = 2026-12-27
 +++
 
 § the-first-sitting · elias · 1861-06
@@ -22,7 +23,7 @@ weight: set-piece
 target: 1250
 pays-off: ruled-sheet
 note: L646; CR-075 D1–D3, D2.2. The echo is in the objects only: nobody mentions Carquinez, and nobody laughs. Elias speaks least and asks the questions the voters will ask. San Juan's Casey, and Port Townsend, are one exchange between Sherman and Marcus. Clock: the first battle in Virginia is three weeks off, and nobody has a date.
-status: reviewed
+status: locked
 -->
 
 The last shutter stuck, and the Council's clerk had to put his shoulder to it. For a moment there was a bar of sun lying across both tables, no wider than a ruler, and then it was gone, and everybody's face had turned yellow. It was five in the afternoon at the end of June. They had lit three lamps.
@@ -128,7 +129,7 @@ unsaid: whose advice it was
 weight: scene
 target: 600
 note: L646; CR-075 F2.2, F1.1, I-B4 (Elias's eyes by canon). The room is the room of `the-assent`. Her island clause is `the-objects`'. Kalama Island is the evidence (author, 26 December 2026; L579). ʻĪʻī knows whose advice it was, and so may Vallejo. Her second bet, on the Convention, was peace, and she is standing up to vote for the war.
-status: reviewed
+status: locked
 -->
 
 Before they began on the second evening Victoria took off her gloves, and laid them on the clerk's paper. He had been about to write her name. He looked at them, and put down his pen.
@@ -175,7 +176,7 @@ weight: scene
 target: 900
 plants: the-paper-money
 note: L646, L656; CR-075 D3.3–D3.5, D4, D5. Ralston's rule (ask the houses, do not order them) is one sentence and pays in 1862. Elias's own part (D3.7) is off the page. "We cannot have two kings" is available and optional. The minutes are sealed at the end of `the-objects`. The Bank's first full appearance on the page (author, 26 December 2026, 12:47; CR-057-R1): about 100 words, in things and not in explanation. Nobody has to take the note, and the Bank pays gold for it at San Francisco or Honolulu. Nobody points out that Elias cannot print his way through this war. Plants 3.3.4, the refusal to print.
-status: reviewed
+status: locked
 -->
 
 "I swear I won't say a word about it," said William Ralston at the door, with his right hand up and his hat still on.

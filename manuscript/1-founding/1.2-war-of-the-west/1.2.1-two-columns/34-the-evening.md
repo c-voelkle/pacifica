@@ -6,6 +6,7 @@ canon = ["CR-049", "CR-049-R1", "CR-034"]
 mode = "pov"
 mode_note = "Elias throughout, so that the evening and the sittings of chapter 36 are seen by the same man (G1 Q2)."
 draft = "r2"
+locked = 2026-12-27
 +++
 
 § supper · elias · 1861-04-23
@@ -21,7 +22,7 @@ unsaid: that the place runs without him now, and he wishes for an hour that he s
 weight: scene
 target: 700
 note: L506, L512–L518, L523, L526, L568; author G2 directives (26 December 2026). Distinct personalities: Genth (40–41, quiet, meticulous, dryly mischievous center), Sylvester (46, rescued from a one-line cameo—booming, poetic, theatrical, pacing Londoner who hates mechanical plodding and loves a bright fight). No Washoe ore here: the rope has carried it. The bill is the Confederation's (the mill and its royalty are California's). He wins the eleven-dollar point because he reads the accounts he signs, and nobody says so. Genth had asked for assistants of his own choosing in 1851, and Elias agreed by the next mail (chapter 26); the terms of 1854 went out over Elias's signature (approved, author, 26 December 2026, 12:18), and Genth's quoting them is the only place where his hand in the school shows; it is a joke at his expense, never a compliment. The assistant's garlic is explained by now (Chr2), and somebody moves down the bench. The machine is not praised: its attendant is bored by it. Ericsson still has not given a date. The *Comptes rendus* is the journal under the oranges. Peirce is not named to Elias until `the-hour`.
-status: reviewed
+status: locked
 -->
 
 There was something under the bread. Elias had taken two slices off the plate before he saw the edge of it, and it was a bill.
@@ -82,7 +83,7 @@ weight: set-piece
 target: 1800
 plants: struck-readings, ruled-sheet
 note: L526, L506; CR-049; G1 Q4, Q7. R2, the author, 26 December 2026, 20:15 and 20:20: at r1 she made the claim, ran the demonstration and never lost a point, on the day a boy of fourteen beats a foreman; it read as wish fulfillment. She is a recorder, and what she has is what she was there for. The reader of I-4 knows about the hour; Elias does not, and nobody tells him. (The plate is dry collodio-albumen and not wet collodion or gelatin; three weeks is as long as it keeps, so it is as long as she can wait; the salt lies in a paper tray, since glass or a dish would stop most of it: research.md.) Peirce, conceding, offers his father's rule for doubtful observations (*Hist.*, 1852) to strike out one bad reading, a dish of ground pitchblende; the ore's share of uranium is off the dealer's label; she would sooner leave it in, and Genth lets her. He has sat through these evenings before (CR-075 D2.1), and one clause says so; he does not say what he wants the sheet for; he yielded to Victoria in the nursery and has not told the Council; and what holds him tonight is that Peirce can be wrong and laugh. Elias has been waiting since August to find out whether he was wrong, and it will not be funny (author, 26 December 2026: the stakes carry the tension). Elias does not follow all of it, and the narration says where he stops following. Her age is given once. No *ray*, no *radioactive*. Open to 1867 and 1908; `the-right-fortnight` is touched and not paid.
-status: reviewed
+status: locked
 -->
 
 The man in the muffler got up and put the sash down again. He was a visitor, from Freiberg, and as soon as he had settled himself a girl on the window seat leaned over without turning her head and put it up. Elias moved his stool. He had been given the one by the stove, and he was roasting on that side of him, and on the other there was a draft with salt in it.
@@ -225,7 +226,7 @@ unsaid: that he cannot swim, and that he is taking one more hour before he goes 
 weight: bridge
 target: 400
 note: The news of Sumter reached San Francisco on 24 April (*Hist.*). The scene does not hint at it and no line leans on it. The water is `the-surf`'s (chapter 30): a man who has been in it once. The moon is behind the watchers, over the hills: Carquinez is on the south shore (chapter 11) (author, 26 December 2026, 11:18; `research.md` R2).
-status: reviewed
+status: locked
 -->
 
 Zeuner went in off the end of the landing with all his clothes on, and came up shouting that it was warm. It was not. Two of his pupils went in after him to tell him so.
