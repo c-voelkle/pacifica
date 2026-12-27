@@ -146,4 +146,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **For the lock:** `CR-075-R1` records the two votes; `CR-057-R1` needs its fresh-context review; the Hawaiian reader's list.
 
-**Resume here:** the section's lock (Stage 6).
+**16:20, before the lock.** The Chronicler's five passages read alone by the author (Doc https://claude.ai/artifact/EXBPXzDdmPQsg54t2AvqKf): two edits, both in *the-two-sumters* (more than half of South Carolina's people were slaves and had no vote; the salt pork), and nothing more. `CR-057-R1` reviewed in a fresh context, decided by the author and revised (r2). The section's summary and the readers' ledger are drafted for his one read.
+
+**Resume here:** the author reads the summary and approves the lock with `CR-075-R1` and `CR-057-R1`; then both are integrated.
