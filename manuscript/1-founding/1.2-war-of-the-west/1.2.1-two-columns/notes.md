@@ -132,6 +132,8 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **Ch. 36, r1** (Doc https://claude.ai/artifact/WRDHGhGKp1H4Uf8sCYMaKC): drafted, Pass A, B1, B2, one fix list. Changed by the readers: the question before the Council, the rules and the word *respondent* are given before Sherman begins; Marcus shows the landing on the map before the Panama paper is read; the paper has a figure (four regiments); Casey keeps his half of San Juan (the joint occupation), and Marcus no longer reads his drill book, which came out in 1862; Sherman says that he is not going north with them (chapter 30); the king's letter names slavery and the conductor; nothing is struck off the sheet, since nothing has been settled; Ralston seven years on the coast (1854, CR-069 P11); ʻĪʻī's look at the head of the table is cut (it all but stated the unsaid line). *New, for the author:* the king's letter in his own words, with the railroad (Hist., 1850); the four regiments; Broderick's one line; the exchange of *two kings* and *One is enough*; Ralston swims in the bay (Hist.); Victoria names Nāone here too, against CR-075 F2.3, as in chapter 35. *Kept against advice:* the commas; the reading of the four territories as if they had been left at the laundry.
 
+**08:24, the author, on `the-letter` (chapter 35):** the Navy Board's messenger would not be carrying Alvarado's mail. The letter is already open on the table, and he lays the coal on top of it.
+
 `CR-075-R1`: the captain's excuse is reworded in both places.
 
 **Resume here:** the author reads chapter 36; then draft chapter 37.

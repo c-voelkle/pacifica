@@ -164,7 +164,7 @@ mentioned: CT-ALVARADO, CT-CASTRO
 turn: He reads the only advice anyone gives him about the office, between two people who want something signed.
 synopsis: On his first working day as Protector Elias reads Alvarado's letter in four pieces, between people who want signatures. It does not ask him to refuse. It says that when the year is out he should go to them himself, in their own house, and let them see his face while they decide. He signs three things before he gets to the end.
 reveals: character: Alvarado still writes to him as a godfather and not as a creditor
-build: Enters on a messenger who salutes twice, and hands him the letter with somebody else's paper on top of it (author's edit, 27 December 2026). Particulars: the godfather's hand, larger than it was; the ink on Elias's thumb; the word *ahijado*. Stops with Marcus saying from the door that it can wait.
+build: Enters on a messenger who salutes twice, and lays a requisition on top of the letter that Elias has just opened (author, 27 December 2026). Particulars: the godfather's hand, larger than it was; the ink on Elias's thumb; the word *ahijado*. Stops with Marcus saying from the door that it can wait.
 unsaid: that the office already feels too busy to walk away from, and he has had it since Saturday
 weight: scene
 target: 450
@@ -175,7 +175,7 @@ status: reviewed
 
 The messenger saluted, thought about it, and saluted again. It was Monday, and there had been a Protector since Saturday, and nobody had laid down how many he was to get. Behind him the office door stood open, and out on the bench in the passage sat four or five officers with papers on their knees, waiting for Elias to sign them. Marcus Vance had the other end of the table, and was letting them in one at a time.
 
-"From the Navy Board, sir," he said, handing him the letter and a requisition for coal on top of it.
+"From the Navy Board, sir," he said, and laid a requisition for coal on top of the letter Elias had just opened.
 
 Elias signed for the coal. When he lifted it off there was a thumbprint on the margin of the letter, in ink, and it was his. *Ahijado,* it said. Godson. There had been a time when half the coast had called him that, for a joke, and there was one man left who was entitled to. It was the first that he had had from San Pablo in six years. He would have known the hand anywhere. It had been the best in the country, small and very quick, a government secretary's. Only the name he had always signed large and plain, and now all of it had got to be as large as the name. There were five or six words to the line, and the lines went downhill.
 
