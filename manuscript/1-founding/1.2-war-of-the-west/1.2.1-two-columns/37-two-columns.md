@@ -29,17 +29,17 @@ status: reviewed
 
 "Any people anywhere, being inclined and having the power, have the right to rise up, and shake off the existing government, and form a new one that suits them better."
 
-They are both Abraham Lincoln. The first is from his inaugural, in March of 1861, and the second is from a speech in Congress, thirteen years before, and a San Francisco paper printed them that same month side by side in two columns, with no word of its own above them or below. People cut it out and kept it. The Chancellor had ordered it, and in July he told his Council so. It is a good trick, and there is nothing unfair in it, since every word is the man's own. I am going to play it on him once more.
+They are both Abraham Lincoln. The first is from his inaugural, in March of 1861, and the second is from a speech in Congress, thirteen years before, and a San Francisco paper printed them that same month side by side in two columns, with no word of its own above them or below. The Chancellor had ordered it, and in July he told his Council so. Pacifican schools still print the page. A child there knows Lincoln from that, and from what the founder wrote to him, and may well grow up without hearing that he ever did anything else.
 
-"I desire that an expedition, to move by sea, be got ready to sail," he wrote to his Secretary of War on the twenty-ninth of March. The order does not say where to. It was for Fort Sumter, in the harbor at Charleston, in South Carolina, where there were some eighty men who had got nearly to the bottom of the salt pork. The United States had another storehouse that week that it could not have held. It was at Sausalito, in the Republic's own harbor, and it had been there by treaty since 1848. No ship was got ready for that one. His Navy Department wrote to the squadron in the Pacific that Monterey was to be given no grievance of any kind. When the Republic shut the storehouse up in June, and put a seal on the door, Washington wrote to protest, and reserved its rights.
+What the children are meant to see is that he changed his mind. I am more struck by the first column. I have had a good many compacts through my hands, and nearly every one of them says who made it, and what for, and when it runs out. The Confederation of Pacifica could not make a man its Protector that summer without putting a date to it. Lincoln had a compact too, and he had looked, and it did not say how long it was for, and he told the crowd that it was for ever, and that this was understood. It was *universal law.* One does not hear a lawyer talk so about a contract. It is what a priest says about a marriage. He had a lawyer's reasons as well, and he gave them second. He belonged to no church, and I do not think that he was pretending.
 
-So there he is in two columns again. He sent ships to the one, and a war began there. He let the other go for the price of a letter, and he must have known, then, how it is done.
+It makes the end of that month the more curious. "I desire that an expedition, to move by sea, be got ready to sail," he wrote to his Secretary of War on the twenty-ninth. The order does not say where to. It was for Fort Sumter, in the harbor at Charleston, in South Carolina, where there were some eighty men who had got nearly to the end of the bread. The United States had another storehouse that week that it could not have held. It was at Sausalito, in Pacifica's own harbor, and it had been there by treaty since 1848. No ship was got ready for that one. In the same week his Navy Department wrote to the squadron in the Pacific that Monterey was to be given no grievance of any kind. When the Protector had the storehouse shut up in June, and a seal put on the door, Washington wrote to protest, and reserved its rights.
 
-I was quite pleased with that until I got to the inventory. The American storekeeper drew it up on the day that the door was sealed, and the Republic's officer put his name under it, and neither of them can have been in a humor to oblige the other. There was coal, and there was cordage. "Beef, salt, 340 barrels, sound." It would have kept the squadron until Christmas. Nobody was going hungry at Sausalito. And Sausalito was a privilege. It stood in another country's harbor, and one has a thing like that until one is asked for it back. South Carolina had been a State for seventy years and more. It said that it was one no longer, and Lincoln, who had just taken his oath to the Constitution, said that it was one still. By June, too, he had a war on his hands, and that is a good reason for not wanting another.
+There are two things to be said for Lincoln here, and the schools leave them out. One is in the inventory that the American storekeeper drew up on the day of the seal, with the Pacifican officer signing under him, and neither of them in a humor to oblige the other. "Beef, salt, 340 barrels, sound." Sausalito could wait, and Charleston could not. The other is that Sausalito was a privilege, in somebody else's harbor, and Charleston, by his law, was his. South Carolina did not see it. It had come into the thing by a vote, in 1788, and it had gone out by a vote, and California had left Mexico with less ceremony than that.
 
-They are not the same storehouse, and I cannot make them so. What I have left is not much. That spring he knew how to be patient when he chose, and at Charleston he chose to send the ships. I think he saw what might come of it. Whether he hoped that it would, I do not know.
+That leaves one week of March. He held his Pacific squadron back and sent ships to Charleston, with soldiers behind the provisions. He chose, both times, and I think he knew what he was setting in front of the batteries. He had given the governor civil word beforehand: provisions only, if they were let in, and no men landed without notice. The first ship was lying off the bar when the harbor opened fire.
 
-He had told Charleston beforehand. He sent word to the governor that there would be provisions in the ships, and that if they were let in he would land no men and no guns without telling him first. There were soldiers on board too, in case they were not. The first of the ships was lying off the bar when the batteries opened on the fort. In July he gave Congress his own account of what he had been asking for. It was "the giving of bread to the few brave and hungry men of the garrison."
+By July, in his message to Congress, the ships and the soldiers had shrunk to a clause, and what he had been asking for was "the giving of bread to the few brave and hungry men of the garrison." The founder himself knew how to write that sort of sentence, yet in all his papers I have not found one to match it.
 
 § the-objects · elias · 1861-07
 <!--
@@ -47,13 +47,13 @@ where: the Council house, Monterey, and its anteroom
 present: CT-ELIAS, CT-KAIULANI, CT-VALLEJO, CT-SHERMAN, CT-JOHN-PAPA-II, Edward Baker
 mentioned: CT-ABRAHAM-LINCOLN, CT-JOHN-BURCH
 turn: She writes the island into the war's objects, he puts it into a sealed minute, and neither says that it was promised.
-synopsis: Lincoln has offered to let the men go, hold an inquiry and pay the sailor's family. Elias lays the offer before the Council whole, with his reply and the eleven Southern letters. He reads one line out of them himself, the one to Montgomery, and nobody answers him. Then he says that he will stand down if the Council prefers the offer. It does not. The objects are read clause by clause and voted. When they come to the islands Victoria moves the words herself. *Or on any island of the Pacific.* Elias finds that he has been holding the edge of the table. After the vote he has a minute read that is not to be printed: at the peace the Council will support the kingdom's claims to its islands. Sherman asks what islands, and is told, and writes it down. Then he goes out to the anteroom, where Baker has been sitting since four o'clock.
+synopsis: Lincoln has offered to let the men go, hold an inquiry and pay the sailor's family. Elias lays the offer before the Council whole, with his reply and the eleven Southern letters. He reads one line out of them himself, the one to Montgomery, and nobody answers him. Then he says that he will stand down if the Council prefers the offer. It very nearly does. De la Guerra, who spoke for the armed force in May, argues for taking it (*we can be wrong once*), and the answer gets nine hands of the twelve that it needs. ʻĪʻī grants him everything and asks what being paid has cost, and it gets fifteen; three have their names put in the minutes. The objects are read clause by clause and voted. When they come to the islands Victoria moves the words herself. *Or on any island of the Pacific.* Elias finds that he has been holding the edge of the table. After the vote he has a minute read that is not to be printed: at the peace the Council will support the kingdom's claims to its islands. Sherman asks what islands, and is told, and writes it down. Then he goes out to the anteroom, where Baker has been sitting since four o'clock.
 reveals: institutions: a war is voted with a list of what would end it
 build: Enters on the word *regret*, in the offer, read out by a clerk who stumbles on it. Particulars: the hands going up clause by clause, and on the fourth object two of Hawaii's staying down; her words going into the margin in the clerk's writing; Baker's cold coffee. He tells Baker that he does not expect Washington to grant what the reply asks. Stops with Baker standing up and holding out his hand.
 unsaid: that one of the objects of the war is a promise he made to his wife
 weight: set-piece
 target: 1300
-note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. He reads the line because Victoria has made him tell the Council in particular (CR-075 E4.3; CR-075-R1 D-1, author, 26 December 2026, 12:18); it is not printed and Baker is not told. The two are mission-family members of Hawaii's delegation (CR-075 C8; author, 26 December 2026, 11:00), the night's one division, and nobody remarks on it. Three objects are given in words, and the other two are named. The sealed minute is the promise made binding (CR-075 F5.6: "He does not tell her that is what it is. She knows."); Sherman's question is new, approved by the author, 26 December 2026 (10:05): the respondent gets nearer to it than anyone and does not know it. The flag is `the-star`'s.
+note: L644, L648, L650, L652; CR-075 C1–C7, C1.5; CR-068 G2; G1 Q2. Amends CR-068 B5, which had Baker's eyes. `kalama-promise` is advanced and stays open. It must be plain that Lincoln offers and Pacifica does not take it. He reads the line because Victoria has made him tell the Council in particular (CR-075 E4.3; CR-075-R1 D-1, author, 26 December 2026, 12:18); it is not printed and Baker is not told. The two are mission-family members of Hawaii's delegation (CR-075 C8; author, 26 December 2026, 11:00), and nobody remarks on it; it is no longer the night's one division (author, 27 December 2026, 15:19). Three objects are given in words, and the other two are named. The sealed minute is the promise made binding (CR-075 F5.6: "He does not tell her that is what it is. She knows."); Sherman's question is new, approved by the author, 26 December 2026 (10:05): the respondent gets nearer to it than anyone and does not know it. The flag is `the-star`'s.
 status: reviewed
 -->
 
@@ -69,7 +69,7 @@ He had tied up the eleven letters again, and now he undid them, and sent them ro
 
 "This one's mine. It's to a gentleman at Montgomery, in March. He'd thought of sending somebody out here who understood about ships." He read it as he would have read an account. "*We cannot send for such a gentleman. If one came, we should not ask him his business.*"
 
-The letters had stopped going round. Pablo de la Guerra looked up from the one that he had, and then across the crack at ʻĪʻī. A cart went by down in the plaza.
+The letters had stopped going round. Pablo de la Guerra looked up from the one that he had, and then across the crack at ʻĪʻī.
 
 "One came," said Elias. "He was on the packet."
 
@@ -89,15 +89,41 @@ It was two pages, and it said no, and gave the reasons. Then it asked for three 
 
 "I should like it better," said one of the kingdom's Americans. He was a missionary's son, with a high collar. There were two of them, and they sat together. "It is five men home, sir. And nobody else's mother."
 
-It was a good while before anybody spoke, and then it was ʻĪʻī, who had taken off his spectacles.
+He looked round for somebody to agree with him. Pablo de la Guerra did.
 
-"It pays for the man," he said. "I have read it several times, and I think that it pays for him honorably. It does not say that they will not do it again."
+"I spoke for this in May," said de la Guerra. "I asked for the men and the ships, and I got them. But I was a winter in Washington with Don Guadalupe, for the treaty, and our rooms were cold, so I walked. You can walk all day there. On every street they were building something, and nobody had told them to. There are twenty millions of them, even without the South. We are a million and a quarter." He still had one of the letters in his hand, and he laid it down. "We have heard for two evenings what they will do. They will lose a battle. They will be slow, and busy, and they will run out of gold. It may be so. I helped to put it on the sheet. But if Mr. Lincoln is wrong about us he loses a river, and next year he can be wrong again. He has the people for it. We can be wrong once."
+
+"It's on the right-hand side," said Elias. "All of it. I know that."
+
+"Then I would take what he offers. I would bury the man, and be ashamed, and be here in ten years. A President of the United States has written that he is sorry. How many of you thought that you would live to read that?"
+
+They voted on the answer. It wanted twelve, and it had nine. Vallejo counted them twice, his own among them, and told them to put their hands down.
+
+"The Judge has not spoken," he said.
+
+ʻĪʻī had taken off his spectacles. "Don Pablo is right," he said. "I have nothing to put against his twenty millions. And the offer pays for the man. I have read it several times, and I think that it pays for him honorably. It does not say that they will not do it again."
 
 "No," said Elias. "He can't say that. If he gives up the search out here he's given it up off Charleston, and he's got a blockade to keep."
 
-"Then I do not know what we should be selling them," said ʻĪʻī.
+"Then it will be done again, and he will be sorry again, and we shall be paid," said ʻĪʻī. "I am an old man, and I know how that goes. The French came to us with a paper, and the English, and then the French. Each time somebody was sorry afterward, and we were still there, as Don Pablo would have us be. There was a little less of us each time to be there." He turned the spectacles over. "I would ask him one thing. Is there a year coming when there will be fewer Americans?"
 
-They voted on the answer. Twelve would have done. There were sixteen hands, and then the two who sat together looked at each other, and there were eighteen.
+"No," said de la Guerra.
+
+"Or when they will be as busy as they are this summer?"
+
+"No, Judge. But I have heard men say that at cards."
+
+"So have I," said ʻĪʻī.
+
+"And if we lose?" said the missionary's son.
+
+"Then we shall have lost it all at once. I do not say that that is better."
+
+They voted again. The hands went up one at a time, and some of them not very far. The missionary's son looked at the man beside him, and put up his. There were fourteen, and after a while there were fifteen, and the last was de la Guerra's.
+
+"I have not changed my mind about the twenty millions," he said. "Write that down too."
+
+Three had kept theirs on the table. They asked to have their names in the minutes, and the clerk wrote them down.
 
 That left the objects. There were five of them. Vallejo had carried the pen off with him in June, and he and ʻĪʻī and de la Guerra had been at them for a week, in two languages, and there was not a line that one or other of them had not struck out. The clerk was to read them one at a time, and there would be a show of hands to each.
 
@@ -121,7 +147,7 @@ Vallejo moved the second. It was the convention of 1848, which he had signed for
 
 At the fourth he slowed down. It was long, and it was the answer to Mr. Burch and his Rocky Mountains. The Confederation would take no people by decree. If there were people on the Pacific slope who chose it, and could govern themselves, it would not hand them back to anybody.
 
-Elias looked along the table and counted, since he always did. The missionary's son had his hands folded on the wood in front of him, and so had the man next to him. "Sixteen," said the clerk, and wrote it down. The fifth was that they would send no army east, though they might lend to any American people that held its own ground, and it had eighteen again. Then there was a sentence to finish with, that was de la Guerra's. What they kept at the peace they would pay for, and they would treat on these five whenever Washington liked, and ask for nothing beyond them.
+Elias looked along the table and counted, since he always did. The missionary's son had his hands folded on the wood in front of him, and so had the man next to him. "Sixteen," said the clerk, and wrote it down. The fifth was that they would send no army east, though they might lend to any American people that held its own ground, and it had eighteen again. Then there was a sentence to finish with. De la Guerra had made it a condition of his hand, and he read it out himself. What they kept at the peace they would pay for, and they would treat on these five whenever Washington liked, and ask for nothing beyond them.
 
 "It can be kept," said William Sherman, from beside the press. He had the five numbered on a card. "I didn't think you'd do it. A man could hold that up next year and see if you'd stuck to it."
 
@@ -149,7 +175,7 @@ It was past ten when Elias went out to the anteroom, by himself, and shut the do
 
 "You've been six hours at it," said Baker. "I didn't think you'd need them. I had a bet with myself that you'd come out at five and hand it back to me."
 
-"They've all seen it. They've voted." Elias gave him the reply. "It's no, and it says what we'd want. You'd better read it here."
+"They've all seen it. They've voted. You very nearly had them." Elias gave him the reply. "It's no, and it says what we'd want. You'd better read it here."
 
 Baker took it over under the lamp and read it standing up. He went fast, as lawyers do, until he came to the three things, and he read those over again.
 
@@ -220,11 +246,11 @@ Victoria had asked for it as soon as the Council had voted. The king had his fla
 
 The boatswain hauled. It went up in a lump, and stuck at the yard, and shook itself out. There was not much wind. It opened a little at a time, blue, and more blue, and then the star.
 
-"*ʻEkahi,*" said Victoria, under her breath. She was beside Elias, with her shawl over her head like the other women. "*ʻElua. ʻEkolu.*"
+"*ʻEkahi,*" said Victoria, under her breath. She was beside Elias, with her shawl over her head like the other women, and she was counting the points. "*ʻElua. ʻEkolu.*" She went all the way round it. "*ʻEhiku. ʻEwalu.*"
 
-He thought that she was watching the star, and then he saw that she was not. She was watching the boatswain's hands. "*ʻEhā,*" said Victoria, "*ʻelima, ʻeono,*" and the blue knuckles took a turn round the cleat, and another. "*ʻEhiku.*" He hitched it, and leaned back on it with his whole weight, and let go, and it stayed where it was.
+"Are they all there?" said Elias.
 
-"*ʻEwalu,*" she said.
+"Eight," said Victoria. But she had stopped looking at the star. She was watching the boatswain's hands. The blue knuckles took a turn round the cleat, and another, and he hitched it, and leaned back on it with his whole weight. He let go, and it stayed where it was.
 
 Along the wharf they had begun to cheer. The whistles went. The flagship drew off, and the rest swung after her one by one, with men packed at the rails, looking back, and the band of some militia company playing something, of which only the drum carried. They were an hour going down the bay. From the end of the wharf one could tell for a good while which was the flagship. After that there was only the last transport, stern on, with her lamp still burning, and the fog had come down as far as the water, and she went in under it.
 
