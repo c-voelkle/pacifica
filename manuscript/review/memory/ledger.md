@@ -42,20 +42,20 @@ Through chapter 37 (July 1861). The two interchapters after chapter 31, I-3 (Edo
 | The old chief of ʻEwa | Named the lands round Puʻuloa. | 28 |
 | David Broderick | Fireman and ward politician; his members carry Elias's majority and the Confederation's ratification. | 25 |
 | Hikozō | Japanese castaway boy in Elias's household; works at Carquinez. | 25 |
-| Frederick Genth | Chemist at Carquinez; "They are not wrong. I made them again." Freed the tellurium gold (1858); shows that uranium salts mark a plate in the dark (1861). Charged eleven dollars twice. | 26 |
-| Kate Layne | The laboratory's recorder, sixteen or so; braid, burned apron, ink. "It's light at six now." Would not strike out the pitchblende. | 34 |
+| Frederick Genth | Chemist at Carquinez; "They are not wrong. I made them again." Freed the tellurium gold (1858); shows that uranium salts mark a plate in the dark and bring down a charged gold leaf (1861). Charged eleven dollars twice. | 26 |
+| Kate Layne | The laboratory's recorder, in on the examination a year before; braid, burned apron, ink. "It's light at six now." Would not strike out the pitchblende. | 34 |
 | John Ericsson | Fifty-seven; built Washington a screw warship that it never paid for; builds the turret ship at Carquinez and gives no date. | 33 |
 | Gustav Zeuner | Professor of engineering, thirty-two; was on a barricade at Dresden in 1849; the two circles. | 33 |
 | Andrew Hallidie | Wire-rope maker at Carquinez. | 33 |
 | Turner | Ericsson's apprentice, tall, a burn on his jaw; found the fault in the fans. | 33 |
 | Rafael Soberanes | Fourteen, of Monterey; set the engine by the drawing. | 33 |
-| Nāone | Of Molokaʻi; at the wheel of the Honolulu packet when an American sloop boarded her (May 1861); killed. A mother. | 35 |
+| Nāone | Of Molokaʻi; at the wheel of the Honolulu packet when an American sloop boarded her (May 1861); would not leave it, and died ("they say that he fell"). A mother. | 35 |
 | Edward Baker | Lincoln's old friend, after whom he named a son who died; lawyer at San Francisco, then the American minister at Monterey; carried the offer and took back the refusal. | 35 |
 | Abraham Lincoln | President of the United States (1861). "Ranchero Spotty" for his speech against the Mexican war; his words of 1848 and of 1861 set side by side. Never on the page. | 35 |
-| Henry Halleck | San Francisco lawyer who never swore; went home to the Union in May 1861. | 35 |
+| Henry Halleck | San Francisco lawyer who never swore; wrote the book the American army learned from; left by the Panama steamer in May 1861. | 35 |
 | William Ralston | San Francisco banker, thirty-five, unsworn; New York's gold; "you ask them". | 36 |
 | Mr. Burch | Member for Trinity; wanted the Rocky Mountains named as the frontier. | 36 |
-| The missionary's son | One of two American members on the kingdom's side; wanted the offer; hand down on the fourth object. | 37 |
+| The missionary's son | One of two American members on the kingdom's side; wanted the offer; voted for the answer the second time; hand down on the fourth object. | 37 |
 | Numaga, Sarah Winnemucca | Paiute chief who argued against the war of 1860; a girl of his people who wrote it down. | 32 |
 | William Sherman | San Francisco banker; the four conditions; refused to command; Inspector-General (1857), who will not take an army into the United States. Ellen, his wife, counts sheets. A brother in the American Senate. The respondent at the sittings of June 1861; will not go north with Marcus. Asked how Kalama is spelled. | 29 |
 | Uehara Hisa | A woman's name at the foot of a report from Kagoshima (1857, ch. 30). In I-3 she tells it herself: glassmaker's daughter of Kagoshima, taught English by Manjirō, lent in secret by the lord of Satsuma to interpret for Elias at Edo, passing for a woman of Naha; the assays in the mint were her idea; laid the sixth fire. | 30 (named); I-3 |
@@ -135,11 +135,11 @@ Through chapter 37 (July 1861). The two interchapters after chapter 31, I-3 (Edo
 | Manjirō's passage | Elias paid the difference; "nobody had asked him to" pay it back. Repaid to the cent, March 1860. |
 | Kalama Island | Given up by the king in autumn 1858 on Elias's advice; claimed by Americans who sailed on the Republic's license; he promises Victoria to get it back. The Council of July 1861 promises under seal to support the kingdom's claims at the peace; Victoria spells the name for Sherman. |
 | Elias's private sheets | Written since the first winter in Sacramento, shown to no one: no one may make an officer give a false account, "not I" (ch. 26). |
-| The eleven letters | Elias's correspondence with the South, January to spring 1861; the eighth (March): "If one came, we should not ask him his business." In the Council's sealed minutes. |
+| The eleven letters | Elias's correspondence with the South, January to spring 1861; the eighth (March): "If one came, we should not ask him his business." Read to the Council in July and entered in its minutes. |
 | The two-columns page | Lincoln against Lincoln, printed for Elias in March 1861 with no name on it; owned to the Council in July. Lies in his drawer. |
 | The ruled sheet | Established and conjecture; taken home from Carquinez; the form used at the June sittings. |
 | *A Treasury that pays in paper cannot pay for long* | The one line on the June sheet that nobody attacked. |
-| The five objects | No American post on the Pacific slope or any island of the Pacific; a new treaty and an agreed frontier; no search of ships; no people taken by decree and none handed back; no army east. What is kept is to be paid for. |
+| The five objects | No American post on the Pacific slope or any island of the Pacific; a new treaty and an agreed frontier; no search of ships in their own waters; no people taken by decree and none handed back; no army east. What is kept is to be paid for. |
 | Alvarado's letter | "Go to them yourself, in their own house"; in Elias's drawer. |
 | *Pua Hau ʻo Maleka* | Victoria's song for Elias, which refused David. |
 | The bar on Elias's fingers | Two fingers burned on the mint's iron slide, saving a cup that held the officials' silver; he said only "from the furnace" (I-3; ch. 31). |
@@ -156,7 +156,7 @@ Through chapter 37 (July 1861). The two interchapters after chapter 31, I-3 (Edo
 | Abigail's child by Elias | Abigail, Caleb (told at the gate), Henry Pruett | Elias |
 | Abigail's marriage to Pruett | Everyone concerned; Caleb told Elias (October 1851) | — |
 | That the advice on Kalama Island was Elias's, and the license the Republic's | Elias, Victoria (December 1858) | Alexander, as far as the page has shown. ʻĪʻī looked on and nodded at "good advice" (ch. 36); the page does not say that he knows. The Council has not been told |
-| Elias's line to Montgomery, and that a Southern agent then came | Victoria (June 1861); the Council, from him (July) | Baker, who was told "everything that'll be printed"; the public |
+| Elias's line to Montgomery, and that a Southern agent then came | Victoria (May 1861); the Council, from him (July) | Baker, who was told "everything that'll be printed"; the public |
 | That the Council's first vote on the answer failed | The Council; Baker was told "you very nearly had them" | Washington, unless Baker says so |
 | Why the lump of pitchblende reads too strong | Nobody; a query in the margin | — |
 | Whose hand wrote the English of the Kagoshima report | Hikozō and Elias read the name | The reader knows from I-3 that she was the interpreter at Edo; Elias can say a line of her report by heart |
