@@ -71,10 +71,10 @@ Ericsson was down there too, drinking water. He had changed his seat twice to ge
 § the-hour · elias · 1861-04-23
 <!--
 where: the Laboratory of Light, Electricity and Matter, Carquinez
-present: CT-ELIAS, CT-KATE-BRANDEGEE, CT-CHARLES-PEIRCE, CT-FREDERICK-GENTH, CT-JAMES-SYLVESTER, CT-ERICSSON, a visitor from Freiberg (muffler, indoors, in April)
+present: CT-ELIAS, CT-KATE-BRANDEGEE, CT-CHARLES-PEIRCE, CT-FREDERICK-GENTH, CT-JAMES-SYLVESTER, CT-ERICSSON, a visitor from Freiberg (muffler, indoors, in April; the opening only)
 mentioned: Niépce de Saint-Victor, Benjamin Peirce
 turn: Peirce takes away half of the rule with an average, Genth cannot answer him, and the girl who took the readings can, because she knows what the light was like at six.
-synopsis: The claim is Genth's and the readings are Kate Layne's. He shows a plate with her mother's door key on it, which lay three weeks in a drawer, wrapped in black paper, under a salt that had been in the dark since the autumn, and he makes the gold leaves fall while she changes the trays. Ericsson finds that the glass neck was losing its varnish from Christmas to February, and forty-four of her readings are to be taken again before he prints. Peirce, appointed to answer, says that the leaves fall because of the fog, and he has worked out from the book how fast, for every hour of the evening. Genth cannot answer: at six he is at his supper. She says that it is light at six now; the mean had December in it. Peirce looks at the book for some time, sees the rest for himself, and laughs. At the end the man from Freiberg writes on the sheet and signs it.
+synopsis: The claim is Genth's and the readings are Kate Layne's. He shows a plate with her mother's door key on it, which lay three weeks in a drawer, wrapped in black paper, under a salt that had been in the dark since the autumn, and he makes the gold leaves fall while she changes the trays. Ericsson finds that the glass neck was losing its varnish from Christmas to February, and forty-four of her readings are to be taken again before he prints. Peirce, appointed to answer, says that the leaves fall because of the fog, and he has worked out from the book how fast, for every hour of the evening. Genth cannot answer: at six he is at his supper. She says that it is light at six now; the mean had December in it. Peirce looks at the book for some time, sees the rest for himself, and laughs.
 reveals: science: uranium acts by itself, always, and nobody in the room can say what it is that acts
 build: Enters on a sash going up. Particulars: the key on the plate, going from hand to hand; the gold leaves coming down together with nobody touching them; her book, with an empty dish read beside every full one. Stops with Elias asking whether he may have the ruled sheet off the wall.
 unsaid: that Peirce can laugh because being wrong here costs him an evening, and not a country
@@ -97,11 +97,11 @@ It went from hand to hand. When it got to the stove Elias held it up against the
 
 "That is the key of Miss Layne's mother," said Genth, "who would like it back. First a dry plate, in a drawer. Then black paper, twice. Then the key, and over the key our salt, in a paper tray. We left it three weeks, because the plate will not keep any longer. Now, M. Niépce puts his salt first out in the sun. In October I wished to try it with one that had never been. That is slow work, and it is dull, and Miss Layne asked me whether she might have it." He drew a dish into the light, and what was in it was black, and as fine as soot. "So these were made fresh, from the ore, at night, and they have been since then in a tin, in the coal hole. And this one is the black oxide, which does not shine even while the sun is on it. It does it as well as the yellow. We have tried everything in the house that has uranium in it, and they all do it, and we have tried what stands next to them on the shelf, and that does not."
 
-"Has one considered a vapor?" said the man in the muffler.
+"Couldn't it be a vapor?" said a voice from the benches.
 
-"It goes through window glass," said Genth, "if it is thin." The man from Freiberg thought about this, and undid one turn of the muffler.
+"It goes through window glass," said Genth, "if it is thin."
 
-Miss Layne had come down off the window seat to help him. She wore her hair in a braid down her back, and she had on a man's canvas apron, with holes burned in it, that reached to her shoes. There was ink on her wrist, and she looked short of sleep. She was the laboratory's recorder, his neighbor told him, and had come in on the examination a year ago to copy figures. She shut the sash behind her, and the man from Freiberg looked round at everybody.
+Miss Layne had come down off the window seat to help him. She wore her hair in a braid down her back, and she had on a man's canvas apron, with holes burned in it, that reached to her shoes. There was ink on her wrist, and she looked short of sleep. She was the laboratory's recorder, his neighbor told him, and had come in on the examination a year ago to copy figures. She shut the sash behind her.
 
 There was an instrument on the table, under a cloth. It was a glass jar with the bottom cut out of it, up on blocks, with a brass rod let down through the neck, and from the end of the rod, inside, two strips of gold leaf hung side by side. Genth rubbed a stick of sealing wax on his sleeve and touched it to the knob, and the leaves sprang apart. She slid an empty tray in underneath, and looked at a watch, and they all sat and looked at the leaves, which stood where they were.
 
@@ -205,11 +205,7 @@ Genth considered the two of them. "Leave it in," he said. "Put a query. When I h
 
 They were a long time going. They went down the stairs still at it, and some of them came up again to say one thing more. Elias stood in front of the sheet. It was full on both sides, and there were lines on the right that had been struck out and written in again on the left, and *half the rule is weather* had been there for a time and had a stroke through it. Somebody had drawn a key in the corner.
 
-The man from Freiberg came and stood beside him, with the muffler over his arm, and read both columns from the top. Then he asked for the pencil. At the foot, where there was room, he wrote in a small, neat hand, *To be tried at Freiberg.* He considered it.
-
-"At home we do not sign," he told Elias, and signed it.
-
-"What do you do with this?" Elias asked Genth, when the man had gone down.
+"What do you do with this?" Elias asked Genth.
 
 "It is copied fair, for the book," said Genth. "Then it lights the stove."
 
