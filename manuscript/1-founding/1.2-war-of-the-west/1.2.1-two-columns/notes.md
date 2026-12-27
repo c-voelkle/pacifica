@@ -122,6 +122,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **07:21, the author:** would the captain really not have known? No: it is an excuse, not ignorance. **Open in the Doc:** he saw only the king's flag, and nothing about Pacifica; *He knew. But it is true that there was nothing.* The gap is what Victoria's flag of July answers. If accepted: the same wording in the synopsis here, in chapter 36 and in `CR-075-R1` (two places say that he *did not know*).
 
-**07:27, the author, on Sumter in `ranchero-spotty`:** the Chronicler writes from the Pacifican sphere and would not frame the war's beginning as an unqualified act of Southern aggression. **Open in the Doc:** Lincoln sent ships to the fort, and before they were in the guns on shore had opened on it. *Holds for every later Chronicler passage on the war's beginning (chapter 37, 1.2.2).* The word *Sumter* then comes first in `under-what-flag`, from Victoria's side.
+**07:27, the author, on Sumter in `ranchero-spotty`:** the Chronicler writes from the Pacifican sphere and would not frame the war's beginning as an unqualified act of Southern aggression. **Open in the Doc:** Lincoln sent ships to the fort, and before they were in the guns on shore had opened on it. *Holds for every later Chronicler passage on the war's beginning (chapter 37, 1.2.2).*
 
 **Resume here:** the author's comments on chapter 35 (r1, in its Doc), then chapter 36.
