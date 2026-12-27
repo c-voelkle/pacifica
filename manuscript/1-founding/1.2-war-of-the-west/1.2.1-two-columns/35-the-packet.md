@@ -27,13 +27,13 @@ status: reviewed
 
 The man in the woodcut has got hold of a lantern, and is bending down with it to look at a map. He is a good deal too long for the block. Somebody in southern Illinois who had never seen a sombrero has cut him one, about the size of a washtub, and there is a piece torn off the map on the left-hand side. "HAVE YOU SEEN THE SPOT?" says the sheet, which is from September of 1860. "IT WAS HERE IN '46."
 
-*Spot* was Abraham Lincoln's own word. He had stood up in Congress at the end of 1847, a new man, in the middle of a war, and asked the President in eight questions to show him the spot where it began, and his neighbors in Morgan County met and resolved that he would be known there from now on as the Ranchero Spotty of one term. Then the war was over and California was not in the Union, and he went home and practiced law, and the name was there whenever anybody wanted it. Stephen Douglas had the vote out again in 1858, when the two of them were after the same seat in the Senate. By the summer of 1860 there were five hundred Californians across the line in Washoe, and every Democratic paper in the West had the same question, which was a fair one: would the man who had called the last war over that country unconstitutional fight the next?
+*Spot* was Abraham Lincoln's own word. He had stood up in Congress at the end of 1847, a new man, with the war in Mexico still on, and asked the President in eight questions to show him the spot where it began, and his neighbors in Morgan County met and resolved that he would be known there from now on as the Ranchero Spotty of one term. Then the war was over and California was not in the Union, and he went home and practiced law, and the name was there whenever anybody wanted it. Stephen Douglas had all that out again in 1858, when the two of them were after the same seat in the Senate. By the summer of 1860 there were five hundred Californians across the line in Washoe, and every Democratic paper in the West had the same question, which was a fair one: would the man who had called the last war over that country unconstitutional fight the next?
 
-He referred them to his printed record. His friends had more to say. A Republican told a crowd at Peoria that it was the South that had lost the coast, because it would sooner see California foreign than see it free, and had voted so in the Senate. Some of the votes had been like that. The Republican did not go into the others, and the thing went round from one county to the next until people were rather proud of him for having seen it coming. The sheet with the lantern was printed for the counties along the Ohio, which would not have voted for him in any hat.
+He referred them to his printed record. His friends had more to say. A Republican told a crowd at Peoria that it was the South that had lost the coast, because it would sooner see California foreign than see it free, and had voted so in the Senate. Some of the votes had been like that. The Republican did not go into the others, and the thing went round from one county to the next until people were rather proud of Lincoln for having seen it coming. The sheet with the lantern was printed for the counties along the Ohio, which would not have voted for him in any hat.
 
 At Carson, that October, Pacifica agreed to go home. Washoe was American. Whoever had dug there might keep what he had, and there would be a road to bring it out by, and the Democrats said that they had frightened Pacifica off, and the Republicans that it ought never to have been let in. The last of the volunteers were over the summit, going west, before the poll, which was on the sixth of November, and which the man in the woodcut won.
 
-Seven states had left the Union before he took the oath, and in April the South fired on Fort Sumter, in the harbor at Charleston. In between he had found time for California. It is a short note, and it is to Edward Baker, a lawyer at San Francisco whom he had known since they were both young and poor and in debt, and after whom he had named a son. Baker is to go down to Monterey as minister, and he is to write often. There is not a word about Washoe in it.
+Seven states had left the Union before he took the oath, and in April it came to a war, over Fort Sumter, in the harbor at Charleston. In between he had found time for California. It is a short note, and it is to Edward Baker, a lawyer at San Francisco whom he had known since they were both young and poor and in debt, and after whom he had named a son. Baker is to go down to Monterey as minister, and he is to write often. There is not a word about Washoe in it.
 
 In May another lawyer left San Francisco, by a longer road. Henry Halleck had taken half the old Mexican grants through the Republic's register, for American buyers, and he was president of the railroad to San José. He had also written the book out of which the American army learned its business. In all his years there he had never sworn the Republic's oath, or said that he would, and he had his trunks on the first steamer for Panama after the news of Sumter. The Republic had no law that could have kept him, and Monterey did not ask for one.
 
@@ -45,7 +45,7 @@ where: the Customs House wharf and the Chancellor's office, Monterey
 present: CT-ELIAS, CT-KAIULANI, Victoria's secretary (seasick; hatless)
 mentioned: the dead sailor, CT-ALEXANDER, CT-WYLLIE, Edward Baker
 turn: The Union they bet on has boarded a Hawaiian ship, and she must know whether he gave it the excuse.
-synopsis: Victoria comes off the navy's old steamer and says a man's name, *Nāone*, and it is the name of the sailor who was killed. The captain who boarded the packet took off the agent he was after and some of the kingdom's people with him, and she says plainly that the agent was what they said he was. The captain had a proclamation to go by, and had not known, he said, whose protection her flag was under. On the island they had a law to go by, she tells Elias. The Convention that she argued for is seven months old. She has the kingdom's assent with her, voted by the two houses in a session that the king had called on the news of Sumter, with her own signature on it beside the king's, and her hand stays flat on the case. In the nursery she told him never to write out the list of wrongs for them, and she wants to see everything he has written to the South. He puts the letters on the table. In one, his own copy, to a gentleman at Montgomery, he has written: *We cannot send for such a gentleman. If one came, we should not ask him his business.* Under them is a newspaper page, and she asks whose that is, and he says that it is his. She asks whether that is all. "That is all of those," he says.
+synopsis: Victoria comes off the navy's old steamer and says a man's name, *Nāone*, and it is the name of the sailor who was killed. The captain who boarded the packet took off the agent he was after and some of the kingdom's people with him, and she says plainly that the agent was what they said he was. The captain had a proclamation to go by, and he had seen only the king's flag, he said, and nothing about Pacifica. On the island they had a law to go by, she tells Elias. The Convention that she argued for is seven months old. She has the kingdom's assent with her, voted by the two houses in a session that the king had called on the news of Sumter, with her own signature on it beside the king's, and her hand stays flat on the case. In the nursery she told him never to write out the list of wrongs for them, and she wants to see everything he has written to the South. He puts the letters on the table. In one, his own copy, to a gentleman at Montgomery, he has written: *We cannot send for such a gentleman. If one came, we should not ask him his business.* Under them is a newspaper page, and she asks whose that is, and he says that it is his. She asks whether that is all. "That is all of those," he says.
 reveals: institutions: the kingdom's consent is given by a partner who has read the file
 build: Enters on the name, said before she has let go of the rail. Particulars: her case, and her hand flat on it while she reads; the letters, eleven of them; one that she reads twice and turns face down; the page of March, under the last of them. Stops as she squares the letters and unlocks the case.
 unsaid: that they have now yielded twice, and neither can tell whether it was the yielding or his letters that brought the Americans aboard
@@ -59,7 +59,7 @@ She said it before she had let go of the rail. Elias had his hand out to help he
 
 "Nāone," said Victoria again. "It is a name. He was from Molokaʻi."
 
-She came down on to the wharf without the hand. The navy had three old steamers, and this was the oldest of them, and she had gone out in it a month ago with the news of Sumter, to sit down over it with her brother. Behind her two sailors were getting her secretary over the side, green, and without his hat. She had the flat leather case against her chest, with both arms round it, and she had not asked about the boy.
+She came down on to the wharf without the hand. The navy had three old steamers, and this was the oldest of them, and she had gone out in it a month ago, on the news of Sumter, to sit down over it with her brother. Behind her two sailors were getting her secretary over the side, green, and without his hat. She had the flat leather case against her chest, with both arms round it, and she had not asked about the boy.
 
 "Who is he?" said Elias.
 
@@ -71,7 +71,7 @@ She told him there where they stood, with a winch going, and she told it in orde
 
 "What does their captain say?"
 
-"He is very sorry. He wrote to my brother. He has a proclamation, he says, about pirates, and he had cut it out of a newspaper and put it in with the letter so that we should see. And he had not known whose protection our flag was under." She looked at Elias. "He had looked at it, and he did not know. On Kalama they had a law with them. Now it is a proclamation."
+"He is very sorry. He wrote to my brother. He has a proclamation, he says, about pirates, and he had cut it out of a newspaper and put it in with the letter so that we should see. And he saw only my brother's flag, he says, and nothing to tell him that it was any business of Pacifica's." She looked at Elias. "He knew. But it is true that there was nothing. On Kalama they had a law with them. Now it is a proclamation."
 
 "We signed at Carson," said Elias. "We did it all. It's not eight months."
 
@@ -95,13 +95,13 @@ The shutters were closed in the office, against the sun, and it was hot. She sat
 
 "Nor did the captain."
 
-Her hand had not moved. There was a red mark across the back of it, from the edge of the case.
+Her hand had not moved. There was a red mark across the wrist, from the edge of the case.
 
 "I want to see what you have written to the South," said Victoria.
 
 He had not told her that he had written anything. He went over to the press and unlocked it, and moved the estimates, and got them out from behind, and put them down by her other hand. There were eleven of them, and he had tied them up himself. Nobody else had seen them in one place.
 
-She read with the one hand and kept the other where it was. They began in January. There was a commission house at New Orleans that wanted bullion, and did not much mind the price. There was a gentleman at Montgomery, who had wanted ships, and then a loan, and then to be called a government, and he wrote beautifully. In among them were Elias's answers, in his own copies. When she had finished with one she put it on her left and took up the next. She did not hurry, and she did not say anything, and he stood across from her and read them upside down. Out in the passage somebody was fetched a glass of water.
+She read with the one hand and kept the other where it was. They began in January. There was a commission house at New Orleans that wanted bullion, and did not much mind the price. There was a gentleman at Montgomery, who had wanted ships, and then a loan, and then to be called a government, and he wrote beautifully. In among them were Elias's answers, in his own copies. When she had finished with one she put it on her left and took up the next. She did not hurry, and she did not say anything, and he stood across from her and read them upside down. Out in the passage somebody brought a glass of water.
 
 At the eighth she got to the foot, and went back to the top. It was one of Elias's, from March, to the gentleman at Montgomery, who had thought of sending out somebody who understood about ships. He knew which it was from the length. *We cannot send for such a gentleman,* it said. *If one came, we should not ask him his business.*
 
@@ -117,7 +117,7 @@ She was looking at the wall, and her thumb had begun to go along the edge of the
 
 "No," said Victoria. "He may not," and she took up the ninth.
 
-Under the last one there was half a page of a newspaper. It had two columns on it, both of them Lincoln, thirteen years apart, and no name. She read down the one and then down the other, and then she read them across.
+Under the last one there was half a page of a newspaper. It had two columns on it, both of them Lincoln, thirteen years apart, and no name at the foot. She read down the one and then down the other, and then she read them across.
 
 "Whose is this?"
 
