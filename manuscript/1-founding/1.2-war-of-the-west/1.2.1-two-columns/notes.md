@@ -120,4 +120,6 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 
 **27 December 2026, 07:07, outside review of ch. 35 (forwarded by the author):** pass, four catches and three polishes, keep the blot. **Open in the Doc, ten small suggestions:** the mark on the wrist; *with the war in Mexico still on*; Douglas *had all that out again*; *proud of Lincoln*; *on the news of Sumter*; the glass of water; *no name at the foot*; Alvarado named twice; *would bind Hawaii's ally*. If accepted, mirror them and close the chapter.
 
+**07:21, the author:** would the captain really not have known? No: it is an excuse, not ignorance. **Open in the Doc:** he saw only the king's flag, and nothing about Pacifica; *He knew. But it is true that there was nothing.* The gap is what Victoria's flag of July answers. If accepted: the same wording in the synopsis here, in chapter 36 and in `CR-075-R1` (two places say that he *did not know*).
+
 **Resume here:** the author's comments on chapter 35 (r1, in its Doc), then chapter 36.
