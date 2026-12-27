@@ -256,7 +256,7 @@ It was not there. He went down the column for it, and up again.
 
 What Lincoln said was that he had been right. He took back none of it. Any people might do it, anywhere, and he had said so when it was not popular, and he said so now. But he would ask the gentlemen who had been so good as to print him to read the sentence again, because there was a condition in it. The people had to be able to do the thing themselves. If somebody else came and did it for them, then it might be a kindness or it might be a conquest, but it was not that. And it was not enough to be tired of a government. They must have been wronged, and they must be able to stand up in front of the world and say what the wrong was. He would wait, he said, to hear the South's.
 
-He named no other country. It was all about the South, and he had written it ten days before there was a man on board a ship at San Francisco.
+There was no other country named in that part. It was all about the South, and he had written it ten days before there was a man on board a ship at San Francisco.
 
 Elias sat down. He opened the drawer. Alvarado's letter was on top, folded so that one saw *in their own house,* and he moved it, and got out the page of March from under it. The page had gone soft along the folds. He laid it on the table beside the message, and put his finger on the place.
 
