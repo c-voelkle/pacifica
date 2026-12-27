@@ -1,15 +1,15 @@
-<!-- The reader ledger, through: I-4 -
+<!-- The reader ledger, through: 1.2.1, chapter 37 -
 Written from the locked reader edition only: what the pages have said, never canon, records or notes. Extended at each section's lock (PROCEDURE.md, Stage 6) and read once by the author. The reviewer of Pass B1 gets it; Pass B2 never does. -->
 
 # The ledger: what the book has said so far
 
-Through chapter 31 (March 1860) and the two interchapters after it, I-3 (Edo, June 1858) and I-4 (off Nagasaki, December 1857), which step back in time. Chapters are the reader's.
+Through chapter 37 (July 1861). The two interchapters after chapter 31, I-3 (Edo, June 1858) and I-4 (off Nagasaki, December 1857), step back in time. Chapters are the reader's.
 
 ## People
 
 | Who | What the book has said | First |
 |---|---|---|
-| Elias Thorne | Born Franklin, Missouri, c. 1824; son of Reuben and Hannah. French from the Colonel at Taos; muleteers' Spanish. Cannot make a mount enter water since the Arkansas (ch. 3); can't swim (ch. 19). Baptized 1845, citizen; grant on the Carquinez south shore (1846). Castro's surveyor; Director of Mines from November 1848. Called "the Assayer" / *El Ensayador* (ch. 18, 24). "Eli" to Abigail only. 27 in June 1851. Superintendent of Mines and Public Revenue (1852); First Minister (late 1855), sold all his Mokelumne shares at auction; Chancellor of the Confederation (end of 1856), giving up his other offices. Thrown at Kalauao (1855); in the surf at Waikīkī (1856). At Edo in 1858; a mark healed white across two fingers, "from a furnace". Married Victoria, November 1858; a son, March 1860. | 1 |
+| Elias Thorne | Born Franklin, Missouri, c. 1824; son of Reuben and Hannah. French from the Colonel at Taos; muleteers' Spanish. Cannot make a mount enter water since the Arkansas (ch. 3); can't swim (ch. 19). Baptized 1845, citizen; grant on the Carquinez south shore (1846). Castro's surveyor; Director of Mines from November 1848. Called "the Assayer" / *El Ensayador* (ch. 18, 24). "Eli" to Abigail only. 27 in June 1851. Superintendent of Mines and Public Revenue (1852); First Minister (late 1855), sold all his Mokelumne shares at auction; Chancellor of the Confederation (end of 1856), giving up his other offices. Thrown at Kalauao (1855); in the surf at Waikīkī (1856). At Edo in 1858; a mark healed white across two fingers, "from a furnace". Married Victoria, November 1858; a son, Kalanimoku, March 1860. Protector from 1 June 1861, for a year. Bet on the foreman's ear and lost (ch. 33). Wrote to the South from January 1861, eleven letters; read the eighth to the Council himself (ch. 37). | 1 |
 | Caleb Vance | Former dragoon (Dodge, 1834), team captain in 1841; calls Elias "son" until Paso del Norte. Bad right knee (Jornada), shoulder wound at Olompali. First citizen sworn, 4 July 1846. Partner (a quarter). Southern license commissioner (1850); commands the mounted police (1851), on the southern road. Told Elias only that Abigail "chose a good man" (ch. 25); wrote in July 1856 that the next man to fill the boats "will not be you" (ch. 30). Called "renegade dragoon" in the East. Slow with paper; dances well. | 1 |
 | Abigail Merritt | Silas Merritt's daughter, two years older than Elias; sewed the Plutarch's spine (1837–38). Found him in Sacramento, December 1849. Lovers from New Year 1851. Pregnant by him (due near Christmas 1851); told Caleb, not Elias; married Henry Pruett in August 1851 and sailed 1 September for San Antonio. | 3 |
 | Silas Merritt | Methodist preacher; Elias broke his nose (1836). Took in Hannah and Elias. Died of cholera, autumn 1850. | 3 |
@@ -21,11 +21,11 @@ Through chapter 31 (March 1860) and the two interchapters after it, I-3 (Edo, Ju
 | Mateo Quiroz | Sonoran of Álamos; Placerita quill (1844); read the Mokelumne bar; partner (a quarter, held in Elias's name); his paper of the promise (ch. 13, 20). Pays $2, his nephews $4: "For me he stood. For them, no. Half." Sold his quarter to Elias and Caleb at the register (autumn 1852) and rode home to Sonora. | 6 |
 | Teodoro Lanuza | Corporal on the Jornada; took Elias to del Río. | 5 |
 | José Castro | Commander; La Brea, Gavilan; refused a share; testified for Elias (ch. 20). Named Marcus Vance to succeed him; asked about the Pájaro ford (January 1860); died February 1860, buried at Carmel. | 7 |
-| Juan Bautista Alvarado | Former governor; Elias's godfather; "Here the man is heard before the figure." Sold Frémont the Mariposa. Rode to Navidad. Ruined as surety for his godsons in the panic of 1855; the pear trees; resigned from the Council of State the next day. A guest when the Confederal Council first sat. | 7 |
+| Juan Bautista Alvarado | Former governor; Elias's godfather; "Here the man is heard before the figure." Sold Frémont the Mariposa. Rode to Navidad. Ruined as surety for his godsons in the panic of 1855; the pear trees; resigned from the Council of State the next day. A guest when the Confederal Council first sat. Asked the houses at Sacramento, May 1861, that the assent lapse unless the Protector came in person; wrote to Elias for the first time in six years: "Go to them yourself." | 7 |
 | Doña Martina Castro | Alvarado's wife, Elias's godmother. | 9 |
 | Pío Pico | Civil governor, then President of the Republic until 1850; granted the Carquinez shore; keeps the cedar cabinet's key. | 8 |
-| Mariano Guadalupe Vallejo | Sonoma; Alvarado's uncle; wanted statehood in the Union; seized by the Bears; envoy to Washington; President from autumn 1850; asked whether the members came to him first, and was told no (ch. 21). Named Elias First Minister; gave the order at Benicia himself; signed the Confederation. | 9 |
-| Don Pablo de la Guerra | Customs house (the locked drawer, the key); the two keys; envoy to Washington; treaty commissioner (1851); First Minister after Elias (end of 1856). | 7 |
+| Mariano Guadalupe Vallejo | Sonoma; Alvarado's uncle; wanted statehood in the Union; seized by the Bears; envoy to Washington; President from autumn 1850; asked whether the members came to him first, and was told no (ch. 21). Named Elias First Minister; gave the order at Benicia himself; signed the Confederation. Chairs the Council; signed California's assent (May 1861); wrote the war's objects with ʻĪʻī and de la Guerra. | 9 |
+| Don Pablo de la Guerra | Customs house (the locked drawer, the key); the two keys; envoy to Washington; treaty commissioner (1851); First Minister after Elias (end of 1856). In the Council; spoke for the relief force in May 1860 and the armed force in May 1861; in July argued for Lincoln's offer, "we can be wrong once", and voted for the answer last, on condition that what is kept is paid for. | 7 |
 | William Hartnell | Englishman of the customs house; carried the convention to London. | 7 |
 | John Sutter | New Helvetia; debtor; license station's host; hurt not to be trusted with a creek. | 7 |
 | John C. Frémont | Gavilan; Mariposa; court-martialled; came in by the Gila (1849), never filed a first paper; turned away from the quartz on his own ten leagues; pays $4 a month. | 7 |
@@ -36,22 +36,41 @@ Through chapter 31 (March 1860) and the two interchapters after it, I-3 (Edo, Ju
 | Solano (Sem-Yeto) | Suisun chief; the Carquinez tolls compact. | 9 |
 | Tumu | Miwok, brother of the Mokelumne headman; "so there are two men who heard it"; the leave. | 13 |
 | Frederick Kohler | Chief assayer, Clay Street; failed Ortega; ruled the list of bad names (1855). | 18 |
-| Victoria Kamāmalu | Sister of Alexander and Lot; sixteen on 1 November 1854; Kuhina Nui from January 1855; wrote the treaty's first clause; refused Puʻuloa; leads the choir at Kawaiahaʻo and chants; refused David Kalākaua; married Elias, November 1858; a son, March 1860. | 27 |
-| John Papa ʻĪʻī | Her old guardian; led the mission of 1854; "Can you ask a council to go?"; named 31 July. | 27 |
+| Victoria Kamāmalu | Sister of Alexander and Lot; sixteen on 1 November 1854; Kuhina Nui from January 1855; wrote the treaty's first clause; refused Puʻuloa; leads the choir at Kawaiahaʻo and chants; refused David Kalākaua; married Elias, November 1858; a son, March 1860. Wrote to every member before the king refused Article XIV (August 1860). Has read all eleven letters. Added "or on any island of the Pacific" to the first object. | 27 |
+| John Papa ʻĪʻī | Her old guardian; led the mission of 1854; "Can you ask a council to go?"; named 31 July. In the Council; sixty, a judge; spectacles in a koa case; turned the vote of July 1861. | 27 |
 | Robert Wyllie | The kingdom's Scottish foreign minister. | 28 |
 | The old chief of ʻEwa | Named the lands round Puʻuloa. | 28 |
 | David Broderick | Fireman and ward politician; his members carry Elias's majority and the Confederation's ratification. | 25 |
 | Hikozō | Japanese castaway boy in Elias's household; works at Carquinez. | 25 |
-| Frederick Genth | Chemist at Carquinez; "They are not wrong. I made them again." | 26 |
-| William Sherman | San Francisco banker; the four conditions; refused to command; Inspector-General (1857), who will not take an army into the United States. Ellen, his wife, counts sheets. | 29 |
+| Frederick Genth | Chemist at Carquinez; "They are not wrong. I made them again." Freed the tellurium gold of Carson Hill (1858), and the government's mill pays the school so much on every ton; shows that uranium salts mark a plate in the dark and bring down a charged gold leaf (1861). Charged eleven dollars twice. | 26 |
+| Kate Layne | The laboratory's recorder, in on the examination a year before; braid, burned apron, ink. "It's light at six now." Would not strike out the pitchblende against the rule of Peirce's father; Genth had her put a query. Forty-four of her readings are to be done again, for a varnish. | 34 |
+| John Ericsson | Fifty-seven; built Washington a screw warship that it never paid for; builds the turret ship at Carquinez and gives no date. | 33 |
+| Gustav Zeuner | Professor of engineering, thirty-two; was on a barricade at Dresden in 1849; the two circles. | 33 |
+| Andrew Hallidie | Wire-rope maker at Carquinez; fell off one of his own bridges; tests hoisting rope for a shaft in Washoe. | 33 |
+| Turner | Ericsson's apprentice, tall, a burn on his jaw; found the fault in the fans. | 33 |
+| Rafael Soberanes | Fourteen, of Monterey; set the engine by the drawing. | 33 |
+| Nāone | Of Molokaʻi; at the wheel of the Honolulu packet when an American sloop boarded her (May 1861); would not leave it, and died ("they say that he fell"). A mother. | 35 |
+| Edward Baker | Lincoln's old friend, after whom he named a son who died; lawyer at San Francisco, then the American minister at Monterey; carried the offer and took back the refusal; asked for his passports. Lincoln "will come after you, if it takes him ten years." | 35 |
+| Abraham Lincoln | President of the United States (1861). "Ranchero Spotty" for his speech against the Mexican war; his words of 1848 and of 1861 set side by side. Never on the page. | 35 |
+| Henry Halleck | San Francisco lawyer who never swore; wrote the book the American army learned from; left by the Panama steamer in May 1861. | 35 |
+| William Ralston | San Francisco banker, thirty-five, unsworn. New York pays its way with this coast's gold, forty millions a year: ask the banking houses to keep it home, and never order them, or it will be in London first. | 36 |
+| Kalanimoku | Elias and Victoria's son, born March 1860, named on the page in ch. 32; Elias says it so that it means a dollar. Walks by April 1861. | 31 (unnamed); 32 |
+| Valentín | Seven; at Alvarado's house at San Pablo; rode the gray mare round the yard by himself (the letter, June 1861). | 35 |
+| Silas Casey | Commands the American regiment on the Sound, at Steilacoom; careful; sat down on San Juan Island and "never fired a shot". | 36 |
+| Huntington | Hardware house at Sacramento; showed by his ledgers that the Washoe camps live on California's goods and money. | 36 |
+| Mr. Burch | Member for Trinity; wanted the Rocky Mountains named as the frontier. | 36 |
+| The missionary's son | One of two American members on the kingdom's side; wanted the offer; voted for the answer the second time; hand down on the fourth object. | 37 |
+| Numaga, Sarah Winnemucca | Paiute chief who argued against the war of 1860; a girl of his people who wrote it down. | 32 |
+| James Ott, William Ormsby | The assayer who found the silver in the blue mud of Washoe (1859); the Pennsylvanian who led the volunteers against the Paiutes and was killed (May 1860). | 32 |
+| William Sherman | San Francisco banker; the four conditions; refused to command; Inspector-General (1857), who will not take an army into the United States. Ellen, his wife, counts sheets. A brother in the American Senate. The respondent at the sittings of June 1861; will not go north with Marcus ("I'm not going up there with you"). Asked how Kalama is spelled. | 29 |
 | Uehara Hisa | A woman's name at the foot of a report from Kagoshima (1857, ch. 30). In I-3 she tells it herself: glassmaker's daughter of Kagoshima, taught English by Manjirō, lent in secret by the lord of Satsuma to interpret for Elias at Edo, passing for a woman of Naha; the assays in the mint were her idea; laid the sixth fire. | 30 (named); I-3 |
 | Gonji, Sugita, Ogura | The furnace man, the finance office's man and the mint's man at the shogunate's gold mint. | I-3 |
-| Charles Peirce | From Massachusetts, eighteen in December 1857; left Harvard College; the Calculation Office's youngest computer; at Nagasaki since February 1857. Boastful, quick; wrong by nearly a third about the Japanese hour. Has not answered a letter from his father. | I-4 |
+| Charles Peirce | From Massachusetts, eighteen in December 1857; left Harvard College; the Calculation Office's youngest computer; at Nagasaki since February 1857. Boastful, quick; wrong by nearly a third about the Japanese hour. Has not answered a letter from his father. In April 1861, twenty-one, respondent at Carquinez; finds the fog in Kate Layne's book and then gives it all back. | I-4 |
 | Akamatsu | Fifteen (seventeen as they count); taught Dutch at Edo; pupil of the naval school; reads Mr. Boole in the evenings; reads the blue flag rightly; counted the eleven minutes. | I-4 |
 | Mr. van Kattendyke | Dutch lieutenant commanding the naval school's ship; a temper he can be watched not losing; "I told him both hands." | I-4 |
 | Captain Katsu | First of the Japanese officers at the school; took the cutter farther than he was allowed and says so before the whole ship. | I-4 |
 | Kumazō of Honjima | Sailor of the cutter; found dead in the last light with a rice tub in his lap. | I-4 |
-| Mr. Sylvester | Mathematician; refused a degree at Cambridge because he was a Jew; professor at Carquinez; "Come and be told." | I-4 |
+| Mr. Sylvester | Mathematician; refused a degree at Cambridge because he was a Jew; professor at Carquinez; "Come and be told." Second in mathematics at Cambridge, and an actuary in London, before he sailed in 1855; wrote *Cambridge* at the foot of the list of libraries, with nothing beside it (ch. 33). Keeps a calculating machine that has "never once been interested" (ch. 34). | I-4 |
 | David Kalākaua, Lydia Kamakaʻeha | The suitor the king chose; his sister, Victoria's friend. | 30 |
 | Modesta Castro | Castro's wife. | 31 |
 | Sergeant Ortega | Olompali lancer; failed by half a carat; "I was at Olompali." | 18 |
@@ -64,7 +83,7 @@ Through chapter 31 (March 1860) and the two interchapters after it, I-3 (Edo, Ju
 | Nicanor Tapia | Young Sonoran beaten at the American Camp; held his pan. | 21 |
 | Manjirō ("John Mung") | Japanese castaway raised in Fairhaven; going home where return means death; Elias made up his passage (autumn 1850). Alive at Kagoshima, teaching (letter, 1853); came to San Francisco with the *Kanrin Maru* (March 1860) and repaid the fare. | 22 |
 | Halvor Lunde | Norwegian hulk-keeper; first name on the flood list; tied the lady's handkerchief. | 19 |
-| Marcus Vance | Caleb's younger brother; a lieutenant in the American army (ch. 16); West Point, resigned; sworn 31 May 1851, the fifth anniversary; to drill the mounted police. Head of the General Staff by 1856; enrolled the companies at Benicia; the army's senior officer after Castro (1860). | 16 (named); 24 (on page) |
+| Marcus Vance | Caleb's younger brother; a lieutenant in the American army (ch. 16); West Point, resigned; sworn 31 May 1851, the fifth anniversary; to drill the mounted police. Head of the General Staff by 1856; enrolled the companies at Benicia; the army's senior officer after Castro (1860). Commands the expedition to the Columbia (sailed mid-July 1861). | 16 (named); 24 (on page) |
 | Abner Stebbins | Woods Creek; "Two b's"; his motion heads the gazette's first list. | 17 |
 | Sister Lusk, Hollis, Rourke, Purdy | Congregant with eggs; hardware boarder; Mines office clerk; miner with his mother's ring. | 22, 19, 22, 24 |
 | The archivist | The narrator of the archive passages ("this archive", ch. 1); at the Thalassia Archive, c. 2026, in a reading room where the rain comes off Kāneʻohe Bay (ch. 2). Reads a charter from the names up, as the Strasbourg school does (ch. 11); spoken to in Alsatian by the harbor at Thalassia, which knows a newcomer before he is off the gangway (ch. 16). Has never doubted the recorders' circular, set in the gazette's own type (ch. 24). | 1 (unnamed); 2 (Thalassia Archive) |
@@ -85,8 +104,19 @@ Through chapter 31 (March 1860) and the two interchapters after it, I-3 (Edo, Ju
 | The Vigilance Committees | 1851: four hanged, then amnestied; its companies went into the militia. 1856: two hanged; broken by sworn citizens' companies; its leaders tried. |
 | Treaty with Hawaii (1855) | The ship comes when the king asks and goes when he asks, in two days, and may water at Lahaina; no license for the islands without his leave; goods free; coal ground at Honolulu. Puʻuloa refused. |
 | Confederation of Pacifica (California and Hawaii) | Named by Vallejo for the ocean; no flag of its own on the day. Signed at Honolulu 31 July 1856; a Council at Monterey with half the chairs Hawaii's; in war or grave danger a Protector for a year, once both governments say yes; in his year the ship need not leave. |
+| The Confederal Council | Eighteen, nine a side, at Monterey; twelve votes for a Protector. A crack between the two tables. |
+| Article XIV | A Protector for a year, over ships, customs and soldiers; both governments must assent. Refused by the king, August 1860; assented to in May 1861. |
+| Honolulu's harbor duties | Go to the Confederation; Monterey sends the king a fixed sum every quarter, the same however many ships come in. |
+| The Reserve Bank | Holds the government's gold since 1857. Nobody has to take its notes; it pays gold for them at the counter, at San Francisco or in the islands. May lend the government no more than a year's taxes repay. |
+| Washoe; the Carson agreement | Silver on American soil. Five hundred volunteers there from June to the autumn of 1860; Pacifica went home, and its people kept their claims. Goods across the line now need a pass from the American commander at Fort Churchill. |
+| The American storehouse at Sausalito | There by treaty since 1848; sealed by the Protector in June 1861; 340 barrels of beef. |
+| The London debt | Paid off in 1859; the last bonds came home canceled. |
+| The fleet, July 1861 | Both ironclad steamers are gone to the Columbia with Marcus and four transports. The Bay has three old steamers and Ericsson's turret ship, "a hull without a lid", which has no date and is to have two fans. |
+| What can reach the Sound | The Calculation Office's answer in June 1861: four regiments before winter, if Washington starts now. |
+| The Confederation's flag | A red star of eight points, white-edged, on blue; from a boat flag sewn at Carquinez; first flown mid-July 1861. Asked for by Victoria because the American captain said that he had seen only the king's flag, and nothing to make the packet Pacifica's business. The king and the Republic keep their own. |
 | Treaty with Japan (1858) | Coin by assay; a mixed court under a Japanese president until a day in 1870; no missionaries by treaty; each side teaches the other. |
 | The eighteen treaties (1851) | Homelands never sold; goods never spirits; Native witnesses; road and flume leases at a royalty into each nation's Land Fund account. Only the Upper Mokelumne copy has the leave clause. |
+| The adding machine | At Carquinez, two rooms past the hall; from Stockholm, thought of by a printer and his boy, against misprints. It can only add: it is given the first figures and goes on until it is stopped, and stamps them in lead. In April 1861 it is doing San Francisco's tides for 1863 (ch. 34). |
 | The Calculation Office | At Carquinez; its computers do sums for others; gives a fellowship to Japan; an account begins with the names (I-4). |
 | The naval school at Nagasaki | Kept by the Dutch navy for the shogun; the steamer *Japan*; the only town in the country that would have Peirce (I-4). |
 | The shogunate's mint, Edo | Where a koban's gold is shown to cost four pieces of silver there and twelve abroad (I-3). |
@@ -112,8 +142,14 @@ Through chapter 31 (March 1860) and the two interchapters after it, I-3 (Edo, Ju
 | The American River farm | A land agent's handbill: farms above the flood; Elias pictured the bench on the south bank. |
 | The gray that bucks | The Carquinez yard's gray, which had thrown two of the yard's men and which Lot rode (1849); another at Honolulu (Lot's letter, 1851). |
 | Manjirō's passage | Elias paid the difference; "nobody had asked him to" pay it back. Repaid to the cent, March 1860. |
-| Kalama Island | Given up by the king in autumn 1858 on Elias's advice; claimed by Americans who sailed on the Republic's license; he promises Victoria to get it back. |
+| Kalama Island | Given up by the king in autumn 1858 on Elias's advice; claimed by Americans who sailed on the Republic's license; he promises Victoria to get it back. The Council of July 1861 promises under seal to support the kingdom's claims to its islands at the peace, "including any island the kingdom takes in the course of the war"; Victoria spells the name for Sherman. |
 | Elias's private sheets | Written since the first winter in Sacramento, shown to no one: no one may make an officer give a false account, "not I" (ch. 26). |
+| The eleven letters | Elias's correspondence with the South, January to spring 1861; the eighth (March): "If one came, we should not ask him his business." Read to the Council in July and entered in its minutes. |
+| The two-columns page | Lincoln against Lincoln, printed for Elias in March 1861 with no name on it; owned to the Council in July. Lies in his drawer. |
+| The ruled sheet | Established and conjecture; taken home from Carquinez; the form used at the June sittings. |
+| *A Treasury that pays in paper cannot pay for long* | The one line on the June sheet that nobody attacked. |
+| The five objects | No American post on the Pacific slope or any island of the Pacific; a new treaty and an agreed frontier; no search of ships in their own waters; no people taken by decree and none handed back; no army east. What is kept is to be paid for. |
+| Alvarado's letter | "Go to them yourself, in their own house"; in Elias's drawer. |
 | *Pua Hau ʻo Maleka* | Victoria's song for Elias, which refused David. |
 | The bar on Elias's fingers | Two fingers burned on the mint's iron slide, saving a cup that held the officials' silver; he said only "from the furnace" (I-3; ch. 31). |
 | Elias's book of the assays | To be printed; the sixth fire is credited to "the mission's interpreter", at her wish (I-3). |
@@ -122,13 +158,18 @@ Through chapter 31 (March 1860) and the two interchapters after it, I-3 (Edo, Ju
 | Blue without red | A signal nobody had agreed on: not seen, and north (I-4). |
 | The chant of 31 July 1856 | Elias understood one word, *rain*. |
 
-## Who knows what (end of chapter 31, with I-3 and I-4)
+## Who knows what (end of chapter 37)
 
 | Secret or fact | Knows | Does not know |
 |---|---|---|
 | Abigail's child by Elias | Abigail, Caleb (told at the gate), Henry Pruett | Elias |
 | Abigail's marriage to Pruett | Everyone concerned; Caleb told Elias (October 1851) | — |
-| That the advice on Kalama Island was Elias's, and the license the Republic's | Elias, Victoria (December 1858) | Alexander, as far as the page has shown |
+| That the advice on Kalama Island was Elias's, and the license the Republic's | Elias, Victoria (December 1858) | Alexander, as far as the page has shown. ʻĪʻī looked on and nodded at "good advice" (ch. 36); the page does not say that he knows. The Council has not been told |
+| Elias's line to Montgomery, and that a Southern agent then came | Victoria (May 1861); the Council, from him (July) | Baker, who was told "everything that'll be printed"; the public |
+| What Elias has besides the letters to the South: asked "And that is all?", he said "That is all of those" (ch. 35) | Elias. The page does not say what else there is | Victoria, as far as the page has shown |
+| The seal on the kingdom's islands | The Council, Victoria, Sherman | Baker, who has the five objects; Washington |
+| That the Council's first vote on the answer failed | The Council; Baker was told "you very nearly had them" | Washington, unless Baker says so |
+| Why the lump of pitchblende reads too strong | Nobody; a query in the margin | — |
 | Whose hand wrote the English of the Kagoshima report | Hikozō and Elias read the name | The reader knows from I-3 that she was the interpreter at Edo; Elias can say a line of her report by heart |
 | Runners from the Satsuma residence at Edo | The watcher, who asked "On whose errand?" | No answer was written |
 | Whose fire the sixth was | Hisa, Elias, Gonji | Ogura, who praised the foreigner's |

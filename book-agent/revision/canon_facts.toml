@@ -3320,3 +3320,16 @@ aliases = ["Katsu Rintarō", "Katsu Kaishū"]
 born = 1823
 died = 1899
 source = "CR-049-R1"
+
+[[person]]
+id = "CT-EDWARD-BAKER"
+aliases = ["Edward D. Baker", "Edward Baker"]
+born = 1811
+died = 1861
+source = "CR-075-R1"
+
+[[person]]
+id = "CT-NAONE"
+aliases = ["Nāone"]
+died = 1861
+source = "CR-075-R1"

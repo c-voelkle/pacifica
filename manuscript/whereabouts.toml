@@ -302,3 +302,31 @@ when = "1860-03"
 at = ["San Francisco"]
 source = "chapter 31, kanrin-maru (1.1.5 G1 Q18; CR-108-R11 A10)"
 note = "Kept from Honolulu by Castro's burial in February and a Council that did not rise. He hears of his son's birth from the packet's mate, nineteen days out."
+
+# --- 1.2.1 The Two Columns (Stage 3, 26 December 2026) ---------------------------------------
+
+[[pin]]
+person = "CT-KAIULANI"
+when = "1861-05-25/1861-06-30"
+at = ["Monterey"]
+source = "CR-075 F1.3 and D-9: reaches Monterey in the last days of May 1861 and stays through the Council's night early in July"
+note = "She is at San Francisco for the-star in the middle of July."
+
+[[pin]]
+person = "CT-VALLEJO"
+when = "1861-05-27/1861-05-31"
+at = ["Sacramento"]
+source = "L640 (CR-112): lays the Council's request before the two houses at Sacramento in the last days of May 1861"
+note = "So he is not on the wharf at Monterey when Victoria lands (under-what-flag)."
+
+[[pin]]
+person = "CT-ALEXANDER"
+when = "1860-08/1861-07"
+at = ["Honolulu", "Oʻahu"]
+source = "CR-075 F1.3: the king governs at Honolulu while Victoria leads the delegation; Kuykendall, The Hawaiian Kingdom II (1953), pp. 65-66 (at Kailua, Hawaii, only from mid-August 1861)"
+
+[[pin]]
+person = "CT-WYLLIE"
+when = "1860-08/1861-07"
+at = ["Honolulu"]
+source = "Kuykendall, The Hawaiian Kingdom II (1953), pp. 65-66: answers the American commissioner at Honolulu, summer 1861; CR-075 D1.2: his estimate comes by the June steamer"
