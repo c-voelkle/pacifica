@@ -177,7 +177,7 @@ The messenger saluted, thought about it, and saluted again. It was Monday, and t
 
 "From the Navy Board, sir," he said, handing him the letter and a requisition for coal on top of it.
 
-Elias signed for the coal. When he lifted it off there was a thumbprint on the margin of the letter, in ink, and it was his. *Ahijado,* it said. Godson. There had been a time when half the coast had called him that, for a joke, and there was one man left who was entitled to. It was the first that he had had from San Pablo in six years. He would have known the hand anywhere. It had been the best in the country, small and very quick, a government secretary's, and it had got large. There were five or six words to the line, and the lines went downhill.
+Elias signed for the coal. When he lifted it off there was a thumbprint on the margin of the letter, in ink, and it was his. *Ahijado,* it said. Godson. There had been a time when half the coast had called him that, for a joke, and there was one man left who was entitled to. It was the first that he had had from San Pablo in six years. He would have known the hand anywhere. It had been the best in the country, small and very quick, a government secretary's. Only the name he had always signed large and plain, and now all of it had got to be as large as the name. There were five or six words to the line, and the lines went downhill.
 
 He was to forgive the paper. The vines had come right over the arbor, and it was dark in the house at noon, and Martina sent him her blessing and a cheese, but the cheese had met with some of the family before it got as far as the gate. Valentín, who was seven, had been put up on the gray mare, and had ridden her round the yard by himself, and could not be got down. He did not say that he had been up to Sacramento, or what for.
 
@@ -187,7 +187,7 @@ There was not very much left. He asked after Elias's boy, who must be walking. T
 
 *When the year is out, do not send for it. Go to them yourself, in their own house, and let them look at your face while they make up their minds.*
 
-There was a *God keep you*, and the name, which had always been large. Elias went back to the top, and read down as far as the mare.
+There was a *God keep you*, and the name. Elias went back to the top, and read down as far as the mare.
 
 Boots had stopped outside. There were four or five pairs of them, by the sound, and a cough. Marcus had put his head round the door, and he looked at Elias, and at the letter, and at whoever it was that was behind him in the passage.
 
