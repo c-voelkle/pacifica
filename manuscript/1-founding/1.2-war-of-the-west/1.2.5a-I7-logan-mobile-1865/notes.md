@@ -11,3 +11,4 @@ Times are 28 December 2026.
   - **Kept against the editor:** "It only has to give way once." The brief asked for no echo. A reader hears the bad link of I-5 in it, and Logan does not.
 - **The firing gear** is Singer's, with McEvoy's seal: `research.md` §1. The brief had it wrong until r6.
 - **Voice:** half the short sentences are other men's. The narration alone is nearer the bands. Reset for the three together before lock.
+- **Reading copy (r2):** https://claude.ai/artifact/5jkyeZrkjfUCVoqoBbidKv. At the author's reading. No fresh reader has seen r2.

@@ -11,3 +11,4 @@ Times are 28 December 2026.
 - **Alabama, not Texas:** `research.md` §1.
 - **Two errors in `outline.py check` are expected:** Amos and Peyton are registered when CR-113 is integrated.
 - **Voice:** the numbers sit at or just over three edges ("I" at the head of a sentence, "and", short sentences). The bands are reset for the three together before lock.
+- **Reading copy (r2):** https://claude.ai/artifact/B6s1TUUifTSeSKCBWQR4vB. At the author's reading. No fresh reader has seen r2.
