@@ -38,3 +38,11 @@ Decisions, review rounds and the lock log for this interchapter (`manuscript/PRO
 - **Reading copy (r4):** Claude Doc "… (r4)", https://claude.ai/artifact/YLAeC4r9uuPkxApXw2VQ9x. At the author's reading.
 - **r5 (12:20, a line review forwarded by the author):** "by then" goes from California, since it is no news of 1861; the gang is given "that Monday morning", in the pluperfect, which keeps the day named for the clerk's "through Monday"; the acre in the plan becomes "a wood lot", so that the acre of cypresses comes fresh. Made in the r4 reading copy itself.
 - **RULE (author, 12:20): the gnomic present is authorized** for general truths of the river and the shop (`brief.md` §4, r6). Reviewers and linters should not flag it.
+
+## r6: the author's line edits in the reading copy (12:36 to 15:43)
+
+- **The source** is the reading copy itself (rev 194), copied back and matched to its export to the byte. About 2,670 words. Every voice band holds.
+- **Changed (author, or suggested and accepted by him):** the opening (a drowned tree of ten or twelve tons pulls the loose end across the deck at a walk and shuts the caller's foot against the bitts; nothing whips); the weld as in r3; "Captain Ericsson's yard in Pacifica", with no gloss on California; "the caller" and "the oarsman" once each is introduced; the plan argued from the ships ("The ships only had to wait"); the engineer's objection (after dark the forts cannot see the gap) and the drift cleared off every evening; what the pikes are for; how the gap is mended (the end fished up, two shackles, the pins knocked out); "opened fire".
+- **Accepted by the drafter on the author's word** (15:42, 15:43): the tree's weight, "dragged across", "about ten minutes".
+- **One fresh reader with the text alone.** Follows the injury, the job, the trick and the ending. Still hard: the engineer's paragraph ("that could hang slack" read three times, and taken for sound chain), and a little the lever. The river paragraph is where attention drops, for the third reader running. Not yet acted on: for the author.
+- **For the voice sheet at the lock:** "holler" stands five times here against "once or twice" in `logan.md`; it is the signal, and the length has nearly doubled.
