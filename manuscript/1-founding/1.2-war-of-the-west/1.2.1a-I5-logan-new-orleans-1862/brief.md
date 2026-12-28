@@ -1,6 +1,6 @@
 # I-5 Logan Turner, below New Orleans, April 1862: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **G1: Q1 to Q7 approved** (author, 28 December 2026, 10:01; §12). Three points from the sources are still open (§9). Revision 2, 28 December 2026: an outside review the author forwarded, and a check against Mahan and against the Lovell inquiry as G. W. Smith prints it. It rests on `CR-113` revision 8 (branch `draft/cr-113`, not yet on `main`): A2 is the voice, A3.1 the design, A4 the weak link. What those already settle is not reopened here. *(new)* marks what this brief adds; *(r2)* marks what the review or the sources changed. `L740` and the like are lines of `master_storyline.md`.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **G1 passed** (author, 28 December 2026, 10:01 and 10:15; §12). Revision 3, 28 December 2026: checked against Hearn. Revision 2 took in an outside review the author forwarded, Mahan, and the Lovell inquiry as G. W. Smith prints it. It rests on `CR-113` revision 9 (branch `draft/cr-113`, not yet on `main`): A2 is the voice, A3.1 the design, A4 the weak link. What those already settle is not reopened here. *(new)* marks what this brief adds; *(r2)* and *(r3)* mark what the review or the sources changed. `L740` and the like are lines of `master_storyline.md`.
 
 **The unit:** one scene in three beats on three days, first person, about 1,400 words. The first of Logan's three interchapters.
 
@@ -31,17 +31,20 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **G1: Q1 to Q7
 | CR-063 N2 | The *Louisiana* and her gun mountings stay canon and off this page |
 | CR-063 N3 | The night attempt of 20 April finds the line sound and guarded; the passage fails on the 24th. Logan cannot know either |
 
-**From the sources** *(r2)*. Page numbers are the printed ones: M is Mahan, S is Smith.
+**From the sources** *(r2)*. Page numbers are the printed ones: M is Mahan, S is Smith, H is Hearn.
 
 | | What it gives |
 |---|---|
 | The line (M 65; S 74, 109) | Seven or eight schooners of about 200 tons, each on two anchors with sixty fathoms of chain. Their masts were taken out and left to trail astern with the rigging. Two or three one-inch chains ran from hulk to hulk |
-| How the chain was made fast (M 67) | At the bow of the one hulk described, to her anchor chain, which came in through the hawse-pipe, went round the windlass and was bitted |
+| How the chain was made fast (M 67; H 202) | Lashed to the hulk's anchor chain, outboard, close to the hawse-pipe. The anchor chain came in there, took several turns round the windlass and was bitted |
+| **After 11 April** (H 178) *(r3)* | On the 13th Farragut saw four of the hulks bunched against the east bank, and logs and rubbish jammed on the cable. This is what Logan's gang is putting back on Monday |
+| The spacing (H 177, 202) *(r3)* | Two schooner lengths apart in March; about a hundred yards to the men who boarded them in April |
 | No other chain (S 74) | Lovell could not get heavier chain anywhere, and General Polk had refused him the chains at Columbus. The lieutenant's wish cannot be granted, and that is history |
-| The river (M 65; S 104) | Four knots, 130 feet deep, shifting sand, and the highest water in twenty-five years. It stood twelve to eighteen inches deep in the forts |
+| The river (M 65; S 104) | Four knots (five miles an hour in the March flood, H 149), 130 feet deep, shifting sand, and the highest water in twenty-five years. It stood twelve to eighteen inches deep in the forts |
 | The drift (S 74) | It was worked with steamboats and skiffs, and it won |
 | Their own side (S 85–86, 106) | From the 15th fire barges were cut adrift too soon and lodged under the forts. The court of inquiry blamed the loss of the line on the river fleet running into it, on fire rafts, and on guard boats that did not keep off the enemy at night. That is the engineer's reason for a sound line after dark |
-| **Wednesday the 16th** (S 85) | Two mortar boats came out into the stream at five in the afternoon and fired on Fort Jackson for an hour and a half. The first brief did not know this |
+| **Wednesday the 16th** (S 85) | Two mortar boats came out into the stream at five in the afternoon and fired on Fort Jackson for an hour and a half. The governor's telegram of the 17th agrees (S 81). Porter's journal has three schooners on the 15th (H 179); Duncan is followed |
+| The bend (H 178–180) *(r3)* | From the 13th to the 17th surveyors worked up the banks and set small white flags where each mortar boat was to lie. The trees that hid the boats were cottonwoods |
 | **Friday the 18th** (S 85; M 62–63) | The whole flotilla opened at nine by Duncan, who was in the fort; Mahan has ten. The page can say nine. Fourteen schooners lay behind the wood on the right bank, the first 2,950 yards from the fort, with bushes tied over their masts. Six lay in the open across the river. The fort fired back fast until about five |
 
 18 April 1862 was Good Friday. Nobody mentions it (§5, rules).
@@ -65,7 +68,7 @@ Thursday is gone, and the roll now comes before the schooners.
 - **One chain by day** *(r2)*. A weak link does nothing if two sound chains run beside it. By day the span at the third hulk hangs on one chain with the link in it; at night the others are shackled across too (`CR-113` A4.1).
 - **Why he must listen when he can see the drift.** What sinks the line is the timber that packs under the surface, out of sight. The load climbs for an hour or more, and the iron talks before it goes.
 - **What the two men do.** They lie at the link in the skiff and work the small stuff through with pikes, which buys time. It is also the worst place to be when it parts, since the ends whip and everything behind it comes through at once. When he hollers they pull for the slack water behind the next hulk, where her masts and rigging trail. Then they carry the line across and the gang heaves the chain home, about half an hour.
-- **How he hears it** *(r2)*. The chain comes in over the hulk's bow and is made fast at the windlass. He stands an iron bar on the windlass bitt, with the top of it against his jaw. The sound comes in along the chain, and the whip of a parted end stays out over the water. In chapter 33 the foreman at the same works listens to an engine through a screwdriver held in his teeth.
+- **How he hears it** *(r2)*. The span is lashed to the hulk's anchor chain at the bow, and the anchor chain comes in round the windlass to the bitts. He stands an iron bar on the bitt, with the top of it against his jaw. The sound comes in along the iron, and the whip of a parted end stays out over the water. In chapter 33 the foreman at the same works listens to an engine through a screwdriver held in his teeth.
 - **What a false alarm costs** *(r2)*. While the two are clear, nobody works the timber, and it packs. They row back out to more of it, and to a link nearer to going. If it goes with nobody there, the hulks still hold, since that is what the link is for. But the gap stands open longer, in daylight, with gunboats coming up round the point. So each time he calls them in for nothing, the next time is worse for the line and for them.
 
 ## 5. The beats
@@ -146,18 +149,16 @@ status: stub
 
 ## 9. Questions
 
-**Q1 to Q7 are decided** (§12). The sources raise three more:
+All ten are decided (§12). Q8 to Q10 came from the sources:
 
-**Q8. The two mortar boats on Wednesday.** Duncan's report has them firing for an hour and a half on the 16th. *Recommended:* use them to end beat 2, in place of masts showing over the trees. They are documented, and by Friday the masts were hidden under bushes. They also let Logan be wrong once: he can hear round two. Canon keeps the 18th as the day the bombardment opens. *Alternative:* leave them out, and end beat 2 on the schooners coming up.
-
-**Q9. A lighter link** (`CR-113` `D-23`). The anchors held less than A4 assumed, so the link should go at about 6 tons and not 8 to 10. *Recommended:* yes. No tonnage is on the page either way.
-
-**Q10. One chain by day, all of them by night** (`CR-113` `D-24`). *Recommended:* yes. The page needs half a sentence for it. Without it a reader who knows chain will ask what the other two are doing.
+- **Q8. The two mortar boats on Wednesday** end beat 2, in place of masts over the trees. They also let Logan be wrong once: he can hear round two.
+- **Q9. A lighter link,** at about 6 tons (`CR-113` `D-23`). No tonnage is on the page.
+- **Q10. One chain by day, all of them by night** (`CR-113` `D-24`). The page needs half a sentence for it.
 
 ## 10. Stage 3: what has to be found
 
-1. **The barrier after 11 April:** what the flood did to it that day, and the weight of the schooners' own anchors. The Official Records, Hearn, or the full record of the Lovell inquiry; Smith prints only extracts. *Settled by the sources (r2):* the hulks, the chains, the anchoring, the river and the bottom.
-2. **The hired men:** slaves hired to the forts' engineers in 1862, the day rate, and who bore the loss when a hired man was hurt. The payroll of 1850 shows the practice at Fort St. Philip, twelve years too early. Smith says nothing about it for New Orleans.
+1. **The barrier:** *settled (r2, r3)* for the page: the hulks, the chain, the anchoring, the river, the bottom, and what the flood had done by the 13th. Still unknown are the hour and cause of the break on the 11th and the weight of the schooners' own anchors; neither is needed.
+2. **The hired men:** slaves hired to the forts' engineers in 1862, the day rate, and who bore the loss when a hired man was hurt. The payroll of 1850 shows the practice at Fort St. Philip, twelve years too early. Hearn has thousands of Black laborers digging the lines round the city that winter (H 121), and hundreds of workmen on boats fighting the drift in March, without saying who they were (H 149). Neither he nor Smith has hired slaves on the barrier. So the skiff's crew is a sound inference and not a documented fact. The place to look is the Confederate slave payrolls in the National Archives.
 3. **The iron:** what a smith of the day called a weld that had not taken ("cold shut", or a scarf that never took), so that Logan has one true shop word; how chain was proved; whether anybody had yet put a deliberate weak piece in a line.
 4. **Friday morning:** the weather, and what could be seen and heard from the hulks. *Settled (r2):* the hour, the range, the water.
 5. **Small checks:** quinine and ringing ears; a skiff rowed standing on the lower river; listening through a bar; the name Verret against real owners.
@@ -169,6 +170,7 @@ status: stub
 **Supplied by the author, 28 December 2026:**
 - A. T. Mahan, *The Navy in the Civil War: The Gulf and Inland Waters*. The chapter on the forts read for pp. 58–59 and 61–69.
 - Gustavus W. Smith, *Confederate War Papers* (2nd ed., 1884). Part II, on New Orleans, read for pp. 73–88, 104–110 and 119–126, and the rest searched. It prints the court of inquiry and the letters in extract, through Smith's own case for Lovell.
+- Chester G. Hearn, *The Capture of New Orleans, 1862* (10:15). Pp. 121, 147–150, 176–184, 190–191, 201–202 and the two plans read; the rest searched for the barrier and for labor.
 - Jeffrey D. Marshall (ed.), *A War of the People: Vermont Civil War Letters*. Searched. It has nothing on the bombardment: its Gulf letters are from Ship Island and New Orleans in May. It is not the *Letters to Vermont* (ed. Wickman) that revision 1 cited for nine o'clock; Duncan's report now carries that hour.
 
 **Worked out for this brief:** the lever, the packing of the drift, what the two men do, and the holding of the anchors. All MODEL.
@@ -183,6 +185,8 @@ status: stub
 - **Q5** The clerk asks; a dollar a day; Mr. Verret, only ever a name on the roll.
 - **Q6** One clause on why he is there, by way of the commission house, with the reader told early who he is and whose fort it is.
 - **Q7** Up to six numbers, all rough.
+
+**28 December 2026, 10:15** (the author: yes to all three, if Hearn changed none of them; he does not): **Q8**, **Q9** and **Q10** as recommended.
 
 **Taken from the same review:** the cost of a false alarm, the early orientation, the pleasure of Wednesday morning, the arc in sound, the two men through their craft, the tin pail, the smith's word.
 
