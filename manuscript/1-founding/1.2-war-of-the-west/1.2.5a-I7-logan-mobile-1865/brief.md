@@ -1,6 +1,6 @@
 # I-7 Logan Turner, Mobile, February 1865: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Revision 1, 28 December 2026. It rests on `CR-113` revision 10 (branch `draft/cr-113`): A2 is the voice, A3.3 the design. `CR-063` Part VI is the battle. What those settle is not reopened; *(new)* marks what this brief adds, and §9 asks about it.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Revision 2, 28 December 2026, after an outside review the author forwarded (10:58; §12). *(r2)* marks what it changed. It rests on `CR-113` revision 10 (branch `draft/cr-113`): A2 is the voice, A3.3 the design. `CR-063` Part VI is the battle. What those settle is not reopened; *(new)* marks what this brief adds, and §9 asks about it.
 
 **The unit:** one evening at a table, first person, about 1,400 words and never over 1,500. The last of Logan's three. **His point of view closes here for good** (CR-107).
 
@@ -45,10 +45,10 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Re
 
 | | Beat | Words |
 |---|---|---|
-| 1 | **The boast.** Enters on a scrap of somebody telling the battle. A colonel of artillery from Fort Morgan has the salt and the mustard pot laid out for ships, and in moving them he gives the reader both: the first ironclad, on Mr. Turner's row, before the thing had well begun; and *Hartford*, a good while after. Logan moves the mustard pot, because she lay farther over. Somebody wants to know what a duck costs now. He is hungry, and it is good duck | 350 |
-| 2 | **The paper.** A Mobile sheet has copied a New York one, and it has the admiral's name. It goes from hand to hand and gets grease on it. Then the quarrel. He was born in Tennessee and married at Norfolk, and he sailed against them: some will have him a turncoat who got his deserts. A gray navy lieutenant dined with him in 'fifty-eight and will not hear it. Two others compete over who knew him better. The report says that they heard the kegs knocking along her bottom before she struck. That is what Logan wants to hear again. Those were the old ones, he says. They were full of water by Christmas | 400 |
-| 3 | **"At least it was quick."** It is kindly meant, to stop the quarrel. Logan asks which ship. If they mean the first, she was twenty minutes. He had his watch out, on the beach, about three hundred yards off. You could hear them after that, whenever the guns shifted, until ten to eight. The fort had two boats on the sand. It was about four minutes' pull. Nobody sent them, he says, and nobody asked him. A major says that the beach was under fire. Some of the time, Logan says. He puts his fork down. Somebody asks if there is anything wrong with the duck, and he says no, it is good. The talk goes on to horses | 380 |
-| 4 | **The speech.** They hammer on the table for him. He gets up and starts on the firing gear, since that is what they are drinking to: how the old kegs let the water in, and what was done about it. He is good at it. They laugh in the wrong places and he does not mind. The waiter takes the plate, cold, somewhere in the middle of it. He goes on | 270 |
+| 1 | **The boast.** Enters on a scrap of somebody telling the battle. A colonel of artillery from Fort Morgan has the salt and the mustard pot laid out for ships, and in moving them he gives the reader both: the first ironclad, on Mr. Turner's row, before the thing had well begun; and *Hartford*, a good while after. Logan moves the mustard pot, because she lay farther over. **We laid that row in November, he says** *(r2)*. Somebody wants to know what a duck costs now. He is hungry, and it is good duck | 350 |
+| 2 | **The paper.** A Mobile sheet has copied a New York one, and it has the admiral's name. It goes from hand to hand and gets grease on it. It will be in the candle in a minute, and he moves the candle *(r2)*. Then the quarrel. He was born in Tennessee and married at Norfolk, and he sailed against them: some will have him a turncoat who got his deserts. A gray navy lieutenant dined with him in 'fifty-eight and will not hear it. Two others compete over who knew him better. The report says that they heard the kegs knocking along her bottom before she struck. That is what Logan wants to hear again. Those were the old ones, he says. They were full of water by Christmas. Lower down the paper gives the losses in both ships, and somebody reads them out *(r2)* | 400 |
+| 3 | **"At least it was quick for them."** It is kindly meant, to stop the quarrel, and it takes in everybody who died *(r2)*. Logan asks which ship. If they mean the first, she was twenty minutes. He had his watch out for her, on the beach, about three hundred yards off, because the engineer would want the time for his report. You could hear them after that, whenever the guns shifted, until ten to eight. The fort had two boats on the sand. It was about four minutes' pull. A major says that the beach was under fire. Some of the time, Logan says. He puts his fork down. Somebody asks if there is anything wrong with the duck, and he says no, it is good. The talk goes on to horses | 370 |
+| 4 | **The speech.** They hammer on the table for him. He gets up, and the waiter takes the plate, cold, from behind him. He starts on the firing gear, since that is what they are drinking to. **It is all about the seal** *(r2)*. Salt water had got in at the seams of the old ones and soured the powder, so the caps snapped and nothing came of it. So the new cases were riveted and caulked like a boiler, and the plunger was packed so that it would slide after a winter on the bottom and still keep dry behind. He is good at this, and it is a pleasure to listen to. They laugh in the wrong places and he does not mind | 290 |
 
 **The close.** He is explaining. The last sentence is a finished one about how the thing works, with no echo in it, no hush, and no last look at anything.
 
@@ -56,13 +56,14 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Re
 
 **Rules for the drafter**
 - **He corrects, he does not accuse.** The boats are a fact about boats. He has the rowing time because he worked it out, and he does not say when.
-- **He does not hear that he was there too.** "Nobody asked me" is the nearest he comes, and he means it as an answer.
+- **He does not hear that he was there too.** Nothing he says comes near it.
+- **The watch** *(r2)*. He had it out for the ship, because the district's engineer would want the time for his report. She was gone by half past seven. He still had it out at ten to eight. Nobody at the table notices the twenty minutes, he does not explain them, and the page does not point.
 - **No silence falls.** After the number one man is embarrassed, one has not listened, and the talk closes over it. The table is not struck dumb, and the waiter's face is not seen.
-- **The plate is two sentences, in beats 3 and 4,** and neither explains it. Everything before has shown him eating with appetite.
+- **The plate is two sentences,** the fork in beat 3 and the waiter early in beat 4, and neither explains it. It is half eaten: everything before has shown him at it with appetite.
 - **Scraps in quotation marks,** often without saying whose. At least two in five are about nothing: the duck, a horse, the draft from the door. Logan's own words are never in marks.
 - **No toast to a gallant enemy.** One man begins it and is talked down.
 - **Nobody is a fool or a monster.** They have won, they are frightened of the spring, and they are kind to Logan in their fashion.
-- **"We" is the Confederate side,** and he does not notice that it has changed since I-5.
+- **"We" is the Confederate side,** and he does not notice that it has changed since I-5. Twice in beats 1 and 2, in passing.
 - **No "Damn the torpedoes",** and nothing that plays on it. In this world nobody has said it.
 - **The oysters, the stove and the coal** are used up in `logan.md` §7.
 - *Sum*, *ledger* and *count* stay off the page.
@@ -91,7 +92,7 @@ The district's engineer in history was Victor von Sheliha. He has no name here, 
 
 - **The noise is other people's.** His own sentences stay as even as they were on the hulk. The contrast is the piece.
 - **Four figures:** twenty minutes, three hundred yards, ten to eight, four minutes. "About" goes with the distance and the rowing, never with the hour.
-- **He forecasts,** once, and small: a candle, a door.
+- **He forecasts and settles,** once, and small: the paper and the candle.
 - **Watch "and".** Company brings it out in him.
 
 **For the ear only, not draft text:** *I asked which ship.*
@@ -104,12 +105,12 @@ where: a private room in a hotel at Mobile
 present: CT-LOGAN-TURNER, the colonel of artillery (fights the battle with the mustard pot), the district's engineer (foreign; corrects distances), the gray navy lieutenant (passed over for thirty years), the major (one sleeve pinned up), the surgeon (half asleep), the waiter (takes a plate)
 mentioned: CT-FARRAGUT
 turn: Somebody says that at least it was quick, and he knows how long it was.
-synopsis: A fortnight after the Union attack on Mobile broke on his mines, Logan Turner is given a dinner by officers who never wanted him. A Mobile paper has copied the news that Farragut is dead, and the table quarrels over whether he was a traitor. When a man says that at least it was quick, Logan tells them how long the first ship took, how long the men in the water could be heard, and how far off the boats were. He leaves his dinner. They call on him for a speech, and he explains the firing gear.
+synopsis: A fortnight after the Union attack on Mobile broke on his mines, Logan Turner is given a dinner by officers who never wanted him. A Mobile paper has copied the news that Farragut is dead, and the table quarrels over whether he was a traitor. When a man says that at least it was quick, Logan tells them how long the first ship took, how long the men in the water could be heard, and how long it would have taken to row to them. He leaves his dinner. They call on him for a speech, and he explains the firing gear.
 reveals: alternate history: the attack on Mobile came in February 1865 and failed, and Farragut is dead
 weight: set-piece
 target: 1400
 build: Enters on a scrap of somebody telling the battle. Particulars: the mustard pot; the kegs knocking along her bottom; ten to eight. Stops on him explaining how the thing works.
-unsaid: that he stood there with a watch and did not ask for a boat
+unsaid: that she was gone at half past seven and he stood there till ten to eight, and did not ask for a boat
 pays-off: the-dinner
 note: CR-113 A3.3; CR-063 Part VI. Logan's point of view closes here (CR-107). D-11 (Elias reads the Mobile figures) stays open.
 status: stub
@@ -121,7 +122,7 @@ status: stub
 
 **Q2. The kegs knocking.** In our history *Hartford*'s crew heard the dead torpedoes bump along her hull. *Recommended:* use it, through the newspaper. It really happened, it is a sound, and it is the only thing in the admiral's death that interests Logan. *Alternative:* leave it for the Chronicler.
 
-**Q3. "Nobody sent them, and nobody asked me."** *Recommended:* yes. It is the nearest thing to a charge against himself in all three, and he does not hear it as one. *Alternative:* he stops at the rowing time. That is drier, and some readers will miss that he stood there with nothing to do.
+**Q3. How near he comes to a charge against himself.** The first version had "nobody sent them, and nobody asked me". *Recommended now (r2):* cut it. It gives him an excuse, since a civilian could not order out the fort's boats, and he does not make excuses. In its place he says why he had his watch out: to time the ship, for the engineer's report. That covers twenty minutes. He gives the time for forty, and the reader is left with the rest. *Alternative:* he was timing his own new charge, out of interest. That is the review's version. It is colder, and it brings him close to the unfeeling genius that `CR-113` A5 keeps out.
 
 **Q4. The first ship's name.** *Recommended:* none. Logan calls her the first ship, and canon has not named her.
 
@@ -135,7 +136,7 @@ status: stub
 
 1. **Where one dined at Mobile** in the winter of 1865, what was on the table and what it cost.
 2. **Farragut before the war:** Tennessee, Norfolk, his marriages, his leaving in April 1861, and what Southern officers said of him. Nothing in beat 2 has been checked yet.
-3. **The firing gear** of the time: Singer's spring and plunger, Rains's primer, and how the water got in.
+3. **The firing gear** of the time: Singer's spring and plunger, Rains's primer, how the water got in, and what kept it out. The close rests on this, so it needs a source of the time.
 4. **The beach at Mobile Point:** what boats the fort had, the distance, the set of the flood.
 5. **The water:** how long a man lives in it in February, and how far a voice carries over it.
 6. **How fast** a New York report reached a Mobile paper.
@@ -143,3 +144,14 @@ status: stub
 ## 11. Sources
 
 **Canon:** `CR-063` Part VI; `CR-113`; L770, L775. **Supplied by the author:** Mahan, *The Gulf and Inland Waters*, pp. 224–225 and 232–233 read. **Seen only as search extracts:** [the two kinds of torpedo](https://www.hmdb.org/m.asp?m=87234); [Singer's firing gear](https://historynet.com/singers-secret-service-corps-causing-chaos-during-the-civil-war/); [Mobile in the war, a dissertation](https://repository.lsu.edu/context/gradschool_disstheses/article/4510/viewcontent/8103623.pdf). **Calculated:** the weekday, Shrove Tuesday, the sunrise.
+
+## 12. The review of 28 December 2026
+
+**Taken:** "nobody asked me" is cut and the watch has a reason; "for them", so that "which ship" has something to catch on; the plate goes early in the speech; the speech is about the seal; "we" is heard early; the forecast comes out of the room.
+
+**Changed:**
+- He times the ship for a report and not for his own mine, and the time runs on after the ship is gone (Q3).
+- The plate is half eaten, not untouched. The habit has to be seen before it breaks.
+- The review says that a torpedoed ship goes down in a minute, as *Tecumseh* did. Nobody here can say so: that never happened in this world.
+
+**Its answers to §9:** yes to Q1, Q2 and Q4 to Q7. Q3 as now written. For the author to confirm.

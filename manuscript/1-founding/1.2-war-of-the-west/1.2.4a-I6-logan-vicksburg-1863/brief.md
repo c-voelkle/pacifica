@@ -1,8 +1,8 @@
 # I-6 Logan Turner, Vicksburg, May 1863: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Revision 1, 28 December 2026. It rests on `CR-113` revision 10 (branch `draft/cr-113`): A2 is the voice, A3.2 the design, A8 the backstory and who leaves which way. `CR-063` Part III is the night itself. What those settle is not reopened; *(new)* marks what this brief adds, and §9 asks about it.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Revision 2, 28 December 2026, after an outside review the author forwarded (10:58; §12). *(r2)* marks what it changed. It rests on `CR-113` revision 10 (branch `draft/cr-113`): A2 is the voice, A3.2 the design, A8 the backstory and who leaves which way. `CR-063` Part III is the night itself. What those settle is not reopened; *(new)* marks what this brief adds, and §9 asks about it.
 
-**The unit:** one unbroken scene, about ten at night to about one, first person, about 1,400 words and never over 1,500. The second of Logan's three.
+**The unit:** one unbroken scene, about ten at night to about one, first person, about 1,420 words and never over 1,500. The second of Logan's three.
 
 ## 1. The place in the book
 
@@ -38,37 +38,41 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Re
 
 | About | What can be heard | What it is |
 |---|---|---|
-| ten | feet and wheels on the road, a long way back; in the shop a forge blowing, two sledges, a file | the infantry has gone, the trains are loading |
+| ten | feet and wheels on the road, a long way back; in the shop a forge blowing and two sledges, Logan's on the long lathe and the striker's on the planer at the dark end | the infantry has gone, the trains are loading |
+| soon after | nothing; the back door is open for the heat | the helper has gone |
 | half past ten | the bellows stop | the forge man has gone |
-| eleven | one sledge, not two | the striker has gone |
+| eleven | one sledge, not two | the striker has gone. The one left is Logan's |
 | half past eleven | the wheels stop on the road | the bridge. Nobody in the shop knows why |
-| toward one | Logan's own hammer | Peyton has gone |
+| toward one | Logan's own hand hammer | Peyton has gone |
 
 - **How a lathe is broken** *(MODEL)*. Cast iron will not bend. The bed goes under a sledge where it is thin, between the ways. The headstock takes longer. The screws and spindles are drawn first, because they can be carried, and nobody can make them again without a lathe.
-- **What goes and what stays.** Marcus can give one cart. Patterns, drawings, screws, taps and dies go on it. The lathes, the planer and the engine stay and are broken.
+- **What goes and what stays.** Marcus can give one cart. Patterns, drawings, lathe screws and the small tools are to go on it. They are packed in an open box beside the tool drawers. The lathes, the planer and the engine stay and are broken.
 
 ## 5. The beats
 
 | | Beat | Words |
 |---|---|---|
-| 1 | **No wagon.** Enters on Marcus Vance's voice at the door, reported: there will be no wagon for the lathes. There is a cart. The hired hands are to go out with the trains tonight and be sent home to their owners from Yazoo City *(new)*. The man on wages can suit himself, and wants his time written down before he goes. Marcus looks along the shop, says nothing about the winter, and is gone. Logan tells the hands what was said. Peyton's hire is paid to the end of June. Then the first blow | 330 |
-| 2 | **Two sledges.** How to break a bed, and the pleasure of doing it right. Peyton has the drawers out and is sorting for the cart, in an apron he cut from sailcloth himself, all pockets. The bellows quit; Logan says so. **"How do you know where to hit her?"** says Peyton, and Logan tells him. He eats while he says it: cold pone and a piece of ham, off the anvil. It was Peyton who poured the new bearing for the short lathe in March, and it has run cool ever since. That goes by in half a sentence | 330 |
-| 3 | **Amos.** One sledge where there were two. **"Who was it taught you to hear like that?"** So Amos comes in: the mill, the dry bearing, never a thing said twice, away a week every Christmas. Logan went on to a foundry afterward and was there till he was out of his time. **"Where's he at now?"** The mill was sold and the hire was up, and he went back. Logan expects that he is there yet. The wheels have stopped on the road, and he says that too | 370 |
-| 4 | **The bearing.** The last question is about the work. **"Say you had a box to pour and no lathe to true it after. How would you go about it?"** Logan has his back to him, at the engine, and gives it to him over the hammer: warm the shaft, smoke it, dam the ends with clay, pour it all in one go and do not stop. He hears no answer, and goes on. When he has the governor off he turns round. The lamp is still by the drawers. He looks over what is gone: the taps, the good scrapers, the small dies, the level. He took the right ones | 370 |
+| 1 | **No wagon.** Enters on Marcus Vance's voice at the door, reported: there will be no wagon for the lathes. There is a cart. **The army wants the hired hands sent home to their owners from Yazoo City, and Logan is to keep them by him till the shop is broken and bring them up to the road with the cart** *(r2)*. The man on wages can suit himself, and wants his time written down before he goes. Marcus looks along the shop, says nothing about the winter, and is gone. Logan tells the hands what was said. Peyton's hire is paid to the end of June. By the back door the young helper has hung his shoes round his neck by the laces. He is saving them, Logan thinks. Then the first blow | 350 |
+| 2 | **Two sledges.** Logan goes along the bed with a hand hammer, ringing it, until it sounds thin, and puts the sledge there. The pleasure of doing it right. Peyton has the drawers out, and an open box beside them for the cart; he is packing the patterns and the lathe screws, in an apron he cut from sailcloth himself, all pockets. The bellows quit. There is nothing left to heat, Logan says. **"How do you know where to hit her?"** says Peyton, and Logan shows him. He draws the shaft out of the short lathe before he breaks her, and it comes up bright, with no score on it anywhere. Peyton poured that box in March *(r2)*. He eats: cold pone and a piece of ham, off the anvil | 350 |
+| 3 | **Amos.** The sledge at the dark end stops. He is through the planer's foot, Logan says, or he is getting his breath. **"Who was it taught you to hear like that?"** So Amos comes in: the mill, the dry bearing, never a thing said twice, away a week every Christmas. Logan went on to a foundry afterward and was there till he was out of his time. **"Where's he at now?"** The mill was sold and the hire was up, and he went back. Logan expects that he is there yet. The wheels have stopped on the road, and he says that too | 350 |
+| 4 | **The bearing.** Logan is at the engine with his back to the drawers, taking off the governor. The key is rusted in, and he works at it with a hand hammer. **"Say you had a box to pour and no lathe to true it after. How would you go about it?"** He gives it over his shoulder between knocks: warm the shaft, smoke it, dam the ends with clay, pour it all in one go and do not stop. The key gives. He hears no answer, and turns round. The lamp is by the drawers. The box is packed and tied down as it should be, patterns, drawings, screws. The taps are gone out of the drawer, and the good scrapers, the small dies and the little level, **and they are not in the box either** *(r2)*. He took the right ones | 370 |
 
 **The close.** What bothers Logan is that Peyton went before he had got to the end. He had not told him to leave a hole for the air. He will pour it without one, and it will come out full of holes, and he will wonder why. That is the last of it. The reader has known since beat 2 that Peyton pours a bearing as well as anybody in the shop.
 
 **If the draft runs over,** cut in this order: the governor, the wheels on the road, the man on wages. Protected: the hire paid to June, the bearing in March, the four questions, Amos's Christmas, the right tools, the wrong conclusion.
 
 **Rules for the drafter**
-- **The stall must be readable on a second reading and fair on the first.** Every question comes within a line or two of a sound that stops. Logan reports the sound and never joins the two.
+- **The stall must be readable on a second reading and fair on the first.** Every question comes within a line or two of a sound that stops.
+- **Logan has an answer for each silence** *(r2)*, and it is a sensible one: nothing left to heat; the striker is through the planer's foot, or getting his breath. He was told to hold these men. If he only reported the sound, he would look a fool, or a friend. He is neither.
+- **The order is the army's** *(r2)*. Marcus passes it on, and Logan passes it on. Nobody at the door says what he thinks of it.
 - **Nothing winks.** No glance, no pause from Peyton, no lamp moved with meaning. The questions are good ones and he listens to the answers.
 - **Peyton is quoted and Logan is not,** with "I said" wherever a reader could lose the thread. Marcus is reported.
 - **Peyton's English is plain.** No dialect spelling, no folk wisdom, no double meaning that he enjoys. He is a machinist talking shop.
 - **He asks four questions and says little else.** He gives no opinion of Amos, of Logan or of the war.
 - **Nobody says *free*,** or run, or North. Marcus may say where the Union army is.
 - **The empty places are not the ending** (`CR-113` `D-21`). The look over the tools is brisk and approving, and then he goes on to what is wrong.
-- **The helper** has his shoes hung round his neck by the laces. Logan notices, because it is a stony yard.
+- **The helper** has his shoes hung round his neck by the laces. Logan takes it that he is saving the leather *(r2)*.
+- **The two halves about the bearing** are never on the same page: the clean shaft in beat 2, the lesson in beat 4. Logan has said both and does not put them together *(r2)*.
 - **Destroying the shop is not a grief he remarks on.** He is hungry.
 - *Sum*, *ledger* and *count* stay off the page.
 
@@ -79,8 +83,8 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Re
 | Logan Turner, CT-LOGAN-TURNER, 23 or 24 | the narrator | |
 | Peyton, `CT-PEYTON`, late thirties | throughout | an apron cut from sailcloth, all pockets |
 | Marcus Vance, CT-MARCUS-I | beat 1, at the door | as in chapters 35 and 36 |
-| the forge man, the striker | heard only | |
-| the younger helper | beats 1 and 2 | shoes hung round his neck by the laces |
+| the forge man, the striker | heard, at the dark end | |
+| the younger helper | end of beat 1 | shoes hung round his neck by the laces |
 | the mechanic on wages | beat 1 | wants his time written down before he goes |
 | Amos, `CT-AMOS` | spoken of | a week away every Christmas |
 
@@ -108,8 +112,8 @@ turn: The man who hears everything turns round from his own hammering, and there
 synopsis: On the night the army marches out of Vicksburg, Logan Turner breaks up the lathes that he cannot carry. Peyton, a machinist hired to the shop from his owner, sorts the tools for the cart and asks him questions, each as some sound in the shop stops. Logan tells him about Amos, the enslaved millwright who taught him to listen. He is explaining how to pour a bearing when he finds that Peyton has gone, with the best of the small tools. It bothers him that Peyton left before he had heard the end.
 reveals: character: whom Logan learned from, and what he has never asked about him
 weight: scene
-target: 1400
-build: Enters on Marcus Vance's voice at the door: no wagon. Particulars: the hire paid to June; two sledges and then one; the bearing poured in March. Stops on what Peyton will get wrong.
+target: 1420
+build: Enters on Marcus Vance's voice at the door: no wagon. Particulars: the hired men to be held till the cart goes; two sledges and then one; the clean shaft. Stops on what Peyton will get wrong.
 unsaid: that every question covered somebody's going
 pays-off: the-ear
 note: CR-113 A3.2, A8. Peyton's going east and the helper's going south are not told; the reader infers a direction from the war.
@@ -122,9 +126,9 @@ status: stub
 
 **Q2. The last question is about pouring a bearing.** Peyton poured one in March, and the reader is told so in passing. *Recommended:* yes. He plainly has the answer already, the explanation runs long enough to cover a man's leaving, and it is work he may have to do wherever he is going. *Alternative:* cutting a screw without a lathe, which is harder for a reader to follow.
 
-**Q3. Why tonight.** The hired hands are to go with the trains and be sent back to their owners. *Recommended:* yes. An army would order it, it gives the hired men a reason to leave within the hour, and Logan passes it on himself. *Alternative:* no order; the nearness of the Union army is reason enough.
+**Q3. Why tonight.** The hired hands are to be sent back to their owners, and Logan is to **hold them in the shop** and bring them up with the cart *(r2)*. *Recommended:* yes. The first version let them walk out to the trains, so nobody would have needed a stall. Now nobody may leave, and Logan is the man who has to see to it.
 
-**Q4. He misses it through his own noise.** *Recommended:* yes. It is how the sharpest ear in the book can be fooled, and nobody has to be clever on the page.
+**Q4. He misses it through his own noise.** A hand hammer on a stubborn key, close to his ear, for as long as it takes to tell a man how to pour a bearing *(r2)*. *Recommended:* yes. It is how the sharpest ear in the book can be fooled, and nobody has to be clever on the page.
 
 **Q5. What he says of Amos now.** He went back, and Logan expects that he is there yet. *Recommended:* yes, and no more than that. He has not thought about it since, and it shows without another word. *Alternative:* he says he does not know, which is shorter and lets him off.
 
@@ -144,3 +148,14 @@ status: stub
 ## 11. Sources
 
 **Canon:** `CR-063` Part III; `CR-113`; L742, L748. **In the author's library, to be read at Stage 3:** Ballard, *Vicksburg*. **Seen only as search extracts:** [the Vicksburg foundries](https://civilwartalk.com/threads/location-of-reading-foundry-vicksburg.170991/); [the works and who built them](https://en.wikipedia.org/wiki/Samuel_Henry_Lockett); [Babbitt metal](https://en.wikipedia.org/wiki/Babbitt_(alloy)). **Calculated:** the weekday and the moon.
+
+## 12. The review of 28 December 2026
+
+**Taken:** the hands are held and not sent; the box beside the drawers; the hand hammer; the ringing of the bed, so that the question about his hearing has a cause; the helper in the beats; the bearing tied to something the reader sees.
+
+**Changed:**
+- With the men under orders to stay, Logan cannot hear a silence and say nothing. He now explains each one away.
+- The review has him hate to break the short lathe. He names no feelings (`logan.md`), so the shaft does the work: it comes up bright.
+- "A free trade" stays off the page, as every form of the word does.
+
+**Its answers to §9:** yes to Q1, Q2 and Q4 to Q7, and yes to Q3 as now written. For the author to confirm.
