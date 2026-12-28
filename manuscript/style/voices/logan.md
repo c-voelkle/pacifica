@@ -1,6 +1,6 @@
 # Logan Turner: his voice
 
-The voice sheet for Logan Turner (`CT-LOGAN-TURNER`), first-person narrator of I-5 (below New Orleans, April 1862, aged twenty-two or twenty-three), I-6 (Vicksburg, May 1863) and I-7 (Mobile, February 1865). The measured targets are in `logan.toml`. Built 28 December 2026 on `CR-113` A2, which the author approved the same day; where the two differ, A2 governs. **For the author to read.** What this sheet adds is marked *(new)*.
+The voice sheet for Logan Turner (`CT-LOGAN-TURNER`), first-person narrator of I-5 (below New Orleans, April 1862, aged twenty-two or twenty-three), I-6 (Vicksburg, May 1863) and I-7 (Mobile, February 1865). The measured targets are in `logan.toml`. Built 28 December 2026 on `CR-113` A2, which the author approved the same day; where the two differ, A2 governs. **For the author to read.** What this sheet adds is marked *(new)*. Revision 2, the same day, after an outside review the author forwarded (10:25).
 
 The test: a reader who meets him on the hulk should know him at the dinner table by the second paragraph, and should never take him for Hisa. The author finds those two the hardest to tell apart, and his ear decides.
 
@@ -35,12 +35,13 @@ He is good to work for, and the reader should like listening to him. He is fair 
 ## 4. The sentence
 
 - **It stops when the job in it is done.** If Hisa would add a clause, he ends the sentence. If Abigail would go on with "and", he ends it too.
-- **His joints** *(new)* are "until", "before", "by the time" and "so". They carry the order of work and let him run past eight words without "and" or "which".
+- **His joints** *(new)* are "when", "once", "if", "where", "until", "before", "by the time" and "so". They carry how a thing behaves and in what order, without "and" or "which".
+- **A process goes in one sentence,** of sixteen to twenty-four words, and a short one drops after it: "Then it quit." Never three clipped sentences in a row for the sound of it.
 - **"About"** goes with every measure he has not taken with a rule or a watch.
-- **"She"** for an engine, a pump or a line under load; "it" when the thing is in pieces *(new)*.
+- **"She"** for a ship, a hulk, an engine, a pump or a lathe; "it" for iron, chain and timber *(new)*.
 - **The verbs do the work:** give out, take hold, run hot, stand to, part, pack, draw, quit.
-- **Kentucky is in the order of the words:** "He asked would he get it back." Never in the spelling. "Holler" once or twice in a piece, and no "ain't", "reckon" or dropped *g*.
-- **He is funny only when he does not mean to be.** The fact is odd and he goes on.
+- **Kentucky is in the order of the words:** "He asked would he get it back," once in a piece at most. Never in the spelling. "Holler" once or twice in a piece, and no "ain't", "reckon" or dropped *g*.
+- **He is literal, and means it.** No dry aside, no arch close, no remark at anyone's expense. If the reader smiles, Logan has not noticed. The test: could he say the line to the man's face and get a plain answer?
 
 ## 5. Speech on the page
 
@@ -64,23 +65,23 @@ Invented, to fix the voice on dull events. Not draft text, and none of it may go
 
 **In the fort, spring 1862**
 
-> There was eighteen inches of water in the lower magazine by breakfast and the pump was losing on it. She had a dry knock on the upstroke. The leather had about a day left in it, I told the sergeant, and he had better find me a boot. He wanted to know whose. Any boot with a good tongue would do. One came down inside the hour, and we cut the new leather out of it while the old one was still drawing. It quit about four. By half past we had the other in, and before dark they were gaining on the water. The gunner who gave the boot had stood by in one sock the whole afternoon to see where it went. He asked would he get it back. The top of it, I told him, likely. They sent us down some beans.
+> There was eighteen inches of water in the lower magazine by breakfast. The pump was losing on it. She knocked on the upstroke, dry, so the leather had about a day left in it. Once it went he would have the water over the second tier by night, I told the sergeant, so he had better find me a boot with a good tongue. One came down inside the hour. We cut the new leather out of it while the old one was still drawing, and it was soaking in tallow before noon. When the pump quit, about four, we had her apart in ten minutes. The new one went in tight. By dark they were gaining. The gunner had stood by in one sock all that time to see where his boot went. The sole was good yet, I told him, and the upper. He could have them as soon as we had cut a spare.
 
 **In the shop, spring 1863**
 
-> There were two lathes, and everybody in the shop wanted the short one because it stood by the window. Its spindle had worn flat on one side. Under a heavy cut it bumped twice a turn, so the work came off with a wave in it that you could feel with your thumb.
+> There were two lathes, and everybody in the shop wanted the short one because it stood by the window. Her spindle had worn flat on one side. She bumped twice a turn whenever the cut got heavy, so the work came off with a wave in it.
 >
 > "How long will she go?" Peyton said.
 >
-> To about June, I said, if they quit leaning on her. They were not going to quit. We put the two heaviest men on the long lathe and hung a lantern over it, and after that they all wanted that one. The short one did the light work from then on. Peyton had some cold bacon in a paper, so we ate that where we stood. He laid his hand flat on the headstock until she bumped.
+> To about June, I said, if they would quit leaning on her. They were not going to quit while the light was there. We put the two heaviest men on the long lathe and hung a lantern where it would fall on the work, and by the end of the week they would not give it up. Peyton had some cold bacon in a paper. We ate that where we stood, and he kept his hand flat on the headstock until she bumped.
 >
 > "There she goes again," he said.
 >
-> It was the belt that time. The lacing had pulled through two of its holes and the third would go before dinner. I told the boy to throw it off now and lace it while he had the light. He let it run. It came off about noon and took the lamp with it.
+> It was the belt that time. The lacing had pulled through two of its holes, and I told the boy it would go before dinner if he did not throw it off and lace it now, while he could see. He let it run. When it came off, about noon, it took the lamp with it, so we laced it by feel.
 
 **At a table, winter 1865**
 
-> They had oysters, and a man on my left knew the fellow who owned the bed they came off of. "Salt," somebody said, but it went by me twice. The stove was drawing too hard. In about ten minutes the pipe was going to stink, with a major sitting under it. "And never so much as struck her flag!" The far end wanted that one over again and got it. They asked what we were burning for coal over there now. It was Alabama coal, I told them, about a third of it dirt, so the fires wanted slicing every hour or they went dead in the middle. A captain thought that was very interesting. Then the pipe began to stink. I got up and shut the damper a quarter before they had the window open, and it quit. The major asked if there was anything wrong. Not now, I said. The bread was good, and nobody was eating it.
+> They had oysters, and a man on my left knew the fellow who owned the bed they came off of. "Salt," somebody said, but it went by me twice. The stove was drawing too hard. Once the pipe got hot at the elbow it was going to stink, with a major sitting under it. "And never so much as struck her flag!" The far end wanted that one over again and got it. They asked what we were burning for coal over there now. It was Alabama coal, I told them, about a third of it dirt, so if the fires went an hour without slicing they were dead in the middle. A captain wanted to know where we got the slice bars. We made them out of rail, I said. He wrote that down. When the pipe began to stink I got up and shut the damper a quarter, and it quit before they had the window open. The major asked if there was anything wrong. It was the elbow, I said. It would hold if nobody touched the damper.
 
 ## 8. Calibration
 
@@ -89,14 +90,14 @@ Measured with `voice_check.py`'s own functions.
 | | words | mean | over 40 | under 8 | and /1k | I, me, my /1k | open on "I" |
 |---|---|---|---|---|---|---|---|
 | The sample in `CR-113` A6 | 111 | 12.3 | 0% | 22.2% | 45.0 | 63.1 | 44.4% |
-| **Targets** (provisional) | | **11–16** | **0–4%** | **20–38%** | **18–34** | **8–35** | **0–15%** |
-| 1862 | 145 | 12.1 | 0% | 33.3% | 27.6 | 20.7 | 0% |
-| 1863 | 197 | 11.6 | 0% | 35.3% | 30.5 | 10.6 | 6.2% |
-| 1865 | 160 | 11.4 | 0% | 28.6% | 37.5 | 33.1 | 8.3% |
-| The three together | 502 | 11.7 | 0% | 32.6% | 31.9 | 20.7 | 5.0% |
+| **Targets** (provisional) | | **12–17** | **0–4%** | **12–32%** | **18–34** | **8–45** | **0–15%** |
+| 1862 | 157 | 13.1 | 0% | 33.3% | 12.7 | 19.1 | 0% |
+| 1863 | 205 | 13.7 | 0% | 33.3% | 29.3 | 10.2 | 0% |
+| 1865 | 181 | 12.1 | 0% | 20.0% | 27.6 | 34.9 | 0% |
+| The three together | 543 | 12.9 | 0% | 28.6% | 23.9 | 21.0 | 0% |
 
-- The three together sit inside every band. The first version did not: its mean was 10.4 and "and" ran to 47. The passages were rewritten and the bands stayed. The joints in §4 are what fixed it.
-- **They sit low in the band for length.** The danger in the draft is a run of clipped sentences, one after another. Let some go to twenty words.
-- The 1865 test runs over on "and" by itself, at 160 words. I-7 has the most company in it and is the one to watch.
-- The bands are reset on I-5's first draft and approved at its lock. I-6 and I-7 recalibrate on their own.
+- **The bands moved once, on the review** (28 December 2026, 10:25). At 11.7 words the first tests would have tired a reader over 1,400, and their jokes were the house's dry humor. The tests were rewritten to the new bands.
+- **"I, me, my"** goes up to 45, because in I-5's last beat he is alone with the bar. The floor stays at 8: with the gang at work the page is "we", and there he hardly says "I" at all. What keeps him from Peirce is how few sentences open on it.
+- **The numbers no longer keep him from Hisa or Caleb.** Both run at much the same length. What he does with a sentence has to: he forecasts and he settles.
+- A test of 150 words can miss a band by one sentence. The bands are for a whole piece. They are reset on I-5's first draft and approved at its lock; I-6 and I-7 recalibrate on their own.
 - **Before each lock,** the blind test again: four passages on one event, sorted by a fresh reader and by the author.
