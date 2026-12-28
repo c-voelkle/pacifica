@@ -46,3 +46,10 @@ Decisions, review rounds and the lock log for this interchapter (`manuscript/PRO
 - **Accepted by the drafter on the author's word** (15:42, 15:43): the tree's weight, "dragged across", "about ten minutes".
 - **One fresh reader with the text alone.** Follows the injury, the job, the trick and the ending. Still hard: the engineer's paragraph ("that could hang slack" read three times, and taken for sound chain), and a little the lever. The river paragraph is where attention drops, for the third reader running. Not yet acted on: for the author.
 - **For the voice sheet at the lock:** "holler" stands five times here against "once or twice" in `logan.md`; it is the signal, and the length has nearly doubled.
+
+## r7 (16:08): the fresh reader's three points, approved by the author
+
+- The river paragraph moves behind the dinner pail, so that it leads into "The ships only had to wait"; the drift that broke the chain now opens the paragraph on the bunched schooners.
+- The second chain at night is off the page (it stays in CR-113 A4.1). Nothing later rests on it.
+- "A bollard" is "a post".
+- The reading copy (rev 211) and this file hold the same text. **Next:** I-6 and I-7, then all three read as one; I-5 is not locked before that.
