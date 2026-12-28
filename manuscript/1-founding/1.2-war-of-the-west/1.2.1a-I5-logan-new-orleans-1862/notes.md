@@ -36,3 +36,5 @@ Decisions, review rounds and the lock log for this interchapter (`manuscript/PRO
 - **To amend when CR-113 is next revised:** A3.1 and A4 (Monday; the length), and A8.1 is untouched.
 - **I-6 and I-7** should meet the same test: a reader with the text alone.
 - **Reading copy (r4):** Claude Doc "… (r4)", https://claude.ai/artifact/YLAeC4r9uuPkxApXw2VQ9x. At the author's reading.
+- **r5 (12:20, a line review forwarded by the author):** "by then" goes from California, since it is no news of 1861; the gang is given "that Monday morning", in the pluperfect, which keeps the day named for the clerk's "through Monday"; the acre in the plan becomes "a wood lot", so that the acre of cypresses comes fresh. Made in the r4 reading copy itself.
+- **RULE (author, 12:20): the gnomic present is authorized** for general truths of the river and the shop (`brief.md` §4, r6). Reviewers and linters should not flag it.

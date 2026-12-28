@@ -1,6 +1,6 @@
 # I-5 Logan Turner, below New Orleans, April 1862: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **G1 passed** (author, 28 December 2026, 10:01 and 10:15; §12). Revision 5, 28 December 2026: two details from Stage 3 (`research.md` §5). Revision 4 took in a second outside review the author forwarded (10:25). Revision 3 was checked against Hearn. Revision 2 took in an outside review the author forwarded, Mahan, and the Lovell inquiry as G. W. Smith prints it. It rests on `CR-113` revision 10 (branch `draft/cr-113`, not yet on `main`): A2 is the voice, A3.1 the design, A4 the weak link. What those already settle is not reopened here. *(new)* marks what this brief adds; *(r2)* to *(r4)* mark what the review or the sources changed. `L740` and the like are lines of `master_storyline.md`.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **G1 passed** (author, 28 December 2026, 10:01 and 10:15; §12). Revision 6, 28 December 2026 (12:20): the piece now stands alone, and where r4 of the prose and this brief differ (Monday's warning, the length, the backstory clause, the clerk's page) `notes.md`, "r4", governs; *(r6)* marks the rule on tense in §4. Revision 5: two details from Stage 3 (`research.md` §5). Revision 4 took in a second outside review the author forwarded (10:25). Revision 3 was checked against Hearn. Revision 2 took in an outside review the author forwarded, Mahan, and the Lovell inquiry as G. W. Smith prints it. It rests on `CR-113` revision 10 (branch `draft/cr-113`, not yet on `main`): A2 is the voice, A3.1 the design, A4 the weak link. What those already settle is not reopened here. *(new)* marks what this brief adds; *(r2)* to *(r4)* mark what the review or the sources changed. `L740` and the like are lines of `master_storyline.md`.
 
 **The unit:** one scene in three beats on three days, first person, about 1,450 words and never over 1,500. The first of Logan's three interchapters.
 
@@ -60,7 +60,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **G1 passed** 
 
 Thursday is gone, and the roll now comes before the schooners.
 
-**Tense** (CR-108-R10 `D-2` asks a brief to decide this): simple past throughout, each day told straight ahead as it comes. The break of the 11th takes one pluperfect clause. Nothing is told from later, and no "would" looks past the page. When he forecasts, he forecasts inside the day ("I said it had about an hour"). His general rules about iron go into the past or into what he told somebody, never into a present-tense aside.
+**Tense** (CR-108-R10 `D-2` asks a brief to decide this): simple past throughout, each day told straight ahead as it comes. The break of the 11th takes one pluperfect clause. Nothing is told from later, and no "would" looks past the page. When he forecasts, he forecasts inside the day ("I said it had about an hour"). **General truths of the river and the shop stand in the present** *(r6, author, 12:20)*: how the Mississippi drains and what can go up it, how a link is made, how spring drift packs. This is for what is always so, stated flat, at the place where the work needs it. What happened on the three days stays in the past, and he never uses the present to comment on it.
 
 ### How it works on the water *(MODEL)*
 

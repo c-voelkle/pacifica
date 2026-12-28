@@ -4,8 +4,8 @@ synopsis = """In April 1862 Logan Turner, lent to the Confederates from Ericsson
 turn = """The ear that made the post safe can no longer tell the iron from the guns, and the two men are still at the link."""
 canon = ["CR-063", "CR-107"]
 mode = "pov"
-mode_note = "First person, the house form for interchapters: told from inside the time, no listener, no knowledge after 18 April 1862. Three days, straight ahead, in the simple past (brief.md, section 4). Nobody is quoted (logan.md)."
-draft = "r4"
+mode_note = "First person, the house form for interchapters: told from inside the time, no listener, no knowledge after 18 April 1862. Three days, straight ahead, in the simple past, with the present tense for general truths of the river and the shop (brief.md, section 4, r6). Nobody is quoted (logan.md)."
+draft = "r5"
 +++
 
 § the-bad-lot · logan · 1862-04
@@ -33,7 +33,7 @@ That chain was what they had to stop a fleet with. The Confederates had eight ol
 
 The river was the most of it. All the water in the middle of the country goes out by that place. A steamboat can go in there and keep on to Memphis, St. Louis and Pittsburgh, or up the Missouri until she can see the mountains, twelve or fifteen thousand miles with the branches in. Beef, corn and salt came across it from Texas. Whoever got the river would have the Confederates cut in two, with the army on one side and its dinner on the other. The Union was already working down from the top. The bottom was shut with iron one inch thick, and three days before that man lost his foot the drift had come down and broken it.
 
-Four of the eight schooners lay bunched against the east bank where the water had thrown them. The Union ships were below us, around the bend. In the mornings you could see their smoke. I had come out that winter from Captain Ericsson's yard in California. California was its own country by then, with its own war against the Union, and a commission house in New Orleans paid my wages to look after iron. So on the Monday they gave me a gang and the putting back of it.
+Four of the eight schooners lay bunched against the east bank where the water had thrown them. The Union ships were below us, around the bend. In the mornings you could see their smoke. I had come out that winter from Captain Ericsson's yard in California. California was its own country, with its own war against the Union, and a commission house in New Orleans paid my wages to look after iron. They had given me a gang that Monday morning, and the putting back of it.
 
 When we had the end in I turned it over. A link is a bar bent round and hammered shut while it is white hot. If the smith lets his fire go down, the two ends will lie up against each other and never join, and from the outside nobody can tell. This one was black across half its face. There was more on the bank from the same fire.
 
@@ -45,7 +45,7 @@ It was noon by then. The man who called the time had set his dinner down by the 
 
 The one who had held the leg came along the levee while I was eating. He had come for the pail, to take it up to him. I gave it to him. He looked in it. Then he took the plate off the timber, slid the lieutenant's share back in and set the plate on top. He went up the bank with it held out level.
 
-I told the lieutenant how I would do it. The chain had never been the trouble. Drift comes down that river in the spring, whole trees, and it packs against the chain until there is an acre of it leaning there. The chain holds. Then the load comes on the anchors until they drag, and once two schooners go the rest go after them. So we wanted one place in the line that would break first, before an anchor dragged. We had plenty of iron that would do that. Put one bad link in on purpose, in the third span, where the river set the most of the drift, with sound chain all the rest of the way. When the load got heavy it would go there. The gap would let the timber through, the schooners would stay where they were, and two men in a skiff could take a line over and shut it again.
+I told the lieutenant how I would do it. The chain had never been the trouble. Drift comes down that river in the spring, whole trees, and it packs against the chain until there is a wood lot of it leaning there. The chain holds. Then the load comes on the anchors until they drag, and once two schooners go the rest go after them. So we wanted one place in the line that would break first, before an anchor dragged. We had plenty of iron that would do that. Put one bad link in on purpose, in the third span, where the river set the most of the drift, with sound chain all the rest of the way. When the load got heavy it would go there. The gap would let the timber through, the schooners would stay where they were, and two men in a skiff could take a line over and shut it again.
 
 He asked what became of the two men when it went. I would hear it before it went, I told him, and holler. He asked had I heard the one that morning. I told him yes. I would have an iron bar to it next time, so I would get it sooner.
 
