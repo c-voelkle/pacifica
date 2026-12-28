@@ -1,6 +1,6 @@
 # CR-113: fresh-context review of revision 5 (28 December 2026)
 
-The reviewer saw only `CR-113.md`, the affected canon passages, the four locked interchapters and the review rules. Nothing below is applied yet; each fix waits for the author.
+The reviewer saw only `CR-113.md`, the affected canon passages, the four locked interchapters and the review rules. **Applied in revision 6** as the author amended it (28 December 2026, 09:01): #1 with the order of the ending turned round, #7 as three beats, #9 with L775 read as knowledge and not guilt, #10 with only the absent owner named, #12 with the meal kept and the fork cut; the rest as proposed. The table is the review as it came in.
 
 | # | Weight | Where | Finding | Fix proposed |
 |---|---|---|---|---|
