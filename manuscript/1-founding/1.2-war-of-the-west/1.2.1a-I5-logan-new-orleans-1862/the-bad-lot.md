@@ -27,7 +27,7 @@ status: drafted
 
 When they had him up the bank I could hear the chain again. It was still working, a grunt and then a slack, all the way out to the second hulk, where the loose end hung down off her bow with the river pulling at it. We got a line on that and took it to the windlass, but it came in ragged. The man they had carried up was the one who called the time for us, so now it was two men heaving, then four. The chain had let go right at the windlass and come round the deck about shin high, and it took his foot.
 
-Once we had the end in I turned it over. The weld was black across half its face, where it never took. Somebody had let his fire go down, shut the link anyhow and hung it on the end of a good one. There was more on the bank off the same fire.
+Once we had the end in I turned it over. The weld was black across half its face, where it never took. Somebody had let his fire go down, shut the link anyhow and hung it on the end of a good one. There was more on the bank like it.
 
 It was their line. The Confederates had two forts there, below New Orleans, with eight old schooners anchored across the river under the guns, their masts out, chain from one to the next, so the Union ships would have to stop. On the Friday the river broke it. Half the hulks went over against the east bank. I had come out from Captain Ericsson's yard in California that winter to help them look after their iron, on wages from a commission house in New Orleans, so they gave me a gang and the putting back of it.
 
@@ -45,7 +45,7 @@ The first big drift came down Wednesday. What did the harm came along underneath
 
 Two men lay out at the link in a skiff and worked the small stuff through with pikes. One of them rowed standing up, faced the way he was going, his oars set out on a yoke, and he never looked at his feet. The other had the line wound in a dishpan between his bare ones, every turn laid so the next would come off clean. They were good. They got us another twenty minutes out of it.
 
-By then the hum had climbed until it was nearly a note. When the weld began to tick I hollered. He had her bow round before I got my mouth shut, so they were in the slack water behind the next hulk, in among her old masts, when it went, and it went at the link. All that timber rolled over, came through and went on down the river. I put my hand on the anchor chain and there was nothing in it. Not one hulk had moved. The line ran up out of the dishpan without a kink. We had a new man calling the time, a slow one, but in about half an hour we had the chain home with another link in. When it went again before dinner the men cheered.
+By then the hum had climbed until it was nearly a note. When the weld began to tick I hollered. He had her bow round before I got my mouth shut, so they were in the slack water behind the next hulk when it went, and it went at the link. All that timber rolled over, came through and went on down the river. I put my hand on the anchor chain and there was nothing in it. Not one hulk had moved. The line ran up out of the dishpan without a kink. We had a new man calling the time, a slow one, but in about half an hour we had the chain home with another link in. When it went again before dinner the men cheered.
 
 So somebody had to be out there from then on, first light to dark. Those two had the knack of it already, so it was those two.
 
@@ -53,7 +53,7 @@ The paymaster's clerk came down in the afternoon with the roll. He would not ste
 
 About five o'clock two schooners came out past the woods at the bend and began throwing shell at the fort. They had a mortar apiece, and it came through the water and up the bar, a thump with a long shake after it, but in between I could hear the chain fine. They quit at half past six. We could work through that, I told the lieutenant.
 
-Friday we had the link in by first light. The river had come up some in the night, so the drift was early. The trees at the bend stood taller than they had, and straighter. The lieutenant shut his eye and said they had tied brush on their masts. It was packing by then, and I gave it till ten.
+Friday we had the link in by first light. The river had come up some in the night, so the drift was early. The trees at the bend stood taller than they had. The lieutenant shut his eye and said they had tied brush on their masts. It was packing by then, and I gave it till ten.
 
 At nine they all opened. The first of it came up the bar into my teeth and I hollered before I had sorted it. The two pulled clear. Nothing parted. They looked at the link, I looked at it, and he put her bow round and they went back out.
 
@@ -61,6 +61,6 @@ The fort had started to answer, right behind us. I stopped my ears with my thumb
 
 So I got to know it. There was the thump, then the shake, then a space, and I listened in the spaces while the load went on climbing. Then there was a tick, a sharp one, so I hollered and they pulled clear again. It was a shackle taking up. They were off it longer that time, and with nobody working it the timber packed two deep, until he had to lean his whole weight on the oars to bring her back up to it. The dishpan had shipped water, so the other one tipped it out and wound the line down again, every turn.
 
-They had their pikes in. The hum was up about where it was on Wednesday, near as I could tell, or a little over. The shells were coming two to the minute. Then there was a tick, a thin one, with the next shell already on its way.
+They had their pikes in. The hum was about where it was on Wednesday, or a little over. The shells were coming two to the minute. Then there was a tick, a thin one, with the next shell already on its way.
 
 I got a fresh hold on the bar, set my jaw to it and waited for that one to go over so I could hear.
