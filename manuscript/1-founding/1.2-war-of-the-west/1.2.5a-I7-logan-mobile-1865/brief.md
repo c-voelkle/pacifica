@@ -1,6 +1,6 @@
 # I-7 Logan Turner, Mobile, February 1865: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **Revision 4, 28 December 2026: for G1 again, on §9 only.** Revision 3 passed (author, 11:29). The author then set the reader (16:13): **somebody who has read a one-paragraph blurb on Pacifica, and I-5 and I-6.** What stood in revision 3 stands unless this revision changes it; *(r4)* marks what is new. It rests on `CR-113` revision 10 (A2, A3.3) and `CR-063` Part VI.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **G1 passed again** (28 December 2026, 16:37; §12). Revision 5. Revision 3 passed (author, 11:29). The author then set the reader (16:13): **somebody who has read a one-paragraph blurb on Pacifica, and I-5 and I-6.** What stood in revision 3 stands unless this revision changes it; *(r4)* marks what is new. It rests on `CR-113` revision 10 (A2, A3.3) and `CR-063` Part VI.
 
 **The unit:** one evening at a table, first person. **As long as it needs** *(r4)*: about 2,200 to 2,700 words. The last of Logan's three. **His point of view closes here for good** (CR-107).
 
@@ -9,7 +9,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **Revision 4, 
 - **The battle is told once, straight through, before it is told in scraps.** The colonel has the salt and the mustard pot, and he takes it in order. A stranger can follow every ship.
 - **The dead man is the admiral from I-5.** These are the ships that waited below New Orleans. The reader has already seen their smoke.
 - **Somebody at the table had the boats.** Revision 3 set Logan's fact before men it did not touch. Now it lands on one of them: the major, who has hardly eaten or spoken since the first page.
-- **The speech hangs over the dinner from the start.** They are going to call on him, and he is working out what to say.
+- **The speech hangs over the dinner from the start.** He is told early that he will have to say something after the duck, so he settles where to start, as he would with any job *(r5)*.
 - **One sentence brings back the skiff.**
 
 ## 2. What it has to do
@@ -48,7 +48,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **Revision 4, 
 - *Why the bay mattered:* it is the best harbor on the Gulf east of the river, blockade-runners still used it, and the Union came for it with ships and coal borrowed for one winter.
 - *A torpedo:* in 1865 it lies still. A case of powder is moored under the water where nobody can see it, and it waits for a ship to touch it.
 - *Two rows:* the old kegs, long down and mostly drowned, and Logan's, farther in, that worked.
-- *The beach:* the channel runs close in under the fort. A man standing on the sand could see faces.
+- *The beach:* the channel runs close in under the fort. A man standing on the sand could see heads in the water and hear them shout *(r5: at three hundred yards nobody sees a face)*.
 
 All four go into the colonel's telling, or into Logan's corrections of it.
 
@@ -56,7 +56,7 @@ All four go into the colonel's telling, or into Logan's corrections of it.
 
 | | Beat | About |
 |---|---|---|
-| 1 | **The table.** Enters on somebody telling the battle, and the mustard pot going down on the cloth. The colonel of artillery takes it in order, with everything on the table: here is the fort, here is the old row, here is Mr. Turner's. The salt is the first ship, an ironclad, and she goes over with a spoon. The mustard is the admiral's. Everyone has a correction. Logan moves the mustard pot, because she lay farther over. **We laid that row in November,** he says. They did not want him there, and now they are paying for the duck. They will call on him for a speech, so he is turning over how to begin. The major with the pinned sleeve is across from him, and has pushed his plate up to make room for the battle | 650 |
+| 1 | **The table.** Enters on somebody telling the battle, and the mustard pot going down on the cloth. The colonel of artillery takes it in order, with everything on the table: here is the fort, here is the old row, here is Mr. Turner's. The salt is the first ship, an ironclad, and she goes over with a spoon. The mustard is the admiral's. Everyone has a correction. Logan moves the mustard pot, because she lay farther over. **We laid that row in November,** he says. They did not want him there, and now they are paying for the duck. Somebody tells him that he will have to say a few words after the duck. He will start with the seal on the old cases, he decides, and goes on eating *(r5: no nerves)*. **All of it is told through interruptions** *(r5)*: distances corrected, a spoon taken back, somebody wanting the salt for his dinner. The major with the pinned sleeve is across from him, and has pushed his plate up to make room for the battle | 650 |
 | 2 | **The paper.** A Mobile sheet has copied a New York one. It has the admiral's name in it, and it goes from hand to hand and gets grease on it. It will be in the candle in a minute, and he moves the candle. Then the quarrel: born in Tennessee, married at Norfolk, and he sailed against them. Some will have him a turncoat who got his deserts. A gray navy lieutenant dined with him in 'fifty-eight and will not hear it. Logan knows the ships; they had lain below us at New Orleans. What he wants to hear again is one line: they heard the kegs knocking along her bottom before she struck. Those were the old ones, he says. Lower down the paper gives the losses in both ships, and somebody reads them out | 550 |
 | 3 | **"At least it was quick for them."** The surgeon says it, kindly, to stop the quarrel. Logan asks which ship. If they mean the first, she was twenty minutes going, and down by half past seven. He had his watch out for her, on the beach, about three hundred yards off, because the engineer would want the time for his report. You could hear them after that, whenever the guns shifted, until ten to eight. The fort had two boats on the sand. It was about four minutes' pull. **He had a man at New Orleans who would have done it in three** *(r4)*. "The beach was under fire," says the major. Some of the time, Logan says. **"They were my boats,"** says the major *(r4)*. Then he would know, Logan tells him, and asks was it about four minutes. **"About that,"** says the major. The talk has gone on to horses. Logan puts his fork down. Somebody asks if there is anything wrong with the duck, and he says no, it is good | 600 |
 | 4 | **The speech.** They hammer on the table for him. The major hammers too *(r4)*. Logan gets up, and the waiter takes the plate, cold, from behind him. He starts on the firing gear, since that is what they are drinking to. A brass rod stands up out of the case. A ship comes down on it, the rod goes in, and it breaks a cap in the powder. **So it is all about the seal,** because the rod has to slide and the water has to stay out, after a winter on the bottom. He is good at this, and it is a pleasure to listen to. They laugh in the wrong places and he does not mind | 450 |
@@ -70,6 +70,8 @@ All four go into the colonel's telling, or into Logan's corrections of it.
 - **He does not hear that he was there too.** Nothing he says comes near it.
 - **The watch.** He had it out for the ship. She was gone by half past seven, and he still had it out at ten to eight. Nobody at the table notices the twenty minutes, he does not explain them, and the page does not point.
 - **The major is set up by what he does with his hands** *(r4)*: the plate pushed up, a glass he turns, nothing said while the others tell it. Logan puts it down to the sleeve. The reader should be ready for him and still not see it coming.
+- **The major stays dry** *(r5)*: three short lines, no tremor, no wet eye, no look held. He is not the hero of the scene. Logan hears "They were my boats" as good news, because here is a man who can check his figure.
+- **The twenty minutes on the beach must stay as plain as the boats** *(r5)*: down by half past seven, and the watch still out at ten to eight.
 - **The major is not a coward and not a villain.** The page does not say whether the boats could have gone.
 - **"A man at New Orleans"** is one sentence, in the past tense, about how fast a man could row. Logan does not stop at it. The page never says what became of him.
 - **No silence falls.** The talk closes over it. The waiter's face is not seen.
@@ -153,3 +155,4 @@ Everything approved at 11:29 stands, the date and the kegs among it. These are n
 - **10:58, an outside review,** taken into r2: "nobody asked me" cut and the watch given a reason; "for them", so that "which ship" has something to catch on; the plate early in the speech; the speech about the seal.
 - **11:29, G1 passed on r3,** with one repair: Logan gives the time she went down.
 - **16:13, the author:** a near-stranger who has read I-5 and I-6 must be able to follow it. Revision 4. The text of r3 is in git (`6ea6c84`).
+- **16:37, an outside review of r4, forwarded by the author:** yes to Q1 to Q4, with four guardrails, all taken in r5: the major dry, the speech without nerves, no faces at three hundred yards, the colonel's telling rowdy.
