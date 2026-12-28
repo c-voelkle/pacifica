@@ -45,9 +45,9 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **Revision 4, 
 **What he eats.** Wild duck off the bay, and rice. He is well into it when the paper comes round.
 
 **What the reader needs explained, and where** *(r4)*
-- *Why the bay mattered:* it was the last harbor of any size the Confederates had on the Gulf besides New Orleans, and the Union came for it with one borrowed fleet.
+- *Why the bay mattered:* it is the best harbor on the Gulf east of the river, blockade-runners still used it, and the Union came for it with ships and coal borrowed for one winter.
 - *A torpedo:* in 1865 it lies still. A case of powder is moored under the water where nobody can see it, and it waits for a ship to touch it.
-- *Two rows:* the old kegs, two years down and mostly drowned, and Logan's, farther in, that worked.
+- *Two rows:* the old kegs, long down and mostly drowned, and Logan's, farther in, that worked.
 - *The beach:* the channel runs close in under the fort. A man standing on the sand could see faces.
 
 All four go into the colonel's telling, or into Logan's corrections of it.
