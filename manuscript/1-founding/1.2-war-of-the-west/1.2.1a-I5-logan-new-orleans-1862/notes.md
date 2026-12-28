@@ -24,3 +24,15 @@ Decisions, review rounds and the lock log for this interchapter (`manuscript/PRO
   - **Kept:** "so it was those two", which the unsaid line about nobody asking them rests on; the review's version drops it.
   - **Not taken:** "the cold dead sag", which is an adjective doing the work, and he does not talk so.
 - **Reading copy (r3):** Claude Doc "… (r3)", https://claude.ai/artifact/WiRgFUsLhX4wa2JMJrQv79. At the author's reading. No fresh reader has seen r2 or r3.
+
+## r4: the piece made to stand alone (author, 12:06 and 12:10)
+
+- **The author's reading of r3:** the technique and the voice work, but the piece asks too much. It should thrill a reader with a passing knowledge of the war and none of Pacifica, as if for an anthology.
+- **WAIVER (author, 12:10): length.** As long as it needs. r4 is about 2,400 words. CR-107 R3's 800 to 1,500 stands elsewhere.
+- **CHANGE (author, 12:10): his ear is late on Monday.** He hears the link tick, lays a hand on the chain to make sure, and it goes. The last sentence repeats it. The page never says so.
+- **CHANGE (author, 12:10): the stakes on the page** are the river and not only the city. **The machinery stays,** and is explained where it is used.
+- **New, for the author:** the two men are in it from the first page (the leg held up; the pail fetched; the cook's dishpan; the hook off the stern); a near miss on Wednesday; the clerk's page says outright that they are owned; California is "its own country by then, with its own war against the Union"; the lieutenant asks for a sound shackle under fire and is told what it would do.
+- **Two readers with the text alone** (no packet, no canon). Both understood the job, the trick and the ending. Both found the geography slow and the night chain hard; r4 is tightened there. Taken: the pin, the layout of skiff and timber, the hole about the sound shackle, the catfish's length, the matched cheers. Kept: the dinner on the other side of the river, and "the day he quit calling".
+- **To amend when CR-113 is next revised:** A3.1 and A4 (Monday; the length), and A8.1 is untouched.
+- **I-6 and I-7** should meet the same test: a reader with the text alone.
+- **Reading copy (r4):** Claude Doc "… (r4)", https://claude.ai/artifact/YLAeC4r9uuPkxApXw2VQ9x. At the author's reading.
