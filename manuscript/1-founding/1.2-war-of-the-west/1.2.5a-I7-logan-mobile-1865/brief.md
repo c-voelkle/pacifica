@@ -1,6 +1,6 @@
 # I-7 Logan Turner, Mobile, February 1865: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Revision 2, 28 December 2026, after an outside review the author forwarded (10:58; §12). *(r2)* marks what it changed. It rests on `CR-113` revision 10 (branch `draft/cr-113`): A2 is the voice, A3.3 the design. `CR-063` Part VI is the battle. What those settle is not reopened; *(new)* marks what this brief adds, and §9 asks about it.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **G1 passed** (author, 28 December 2026, 11:29; §12). Revision 3, 28 December 2026. Revision 2 followed an outside review the author forwarded (10:58). *(r2)* marks what it changed. It rests on `CR-113` revision 10 (branch `draft/cr-113`): A2 is the voice, A3.3 the design. `CR-063` Part VI is the battle. What those settle is not reopened; *(new)* marks what this brief adds, and §9 asks about it.
 
 **The unit:** one evening at a table, first person, about 1,400 words and never over 1,500. The last of Logan's three. **His point of view closes here for good** (CR-107).
 
@@ -47,7 +47,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Re
 |---|---|---|
 | 1 | **The boast.** Enters on a scrap of somebody telling the battle. A colonel of artillery from Fort Morgan has the salt and the mustard pot laid out for ships, and in moving them he gives the reader both: the first ironclad, on Mr. Turner's row, before the thing had well begun; and *Hartford*, a good while after. Logan moves the mustard pot, because she lay farther over. **We laid that row in November, he says** *(r2)*. Somebody wants to know what a duck costs now. He is hungry, and it is good duck | 350 |
 | 2 | **The paper.** A Mobile sheet has copied a New York one, and it has the admiral's name. It goes from hand to hand and gets grease on it. It will be in the candle in a minute, and he moves the candle *(r2)*. Then the quarrel. He was born in Tennessee and married at Norfolk, and he sailed against them: some will have him a turncoat who got his deserts. A gray navy lieutenant dined with him in 'fifty-eight and will not hear it. Two others compete over who knew him better. The report says that they heard the kegs knocking along her bottom before she struck. That is what Logan wants to hear again. Those were the old ones, he says. They were full of water by Christmas. Lower down the paper gives the losses in both ships, and somebody reads them out *(r2)* | 400 |
-| 3 | **"At least it was quick for them."** It is kindly meant, to stop the quarrel, and it takes in everybody who died *(r2)*. Logan asks which ship. If they mean the first, she was twenty minutes. He had his watch out for her, on the beach, about three hundred yards off, because the engineer would want the time for his report. You could hear them after that, whenever the guns shifted, until ten to eight. The fort had two boats on the sand. It was about four minutes' pull. A major says that the beach was under fire. Some of the time, Logan says. He puts his fork down. Somebody asks if there is anything wrong with the duck, and he says no, it is good. The talk goes on to horses | 370 |
+| 3 | **"At least it was quick for them."** It is kindly meant, to stop the quarrel, and it takes in everybody who died *(r2)*. Logan asks which ship. If they mean the first, she was twenty minutes going, and down by half past seven *(r3)*. He had his watch out for her, on the beach, about three hundred yards off, because the engineer would want the time for his report. You could hear them after that, whenever the guns shifted, until ten to eight. The fort had two boats on the sand. It was about four minutes' pull. A major says that the beach was under fire. Some of the time, Logan says. He puts his fork down. Somebody asks if there is anything wrong with the duck, and he says no, it is good. The talk goes on to horses | 370 |
 | 4 | **The speech.** They hammer on the table for him. He gets up, and the waiter takes the plate, cold, from behind him. He starts on the firing gear, since that is what they are drinking to. **It is all about the seal** *(r2)*. Salt water had got in at the seams of the old ones and soured the powder, so the caps snapped and nothing came of it. So the new cases were riveted and caulked like a boiler, and the plunger was packed so that it would slide after a winter on the bottom and still keep dry behind. He is good at this, and it is a pleasure to listen to. They laugh in the wrong places and he does not mind | 290 |
 
 **The close.** He is explaining. The last sentence is a finished one about how the thing works, with no echo in it, no hush, and no last look at anything.
@@ -91,7 +91,7 @@ The district's engineer in history was Victor von Sheliha. He has no name here, 
 `logan.md` governs. What matters most here:
 
 - **The noise is other people's.** His own sentences stay as even as they were on the hulk. The contrast is the piece.
-- **Four figures:** twenty minutes, three hundred yards, ten to eight, four minutes. "About" goes with the distance and the rowing, never with the hour.
+- **Five figures** *(r3)*: twenty minutes, half past seven, three hundred yards, ten to eight, four minutes. "About" goes with the distance and the rowing, never with the hour. Half past seven has to be there, or nobody can feel the twenty minutes after it.
 - **He forecasts and settles,** once, and small: the paper and the candle.
 - **Watch "and".** Company brings it out in him.
 
@@ -128,7 +128,7 @@ status: stub
 
 **Q5. The real engineer left unnamed.** *Recommended:* yes (§6).
 
-**Q6. The numbers.** *Recommended:* a waiver for four. In I-5 everything is "about". Here the hour is not, and a reader may feel the difference before noticing it.
+**Q6. The numbers.** *Decided:* a waiver for five. In I-5 everything is "about". Here the hour is not, and a reader may feel the difference before noticing it.
 
 **Q7. The last note.** *Recommended:* he is still explaining. *Alternative:* somebody pulls him down by the coat and the next man sings. That is funnier, and it lets the reader go sooner.
 
@@ -154,4 +154,6 @@ status: stub
 - The plate is half eaten, not untouched. The habit has to be seen before it breaks.
 - The review says that a torpedoed ship goes down in a minute, as *Tecumseh* did. Nobody here can say so: that never happened in this world.
 
-**Its answers to §9:** yes to Q1, Q2 and Q4 to Q7. Q3 as now written. For the author to confirm.
+**Its answers to §9:** yes to Q1, Q2 and Q4 to Q7. Q3 as now written.
+
+**G1 passed** (author, 28 December 2026, 11:29): the answers above, with one repair: Logan gives the time she went down.
