@@ -1,8 +1,8 @@
 # I-5 Logan Turner, below New Orleans, April 1862: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Revision 1, 28 December 2026. It rests on `CR-113` revision 7 (branch `draft/cr-113`, not yet on `main`): A2 is the voice, A3.1 the design, A4 the weak link. What those already settle is not reopened here. *(new)* marks what this brief adds, and §9 asks about it. `L740` and the like are lines of `master_storyline.md`.
+Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **G1: Q1 to Q7 approved** (author, 28 December 2026, 10:01; §12). Three points from the sources are still open (§9). Revision 2, 28 December 2026: an outside review the author forwarded, and a check against Mahan and against the Lovell inquiry as G. W. Smith prints it. It rests on `CR-113` revision 8 (branch `draft/cr-113`, not yet on `main`): A2 is the voice, A3.1 the design, A4 the weak link. What those already settle is not reopened here. *(new)* marks what this brief adds; *(r2)* marks what the review or the sources changed. `L740` and the like are lines of `master_storyline.md`.
 
-**The unit:** one scene in three beats over five days, first person, about 1,300 words. The first of Logan's three interchapters.
+**The unit:** one scene in three beats on three days, first person, about 1,400 words. The first of Logan's three interchapters.
 
 ## 1. The place in the book
 
@@ -10,6 +10,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Re
 - **After it:** 1.2.2, "The Wrong Hour", Caleb on the Columbia in 1862.
 - **What the reader knows of Logan:** one exchange in chapter 33. He is tall, with a burn half healed along his jaw. He asks what the turret ship does on bad coal with a tired crew, and he finds the weak place, the fans.
 - **What the reader does not know:** that any of Ericsson's people have gone to the South. This piece breaks that news, and nobody in it explains it (Q6).
+- **Where they are, early** *(r2)*. The heading carries no name. Within about 250 words the reader needs the healed burn on his jaw, California, whose fort it is, and a "we" that is not the officers' "they".
 - **I-4 is six chapters back** and also has a parted line. Peirce argues for his idea before a commander. Logan's gets a few sentences, and a yes.
 
 ## 2. What it has to do
@@ -29,9 +30,19 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Re
 | L740, CR-063 N1 | On 11 April the flood breaks the chain-and-hulk barrier for the second time that spring. In the week before the mortars, Confederate engineers and Logan's men re-moor it and keep the drift off. The engineers command; the mission supplies anchoring, clearance and the method |
 | CR-063 N2 | The *Louisiana* and her gun mountings stay canon and off this page |
 | CR-063 N3 | The night attempt of 20 April finds the line sound and guarded; the passage fails on the 24th. Logan cannot know either |
-| *Hist.* | The forts stand about 75 miles below the city. High water got into Fort Jackson |
-| *Hist.*, Lovell's court of inquiry, read only in an extract *(new)* | It laid the last break partly on the Confederates' own river fleet running into the line and on their fire rafts drifting onto it. That supports A4's sound shackle at night, and it gives the senior engineer a reason of his own for ordering it |
-| *Hist.*, the mortars | They open on Friday 18 April. Mahan says 10 a.m.; a Vermont soldier's letter says 9. The nearest schooner lay about 2,900 yards below Fort Jackson, and the flotilla fired about a shell every thirty seconds. Porter's memoir has the 16th; canon keeps the 18th |
+
+**From the sources** *(r2)*. Page numbers are the printed ones: M is Mahan, S is Smith.
+
+| | What it gives |
+|---|---|
+| The line (M 65; S 74, 109) | Seven or eight schooners of about 200 tons, each on two anchors with sixty fathoms of chain. Their masts were taken out and left to trail astern with the rigging. Two or three one-inch chains ran from hulk to hulk |
+| How the chain was made fast (M 67) | At the bow of the one hulk described, to her anchor chain, which came in through the hawse-pipe, went round the windlass and was bitted |
+| No other chain (S 74) | Lovell could not get heavier chain anywhere, and General Polk had refused him the chains at Columbus. The lieutenant's wish cannot be granted, and that is history |
+| The river (M 65; S 104) | Four knots, 130 feet deep, shifting sand, and the highest water in twenty-five years. It stood twelve to eighteen inches deep in the forts |
+| The drift (S 74) | It was worked with steamboats and skiffs, and it won |
+| Their own side (S 85–86, 106) | From the 15th fire barges were cut adrift too soon and lodged under the forts. The court of inquiry blamed the loss of the line on the river fleet running into it, on fire rafts, and on guard boats that did not keep off the enemy at night. That is the engineer's reason for a sound line after dark |
+| **Wednesday the 16th** (S 85) | Two mortar boats came out into the stream at five in the afternoon and fired on Fort Jackson for an hour and a half. The first brief did not know this |
+| **Friday the 18th** (S 85; M 62–63) | The whole flotilla opened at nine by Duncan, who was in the fort; Mahan has ten. The page can say nine. Fourteen schooners lay behind the wood on the right bank, the first 2,950 yards from the fort, with bushes tied over their masts. Six lay in the open across the river. The fort fired back fast until about five |
 
 18 April 1862 was Good Friday. Nobody mentions it (§5, rules).
 
@@ -41,40 +52,47 @@ Stage 1 of `manuscript/PROCEDURE.md`, scaled for an interchapter. **For G1.** Re
 |---|---|---|
 | Fri 11 April | The river breaks the line | one clause, already past |
 | Mon 14 | Re-mooring. The chain parts under the windlass and takes a man's foot. Logan breaks samples, eats, and gets his answer | beat 1 |
-| Wed 16 | The first big drift. The link parts, the hulks stay, the two in the skiff close it. Schooners show below the bend | beat 2 |
-| Thu 17 | The clerk comes down with the roll | end of beat 2 |
-| Fri 18 | At first light the night shackle comes out and the link goes in. In the forenoon the mortars open | beat 3 |
+| Wed 16 *(r2)* | In the forenoon the link parts, the hulks stay, and the two in the skiff close it. In the afternoon the clerk brings the roll. At five the first two mortar boats come out and fire | beat 2 |
+| Fri 18 | At first light the night chains come off and the link goes in. At nine the whole flotilla opens | beat 3 |
+
+Thursday is gone, and the roll now comes before the schooners.
 
 **Tense** (CR-108-R10 `D-2` asks a brief to decide this): simple past throughout, each day told straight ahead as it comes. The break of the 11th takes one pluperfect clause. Nothing is told from later, and no "would" looks past the page. When he forecasts, he forecasts inside the day ("I said it had about an hour"). His general rules about iron go into the past or into what he told somebody, never into a present-tense aside.
 
-### How it works on the water *(new, MODEL)*
+### How it works on the water *(MODEL)*
 
 - **Breaking samples.** A long timber for a lever, one end under a bollard, and pig iron hung on the other until the link goes. Ten to one, so a ton of pigs pulls ten.
+- **One chain by day** *(r2)*. A weak link does nothing if two sound chains run beside it. By day the span at the third hulk hangs on one chain with the link in it; at night the others are shackled across too (`CR-113` A4.1).
 - **Why he must listen when he can see the drift.** What sinks the line is the timber that packs under the surface, out of sight. The load climbs for an hour or more, and the iron talks before it goes.
-- **What the two men do.** They lie at the link in the skiff and work the small stuff through with pikes, which buys time. That is also the worst place to be when it parts, since the ends whip and everything behind it comes through at once. When he hollers they pull for the next hulk. Then they carry the line across and the gang heaves the chain home, about half an hour.
-- **How he hears it.** He sits on the hulk with an iron bar standing on the chain and the top of it against his jaw. In chapter 33 the foreman at the same works listens to an engine through a screwdriver held in his teeth, so a reader may recognize where he got it (Q2).
+- **What the two men do.** They lie at the link in the skiff and work the small stuff through with pikes, which buys time. It is also the worst place to be when it parts, since the ends whip and everything behind it comes through at once. When he hollers they pull for the slack water behind the next hulk, where her masts and rigging trail. Then they carry the line across and the gang heaves the chain home, about half an hour.
+- **How he hears it** *(r2)*. The chain comes in over the hulk's bow and is made fast at the windlass. He stands an iron bar on the windlass bitt, with the top of it against his jaw. The sound comes in along the chain, and the whip of a parted end stays out over the water. In chapter 33 the foreman at the same works listens to an engine through a screwdriver held in his teeth.
+- **What a false alarm costs** *(r2)*. While the two are clear, nobody works the timber, and it packs. They row back out to more of it, and to a link nearer to going. If it goes with nobody there, the hulks still hold, since that is what the link is for. But the gap stands open longer, in daylight, with gunboats coming up round the point. So each time he calls them in for nothing, the next time is worse for the line and for them.
 
 ## 5. The beats
 
 | | Beat | Words |
 |---|---|---|
-| 1 | **The bad lot (Monday).** Enters on what he hears once the hurt man has been carried up the bank. The broken weld is black over half its face: it never took. The rest of the lot came off the same fire. The hurt man was the one who called the time at the windlass, and without him the heave goes ragged. Five links broken on the bank; four go at about the same weight. The lieutenant comes at noon and wants every foot of it out of the river. Logan says what there is to put in its place, which is nothing, and offers him half of the hurt man's dinner. The page says whose it is. Then one link of the bad lot goes in on purpose, by the third hulk, with a good shackle either side. The senior engineer has it told to him twice, says yes, and adds an order of his own: a sound shackle at night | 560 |
-| 2 | **It works (Wednesday, Thursday).** The drift comes down and packs. He says how long it has. He hollers, the two pull clear, the link goes where he said it would, and not one anchor moves. The line is closed again in about half an hour, with a new man calling the time. So there is a post now, and the same two have it. Masts show over the trees at the bend. The clerk comes down with the roll: so much a day for the two and for the hurt man, to Mr. Verret, who is at home. Do the hurt man's days still go down? Logan had put him down for Monday | 420 |
-| 3 | **The mortars (Friday).** The link goes in at first light. The river is higher and the drift is early. The first shell goes over toward the fort, and it comes up the bar as well as through the air. He hollers the two in, and the link has not gone. They go back out, because it is packing. He does it again. Then there is something in the iron, and he cannot say what | 320 |
+| 1 | **The bad lot (Monday).** Enters on what he hears once the hurt man has been carried up the bank. The broken weld is black over half its face: it never took. The rest of the lot came off the same fire. The hurt man was the one who called the time at the windlass, and without him the heave goes ragged. Five links broken on the bank; four go at about the same weight. The lieutenant comes at noon and wants every foot of it out of the river. There is no other chain; they have asked. The hurt man's dinner is in a tin pail where he left it at first light. Logan says whose it is and gives the lieutenant half. Then one link of the bad lot goes in on purpose, by the third hulk, with a good shackle either side. The senior engineer has it told to him twice, says yes, and adds an order of his own: a sound line at night, because their own boats run into it | 540 |
+| 2 | **It works (Wednesday).** The best half page in the piece. Timber packs where nobody can see it, and the bar tells him. He says how long it has. The load comes up through the bitt, the note climbs, the bad weld ticks as it starts to open. He hollers once. The standing man has the bow round before the word is out, and the line runs off the dishpan without a kink. The link goes where he said it would, and not one anchor moves. A new man calls the time, and it is closed in about half an hour. So there is a post now, and the same two have it. In the afternoon the clerk comes down with the roll: a dollar a day for each of them and for the hurt man, to Mr. Verret, who is at home. Do the hurt man's days still go down? Logan had put him down for Monday. At five two schooners come out past the woods and fire on the fort until half past six. He finds he can hear round two of them, and says so | 520 |
+| 3 | **The mortars (Friday).** The link goes in at first light. The river is higher and the drift is early. The trees at the bend stand taller than they did, which is masts with bushes on them. At nine they all open. It comes up the bar as well as through the air, and the fort answers from behind him. He hollers the two in, and the link has not gone. They row back out to twice the timber. He does it again. Then there is something in the iron, and he cannot say what | 340 |
 
-**The close** (Q3). He does not holler. He puts his jaw back to the bar and waits for the next shell to go over, so that he can hear. The piece stops there, with the two men at the link. He is not frozen or in despair: it is the sensible thing to do, and it may kill them.
+**The close** (Q3). He does not holler. He puts his jaw back to the bar and waits for the next shell to go over, so that he can hear. The piece stops there, with the two men at the link. He is not frozen, careless or in despair. The reader has seen what two false alarms cost and can agree with him, and that is what makes it hard to bear.
 
-**If the draft runs over,** cut in this order: the ragged heave, the masts at the bend, the engineer's second hearing. Protected: whose dinner it was, the link put in on purpose, the holler that works, the roll, the close.
+**The arc in sound** *(r2)*, for the drafter and never remarked on: Monday the heave is ragged and the engineer half deaf; Wednesday the river's weight comes up the bar as one clear thing; Friday the bar is full of guns. The deaf engineer comes back in Logan, and no word says so.
+
+**If the draft runs over,** cut in this order: the ragged heave, the trees at the bend, the engineer's second hearing. Protected: whose dinner it was, the link put in on purpose, the holler that works, the roll, the two mortar boats, the two false alarms, the close.
 
 **Rules for the drafter**
-- **He is right about the iron,** and the page lets him enjoy it. The link working is a pleasure to read.
+- **He is right about the iron,** and the page lets him enjoy it. The more the reader likes Wednesday morning, the worse the roll and Friday are.
+- **He is wrong once, on Wednesday evening.** He can hear round two boats, and he takes it to settle the matter. Nobody reminds him of it on Friday.
 - **The lieutenant is decent and is not a fool.** Taking the bad chain out would be right if there were any other. Nobody ignores Logan and nobody debates him.
 - **Legal status is given once, flatly,** through the roll. No adjective, no look, no pause after it.
-- **The two men are good at the work.** They get no wise remark, no accusing stare and no thanks. Nobody asks them, and Logan does not say that nobody asked them.
-- **The dinner is not a horror.** He is hungry, it is there, and he shares it. The lieutenant's not eating is seen and not interpreted.
+- **The two men are alive through their craft.** Logan rates how they work: the balance of the one, the coils of the other, bare feet either side of the dishpan. On Friday a bare mention of the dishpan is enough. They get no wise remark, no accusing stare and no thanks. Nobody asks them, and Logan does not say that nobody asked them.
+- **The dinner is not a horror.** He is hungry, it is there, and he shares it. The lieutenant's half stays where he set it down, and that is seen and not interpreted.
 - **No Easter,** no bells, no date by its church name.
 - **No likeness for the chain parting.** Chapter 33 has a rope that "went like a rifle", and Logan has no likenesses at all.
 - **No second accident.** The reader has seen what the chain does to a foot, and the close depends on that.
+- **No Amos.** Nothing says where he learned to listen; that waits for I-6.
 - *Sum*, *ledger* and *count* stay off the page. The clerk has a roll.
 
 ## 6. Cast
@@ -83,12 +101,12 @@ Nobody at the barrier has a name, and Logan does not notice it (A2). Each walk-o
 
 | Person | On the page | Particular *(new)* |
 |---|---|---|
-| Logan Turner, CT-LOGAN-TURNER, 22 or 23 | the narrator | the burn along his jaw is healed; it is where the bar goes |
+| Logan Turner, CT-LOGAN-TURNER, 22 or 23 | the narrator | the healed burn along his jaw is where the bar goes, and it is on the page early |
 | the hurt man | carried off at the start, then his dinner and his days | called the time at the windlass |
 | the lieutenant of engineers | beats 1 and 2 | a cracked spectacle lens; he shuts that eye to look at iron |
 | the senior engineer | beat 1 | full of quinine, with his ears ringing, so everything is said to him twice |
 | the first man in the skiff | beats 2 and 3 | rows standing up, facing where he is going |
-| the second man in the skiff | beats 2 and 3 | keeps the line wound in a dishpan between his feet |
+| the second man in the skiff | beats 2 and 3 | keeps the line wound in a dishpan between his bare feet |
 | the paymaster's clerk | beat 2 | will not step off the gangplank |
 | Mr. Verret | a name on the roll | absent |
 
@@ -110,14 +128,14 @@ A2 governs. `logan.md` and `logan.toml` are written after G1 and before the draf
 
 ```
 § the-bad-lot · logan · 1862-04
-where: the chain-and-hulk barrier below Fort Jackson, on the Mississippi below New Orleans; the bank; the third hulk
+where: the chain-and-hulk barrier below Fort Jackson, on the Mississippi below New Orleans; the bank; the bow of the third hulk
 present: CT-LOGAN-TURNER, the hurt man (called the time at the windlass), the lieutenant of engineers (a cracked spectacle lens), the senior engineer (full of quinine; everything is said to him twice), the first man in the skiff (rows standing up), the second man in the skiff (keeps the line wound in a dishpan), the paymaster's clerk (will not step off the gangplank)
 mentioned: Mr. Verret
 turn: The ear that made the post safe can no longer tell the iron from the guns, and the two men are still at the link.
-synopsis: In April 1862 Logan Turner, lent to the Confederates from Ericsson's works, is re-mooring the barrier below New Orleans when a bad weld parts and takes a man's foot. There is no other chain, so he puts one link of the bad lot in on purpose, where the line can break without dragging its anchors. It works. Two hired slaves close the gap each time, and his hearing is their warning. On the 18th the mortars open, and he waits for a shell to pass so that he can hear.
+synopsis: In April 1862 Logan Turner, lent to the Confederates from Ericsson's works, is re-mooring the barrier below New Orleans when a bad weld parts and takes a man's foot. There is no other chain, so he puts one link of the bad lot in on purpose, where the line can break without dragging its anchors. It works. Two hired slaves close the gap each time, and his hearing is their warning. On the 18th the mortars open. He calls the two in twice for nothing, and the third time he waits for a shell to pass so that he can hear.
 reveals: technology: a barrier saved by choosing where it breaks
 weight: scene
-target: 1300
+target: 1400
 build: Enters on the sound of the chain once the hurt man is up the bank. Particulars: the weld black over half its face; the hurt man's dinner; the iron bar against his jaw. Stops on his waiting for the next shell to go over.
 unsaid: that nobody asked the two men in the skiff
 pays-off: bad-coal
@@ -126,34 +144,49 @@ note: CR-113 A3.1, A4. `the-ear` pays in I-6 and `the-dinner` in I-7. The attemp
 status: stub
 ```
 
-## 9. Questions for G1
+## 9. Questions
 
-**Q1. The days.** Monday the 14th, Wednesday the 16th with the clerk on Thursday, and Friday the 18th; simple past, straight ahead (§4). *Recommended:* yes.
+**Q1 to Q7 are decided** (§12). The sources raise three more:
 
-**Q2. The bar against his jaw.** It makes his hearing something the reader can see, it explains why the guns spoil it, and it goes back to the foreman in chapter 33 without saying so. *Recommended:* yes. *Alternative:* he hears it through the air and the deck, which is plainer and harder to believe.
+**Q8. The two mortar boats on Wednesday.** Duncan's report has them firing for an hour and a half on the 16th. *Recommended:* use them to end beat 2, in place of masts showing over the trees. They are documented, and by Friday the masts were hidden under bushes. They also let Logan be wrong once: he can hear round two. Canon keeps the 18th as the day the bombardment opens. *Alternative:* leave them out, and end beat 2 on the schooners coming up.
 
-**Q3. The close.** A3.1 says that it ends with the mortars open and his hearing no longer to be trusted. This adds a decision: he has called the two in twice for nothing, and the third time he waits to be sure. *Recommended:* yes. He stays the one who acts, and the cost comes from his being careful. *Alternative:* he hollers a third time and the page stops on the holler. That is louder, and kinder to him.
+**Q9. A lighter link** (`CR-113` `D-23`). The anchors held less than A4 assumed, so the link should go at about 6 tons and not 8 to 10. *Recommended:* yes. No tonnage is on the page either way.
 
-**Q4. The two men afterwards.** *Recommended:* the reader is never told, here or in I-6 or I-7. The barrier holds on the 24th, so the reader learns only that somebody went on closing it.
-
-**Q5. The roll.** The clerk asks about the hurt man's days, the rate is a dollar (the rate on the Fort St. Philip payroll of 1850), and the owner is an invented Mr. Verret. *Recommended:* yes to all three, with the name and the rate to be checked at Stage 3. *Alternative:* one of the hurt man's mates asks. It is stronger, and it comes close to the man who teaches Logan a lesson (A5).
-
-**Q6. Why he is there.** *Recommended:* one clause. The mission's own pay comes through the commission house in New Orleans, the one that wanted bullion in chapter 35. Nobody explains the policy. *Alternative:* a line in 1.2.2 or later that has Elias sending them.
-
-**Q7. The numbers.** The house rule gives a POV scene one. *Recommended:* a waiver for up to six, each by eye with "about" or read off the roll. They are how he looks at things, and I-7 turns on one.
+**Q10. One chain by day, all of them by night** (`CR-113` `D-24`). *Recommended:* yes. The page needs half a sentence for it. Without it a reader who knows chain will ask what the other two are doing.
 
 ## 10. Stage 3: what has to be found
 
-1. **The barrier between 11 and 20 April:** its state, the size of its chain, its anchors, the number of hulks. Official Records, the Lovell inquiry, Hearn's *The Capture of New Orleans, 1862*. No source read so far describes it link by link.
-2. **The hired men:** slaves hired to the forts' engineers in 1862, the day rate, and who bore the loss when a hired man was hurt. The payroll of 1850 shows the practice at Fort St. Philip, twelve years too early.
-3. **The iron:** what a smith of the day called a weld that had not taken, how chain was proved, and whether anybody had yet put a deliberate weak piece in a line.
-4. **Friday morning:** the hour, the weather, the height of the river, and what could be seen and heard from the hulks.
+1. **The barrier after 11 April:** what the flood did to it that day, and the weight of the schooners' own anchors. The Official Records, Hearn, or the full record of the Lovell inquiry; Smith prints only extracts. *Settled by the sources (r2):* the hulks, the chains, the anchoring, the river and the bottom.
+2. **The hired men:** slaves hired to the forts' engineers in 1862, the day rate, and who bore the loss when a hired man was hurt. The payroll of 1850 shows the practice at Fort St. Philip, twelve years too early. Smith says nothing about it for New Orleans.
+3. **The iron:** what a smith of the day called a weld that had not taken ("cold shut", or a scarf that never took), so that Logan has one true shop word; how chain was proved; whether anybody had yet put a deliberate weak piece in a line.
+4. **Friday morning:** the weather, and what could be seen and heard from the hulks. *Settled (r2):* the hour, the range, the water.
 5. **Small checks:** quinine and ringing ears; a skiff rowed standing on the lower river; listening through a bar; the name Verret against real owners.
 
 ## 11. Sources
 
-**Read for `CR-113` and used here:** Mahan's account of the forts; Porter's memoir, chapter 18; the Naval History and Heritage Command on the forts; the catalogue entry for the Fort St. Philip payroll of 1850.
+**Read for `CR-113` and used here:** Porter's memoir, chapter 18; the Naval History and Heritage Command on the forts; the catalogue entry for the Fort St. Philip payroll of 1850.
 
-**Seen only as search extracts, to be read:** [Lovell's papers and the court of inquiry](https://digital.lib.ecu.edu/16849); [Mahan, *The Navy in the Civil War*](https://www.gutenberg.org/cache/epub/21562/pg21562-images.html), for the hour and the range; [*Letters to Vermont*, vol. 2](https://www.amazon.com/Letters-Vermont-Civil-Soldier-Correspondents/dp/1884592171), for the other hour.
+**Supplied by the author, 28 December 2026:**
+- A. T. Mahan, *The Navy in the Civil War: The Gulf and Inland Waters*. The chapter on the forts read for pp. 58–59 and 61–69.
+- Gustavus W. Smith, *Confederate War Papers* (2nd ed., 1884). Part II, on New Orleans, read for pp. 73–88, 104–110 and 119–126, and the rest searched. It prints the court of inquiry and the letters in extract, through Smith's own case for Lovell.
+- Jeffrey D. Marshall (ed.), *A War of the People: Vermont Civil War Letters*. Searched. It has nothing on the bombardment: its Gulf letters are from Ship Island and New Orleans in May. It is not the *Letters to Vermont* (ed. Wickman) that revision 1 cited for nine o'clock; Duncan's report now carries that hour.
 
-**Worked out for this brief:** the lever, the packing of the drift, and what the two men do. All MODEL.
+**Worked out for this brief:** the lever, the packing of the drift, what the two men do, and the holding of the anchors. All MODEL.
+
+## 12. Decided at G1
+
+**28 December 2026, 10:01** (the author, approving the answers in an outside review he forwarded):
+- **Q1** The days, with the roll before the schooners.
+- **Q2** The bar against his jaw, its foot on the bitt and not on the live chain.
+- **Q3** He waits the third time.
+- **Q4** The two men's fate is never told, here or later.
+- **Q5** The clerk asks; a dollar a day; Mr. Verret, only ever a name on the roll.
+- **Q6** One clause on why he is there, by way of the commission house, with the reader told early who he is and whose fort it is.
+- **Q7** Up to six numbers, all rough.
+
+**Taken from the same review:** the cost of a false alarm, the early orientation, the pleasure of Wednesday morning, the arc in sound, the two men through their craft, the tin pail, the smith's word.
+
+**Changed from the review:**
+- It has the drift taking the whole barrier down if he calls them off again. The weak link exists so that this cannot happen. The cost is an open gap and a worse place for the two men (§4).
+- It ends beat 2 on masts over the trees. Two mortar boats really did come out that evening (Q8).
+- It hears Amos behind the bar. He is not in this piece, and the reader has not met him.
