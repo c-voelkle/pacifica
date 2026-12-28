@@ -1,13 +1,15 @@
-# I-6 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
-# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+# I-6 in the macro outline. A standalone interchapter (CR-107 R3): CR-113; as long as it needs (author, 28 December 2026),
+# headed by place and date, one non-Core POV. Drafted 28 December 2026.
 kind = "interchapter"
 title = "Logan Turner"
-heading = "Vicksburg, 1863"
-when = "1863"
+heading = "Vicksburg, May 1863"
+when = "1863-05"
 person = "CT-LOGAN-TURNER"
 voices = ["logan"]
-chapters = []
+chapters = ["the-right-ones"]
 outline_after = "1.2.4"
-aspect = "Economics & character: enslaved machinists decide whether to leave while Logan destroys his own workshop beside Marcus Vance I."
-plan = "Moral weight; plants the Vance line."
+aspect = "Economics & character: the hired hands leave one by one while Logan destroys his own workshop, and he explains every silence."
+plan = "Moral weight; plants the Vance line; Amos."
 plan_source = "macro outline Rev 4 (11 December 2026)"
+synopsis = """On the night the army marches out of Vicksburg, Logan Turner breaks up the machines he cannot carry. The hired hands are to be held in the shop for their owners, who are sending their people east into Alabama. One after another the sounds of the shop stop, and each time Peyton, the enslaved machinist, asks him a question. Logan explains every silence, to himself and to the corporal at the door. He is telling Peyton how to pour a bearing when he finds that Peyton has gone, with the best of the small tools. It bothers him that Peyton left before he had heard the end."""
+turn = """The man who hears everything turns round from his own hammering, and there is nobody there."""

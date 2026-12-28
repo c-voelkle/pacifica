@@ -1,13 +1,15 @@
-# I-7 in the macro outline. A standalone interchapter (CR-107 R3): 800–1,500 words,
-# headed by place and date, one non-Core POV. Planned: no chapter file yet.
+# I-7 in the macro outline. A standalone interchapter (CR-107 R3): CR-113; as long as it needs (author, 28 December 2026),
+# headed by place and date, one non-Core POV. Drafted 28 December 2026.
 kind = "interchapter"
 title = "Logan Turner"
 heading = "Mobile, February 1865"
 when = "1865-02"
 person = "CT-LOGAN-TURNER"
 voices = ["logan"]
-chapters = []
+chapters = ["which-ship"]
 outline_after = "1.2.5"
 aspect = "Alternate history: Farragut killed by Logan's minefield."
 plan = "**Logan's POV closes permanently here.**"
 plan_source = "macro outline Rev 4 (11 December 2026)"
+synopsis = """A fortnight after the Union attack on Mobile broke on his mines, Logan Turner is given a dinner by officers who never wanted him. A Mobile paper has copied the news that Farragut is dead, and the table quarrels over whether he was a traitor. When the surgeon says that at least it was quick, Logan tells them how long the first ship took, how long the men in the water could be heard, and how long it would have taken to row to them. The major across the table had the boats. Logan leaves his dinner. They call on him for a speech, and he explains the firing gear."""
+turn = """Somebody says that at least it was quick, and he knows how long it was."""
