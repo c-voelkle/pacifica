@@ -16,3 +16,4 @@ Decisions, review rounds and the lock log for this interchapter (`manuscript/PRO
   - **Not taken:** calling the narrator Turner on the page (B1). The heading names him, and the yard and the burn do the rest.
 - **Open, for the author:** B1 and B2 both ask who sent him or asked him. The page gives the wages, the commission house and his time served with Ericsson, and no more.
 - **Not done:** no fresh reader has seen r2.
+- **Reading copy (r2):** Claude Doc "Pacifica I-5 · Logan Turner, Below New Orleans, April 1862 (r2)", https://claude.ai/artifact/8Ms4ytK8JNwS2XvBBhK2ty (heading and prose only). At the author's reading.
