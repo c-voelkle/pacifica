@@ -16,4 +16,11 @@ Decisions, review rounds and the lock log for this interchapter (`manuscript/PRO
   - **Not taken:** calling the narrator Turner on the page (B1). The heading names him, and the yard and the burn do the rest.
 - **Open, for the author:** B1 and B2 both ask who sent him or asked him. The page gives the wages, the commission house and his time served with Ericsson, and no more.
 - **Not done:** no fresh reader has seen r2.
-- **Reading copy (r2):** Claude Doc "Pacifica I-5 · Logan Turner, Below New Orleans, April 1862 (r2)", https://claude.ai/artifact/8Ms4ytK8JNwS2XvBBhK2ty (heading and prose only). At the author's reading.
+- **Reading copy (r2):** Claude Doc "Pacifica I-5 · Logan Turner, Below New Orleans, April 1862 (r2)", https://claude.ai/artifact/8Ms4ytK8JNwS2XvBBhK2ty (heading and prose only). Superseded by r3 the same hour.
+- **An outside review of r2 (11:41, forwarded by the author), and r3.**
+  - **Taken:** paragraph 3 starts from what lies on the bank and no longer explains what a barrier is for; "served my time" at Ericsson's yard is "worked" (CR-113 D-17: his articles were with Donahue); the burn on the jaw is only what the bar rests on; "those two" is folded into the paragraph before; the lieutenant shuts "the eye behind the crack"; the levee is all the ground there is, and the pig iron goes on a bar at a time; the shells can be watched over the trees (Hearn, p. 179) and shake the water in the roots.
+  - **Taken differently:** the chain by day was not backwards. The taut chain is the sound one with the one bad link in it, and what hangs slack is the rest of the bad lot, since there is no spare sound chain. The page let a reader take it the other way, so it now says "the spare chain, bad as it was".
+  - **Taken differently:** the two in the skiff look "at the link and then up at me". The link hangs at the water, so they would not look up at it.
+  - **Kept:** "so it was those two", which the unsaid line about nobody asking them rests on; the review's version drops it.
+  - **Not taken:** "the cold dead sag", which is an adjective doing the work, and he does not talk so.
+- **Reading copy (r3):** Claude Doc "… (r3)", https://claude.ai/artifact/WiRgFUsLhX4wa2JMJrQv79. At the author's reading. No fresh reader has seen r2 or r3.
