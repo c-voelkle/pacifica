@@ -144,9 +144,12 @@ Stage 3 of `manuscript/PROCEDURE.md`, 29 December 2026, after G2 (19:51). This f
 - **What came first is not the cause.** The slip cost votes, and staying away may have cost or saved some. The papers do not join the two, and he does not.
 - **He stops** at 31 May 1861.
 
-## 4. Decision before drafting
+## 4. Decisions before drafting
 
-- **R1. Marcus can't be on the beach at Port Townsend.** Casey won there, and a week later he still holds the town, the bay and the beach below it. The record puts Marcus's net shed on that beach. *Recommended:* he has fallen back across the inlet, to **Ebey's Landing on Whidbey Island**, some miles off, where on a clear day one can see the smoke of the town that he didn't take. The fish man comes over by canoe, and sells to both armies. The chapter's dateline becomes *Puget Sound · October 1861*. Nothing else in the scene changes. *Alternative:* Steilacoom, far up the Sound, which is safer and shows nothing. **OPEN.**
+- **R1. Marcus can't be on the beach at Port Townsend.** Casey won there, and a week later he still holds the town, the bay and the beach below it. The record puts Marcus's net shed on that beach. *Recommended:* he has fallen back across the inlet, to **Ebey's Landing on Whidbey Island**, some miles off, where on a clear day one can see the smoke of the town that he didn't take. The fish man comes over by canoe, and sells to both armies. The chapter's dateline becomes *Puget Sound · October 1861*. Nothing else in the scene changes. *Alternative:* Steilacoom, far up the Sound, which is safer and shows nothing. **Decided** (author, 29 December 2026, 20:13): Ebey's Landing.
+
+- **R2. Lincoln's line** in `bakers-cutting` is the one about *pulling down* (author, 20:13).
+- **R3. The S'Klallam reader:** the author has nobody in mind. The fish man's lines stay few and plain until one is found, and the lock carries the note.
 
 **Settled here, for the author's information**
 - **Pico** had been in the north since Christmas (one clause).
