@@ -93,3 +93,4 @@ All decisions and the words of the papers approved, with these catches worked in
 - **Kept:** Elias goes down a row and finds a gap in chapter 40, and Sherman does in 41. B2 heard the likeness. It is the section's hidden spine (brief, §1), and nobody points at it.
 - **Voice check:** the Chronicler's sentences are short (mean 18 against 21 to 26), and so are Elias's, because Sherman does the talking. Left for the author's ear.
 - **Length:** about 880 and 980 words against 700 and 750.
+- **Reading copy:** https://claude.ai/artifact/PkfvM6wd55uFLF1T8rzNQR (r2; checked by hash).
