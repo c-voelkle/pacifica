@@ -30,7 +30,7 @@ All decisions and the words of the papers approved, with these catches worked in
 - **Not taken:** cutting Soledad altogether (she is planted here, G1 Q10; the anecdote is shorter); the price of the fish.
 - **Voice check:** the mean sentence is 10 words against a target of 13 to 17, because more than half the chapter is talk. Left for the author's ear.
 - **Canon to tidy at the lock:** CR-114 A4 has Marcus walk out to Tlatelolco in 1847 in one place and in the winter of 1847-48 in another; the chapter has January 1848.
-- **S'Klallam reader:** none yet. The lines to be read are the fish seller's, and *the whole place was called for that*.
+- **S'Klallam reader:** none yet. The lines to be read are the fish seller's, and *The place was called Kah Tai, and that was what it meant* (r4; first printed as *the whole place was called for that*). One source has the word as Chemakum before it was Klallam.
 - **Reading copy for G3:** https://claude.ai/artifact/R8rBPaG96SUYboRWpoTK7y (r2; every paragraph checked by hash).
 - **G3 (author, 29 December 2026, 20:25), r3:** "a standout chapter". Taken, all four: Marcus's slip now comes from correcting Caleb ("I've slept in tighter"); the shed is in feet and **the yard at Tlatelolco in paces** (about 120 by 90 feet; CR-114 A4 and A5 give no unit); "the other side of the table"; the line about the Klallam man's name is cut; the orders are smoothed out, not dried on a sleeve. **The voice check's sentence mean is waived for this chapter** on the author's word: two laconic brothers talking.
 
@@ -42,5 +42,10 @@ All decisions and the words of the papers approved, with these catches worked in
 - **The third letter** (Stage 4's to propose): *Colonel Baker left this with me, and I believe that it was always yours. He told me that you had called a boy after him.* It offers no condolence in words (CR-068 B6 calls it a letter of condolence).
 - **"Colonel"** is what people on the Willamette call Caleb; canon gives him no rank before 1862 (CR-067).
 - **Length:** the first scene runs about 1,240 words against a target of 900.
-- **To check before the lock:** the wording and the order of the Lyceum address, against Basler, volume 1.
+- **Lyceum address, checked (author's review, 29 December 2026, 21:13):** the lion and the eagle stand a few inches above *he would set boldly to the task of pulling down*, in that order, as in the *Sangamo Journal* of 3 February 1838 and Basler, volume 1; Lincoln was twenty-eight, nine days short of twenty-nine.
 - **Reading copy:** https://claude.ai/artifact/RzfmPLk2rtdrytTMeSMhEn (r2; checked by hash). Chapter 38's (link above) now stands at r3.
+- **r3 (author, 29 December 2026, 21:13).** Taken, all: Marcus stops at the ink halfway down and then **reads on to the bottom**, so that he has the whole number before he keeps it back; the marks are beside *the lower ones*; Caleb gives his man *a piece*, not a loaf; the broken letter ends on a dash.
+
+## Chapter 38, r4 (author, in the Doc, 29 December 2026)
+
+- Passed: "38 is ok". Copied from the Doc: the point is drawn in the sand, in place of the two hands; the place is named, **Kah Tai**; his mother "had always carried over"; Monterey's talk of the Columbia runs on into *How General Vance had taken that river*; Marcus corrects Caleb ("Not at Tlatelolco, you didn't. The yard alone was forty-one paces by thirty."); the second mention of the peach trees is cut.

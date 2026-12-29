@@ -54,7 +54,7 @@ Elias read that part over. He looked at the top of the page again, for the date.
 
 When he had got him as far as the bench Elias took a clean sheet and copied the piece out, all of it, the ocean too, in the hand that he kept for deeds, though there were three clerks in the building who were paid to do it. The copy he put in the drawer. That left Baker's own, and a letter to be written to go with it, for one could not very well send it to Lincoln in an envelope by itself.
 
-*Sir,* he wrote. *When Mr. Baker left this place in July I told him plainly what I expected of the paper that he carried, and I should be sorry if you were to think* He went on to the bottom of the sheet. It was all true. He read it, and tore it across.
+*Sir,* he wrote. *When Mr. Baker left this place in July I told him plainly what I expected of the paper that he carried, and I should be sorry if you were to think—* He went on to the bottom of the sheet. It was all true. He read it, and tore it across.
 
 He began the next one with Baker, and with what he had been like at a table, and from there it was no distance to saying that there had been one man whom both of them would have listened to; and since he was gone, would it not be possible, without prejudice to anybody, for two persons of sense to be named, at some neutral place? He had got as far as Panama, as being convenient by steamer, when he saw what he was doing.
 
@@ -148,7 +148,7 @@ The deckhand threw the sacks down and his men carried them up. There was a stove
 
 "Colonel," said one of his men. He had a hen under his arm. He had had her since Tuesday, and he would not hear of her being eaten. "They've got a judge, down at Portland, for anything we do. A regular one. What are we going to tell the judge?"
 
-"There isn't one up here," said Caleb, and gave him a loaf for the lady in the vestry.
+"There isn't one up here," said Caleb, and gave him a piece for the lady in the vestry.
 
 § some-loss · caleb · 1862-01
 <!--
@@ -156,7 +156,7 @@ where: the command's office over a store, Portland
 present: CT-CALEB, CT-MARCUS-I, Marcus's orderly
 mentioned: CT-MATTHEW-DEADY, the woman from the relief committee, CT-KAIULANI
 turn: Marcus takes the boat on himself, and for the first time gives his brother no figure.
-synopsis: The judge has ordered the steamer released. Marcus reads the order out, and Caleb waits for him to be pleased. The posts cannot be fed without her, and she has been carrying for the garrison for a month. Marcus asks what the committee had promised, and to whom. Some farms, Caleb says. How many people? He doesn't know. There was a list. What day was that? It was a Thursday, Caleb says. Marcus says that the judge is right. Then he writes the refusal and signs it as his own order. The ink is still wet when the orderly brings in a paper that has been a week coming down from the committee. It is a list, on a sheet that has been folded small, and somebody has been over it since in another ink. Marcus opens it, and sees the second ink, and stops. He folds it shut along the old folds. Caleb asks what it is. There was some loss, says Marcus. I'll see to it. Then he asks about the horses.
+synopsis: The judge has ordered the steamer released. Marcus reads the order out, and Caleb waits for him to be pleased. The posts cannot be fed without her, and she has been carrying for the garrison for a month. Marcus asks what the committee had promised, and to whom. Some farms, Caleb says. How many people? He doesn't know. There was a list. What day was that? It was a Thursday, Caleb says. Marcus says that the judge is right. Then he writes the refusal and signs it as his own order. The ink is still wet when the orderly brings in a paper that has been a week coming down from the committee. It is a list, on a sheet that has been folded small, and somebody has been over it since in another ink. Marcus opens it, and sees the second ink, and stops. He reads on to the bottom, and folds it shut along the old folds. Caleb asks what it is. There was some loss, says Marcus. I'll see to it. Then he asks about the horses.
 reveals: character: Marcus signs for what Caleb did, and knows what it cost, and does not say
 build: Enters on Caleb watching Marcus get the judge's seal off a bill for hay. Particulars: the judge's one long sentence; the pen wiped before he signs; the list, which Caleb has seen before. Stops with Caleb telling him about the horses.
 unsaid: eleven, on a barn roof below Champoeg, two of them children
@@ -235,9 +235,9 @@ Caleb thought that there was something the matter with that. He had come up the 
 
 The ink on the other was still wet, and Marcus moved it to one side with one finger before he took it. It was not in an envelope. It had been folded in half, and in half, until it would not go any smaller, and it had got soft at the corners, and Caleb knew it. He had last seen it in the rain.
 
-Marcus opened it out. It was in pencil, a long row of names down the one side, and beside some of the lower ones somebody had since made a mark in ink.
+Marcus opened it out. It was in pencil, a long row of names down the one side, and beside the lower ones somebody had since made a mark in ink.
 
-He had begun at the top, as he always did. He got about halfway. Then he folded it up again. He did it along the folds that were there, one after another, and pressed the last one down with his thumb.
+He had begun at the top, as he always did. Halfway down his finger stopped. He went on to the bottom, and then he folded it up again. He did it along the folds that were there, one after another, and pressed the last one down with his thumb.
 
 "What is it?" said Caleb.
 
