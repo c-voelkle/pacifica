@@ -43,3 +43,4 @@ All decisions and the words of the papers approved, with these catches worked in
 - **"Colonel"** is what people on the Willamette call Caleb; canon gives him no rank before 1862 (CR-067).
 - **Length:** the first scene runs about 1,240 words against a target of 900.
 - **To check before the lock:** the wording and the order of the Lyceum address, against Basler, volume 1.
+- **Reading copy:** https://claude.ai/artifact/RzfmPLk2rtdrytTMeSMhEn (r2; checked by hash). Chapter 38's (link above) now stands at r3.
