@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 130 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 131 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2296,6 +2296,21 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - A Nez Perce reader and a Diné reader.
 - Victoria's illness.
 - The checks listed in the file before drafting.
+
+### CR-113 — Logan Turner: the miller's son, and the chain, the argument, the dinner (1839–1865)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Logan born in 1839; the mill, Amos, California in 1853, articles with Donahue 1854 to 1860 (L510, L516; closes Unresolved #20).
+- The line below New Orleans is made to part at a bad link (L740).
+- Peyton and the hired hands leave Vicksburg (L748).
+- The men of the first ironclad at Mobile are heard for twenty minutes, and the boats stay on the sand (L775).
+- I-5, I-6 and I-7 in Logan's first person; the voice sheet and its bands.
+
+**Still open:**
+- D-11: whether Elias reads the Mobile figures in a chapter of his own.
+- Peyton's age.
+- Logan's businesses and fate after the war.
 
 ### Author-approved editorial safeguards
 
