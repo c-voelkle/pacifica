@@ -1,0 +1,12 @@
+# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
+title = "The Office Laid Down"
+span = "Jan–Dec 1865"
+when = "1865-01/1865-12"
+voices = ["victoria", "caleb"]
+pov_note = "Victoria, Caleb"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "CR-116 A21 to A25: the bridge on Mobile and the amendment; the third day; the steamer; the long afternoon; the receipt (Caleb); ratified."
+plan_source = "CR-114 to CR-117 (author, 29 December 2026)"

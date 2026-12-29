@@ -1,0 +1,12 @@
+# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
+title = "The Wrong Hour"
+span = "Apr–Dec 1862"
+when = "1862-04/1862-12"
+voices = ["caleb", "elias"]
+pov_note = "Caleb, Elias"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "CR-115 A3 to A10: the bridge on New Orleans; the list of waters; the mill, evening and morning; the report from the Columbia; the wrong hour; the Jornada and the second Valverde; the village; the graves at Taos (Carson citing Jessie's fair copy); Barboncito. About 13,000 words."
+plan_source = "CR-114 to CR-117 (author, 29 December 2026)"

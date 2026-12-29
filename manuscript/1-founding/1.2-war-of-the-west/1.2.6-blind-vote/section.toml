@@ -1,0 +1,12 @@
+# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
+title = "The Blind Vote"
+span = "Jan–Nov 1864"
+when = "1864-01/1864-11"
+voices = ["elias", "caleb"]
+pov_note = "Elias, Caleb"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "The report (CR-114 A7); the bridge with *Two Houses*, Lincoln's refusal and Hawaii's price; sheet three; the blind vote; the news; Sand Creek (Chronicler) (CR-116 A17 to A20). The text of Lincoln's refusal is still to be written."
+plan_source = "CR-114 to CR-117 (author, 29 December 2026)"

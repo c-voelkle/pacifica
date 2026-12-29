@@ -1,6 +1,6 @@
 # Uehara Hisa: her voice
 
-The voice sheet for Uehara Hisa (`CT-UEHARA-HISA`): her **spoken English** in I-3 and wherever others hear her, and her **first-person narration** in I-3 (Edo, 1858), I-9 (Kagoshima, 1877) and I-17 (Honolulu, 1907). The measured targets are in `hisa.toml`, which `voice_check.py` reads. Built 23 December 2026 at the author's request and **approved by him the same day** (14:29), after one outside review. The measured bands are approved for 1858 on the locked I-3 (`CR-108-R12` D-2); I-9 and I-17 recalibrate on their own drafts.
+The voice sheet for Uehara Hisa (`CT-UEHARA-HISA`): her **spoken English** in I-3 and wherever others hear her, and her **first-person narration** in I-3 (Edo, 1858), I-10 (Kagoshima, 1877) and I-18 (Honolulu, 1907). The measured targets are in `hisa.toml`, which `voice_check.py` reads. Built 23 December 2026 at the author's request and **approved by him the same day** (14:29), after one outside review. The measured bands are approved for 1858 on the locked I-3 (`CR-108-R12` D-2); I-10 and I-18 recalibrate on their own drafts.
 
 Decided by the author on 23 December 2026: first person; what she speaks and what she thinks are two languages; a flaw on the scale of a deadly sin, which she never admits to herself or the reader; Kiyoshi grows up knowing whose son he is; envy, in the form of the name on the thing; the leaves put back in 1877; Kiyoshi told at six, and more than once; quotation marks for English only. Anything still marked *(proposed)* is open.
 
@@ -82,8 +82,8 @@ A reader who misses the gap loses nothing. A reader who catches it has her whole
 - She never says that she minded. She never says that she did not mind, either, more than once in the three.
 - The `unsaid` lines, for the three records:
   - I-3: that she minded whose fire it was said to be.
-  - I-9: that there was time, and that she put the leaves back.
-  - I-17: that her son learned from her to want it.
+  - I-10: that there was time, and that she put the leaves back.
+  - I-18: that her son learned from her to want it.
 - The reviewer checks for leaks, and then checks the opposite: can an attentive reader find the gap from the page alone?
 
 ## 4. The one woman: seven constants
@@ -143,10 +143,10 @@ For scenes in other points of view, where she has a line or two and no inner lif
 ## 6. Register B: her narration
 
 - **It is her own language, put into plain English,** and so it is more fluent than her speech. No accent, no filler, no "honorable". Whaler and shop words stay in her mouth, not in her head.
-- **Quotation marks mean English was spoken.** The reader always knows which language is in the room without being told. I-3 moves between the two, I-9 has almost no quotation marks, and I-17 has the most.
+- **Quotation marks mean English was spoken.** The reader always knows which language is in the room without being told. I-3 moves between the two, I-10 has almost no quotation marks, and I-18 has the most.
     - Japanese is **reported speech**, with tense and person shifted: he asked what was in the bundles; he said that I should have brought the clothes. It is never a line of direct speech with its marks taken off. "He said" may come in the middle or at the end, so that a page of it does not march.
     - English is quoted, not reported.
-    - I-9 has one short line of English in quotation marks, to remind a reader who last met her at I-3. It could be Kiyoshi's, if the brief brings him to her on deck: English is what the two of them can speak there and not be followed.
+    - I-10 has one short line of English in quotation marks, to remind a reader who last met her at I-3. It could be Kiyoshi's, if the brief brings him to her on deck: English is what the two of them can speak there and not be followed.
     - **This belongs to her three interchapters only.** In Elias's, Victoria's, Kiyoshi's and everyone else's scenes, translated speech keeps its ordinary quotation marks.
 - **The performed Japanese is reported, never imitated.** In Edo she has three: Satsuma at home, the Edo speech she had from the Edo glassmaker in her father's shop, and the bad Japanese a woman from Naha is expected to speak. She tells us which she used.
 - **English words are objects.** In italics, turned over once, put down:
@@ -216,7 +216,7 @@ She had the leaves out, a knife by her and a slow porter. The last sentence is h
 
 ### At Victoria's door
 
-I-17 cannot enter the room, and she is not coy about it: the telling stops outside, and she says that it does. A close to consider in the brief: the steward asks what name he shall give.
+I-18 cannot enter the room, and she is not coy about it: the telling stops outside, and she says that it does. A close to consider in the brief: the steward asks what name he shall give.
 
 ## 7. Her words
 
@@ -229,7 +229,7 @@ I-17 cannot enter the room, and she is not coy about it: the telling stops outsi
 | not for the table | hers | said in 1858, and passed on to Kiyoshi. Nowhere else, or it becomes a slogan |
 | as was proper, of no consequence | hers | the envy's tell. Twice at most across the three |
 | koban, the silver bu | her own language | narration. A Californian may say *kobang* |
-| the books, the leaves | the Kagoshima house | I-9. Never "ledger" (`tics.toml`; later Lydia Mercer's mark) |
+| the books, the leaves | the Kagoshima house | I-10. Never "ledger" (`tics.toml`; later Lydia Mercer's mark) |
 
 **Never:**
 - Edo courtesies, blossoms, tea as atmosphere, *hai*, *sensei*;
@@ -241,7 +241,7 @@ I-17 cannot enter the room, and she is not coy about it: the telling stops outsi
 
 ## 8. Calibration
 
-Measured with `voice_check.py`'s own function, with two measures added for her: how often "I", "me" and "my" occur, and how many sentences open on "I". Both are taken on the narration alone. Quoted speech is cut out first, so that another character's "I" never counts as hers and I-17's dialogue does not skew her against I-9.
+Measured with `voice_check.py`'s own function, with two measures added for her: how often "I", "me" and "my" occur, and how many sentences open on "I". Both are taken on the narration alone. Quoted speech is cut out first, so that another character's "I" never counts as hers and I-18's dialogue does not skew her against I-10.
 
 | | words | mean | over 40 | under 8 | and /1k | dashes /1k | I, me, my /1k | open on "I" |
 |---|---|---|---|---|---|---|---|---|
@@ -253,11 +253,11 @@ Measured with `voice_check.py`'s own function, with two measures added for her: 
 | Hisa, the tests together | 700 | 13.0 | 0% | 24.1% | 27.1 | 0.0 | 34.4 | 7.8% |
 
 - The targets are set on Manjirō for length, and away from Jessie and Abigail on "and" and "I". Measured as Hisa, Jessie's locked text misses seven of the eleven targets and Abigail's misses five. The targets in the first plan let Abigail through on all six of theirs.
-- **Where each age sits in the band:** I-3 in the middle, a mean of about 13–16. I-9 near the floor, 12–14. I-17 toward the ceiling, 15–18, where three long sentences in seventy are expected and allowed.
+- **Where each age sits in the band:** I-3 in the middle, a mean of about 13–16. I-10 near the floor, 12–14. I-18 toward the ceiling, 15–18, where three long sentences in seventy are expected and allowed.
 - Her sentence length is close to Caleb's (13–17). Person, eye and subject keep those two apart, not the numbers.
 - When a passage misses a band, the passage is rewritten and the band stays. That is how the passives in §3 were found: the first 1907 test had "I" at 78 per 1,000. A redraft of the 1877 test ran to 58 on "and", which is Abigail, and was cut to 27.
 - **The ceiling on "I, me, my" is close.** The tests together stand just under it. I-3's first draft will show whether 35 holds in a scene with this much talk or wants 36 or 37 (author, 23 December); it is not touched before then, and it is moved for the whole of I-3 or not at all.
-- The tests are short and mine. The bands are approved for 1858 on the locked I-3; I-9 and I-17 recalibrate on their own drafts.
+- The tests are short and mine. The bands are approved for 1858 on the locked I-3; I-10 and I-18 recalibrate on their own drafts.
 
 ## 9. Decided, and carried on
 
@@ -268,10 +268,10 @@ Measured with `voice_check.py`'s own function, with two measures added for her: 
 3. **1907:** Kiyoshi was told at six, and more than once, the second half pages after the first. Canon has only "as a boy".
 4. **Quotation marks for English only,** in her three interchapters and nowhere else (§6).
 
-Points 2 and 3 are new to canon. Each goes into the amendment filed at the lock of the interchapter that uses it, I-9 and I-17.
+Points 2 and 3 are new to canon. Each goes into the amendment filed at the lock of the interchapter that uses it, I-10 and I-18.
 
 **Carried to I-3's brief** (`1.1.5a-I3-hisa-edo-1858/brief.md`): the heading, the mint, its men and a woman at the furnace, the parting of the koban's gold from its silver, the split of June 1858 with 1.1.5.
 
-**Carried to I-9's brief:** when the town burned; whether Kiyoshi is on deck; the loose Monterey leaves, which are invented. From 1872 to 1877 he is at Mare Island with his grandfather, so the last five years of leaves are the scholarship and her own keep, and not a boy's shoes (author, 23 December; CR-099 D).
+**Carried to I-10's brief:** when the town burned; whether Kiyoshi is on deck; the loose Monterey leaves, which are invented. From 1872 to 1877 he is at Mare Island with his grandfather, so the last five years of leaves are the scholarship and her own keep, and not a boy's shoes (author, 23 December; CR-099 D).
 
-**Carried to I-17's notes:** "the Count" will show under *count* in `prose_audit.py tics`, harmlessly; how she comes from Honolulu to Thalassia (the Pali tunnel in the test is a guess from the storyline's railway).
+**Carried to I-18's notes:** "the Count" will show under *count* in `prose_audit.py tics`, harmlessly; how she comes from Honolulu to Thalassia (the Pali tunnel in the test is a guess from the storyline's railway).
