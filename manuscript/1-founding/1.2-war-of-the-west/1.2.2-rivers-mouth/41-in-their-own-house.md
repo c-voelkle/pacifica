@@ -22,8 +22,26 @@ weight: scene
 target: 700
 plants: whose-hand
 note: Forensic. L738, L670; CR-075 E10; CR-114 A8; CR-116 A7; G1 Q13. *What carried it* is one sentence: the convention that Washington would reopen, the Oregon account, the houses' word, the offer of an armistice still at sea. *Starr King* is one sentence: he preached against the war that Sunday to a full church, and nobody stopped him. *Hawaii* is one sentence, in this order: the army was made to obey a judge about a boat, and then Hawaii renewed, in the same month. The judge did not order the renewal. The Chronicler says that the slip was honest and that it cost votes, and puts nothing beside the letter but its date. The margin is approved at G2 (it closes CR-075 E10.3's OPEN). The Council appointed him on 1 June 1861. *The seal:* the evenings of June were sealed at the end of `the-objects`; half a clause (approved at G2). *Not the method of `the-bankrupt`:* he opens on the pinhole, and the journal's silence about the Protector is one sentence.
-status: stub
+status: drafted
 -->
+
+There is a hole at the head of the first page, with a ring of rust round it. The pin has gone. It went through a slip of paper first, and the slip is still there, held on by the rust, over a place about as big as a lentil.
+
+The report under it is General Sherman's, on what happened at Port Townsend, and it was printed for the two legislatures early in 1862. This was the copy that lay on the desk of California's assembly, which sent it back to Monterey when it had finished with it, and somebody filed it there as it came. It is a very fair report. It has the tide in it, and the portage, and the guns on the bank, and it will not blame General Marcus Vance for having failed at what his government had asked of him. It does leave one thing out, which is that Sherman had told them so beforehand. The slip puts that in. "General Sherman warned us of Casey in June," it says. "I heard him, and ordered it."
+
+It has no greeting, and nobody signed it. I do not think that anyone in the room needed to be told. Half of them must have had that handwriting at home, on the deed to the farm. What Sherman said in June had been said behind closed shutters, and then sealed up by a vote, and Elias Thorne had asked for the seal himself.
+
+The assembly had been washed out of Sacramento in January, and was sitting at the Merchants' Exchange in San Francisco, and on Tuesday, the sixth of May, it had to say whether he should be Protector for another year. Vallejo argued it for him. If they stood down now, he told them, they would have the old convention with Washington to live under again, and this time an army to go with it; Oregon's customs were being spent in Oregon, and the accounts were in print; the banks had kept their word about the gold; and there was an offer of an armistice on its way to Lincoln that very week, somewhere at sea. That was what carried it, as far as speeches do. The journal has the names in two columns. There are thirty-nine in the one and thirty-five in the other, and six members had not answered.
+
+One would like to think that the slip had helped him. A farmer from one of the river counties, whose name is in the shorter column, had come down meaning to vote for the year, and he wrote to his brother the next day to say why he had not. He had read the report, and had been sorry for everybody. "I had thought it was bad luck," he says. "If they were told, that is another thing." He does not say whether there were others.
+
+Honolulu gave the Protector his year in the same month. It had wanted something first, which was that the army on the Columbia should do as a judge had ordered, about a boat, and when the army had done it the kingdom's houses voted. California had not asked for anything. I went through the journal for the whole of that week, to see whether any member had got up to say that he would like to have a look at the man, and there is nothing. The Protector is not in it at all.
+
+I had taken it that he was at Monterey, with a war to run. But there was a new hotel that spring on Montgomery Street, the Russ House, which had been open for less than a month, and its register has survived, and on the page for Friday, the second of May, a guest has put himself down as *E. Thorne, Monterey*. It is the hand on the slip. From there to the Merchants' Exchange is a walk of a few streets. It was not a city where people were keeping quiet that week, either. On the Sunday Thomas Starr King preached against the war for an hour, five streets from the assembly, with people standing in the aisles, and the newspaper that sent a man to the gallery reports that nobody interfered.
+
+He had been told to stay in. The note is with his papers, and it was written on the Saturday, by Vallejo. "If you come, they will say that they were watched. Stay in, and let them be rude about you in comfort." Vallejo had been counting heads for a week, and he had known Elias for almost twenty years, and was fond of him. I have tried to find something wrong with that advice, and I cannot. A man who commands the army does not look, in a gallery, like someone who has come to ask for something. So he stayed in, and they were rude about him, and he had it by four votes.
+
+There is one other letter in the same box. It is from San Pablo, in a hand that had got very large, and nothing that he wrote that week mentions it. It is dated the thirty-first of May, 1861.
 
 § sheet-one · elias · 1862-05
 <!--
@@ -38,5 +56,53 @@ unsaid: that the paper is a month old, and what happened at the river has alread
 weight: scene
 target: 750
 note: L732, L740; CR-116 A3, A8; CR-064; the author's ending, 29 December 2026 (19:11). *The end is binding:* I-5 lost its paragraph on the river for it, and turns the page back to April. The passage at New Orleans failed between 20 and 24 April; the mail that tells it is still at sea, which fixes the day to about the 20th. Neither man says that the news is old. *In our history it was Sherman's own division at the church, and he did not see it* (*Hist.*): never pointed at, by him or by the narration. The sheet is not explained and not described again. Seven other Iowa regiments were at Shiloh (*Hist.*), so he must miss four numbers and not the state. The numbers are canon's (L672: the 11th and 13th, *followed by* the 15th and 16th) and stay. *Hist.:* the 15th and 16th were not mustered in until February and March 1862, so nobody may say that all four came before the winter. The Calculation Office's paper (chapter 36) said what *could* be landed by then, and named none; two went in the autumn, and two are only now arriving. Nobody says that the war is being won. Sherman asks nothing about the vote; Elias may have the year in his pocket in half a clause. Stage 3: the mail's days in April and May; the order of battle as printed; what the papers had about the river by the third week of April.
-status: stub
+status: drafted
 -->
+
+"They were camped at a church," said Sherman. "That's what I can't get over. They put their tents up all round it, as if it was a revival, and nobody dug a hole."
+
+He had the New York papers over his arm, and he was going down the Council's room with them and coming back. The first mail had brought the battle, two weeks ago, and they had both read that. It was at a place called Shiloh, in Tennessee. This mail had brought the names. It was the third week of May, and Elias had been home for ten days, with another year in his pocket, and they had the room to themselves.
+
+"They were McArthur's," said Sherman. "He'd had them two weeks. They were boys, half of them got their muskets on the boat coming up. And here's the whole Southern army walking out of the woods at them before breakfast. Well, they ran. Then the next man's got nobody beside him, so he goes, and it's like that all day, back and back, till they've got the Tennessee River behind them and there isn't any more back. And that fellow Grant puts what guns he's got left in a row along the top of the bank, and says that'll do. And it did. He was a plebe when I was a first-class man. All that I remember is that he could ride." He had got to the wall, and turned. "The others went off again in the night, and took the rest of his guns along. They both say they won."
+
+"How many was it?"
+
+"Eleven thousand, on the one side. It's all here."
+
+He held the page away from him. It was in very small type, and he would not own that it was too small for him, and he walked with it at the end of his arm.
+
+"I know that man," he said. "Carey. He owes me for a horse." He went on a few steps. "He did," he said.
+
+Elias waited for him to come back.
+
+"Now, here's Iowa. They had Iowa there by the acre. Second. Third. Sixth, Seventh, Eighth. Twelfth, look at that, they took the whole Twelfth. Fourteenth." He had stopped. He never stopped in the middle of a room. "Where's the Eleventh?" he said.
+
+"Weren't they there?"
+
+"They'd have been there. It's where everybody was. They're very regular people, they raise them in order and they send them down the river in order, and here's a Twelfth, and there's no Eleventh. There's no Thirteenth." He turned the sheet over, and it was advertisements. "They'd got up to sixteen, it was in the paper in March. There's no Fifteenth. There's no Sixteenth. Where in the nation are the rest of the Iowa men?"
+
+Elias had gone round behind the press. It was rolled up there with a tape on it, and he brought it out and undid it on the table. It wanted to roll up again, and he put the inkwell on one corner, and Sherman, who had seen what it was, put his fist on the other. Nobody had asked them for it since last summer, and neither of them had ever told anyone that it had been kept.
+
+*Four regiments, by Panama.* It had gone up on the right in June, with what would settle it. In the fall Elias had struck it out there and put it over on the left, and written the date.
+
+"They're with Casey," he said. "Or they will be by now. They're looking at Marcus over a stockade."
+
+Sherman looked at the sheet, and then he laid the newspaper down on it. He did not say anything for some time, for him.
+
+"That's four thousand men," he said. "He'd have had them at the church. He hadn't anybody else to put there."
+
+"We had it down as what it would cost us," said Elias.
+
+"I know we did. I was there. I thought it was cheap."
+
+There was a cart going by in the plaza, and they both listened to it.
+
+"Would you have seen it coming?" said Elias. "If they'd been yours, at the church?"
+
+Sherman took his fist off the corner, and the sheet rolled itself up as far as the inkwell. He thought about it. He went to the window with it, and stood there with his back to the room, and Elias could see that he was putting up the tents.
+
+"No," he said.
+
+He came and got his newspaper. He shook it out, and found the place, a good way below the names, and held it off, and by the time he had got to the door with it he was reading again, for he could no more leave the bottom off a column than another man could leave his dinner.
+
+"They've got Island Number Ten," he said. "So that's the Mississippi. They're coming down it from the top, one fort at a time, and here's Farragut with his ships gathering at the mouth of it, to come up from the bottom. There's two old forts and then there's New Orleans. I'd do it. I'd do it before I did anything else. Whoever's got that river has got Texas on the wrong side of it, and all their beef." He turned at the wall. "'The fleet is over the bar,'" he read, "'and in the best of spirits. The weather continues fine, and the river is still rising.'"
