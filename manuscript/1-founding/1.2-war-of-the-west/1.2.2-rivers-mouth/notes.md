@@ -33,3 +33,13 @@ All decisions and the words of the papers approved, with these catches worked in
 - **S'Klallam reader:** none yet. The lines to be read are the fish seller's, and *the whole place was called for that*.
 - **Reading copy for G3:** https://claude.ai/artifact/R8rBPaG96SUYboRWpoTK7y (r2; every paragraph checked by hash).
 - **G3 (author, 29 December 2026, 20:25), r3:** "a standout chapter". Taken, all four: Marcus's slip now comes from correcting Caleb ("I've slept in tighter"); the shed is in feet and **the yard at Tlatelolco in paces** (about 120 by 90 feet; CR-114 A4 and A5 give no unit); "the other side of the table"; the line about the Klallam man's name is cut; the orders are smoothed out, not dried on a sleeve. **The voice check's sentence mean is waived for this chapter** on the author's word: two laconic brothers talking.
+
+## Chapter 39, r1 and r2 (29 December 2026)
+
+- **r2** after Pass A, B1 and B2. Taken: Caleb's month is spent *above* Salem, so that he can't have heard of the dead himself; the farms get no day of their own (the woman says only "We told them today"); where Marcus's rooms are, and what became of the island; Baker is the President's friend and was made a colonel; the marked passage stands where it does in the real address; Marcus dodged a number once before, in October, and Caleb remembers it; two jokes cut from the seizure; Elias's paragraphs run longer and reason more, so that he and Caleb do not sound alike.
+- **New in r2:** the woman reads him one name off the list, *Purcell, and his mother, and five*. He gives it to Marcus in the third scene, and nobody says it again.
+- **Kept against Pass A:** "He had been thirteen that winter." Both blind readers took it as the reader's to interpret, and it says nothing about whom he thinks the passage means.
+- **The third letter** (Stage 4's to propose): *Colonel Baker left this with me, and I believe that it was always yours. He told me that you had called a boy after him.* It offers no condolence in words (CR-068 B6 calls it a letter of condolence).
+- **"Colonel"** is what people on the Willamette call Caleb; canon gives him no rank before 1862 (CR-067).
+- **Length:** the first scene runs about 1,240 words against a target of 900.
+- **To check before the lock:** the wording and the order of the Lyceum address, against Basler, volume 1.
