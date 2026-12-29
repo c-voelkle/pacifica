@@ -81,7 +81,7 @@ where: the street before Donohoe, Ralston & Co., San Francisco
 present: CT-ELIAS, CT-RALSTON, the drayman ahead of him in the line (his bankbook buttoned into his boot), the teller (whistles hymns)
 mentioned: CT-JOSEPH-DONOHOE
 turn: He goes to see a run from the outside, and sees it turn round.
-synopsis: The mail steamer has brought it: New York has stopped paying in coin. By breakfast there is a line down Montgomery Street, and Ralston's house is at the head of it, because his partner is in New York. Elias stands in it, in the rain, in an old coat, with a paper inside the coat that would forbid any coin to leave the country. The drayman in front has four hundred dollars in there and wants to know what Elias has. Through the window he can see the gold, stacked where the street can look at it, and Ralston behind it with his sleeves rolled, eating a beefsteak. Every one of them is paid. By four o'clock the drayman is back in the same line, which is shorter, to put it in again.
+synopsis: The mail steamer has brought it: New York has stopped paying in coin. By breakfast there is a line down Montgomery Street, and Ralston's house is at the head of it, because his partner is in New York. Elias stands in it, in the rain, in an old coat, with a paper inside the coat that would forbid any coin to leave the country. The drayman in front has four hundred dollars in there and wants to know what Elias has. Through the window he can see the gold, stacked where the street can look at it, and Ralston behind it with his sleeves rolled, eating a beefsteak. Every one of them is paid. The paper is meant for another drain as well, the houses' own boxes by way of London, which make no line. He goes back to his work. By four o'clock, when he comes down again, the drayman is back in the same line, which is shorter, to put it in again.
 reveals: institutions: a bank is saved by the people who came to empty it
 build: Enters on a bankbook coming out of a boot. Particulars: the coin in the window; the beefsteak; the wet paper in his coat; a porter running coin across the street from another house in a coal scuttle. Stops with the drayman asking him whether he is going in or coming out.
 unsaid: that somebody taught Ralston this, in 1855, and that it was Sherman
@@ -95,7 +95,7 @@ The man in front of Elias sat down on the curb, in the rain, and began to take o
 
 It was a quarter past nine on Monday morning, and the line at Donohoe and Ralston's already went down Montgomery Street as far as a hatter's. The mail had come in from Panama the day before. New York had stopped paying in coin. The banks there had shut their gold up on the thirtieth of December, all of them in one morning, and Washington had shut up its own, and anybody with a claim on either of them could have paper for it and be thankful. By breakfast the whole city had heard that. The next thing that it heard was that Ralston had a partner in New York, a Mr. Kelly, and it put its coat on and went out.
 
-Elias had been eleven days at a hotel up the hill, for the navy had wanted its steamer back, and there was no road south. He governed by the telegraph, on the days when it was up. The legislature had come down after him. It had been washed out of Sacramento, desks and all, and had arrived last week by boat, and there were members of both houses in the line this morning with their collars up, each of them taking care not to see the others. If any of them knew him they were not going to say so. He had on an old coat. Inside it was a paper that he had sat up until two o'clock to write, and he could feel the wet getting through to it. It forbade any person whatever to send gold or silver coin out of the Republic, while there was some left. It wanted only his name. Ralston had told him in June, in front of the whole Council, that one didn't order a banker, one asked him; but nobody had been standing in the rain in June. He had thought that before he signed it he had better go and see what the thing looked like from the street.
+Elias had been eleven days at a hotel up the hill, for the navy had wanted its steamer back, and there was no road south. He governed by the telegraph, on the days when it was up. The legislature had come down after him. It had been washed out of Sacramento, desks and all, and had arrived last week by boat, and there were members of both houses in the line this morning with their collars up, each of them taking care not to see the others. If any of them knew him they were not going to say so. He had on an old coat, and the clay from Oakland was still in the seams of his boots. Inside the coat was a paper that he had sat up until two o'clock to write, and he could feel the wet getting through to it. It forbade any person whatever to send gold or silver coin out of the Republic, while there was some left. The people in the line would only carry theirs home with them. But any house that had a partner in New York, who was being asked for gold and had none, could box its own up on the next steamer day and send it to him round by London, and there would be no line for that. The paper wanted only Elias's name. Ralston had told him in June, in front of the whole Council, that one didn't order a banker, one asked him; but nobody had been standing in the rain in June. He had thought that before he signed it he had better go and see what the thing looked like from the street.
 
 "Got her," said the man on the curb. He was a drayman; he had the whip stuck down the back of his collar to leave him both hands. There was a flap inside the boot, with a button to it, and out of that he had got a bankbook, somewhat bent to the shape of his leg. "Four hundred dollars," he said, and he let Elias see the page, though not from very near. "That's two years. What have you got in there?"
 
@@ -123,9 +123,11 @@ It was a porter from one of the houses across the way. He was running, without a
 
 The drayman was not inside for long. They counted it out to him, and then they counted it again, because he had asked them to, and it came to four hundred dollars. When he was on the sidewalk he put it in the boot, and walked as far as the corner on it, and stopped, and sat down and took it out. He tried his coat. He looked up Montgomery Street, and he looked down it. Elias had crossed over by then and got under an awning, since he could hardly go up to the counter, and he saw him look at each of the doors in turn, and there was nowhere in San Francisco to put it.
 
-He never saw the minute when it turned. He was watching for it, too. Nobody made a speech. About one o'clock a woman came out with hers in her apron, and stood there while people went round her, and then walked back to the hatter's, to the end of the line, and got in. He took her for somebody who had forgotten something. An hour after that he began to see bankbooks in the hands of people who were coming away. By four the rain was heavier, and there were so many wagons in between that he could not make out anything from where he was, and he went across and stood in it again. It only went as far as the next door now. It was in very good spirits, and somebody was passing a bottle.
+Then Elias went back up the hill. The telegraph was up, and Monterey had been asking for him since ten. There was coal for the Columbia, and there was a paymaster who had lost his books in a river, and he saw to that until the middle of the afternoon, and nobody came up to tell him how it was going. A little before four he put the wet coat on again and walked down to find out whether Ralston had got as far as closing.
 
-In front of him a man had got one foot up on the sill of the window, and was having trouble with a button.
+There was still a line. It went only as far as the next door now, and it was in very good spirits, and somebody was passing a bottle. He came in under the eaves to hear what they were saying. There was a woman with her money in her apron, holding it up by the corners, and she was telling the man behind her that she had sat in her kitchen with it since eleven o'clock and had not dared to go out to the pump. She wanted them to take it back.
+
+Beside her a man had got one foot up on the sill of the window, and was having trouble with a button.
 
 "You again," said the drayman. He looked Elias over, and he looked at the door, where they were going in and coming out by twos and threes, so that there was no telling which was which. "Are you going in," he said, "or coming out?"
 
@@ -137,7 +139,7 @@ mentioned: the houses of Montgomery Street, Mr. Sather, Eugene Kelly
 turn: He lets men keep a promise he could have ordered, and draws the smaller of the two conclusions.
 synopsis: It has stopped raining. It is steamer day, the first of March. The war stopped the ships for New York, but a house could still send its coin round by London, and from today none of them will. Ralston has asked them, one after another, and they have come in one at a time to sign. Donohoe signs last, and it is his own partner's trade that he is signing away. Elias has had the decree in his coat for five weeks. He says that it is a good one. Ralston is sure that it is. You order them and it's in London by Tuesday. Elias takes it out and lays it on the counter. The steamer's gun goes. Nobody in the street looks up.
 reveals: institutions: the houses hold their gold at home by their own word, and the Republic owes them for it
-build: Enters on the pen, which has run dry on the sixth name. Particulars: the decree, gone soft with rain and dried crooked; the names; Ralston's coffee, stood on top of it. Stops with Ralston asking him if he has eaten.
+build: Enters on the pen, which has run dry on the sixth name. Particulars: the decree, gone soft with rain and dried crooked; the names; Ralston's coffee, stood on top of it. Stops on the steamer's gun, and nobody in the street looking up; Ralston asks him just before it if he has eaten (external review, 29 December 2026, 22:34).
 unsaid: that he has been told once before to go and ask, by a man who was not talking about bankers
 weight: scene
 target: 650
@@ -147,7 +149,7 @@ status: reviewed
 
 The pen ran dry on the sixth name, and Ralston took it from Mr. Sather, whose coal scuttle it had been in January, and shook it at the floor.
 
-"Go ahead," he said. "It's good for one more."
+"Go ahead," he said. "It's good for the rest of it."
 
 Elias was at the end of the counter, on a clerk's stool, out of the way. It was the first of March, and it had stopped raining. The road to Monterey had been open for a week, and he had stayed for this. People were walking up and down Montgomery Street in the sun as if they had been told that it was only lent to them. It was a steamer day besides, and nobody had come in for an hour but bankers. On any other there would have been boxes of gold going out at that door until noon. The war had stopped the ships for New York, but a house could still send its coin there round by London, on the British steamers, and there had been more of it every month. That was what the paper on the counter was for. No house that signed would send coin to New York by way of London, or sell a bill on New York, or take an order from there, until the war was over. It came to nine lines, and there was no penalty in it.
 
@@ -171,7 +173,7 @@ Donohoe signed. He put no flourish on it, and went into the back again and shut 
 
 "There's two that wouldn't," Ralston said. "I'm not going to tell you who." He had seen that Elias had something in his hand. "Is that it?"
 
-The decree had been in his coat for five weeks. He had been going to sign it the morning after the line, and Ralston had come up the hill to his hotel, out of breath, and asked him for a month. It had been wet through in January, and had dried on him, and it had come out the shape of his ribs and would not lie flat.
+The decree had been in his coat for five weeks. He had been going to sign it the morning after the line, before the gold that had come back in at the door could go out again in boxes, and Ralston had come up the hill to his hotel, out of breath, and asked him for a month. It had been wet through in January, and had dried on him, and it had come out the shape of his ribs and would not lie flat.
 
 "That's it," said Elias. "It goes further than yours. It's got eleven articles." He pushed down one end of it, and the other came up. "It's a good one."
 
@@ -181,9 +183,9 @@ The decree had been in his coat for five weeks. He had been going to sign it the
 
 "Till Tuesday," said Ralston. He looked about for something to keep it down with, and stood his coffee on it.
 
-There was a ring round the third article directly. Elias looked at that, and at the nine lines with the names under them. It was stopped, but for two of them, and he had not had to put one man on the wharf. Somebody whom they knew had gone to the door and asked them. He had been told as much in June, and he had not believed it of bankers. There would be a loan to raise by the summer, and he began to think how it would be if one went round for that, too, and asked for it in coin.
+There was a ring round the third article directly. Elias looked at that, and at the nine lines with the names under them. It was stopped, but for two of them, and he had not had to put one man on the wharf. Somebody whom they knew had gone to the door and asked them. He had been told as much in June, more than once, and he had not believed it of bankers. There would be a loan to raise by the summer, and he began to think how it would be if one went round for that, too, and asked for it in coin.
 
-"I saw you in January, you know," said Ralston. "You were in my line. You were in it twice."
+"I saw you in January, you know," said Ralston. "You were in my line in the morning, and at four o'clock you were back."
 
 "I wanted to see how you did it."
 
@@ -191,6 +193,6 @@ There was a ring round the third article directly. Elias looked at that, and at 
 
 "No," said Elias.
 
-Down at the wharf the steamer fired her gun, and the pen jumped a little in the tray. Nobody in the street looked up.
-
 "Have you had anything to eat?" said Ralston.
+
+Down at the wharf the steamer fired her gun, and the pen jumped a little in the tray. Nobody in the street looked up.

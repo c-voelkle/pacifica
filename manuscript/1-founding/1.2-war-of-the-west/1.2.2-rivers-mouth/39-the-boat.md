@@ -5,7 +5,7 @@ turn = """Marcus refuses the judge in his own name, and tells his brother only t
 canon = ["CR-068", "CR-114", "CR-059"]
 mode = "pov"
 mode_note = "Elias, then Caleb: one man with a letter and one with flour, in the same week."
-draft = "r4"
+draft = "r5"
 +++
 
 § bakers-cutting · elias · 1861-12
@@ -98,7 +98,7 @@ A sack had burst on the landing plank, and there was a child down on her hands a
 
 It had mixed with the rain and gone to a gray paste, and she went along it from one end of the plank to the other without looking up. There was a brother behind her waiting for her to miss some. Up the rise from the landing people had stopped what they were doing. They had been trying to get a wagon cover to stay on some poles. The wind had come round so that they could smell the boat, and a boat with flour in her smells like a kitchen.
 
-There were two hundred and one of them, since a girl had been born Wednesday night in the vestry. This was Thursday, and it was Salem, or the part of Salem that was left out of the water. Caleb had brought his sixty police up the valley when the river began to come over the roads, and they had been at it since Monday, with a ferry scow and two canoes, and a horse trough. They had fetched in whole families off the sheds, and a schoolmaster, and some hens, and the hens were gone by Tuesday. The water had quit rising on Tuesday, and it had gone down a foot. They had a courthouse to sleep in. The food in people's pockets had lasted them Monday night.
+There were two hundred and one of them, since a girl had been born Wednesday night in the vestry. This was Thursday, and it was Salem, or the part of Salem that was left out of the water. Caleb had brought his sixty police up the valley when the river began to come over the roads, and they had been at it since Monday, with a ferry scow and two canoes, and a horse trough. They had fetched in whole families off the sheds, and a schoolmaster, and some hens, and the hens were gone by Tuesday. The water had quit rising. It had gone down a foot in the two days since the crest. They had a courthouse to sleep in. The food in people's pockets had lasted them Monday night.
 
 The *Onward* had been up the main street on Tuesday herself. She was a sternwheeler, and she drew two feet of water. She had tied up to one chimney after another and put a board across to whoever was sitting on the roof, and she had got off forty, and gone on up to Corvallis the same afternoon for wood and flour. Everybody on the rise knew her. When she came round the bend again they had cheered. She had not come for them. She had only put in to mend the plank.
 
@@ -124,7 +124,7 @@ There were people on the other side. You had to know where to look, out past the
 
 "This is who they are," said the woman. "I wish that you'd look at it before you say anything."
 
-He took his glove off, and took it. It was in pencil, and she put her hand over it to keep the rain off for him. *Purcell,* it said at the top, *and his mother, and five.* He was slow with paper. He went on down with his thumb, and there was a widow, and two brothers with one name between them, and somebody who had only been put down as the Dutchman, and it went over the fold and on down the other side.
+He took his glove off, and took it. It was in pencil, and she put her hand over it to keep the rain off for him. *Purcell,* it said at the top, *and his mother, and five.* He went on down with his thumb, and there was a widow, and two brothers with one name between them, and somebody who had only been put down as the Dutchman, and it went over the fold and on down the other side.
 
 He did not get to the bottom. The people from the rise had come down to the edge of the mud, the ones with children first, and they were not looking at the flour. They were looking over the river. A man had his boy up on his shoulders, because the boy had the better eyes.
 
@@ -263,7 +263,7 @@ He wrote it without stopping. It took four lines. Then he turned it round on the
 
 "It's shorter this way." He laid down the pen. "There'd have to be another page."
 
-Caleb thought that there was something the matter with that. He had come up the stairs with a good deal to say. He had gone over that Thursday on most nights since. He sat down again, and he was going to begin on it, and the orderly from the island put his head in, in the middle of a yawn. He had a paper for the general. It had been a week coming down, he said, on account of the ice, and it was from those committee people at Salem.
+Caleb thought that there was something the matter with that. He had come up the stairs with a good deal to say. He had gone over that Thursday on most nights since. He sat down again, and he was going to begin on it, and the orderly from the island put his head in. He had a paper for the general. It had been a week coming down, he said, on account of the ice, and it was from those committee people at Salem.
 
 The ink on the other was still wet, and Marcus moved it to one side with one finger before he took it. It was not in an envelope. It had been folded in half, and in half, until it would not go any smaller, and it had got soft at the corners, and Caleb knew it. He had last had it in his hand, in the rain.
 

@@ -70,3 +70,15 @@ All decisions and the words of the papers approved, with these catches worked in
 - **`some-loss`:** Caleb is tired and angry. Marcus would have gone across for them as well, "and he'd be right". The quartermaster took her with fifty sacks in her, so both brothers' hands are on it. "I didn't get to the bottom" answers to Marcus reading on to the bottom.
 - **No day is given for Champoeg:** the woman reasons that what went by Salem on Tuesday is only getting there now (`research.md`, 39).
 - **Length:** the two scenes run about 1,700 and 1,170 words against 1,150 and 1,050.
+
+## Chapter 39, r5: settled (author, 29 December 2026, 22:34)
+
+- "Ch 39 is settled with the edits I've made." Copied from the Doc: the water is down a foot *in the two days since the crest*; *He was slow with paper* is cut; the orderly no longer yawns here.
+
+## Chapter 40, r3 (external review forwarded by the author, 29 December 2026, 22:34)
+
+- **The clock of `the-run`:** Elias no longer stands under an awning from eleven to four. He goes back up the hill to the telegraph and comes down again a little before four. The woman with the apron now tells why she is bringing it back.
+- **Two drains:** the line would only carry its money home, but a house with a partner in New York can box its gold for London, "and there would be no line for that". So the decree is still wanted the morning after the line.
+- **The burial carried over:** the clay from Oakland in the seams of his boots, and *told as much in June, more than once*.
+- **The end:** the steamer's gun closes the chapter. *Have you had anything to eat?* is moved to just before it (it was the record's last line at G2).
+- *It's good for the rest of it*, for the pen.
