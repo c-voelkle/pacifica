@@ -6,6 +6,7 @@ canon = ["CR-063", "CR-107"]
 mode = "pov"
 mode_note = "First person, simple past, with the present for how the gear always works. One evening. The major is quoted, twice, and nobody else is."
 draft = "r5"
+locked = 2026-12-29
 +++
 
 § which-ship · logan · 1865-02-28

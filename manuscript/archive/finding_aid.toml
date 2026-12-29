@@ -2637,6 +2637,154 @@ held = "the Confederation's foreign papers"
 canon = ["CR-068 K15"]
 note = "Added at Stage 3 on the referee's finding; the review forwarded by the author, 26 December 2026, 11:52, recommends it. Approved (author, 26 December 2026, 12:18)."
 
+# ---------------------------------------------------------------- 1.2.2 (Stage 2, 29 December 2026; proposed until G2)
+
+[[doc]]
+id = "assembly-journal-may-1862"
+title = "the journal of California's assembly, May 1862"
+aliases = ["the assembly's journal, May 1862"]
+kind = "workaday"
+standing = "in-world"
+date = "1862-05-06"
+creator = "the clerk of the assembly, sitting at the Merchants' Exchange"
+audience = "the law"
+agenda = "to record the vote"
+says = "The renewal carried, thirty-nine to thirty-five, six not answering to their names; the two lists of names; General Sherman's report laid on the desks. The Protector is not mentioned."
+omits = "That he was in the city."
+credibility = "exact on the names"
+held = "the state's archives, Sacramento"
+canon = ["L738", "CR-075 E10"]
+note = "The margin is proposed (OPEN in CR-075 E10.3)."
+
+[[doc]]
+id = "protector-slip-may-1862"
+title = "the Protector's slip"
+aliases = ["the assembly's copy of Sherman's report on Port Townsend, with the slip", "the slip"]
+kind = "letter"
+standing = "in-world"
+date = "1862-05"
+creator = "Elias Thorne, in his own hand; pinned by somebody to the head of the report"
+audience = "the members of California's assembly"
+agenda = "to take the blame for Port Townsend before it could be put on his officer"
+says = "One line, with no greeting and no request."
+omits = "That he was three streets away, and that they were voting on him."
+credibility = "against his own interest, and so believed"
+held = "the Thalassia Archive, still with the report it was pinned to"
+canon = ["L738", "CR-114 A8"]
+note = "The words are CR-114's (approved by the author, 29 December 2026)."
+
+[[doc.quote]]
+text = "General Sherman warned us of Casey in June. I heard him, and ordered it."
+first = "approved 29 December 2026 (CR-114 D-21); 41-in-their-own-house.md, the-narrow-vote"
+
+[[doc]]
+id = "hotel-register-may-1862"
+title = "the register of a hotel on Montgomery Street"
+aliases = ["the hotel's register"]
+kind = "register"
+standing = "in-world"
+date = "1862-05-02/1862-05-07"
+creator = "the night clerk"
+audience = "the house"
+agenda = "to know whom to charge"
+says = "E. Thorne, Monterey, one room, Friday to Wednesday."
+omits = "Why he had come."
+credibility = "nobody had a reason to falsify it"
+held = "a San Francisco collection of hotel books"
+canon = ["CR-116 A7"]
+note = "In-world book; Stage 3 finds a real hotel that was open."
+
+[[doc]]
+id = "vallejo-note-may-1862"
+title = "Vallejo's note to the Protector"
+aliases = ["Vallejo's note to the Protector"]
+kind = "letter"
+standing = "in-world"
+date = "1862-05-03"
+creator = "Mariano Guadalupe Vallejo, President of California"
+audience = "the Protector, at his hotel"
+agenda = "to win a vote by four, and to spare a friend"
+says = "He is to stay in his room until it is over."
+omits = "What Alvarado had advised; Vallejo may not have known of it."
+credibility = "from the man who had to find the votes"
+held = "the Thalassia Archive, the Protector's papers"
+canon = ["CR-116 A7"]
+note = "The advice is canon, its author and its words are proposed."
+
+[[doc.quote]]
+text = "If you come, they will say that they were watched. Stay in, and let them be rude about you in comfort."
+first = "proposed at G2, 29 December 2026; 41-in-their-own-house.md, the-narrow-vote"
+
+[[doc]]
+id = "alvarado-letter-may-1861"
+title = "Alvarado's letter to his godson"
+aliases = ["Alvarado's letter of 31 May 1861"]
+kind = "letter"
+standing = "in-world"
+date = "1861-05-31"
+creator = "Juan Bautista Alvarado, at San Pablo, in a hand grown large"
+audience = "Elias Thorne, his godson"
+agenda = "to give the only advice he has left to give"
+says = "News of the family; then what to do when the year is out."
+omits = "That he had been up to Sacramento, and what he had said there."
+credibility = "private, and against nobody"
+held = "the Thalassia Archive, the Protector's papers"
+canon = ["L640", "CR-112"]
+note = "The reader has read it in chapter 35, where it comes on Monday, 3 June 1861. The date is proposed: the day before the Protectorship began."
+
+[[doc.quote]]
+text = "When the year is out, do not send for it. Go to them yourself, in their own house, and let them look at your face while they make up their minds."
+first = "35-the-packet.md, the-letter"
+
+[[doc]]
+id = "sherman-report-port-townsend"
+title = "Sherman's report on Port Townsend"
+aliases = ["Sherman's report"]
+kind = "report"
+standing = "in-world"
+date = "1862-02"
+creator = "William T. Sherman, Inspector of the army"
+audience = "the Council, and both legislatures"
+agenda = "to say what failed, and not who was to be sorry for it"
+says = "The tide, the portage and the guns; no blame to General Vance for what the government had asked of him."
+omits = "The warning he had given himself in June."
+credibility = "he had argued against it and does not say so"
+held = "printed by order of the Council"
+canon = ["L668", "CR-075 E10"]
+
+[[doc]]
+id = "starr-king-sermon-may-1862"
+title = "a San Francisco paper on Thomas Starr King's sermon"
+aliases = ["a San Francisco paper on Starr King's sermon"]
+kind = "periodical"
+standing = "analogue"
+date = "1862-05-05"
+creator = "a reporter in the gallery"
+audience = "its subscribers"
+agenda = "to report the crowd"
+says = "A full church, and the preacher against the war for an hour."
+omits = "Any disturbance, there having been none."
+credibility = "a Monday column"
+held = "the paper's bound run"
+differs = "In our world he preached for the Union in a State that belonged to it; here he preaches against his own Republic's war."
+canon = ["L738", "CR-075 E10"]
+
+[[doc]]
+id = "hawaii-renewal-may-1862"
+title = "Hawaii's act of renewal, May 1862"
+aliases = ["Hawaii's act of renewal"]
+kind = "law"
+standing = "in-world"
+date = "1862-05"
+creator = "the legislature of the kingdom, at Honolulu"
+audience = "the Confederal Council"
+agenda = "to give a year, and to be obeyed first"
+says = "The Protectorship renewed, the command in Oregon having complied with the order of the compact's court."
+omits = "Whose boat it was."
+credibility = "the instrument itself"
+held = "the kingdom's archives, Honolulu"
+canon = ["L670", "CR-059"]
+
 [[silence]]
 id = "paiute-dead-1860"
 question = "How many of Numaga's people were killed at Pyramid Lake and on the Truckee in June 1860?"
