@@ -5,7 +5,7 @@ turn = """He learns that Marcus paid for a name, and cannot say whose it was."""
 canon = ["CR-114", "CR-059", "CR-091"]
 mode = "pov"
 mode_note = "Caleb throughout: he is the one who has to ask."
-draft = "r1"
+draft = "r2"
 +++
 
 § the-letters · caleb · 1861-10
@@ -22,26 +22,26 @@ weight: set-piece
 target: 2000
 plants: the-slip
 note: CR-114 A2 to A5; L666, L668; G1 Q6, Q9, Q10. *Order:* the boy, the things, the men (three questions), the letters, the yard, the barrow, half the letters. The voice from the barrow is one line, *There's the renegade!*, with no explanation (chapter 21). Marcus says *Cal* once, in the dark, over the yard. The dead are forty-three of some nine hundred landed; about a hundred and twenty wounded or taken (MODEL). The five sailors sent home from Vancouver are half a clause. *The fish man* tells it before Caleb goes in, and Marcus gives it himself among his reasons, for the howitzers, in one clause: he has been shown it since. Caleb doesn't say that he has heard it. He is Klallam, unnamed, four lines at most, and needs a S'Klallam reader. *The saddle* is proposed: made by the regiment's saddler, for a boy of three, who will grow into it. `the-slip`: he will not have a form printed; in 1864 there is a drawer of them. Stage 3: Point Wilson's tide, the portage, the post; what a net shed was there in 1861; the yard at Tlatelolco (chapter 6 gives no measure; it is CR-114 A4's).
-status: drafted
+status: reviewed
 -->
 
-"Round?" said the man with the fish, and he took the pipe out of his mouth to laugh. There was no fire in it. Caleb had not seen any in it since he came up the beach.
+"Round?" said the man with the fish, and he took the pipe out of his mouth to laugh. Caleb had not seen any fire in it since he came up the beach.
 
-What he had asked was how Casey got his guns round the point in the night. Nobody in the camp could tell him. They had all told him about the guns, the teamsters and the cook, and a boy with his arm strapped up who ought to have been lying down. They had got ashore over there on the wrong beach, wet to the neck, with half the boats stove in, and when it came light there was an American battery looking at them off the top of the bank. It had not been there at dark.
+What Caleb had asked was how Casey got his guns round the point in the night. Casey had the Americans, over the water there at Port Townsend. The teamsters had told Caleb about the guns, and the cook had, and so had a boy with his arm strapped up who ought to have been lying down, and none of them could tell him that. They had got ashore on the wrong beach, wet to the neck, with half the boats stove in, and when it came light there was a battery looking at them off the top of the bank. It had not been there at dark.
 
-"Not round," said the man. He set down his basket so as to have both hands for it. One hand was the strait, and he laid it flat on the air. The other was the bay, with the town on it. Then he squatted and ran a finger through the wet sand from the one to the other. "Through. You carry the canoe." The whole place was called for that, he said, or near enough. The water off the point drowned people. His mother had gone through, and her mother. He looked over the inlet, and up at Caleb, and he was not laughing now. "Casey asked," he said. "I thought these knew."
+"Not round," said the man. He was a Klallam, from the village beside the town. He set down his basket so as to have both hands for it. One hand was the strait, and he laid it flat on the air. The other was the bay, with the town on it. Then he squatted and ran a finger through the wet sand from the one to the other. "Through. You carry the canoe." The whole place was called for that, he said, or near enough. The water off the point drowned people. His mother had gone through, and her mother. He looked over the inlet, and up at Caleb, and he was not laughing now. "Casey asked," he said. "I thought these knew."
 
-He sold to both sides. He mentioned that as well. Caleb gave him a quarter for a salmon, since it was the only thing about the business that he could do anything for, and went on up the shingle with two fingers through its gill to look for his brother.
+He sold to both sides. He mentioned that as well. Caleb gave him a quarter for a salmon, and went on up the shingle with two fingers through its gill to look for his brother. He was at the top before he thought that he had not asked the man his name.
 
-He had come a long way round himself. He had been lent. Elias wanted the peace kept in Oregon, now that he had an Oregon, and had sent up Caleb and sixty of the mounted police to see to it, and Caleb had left the sixty on the Willamette in the mud and come on north alone, by horse and then by steamer, and it had rained on both. At Monterey they talked of nothing but the Columbia. General Vance had taken that river in ten weeks, and Portland with it, and hardly a shot fired, and had got five Hawaiian sailors out of a guardhouse and sent them home to their mothers. There was to be a street named for him. It was a quartermaster in Portland who said that he supposed Caleb had heard about the other place.
+Elias had lent him. Oregon had kept its own judges and lost its soldiers, and Elias wanted somebody up there to keep the peace who was not another soldier, so he had sent Caleb, with sixty of the mounted police. Caleb had left the sixty on the Willamette in the mud. He came on north alone, by horse and then by steamer, and it rained on both. When he left Monterey they had been talking of nothing but the Columbia. General Vance had taken that river in ten weeks, with hardly a shot, and Portland on it, and had got the five Hawaiian sailors out of a guardhouse and sent them home. There was to be a street named for him. It was a quartermaster in Portland, with a pencil behind each ear, who said that he supposed Caleb had heard about Port Townsend.
 
-The other place was Port Townsend. You could see it from here when the rain let up, or you could see its smoke, five or six miles off across the inlet, and the ships went in past it to everything the Americans had left on that coast. This side was an island. It had a few farms on it and a good beach, and after they were beaten Marcus had brought them back to it in the boats that still floated.
+You could see it from here when the rain let up, or you could see its smoke, five or six miles off across the inlet, and the ships went in past it to everything that the Americans had left on that coast. This side was an island. It had a few farms on it and a good beach, and after they were beaten Marcus had brought them back to it in the boats that still floated.
 
-They had put him in a net shed above the tide line. The nets were still up in the rafters. He had a door laid on two kegs for a table, and he had set it so that he sat with his back to the water, and he was writing. There was an orderly on a box by the stove who yawned at Caleb and then saw who it was.
+They had put him in a net shed above the tide line. The nets were still up in the rafters. He had a door laid on two kegs for a table, and he had set it so that he sat with his back to the water, and he was writing. There was an orderly on a box by the stove who yawned at Caleb, and then saw the likeness and got up.
 
 "Don't get up," Caleb said.
 
-Marcus had got up. He was thirty-eight years old and a general, and he pulled his coat down in front the way he had when he was six and somebody was coming to the house. He looked at Caleb's boots, and at the fish.
+Marcus had got up as well. He was thirty-eight years old and a general, and he pulled his coat down in front the way he had when he was six and somebody was coming to the house. He looked at Caleb's boots, and at the fish.
 
 "There's a nail behind you," he said. "How's the boy?"
 
@@ -57,49 +57,53 @@ Marcus had got up. He was thirty-eight years old and a general, and he pulled hi
 
 "He'll grow into it."
 
-Caleb hung the salmon on the nail. He thought of Daniel on the floor at home, in a saddle, telling the dog to get along in his mother's Spanish, and of what Soledad would say. She had said it to Caleb the first time that they met. He had watered a patrol at her father's well ahead of a wagon train that had been waiting since morning, and she had come out and told him what he was, in front of his own men, and it was three visits before he got up the nerve to agree with her. That was six years ago. He had not known that Marcus knew what size the boy was.
+Caleb hung the salmon on the nail. He thought of Daniel on the floor at home, in a saddle, telling the dog to get along in his mother's Spanish, and of what his wife would say. The first time that he met Soledad she had told him what she thought of him, at her father's well, in front of his own patrol, and he had ridden forty miles out of his way the next month to hear it again. He had not known that Marcus thought about the boy at all.
 
 "I'm to report to you," he said. He had the paper in his hat. Marcus dried it on his sleeve and read it to the end, though he must have known what was in it, and signed for his brother and sixty men.
 
-"I've got hay for you at Portland," Marcus said. "It's under a roof. You'll want to get them out of that mud."
+"I've got hay for you at Portland," Marcus said. "It's under a roof. You'll want to get them out of the wet."
 
 "What did you lose?"
 
-"Fifty-three horses." Marcus sat down again. "I'd put them in the two scows, and the scows drew more than I'd been told. They grounded a long way out. Then the tide came up." He squared the edge of some papers. "Two howitzers. One went over the side in the dark. The other I left, because I'd nothing to draw it with. Nineteen boats. There's a current off that point that isn't on the chart. It took the first wave clean past where I'd sent them and put them down on the strait side, and the second one saw where they'd gone and went after them. And there's a road behind it. I've been shown it since. He had his guns over by one in the morning."
+"Fifty-three horses." Marcus sat down again. "I'd put them in the two scows, and the scows drew more than I'd been told. They grounded a long way out. Then the tide came up." He waited, in case there was anything to be said about the horses. "Two howitzers. One went over the side in the dark. The other I left, because I'd nothing to draw it with. Nineteen boats. There's a current off that point that isn't on the chart. It took the first boats clean past where I'd sent them and put them down on the strait side, and the second lot saw where they'd gone and went after them. And there's a road behind that beach. I hadn't asked. He had his guns over it by one in the morning. The ships couldn't come at them. He'd put them up on the bank, and our own men were under it."
 
-"Is that a fact," said Caleb.
+"Is that a fact," said Caleb. He had had it already, in the sand.
 
-"I put eight thousand men ashore at Veracruz. I didn't, General Scott did, I had two of the boats. We were all on the beach by ten at night, and nobody had so much as got his cartridges wet. I've thought about that. Nobody was shooting at us at Veracruz." He moved the ink over an inch. "I told the Council that Casey would stop at Steilacoom and mind his stores. I believe I said that it was what I'd do."
+"I put eight thousand men ashore at Veracruz. I didn't, General Scott did, I had two of the boats. We were all on the beach by ten at night, and nobody had so much as got his cartridges wet. I've thought about that. Nobody was shooting at us at Veracruz." He wiped the pen, though it was clean. "I told the Council that Casey would stop at Steilacoom and mind his stores. I believe I said that it was what I'd do. He came up in September with everything he had. I was at Vancouver, being congratulated."
 
 "And the men?" said Caleb.
 
-"They're under canvas. There's a floor in most of the tents. I've got the hurt ones up the hill in a farmhouse, with a stove on each side, and Casey's got the rest. He's been very decent. He sent a boat over on Tuesday to know if I was short of lint."
+"They're under canvas. There's a floor in most of the tents. I've got the hurt ones up the hill in a farmhouse, with a stove on each side, and Casey's got the rest. He's been very decent. He sent a boat over on Tuesday to know if I was short of lint. He won't come himself. He's only got enough to sit on what he has."
 
 "How many were killed, Marcus?"
 
 "Some of them haven't come back yet," Marcus said. "That water doesn't give you things back when you'd expect it."
 
-The orderly had found something to do to the stove. Caleb looked at the table. There were two piles on it, and one was folded and had been addressed, and the other was paper.
+There were two piles on the table. One was folded and had been addressed, and the other was paper.
 
-"How many letters is it?" he said.
+"How many letters is it?" Caleb said.
 
 "Forty-three."
 
 It was still raining on the roof. After a minute Caleb took his hat off and sat down on a coil of line.
 
-"There's a printer at Olympia," said Marcus. "I had a very civil note from him. He could run me off a form, with a place for the name, and I'd only have to sign them. They do it in the East now, he says. It's thought to be quicker." He had picked up the pen, and he wiped it, though it was clean. "I won't have it printed."
+"There's a printer at Portland," said Marcus. "He's written to me. He could run me off a form, with a place for the name, and I'd only have to sign them. They do it in the East now, he says. It's thought to be quicker."
+
+"Well?"
+
+"I won't have it printed," said Marcus.
 
 "Did you know them?"
 
 "I knew nine. For the others I've had the sergeants in." He turned over the sheet that he had been at when Caleb came in, and looked at it. "This one could whistle. The sergeant couldn't think of anything else. He went off and he came back again in an hour and said, no, that was all, but he was very good at it. So I've put that."
 
-They ate the fish. The orderly cooked it on a shovel, and it was the best thing that had happened to anybody there in a week, and Marcus asked what Caleb had paid for it, and said that it was too much. It was dark by six. A sergeant came and got the letters that were done. Then the orderly wanted to know where he was to put the other general's cot.
+They ate the fish. The orderly cooked it on a shovel. Marcus asked what Caleb had paid for it, and said that it was too much. It was dark by six. A sergeant came and got the letters that were done. Then the orderly wanted to know where he was to put the other gentleman's cot.
 
-"He's not a general," said Marcus. "He's my brother. It'll have to go along there. No, it won't. Wait." He got up with the lamp, and went down the side of the shed with his heel against his toe, and back across the end. He had done it to every room that he was ever put in. When he was seven he could have told you their mother's kitchen. "Twenty-four by eleven. You'd have to shift the kegs. It's not as big as the yard at Tlatelolco, and that was only forty-one by thirty. If you took the box out he could lie across."
+"He's not a gentleman," said Marcus. "He's my brother. It'll have to go along there. No, it won't. Wait." He got up with the lamp, and went down the side of the shed with his heel against his toe, and back across the end. He had done it to every room that he was ever put in. When he was seven he could have told you their mother's kitchen. "Twenty-four by eleven. You'd have to shift the kegs. It's not as big as the yard at Tlatelolco, and that was only forty-one by thirty. If you took the box out he could lie across."
 
-The orderly took the box out.
+The orderly took the box out, and did not come back.
 
-There had been a pump in one corner of it, and a wall with glass along the top. They were brought down to it every morning before it was light, and stood in it, two and two, until the smith had been along and looked at the irons. That was from February to June. Caleb had known men to go mad in there, and he had known Henry Pruett to say grace. He had never once thought how big it was.
+There had been a pump in one corner of that yard, and a wall with glass along the top. It was the convent in Mexico where Santa Anna kept the Texan prisoners. They were brought down every morning before it was light, and stood there in their chains, two and two, until the smith had been along and looked at the irons. That was from February to June. Caleb had known men to go mad in there, and he had known Henry Pruett to say grace over the pot. He had never once thought how big it was.
 
 "How do you know that?" he said.
 
@@ -109,31 +113,31 @@ There had been a pump in one corner of it, and a wall with glass along the top. 
 
 Marcus set the lamp down. He looked at the floor, along the way he had walked, as if he might have dropped it there.
 
-"I went out and saw it," he said. "It's only a couple of miles. It was in 'forty-eight, in January. I had the Sunday." He stopped. "You'd put the name of it in the letter. The one with the peach trees. There was a lot in it about peach trees. We were all in the city that winter with nothing to do, and I thought that I'd walk out."
+"I went out and saw it," he said. "It's only a couple of miles. It was in 'forty-eight, in January. I had the Sunday." He stopped. "You'd put the name of it in the letter. The one with Pruett's peach trees. There was a lot in it about peach trees. We were all in the city that winter with nothing to do, and I thought that I'd walk out."
 
 "What was there?"
 
 "Mules," said Marcus. "They were our mules."
 
-Caleb waited. It had always been the way to get anything out of him. You asked him once and then you looked at something else, and Caleb looked at the stove.
+Caleb waited, and looked at the stove.
 
-"The papers had come up with Frémont's trial in them," Marcus said. "There was a man at mess who read them out. He did all the voices. He'd got to the dragoon, the renegade dragoon, and what he did in the orchard, and they thought that was pretty good, and he did it again. So I said, 'That's my brother.' And I asked for the salt."
+"The papers had come up, and they were full of Frémont," Marcus said. "There was a man at mess who read them out. He did all the voices. He'd got to the dragoon, the renegade dragoon, and what he did in the orchard, and they thought that was pretty good, and he did it again. So I said, 'That's my brother.' And I asked for the salt."
 
 "Did you get it?"
 
-"Oh, yes. It came right down the table." He had sat, and he was doing something to the wick, which had been all right. "I will say that there was a good deal more room after that. I'd been rather crowded. I had a chair on both sides of me till April."
+"Oh, yes. It came right down the table." He had sat down again. "I will say that there was a good deal more room after that. I'd been rather crowded. I had a chair on both sides of me till April."
 
-*There's the renegade!* It came from back by the whiskey barrow, in that man's voice, with the laugh after it.
+*There's the renegade!* It came from back by the whiskey barrow, at Sonora, in the voice of a man that Caleb had never seen, with the laugh after it.
 
-It had made him smile, at Sonora. He had smiled at it in Stockton, and on the Mokelumne. It had been in all the papers, and he had never minded it, because he knew what he knew about that orchard, and it had not cost him anything. It was only a thing that he was keeping for somebody. He had taken his oath on the Fourth of July. The orchard was ten days before that. He had always been able to subtract.
+He had never minded it. It had been in all the papers, and it had not cost him anything. He had been out on the open grass that morning, off to one side, and the orchard was so full of smoke that you could not see the trees. That was the twenty-fourth of June. He had sworn his oath on the Fourth of July.
 
 "I never asked you about it," said Marcus. "I'm not asking now."
 
-Caleb had opened his mouth. He looked at his brother's hands, which had ink on them to the second joint, and shut it.
+Caleb had opened his mouth. He looked at his brother's hands, which had ink on them to the knuckles, and shut it.
 
 "And then I wrote you to come out here," he said.
 
-"You wrote me two lines. You said there was plenty of room." Marcus considered that. "I had my resignation in before supper."
+"You wrote me two lines. You said that the register was honest." Marcus considered that. "I had my resignation in before supper."
 
 "I thought it was the gold."
 
@@ -143,14 +147,14 @@ Caleb had opened his mouth. He looked at his brother's hands, which had ink on t
 
 "Well, there was never a day for it." The lamp had burned down, and he did not turn it up. You could see his collar and not much else. "It wasn't much of a mess, Cal," he said. "The beef was terrible."
 
-Out on the beach they were hauling something up out of the way of the tide, all together, and somebody was calling out for them to heave. Marcus drew the kegs in, and pulled a sheet over to him, and wrote the date at the top of it. He looked at the list. He had a long one, in three sergeants' hands, with things put in at the side. *Always had tobacco. Afraid of horses. Had a sister.*
+Out on the beach they were hauling something up out of the way of the tide, all together, and somebody was calling out for them to heave. Marcus turned up the lamp, and pulled a sheet over to him, and wrote the date at the top of it. The list was at his elbow. It was a long one, in three sergeants' hands, with things put in at the side. *Always had tobacco. Afraid of horses. Had a sister.*
 
-Caleb got up off the coil of line. He shoved the orderly's box in against the other side of the door, and sat down on it, and reached over and took half the paper.
+Caleb got up, and shoved the coil of line in against the other side of the door, and sat down on it again. He reached over and took half the paper.
 
 "You can't spell," said Marcus.
 
 "They'll have to put up with it."
 
-Marcus looked at him. Then he tore the list across, and gave him the bottom end, and moved the ink to where they could both get at it.
+Marcus tore the list across, and gave him the bottom end.
 
-It was a steel pen, and it spat. Caleb had always been slow with paper. He put his finger under the first name to keep it still. *Afraid of horses,* it said. He thought about that for some time, and he wrote, as well as he could, *Dear Mrs. Tolliver.*
+It was a steel pen, and it spat. Caleb had always been slow with paper. He put his finger under the first name to keep it still. *Afraid of horses,* it said. He thought about that for some time, and then he wrote, *Dear Mrs. Tolliver.*

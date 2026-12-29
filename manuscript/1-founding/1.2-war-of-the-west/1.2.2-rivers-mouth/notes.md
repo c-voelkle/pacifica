@@ -18,3 +18,16 @@ All decisions and the words of the papers approved, with these catches worked in
 - **The June dates, checked:** Alvarado speaks to the houses in the last days of May 1861 and writes on Friday the 31st, with Valentín alive on the mare. The Protectorship begins on Saturday, 1 June. The letter arrives on Monday the 3rd. Valentín dies "days after the speech" (L662), so June is right on the stone. July is the war resolution and the expedition, not the office.
 - **Hawaii:** the army obeys the judge first, then the kingdom renews.
 - **The hotel:** the Russ House, open since 9 April 1862.
+
+## Chapter 38, r1 and r2 (29 December 2026)
+
+- **r1** drafted; Pass A, B1 and B2 in fresh contexts. **r2** takes most of their findings:
+  - Caleb's two lines of 1848 are now what chapter 16 prints (*The register was honest*);
+  - two sentences that nearly stated the unsaid are cut (that he was keeping the name for somebody); in their place he only remembers where he stood;
+  - Marcus's fidgeting is down from five times to one; the lamp is turned up again before anybody writes;
+  - where the ships were, when Casey came up, whose side the printer is on, and where Port Townsend lies are each said in a clause.
+- **The unsaid, by B2:** landed ("he would have to give up Elias to do it").
+- **Not taken:** cutting Soledad altogether (she is planted here, G1 Q10; the anecdote is shorter); the price of the fish.
+- **Voice check:** the mean sentence is 10 words against a target of 13 to 17, because more than half the chapter is talk. Left for the author's ear.
+- **Canon to tidy at the lock:** CR-114 A4 has Marcus walk out to Tlatelolco in 1847 in one place and in the winter of 1847-48 in another; the chapter has January 1848.
+- **S'Klallam reader:** none yet. The lines to be read are the fish seller's, and *the whole place was called for that*.
