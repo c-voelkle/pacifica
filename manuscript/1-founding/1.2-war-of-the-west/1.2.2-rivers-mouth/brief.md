@@ -56,7 +56,7 @@ A war that is going well, told by who is missing from it.
 |---|---|---|
 | **38. The Letters** | **Port Townsend, the letters** (Caleb, October 1861, 2,000) | 2,000 |
 | **39. The Boat** | **Baker's cutting** (Elias, Monterey, first week of December 1861, 900) · **The boat** (Caleb, Salem and below, December 1861 to early January, 2,200) | 3,100 |
-| **40. The Line** | **The funeral at Oakland** (Elias, middle of January 1862, 1,300) · **The line at Ralston's** (Elias, San Francisco, last week of January to 1 March, 1,600) | 2,900 |
+| **40. Steamer Day** | **The funeral at Oakland** (Elias, middle of January 1862, 1,300) · **The line at Ralston's** (Elias, San Francisco, last week of January to 1 March, 1,600) | 2,900 |
 | **41. In Their Own House** | **The narrow vote** (Chronicler, San Francisco, May 1862, 700) · **Sheet one** (Elias, Monterey, third week of May 1862, 750) | 1,450 |
 | | **Total** | **9,450** |
 
@@ -67,6 +67,8 @@ It is the shortest section so far, and it should be quick. Caleb has 4,200 words
 - *39* cuts from Elias trying to write one letter of condolence to Caleb in a boat. **Two men with letters and one with flour, in the same week of December.**
 - *40* keeps Elias in one place. He comes up for the burial, the roads are out, and he is still at San Francisco when the Panama mail comes in. It rains from the first line to the last scene, where it has stopped (1 March).
 - *41* opens on the Chronicler and a journal, and ends on Sherman and the Mississippi. The page then turns back to April, and to Logan's chain.
+
+*Chapter 40 was called "The Line" at G1. Chapter 32 has that title already, so it is "Steamer Day" since Stage 2.*
 
 ### Scene by scene: what the change requests don't yet settle
 
@@ -236,7 +238,7 @@ All approved as recommended (author, 29 December 2026, 19:11). Q3, Q4 and Q6 wer
 
 ## 10. For the section's canon amendment
 
-It is filed at the lock (`PROCEDURE.md`, rule 4) and carries: Sheet one in the third week of May, with its new end (Q3; amends `CR-116` A8); how the cutting comes to Elias (Q4; amends CR-068 B6 by a clause); the losses at Port Townsend (Q6; closes part of L668's OPEN); the *Onward* by name (Q7); Vallejo telling Elias (L1064, one clause).
+It is filed at the lock (`PROCEDURE.md`, rule 4) and carries: the decree already in his coat during the run (amends `CR-116` A6 and `CR-069` P10, which have it afterward); the letter of June left at Monterey (amends `CR-116` A5); Sheet one in the third week of May, with its new end (Q3; amends `CR-116` A8); how the cutting comes to Elias (Q4; amends CR-068 B6 by a clause); the losses at Port Townsend (Q6; closes part of L668's OPEN); the *Onward* by name (Q7); Vallejo telling Elias (L1064, one clause).
 
 ## Sources used for this brief
 

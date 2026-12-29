@@ -11,13 +11,14 @@ job = "forensic"
 question = "Where was the Protector on the day that California decided whether to keep him?"
 lens = "competing-priorities"
 foil = "He was too busy, or too proud."
-docs = ["assembly-journal-may-1862", "protector-slip-may-1862", "hotel-register-may-1862", "vallejo-note-may-1862", "alvarado-letter-may-1861"]
-background = ["sherman-report-port-townsend", "starr-king-sermon-may-1862", "hawaii-renewal-may-1862"]
-collision = "Two friends of nearly twenty years' standing gave him opposite advice, eleven months apart. Vallejo, who had the votes to find, told him to keep out of sight. Alvarado, who had lost his own vote the year before, had told him to go. The register shows which he took. The slip shows that he did not keep quite out of it either: he sent them a sentence that could only do him harm."
+docs = ["protector-slip-may-1862", "member-letter-may-1862", "hotel-register-may-1862", "vallejo-note-may-1862", "alvarado-letter-may-1861"]
+background = ["assembly-journal-may-1862", "sherman-report-port-townsend", "starr-king-sermon-may-1862", "hawaii-renewal-may-1862"]
+collision = "(For the drafter, not for the page.) Two friends of nearly twenty years' standing gave him opposite advice, eleven months apart. Vallejo, who had the votes to find, told him to keep out of sight. Alvarado, who had lost his own vote the year before, had told him to go. The register shows which he took. The slip shows that he did not keep quite out of it either: he sent them a sentence that could only do him harm."
 linger = "The pinhole, and the rust."
 limit = "Whether his coming would have won votes or lost them. No paper says, and the Chronicler does not guess. Nor does any paper say whether he thought of the letter that week."
 speculation = "none"
 already_dramatized = [
+  "Alvarado's speech to the houses (chapter 35), with the same counsel in public, and Vallejo's answer to it: not mentioned",
   "Alvarado's letter (chapter 35): the reader has read it; its counsel is not quoted again, and only its date is given",
   "Port Townsend (chapter 38) and the boat (chapter 39): named, not retold",
   "the houses' word (chapter 40): one clause",
