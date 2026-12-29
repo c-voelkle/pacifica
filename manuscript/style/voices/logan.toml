@@ -1,0 +1,42 @@
+# Logan Turner in the point-of-view layer: I-5 (below New Orleans, April 1862), I-6 (Vicksburg, May 1863) and
+# I-7 (Mobile, February 1865), first-person interchapters. Built 28 December 2026 from CR-113 A2 (approved by the
+# author the same day) and the brief of I-5. The bands were reset on the three final
+# texts at the lock (29 December 2026). The sheet, with the register tests, is logan.md beside this file.
+# "which" is measured on everything, quoted speech included; the ban on "having" and "being" clauses is read, not measured.
+name = "Logan Turner"
+layer = "pov"
+person = "first"
+character = "CT-LOGAN-TURNER"
+profile = """First person, past tense, told from inside the time: no listener, no knowledge after the heading's date.
+
+He hears first. He says what a thing will do next and about when, and then he does something about it or tells somebody to. Every page has at least one of each: he forecasts and he settles. A working shop's cadence with Kentucky under it, in the rhythm and never in the spelling; "holler" once or twice in a piece. He measures by eye and says "about".
+
+How his sentences move: active, and they stop when the job in them is done. How a thing behaves goes in one sentence of sixteen to twenty-four words, and a short one drops after it. Never a run of clipped ones. No ", which" clause, no "having" or "being" clause, no likeness, no passive that hides who did it. No semicolons, parentheses or dashes, and no chains of "and". His joints are "when", "once", "if", "where", "until", "before", "by the time", "so". His verbs are the shop's: give out, take hold, run hot, stand to, part, pack.
+
+Names are a habit of attention. A man is his rank or his post, unless Logan has learned from him or worked beside him and rates him. He does not notice who goes without one. "We" is the gang, or the shop.
+
+Other people's speech is reported flat. Quotation marks go only round words that snag his ear: none in I-5, Peyton's in I-6, the major's two lines in I-7. His own lines are never in quotation marks.
+
+What he does not notice: that he has left anything out. Asked what a thing costs, he answers the literal question. He can tell when a man will give out, never what is wrong with him. Strain makes him hungry and never reaches his hands. He eats in I-5 and I-6; in I-7 he leaves the plate, once, and nothing on the page explains it.
+
+Never: a feeling named, a motive explained, the work defended, a joke or a dry aside (he is literal, and means it), a repentance, a verdict from the page on him, more than one polished saying in a piece."""
+
+[targets]
+"sent_len_mean" = [12, 17]
+"share_sent_over_40w_%" = [0, 4]
+"share_sent_under_8w_%" = [12, 32]
+"semicolons_per_1k" = [0, 0]
+"dashes_per_1k" = [0, 0]
+"which_per_1k" = [0, 1]
+"and_per_1k" = [18, 37]
+"i_me_my_per_1k" = [8, 45]
+"sent_opening_i_%" = [0, 16]
+
+[corpus]
+# The sample in CR-113 A6 / the three register tests in logan.md together
+sent_len_mean = [12.3, 12.9]
+"share_sent_over_40w_%" = [0.0, 0.0]
+"share_sent_under_8w_%" = [22.2, 28.6]
+and_per_1k = [45.0, 23.9]
+i_me_my_per_1k = [63.1, 21.0]
+"sent_opening_i_%" = [44.4, 0.0]
