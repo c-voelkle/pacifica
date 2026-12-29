@@ -5,7 +5,7 @@ turn = """The ear that made the post safe can no longer tell the iron from the g
 canon = ["CR-063", "CR-107"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside the time, no listener, no knowledge after 18 April 1862. Three days, straight ahead, in the simple past, with the present tense for general truths of the river and the shop (brief.md, section 4, r6). Nobody is quoted (logan.md)."
-draft = "r8"
+draft = "r9"
 +++
 
 § the-bad-lot · logan · 1862-04
@@ -42,8 +42,6 @@ He had met the man coming up on a shutter, and he wanted that iron out of the ri
 It was noon by then. The caller had set his dinner down by the timber in a tin pail with a plate over it. I opened it. There was corn bread, side meat and half a sweet potato. I told the lieutenant whose it was and gave him a share on the plate. He held it. After a while he put it down on a clean place on the timber. I had been up since four, so I ate mine.
 
 The one who had held the leg came along the levee while I was eating. He had come for the pail, to take it up to him. I gave it to him. He looked in it. Then he took the plate off the timber, slid the lieutenant's share back in and set the plate on top. He went up the bank with it held out level.
-
-That river was worth more than the city. All the water in the middle of the country goes out by that place. A steamboat can go in there and keep on to Memphis, St. Louis and Pittsburgh, or up the Missouri until she can see the mountains, twelve or fifteen thousand miles with the branches in. Beef, corn and salt came across it from Texas. Whoever got the river would have the Confederates cut in two, with the army on one side and its dinner on the other. The Union was already working down from the top. The bottom was shut with iron one inch thick.
 
 The ships only had to wait, I told the lieutenant. The river would open that line for them again whatever we did, so we had better pick the place. Drift comes downriver in the spring, whole trees, and it packs against the chain until there is a wood lot of it leaning there. If the chain is sound all the way across, it holds, and the anchors drag. Once two schooners go the rest go after them, and then the river is open for days. One bad link would go before the anchors did. I wanted it in the third span, where the river set the most of the drift, with sound chain everywhere else. When the load got heavy the link would part and let the trees through, and the schooners would stay where they were. Then two men in a skiff could take a line across the gap, and we would heave the chain shut and put in another bad link. So the ships would get one gap for half an hour, with the trees coming down through it and both forts shooting at it. We had plenty of bad links.
 

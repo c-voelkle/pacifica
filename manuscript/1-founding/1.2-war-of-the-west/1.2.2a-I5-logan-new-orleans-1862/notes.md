@@ -58,3 +58,4 @@ Decisions, review rounds and the lock log for this interchapter (`manuscript/PRO
 
 - *"I7 is a success. We can lock that too now."* r8 is the author's Doc at revision 252. Every paragraph was checked against the Doc by its hash.
 - `CR-113` is integrated with the lock.
+- **r9 (author, 29 December 2026, 19:11): the tenth paragraph is cut** (*"That river was worth more than the city"*, what the river carries and who would be cut in two). The end of *Sheet one* (1.2.2) carries it instead: Sherman says in passing that the Union is coming down the Mississippi from the top while Farragut's ships gather at the mouth. **This depends on 1.2.2:** if that line falls out there, the paragraph is wanted back (it is in the history of this file, r8).
