@@ -4,13 +4,14 @@ Stage 3 of `manuscript/PROCEDURE.md`, 29 December 2026, after G2 (19:51). This f
 
 **How to read the marks**
 
+- **[S]** sourced in a printed book, with its page (or "pdf" page of the scan).
 - **[S~]** sourced on the web, most of it from search extracts and not from the opened page; to confirm before the prose leans on it.
 - **[C]** canon.
 - **[M]** calculated (`ephem`, local mean time).
 - **[V]** not found in a source; do not state it as fact.
 - **[G]** general knowledge; safe for a gesture, not for a figure.
 
-No printed book was opened for this file. The two worth opening are George Miller, "The Great Willamette River Flood of 1861", *Oregon Historical Quarterly* 100 (1999), and Lavender on Ralston, which is in the author's library.
+**The books** (second pass, 29 December 2026, 20:04, in the author's library): Robert Ryal Miller, *Juan Alvarado*; Lavender, *Nothing Seemed Impossible* (Ralston); Burlingame, *Abraham Lincoln: A Life* (EPUB, no pages); Sherman, *Memoirs* (EPUB, no pages); Hunt; Jewell, *Agents of Empire*; Salomon, *Pío Pico*. The library's two Basler files do not hold volume 1. **Not in it, and wanted for chapter 39:** George Miller, "The Great Willamette River Flood of 1861", *Oregon Historical Quarterly* 100 (1999), 182–207.
 
 ## 1. Whereabouts
 
@@ -58,7 +59,8 @@ No printed book was opened for this file. The two worth opening are George Mille
 **`bakers-cutting`** (scene)
 1. **The speech:** given at the Young Men's Lyceum of Springfield on Saturday, 27 January 1838, and printed in the *Sangamo Journal* on 3 February [S~]. Lincoln was two weeks short of twenty-nine. A whole newspaper column or more: it is folded small, and is not a "strip".
 2. **The sentence,** real and free to quote: *"…that opportunity being past, and nothing left to be done in the way of building up, he would set boldly to the task of pulling down."* [S~: two extracts agree.] To check against Basler 1:108–115 before it is printed. The page gives one sentence or part of one.
-3. **The Burns:** *The Works of Robert Burns, with an Account of His Life*, Philadelphia, J. Crissy, 1835, four volumes in one, small octavo [S~: Jackson Bibliography 10189]. An ordinary book that a lawyer at Springfield could own.
+   - *For the drafter, and never on the page:* in our world Lincoln's "towering genius" was a hit at Stephen Douglas, whom a newspaper had called that a little earlier [S: Burlingame, ch. 5]. Elias doesn't know it. He takes for a prophecy what began as a joke about a short man.
+3. **The Burns:** *The Works of Robert Burns, with an Account of His Life*, Philadelphia, J. Crissy, 1835, four volumes in one, small octavo [S~: Jackson Bibliography 10189]. An ordinary book that a lawyer at Springfield could own. Burns was Lincoln's favorite poet, and he recited him in a Scottish accent [S: Burlingame, ch. 3].
 4. **The neutral hand:** William Lane Booker, British consul at San Francisco since 1857, office at 42 California Street in 1861 [S~: city directory]. Through him to Lord Lyons [C: CR-068 B6]. *The consul* is enough on the page.
 5. **The time:** Monday, 21 October, and six weeks to Monterey [C]: the first days of December.
 - **States:** twenty-eight; 1838; October.
@@ -73,17 +75,23 @@ No printed book was opened for this file. The two worth opening are George Mille
 - **States:** two hundred; the third day; *Tuesday*, *Thursday*; some forty taken off.
 
 **`some-loss`** (scene)
-1. **The cold:** freezing weather in Oregon by 25 December [S~]. In January there is ice, and not rain.
+1. **The roads:** travel north and south was all but impossible that winter, with floods below and deep snow above [S: Jewell, ch. on 1861–62]. A list a week on its way is fair. **The cold:** freezing weather in Oregon by 25 December [S~]. In January there is ice, and not rain.
 2. **Deady** [C]: the compact's court. The form of his order is invented and gets one sentence.
 - **States:** a Thursday. No number.
 
 ### 40 · Steamer Day
 
 **`six-children`** (scene)
-1. **The stone is right.** Valentín Alvarado, born in 1854, was buried at St Mary's, Oakland, on 7 June 1861 [C: CR-112 review 2, row 1, from Miller]. A web source dates the cemetery from 1863 [S~]; Miller's burial record is the better witness. The page says *St Mary's* and gives the ground no age.
-2. **The six:** Delfina, Juan Cosme, Augustus, Celinda, Henry, Adelina [C: the same, row 2]. Their ages were not found [V], so the page has them by height and gives two names at most.
+1. **The stone is right.** Valentín Alvarado, born in 1854, was buried in St Mary's Cemetery, Oakland, on 7 June 1861 [S: Miller, note 29 to his San Pablo chapter; his appendix B gives the same day for the death]. A web source dates the cemetery from 1863 [S~]; Miller's burial record is the better witness. The page says *St Mary's* and gives the ground no age.
+2. **The six:** Delfina, Juan Cosme, Augustus, Celinda, Henry, Adelina [S: Miller, appendix B]. Their ages in January 1862:
+
+   | Delfina | Juan Cosme | Augustus | Celinda | *Valentín* | Henry | Adelina |
+   |---|---|---|---|---|---|---|
+   | 20 | 18 | 16 | 10 | *7* | 4 | 1 |
+
+   **The gap is where the scene wants it:** from a girl of ten straight down to a boy of four. Adelina is carried. Delfina had been at the convent school at Benicia. The page gives two names at most.
 3. **Martina Castro** is Elias's godmother (chapter 9) and lives until May 1875.
-4. **The roads** round Oakland were washed out in January [S~]. **Pico** can't have come up from Los Angeles for this. One clause: he had been caught in the north by the weather since Christmas.
+4. **The roads** round Oakland were washed out in January [S~]. **Pico** can't have come up from Los Angeles for this. (Salomon has him in lawsuits in 1861, one of them against Pablo de la Guerra, and puts him nowhere in January 1862.) One clause: he had been caught in the north by the weather since Christmas.
 5. **The day:** Thursday, 16 January is free. It is six days after Sacramento went under on the 10th.
 - **States:** six; June; fifty-two if at all.
 
@@ -92,10 +100,12 @@ No printed book was opened for this file. The two worth opening are George Mille
 2. **The house:** Donohoe, Ralston & Co., founded in 1861 with Eugene Kelly in New York [S~]. In 1865 their successors were on the southeast corner of Montgomery and Sacramento [S~: directory]; for 1862 it is likely and not confirmed. Say *Montgomery Street*.
 3. **The legislature** had sat for the first time at San Francisco on Friday the 24th [S~]. "Last week" is true on the Monday.
 4. **A drayman's money:** four hundred dollars is some months' work [G].
+5. **What a run looked like,** from the man who stood one in February 1855 [S: Sherman, *Memoirs*, ch. 5]: men in the street betting on the hour at which the doors would close; and a Frenchman, nearly crushed on his way to the counter, who got his money and then didn't want it, since the bank had it to give. He is Sherman's own and is not to be borrowed whole. It is the turn of this scene in one man.
+6. **Ralston** swam from North Beach all his life [S: Lavender, pdf 15]; quick, cheery, and at ease with stevedores [S: pdf 46]. In 1861 he had built a new house at 324 Fremont Street, on Rincon Hill [S: pdf 156]. His small daughter Edna died there in March 1862 [S: pdf 167]: *after* `the-counter`, and never hinted at.
 - **States:** four hundred dollars; by breakfast; four o'clock.
 
 **`the-counter`** (scene)
-1. **Steamer day:** from San Francisco on about the 1st, 11th and 21st [G; the sailings from New York on those days S~]. 1 March 1862 is a Saturday.
+1. **Steamer day:** the day before a sailing was the banks' heaviest, when bills were called in and coin was drawn, boxed and sent east [S: Lavender, pdf 88, 132]. So a quiet counter on that day is the news. The days were about the 1st, 11th and 21st [G; the sailings from New York on those days S~]. 1 March 1862 is a Saturday.
 2. **The gun** at sailing [V]: keep it, or make it the bell.
 3. **What is new today** is the road round by London [C: CR-069 P3]. In our world the coin did begin to go by the British line to England in 1862 [S~: Postal Museum].
 
@@ -104,7 +114,7 @@ No printed book was opened for this file. The two worth opening are George Mille
 **`the-narrow-vote`** (Chronicler)
 1. **The Merchants' Exchange:** a three-story building of 1854, on the northeast corner of Washington and Battery. The legislature sat there from 24 January to 15 May 1862 [S~]. A vote on 6 May is nine days before it rose.
 2. **The Russ House:** opened on 9 April 1862, on the west side of Montgomery between Pine and Bush [S~: PCAD 20357]. It had been open for less than four weeks when Elias signed. It is about seven blocks from the Exchange, so *a few streets* is fair and *three streets* was not.
-3. **Starr King's church** was still the old one, on Stockton Street between Clay and Sacramento, with about a thousand seats and services at eleven and half past seven [S~: directories of 1862 and 1863]. The famous church on Geary Street dates from 1864. It lies about five blocks from the Exchange.
+3. **Starr King** weighed 120 pounds and stood five feet tall, with a great voice [S: Lavender, pdf 159]. **His church** was still the old one, on Stockton Street between Clay and Sacramento, with about a thousand seats and services at eleven and half past seven [S~: directories of 1862 and 1863]. The famous church on Geary Street dates from 1864. It lies about five blocks from the Exchange.
 4. **Shiloh and the vote.** Papers that left New York on 11 April, with the first news of the battle, are due on about 6 May, the day of the vote. *The chamber has not heard.* The Chronicler does not say so, and nobody may be shown weighing a Union defeat.
 - **States:** 39 to 35; six; Friday; 6 May; 31 May 1861.
 
