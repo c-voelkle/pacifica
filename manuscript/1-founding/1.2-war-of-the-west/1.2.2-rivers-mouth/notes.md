@@ -61,3 +61,12 @@ All decisions and the words of the papers approved, with these catches worked in
 - **Voice check:** the share of sentences over forty words is about 4 % against a target of 7 to 12; the mean is in range.
 
 - **Reading copy:** https://claude.ai/artifact/X5q7XtnLY8gGU1rcgTQGxj (r2; checked by hash).
+
+## Chapter 39, r4 (author, 29 December 2026, 21:55)
+
+- **The author's cuts** in the Doc: the house that went by with a candle in it, and the cow in the church door, so as not to echo the flood at Sacramento (chapter 19). The scene is about looking after people.
+- **`the-carbine` rewritten as a real triage.** Six to ten sacks would have fed Salem, so the flour gave Caleb no reason to keep the boat. Now the woman gives ten sacks at once, and he needs the *Onward* herself, for people across the channel. The captain has light and wood for one errand. The woman makes the case for Champoeg, and Caleb takes the list and reads part of it. No banter, and no pleasure in it.
+- **The holes the two readers found, closed:** the *Onward* had gone up to Corvallis before the canoe was lost; dry wood is a day's carrying off; the farms' boy came by mule; the scow could not be stopped at Champoeg; the hens were eaten; the twenty-nine are the living.
+- **`some-loss`:** Caleb is tired and angry. Marcus would have gone across for them as well, "and he'd be right". The quartermaster took her with fifty sacks in her, so both brothers' hands are on it. "I didn't get to the bottom" answers to Marcus reading on to the bottom.
+- **No day is given for Champoeg:** the woman reasons that what went by Salem on Tuesday is only getting there now (`research.md`, 39).
+- **Length:** the two scenes run about 1,700 and 1,170 words against 1,150 and 1,050.
