@@ -1,0 +1,12 @@
+# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
+title = "The Proclamation in Honolulu"
+span = "Aug 1862–Nov 1863"
+when = "1862-08/1863-11"
+voices = ["victoria", "elias"]
+pov_note = "Victoria, Elias"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "CR-116 A9 to A16: the prince; good Hawaiian; the society and the smallpox ship; the speech; that night; the parade; the strays (the adding machine, the relays and the gun trials, L787); sheet two; the crown for a day."
+plan_source = "CR-114 to CR-117 (author, 29 December 2026)"

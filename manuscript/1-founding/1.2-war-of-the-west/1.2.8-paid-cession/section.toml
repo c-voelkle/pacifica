@@ -1,0 +1,12 @@
+# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
+title = "The Paid Cession"
+span = "Dec 1865–autumn 1867"
+when = "1865-12/1867-11"
+voices = ["victoria", "elias"]
+pov_note = "Victoria, Elias"
+synopsis = ""
+turn = ""
+chapters = []
+plan = "CR-117 A3 to A10: the signing; the fever; the book in evidence, with *The Wells of the Gila*; the wards; who dismisses him now?; the lease; Solon and Poplicola; Kalama. The Prosperity Party moves to 1.3."
+plan_source = "CR-114 to CR-117 (author, 29 December 2026)"

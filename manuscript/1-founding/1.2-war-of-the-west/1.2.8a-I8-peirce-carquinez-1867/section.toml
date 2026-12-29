@@ -1,0 +1,12 @@
+# Added by CR-117 (author, 29 December 2026); Peirce's cap goes from two to three (CR-107 R5).
+kind = "interchapter"
+title = "Charles Sanders Peirce"
+heading = "Carquinez, autumn 1867"
+when = "1867-09/1867-11"
+person = "CT-CHARLES-PEIRCE"
+voices = ["peirce"]
+chapters = []
+outline_after = "1.2.8; closes Movement 1.2"
+aspect = "Science: a man gives back his best rule in public, and does not see whom his retraction leaves out."
+plan = "CR-117 A11, about 1,400 words. The rule comes from the gun trials of 1863 (CR-116 A14.1); Kate Curran proves that it has struck out real readings (L1129)."
+plan_source = "CR-117 (author, 29 December 2026)"

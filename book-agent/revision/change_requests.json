@@ -9530,6 +9530,95 @@
         "What becomes of the payment when the Enabling Law's delegation lapses in 1887."
       ],
       "facts": []
+    },
+    {
+      "id": "CR-114",
+      "title": "The Vance brothers: who Marcus is, and what Caleb lets him carry (1840–1865)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-29",
+      "decision_record": "CR-114.md",
+      "authorization": "Author, 29 December 2026, in the claude.ai Project: D-1 to D-22, 08:47 to 10:59. Integration of the four files in one pass authorized 29 December 2026, 13:32 ('Yes please').",
+      "requirements": [
+        "Marcus is kindness by arrangement; born 1823, West Point 1844 (A2, A4).",
+        "Caleb tries himself on the charge of being a renegade and the case is never closed (A3).",
+        "Port Townsend: the tide, the portage and Casey's guns (A5; L668); the five sailors of the packet are freed at Vancouver (L666).",
+        "Caleb is the officer who seizes the relief steamer, and Marcus refuses in his own name (A6; L670).",
+        "Caleb's order to Eyre about the flour (A7.1; L696; amends CR-061); in March 1864 he tells Marcus, who seals the papers (A7).",
+        "Elias's line on Sherman's report in May 1862 (A8; L738).",
+        "Seven lines between the brothers in the locked chapter 24 (A9)."
+      ],
+      "open": [
+        "The checks listed in the file before drafting."
+      ],
+      "facts": []
+    },
+    {
+      "id": "CR-115",
+      "title": "The interior war: what the flour cost (April 1862–April 1863)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-29",
+      "decision_record": "CR-115.md",
+      "authorization": "Author, 29 December 2026, in the claude.ai Project: D-1 to D-15, 11:05 to 13:32. Integration of the four files in one pass authorized 29 December 2026, 13:32 ('Yes please').",
+      "requirements": [
+        "Sections 1.2.3 and 1.2.4 (A1 to A16).",
+        "The village: one owner's sale, the gift that becomes a debt, the clause on peonage (A8; L709).",
+        "Pruett's list of the waters and the letter on the mill (A4; L696).",
+        "The two fans on the Columbia (A6.1; L674).",
+        "Mesilla on the desk when the credit is signed (A6; L734).",
+        "Elias asks whether there is anything else, and Caleb says no (A12; L744).",
+        "The washerwoman and the article on the line (A14)."
+      ],
+      "open": [
+        "Whether Ericsson's letter reaches Turner.",
+        "Silas's voice sheet at eleven.",
+        "Diné and Spanish readers."
+      ],
+      "facts": []
+    },
+    {
+      "id": "CR-116",
+      "title": "The house at war: who is asked (September 1861–December 1865)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-29",
+      "decision_record": "CR-116.md",
+      "authorization": "Author, 29 December 2026, in the claude.ai Project: D-1 to D-19, 11:36 to 13:32. Integration of the four files in one pass authorized 29 December 2026, 13:32 ('Yes please').",
+      "requirements": [
+        "The home half of 1.2.2 and sections 1.2.5 to 1.2.7; the table of fourteen moves binds the drafter (A2).",
+        "The Council's ruled sheet returns three times, and Victoria writes on its back (A3, A24; L732, L822).",
+        "Elias tells Victoria about Silas in May 1863 and not about Kiyoshi (A13; L746).",
+        "The smallpox ship of 1863 is the reason for Hawaii's control of its ports (A11; L719).",
+        "Peirce's rule comes from the gun trials of 1863 (A14.1; L787).",
+        "The reader does not know the Union's result during the blind vote (A19; amends CR-068 B15).",
+        "*Two Houses* and Lincoln's refusal in long excerpts (A17; amends CR-068 B12b).",
+        "The receipt, October 1865 (A24.1)."
+      ],
+      "open": [
+        "The text of Lincoln's refusal and of the speech at Honolulu.",
+        "A reader of Hawaiian.",
+        "The checks listed in the file before drafting."
+      ],
+      "facts": []
+    },
+    {
+      "id": "CR-117",
+      "title": "The price of the West: whom the papers don't mention (December 1865–autumn 1867)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-29",
+      "decision_record": "CR-117.md",
+      "authorization": "Author, 29 December 2026, in the claude.ai Project: D-1 to D-11, 12:19 to 12:53. Integration of the four files in one pass authorized 29 December 2026, 13:32 ('Yes please').",
+      "requirements": [
+        "Section 1.2.8 (A3 to A10).",
+        "The Treasury pays on a page of debts made from Caleb's gift (A6; L853); one new sentence in *The Wells of the Gila*.",
+        "Elias finds Victoria's question on the back of the sheet (A7; L866).",
+        "Peirce's third interchapter closes Movement 1.2 (A11; amends CR-107 R5); his own retraction leaves out Kate Curran's name (L1129).",
+        "The Prosperity Party moves to Movement 1.3."
+      ],
+      "open": [
+        "A Nez Perce reader and a Diné reader.",
+        "Victoria's illness.",
+        "The checks listed in the file before drafting."
+      ],
+      "facts": []
     }
   ],
   "explicit_cautions": [

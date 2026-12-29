@@ -1,12 +1,12 @@
-# 1.2.4 in the macro outline. Planned: no chapters yet. Write synopsis and turn
-# when the section is stubbed; `plan` is the outline's material, not canon.
+# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
+# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
 title = "Pruett's Watch"
-span = "1863"
-when = "1863"
+span = "Jan–Apr 1863"
+when = "1863-01/1863-04"
 voices = ["caleb", "silas"]
-pov_note = "Caleb, Silas *(enters, age 12)*"
+pov_note = "Caleb, Silas *(enters, age 11)*"
 synopsis = ""
 turn = ""
 chapters = []
-plan = "Caleb and Elias bring Pruett's watch to Abigail and Silas in San Antonio. Doc: Sherman's letters to his brother."
-plan_source = "macro outline Rev 3 (7 December 2026)"
+plan = "CR-115 A11 to A16: the road to Texas; West's safe-conduct (document); the door; the watch; the name, with the washerwoman and the article on the line (the first plant of the shut Southern border); the mill again; Fort Craig. About 10,000 words. Silas's voice sheet has to be written first."
+plan_source = "CR-114 to CR-117 (author, 29 December 2026)"
