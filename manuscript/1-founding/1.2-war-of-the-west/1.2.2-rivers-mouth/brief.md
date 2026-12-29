@@ -238,7 +238,7 @@ All approved as recommended (author, 29 December 2026, 19:11). Q3, Q4 and Q6 wer
 
 ## 10. For the section's canon amendment
 
-It is filed at the lock (`PROCEDURE.md`, rule 4) and carries: the decree already in his coat during the run (amends `CR-116` A6 and `CR-069` P10, which have it afterward); the letter of June left at Monterey (amends `CR-116` A5); Sheet one in the third week of May, with its new end (Q3; amends `CR-116` A8); how the cutting comes to Elias (Q4; amends CR-068 B6 by a clause); the losses at Port Townsend (Q6; closes part of L668's OPEN); the *Onward* by name (Q7); Vallejo telling Elias (L1064, one clause).
+It is filed at the lock (`PROCEDURE.md`, rule 4) and carries: Marcus's words, "There was some loss. I'll see to it" (amends `CR-114` A6, which has it seen to already); the vote, 39 to 35 (closes an OPEN of `CR-075` E10.3); two of the four Iowa regiments arriving only in spring (amends `CR-116` A8, "before the winter"); the decree already in his coat during the run (amends `CR-116` A6 and `CR-069` P10, which have it afterward); the letter of June left at Monterey (amends `CR-116` A5); Sheet one in the third week of May, with its new end (Q3; amends `CR-116` A8); how the cutting comes to Elias (Q4; amends CR-068 B6 by a clause); the losses at Port Townsend (Q6; closes part of L668's OPEN); the *Onward* by name (Q7); Vallejo telling Elias (L1064, one clause).
 
 ## Sources used for this brief
 

@@ -7,3 +7,14 @@
 - **Left as it was:** the pinhole as the Chronicler's way in (decided at G1). The likeness to the blot in `the-bankrupt` is met by giving the journal one sentence.
 - **For G2:** the breach of the June seal; the wording of three papers; the margin of the vote; the child's saddle.
 - **For Stage 3:** whether Oakland had a Catholic burial ground in June 1861; the mail's days in January, April and May 1862; the hotel.
+
+## G2 passed (author, 29 December 2026, 19:51)
+
+All decisions and the words of the papers approved, with these catches worked in:
+
+- **`some-loss`:** the list comes while the ink is wet; Marcus sees the second ink, folds it shut and says *I'll see to it*.
+- **`sheet-one`:** "before the winter" is cut. The four numbers stay, because canon has them (L672).
+- **`bakers-cutting`:** Baker is Lincoln's envoy, never a bare "minister". The original cutting goes east and the copy stays.
+- **The June dates, checked:** Alvarado speaks to the houses in the last days of May 1861 and writes on Friday the 31st, with Valentín alive on the mare. The Protectorship begins on Saturday, 1 June. The letter arrives on Monday the 3rd. Valentín dies "days after the speech" (L662), so June is right on the stone. July is the war resolution and the expedition, not the office.
+- **Hawaii:** the army obeys the judge first, then the kingdom renews.
+- **The hotel:** the Russ House, open since 9 April 1862.

@@ -27,6 +27,6 @@ silences = []
 frame = false
 stops_on = "The date of Alvarado's letter."
 hangs_on = "A pinhole with rust round it, at the head of a printed report."
-must_survive = ["the renewal, by thirty-nine to thirty-five", "the slip, in his own hand, and that it cost votes", "he was three streets away", "what carried it, in one sentence", "Starr King preaches and nobody stops him", "Hawaii renews once the army has been made to obey a judge about a boat"]
+must_survive = ["the renewal, by thirty-nine to thirty-five", "the slip, in his own hand, and that it cost votes", "he was a few streets away, at the Russ House", "what carried it, in one sentence", "Starr King preaches and nobody stops him", "Hawaii renews once the army has been made to obey a judge about a boat"]
 exemplars = ["the-bankrupt"]
 note = "L738, L670; CR-075 E10; CR-114 A8; CR-116 A7. He finds the irony and does not say it. That Vallejo's advice was kindly meant and well judged gets its full weight. The Chronicler is of the Neutral Belt: *there*, never *our*."

@@ -2637,7 +2637,7 @@ held = "the Confederation's foreign papers"
 canon = ["CR-068 K15"]
 note = "Added at Stage 3 on the referee's finding; the review forwarded by the author, 26 December 2026, 11:52, recommends it. Approved (author, 26 December 2026, 12:18)."
 
-# ---------------------------------------------------------------- 1.2.2 (Stage 2, 29 December 2026; proposed until G2)
+# ---------------------------------------------------------------- 1.2.2 (approved at G2, author, 29 December 2026, 19:51)
 
 [[doc]]
 id = "assembly-journal-may-1862"
@@ -2654,7 +2654,7 @@ omits = "That he was in the city."
 credibility = "exact on the names"
 held = "the state's archives, Sacramento"
 canon = ["L738", "CR-075 E10"]
-note = "The margin is proposed (OPEN in CR-075 E10.3)."
+note = "The margin was approved at G2."
 
 [[doc]]
 id = "protector-slip-may-1862"
@@ -2667,7 +2667,7 @@ creator = "Elias Thorne, in his own hand; pinned by somebody to the head of the 
 audience = "the members of California's assembly"
 agenda = "to take the blame for Port Townsend before it could be put on his officer"
 says = "One line, with no greeting and no request."
-omits = "That he was three streets away, and that they were voting on him."
+omits = "That he was a few streets away, and that they were voting on him."
 credibility = "against his own interest, and so believed"
 held = "the Thalassia Archive, in the General Staff's files: the assembly sent its copy back, with the slip still on it"
 canon = ["L738", "CR-114 A8"]
@@ -2692,15 +2692,15 @@ omits = "Who else had done the same."
 credibility = "private, and he had nothing to gain by it"
 held = "a county historical society"
 canon = ["L738", "CR-114 A8"]
-note = "Added on the outline reviewer's finding: no other paper shows that the slip cost votes. Its author and words are proposed."
+note = "Added on the outline reviewer's finding: no other paper shows that the slip cost votes. Approved at G2."
 
 [[doc.quote]]
 text = "I had thought it was bad luck. If they were told, that is another thing."
-first = "proposed at G2, 29 December 2026; 41-in-their-own-house.md, the-narrow-vote"
+first = "approved 29 December 2026 (19:51); 41-in-their-own-house.md, the-narrow-vote"
 
 [[doc]]
 id = "hotel-register-may-1862"
-title = "the register of a hotel on Montgomery Street"
+title = "the register of the Russ House"
 aliases = ["the hotel's register"]
 kind = "register"
 standing = "in-world"
@@ -2713,7 +2713,7 @@ omits = "When he left, and why he had come."
 credibility = "he might have used another name, and did not"
 held = "a San Francisco collection of hotel books"
 canon = ["CR-116 A7"]
-note = "In-world book; Stage 3 finds a real hotel that was open."
+note = "The hotel is real: it opened on 9 April 1862, on the west side of Montgomery Street between Pine and Bush (PCAD 20357). The entry is invented."
 
 [[doc]]
 id = "vallejo-note-may-1862"
@@ -2730,11 +2730,11 @@ omits = "That the houses had heard the opposite advice from Alvarado a year befo
 credibility = "from the man who had to find the votes"
 held = "the Thalassia Archive, the Protector's papers"
 canon = ["CR-116 A7"]
-note = "The advice is canon, its author and its words are proposed."
+note = "The advice is canon, its author and its words were approved at G2."
 
 [[doc.quote]]
 text = "If you come, they will say that they were watched. Stay in, and let them be rude about you in comfort."
-first = "proposed at G2, 29 December 2026; 41-in-their-own-house.md, the-narrow-vote"
+first = "approved 29 December 2026 (19:51); 41-in-their-own-house.md, the-narrow-vote"
 
 [[doc]]
 id = "alvarado-letter-may-1861"
@@ -2751,7 +2751,7 @@ omits = "That he had been up to Sacramento, and what he had said there."
 credibility = "private, and against nobody"
 held = "the Thalassia Archive, the Protector's papers"
 canon = ["L640", "CR-112"]
-note = "The reader has read it in chapter 35, where it comes on Monday, 3 June 1861. The date is proposed: the day before the Protectorship began."
+note = "The reader has read it in chapter 35, where it comes on Monday, 3 June 1861. The date was approved at G2: the day before the Protectorship began, and some days before Valentín died."
 
 [[doc.quote]]
 text = "When the year is out, do not send for it. Go to them yourself, in their own house, and let them look at your face while they make up their minds."
