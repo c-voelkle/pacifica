@@ -49,3 +49,14 @@ All decisions and the words of the papers approved, with these catches worked in
 ## Chapter 38, r4 (author, in the Doc, 29 December 2026)
 
 - Passed: "38 is ok". Copied from the Doc: the point is drawn in the sand, in place of the two hands; the place is named, **Kah Tai**; his mother "had always carried over"; Monterey's talk of the Columbia runs on into *How General Vance had taken that river*; Marcus corrects Caleb ("Not at Tlatelolco, you didn't. The yard alone was forty-one paces by thirty."); the second mention of the peach trees is cut.
+
+## Chapter 40, r1 and r2 (29 December 2026)
+
+- **r2** after Pass A, B1 and B2. Taken: Elias now remembers that Ralston told him in June to ask and not to order (both blind readers stopped there), and thinks that nobody was standing in the rain in June; Ralston comes up the hill and asks him for a month, so that the choice not to sign is on the page; the decree *goes further* than the houses' paper and is no longer "the same thing"; two houses have not signed, so it is not simply "stopped"; he governs by the telegraph and has stayed on for the signing; the letter is in his drawer, as in chapter 37; he does not know that the boy was sickly; Vallejo is the uncle; Vallejo's maxim about manners is cut, and *I should have asked* stands alone.
+- **Kept against B1 and B2:** the last line, *Have you had anything to eat?* It is the record's (G2), and Pass A asks for it to be left alone. Chapter 39 ends two scenes on a homely question as well.
+- **"He had been told as much in June"** is meant to be read twice: Ralston told him, in the Council, and so did the letter. Nobody says so.
+- **`the-run`, unsaid** (that Sherman taught Ralston this): no reader can infer it, and nothing on the page points to it. It is left as the drafter's knowledge.
+- **Real names:** Sather, Donohoe and Kelly were San Francisco and New York bankers. The coal scuttle, the alpaca sleeves and Sather's signature are invented. Whether Sather's house would have signed is not known [V].
+- **Length:** about 1,490, 1,190 and 790 words against 1,300, 950 and 650, some 560 over in all, each at about +15 to +25 %.
+- **Voice check:** the share of sentences over forty words is about 4 % against a target of 7 to 12; the mean is in range.
+
