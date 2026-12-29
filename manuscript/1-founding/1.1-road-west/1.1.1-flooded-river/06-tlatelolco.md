@@ -3,8 +3,7 @@ dateline = "Santiago Tlatelolco · Mexico City · Zacatecas · Chihuahua · Ála
 synopsis = """Prisoners at Santiago, Elias confesses the shout and Caleb answers with Dodge; both refuse the ships home. Lanuza takes Elias to del Río. The passport carries them north through two years of work: quicksilver at Zacatecas, a map that ends past Monterey, a scalp buyer refused at Chihuahua, and Mateo Quiroz's quill of California gold at Álamos."""
 turn = """Elias turns from home toward the coast past Monterey and the gravels north of it."""
 canon = ["CR-108", "CR-108-R1", "CR-108-R2"]
-draft = "r19"
-locked = 2026-12-15
+draft = "r20"
 +++
 
 § santiago · caleb · 1842-02/1842-06
@@ -65,14 +64,14 @@ synopsis: Elias's passport describes him and carries eleven endorsements from Qu
 reveals: institutions: Mexico's interior passports describe their bearer and collect each official's endorsement
 cites: Elias's Mexican passport of June 1842 and its eleven endorsements; the register of foreigners at Ures, state archive, Hermosillo
 note: The Ures register is the only description of Caleb from those years.
-status: locked
+status: drafted
 -->
 
 The passport that carried Elias Thorne out of Mexico City in the last week of June 1842 is in the Thalassia Archive, folded in eight and worn soft along the folds. It was issued by the governor of the Department of Mexico to *Elías Thorne, natural de los Estados Unidos del Norte*, eighteen years of age, for travel to Sonora by the interior road. Like every Mexican passport of the period it describes the man it was written for, since there was no other way to know him on the road, and the clerk, who cannot have looked at him long, gave him a middling stature, chestnut hair, brown eyes, and no particular marks. On the back are eleven endorsements, each in a different hand and most in a different ink, by the officials who examined the paper and let it pass. The ones that matter run from Querétaro in July to Zacatecas in August, and to Zacatecas again the following March, and then on through Durango in April 1843, Chihuahua in July, Ures in November and Álamos in January 1844, and they end at Altar, the last town before the desert, in August.
 
-Caleb Vance's passport has not survived. But the prefect at Ures copied both men's descriptions into his register of foreigners, and the register has, in the state archive at Hermosillo. It gives Caleb twenty-seven years, a tall stature, and a limp on the right leg, which nothing written about him after 1844 mentions. It is the only description of him from those years that I have found, and he probably never knew it existed.
+Caleb Vance's passport has not survived. But the prefect at Ures copied both men's descriptions into his register of foreigners, and the register has, in the state archive at Hermosillo. It gives Caleb twenty-seven years, a tall stature, and a limp on the right leg, which nothing written about him after 1844 mentions. It is the only description of him from those years, and he probably never knew it existed.
 
-Between the endorsements lie the gaps, seven months at Zacatecas and more than six at Álamos, and a stretch of the Sierra that no official saw fit to record. They seem to have worked in the gaps, having no other way to eat, and the passport cannot say at what. Most of what lies between the signatures I have not been able to recover, and what I have recovered comes in pieces, which is how I give it.
+Between the endorsements lie the gaps, seven months at Zacatecas and more than six at Álamos, and a stretch of the Sierra that no official saw fit to record. They seem to have worked in the gaps, having no other way to eat, and the passport cannot say at what. What I have recovered from between the signatures comes in pieces, which is how I give it.
 
 § veta-grande · elias · 1842-08/1843-03
 <!--
@@ -83,14 +82,14 @@ synopsis: Elias weighs in the quicksilver and keeps the book: nearly two marks l
 reveals: technology: the patio process, and what its quicksilver costs in men
 note: Jones at Monterey (1842) and Elias's questions about the fort plant the Californias.
 plants: monterey-fort
-status: locked
+status: drafted
 -->
 
 The quicksilver came up from the coast in iron flasks, three to a mule, and at the reduction works below Veta Grande it was Elias's job to weigh it in. He had the job because he could write and because the clerk before him had been caught selling it. In the yard the ore lay ground to a gray mud in a great round cake the size of a threshing floor, and men drove mules through it day after day, treading in salt and *magistral* and the quicksilver from his scales until the cake turned the color of a gun barrel. It took a month. At the end of the month the silver came out of the washing, and the quicksilver came out with it, and less of the quicksilver came out than went in, by nearly two marks for every mark of silver, every time. Elias kept the book. The quicksilver came from Spain, and it cost more than the mules that carried it. The old men who had trodden the cake longest had hands that shook so that they could not hold a cup, and they were called *azogados*, and at the noon meal the younger men held the cup for them without breaking off what they were saying.
 
 In January a string came up from Tepic with English cloth off a ship at San Blas. Its *arriero*, a man named Florencio with a gold tooth, told a story at supper that he plainly thought the best of the winter. An American commodore had sailed into Monterey of the Californias in October with two ships and taken it, fort and flag and governor's house and all, and given it back the next morning, because somebody in Lima had told him there was a war and there was not. The Americans had fired off the fort's own powder saluting their flag, and when they gave it back they had to send powder ashore to pay for it, and then salute the Mexican flag going up again. Florencio laughed until he coughed. Elias asked how far Monterey was. Florencio said from San Blas twenty days by sea with a fair wind, if a ship went, which mostly none did. Elias asked how many guns the fort had. Florencio did not know. Elias asked again later, when the mescal had gone round, and Florencio still did not know, and wanted to know why the boy cared.
 
-The administrator at the works had a map of New Spain from the old king's time, rolled up in the office behind the scales. Elias asked to see it that night and spread it on the weighing bench under the lamp, with two of the brass weights to hold it flat. Zacatecas was on it, and San Blas, and Mazatlán. The coast of the Californias ran up off the top of the sheet a little past Monterey, and there was nothing printed beyond it at all. He looked at the edge of the paper a long while, until the administrator came and lifted off the weights and rolled it up himself.
+The administrator at the works had a map of New Spain from the old king's time, rolled up in the office behind the scales. Elias asked to see it that night and spread it on the weighing bench under the lamp, with two of the brass weights to hold it flat. Zacatecas was on it, and San Blas, and Mazatlán. The coast of the Californias ran up off the top of the sheet a little past Monterey, and there was nothing printed beyond it at all. A commodore had taken that country in a day and handed it back in a morning, and in between, so far as Florencio knew, nobody who lived there had been asked. He looked at the edge of the paper a long while, until the administrator came and lifted off the weights and rolled it up himself.
 
 § hair-buyer · caleb · 1843-07
 <!--

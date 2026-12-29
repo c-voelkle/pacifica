@@ -65,3 +65,14 @@ The scene numbers below are the Project document's (now chapters, see the table)
 ## Change after the lock: the Chronicler, 25 December 2026, 05:47
 
 In `roll-of-deeds` the companies read the roll aloud "to this day", not "in 1922"; in `carsons-letter` the accession card has "gone brown since". Both keep a reader from placing the Chronicler in the 1930s. `locked` keeps its date.
+
+## Reader pass, 29 December 2026 (PROPOSED, branch `manuscript/1.1.1-reader-pass`)
+
+A draft for the author after his question about how chapters 1 to 6 read to a stranger. Nothing is relocked, and `main` keeps the locked text. Chapter 4 is unchanged.
+
+- **1 (r21):** the Lincoln epigraph moves here from chapter 2 (meant for a page of its own before chapter 1; the build has no book epigraph yet). "Bears" is explained at first use. The Republic and the stolen name are placed at the flag, before the volley. Elias misses the man with the red handkerchief.
+- **2 (r22):** opens on `the-pueblo`; `the-colonel` follows it, cut by about half, and says who the Chronicler is and where he works. `carsons-letter` loses most of the provenance of the second volume. The doubled "at the Arkansas posts" is gone. Out: Franklin's flood, Ewing Young, the muleteers' Spanish, the invoices, "I do not expect to settle either".
+- **3 (r20):** four sentences added after Lycurgus: who writes the writ.
+- **5 (r20):** the rivers reduced to the wrong one and the Red; Navarro and the two Colorados cut. "Not quite seventeen". The first line of `the-jornada` names Caleb.
+- **6 (r20):** two "I have not found" lines cut from `the-passport`; one sentence added at the map.
+- **If adopted:** relock, refresh the 1.1.1 digest in `review/memory`, and check the finding aid's quotations of the cut lines.

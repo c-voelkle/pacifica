@@ -3,8 +3,7 @@ dateline = "The Arkansas crossing · Independence, Missouri · June 1837 to the 
 synopsis = """Reuben drowns forcing the Arkansas for a note due on the twentieth. The Panic calls the note, the house burns under the writ, and three sources disagree how. Merritt, whose nose Elias broke, takes the Thornes in, and Elias spends the winter on Lycurgus."""
 turn = """Elias loses his father, his house and his ground, and is taken in by the man he struck."""
 canon = ["CR-066", "CR-097", "CR-108-R2", "CR-109"]
-draft = "r19"
-locked = 2026-12-15
+draft = "r20"
 +++
 
 § the-crossing · elias · 1837-06
@@ -54,7 +53,7 @@ synopsis: Elias comes up from the creek to the house burning, the deputy taking 
 reveals: institutions: Missouri's writ of 1837 takes even the family Bible, which Merritt buys back at the sheriff's sale
 note: Elias takes two rules from Lycurgus: make a friend of your assailant; bind your laws and leave. Abigail's 'Eli' and the sewn Plutarch return in Sacramento, 1850.
 plants: lycurgus-friend, lycurgus-oath, sewn-plutarch
-status: locked
+status: drafted
 -->
 
 Elias came up from the creek that afternoon with an armful of wood and saw the smoke before he saw the house. It was coming out under the eaves on the wind side and lying down along the roof, and the deputy and two men he did not know stood at the fence with their hands in their pockets, watching it the way men watch a brush pile go down. His mother stood upwind in her shawl. She had the Bible in her arms and a bundle of papers tied with twine, and his pack lay at her feet. When he dropped the wood and started for the porch she told him to stay where he was, that the beams were going and there was nothing in there worth his skin. He stayed, because she had said it in the voice she used over the account book. Presently the deputy came over, apologetic, and took the Bible out of her arms. It was in the writ, he said; everything was in the writ. She let him have it. She kept the papers.
@@ -65,7 +64,7 @@ Merritt did not look at him. He took the papers from Hannah, who gave them up as
 
 That winter Hannah sat at the parlor window with her knitting in her lap and did not knit, and Merritt's daughter ran the house. Abigail was fifteen, two years older than Elias, quick, and impatient with anyone slower than she was. She cooked salt pork and hominy for four, mended his trail clothes by the tallow dip and scolded him for the mud he brought in. On the evenings when his mother did not come down to supper she put his plate in front of him and stood there until he ate. In November the Bible came back into the house under Merritt's arm, from the sheriff's sale, and he put it on the parlor table without saying what it had cost him.
 
-Elias read. He had nothing of his own but the pack, and in the pack the Colonel's Plutarch, lent him at Taos in the spring to be brought back in the autumn; the autumn had come and gone. He read it that winter until the stitching of the spine gave out and Abigail sewed the leaves back with darning thread. "Eli," she said, which nobody else called him, "wipe the grease off your thumbs before you touch it again." It was Lycurgus he went back to, and two passages in particular. In one, a young man in the marketplace strikes the lawgiver with a stick and puts out his eye, and the people hand the young man over to him to punish, and Lycurgus takes him into his own house instead and keeps him there and makes a friend of him. In the other, when his laws are made, Lycurgus binds the Spartans by an oath to keep them unchanged until he comes back from Delphi, and goes to Delphi, and does not come back.
+Elias read. He had nothing of his own but the pack, and in the pack the Colonel's Plutarch, lent him at Taos in the spring to be brought back in the autumn; the autumn had come and gone. He read it that winter until the stitching of the spine gave out and Abigail sewed the leaves back with darning thread. "Eli," she said, which nobody else called him, "wipe the grease off your thumbs before you touch it again." It was Lycurgus he went back to, and two passages in particular. In one, a young man in the marketplace strikes the lawgiver with a stick and puts out his eye, and the people hand the young man over to him to punish, and Lycurgus takes him into his own house instead and keeps him there and makes a friend of him. In the other, when his laws are made, Lycurgus binds the Spartans by an oath to keep them unchanged until he comes back from Delphi, and goes to Delphi, and does not come back. Elias read that one with the deputy in his mind. Everything was in the writ, the man had said, as if it had come down with the weather, but somebody had sat at a table and written it, and here was a man who had sat down and written the whole of a country. He wanted to know how old Lycurgus had been when he started. Plutarch did not say.
 
 § deathbed · chronicler · 1837/1840
 <!--
