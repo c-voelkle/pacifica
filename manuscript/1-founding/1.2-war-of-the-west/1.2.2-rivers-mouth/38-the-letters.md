@@ -5,7 +5,7 @@ turn = """He learns that Marcus paid for a name, and cannot say whose it was."""
 canon = ["CR-114", "CR-059", "CR-091"]
 mode = "pov"
 mode_note = "Caleb throughout: he is the one who has to ask."
-draft = "r2"
+draft = "r3"
 +++
 
 § the-letters · caleb · 1861-10
@@ -14,7 +14,7 @@ where: a net shed on the beach at Ebey's Landing, Whidbey Island, across the inl
 present: CT-CALEB, CT-MARCUS-I, the man who sells fish (a pipe he never lights), Marcus's orderly (yawns)
 mentioned: Silas Casey, CT-SOLEDAD-ESCOBAR, Daniel their son, CT-SHERMAN, CT-ELIAS, CT-HENRY-PRUETT
 turn: Caleb comes to hear about a defeat and hears what his own name did to his brother.
-synopsis: Caleb is asking for the general, and is sent to a net shed. The Columbia fell in ten weeks, and nobody at Monterey talks of anything else. Marcus asks after the boy, and has already sent him something. Then he gives his losses: fifty-three horses, two howitzers, nineteen boats, and the reason for each. The man who sells the army fish comes over by canoe and sells to both sides. He has told Caleb on the beach how Casey's guns came round, by the carrying place that everybody uses to keep out of that water. He thought they knew. It takes three questions to get to the men, and there are forty-three. Marcus is writing to the families one by one and will not have a form printed. Looking for room for the table, he says that the shed is not as big as the yard at Tlatelolco, and that was only forty-one by thirty. Caleb was kept in that yard. He asks how Marcus knows. Marcus tells it badly: a newspaper read out at mess, and *that's my brother*, and an empty chair on each side of him that winter. Caleb hears the man at the barrow. He pulls half the letters across.
+synopsis: Caleb is asking for the general, and is sent to a net shed. The Columbia fell in ten weeks, and nobody at Monterey talks of anything else. Marcus asks after the boy, and has already sent him something. Then he gives his losses: fifty-three horses, two howitzers, nineteen boats, and the reason for each. The man who sells the army fish comes over by canoe and sells to both sides. He has told Caleb on the beach how Casey's guns came round, by the carrying place that everybody uses to keep out of that water. He thought they knew. It takes three questions to get to the men, and there are forty-three. Marcus is writing to the families one by one and will not have a form printed. He paces the shed for Caleb's cot, and when Caleb says that he has slept in tighter he can't let a wrong figure stand: the yard at Tlatelolco was only forty-one paces by thirty. Caleb was kept in that yard. He asks how Marcus knows. Marcus tells it badly: a newspaper read out at mess, and *that's my brother*, and an empty chair on each side of him that winter. Caleb hears the man at the barrow. He pulls half the letters across.
 reveals: character: Marcus left the American army over his brother's name, and has never told him
 build: Enters on a question of Caleb's that the man who sells fish finds very funny. Particulars: the horses, howitzers and boats, each with its reason; a child's saddle, sent south last month; the shed paced off for the table; the letters, all in Marcus's hand. Stops on the first name that Caleb writes.
 unsaid: that the name read out at mess was never Caleb's: he knows who fired at Olompali, and he lets Marcus finish
@@ -31,7 +31,7 @@ What Caleb had asked was how Casey got his guns round the point in the night. Ca
 
 "Not round," said the man. He was a Klallam, from the village beside the town. He set down his basket so as to have both hands for it. One hand was the strait, and he laid it flat on the air. The other was the bay, with the town on it. Then he squatted and ran a finger through the wet sand from the one to the other. "Through. You carry the canoe." The whole place was called for that, he said, or near enough. The water off the point drowned people. His mother had gone through, and her mother. He looked over the inlet, and up at Caleb, and he was not laughing now. "Casey asked," he said. "I thought these knew."
 
-He sold to both sides. He mentioned that as well. Caleb gave him a quarter for a salmon, and went on up the shingle with two fingers through its gill to look for his brother. He was at the top before he thought that he had not asked the man his name.
+He sold to both sides. He mentioned that as well. Caleb gave him a quarter for a salmon, and went on up the shingle with two fingers through its gill to look for his brother.
 
 Elias had lent him. Oregon had kept its own judges and lost its soldiers, and Elias wanted somebody up there to keep the peace who was not another soldier, so he had sent Caleb, with sixty of the mounted police. Caleb had left the sixty on the Willamette in the mud. He came on north alone, by horse and then by steamer, and it rained on both. When he left Monterey they had been talking of nothing but the Columbia. General Vance had taken that river in ten weeks, with hardly a shot, and Portland on it, and had got the five Hawaiian sailors out of a guardhouse and sent them home. There was to be a street named for him. It was a quartermaster in Portland, with a pencil behind each ear, who said that he supposed Caleb had heard about Port Townsend.
 
@@ -59,7 +59,7 @@ Marcus had got up as well. He was thirty-eight years old and a general, and he p
 
 Caleb hung the salmon on the nail. He thought of Daniel on the floor at home, in a saddle, telling the dog to get along in his mother's Spanish, and of what his wife would say. The first time that he met Soledad she had told him what she thought of him, at her father's well, in front of his own patrol, and he had ridden forty miles out of his way the next month to hear it again. He had not known that Marcus thought about the boy at all.
 
-"I'm to report to you," he said. He had the paper in his hat. Marcus dried it on his sleeve and read it to the end, though he must have known what was in it, and signed for his brother and sixty men.
+"I'm to report to you," he said. He had the paper in his hat. Marcus smoothed it out on the table and read it to the end, though he must have known what was in it, and signed for his brother and sixty men.
 
 "I've got hay for you at Portland," Marcus said. "It's under a roof. You'll want to get them out of the wet."
 
@@ -99,7 +99,11 @@ It was still raining on the roof. After a minute Caleb took his hat off and sat 
 
 They ate the fish. The orderly cooked it on a shovel. Marcus asked what Caleb had paid for it, and said that it was too much. It was dark by six. A sergeant came and got the letters that were done. Then the orderly wanted to know where he was to put the other gentleman's cot.
 
-"He's not a gentleman," said Marcus. "He's my brother. It'll have to go along there. No, it won't. Wait." He got up with the lamp, and went down the side of the shed with his heel against his toe, and back across the end. He had done it to every room that he was ever put in. When he was seven he could have told you their mother's kitchen. "Twenty-four by eleven. You'd have to shift the kegs. It's not as big as the yard at Tlatelolco, and that was only forty-one by thirty. If you took the box out he could lie across."
+"He's not a gentleman," said Marcus. "He's my brother. It'll have to go along there. No, it won't. Wait." He got up with the lamp, and went down the side of the shed with his heel against his toe, and back across the end. He had done it to every room that he was ever put in. When he was seven he could have told you their mother's kitchen. "Twenty-four feet by eleven. You'd have to shift the kegs. If you took the box out he could lie across."
+
+"I've slept in tighter," said Caleb.
+
+"Not by much. The yard at Tlatelolco was only forty-one paces by thirty, and that was for all of you."
 
 The orderly took the box out, and did not come back.
 
@@ -149,7 +153,7 @@ Caleb had opened his mouth. He looked at his brother's hands, which had ink on t
 
 Out on the beach they were hauling something up out of the way of the tide, all together, and somebody was calling out for them to heave. Marcus turned up the lamp, and pulled a sheet over to him, and wrote the date at the top of it. The list was at his elbow. It was a long one, in three sergeants' hands, with things put in at the side. *Always had tobacco. Afraid of horses. Had a sister.*
 
-Caleb got up, and shoved the coil of line in against the other side of the door, and sat down on it again. He reached over and took half the paper.
+Caleb got up, and shoved the coil of line in against the other side of the table, and sat down on it again. He reached over and took half the paper.
 
 "You can't spell," said Marcus.
 
