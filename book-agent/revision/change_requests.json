@@ -9619,6 +9619,27 @@
         "The checks listed in the file before drafting."
       ],
       "facts": []
+    },
+    {
+      "id": "CR-113",
+      "title": "Logan Turner: the miller's son, and the chain, the argument, the dinner (1839–1865)",
+      "status": "approved_integrated_local_labels_retained",
+      "approved_on": "2026-12-29",
+      "decision_record": "CR-113.md",
+      "authorization": "Author, 28 and 29 December 2026, in the claude.ai Project: D-1 to D-10 and D-12 to D-24; the lock of I-7, 29 December 2026, 17:34 ('We can lock that too now').",
+      "requirements": [
+        "Logan born in 1839; the mill, Amos, California in 1853, articles with Donahue 1854 to 1860 (L510, L516; closes Unresolved #20).",
+        "The line below New Orleans is made to part at a bad link (L740).",
+        "Peyton and the hired hands leave Vicksburg (L748).",
+        "The men of the first ironclad at Mobile are heard for twenty minutes, and the boats stay on the sand (L775).",
+        "I-5, I-6 and I-7 in Logan's first person; the voice sheet and its bands."
+      ],
+      "open": [
+        "D-11: whether Elias reads the Mobile figures in a chapter of his own.",
+        "Peyton's age.",
+        "Logan's businesses and fate after the war."
+      ],
+      "facts": []
     }
   ],
   "explicit_cautions": [

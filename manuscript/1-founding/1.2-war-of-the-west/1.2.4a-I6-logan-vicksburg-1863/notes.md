@@ -12,3 +12,8 @@ Times are 28 December 2026.
 - **Two errors in `outline.py check` are expected:** Amos and Peyton are registered when CR-113 is integrated.
 - **Voice:** the numbers sit at or just over three edges ("I" at the head of a sentence, "and", short sentences). The bands are reset for the three together before lock.
 - **Reading copy (r2):** https://claude.ai/artifact/B6s1TUUifTSeSKCBWQR4vB. At the author's reading. No fresh reader has seen r2.
+
+## Locked (author, 29 December 2026, 17:34)
+
+- *"I7 is a success. We can lock that too now."* r4 is the author's Doc at revision 145. Every paragraph was checked against the Doc by its hash.
+- `CR-113` is integrated with the lock.

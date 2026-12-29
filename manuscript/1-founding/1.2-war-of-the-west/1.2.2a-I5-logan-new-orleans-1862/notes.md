@@ -53,3 +53,8 @@ Decisions, review rounds and the lock log for this interchapter (`manuscript/PRO
 - The second chain at night is off the page (it stays in CR-113 A4.1). Nothing later rests on it.
 - "A bollard" is "a post".
 - The reading copy (rev 211) and this file hold the same text. **Next:** I-6 and I-7, then all three read as one; I-5 is not locked before that.
+
+## Locked (author, 29 December 2026, 17:34)
+
+- *"I7 is a success. We can lock that too now."* r8 is the author's Doc at revision 252. Every paragraph was checked against the Doc by its hash.
+- `CR-113` is integrated with the lock.

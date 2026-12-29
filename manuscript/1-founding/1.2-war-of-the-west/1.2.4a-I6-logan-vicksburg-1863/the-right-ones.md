@@ -11,7 +11,7 @@ draft = "r4"
 § the-right-ones · logan · 1863-05-17
 <!--
 where: Logan's workshop at Vicksburg, in the lower town, by lamplight
-present: CT-LOGAN-TURNER, CT-PEYTON (an apron cut from sailcloth, all pockets), CT-MARCUS-I, the corporal (eighteen, with a cold), the young helper (barefoot; the laces knotted), the mechanic on wages (his hours written), the smith, the striker
+present: CT-LOGAN-TURNER, CT-PEYTON, CT-MARCUS-I, the corporal (eighteen, with a cold), the young helper (barefoot; the laces knotted), the mechanic on wages (his hours written), the smith, the striker
 mentioned: CT-AMOS
 turn: The man who hears everything turns round from his own hammering, and there is nobody there.
 synopsis: On the night the army marches out of Vicksburg, Logan Turner breaks up the machines he cannot carry. The hired hands are to be held in the shop for their owners, who are sending their people east into Alabama. One after another the sounds of the shop stop, and each time Peyton, the enslaved machinist, asks him a question. Logan explains every silence, to himself and to the corporal at the door. He is telling Peyton how to pour a bearing when he finds that Peyton has gone, with the best of the small tools. It bothers him that Peyton left before he had heard the end.

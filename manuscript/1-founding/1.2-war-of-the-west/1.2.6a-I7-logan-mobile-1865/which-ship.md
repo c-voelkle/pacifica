@@ -11,7 +11,7 @@ draft = "r5"
 § which-ship · logan · 1865-02-28
 <!--
 where: a private room in a hotel at Mobile
-present: CT-LOGAN-TURNER, the colonel of artillery (tableware for ships), the major (one sleeve pinned up; turns a chipped glass), the district's engineer (a foreigner; writes it down), the navy lieutenant (old for his rank), the captain (reads the newspaper, sits on it), the cavalryman, the surgeon (about asleep), the commissary, the waiter (takes a plate)
+present: CT-LOGAN-TURNER, the colonel of artillery (tableware for ships), the major (one-armed; took it for gulls), the district's engineer (foreign; corrects distances), the navy lieutenant (never promoted), the captain (cotton prices), the cavalryman, the surgeon (half asleep), the commissary, the waiter
 mentioned: CT-FARRAGUT
 turn: Somebody says that at least it was quick, and he knows how long it was.
 synopsis: A fortnight after the Union attack on Mobile broke on his torpedoes, Logan Turner is given a dinner by officers who never wanted him. The colonel fights the battle again on the table with a loaf, a knife and the mustard, and Logan puts the pieces where they belong. A newspaper says that Farragut is dead. When the surgeon says that at least it was quick, Logan tells them how long the first ship took and how long the men in the water could be heard. The major, who had two boats on the sand, asks what they hollered, and says that he put it down as gulls. Logan tells him that it could not have been. Then they call for a speech, and he explains the firing gear with a spoon and a glass.

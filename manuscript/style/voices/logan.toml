@@ -1,7 +1,7 @@
 # Logan Turner in the point-of-view layer: I-5 (below New Orleans, April 1862), I-6 (Vicksburg, May 1863) and
 # I-7 (Mobile, February 1865), first-person interchapters. Built 28 December 2026 from CR-113 A2 (approved by the
-# author the same day) and the brief of I-5. The bands are PROVISIONAL, from CR-113 B: they are reset on I-5's
-# first draft and approved at its lock. The sheet, with the register tests, is logan.md beside this file.
+# author the same day) and the brief of I-5. The bands were reset on the three final
+# texts at the lock (29 December 2026). The sheet, with the register tests, is logan.md beside this file.
 # "which" is measured on everything, quoted speech included; the ban on "having" and "being" clauses is read, not measured.
 name = "Logan Turner"
 layer = "pov"
@@ -15,7 +15,7 @@ How his sentences move: active, and they stop when the job in them is done. How 
 
 Names are a habit of attention. A man is his rank or his post, unless Logan has learned from him or worked beside him and rates him. He does not notice who goes without one. "We" is the gang, or the shop.
 
-Other people's speech is reported flat. Quotation marks go only round words that snag his ear: none in I-5, Peyton's in I-6, scraps in I-7, and some of the scraps must be trivial. His own lines are never in quotation marks.
+Other people's speech is reported flat. Quotation marks go only round words that snag his ear: none in I-5, Peyton's in I-6, the major's two lines in I-7. His own lines are never in quotation marks.
 
 What he does not notice: that he has left anything out. Asked what a thing costs, he answers the literal question. He can tell when a man will give out, never what is wrong with him. Strain makes him hungry and never reaches his hands. He eats in I-5 and I-6; in I-7 he leaves the plate, once, and nothing on the page explains it.
 
@@ -28,9 +28,9 @@ Never: a feeling named, a motive explained, the work defended, a joke or a dry a
 "semicolons_per_1k" = [0, 0]
 "dashes_per_1k" = [0, 0]
 "which_per_1k" = [0, 1]
-"and_per_1k" = [18, 34]
+"and_per_1k" = [18, 37]
 "i_me_my_per_1k" = [8, 45]
-"sent_opening_i_%" = [0, 15]
+"sent_opening_i_%" = [0, 16]
 
 [corpus]
 # The sample in CR-113 A6 / the three register tests in logan.md together

@@ -101,3 +101,4 @@ Measured with `voice_check.py`'s own functions.
 - **The numbers no longer keep him from Hisa or Caleb.** Both run at much the same length. What he does with a sentence has to: he forecasts and he settles.
 - A test of 150 words can miss a band by one sentence. The bands are for a whole piece. They are reset on I-5's first draft and approved at its lock; I-6 and I-7 recalibrate on their own.
 - **Before each lock,** the blind test again: four passages on one event, sorted by a fresh reader and by the author.
+- **At the lock (29 December 2026):** the author locked I-5, I-6 and I-7 on his own reading. The bands were reset on the three final texts ("and" to 37 a thousand, "I" at the head of a sentence to 16%). "Holler" stands more often in I-5 than the rule allows, because it is the signal there. The blind test of A7 was not run again.

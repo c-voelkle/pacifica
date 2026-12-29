@@ -12,3 +12,8 @@ Times are 28 December 2026.
 - **The firing gear** is Singer's, with McEvoy's seal: `research.md` §1. The brief had it wrong until r6.
 - **Voice:** half the short sentences are other men's. The narration alone is nearer the bands. Reset for the three together before lock.
 - **Reading copy (r2):** https://claude.ai/artifact/5jkyeZrkjfUCVoqoBbidKv. At the author's reading. No fresh reader has seen r2.
+
+## Locked (author, 29 December 2026, 17:34)
+
+- *"I7 is a success. We can lock that too now."* r5 is the author's Doc at revision 96, a new telling and not a revision of r2 (Doc https://claude.ai/artifact/1JmiMVCZWiVC1SpPfsvK2S). His decisions on the last day: the flagship is crippled and towed out; the major's lines have to count as Peyton's do (*I put it down as gulls*); the memory of the smoke at New Orleans stays as it is, and the night attack is not told; the candle and the major's last *No* are cut. Every paragraph was checked against the Doc by its hash.
+- `CR-113` is integrated with the lock.
