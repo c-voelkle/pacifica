@@ -1,14 +1,14 @@
 # 1.2.2 The River's Mouth: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, for G1. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L662`) are `book-agent/revision/master_storyline.md` as of 29 December 2026, after the integration of `CR-114` to `CR-117`.
+Stage 1 of `manuscript/PROCEDURE.md`. **G1 passed: author, 29 December 2026, 19:11** (all thirteen questions as recommended, with the polishes worked in here). This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L662`) are `book-agent/revision/master_storyline.md` as of 29 December 2026, after the integration of `CR-114` to `CR-117`.
 
-§1 and §2 are *proposed* where they go beyond the change requests. §9 holds the open questions, each with a recommendation. Nothing open goes into Stage 2.
+§1 and §2 are approved with G1. §9 holds the questions as they were asked, each with its decision.
 
 **Already decided (author, 29 December 2026):** the seven scenes, their eyes and their rough lengths (`CR-114` A5, A6, A8; `CR-116` A4 to A8); that Marcus has no point of view; that I-5 follows this section.
 
-**Span:** October 1861 to the end of May 1862. **POV:** Caleb and Elias, with the Chronicler. **Length:** about 9,500 words in four chapters (the reader's 38 to 41). **Seams:** chapter 37 ends in the third week of July 1861, with a boy in the doorway and a telegram about a steamer from the Columbia. After this section comes I-5 (Logan, below New Orleans, April 1862), then 1.2.3.
+**Span:** October 1861 to the third week of May 1862. **POV:** Caleb and Elias, with the Chronicler. **Length:** about 9,500 words in four chapters (the reader's 38 to 41). **Seams:** chapter 37 ends in the third week of July 1861, with a boy in the doorway and a telegram about a steamer from the Columbia. After this section comes I-5 (Logan, below New Orleans, April 1862), then 1.2.3.
 
-## 1. What the section is about *(proposed)*
+## 1. What the section is about *(approved)*
 
 A war that is going well, told by who is missing from it.
 
@@ -38,7 +38,7 @@ A war that is going well, told by who is missing from it.
 - A flood epic. There are two floods, and each is seen from one place. Chapter 19 has done the flood at Sacramento, and this one must not repeat its shape.
 - A portrait of a guilty man. Caleb is right about the two hundred people in front of him.
 
-### The relationship spine *(proposed)*
+### The relationship spine *(approved)*
 
 | Pair | From | To |
 |---|---|---|
@@ -48,7 +48,7 @@ A war that is going well, told by who is missing from it.
 | **Elias and Ralston** | *Ask them* (chapter 36) | He does as he was told, once, with bankers |
 | **Elias and Sherman** | The respondent, appointed to attack | Two men with a sheet of paper that nobody else knows they have kept |
 
-## 2. What goes on the page *(proposed)*
+## 2. What goes on the page *(approved)*
 
 ### The chapter plan
 
@@ -57,7 +57,7 @@ A war that is going well, told by who is missing from it.
 | **38. The Letters** | **Port Townsend, the letters** (Caleb, October 1861, 2,000) | 2,000 |
 | **39. The Boat** | **Baker's cutting** (Elias, Monterey, first week of December 1861, 900) · **The boat** (Caleb, Salem and below, December 1861 to early January, 2,200) | 3,100 |
 | **40. The Line** | **The funeral at Oakland** (Elias, middle of January 1862, 1,300) · **The line at Ralston's** (Elias, San Francisco, last week of January to 1 March, 1,600) | 2,900 |
-| **41. In Their Own House** | **The narrow vote** (Chronicler, San Francisco, May 1862, 700) · **Sheet one** (Elias, Monterey, end of May 1862, 750) | 1,450 |
+| **41. In Their Own House** | **The narrow vote** (Chronicler, San Francisco, May 1862, 700) · **Sheet one** (Elias, Monterey, third week of May 1862, 750) | 1,450 |
 | | **Total** | **9,450** |
 
 It is the shortest section so far, and it should be quick. Caleb has 4,200 words, Elias 4,550 and the Chronicler 700.
@@ -66,7 +66,7 @@ It is the shortest section so far, and it should be quick. Caleb has 4,200 words
 - *38* opens cold on Caleb, in the rain, looking for his brother in a shed. It ends on him taking half the letters.
 - *39* cuts from Elias trying to write one letter of condolence to Caleb in a boat. **Two men with letters and one with flour, in the same week of December.**
 - *40* keeps Elias in one place. He comes up for the burial, the roads are out, and he is still at San Francisco when the Panama mail comes in. It rains from the first line to the last scene, where it has stopped (1 March).
-- *41* opens on the Chronicler and a journal, and ends on Sherman saying no.
+- *41* opens on the Chronicler and a journal, and ends on Sherman and the Mississippi. The page then turns back to April, and to Logan's chain.
 
 ### Scene by scene: what the change requests don't yet settle
 
@@ -81,6 +81,7 @@ The barrow voice comes between 4 and 5: "There's the renegade!" The reader heard
 - *The portage.* Somebody has to tell Caleb how Casey's guns came round. *Proposed:* a Klallam man who sells the army fish, who thinks that everybody knew (Q9).
 
 **Baker's cutting.** The reader has never heard of it, since no locked page mentions it. It needs its history in three lines (Q4).
+- *The book* is a worn copy of Burns's poems from Baker's Springfield years, with the strip of newspaper in it as a marker. Burns was Lincoln's favorite (*Hist.*), and nobody on the page says so. No verse is quoted. Stage 3 finds the edition.
 - *The three letters* that he tries: the first explains, the second is about the peace, and the third has two sentences. We read only the third.
 
 **The boat.** The real calendar serves us exactly. The river crested at Salem on 3 December and at Champoeg a day or two later (*Hist.*).
@@ -90,14 +91,18 @@ The barrow voice comes between 4 and 5: "There's the renegade!" The reader heard
 
 **The funeral.** The coffin comes from San Pablo by water, because the roads round Oakland are washed out (*Hist.*, the roads). Valentín was buried in the same churchyard in June.
 - *Martina is there,* and says nothing to Elias about why he was not sent for (L1064 ("She never told him that her husband forbade anyone to send for him")). It is Vallejo who tells him.
+- *For the drafter:* she and Alvarado are his godparents. At the font at San Carlos (`1.1.2`, chapter 9) her hand was on his shoulder, and she pressed his fingers, hard and briefly. Her silence and the seventh child who is not there have to be read against that.
 - *How Elias can have missed a child's death for seven months.* He was made Protector in the week that it happened. Vallejo sat across the Council from him in July and took it that he knew.
 
 **The line at Ralston's.** The scene has two halves, the street in January and the paper in March, with a gap of a month between them. *Proposed:* the hinge is the decree, which stays in Elias's coat through both. In the first half he can feel it there, and in the second he takes it out and leaves it on the counter.
 
-**The narrow vote.** The Chronicler finds the Protector's absence. He also tells, in one sentence each, what carried the vote (L738), and that Hawaii renewed in the same month on a judge's order about a boat (L670 ("Victoria puts compliance before Hawaii's legislature")). The reader knows whose boat it was.
+**The narrow vote.** The Chronicler finds the Protector's absence. He also tells, in one sentence each, what carried the vote (L738), and that Hawaii renewed in the same month, but only once the army had been made to obey a judge about a boat (L670 ("Victoria puts compliance before Hawaii's legislature")). *The logic, not to be turned round:* Marcus refused Deady's order, Victoria made obeying it the price of Hawaii's assent, and the command was overruled. The judge did not order the renewal. The reader knows whose boat it was.
 - He has Alvarado's letter, and gives its date.
 
-**Sheet one.** It can't be in the same week as the vote. The sheet is behind the press at Monterey and Elias is in San Francisco. It moves to the last days of May, when he is home again with a year in his pocket (Q3).
+**Sheet one.** It can't be in the same week as the vote. The sheet is behind the press at Monterey and Elias is in San Francisco. It moves to the third week of May, when he is home again with a year in his pocket (Q3).
+- *The end (author, 29 December, 19:11).* After his "No," Sherman goes on down the paper. In passing, he says that the Union is working down the Mississippi from the top while Farragut's ships gather at the mouth. One clause says what the river is worth: whoever has it cuts the Confederates off from Texas and its beef. The page then turns back to April 1862 and Logan's chain.
+- *It is binding.* I-5 lost its paragraph on the river for this (r9), and this clause is the only place where the reader learns it before the chain.
+- *He speaks from old news.* No telegraph carries anything for Pacifica past Fort Churchill, so the papers come by Panama, about three and a half weeks from New York. By now Farragut has tried and failed (20 to 24 April, L740 ("Farragut attempts New Orleans in spring 1862")). The mail that tells it is still at sea, which is why the scene can't stand in the last days of May. Neither man knows it, and the page does not point at it. Stage 3 checks the steamer days.
 
 ### Dramatize, compress, leave out
 
@@ -106,7 +111,7 @@ The barrow voice comes between 4 and 5: "There's the renegade!" The reader heard
 
 ### Preparing what follows
 
-- **I-5** (April 1862) opens a month before this section ends. Sheet one says what four regiments did in Tennessee, and I-5 shows what a chain does below New Orleans.
+- **I-5** (April 1862) opens a month before this section ends. Sherman's last words put the two ends of the river in the reader's hand, and I-5 opens at the lower one.
 - **1.2.3:** Caleb goes from here to the Gila. He has learned on the Willamette that he will not wait on a paper while people go hungry. At Mesilla there is a paper, and flour.
 - **1864:** Marcus's drawer of printed slips. Here he won't have a form printed.
 - **1865:** Marcus sees Elias take the blame for Port Townsend.
@@ -123,6 +128,7 @@ The barrow voice comes between 4 and 5: "There's the renegade!" The reader heard
 | L672 | The four Iowa regiments go to the Sound | canon |
 | L684 | The run, the decree not made, the Steamer Day Agreement | approved; details PROPOSED (CR-069) |
 | L732 | Shiloh, 5 and 6 April; Monterey has it in May | PROPOSED (CR-064); CR-116 approved |
+| L740 | Farragut's first attempt at New Orleans fails | canon; dates PROPOSED (CR-063) |
 | L738 | California's renewal of May 1862; Elias's one line | approved |
 | L1064 | Martina never told him who forbade it | approved |
 
@@ -198,19 +204,21 @@ The barrow voice comes between 4 and 5: "There's the renegade!" The reader heard
 
 **Archive slot:** the assembly's own copy of Sherman's report, with a pinhole and a rust mark at the head of the first page and Elias's line on the slip beside it.
 
-## 9. Open questions
+## 9. The questions, decided
+
+All approved as recommended (author, 29 December 2026, 19:11). Q3, Q4 and Q6 were changed in one detail each. In Q6 the dead are forty-three and not forty-one, because the yard at Tlatelolco in the same scene is forty-one by thirty.
 
 **Q1. The hidden spine.** Who is missing, with a number for it (§1). *Recommended:* yes, as a rule for the drafter and never on the page.
 
 **Q2. The length.** The scenes come to about 9,450 words, where the usual section has 14,000 to 16,000. *Recommended:* keep it short, in four chapters. I-5 follows, 1.2.3 is long, and a year that goes well should go fast. *Alternative:* add the taking of Portland as a live scene. I would not, because nothing turns in it.
 
-**Q3. Sheet one.** `CR-116` puts it in the week of the vote, but Elias is then in San Francisco and the sheet is at Monterey. *Recommended:* the last days of May, at Monterey, with the renewal won. It also lets the chapter end on a loss after a win.
+**Q3. Sheet one.** `CR-116` puts it in the week of the vote, but Elias is then in San Francisco and the sheet is at Monterey. *Recommended:* the last days of May, at Monterey, with the renewal won. *Now the third week, because of what Sherman can still not know (§2).* It also lets the chapter end on a loss after a win.
 
 **Q4. Baker's cutting.** No locked page mentions it. *Recommended:* it comes to light in the scene. When the news arrives, the house that Baker rented is being packed up, and the landlord sends over a book he had left for Elias with a marker in it. The marker is a strip of newspaper from Springfield, 1838, a speech by a man of twenty-eight, gone brown and folded by somebody who knew it by heart. *Alternative:* Baker gave it to him in July, in a scene we did not see.
 
 **Q5. What the page quotes of the speech of 1838.** The text is Lincoln's own and real. *Recommended:* one sentence at most, the one about a man who would rather build up his fame by pulling down than by keeping. The scene never says whom Elias thinks it is about.
 
-**Q6. Two numbers for the file.** *Recommended:* at Port Townsend, forty-one dead and about a hundred and twenty wounded or taken, out of some nine hundred landed (MODEL). On the barn roof, eleven, two of them children. The page gives the first, and never the second. A drafter who doesn't know it will write as if nobody did.
+**Q6. Two numbers for the file.** *Recommended:* at Port Townsend, forty-three dead and about a hundred and twenty wounded or taken, out of some nine hundred landed (MODEL). On the barn roof, eleven, two of them children. The page gives the first, and never the second. A drafter who doesn't know it will write as if nobody did.
 
 **Q7. The *Onward*.** She is real, and in our history she saved some forty people at Salem that week. *Recommended:* keep her name, and let her do that first. Then Caleb takes her. Her captain is unnamed.
 
@@ -228,7 +236,7 @@ The barrow voice comes between 4 and 5: "There's the renegade!" The reader heard
 
 ## 10. For the section's canon amendment
 
-If §9 is approved as recommended, the amendment carries: Sheet one at the end of May (Q3; amends `CR-116` A8); how the cutting comes to Elias (Q4; amends CR-068 B6 by a clause); the losses at Port Townsend (Q6; closes part of L668's OPEN); the *Onward* by name (Q7); Vallejo telling Elias (L1064, one clause).
+It is filed at the lock (`PROCEDURE.md`, rule 4) and carries: Sheet one in the third week of May, with its new end (Q3; amends `CR-116` A8); how the cutting comes to Elias (Q4; amends CR-068 B6 by a clause); the losses at Port Townsend (Q6; closes part of L668's OPEN); the *Onward* by name (Q7); Vallejo telling Elias (L1064, one clause).
 
 ## Sources used for this brief
 
