@@ -7,7 +7,7 @@ out=[]
 for c in re.split(r'^### Chapter ',t,flags=re.M)[1:]:
     num,rest=c.split('\n',1); m=re.match(r'\s*\*(.*?)\*\n',rest); dl=m.group(1); rest=rest[m.end():].strip()
     a,b=dl.rsplit(' · ',1)
-    out.append(r'\chap{%s}{%s\\%s}'%(num.strip(),a.replace(' · ','~· '),b))
+    out.append(r'\chap{%s}{%s\\%s}'%(num.strip(),a.replace('Muerto · Paso','Muerto~·\\\\Paso').replace('Zacatecas · Chi','Zacatecas~·\\\\Chi').replace(' · ','~· '),b))
     first=True; ni=False
     for para in re.split(r'\n\s*\n',rest):
         para=para.strip()
@@ -48,7 +48,7 @@ pre=r'''\documentclass[11pt,twoside]{article}
 \newcommand{\chap}[2]{\clearpage\thispagestyle{open}\phantomsection\pdfbookmark[0]{#1}{c#1}%
  \vbox to 87.9bp{\vfil\centering\fontsize{22}{22}\selectfont\lin #1\par\vskip0pt}\nointerlineskip
  \vskip 18.5bp{\centering\itshape\strut #2\strut\par}\vskip 34bp\noindent\ignorespaces}
-\newcommand{\brk}{\par\nopagebreak[1]\vskip 11bp plus 1bp{\centering *\hspace{1.3em}*\hspace{1.3em}*\par}\nopagebreak\vskip 11bp}
+\newcommand{\brk}{\par\nopagebreak[1]\vskip 11bp{\centering *\hspace{1.3em}*\hspace{1.3em}*\par}\nobreak\vskip 11bp\relax}
 \newenvironment{letter}{\par\vskip 8bp\leftskip=20.6bp\rightskip=20.6bp\noindent\fontsize{10.8}{14.4}\selectfont\ignorespaces}{\par\vskip 8bp}
 \begin{document}
 \begin{titlepage}\centering\thispagestyle{empty}
