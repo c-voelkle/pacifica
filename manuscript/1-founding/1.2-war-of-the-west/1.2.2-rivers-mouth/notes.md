@@ -31,3 +31,4 @@ All decisions and the words of the papers approved, with these catches worked in
 - **Voice check:** the mean sentence is 10 words against a target of 13 to 17, because more than half the chapter is talk. Left for the author's ear.
 - **Canon to tidy at the lock:** CR-114 A4 has Marcus walk out to Tlatelolco in 1847 in one place and in the winter of 1847-48 in another; the chapter has January 1848.
 - **S'Klallam reader:** none yet. The lines to be read are the fish seller's, and *the whole place was called for that*.
+- **Reading copy for G3:** https://claude.ai/artifact/R8rBPaG96SUYboRWpoTK7y (r2; every paragraph checked by hash).
