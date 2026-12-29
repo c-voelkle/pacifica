@@ -60,3 +60,4 @@ All decisions and the words of the papers approved, with these catches worked in
 - **Length:** about 1,490, 1,190 and 790 words against 1,300, 950 and 650, some 560 over in all, each at about +15 to +25 %.
 - **Voice check:** the share of sentences over forty words is about 4 % against a target of 7 to 12; the mean is in range.
 
+- **Reading copy:** https://claude.ai/artifact/X5q7XtnLY8gGU1rcgTQGxj (r2; checked by hash).
