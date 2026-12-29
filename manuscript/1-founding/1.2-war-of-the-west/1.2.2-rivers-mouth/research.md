@@ -101,7 +101,7 @@ Stage 3 of `manuscript/PROCEDURE.md`, 29 December 2026, after G2 (19:51). This f
 3. **The legislature** had sat for the first time at San Francisco on Friday the 24th [S~]. "Last week" is true on the Monday.
 4. **A drayman's money:** four hundred dollars is some months' work [G].
 5. **What a run looked like,** from the man who stood one in February 1855 [S: Sherman, *Memoirs*, ch. 5]: men in the street betting on the hour at which the doors would close; and a Frenchman, nearly crushed on his way to the counter, who got his money and then didn't want it, since the bank had it to give. He is Sherman's own and is not to be borrowed whole. It is the turn of this scene in one man.
-6. **Ralston** swam from North Beach all his life [S: Lavender, pdf 15]; quick, cheery, and at ease with stevedores [S: pdf 46]. In 1861 he had built a new house at 324 Fremont Street, on Rincon Hill [S: pdf 156]. His small daughter Edna died there in March 1862 [S: pdf 167]: *after* `the-counter`, and never hinted at.
+6. **Ralston** swam from North Beach all his life [S: Lavender, pdf 15]; quick, cheery, and at ease with stevedores [S: pdf 46]. In 1861 he had built a new house at 324 Fremont Street, on Rincon Hill [S: pdf 156]. He lost his small daughter Edna there in March 1862 [S: pdf 167]: *after* `the-counter`, and never hinted at.
 - **States:** four hundred dollars; by breakfast; four o'clock.
 
 **`the-counter`** (scene)
