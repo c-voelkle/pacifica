@@ -82,3 +82,14 @@ All decisions and the words of the papers approved, with these catches worked in
 - **The burial carried over:** the clay from Oakland in the seams of his boots, and *told as much in June, more than once*.
 - **The end:** the steamer's gun closes the chapter. *Have you had anything to eat?* is moved to just before it (it was the record's last line at G2).
 - *It's good for the rest of it*, for the pen.
+
+## Chapter 41, r1 and r2 (29 December 2026)
+
+- **`the-narrow-vote`:** told from the pinhole. The two blind readers of the Chronicler's passages each ranked it first of seven, above all the known ones (scores 10 and 9), and held throughout but for a slackening at Honolulu. It is not told again.
+- **r2, scene 1,** after Pass A, B1 and B2: the slip is on the clerk's copy, where any member could read it; what the armistice offer was (CR-068 PP3c); the guesses are marked (*I take it that he did stay in, and I have no doubt that they were rude about him*); the journal does not show that anyone *wished to know where the Protector was* (it records the vote on him, so he is "in" it); Starr King is told in a clause; the last letter is from *his godfather*, and its counsel is still not quoted.
+- **r2, `sheet-one`:** the Iowa regiments now have two dates, a *two* on the left in the fall and a *four* this spring, so that "or they will be by now" holds; Marcus had written that they were Western men and not which; the paper prints the order of battle by states, so that a missing regiment shows; the dispatch from the fleet is dated the ninth of April, and nobody remarks on it.
+- **The deeds:** that the members would know his hand from the deed to the farm is the Chronicler's marked guess; Elias keeps a hand for deeds in chapter 39.
+- **Invented:** Lathrop, who owes Sherman for a horse, and the words of the dispatch.
+- **Kept:** Elias goes down a row and finds a gap in chapter 40, and Sherman does in 41. B2 heard the likeness. It is the section's hidden spine (brief, §1), and nobody points at it.
+- **Voice check:** the Chronicler's sentences are short (mean 18 against 21 to 26), and so are Elias's, because Sherman does the talking. Left for the author's ear.
+- **Length:** about 880 and 980 words against 700 and 750.
