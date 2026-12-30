@@ -139,3 +139,10 @@ All decisions and the words of the papers approved, with these catches worked in
 - What moves Donohoe is the price Elias pays (*That's ten thousand rifles.* *Yes.*).
 - The coin lies flat on the note, and the coffee later on the decree. Nothing stands on edge.
 - *Don't bring a decree for it* replaces *Ask me for it in gold*. Gone: the threat to print names in the *Alta*.
+
+### The author's edits in the Doc (30 December 2026, 10:05 to 10:20)
+
+- *That's ten thousand rifles* / *Yes* is out: Ralston has done that sum already.
+- Donohoe signs on a condition, from the author's own draft: *If you ever print one of those at Monterey, ours goes on the next boat, decree or no decree.* Canon to keep: Pacifica printing paper money would break the Agreement.
+- Elias's reason is said aloud: *They brought it back without.*
+- Small cuts by the author: *for nobody keeps his word to the police*; the green banknote in one phrase; *Borrow what?*; *The wheels had gone quiet.*

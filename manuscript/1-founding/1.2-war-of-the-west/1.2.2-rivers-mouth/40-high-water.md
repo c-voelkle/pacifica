@@ -274,19 +274,19 @@ where: Ralston's counter, and the wharf beyond it, San Francisco
 present: CT-ELIAS, CT-RALSTON, CT-JOSEPH-DONOHOE
 mentioned: the house that is shipping, CT-PABLO-DE-LA-GUERRA
 turn: He comes with his hand on the decree, and lets ten thousand rifles go sooner than draw it, because the gold in January came back when nobody had ordered it to.
-synopsis: Twenty minutes before the gun on the steamer day of 1 March, a dray goes past Ralston's window with nine boxes of gold for London, ten thousand rifles' worth. Six houses have signed a sheet that says they will send no more. Ralston's own partner has the pen and will not use it: the street was mud twelve years ago, and New York will shut them out for good. He asks Elias whether he is going to stop the boxes. Elias undoes two buttons and takes hold of the decree, and does not answer. Ralston sees it, and has two men to win. He puts down a soldier's green Treasury note, with a twenty off the Yuba on top of it: in five years New York will come out here to borrow. Lend what, says Donohoe; in January they shut the door with three stacks left. Elias had not been told. Ralston owns to it, and says that the same people brought it back in the morning, and who told them to? Elias lays the decree on the counter, and says no. That's ten thousand rifles, says Donohoe. Yes. Donohoe signs, till the war's over and no longer, and shuts his door. The gun goes. Nobody comes out of the back room.
+synopsis: Twenty minutes before the gun on the steamer day of 1 March, a dray goes past Ralston's window with nine boxes of gold for London, ten thousand rifles' worth. Six houses have signed a sheet that says they will send no more. Ralston's own partner has the pen and will not use it: the street was mud twelve years ago, and New York will shut them out for good. He asks Elias whether he is going to stop the boxes. Elias undoes two buttons and takes hold of the decree, and does not answer. Ralston sees it, and has two men to win. He puts down a soldier's green Treasury note, with a twenty off the Yuba on top of it: in five years New York will come out here to borrow. Borrow what, says Donohoe; in January they shut the door with three stacks left. Elias had not been told. Ralston owns to it, and says that the same people brought it back in the morning, and who told them to? Elias lays the decree on the counter, and says no. Why didn't he sign it in January? They brought it back without. Then Donohoe has a condition: if Monterey ever prints a note like that one, his gold goes on the next boat. He signs, till the war's over and no longer, and shuts his door. The gun goes. Nobody comes out of the back room.
 reveals: institutions: the coast means to keep its gold and be a capital, and one partner does not believe in it
 build: Enters on the dray and the shotguns. Particulars: two buttons, and the hand that stays in the coat; the green note with the gold on top of it, and later the decree with the coffee on top of it; the mule under the planks; three stacks. Stops after the gun, on the door that nobody comes out of.
 unsaid: that the partners will part over this in 1864; that the drayman is the one who stood in front of him
 weight: scene
 target: 650
-note: *Rewritten three times (author, 30 December 2026, 08:36, 09:31 and 09:42: Elias undecided until the end, and the three stacks thrown in the fight): the fight is on the page, and what is at stake is something one can see.* No accounts, no Eugene Kelly, no Mr. Sather. L684; CR-069 P3, P4, P10, P12; the bankers who come to borrow are 1867's. *Pablo de la Guerra's twenty millions* is chapter 37's line. The Union's five-dollar demand note of 1861, green on the back, payable in coin until 30 December (*Hist.*). Nine boxes of some twenty-two thousand dollars; an Enfield at about twenty dollars. Donohoe was Eugene Kelly's partner in a San Francisco store founded in the latter part of 1849 (so 'fifty is likely; no source seen gives the day he landed); [G] the mule, though mules were lost in the mud of Montgomery Street that winter. Shipping to London breaks no law; the holdouts are not named.
+note: *Donohoe's condition (author, 30 December 2026, 10:17): if Monterey prints paper, his gold goes.* *Rewritten three times (author, 30 December 2026, 08:36, 09:31 and 09:42: Elias undecided until the end, and the three stacks thrown in the fight): the fight is on the page, and what is at stake is something one can see.* No accounts, no Eugene Kelly, no Mr. Sather. L684; CR-069 P3, P4, P10, P12; the bankers who come to borrow are 1867's. *Pablo de la Guerra's twenty millions* is chapter 37's line. The Union's five-dollar demand note of 1861, green on the back, payable in coin until 30 December (*Hist.*). Nine boxes of some twenty-two thousand dollars; an Enfield at about twenty dollars. Donohoe was Eugene Kelly's partner in a San Francisco store founded in the latter part of 1849 (so 'fifty is likely; no source seen gives the day he landed); [G] the mule, though mules were lost in the mud of Montgomery Street that winter. Shipping to London breaks no law; the holdouts are not named.
 status: reviewed
 -->
 
 The dray went by the window at a walk, with nine iron-bound boxes on it, and two men were sitting on the boxes, and each of them had a shotgun across his knees.
 
-"That's two hundred thousand dollars," said Ralston. "That's ten thousand Enfield rifles, with the bayonets."
+"Two hundred thousand dollars," said Ralston. "That's ten thousand Enfield rifles, with the bayonets."
 
 It was twenty minutes to twelve, on the first of March. At noon the British steamer would fire her gun and go, and in six weeks those boxes would be in London, to New York's credit, and it was London that had the rifles. There was no law against it. There was only a sheet on the counter, for nine houses to sign, that they would send no more until the war was over. Six had signed. The boxes were from one that wouldn't. The pen was in the hand of Ralston's own partner, Joseph Donohoe, and Donohoe had not put it to the paper.
 
@@ -294,13 +294,13 @@ It was twenty minutes to twelve, on the first of March. At noon the British stea
 
 Elias undid two buttons, and put his hand inside his coat.
 
-The decree had been wet through in January, and had dried to the shape of his ribs, and it wanted only his name. There was an officer on the wharf with six men. He could have those boxes back on the planks before the gun. And the six names would be off that sheet by dinnertime, for nobody keeps his word to the police. He could hear the wheels. He had hold of the edge.
+The decree had been wet through in January, and had dried to the shape of his ribs, and it wanted only his name. There was an officer on the wharf with six men. He could have those boxes back on the planks before the gun. And the six names would be off that sheet by dinnertime. He could hear the wheels. He had hold of the edge.
 
-Ralston had seen the buttons. He looked at the hand, and at the pen, and he went round behind the counter, quickly for so big a man, and put a banknote down in front of Donohoe. The back of it was green.
+Ralston had seen the buttons. He looked at the hand, and at the pen, and he went round behind the counter, quickly for so big a man, and put a green banknote down in front of Donohoe.
 
 "A woman brought me that yesterday. Her brother's with McClellan, and he sent it home. It's his pay. It says that the United States will give her five dollars for it, on demand, and there's nobody to demand it of! They're paying the army in that, Joe!" He slapped a twenty-dollar piece down on top of it. "And that's off the Yuba. You know where the rest of them went? Forty millions a year. I've stood on that wharf and watched it go, for eight years, and what did they ever send us back? Shirts! There isn't a brick on Wall Street that we didn't dig. And now it's staying. All but nine boxes. Put it in the shipyards, put it down the mines, lend it to him! You give me five years, and they'll come out here to borrow. *New York* will. They'll stand out there on top of your mule with their hats off."
 
-"Lend it?" said Donohoe. "Lend *what*? You had three stacks!"
+"Borrow?" said Donohoe. "Borrow *what*? You had three stacks!"
 
 One of the tellers had stopped with his hand in a drawer.
 
@@ -310,7 +310,7 @@ Elias had been on the other side of that window, with his cheek against it. He h
 
 "Three," said Ralston. He had gone red to the ears. "And I gave the steak to the porter, for I couldn't have got it down. And who was out there in the morning, Joe? The same ones! They'd had it in the house for one night, and they didn't like it. There was a drayman had four hundred dollars in his boots. Who told them to bring it back? Did you?" He had not looked round, but it was not Donohoe that he was asking. "Did *he*?"
 
-It was ten minutes to. One could not hear the wheels any more.
+It was ten minutes to. The wheels had gone quiet.
 
 "Well?" said Donohoe, to Elias.
 
@@ -318,13 +318,21 @@ Elias took his hand out of his coat, and the decree came out with it. He put it 
 
 "No," he said.
 
-"That's ten thousand rifles," said Donohoe.
+"How long have you had that?" said Donohoe.
 
-"Yes," said Elias.
+"Since January."
 
-Donohoe looked at him as he might have looked at a man who wanted money.
+"Why didn't you put your name to it?"
 
-"You're cracked," he said. "The pair of you." He bent down and signed, and he bore on it so that the nib spread. "It says till the war's over. I wrote that. And then we're a bank again, Billy, and we go back to New York. I'll hold you to it."
+"They brought it back without," said Elias.
+
+Donohoe looked at him as he might have looked at a man who wanted money. Then he looked at the green note.
+
+"New York didn't ask," he said. "They shut the door in a morning, and sent us paper. If you ever print one of those at Monterey, ours goes on the next boat, decree or no decree."
+
+"I know it will," said Elias.
+
+"You're cracked," said Donohoe. "The pair of you. It says till the war's over. I wrote that. And then we're a bank again, Billy, and we go back to New York. I'll hold you to it." He bent down and signed, and he bore on it so that the nib spread.
 
 He went into the back room, and shut the door.
 
