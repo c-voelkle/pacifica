@@ -26,7 +26,7 @@ silences = []
 frame = false
 stops_on = "The resolution's own words: with the forces of Richmond to treat, and not to fight."
 hangs_on = "L. Turner's name, misspelled, in a column of payments."
-must_survive = ["the line below New Orleans held, and Turner was paid", "the Council voted while it thought that the Texans still had Santa Fe, and they were already beaten and coming back down the river", "no Union army in the Gulf; its men went to Virginia", "Honolulu renewed, once the army had obeyed the judge about the steamer", "New Mexico is the one place where the Union can still keep the Republic and Richmond apart, and a road there cannot be blockaded", "Sherman: nobody in the valley has asked", "treat with Richmond's men, and do not fight them"]
+must_survive = ["the line below New Orleans held, and Turner was paid", "the Council voted while it thought that the Texans still had Santa Fe, and they were already beaten and coming back down the river", "no Union army in the Gulf; its men went to Virginia", "Honolulu renewed, once the army had obeyed the judge about the steamer", "New Mexico is the one place where the Union can still keep the Republic and Richmond apart, and a road there cannot be blockaded", "four reasons, numbered: the road, the Gila, the season, Texas's claim", "Sherman: nobody in the valley has asked, and it is his alone; Hawaii votes for the column", "treat with Richmond's men, and do not fight them"]
 exemplars = ["the-narrow-vote"]
 note = "L694, L696, L740, L670; CR-061 C0a; CR-115 A3.1. He knows that two papers on Mesilla were sealed in 1864 (CR-114 A7), and says nothing of them here. Of the Neutral Belt: *there*, never *our*. Sherman's objection gets its full weight, and so does the Council's reason."
 

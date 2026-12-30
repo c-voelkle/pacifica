@@ -35,7 +35,7 @@ They have Santa Fe, Albuquerque and Taos. They do not have Fort Craig, whose fla
 |---|---|---|---|---|---|
 | 1 | The bridge | Asks it. New Orleans holds, Honolulu renews, and the Council sends a column up the river | They are to treat with Richmond's men and not fight them. Sherman objects | whether anyone there wants them | **yes** |
 | 2 | The list of waters | Gets them to the river | Wells, and a season that is running | the top line, *Mesilla*, and the Texans in it | no |
-| 3 | The mill, evening to dawn | The first town they come to likes them, and asks them for a guard | Eleven words, by a man thinking of supper | a volley | no |
+| 3 | The mill, evening to dawn | The first town they come to likes them, and asks them for a guard | Ten words, by a man thinking of supper | a volley | no |
 | 4 | The yard | Their first shots on the river were at Richmond's men | Henry Pruett | whether Richmond will swallow it, and who will tell his widow | no |
 | 5 | The report from the Columbia | The other end of the war holds. If the river had been lost, the column would have been called home *(new)* | one fan | nothing has come from the Gila | **yes** (the ship) |
 | 6 | The wrong hour | Richmond swallows it. Elias lends more, and the road gets its purpose | Sherman will not carry it there. The report has a hole in it | *Who gave the word?* | **yes** (the credit) |
@@ -109,7 +109,7 @@ Caleb has 8,700 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 - He knows that Texans hold Mesilla, and that he is to treat with them. He does not think of Pruett as one of them. A saddler of fifty-one is at home in San Antonio.
 - Apache Pass is his officers' fight, and one line. It gets no joke.
 
-**3. The mill, evening to dawn.** `CR-114` A7.1 and `CR-115` A5 govern. The order is fixed: *"They've been paid for that flour. Don't let them load it."*
+**3. The mill, evening to dawn.** `CR-114` A7.1 and `CR-115` A5 govern. The order is fixed: *"That flour's been paid for. Don't let them load it."* (reworded by the author, 30 December 2026, 13:44)
 - *The strap (new, Q5).* The miller's mule has a new strap on its headstall, and Caleb, who knows harness, likes the stitching. The miller's son says that one of the Texans did it on Monday, while he waited to talk about sacks. Caleb is counting, and says that it's good work.
 - Then he asks whether the men have had their supper. The prose carries the night in a sentence.
 - *The dawn (new here).* He is up the river road with another alcalde, talking about corn. One volley, and then some single shots. He knows what a volley is. **The chapter ends as he turns the horse.**
@@ -322,6 +322,10 @@ All approved as recommended (author, 30 December 2026, 12:01). Three carry a twe
 If approved, filed at the lock: Elias's four words, and when they arrive (Q3; amends `CR-115` A6 and L734); that he asks Caleb face to face, what Caleb answers, and how the section ends (Q4; amends A10 and adds to A11); Lincoln's desk after the signature (Q9; amends A6 and `CR-068` B8); the column's recall if the Columbia had been lost (adds to A6.1); Carson's warning and the boy (Q15; adds to A9 and to `CR-066` Part E); the strap (Q5) and the requisition (Q6; adds to A5 and to `CR-114` A7.1's table); where Caleb is while Elias goes to Taos (Q7; adds to `CR-061` C12); Ericsson asks whether Turner is alive (amends A6.1); no fair copy at Taos (Q11; amends `CR-110` D-37).
 
 **Added at G2 (30 December 2026, 12:30):** what the Republic's soldiers wear from 1862: a coat of dark green wool, a wide slouch hat and the eight-pointed star on the button. On the Gila the green fades to a dusty olive. Volunteers and auxiliaries (Vallejo's lancers, Carson's companies) wear their own. New canon; no CR says anything on it.
+
+**Added at G3 (30 December 2026):**
+- *Caleb's order* is "That flour's been paid for. Don't let them load it." It amends the words in `CR-114` A7.1 and `CR-115` A5 (author, 13:44).
+- *The Council's four reasons* for the column: a road to Richmond that no navy can blockade, and four weeks long; that the Union could use the Gila against Los Angeles; the spring grass; Texas's claim to the valley. Hawaii's members vote for it, and move the entry of Sherman's objection as a courtesy (adds to `CR-061` C0a).
 
 ## 11. For Stage 3
 

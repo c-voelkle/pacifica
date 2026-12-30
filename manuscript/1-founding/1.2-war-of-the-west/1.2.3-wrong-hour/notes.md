@@ -63,3 +63,16 @@
 - **Chronicler, two blind readers:** second and third of seven, behind approved passages. Both skimmed at Honolulu, which has been cut to two sentences since.
 - **For the author:** the Apaches' spring is *the only thing on that road that they had not paid for*. New in-world words: the clause of Hawaii's act. The Texan's answer and the alcalde's river are invented.
 - Reading copy r1 (G3): https://claude.ai/artifact/P1H9EBDw4hTCTcF3i9L41b
+
+### G3 passed on chapter 42 (author, 30 December 2026, 13:46)
+
+He read r1 in the Claude Doc, with seven comments and edits of his own, all in r2. "You can go ahead and draft ch 43 after these last fixes."
+
+**What holds for every chapter still to come:**
+- *The Chronicler knows what a historian of the period would know,* and states it. He doesn't deduce a known event from a pay sheet, and doesn't say who else knows it. No guess that no paper supports.
+- *Reasons first.* When a government does something, its best reasons are on the page, in order, before the doubt.
+- *Whose view is it?* A quoted objection has one owner. "They" and "them" in one breath are one party. "The river" has a name where it could be another.
+- *No second introduction* of a person whom the reader knows well.
+- *The hidden spine stays hidden.* He cut "the only thing on that road that they had not paid for".
+- *Animals:* the miller's white cat, and the one in the oven in chapter 46. No third cat in this section.
+- *The arms:* Eyre's men have breech-loaders. No ramrods on our side.

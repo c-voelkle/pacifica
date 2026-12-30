@@ -5,7 +5,7 @@ turn = """The first shots that the column fires on the river are fired at Richmo
 canon = ["CR-115", "CR-114", "CR-061", "CR-075", "CR-063"]
 mode = "mixed"
 mode_note = "The Chronicler has the Council's words; Caleb has the road, because he never saw them as more than a paper."
-draft = "r1"
+draft = "r2"
 +++
 
 § the-resolution · chronicler · 1862-04/1862-07
@@ -27,17 +27,19 @@ status: drafted
 
 He is down as *L. Turnor, engineer, New Orleans*, and he was paid to the thirtieth of June.
 
-So the chain had held, or there would have been no New Orleans to pay him in. The sheet is in the Thalassia Archive, and I went through eleven boxes of hay and horseshoes to get to it. It is a list of the men whom the Republic was keeping that spring in another country's war, by way of a commission house. There is a river pilot on it, at four hundred dollars, and a man who bought chain, and last of all, for a hundred and eighty in gold, there is Logan Turner, whose name the clerk had never heard. The hands are not on it. They had been hired from their owners, and somebody else's paymaster paid the owners.
+The chain had held at Fort Jackson, and New Orleans was still Richmond's. The sheet is in the Thalassia Archive, and I went through eleven boxes of hay and horseshoes to get to it. It is a list of the men whom the Republic was keeping that spring in another country's war, by way of a commission house. There is a river pilot on it, at four hundred dollars, and a man who bought chain, and last of all, for a hundred and eighty in gold, there is Logan Turner, whose name the clerk had never heard. The hands are not on it. They had been hired from their owners, and somebody else's paymaster paid the owners.
 
-What the hundred and eighty dollars bought is in the papers of the Union's General Butler. He had sat since the winter on an island off the coast of Mississippi with fifteen thousand men, waiting until the navy should have opened the river and he could go up and govern New Orleans. In July the War Department wrote to him to leave a brigade there and bring the rest of them round to Virginia, where they were wanted badly. The ships that were to have taken the city for him had gone away to be mended.
+What those payments bought is in the papers of the Union's General Butler. He had sat since the winter on an island off the coast of Mississippi with fifteen thousand men, waiting until the navy should have opened the river and he could go up and govern New Orleans. In July the War Department wrote to him to leave a brigade there and bring the rest of them round to Virginia, where they were wanted badly. The ships that were to have taken the city for him had gone away to be mended.
 
 The flood committee had got its steamer back by then, and that was all that Honolulu had been waiting for. The kingdom renewed the Protectorship for a year, "the command in Oregon having complied with the order of the court", and gave no other reason.
 
-All of this was news that came in behind the column, and none of it can have been a reason for sending one. The vote for that is in the Council's minutes for the first days of April, at a sealed sitting. New Mexico was the last place where the Union could still stand between the Republic and Richmond, and if there were a road through there, no navy could blockade it. That was the whole of the argument, and it was not a stupid one. The Protector was writing to Lincoln in the same weeks, to offer him an armistice on the lines as they stood, and I suppose that he would have liked the line to stand on the river.
+All of this was news that came in behind the column, and none of it can have been a reason for sending one. The vote for that is in the Council's minutes for the first days of April, at a sealed sitting. There were four reasons, and the clerk has numbered them.
+
+New Mexico was the last place where the Union could still stand between the Republic and Richmond. Whatever passed between the two went by sea, round the Horn to a port in Mexico, and took months, and the Union's cruisers had some of it. By a road through there a letter would take four weeks, and so would gold, or medicine, and no navy could blockade it. The second reason was that a road runs both ways. If the Union beat the Texans and kept that valley, it would have the Gila in front of it, and at the other end of the Gila there was nothing to stop it short of Los Angeles. The third was the season. An army could cross that desert on the spring grass, or it could wait a year. The fourth is put very politely. Texas had claimed the whole of the valley since 1836, up to the head of the river, and there was a Texan army in it now, and the longer it sat there the harder it would be to raise the question. The Protector was writing to Lincoln in the same weeks, to offer him an armistice on the lines as they stood, and he had none yet on the Rio Grande.
 
 The last mail had said that Richmond's Texans had won a battle there, at a ford called Valverde, and were on the road to Santa Fe. They would be in it by now, and the Council wished to be on the river to meet them. But a letter from that valley was five weeks on the way. The Texans had got to Santa Fe, and had been beaten in the pass behind it the week before the vote, and had lost the wagons with their food in them. While the Council was choosing a general to go and meet them they were coming back down the river on foot, through country that they had eaten bare on the way up.
 
-Sherman inspected the army, and had no vote on where it went, and he asked to have it taken down that he was against this. Hawaii's members asked for it too, so it has a line to itself. "The valley is beyond the slope, and nobody in it has asked us to come." The slope was the country whose rivers run down to the Pacific. The Republic had been telling the world for sixteen years that it wanted that and no more, and only the summer before, in that room, eighteen of them had put up their hands to say that they would send no army east. I looked for what they answered him. In those minutes somebody always answers Sherman, and often two of them at once. The next entry is the vote.
+Sherman inspected the army, and had no vote on where it went, and he asked to have it taken down that he was against this. Hawaii's members were for the column, but only a member could move to have a thing entered, and they did it for him as a courtesy. So it stands there under his name. "The valley is beyond the slope, and nobody in it has asked us to come." The slope was the country whose rivers run down to the Pacific. The Republic had been telling the world for sixteen years that it wanted that and no more, and only the summer before, in that room, eighteen of them had put up their hands to say that they would send no army east. I looked for what they answered him. In those minutes somebody always answers Sherman, and often two of them at once. The next entry is the vote. The column was carried, with Hawaii's votes.
 
 The resolution was sent down to Caleb Vance, and it tells him in one sentence whom he is to fight. He is "to open and hold the southern road and the valley of the Rio Grande, from Paso del Norte to its head, against the armies of the United States". The clerk has put a semicolon there, and gone on: "with the forces of Richmond the commander is to treat and not to fight."
 
@@ -65,9 +67,9 @@ They had led one of each down to it to see. The hole was as big as a wagon bed, 
 
 "Mules only," said Colonel Eyre, and wrote it in a book.
 
-It was Henry Pruett who had said so first. He was a saddler from San Antonio, and he had held Caleb up on the one side, coming across the Jornada in 1841, when Elias had him on the other. In '49 he had driven two wagons out to the diggings by the Gila, and he had put down every water on it as he came to it, and what was the matter with it, and given it to Caleb at the end of the road in case it should be of use to anybody. That was thirteen years ago. It was one sheet, in pencil, and a mouse had been at it one winter, so that there was a well short of Tucson that was mostly a hole. And Pruett had been coming west. He had begun it at the Rio Grande, since anybody could get that far, and he had got to the Colorado at the bottom. Caleb was going the other way, and had to read it from the bottom up.
+It was Henry Pruett who had said so first. He had driven two wagons out to the diggings by the Gila in '49, and he had put down every water on it as he came to it, and what was the matter with it, and given it to Caleb at the end of the road in case it should be of use to anybody. That was thirteen years ago. It was one sheet, in pencil, and a mouse had been at it one winter, so that there was a well short of Tucson that was mostly a hole. And Pruett had been coming west. He had begun it at the Rio Grande, since anybody could get that far, and he had got to the Colorado at the bottom. Caleb was going the other way, and had to read it from the bottom up.
 
-They had asked him in April how he would take eighteen hundred men over the desert to the Rio Grande. He was not long back from Oregon, and he had come in to talk about a judge. He said that he wouldn't. He would take eighty animals, and the day after that he would take eighty more. That other time there had been three hundred of them went up on the Llano all together, with a brass cannon, and the ones in front drank the holes and the ones behind had the mud. He told the Council about the mud. When he was through telling them they made him a brigadier general.
+They had asked him in April how he would take eighteen hundred men over the desert to the Rio Grande. He was not long back from Oregon, and he had come in to talk about a judge. He said that he wouldn't. He would take eighty animals, and the day after that he would take eighty more. In 1841 there had been three hundred of them went up on the Llano all together, with a brass cannon, and the ones in front drank the holes and the ones behind had the mud. He told the Council about the mud. When he was through telling them they made him a brigadier general.
 
 So they had gone out from Fort Yuma in small lots, by night, and lay up in the day under whatever there was. They had new coats, dark green, and before they were a week out you could not have told them from the road. Eyre had the cavalry, and rode in front with Caleb. He had a long upper lip, and he shaved it every morning, out of what he had been given to drink. He never remarked on that, or on much. He asked how far it was, and how many, and he wrote it in the book, and you did not have to tell him a thing twice.
 
@@ -87,7 +89,7 @@ It was so much wheat to the yard. She poured it out of the dipper with her head 
 
 "Tell them to look alive," Caleb said.
 
-After that it was *no water,* and *no water,* and *bad, but it will do.* At Tucson the Texans who had been holding it for Richmond were gone, and had left a pot on. They went up through Apache Pass, where the spring comes out of the rock by the cupful, and it took a night and most of a day to get it into eighty animals. The Apaches sat up among the rocks and looked at them, and let them by, and fought the party behind. A rider came up with that. Two men had been killed, and the column had the spring. It was the only thing on that road that they had not paid for.
+After that it was *no water,* and *no water,* and *bad, but it will do.* At Tucson the Texans who had been holding it for Richmond were gone, and had left a pot on. They went up through Apache Pass, where the spring comes out of the rock by the cupful, and it took a night and most of a day to get it into eighty animals. The Apaches sat up among the rocks and looked at them, and let them by, and fought the party behind. A rider came up with that. Two men had been killed, and the column had the spring.
 
 The last one was good. *Plenty,* Pruett had put, and he had drawn a line under it, and he was a man who did not waste a pencil. *46 miles from the river, and nothing between.*
 
@@ -115,7 +117,7 @@ He took his horse down when it was his turn. Caleb held the paper up to what lig
 
 *Mesilla. There is a mill. Good flour. Ask for the son, the father is deaf.*
 
-There had been some more to the letter. The borers were bad in his mother's peaches. They were all well, he said. Caleb had gone back to that part. Then he had put it away where he kept his discharge, and he had never told Elias that he had it. He had promised Abigail something, at the mission gate, the summer that she married Pruett and went home with him.
+There had been some more to the letter. The peaches were fine and they were all well, he said. Caleb had gone back to that part. Then he had put it away where he kept his discharge, and he had never told Elias that he had it. He had promised Abigail something, at the mission gate, the summer that she married Pruett and went home with him.
 
 He would write to Pruett from the river. It would tickle him to hear how many men had been over his road, and that he was right about the mules.
 
@@ -128,10 +130,10 @@ They rode all that night, and lay up, and rode the next. When it got gray there 
 where: the mill at Mesilla, and the river road above it
 present: CT-CALEB, CT-EDWARD-EYRE, the miller (cannot hear, and beams), the miller's son (a calf's lashes), the alcalde of Mesilla (embroidered slippers), the alcalde up the river (a blanket over his nightshirt)
 mentioned: the Texan who mended the headstall
-turn: He gives an officer an order in eleven words, and hears in the morning how it was understood.
-synopsis: Caleb pays the miller in gold and counts the sacks himself. The mule at the mill has a new strap on its headstall, and he likes the stitching. One of the Texans did it on Monday, says the son, while he waited to talk about sacks. He'll be back for them with his wagons. When? He didn't say when. It's good work, says Caleb, and goes on counting. The sacks that he has paid for are stacked outside the doors, to be loaded in the morning. The Texans are camped five miles down the river, and he has sent to say that he will call on their commander at noon. The alcalde asks him for a guard on the mill. Two armies have requisitioned this town in a year, and neither has paid. It is the first place on the river that has been glad to see them. At the door he tells Eyre: "They've been paid for that flour. Don't let them load it." Then he asks whether the men have had their supper. He sleeps well. Before it is light he is up the river road with another alcalde, talking about corn, when he hears one volley, and then some single shots. He turns the horse.
+turn: He gives an officer an order in ten words, and hears in the morning how it was understood.
+synopsis: Caleb pays the miller in gold and counts the sacks himself. The mule at the mill has a new strap on its headstall, and he likes the stitching. One of the Texans did it on Monday, says the son, while he waited to talk about sacks. He'll be back for them with his wagons. When? He didn't say when. It's good work, says Caleb, and goes on counting. The sacks that he has paid for are stacked outside the doors, to be loaded in the morning. The Texans are camped five miles down the river, and he has sent to say that he will call on their commander at noon. The alcalde asks him for a guard on the mill. Two armies have requisitioned this town in a year, and neither has paid. It is the first place on the river that has been glad to see them. At the door he tells Eyre: "That flour's been paid for. Don't let them load it." Then he asks whether the men have had their supper. He sleeps well. Before it is light he is up the river road with another alcalde, talking about corn, when he hears one volley, and then some single shots. He turns the horse.
 reveals: alternate history: the town asks the column for protection, and against the Republic's own partners
-build: Enters on the miller's ten fingers, and his son folding one of them down (moved off the shout after Pass B: chapter 39 opens on a deaf man shouted at). Particulars: the ditch running full past the mill; the strap; the sacks stacked at the doors; the eleven words; an unfinished sentence about corn. Stops as he turns the horse. *Leaves open* who was hit.
+build: Enters on the miller's ten fingers, and his son folding one of them down (moved off the shout after Pass B: chapter 39 opens on a deaf man shouted at). Particulars: the ditch running full past the mill; the strap; the sacks stacked at the doors; the ten words; an unfinished sentence about corn. Stops as he turns the horse. *Leaves open* who was hit.
 unsaid: that the order can be heard in two ways
 weight: set-piece
 target: 1150
@@ -143,7 +145,7 @@ The miller held up ten fingers, and his son took hold of one of them and folded 
 
 "Nine dollars the sack," said the son to Caleb, in Spanish. Then he put his mouth to his father's ear and shouted it. "*Nine! In gold!*"
 
-The miller beamed. He had been beaming at Caleb since they came in. He was white all over, with a white cat on his shoulder, and forty years of the stones had left him as deaf as one.
+The miller beamed. He had been beaming at Caleb since they came in. He was white all over, with a white cat on his shoulder. Forty years of the stones had left him as deaf as one.
 
 Caleb counted it out onto the lid of the bin, and the miller bit one, for manners. The wheel was going, and you could feel it through your boots. The ditch came right in under the floor, running full, and everything in the place had a tremble on it, and a skin of flour. It was the new wheat. They had been two days getting here from those trees, because the river was up, and they had had to go eighteen miles north before they could get over it. He had two companies of Eyre's to eat supper in Mesilla, and the rest were strung out behind him all the way to Tucson, eighty at a time, and every one of them would come in hungry.
 
@@ -167,7 +169,7 @@ The son gave it some thought. "A Texan," he said.
 
 "It's good work," said Caleb, and he went on counting. Sixty-one. Sixty-two.
 
-The Texans had had the town for a year, and when they had got to the bottom of it they moved out. They were camped five miles down the river. Caleb had sent a man to them with his compliments, to say that he would call on their commander tomorrow at noon. They had been very polite, the man said. They had wanted to know if he had any coffee on him.
+The Texans had had the town for a year, and had got to the bottom of it, and the week before the column came in they had moved out. They were camped five miles down the river. Caleb had sent a man to them with his compliments, to say that he would call on their commander tomorrow at noon. They had been very polite, the man said. They had wanted to know if he had any coffee on him.
 
 There were women on the roofs, to look at the coats. The alcalde had come out to meet them in a black coat and a pair of slippers with roses worked on them, because his boots had gone to the Texans, and he walked beside Caleb now along the sacks and told him about the town. They had all lived on the other side once, he said. When the Americans got that side they had come over the river, to be in Mexico, and built this. Then the Americans bought it. "And this spring the river got up in the night, and went round behind us." He showed Caleb with his hand how it had gone. "So now it has put us back," said the alcalde. "One would like to know what one has done."
 
@@ -179,7 +181,7 @@ He had two papers in his coat. The one was from the Americans, for corn, and the
 
 That was reasonable. Caleb found Eyre at the doors, and told him what the son had said, about the Texan and his wagons. There was nobody else by. The swallows were going in and out over their heads, and up the street they had got the fires lit, and somebody had bought onions.
 
-"They've been paid for that flour," said Caleb. "Don't let them load it."
+"That flour's been paid for," said Caleb. "Don't let them load it."
 
 "Yes, General," said Eyre.
 
@@ -193,7 +195,7 @@ He slept, and before it was light he was four miles up the river road, on the mi
 
 "I would have to speak to her," the alcalde said. "She sleeps late. And there is the matter of the sacks, because if the sacks are to be—"
 
-It came from down the river. It was all one sound, like a load of planks let go off a wagon. Caleb had his head round before it stopped. There was nothing, for about as long as it takes to draw a ramrod, and then there was a shot by itself, and three or four more, not together, and one.
+It came from down the river. It was all one sound, like a load of planks let go off a wagon. Caleb had his head round before it stopped. There was nothing, while you might have counted three, and then there was a shot by itself, and three or four more, not together, and one.
 
 He waited. The rooster had stopped.
 
