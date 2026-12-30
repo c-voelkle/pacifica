@@ -2,7 +2,7 @@
 
 *Taos, New Mexico · 1835 to 1836*
 
-The Colonel wiped the oil off the brass compass he used for measuring maps with the end of his sash, first one point and then the other, and kept his eyes on the metal. Across the table Elias was reading out loud from a French book, the story of Theseus, and pounding on every letter. The Colonel said that his French tasted like a Missouri river, and like the gravel at the very bottom of it. Again.
+The Colonel had a brass tool with two sharp points, for measuring maps. He wiped the oil off it with the end of his sash, first one point and then the other, and kept his eyes on the metal. Across the table Elias was reading out loud from a French book, the story of Theseus, and pounding on every letter. The Colonel said that his French tasted like a Missouri river, and like the gravel at the very bottom of it. Again.
 
 The second time was no better, and the third time was louder and maybe worse. When the old man said "Again" once more, Elias shut the book on his own thumb and held it shut, though it hurt more than he had expected.
 
