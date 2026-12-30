@@ -116,6 +116,12 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - Two comments and his own edits, all in: Elias looks at the drawing on the wall before "You did", so that he has it from Ericsson's own work; the four words are bare because three desks read the mail; the first paragraph names Elias and gets him to Carquinez before the report is described.
 - **For every chapter to come:** in a scene with two men, *Elias* and not *one* ("Elias could see it in his face").
 
+### Chapter 44, r3: accepted (author, 30 December 2026, 17:41)
+
+- *Why Marcus:* "Send Stone." Richmond's generals would listen only to a man who has beaten the Union (`CR-067`: Stone, Naglee, Ord, Denver and Pico are the others). **Stone is named here for the first time;** when he takes over the staff at the end of 1862 he needs a clause.
+- *Why not before the spring:* once the rains come the roads are too deep in mud, and there is no getting it till they dry. *Victory* stays out of the speech.
+- Matamoros is "the neutral Mexican port".
+
 ### Chapter 45, Closer Than That (r1, 30 December 2026)
 
 - About 2,940 words against 2,500: the fight needed its ground. Mean sentence 12.9 against 13; short on purpose.

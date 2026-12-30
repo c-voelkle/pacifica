@@ -5,7 +5,7 @@ turn = """The Republic ties itself to Richmond a few weeks before the war change
 canon = ["CR-115", "CR-068", "CR-061", "CR-114"]
 mode = "mixed"
 mode_note = "Elias, and then eighty words from the Chronicler, because nobody at Monterey can see into that drawer."
-draft = "r2"
+draft = "r3"
 +++
 
 § the-two-fans · elias · 1862-08
@@ -94,7 +94,7 @@ The clerk went back through what he had. "Honolulu," he said. "Portland. Stockto
 <!--
 where: the Protector's office, Monterey
 present: CT-ELIAS, CT-SHERMAN, Richmond's agent (peels a pear in one ribbon)
-mentioned: CT-CALEB, CT-ABRAHAM-LINCOLN, CT-MARCUS-I
+mentioned: CT-CALEB, CT-ABRAHAM-LINCOLN, CT-MARCUS-I, Charles Stone of the General Staff
 turn: He lends Richmond more on the day that Sherman refuses to carry it, and sees the hole in Caleb's report.
 synopsis: Caleb's report is seven weeks old. There was firing at the mill at Mesilla, and it gives the losses on both sides as numbers. Caleb names every mule he ever met, and here he has named nobody. Richmond's agent comes, and peels a pear. The mail closes at four, and he has orders for Europe to send by it, on the strength of the credit, or not to send. He has heard about Mesilla. Does California mean to open the road to Texas, or to shut it? It was a mistake, says Elias, and he regrets it. Whose? says the agent. "Mine," says Elias. He doesn't know. The agent lets him see that he knows that he doesn't. He'll come back for the paper before four. There is a letter to Caleb on the desk about wheat, and at the foot of it Elias writes: *Who gave the word?* The credit goes out by Matamoros, a neutral port that the Union's navy can watch and may not close; and by next year, if the column does its work, there will be a road. Sherman won't take the mission south. He says it standing still, with his cigar out. The Republic may lend what it likes, and he will not carry it there. He asks what happens when Lincoln makes it a war about the slaves. Elias tells him, very well, why Lincoln can't do that before the spring. Sherman goes. It is ten minutes to four. Elias signs.
 reveals: economy: a government can be lent its independence, at interest, through somebody else's harbor
@@ -159,7 +159,7 @@ The peel came off. It was all in one piece, and he laid it round the edge of the
 
 When the door had shut Elias took up the letter about the wheat. He finished the sentence that he was in the middle of. He asked after Caleb's knee. Everything for the column went through the hands of the General Staff, and was opened at three desks, and he knew all three of the men, and what their wives were like. It had better be something that nobody but Caleb could make anything of. He dipped the pen. *Who gave the word?* he wrote, at the foot of it, under the wheat, and he folded it up before it was properly dry and put it in the bag with the rest.
 
-The other thing was four sheets. It lent Richmond as much again as she had had from him in the first year, in gold, and it said in plain words, for anybody to read, that whatever of it was for the war would stop on the day when both governments took an armistice. He had offered them one in April. Lincoln had not written back. There had been a circular, in the newspapers. The gold would go out by Matamoros, which was a Mexican port and a neutral one, where the Union's navy could lie off the bar and count the ships and might not close it, and by next year, if Caleb did what he had been sent to do, there would be a road. He had been through the figures until he could have sung them. They held. A government at Richmond that had shoes on kept a hundred thousand of Lincoln's men in Virginia to look at it, and the steamers that fed them, and he was getting that at six per cent.
+The other thing was four sheets. It lent Richmond as much again as she had had from him in the first year, in gold, and it said in plain words, for anybody to read, that whatever of it was for the war would stop on the day when both governments took an armistice. He had offered them one in April. Lincoln had not written back. There had been a circular, in the newspapers. The gold would go out by the neutral Mexican port of Matamoros, where the Union's navy could lie off the bar and count the ships and might not close it, and by next year, if Caleb did what he had been sent to do, there would be a road. He had been through the figures until he could have sung them. They held. A government at Richmond that had shoes on kept a hundred thousand of Lincoln's men in Virginia to look at it, and the steamers that fed them, and he was getting that at six per cent.
 
 "I'm not going," said Sherman.
 
@@ -174,6 +174,10 @@ He had not knocked. He had the note in his hand that Elias had sent across at no
 "All right."
 
 "I'd have to send Marcus."
+
+"Send Stone."
+
+"They'd thank Stone, and give him a good dinner. They'll listen to somebody who's beaten the Union, and I've only got the one."
 
 "He'll go," said Sherman. "You ask him and he'll go. He'd go down a well." He looked at the four sheets. "Can I say the other thing?"
 
@@ -191,7 +195,7 @@ He had not knocked. He had the note in his hand that Elias had sent across at no
 
 It was a fair question, and Elias had an answer to it. He had had it for a month. He got up, because he thought better on his feet, and he went to the window himself, since nobody else was using it.
 
-"He can't," he said. "I don't say that he won't want to. But look at what he's standing on. He's got four slave States that have stayed in with him. There's Maryland, and that's all round Washington. There's Kentucky, and that's the Ohio River, and he can lose that in a week. One of his generals freed them by an order in May, down in Carolina, and Lincoln took it back inside of ten days, in print, with his name to it. That was for Kentucky. That's one. Then there's an election in November, for the Congress, and Illinois is his own State, and they don't want the Negroes free in Illinois, they're afraid that they'd come there. He won't do it to his own people two months before they vote. That's two. And they've been beaten since June. A government that's been whipped all summer can't stand up and free another man's slaves. It would look as though it was calling on them to come and help. He'd want something to say it on the back of, and he hasn't got it, and by the time that he has it'll be too wet to move a gun." He turned round. "He'll come to it. I've never thought that he wouldn't. But he can't do it before the spring, and by the spring we'll have a road to Texas, and there'll be some reason in Richmond's stopping, and in his."
+"He can't," he said. "I don't say that he won't want to. But look at what he's standing on. He's got four slave States that have stayed in with him. There's Maryland, and that's all round Washington. There's Kentucky, and that's the Ohio River, and he can lose that in a week. One of his generals freed them by an order in May, down in Carolina, and Lincoln took it back inside of ten days, in print, with his name to it. That was for Kentucky. That's one. Then there's an election in November, for the Congress, and Illinois is his own State, and they don't want the Negroes free in Illinois, they're afraid that they'd come there. He won't do it to his own people two months before they vote. That's two. And they've been beaten since June. A government that's been whipped all summer can't stand up and free another man's slaves. It would look as though it was calling on them to come and help. He'd want something to say it on the back of, and he hasn't got it, and once the rains come the roads will be too deep in mud to move a gun, and there'll be no getting it till they dry." He turned round. "He'll come to it. I've never thought that he wouldn't. But he can't do it before the spring, and by the spring we'll have a road to Texas, and there'll be some reason in Richmond's stopping, and in his."
 
 He had not known, until he heard it, how well it hung together. He waited for Sherman to knock it down.
 
