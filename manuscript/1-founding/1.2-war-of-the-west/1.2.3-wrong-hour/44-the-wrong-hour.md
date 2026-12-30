@@ -5,7 +5,7 @@ turn = """The Republic ties itself to Richmond a few weeks before the war change
 canon = ["CR-115", "CR-068", "CR-061", "CR-114"]
 mode = "mixed"
 mode_note = "Elias, and then eighty words from the Chronicler, because nobody at Monterey can see into that drawer."
-draft = "r1"
+draft = "r2"
 +++
 
 § the-two-fans · elias · 1862-08
@@ -26,7 +26,7 @@ status: drafted
 
 "Again," said Ericsson. "From the coal."
 
-Elias found the place. It was Marcus's report on what the turret ship had done in June, eleven pages of it, with the pilot's name in it, and the engineer's, and the names of all the firemen. He had brought it up to Carquinez himself, by the early boat, because he had wanted to see John Ericsson read it. But to read it Ericsson would have had to sit down. He had been round the desk four times. They had finished her in the yard under that window, over the winter, and in the spring they had taken her to pieces again, and she had gone north in the holds of three steamers and been put together on the Columbia, like a bedstead, by other people.
+Elias had brought the report up to Carquinez himself, by the early boat, because he had wanted to see John Ericsson read it. But to read it Ericsson would have had to sit down. He had been round the desk four times. It was Marcus's report on what the turret ship had done in June, eleven pages of it, with the pilot's name in it, and the engineer's, and the names of all the firemen. They had finished her in the yard under that window, over the winter, and in the spring they had taken her to pieces again, and she had gone north in the holds of three steamers and been put together on the Columbia, like a bedstead, by other people.
 
 "'We had lain inside the bar for them since the Sunday, and it was now the fourth day,'" Elias read, "'and the coal was what the river has, and half of it was slate. The firemen were beaten. I found two of them with their heads up through the hatch, looking for air.'"
 
@@ -44,7 +44,7 @@ Ericsson had stopped too. He had his back to the room.
 
 "Leather!" shouted Ericsson, and he came round, with his arms up. "In the wet! In the salt! Who puts leather in a ship?"
 
-"You did," said Elias.
+Elias looked past him, at the wall. "You did," he said.
 
 Her drawing was on the wall. Ericsson went over to it, and put his face close to it, low down on the left side, and he was there for some time. "Go on," he said to the drawing.
 
@@ -157,7 +157,7 @@ He could ask.
 
 The peel came off. It was all in one piece, and he laid it round the edge of the plate and looked at it with some satisfaction, and then he ate the pear, in quarters, and wiped the knife, and got up. He would just take a turn in the plaza, he said. He would look in again before four.
 
-When the door had shut Elias took up the letter about the wheat. He finished the sentence that he was in the middle of. He asked after Caleb's knee. Everything for the column went through the hands of the General Staff, and was opened at three desks, and he knew all three of the men, and what their wives were like. He dipped the pen. *Who gave the word?* he wrote, at the foot of it, under the wheat, and he folded it up before it was properly dry and put it in the bag with the rest.
+When the door had shut Elias took up the letter about the wheat. He finished the sentence that he was in the middle of. He asked after Caleb's knee. Everything for the column went through the hands of the General Staff, and was opened at three desks, and he knew all three of the men, and what their wives were like. It had better be something that nobody but Caleb could make anything of. He dipped the pen. *Who gave the word?* he wrote, at the foot of it, under the wheat, and he folded it up before it was properly dry and put it in the bag with the rest.
 
 The other thing was four sheets. It lent Richmond as much again as she had had from him in the first year, in gold, and it said in plain words, for anybody to read, that whatever of it was for the war would stop on the day when both governments took an armistice. He had offered them one in April. Lincoln had not written back. There had been a circular, in the newspapers. The gold would go out by Matamoros, which was a Mexican port and a neutral one, where the Union's navy could lie off the bar and count the ships and might not close it, and by next year, if Caleb did what he had been sent to do, there would be a road. He had been through the figures until he could have sung them. They held. A government at Richmond that had shoes on kept a hundred thousand of Lincoln's men in Virginia to look at it, and the steamers that fed them, and he was getting that at six per cent.
 
@@ -195,7 +195,7 @@ It was a fair question, and Elias had an answer to it. He had had it for a month
 
 He had not known, until he heard it, how well it hung together. He waited for Sherman to knock it down.
 
-Sherman was still in the middle of the carpet. He had listened to every word. He was going through it, one could see it in his face, going down it the way that he had gone down Ohio.
+Sherman was still in the middle of the carpet. He had listened to every word. He was going through it, Elias could see it in his face, going down it the way that he had gone down Ohio.
 
 "That's good," he said. "I can't find the hole in it."
 
@@ -217,7 +217,7 @@ He looked round for somewhere to leave the note. He put it on the desk, next to 
 
 "No," said Elias.
 
-Sherman nodded. He went out, and he shut the door after him quite softly, for him, and one heard him go by the bench without saying anything to anybody.
+Sherman nodded. He went out, and he shut the door after him quite softly, for him, and Elias heard him go by the bench without saying anything to anybody.
 
 It was ten minutes to four. The pear was going brown, what there was of it. *There was firing here this morning at the mill.* Elias moved that sheet over to the side, and Dolores with it, and drew the other four in front of him, and read down the last one again to where there was a line ruled for him. Down in the plaza he could hear the gentleman from Richmond asking somebody how old the baby was now.
 

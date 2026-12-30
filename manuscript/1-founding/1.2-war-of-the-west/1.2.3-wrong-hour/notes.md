@@ -110,3 +110,8 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **For the lock (canon amendment):** `CR-068` G4 has Elias reading Lincoln's letter to Greeley (22 August) before he signs. By the mails of chapters 37 and 41 it can't be at Monterey by 4 September. It is off the page, and so is the second battle at Bull Run.
 
 - Reading copy r1: https://claude.ai/artifact/5vgiGzyVdRTfqKBkTDk84L
+
+### Chapter 44, r2 (author, 30 December 2026, 17:27: "you can start drafting ch 45")
+
+- Two comments and his own edits, all in: Elias looks at the drawing on the wall before "You did", so that he has it from Ericsson's own work; the four words are bare because three desks read the mail; the first paragraph names Elias and gets him to Carquinez before the report is described.
+- **For every chapter to come:** in a scene with two men, *Elias* and not *one* ("Elias could see it in his face").
