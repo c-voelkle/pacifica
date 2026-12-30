@@ -18,3 +18,18 @@
 - **Changed against canon:** the Council voted *before* it could know of Glorieta (CR-061 C0a), so the Chronicler knows it and the Council does not; most of the column's losses fell at the narrows and not with Caleb (C10); Canby's wagons are his transport, since the convoy was already taken; Elias cannot get the compact signed before 1 January, only an order and a clause.
 - **Not taken:** that the Texan said he would be back *at first light*. If Caleb knew that, he would not have ridden off, and CR-114 A7.1 (the order he does not think about) would fall. The miller's son knows that he is coming, and not when.
 - Reading copy r2 (the one to read): https://claude.ai/artifact/BK8SVRZDjiDQQQkojYrKDc
+
+### Second outside review of the records: motion, ground, armies (30 December 2026, 12:23)
+
+- **Taken:** the list anchored in two places in motion; the walk at Taos from the graves to the house to the yard; the river at Valverde; the cold in 46 and 47; the Texans' five coats; Carson's men in their blankets; Vallejo's lancers. One or two particulars a scene, by the pantry rule. The rest is Stage 3's.
+- **The climb** (for the drafter): the section goes from some 3,900 feet in July to 7,000 in December, and the page should get colder chapter by chapter. *Caleb gets it from the animals* (a horse backing off from a well, flies, ice breaking under a hoof), since `caleb.toml` gives him people and animals and not ground. Elias may have the ground.
+- **Changed:** the lava ridge and the Mesa de la Contadera are two places (L698). "Icy" and "chest-deep" for the river in October are not used until Stage 3 has them. The pack howitzers go with the other party, whom Caleb does not see.
+- **Found on the way:** no page and no CR says what a Pacifican soldier wears. Decision 8 at G2.
+
+## For Stage 3, beside the brief's list
+
+- **Dress, arms and tack, one marker each to use:** Sibley's rear guard in July 1862 (after the retreat); Canby's regulars; Carson's 1st New Mexico (what was issued, and what they wore of their own); Californio lancers of a generation after San Pasqual; Sonoran scouts; freighters.
+- **The Navajo delegation's dress** in winter 1862: from Diné sources, and to the Diné reader before a word of it is drafted. No showpiece description.
+- **Carson** at fifty-two: height, build, clothes, how he spoke.
+- **Ground and season:** the bitter wells of the Gila road; Mesilla's ditches and mountains in July; Valverde in October (the ford, its depth and cold, when the cottonwoods turn); the Rio Abajo in December; Taos and Santa Fe in snow; the room in the Palace of the Governors and its fireplace.
+- **The breech-loader** the column carries, and its rate of fire.
