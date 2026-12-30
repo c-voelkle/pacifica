@@ -174,3 +174,8 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **For the Diné reader:** a parent's death said flatly before strangers; the long look at the end, and that he had not looked at Caleb before; the aunt who asks for the girl; Cebolleta; the wet blankets; Delgadito's words that are not put into anything; and from chapter 46 the scout's word.
 - **B2 needs `--window 5`** at the end of a section of six chapters, or the first one falls out of the packet.
 - Reading copy r1: https://claude.ai/artifact/GbS7KEmaq21ERCNwdDfyUj
+
+### Chapter 47, r2: accepted (author, 30 December 2026, 23:01, "a resounding success")
+
+- They go twenty yards past the fire before Pruett's name; *quarters* and not *beds*; he cut "That was a good mule." With this all six chapters are accepted, and Stage 5 begins.
+

@@ -5,7 +5,7 @@ turn = """Elias has a road to Texas, and learns who is a widow at the end of it.
 canon = ["CR-115", "CR-061", "CR-114", "CR-116"]
 mode = "pov"
 mode_note = "Caleb for both: he hears everything twice, and then has to say something once."
-draft = "r1"
+draft = "r2"
 +++
 
 § said-twice · caleb · 1862-12
@@ -118,7 +118,7 @@ status: drafted
 
 "I think that was the hardest thing I've done this year," said Elias.
 
-He meant Taos. He had been telling Caleb about it since they came out under the porch, the snow, and Carson, and the five or six places along the wall, and how he had had to face those eleven people on the Thursday, and they had thanked him for coming. They were going across the plaza to their beds. The ruts had frozen there as hard as iron, and they went carefully, and held on to one another's sleeves at the bad places. It was the first time in more than a year that they had been by themselves.
+He meant Taos. He had been telling Caleb about it since they came out under the porch, the snow, and Carson, and the five or six places along the wall, and how he had had to face those eleven people on the Thursday, and they had thanked him for coming. They were going across the plaza to their quarters. The ruts had frozen there as hard as iron, and they went carefully, and held on to one another's sleeves at the bad places. It was the first time in more than a year that they had been by themselves.
 
 "I expect it was right," said Caleb.
 
@@ -132,8 +132,6 @@ The moon was up, and you could see everything. Some of the boys had a fire going
 
 "You told me about a mule."
 
-"That was a good mule," said Caleb.
-
 They got over a bad place. Elias let go of his sleeve.
 
 "Who gave the word?" he said. "At Mesilla."
@@ -146,7 +144,7 @@ Caleb did not say anything.
 
 They walked on. Elias looked up at the sky, and began to say something about the road, and how many days it was to El Paso.
 
-They had come as far as the fire. The boys stood up, and Caleb shook his head at them, and they sat down again.
+They had come as far as the fire. The boys stood up, and Caleb shook his head at them, and they sat down again. He went on by them, twenty yards or so, until they could not have heard him, and there he stopped.
 
 "There's one more thing," he said.
 
@@ -160,7 +158,7 @@ Elias had one foot up on the edge of a rut. He left it there.
 
 "They told me that there was an officer," said Elias.
 
-He did not say anything else for some time. He was looking at the fire. He did not say her name.
+He did not say anything else for some time. He was looking back at the fire. He did not say her name.
 
 "I'm going there anyhow," he said. "I wanted to get to San Antonio before they'd made up their minds what to do about this thing that Lincoln signs on Thursday." He stopped. "I had it all worked out," he said.
 
@@ -170,6 +168,6 @@ He did not say anything else for some time. He was looking at the fire. He did n
 
 "No," said Caleb.
 
-It had got very cold. One of the boys leaned over and put on another piece, and it caught.
+It had got very cold. Over at the fire one of the boys leaned in and put on another piece, and you could see it catch.
 
 "We'll take it to her," said Caleb. "The both of us."
