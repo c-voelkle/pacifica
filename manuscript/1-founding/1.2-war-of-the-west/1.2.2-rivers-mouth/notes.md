@@ -108,3 +108,10 @@ All decisions and the words of the papers approved, with these catches worked in
 - **Still weakest:** `the-counter`, which closes its box.
 - **The letter of 31 May** opens at *in their own house*, as in chapter 37. Its counsel is still not quoted in full.
 - **Reading copy of the whole section:** https://claude.ai/artifact/UU24z4RTdcxhzsbQ4Bcgoc (imported from the branch, 30 December 2026).
+
+## `the-counter`, rewritten (author, 30 December 2026, 08:36)
+
+- The scene had been a signing after the fight was over (pull at its end: 2 of 10). Now one holdout's gold is going past the window, the gun is twenty minutes off, and Donohoe will not sign. It opens the crack that ends in 1864 (CR-069 P4, P12).
+- **One reader:** scored it 6.5 before revision. Taken: the decree is named and explained; what Elias weighs is that a law would take the other names off the sheet; the turned key and the last scuttle are cut.
+- **Kept against the reader:** *told as much in June, more than once* (author's wording, 29 December).
+- **Gone:** how near it was in January, the steak that went to the porter, and *You haven't got a cent in the place*.
