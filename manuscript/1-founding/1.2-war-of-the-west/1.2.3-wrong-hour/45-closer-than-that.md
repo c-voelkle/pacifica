@@ -32,13 +32,15 @@ Caleb looked up the road. There was not much to it. It went off across the flat,
 
 So it did not matter a great deal where they set them.
 
-He got down. He went along the ones that were on the ground already, and tried every bung with his thumb. One of them was weeping, and he hit it with the heel of his hand. In 1841 he had come down this road the other way with a knee like a wet knot, and there was a man on a gray horse who had anybody shot who fell. He had come over the most of it on a boy's neck. In the morning they called the roll, and there was Elias under the one arm of him, and Henry Pruett under the other, holding him up so that he would be counted. They had had one canteen. He had passed it to Pruett in the dark, and Pruett had been lying there with his back to them, so as not to ask.
+He got down. He went along the ones that were on the ground already, and tried every bung with his thumb. One of them was weeping, and he hit it with the heel of his hand. In 1841 he had come down this road the other way with a knee like a wet knot, with Elias under the one arm of him, and Henry Pruett under the other, holding him up so that he would be counted.
 
 "How far apart do you want them, then?" said the teamster.
 
 "Closer than that," said Caleb.
 
-The barrels went on up the road. Two weeks after that, before it was properly light, he was on the other side of the river from them, and the other side of the fort, and he had got down to see what sort of ground they had come to in the dark, when the knee folded up under him like a camp stool. He held on to a cottonwood. Across the water there was a piece of an old wall, and he looked at that, and then he had it.
+The barrels went on up the road. Two weeks after that, once Canby had gone off up the river, Caleb took his people across it at the Texans' ford and went by the fort in the dark, with rags on the wheels. Nobody was to talk. A horse came up alongside of his, and he heard the saddle before he saw it, a California one, creaking, with silver on it somewhere. There was a serape on top of that, pulled up to the ears, for it was cold. That was Salvador Vallejo, General Vallejo's brother, who had come over the Gila in September with the second lot and three hundred lancers from home. The last good look that Caleb had had at him he was getting up off a bench, inside the gate at Sutter's, in 'forty-six, to be traded for seven Americans. They rode along. There was one light in the fort, up high, and a dog that was not sure of something.
+
+It was six miles past that, and only starting to get gray, when they got down to see what sort of ground they had come to. Don Salvador got down as if there was nothing to it. Caleb got down, and the knee folded up under him like a camp stool. He held on to a cottonwood. Across the water there was a piece of an old wall, and he looked at that, and then he had it.
 
 "I know this place," he said. "That's Valverde. I got kicked by a mule there."
 
@@ -46,9 +48,9 @@ The barrels went on up the road. Two weeks after that, before it was properly li
 
 "In 'forty-one. It belonged to the Mexican army."
 
-"Ah," said Don Salvador. He was General Vallejo's brother, and he had three hundred lancers from home, with their own saddles, in their own serapes. He considered the wall. "So did I, that year," he said. "I should like to say that we were sorry. But I knew those mules."
+"Ah," said Don Salvador. He considered the wall. "So did I, that year," he said. "I should like to say that we were sorry. But I knew those mules."
 
-That was Tuesday. By Thursday they had a ditch there, from the hill down to the last of the trees by the water, and it was a beautiful ditch. There were a thousand men in it. The half of them had only come over the Gila in September. They had gone by the fort in the night with rags on the wheels, and six miles on up the river, and dug till their hands bled. The most of them had gone to California in the first place to dig a hole and get rich, and this was the first one that anybody had been glad to see. The cottonwoods had begun to turn, a branch here and a branch there, and there was a smell of cut wood from the ones that they had dropped across the road.
+That was Tuesday. By Thursday they had a ditch there. There were a thousand men in it, and they had dug till their hands bled. The most of them had gone to California in the first place to dig a hole and get rich, and this was the first one that anybody had been glad to see. The cottonwoods had begun to turn, a branch here and a branch there, and there was a smell of cut wood from the ones that they had dropped across the road.
 
 It was all about wagons. Six hundred of Caleb's had come over the mountains and got the fort's flour for the winter, on its way down, and had dug in with it at the narrows, two days up the river. Canby had gone up there after it with thirteen hundred men and everything he had that rolled, and they had stood him off. So now he was coming home with his wagons empty, and Caleb was across his road. You could not get into that fort. Caleb had looked at it, and did not mean to try. But a fort does not go out and get its own dinner. If Canby got his wagons in, he could send them out again and haul until spring, from anywhere, and Caleb could sit down in front of him until he grew a beard. If he did not get them in, he had what was in the cellar.
 
@@ -98,7 +100,7 @@ It was over then, though it went on for a time. Canby must have seen it as soon 
 
 "They're going home," he said. "Let them go home."
 
-Not one wagon did. They had left the two guns, too. In front of the ditch there was a row of them in the grass, where they had lain down when it started, and you had to go up close to see which ones were going to get up.
+Not one wagon did. They had left the two guns, too. In front of the ditch there was a row of blue coats in the grass, where they had lain down when it started, and you had to go up close to see which ones were going to get up.
 
 The surgeon had lost the buttons off his cuffs somewhere on the Gila and did them up with horseshoe nails. He was undoing them. He had been at it since nine o'clock, under a wagon sheet, and he had got down to the ones who could wait.
 
