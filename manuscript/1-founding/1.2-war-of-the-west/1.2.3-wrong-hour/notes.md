@@ -215,3 +215,4 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 | 47 | It was the first time in more than a year that they had been by themselves. | It was the first time since the spring that they had been by themselves. | Caleb was back at Monterey that spring |
 
 - *Not taken* (accepted text, taste): cutting the mule in 46, the last sentence of 44, the riveting, the flag's explanation, the surgeon's nails, the clerk's lozenge.
+- **Reading copy for G4 (whole section, with the change list at its end):** https://claude.ai/artifact/CpwxL9ehVy5YsPhGLrhMPy
