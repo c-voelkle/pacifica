@@ -1,11 +1,11 @@
 +++
-dateline = "Monterey and the Willamette · December 1861 – January 1862"
-synopsis = """In the first week of December Elias tries three times to write to Lincoln about a friend of them both, and sends two sentences. In the same week the Willamette rises as nobody has seen it, and Caleb takes a relief steamer, which can fetch the people he can see or reach the ones on a list, and cannot do both. In January the judge orders her released. Marcus thinks the judge is right, and refuses him in his own name."""
-turn = """Marcus refuses the judge in his own name, and tells his brother only that there was some loss."""
+dateline = "Monterey and the Willamette · December 1861"
+synopsis = """In the first week of December Elias tries three times to write to Lincoln about a friend of them both, and sends two sentences without asking his Council. In the same week the Willamette rises as nobody has seen it, and Caleb takes a relief steamer, which can fetch the people he can see or reach the ones on a list, and cannot do both."""
+turn = """Each of them does a thing that he will have to answer for, and nobody knows yet what it cost."""
 canon = ["CR-068", "CR-114", "CR-059"]
 mode = "pov"
 mode_note = "Elias, then Caleb: one man with a letter and one with flour, in the same week."
-draft = "r5"
+draft = "r6"
 +++
 
 § bakers-cutting · elias · 1861-12
@@ -20,7 +20,7 @@ build: Enters on the landlord, who wants the quarter's rent, and says it too lou
 unsaid: whom he thinks the marked passage is about
 weight: scene
 target: 900
-note: CR-068 B3, B6; L654; CR-116 A4; G1 Q4, Q5. *The sheet* stays at the Council house: he thinks of it and does not take it out. One sentence of the address at most, and it is real: Stage 3 fixes the text. The page reads only the third letter: its two sentences are Stage 4's to propose. Of the first two the reader gets the beginning of a line each. *The original goes east; the copy stays* (it matters in 1863); the scene does not say why. *Baker's office:* he is "the American minister" nowhere without *Lincoln's* or *envoy* beside it, so that nobody takes him for a clergyman (author, 29 December 2026, 19:51). The man who carried his refusal east is dead, and he does not say that he sent him. Nobody remarks that Burns was Lincoln's favorite. Baker was fifty and a senator's friend; the reader last saw him with cold coffee in the anteroom (chapter 37). Stage 3: how the news came and on what day; the consul's name; which edition of Burns; Baker's regiment.
+note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* He has not asked the Council, and both legislatures vote by the summer. CR-068 B3, B6; L654; CR-116 A4; G1 Q4, Q5. *The sheet* stays at the Council house: he thinks of it and does not take it out. One sentence of the address at most, and it is real: Stage 3 fixes the text. The page reads only the third letter: its two sentences are Stage 4's to propose. Of the first two the reader gets the beginning of a line each. *The original goes east; the copy stays* (it matters in 1863); the scene does not say why. *Baker's office:* he is "the American minister" nowhere without *Lincoln's* or *envoy* beside it, so that nobody takes him for a clergyman (author, 29 December 2026, 19:51). The man who carried his refusal east is dead, and he does not say that he sent him. Nobody remarks that Burns was Lincoln's favorite. Baker was fifty and a senator's friend; the reader last saw him with cold coffee in the anteroom (chapter 37). Stage 3: how the news came and on what day; the consul's name; which edition of Burns; Baker's regiment.
 status: reviewed
 -->
 
@@ -62,7 +62,7 @@ He sat for a time with the pen in his hand. Across the plaza, behind the press i
 
 *Sir: Colonel Baker left this with me, and I believe that it was always yours. He told me that you had called a boy after him.*
 
-He signed it with his name and nothing after it. The British consul at San Francisco would put it in his bag for Lord Lyons, who was their minister at Washington, and Lord Lyons could walk across the street with it. He sealed it up with the cutting inside, and did it badly, and had to do it again.
+He signed it with his name and nothing after it. He had not asked the Council. There were two legislatures to be got through by the summer, and there would be people in both of them who could do something with a private letter to Abraham Lincoln. The British consul at San Francisco would put it in his bag for Lord Lyons, who was their minister at Washington, and Lord Lyons could walk across the street with it. He sealed it up with the cutting inside, and did it badly, and had to do it again.
 
 Mr. Pardee was still out on the bench, in the middle of the four officers, telling them about the shirts.
 
@@ -79,16 +79,16 @@ Mr. Pardee went through it, and shook hands. He got as far as the head of the st
 § the-carbine · caleb · 1861-12
 <!--
 where: the high ground at Salem, on the Willamette, and the bank below it
-present: CT-CALEB, two of his mounted police (one in somebody's shawl), the steamer's captain (a boil he can't leave alone), the woman from the relief committee (gumboots, a man's)
+present: CT-CALEB, one of his mounted police, the steamer's captain (a boil he can't leave alone), the woman from the relief committee (gumboots, a man's)
 mentioned: CT-MARCUS-I
 turn: He hears her out, half believes her, and takes the boat for the people he can see.
-synopsis: Caleb and his men have two hundred people on the high ground at Salem, and this is the third day without food. The *Onward* puts in on her way down to the farms toward Champoeg, and the woman from the committee gives them ten sacks at once. But there are people across the channel whom only the steamer can reach, and last night they were down to one fire. The captain has light and wood for the one errand or the other. The woman says that the water is still coming up below, where they have no hill, and gives Caleb the list. He reads some of it. There is no more smoke across the river. He takes the boat, quietly, and signs for her, and promises her for Saturday. They bring off twenty-nine. That night the woman will not eat.
+synopsis: Caleb and his men have two hundred people on the high ground at Salem, and this is the third day without food. The *Onward* puts in on her way down to the farms toward Champoeg, and the woman from the committee gives them ten sacks at once. But there are people across the channel whom only the steamer can reach, and last night they were down to one fire. The captain has light and wood for the one errand or the other. The woman says that the water is still coming up below, where they have no hill, and gives Caleb the list. He reads some of it. There is no more smoke across the river. He takes the boat, quietly, and signs for her, and promises her for Saturday. The woman says, to nobody, that they will be down at the water by now. The *Onward* backs off into the drift.
 reveals: character: he will not leave people he can see for people he has been told of, and knows what that may cost
-build: Enters on a child licking flour off the landing plank, where a sack has burst. Particulars: the fires across the river, five, three, one; the boy with the better eyes; the carbine on the wheelhouse sill; the woman folding her list. Stops with her picking over the wood by lantern light, and saying that she has had some.
+build: Enters on a child licking flour off the landing plank, where a sack has burst. Particulars: the fires across the river, five, three, one; the boy with the better eyes; the carbine on the wheelhouse sill; the woman folding her list. Breaks off in the current, with a whole fir coming down on them, and nobody to be seen on the far bank.
 unsaid: that he believed her
 weight: set-piece
 target: 1150
-note: *Rewritten on the author's word (29 December 2026, 21:55): a real triage and not a mistake; it overrides what follows where they differ.* CR-114 A3, A6; L670; G1 Q7. *Hist.:* the *Onward* at Salem on 3 December; the crest at Salem on the 3rd and at Champoeg on the 5th. The scene gives him two words for the day, *Tuesday* and *Thursday*, and nothing else, so that Marcus's question in the next scene can be answered. The woman tells him plainly once that the farms have been promised a boat. He hears it, and thinks of the people here. He must be right about the two hundred. *On the Jornada he learned what waiting costs* is behind it, and gets a clause at most. The flood is seen from one bank; chapter 19 has done the city. Stage 3: the boat, her size and her captain; the height of water; what the farms below were; how two hundred people were fed.
+note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Whether he reached them is learned in `some-loss`, a chapter on. *Rewritten on the author's word (29 December 2026, 21:55): a real triage and not a mistake; it overrides what follows where they differ.* CR-114 A3, A6; L670; G1 Q7. *Hist.:* the *Onward* at Salem on 3 December; the crest at Salem on the 3rd and at Champoeg on the 5th. The scene gives him two words for the day, *Tuesday* and *Thursday*, and nothing else, so that Marcus's question in the next scene can be answered. The woman tells him plainly once that the farms have been promised a boat. He hears it, and thinks of the people here. He must be right about the two hundred. *On the Jornada he learned what waiting costs* is behind it, and gets a clause at most. The flood is seen from one bank; chapter 19 has done the city. Stage 3: the boat, her size and her captain; the height of water; what the farms below were; how two hundred people were fed.
 status: reviewed
 -->
 
@@ -156,133 +156,14 @@ He got up on the deck. He had his carbine on his back, and he took it off, and a
 
 He asked for a pencil then, because a thing ought to be signed for, and he did it on the back of a bill of lading, against the wheel. *Recd. one Steamer. C. Vance.* The captain read it, and put it away in his coat, and rang down for steam.
 
-The woman was folding the list, in half, and in half, until it would not go any smaller, and she put it back in her dress. She got down off the boat in her big boots. The ten sacks were in the mud where the deckhand had thrown them, and she took hold of one end of the first of them. One of his men took the other, and she let him.
+The woman was folding the list, in half, and in half, until it would not go any smaller, and she put it back in her dress. She got down off the boat in her big boots. The ten sacks were in the mud where the deckhand had thrown them, and she stood beside them, and did not go up the hill.
 
-It took them till dark, as the captain had said. There were twenty-nine over there, and a man who had died on Wednesday. They had burned the wagon, and then they had burned the fence, and when that was gone they had sat down with their backs together and put the children in the middle. Some of them could not open their hands. Caleb carried a woman down to the boat, and she told him all the way that her husband was coming directly. He was under a quilt, with his boots standing beside him. Caleb went back for him when they had got everybody else.
+"They'll be down at the water by now," she said. She was not saying it to anybody. "They'll have gone down to listen for the whistle."
 
-There was a stove in the courthouse, and somebody had a sheet of iron off a roof, and there were women at both of them with their sleeves rolled. The bread was flat, and burnt, and it had river in it. He stood at the end by the stove and handed it out. He was wet to the skin, and he had not slept since Monday, and he had to look at his fingers to see whether they had let go. The child from the plank came by and got hers. She went round behind the stove and came by again, and he gave her that one too.
+The *Onward* backed off. The current had her at once, and swung her, and there was a knock somewhere underneath that they all felt in their feet. The wheel stopped, and went ahead. Caleb held on to the sill, beside the carbine, and looked over the river for the trees. He could see the trees. He could not see anybody under them.
 
-"Colonel," said one of his men. He had been in the canoe on Tuesday, and he had on somebody's shawl. "They've got a judge, down at Portland, for anything we do. A regular one. What are we going to tell the judge?"
+"There's one coming," he said.
 
-"There isn't one up here," said Caleb, and gave him a piece for the lady in the vestry.
+It was a whole fir, with the root on it, and it was rolling.
 
-He took the next one down to the landing himself. It was still raining. The woman had got hold of a lantern, and she was on the boat, picking over what was left of the wood, and laying the dry pieces to one side.
-
-He held it out to her.
-
-"I've had some," she said.
-
-§ some-loss · caleb · 1862-01
-<!--
-where: the command's office over a store, Portland
-present: CT-CALEB, CT-MARCUS-I, Marcus's orderly
-mentioned: CT-MATTHEW-DEADY, the woman from the relief committee, CT-KAIULANI
-turn: Marcus takes the boat on himself, and for the first time gives his brother no figure.
-synopsis: The judge has ordered the steamer released. Marcus reads the order out, and Caleb is tired and angry: the judge was dry, in Portland. The posts cannot be fed without her, and she has been carrying for the garrison for a month. Marcus asks what the committee had promised, and to whom. Some farms, Caleb says. How many people? He doesn't know. There was a list, and he did not get to the bottom of it. Marcus's own quartermaster took her on the Saturday, with the flour in her. What day was that? It was a Thursday, Caleb says. Marcus says that the judge is right, and that he would have gone across for them too. Then he writes the refusal and signs it as his own order. The ink is still wet when the orderly brings in a paper that has been a week coming down from the committee. It is a list, on a sheet that has been folded small, and somebody has been over it since in another ink. Marcus opens it, and sees the second ink, and stops. He reads on to the bottom, and folds it shut along the old folds. Caleb asks what it is. There was some loss, says Marcus. I'll see to it. Then he asks about the horses.
-reveals: character: Marcus signs for what Caleb did, and knows what it cost, and does not say
-build: Enters on Caleb watching Marcus get the judge's seal off a bill for hay. Particulars: the judge's one long sentence; the pen wiped before he signs; the list, which Caleb has seen before. Stops with Caleb telling him about the horses.
-unsaid: eleven, on a barn roof below Champoeg, two of them children
-weight: scene
-target: 1050
-plants: barn-roof
-note: *Revised with the scene before it (author, 21:55): two serious men, and both have a hand in it.* CR-114 A6; L670 (Marcus thinks the judge is right, and refuses in his own name); G1 Q6, Q8. The drafter knows the number and nobody on the page gives one. *The words are* "I'll see to it" *and not* "it's seen to" (author, 29 December 2026, 19:51): he has known it for as long as it takes to fold a paper. One room, no break. *The order of things:* he signs before the list comes, so he refuses the judge without knowing; that is kinder to him, and it leaves him nothing to undo it with. Caleb recognizes the folded sheet and does not ask. Marcus does not say *Cal* here (CR-114 A2: at Port Townsend and in 1864 only). He gives no reason for signing. The second ink is the names of the dead, and the page says only that there is a second ink. The price, Hawaii's condition, is in chapter 41 and is not foreshadowed. `barn-roof`: he means to tell him when the water is down; it is never told. Stage 3: where the command sat; how Deady would word an order; the state of the river in January.
-status: reviewed
--->
-
-Caleb watched his brother try to get the judge's seal off a bill for hay. It was red wax, as big as a dollar, and somebody had put the one down on top of the other before it was hard. Marcus had a penknife to it, and was going round the edge.
-
-"It came last night," he said. "He's got a very good hand. Not that chair. That one's got a leg gone."
-
-There was ice in the river at Portland. You could hear it going along the piles under the floor, and the store down below had a dead smell of apples. Marcus had come down from the Sound in November and left a man up there to keep an eye on Casey, and he had two rooms over the store for the whole of the Northwest. He had shelves up already. Caleb took the other chair, and did not put his boots to the stove. He had been a month in the towns up above Salem, digging out wells and burying cattle, and he had not run into a judge in any of them.
-
-"'It appearing to this court,'" Marcus read, "'that the steamer *Onward*, being then in the lawful charge of the committee for the relief of sufferers by the flood, and laden with provision for certain of them, was in December last taken out of that charge at Salem by an officer under arms, and that she has since been kept from it, and is kept from it still; it is ordered that she be given up to the said committee forthwith, or that the general commanding show by what law he holds her.'" He laid it down. "That's all one sentence," he said. "It's rather well done."
-
-"There were twenty-nine people on that bank," said Caleb. "They'd burned their wagon."
-
-"Yes. I had your letter."
-
-"Then send him that. Did he say where he was, that week? Does it say it on there?"
-
-"What had they promised them?" said Marcus. "The committee."
-
-"Who?"
-
-"It says 'certain of them.' The ones that she was laden for."
-
-"It was the farms. Down along to Champoeg."
-
-"How many people?"
-
-"I don't know," said Caleb. "There was a list."
-
-"Did you look at it?"
-
-"I read some of it. I didn't get to the bottom." He could see the top of it. "There was a man named Purcell, that had his mother with him."
-
-Marcus did not say anything to that. "What day was it?" he said.
-
-"That I took her? It was a Thursday."
-
-"Did she get down there at all, before I had her?"
-
-"She was going Saturday. I had sixty men carrying wood for her all Friday, and she was full up with it. She had her steam up." Caleb had begun to rub his knee. "And your quartermaster came aboard, before it was light. You had four posts out of flour, and nothing else on the river that would float. I told him who she was for. He said that he had it in writing. I thought that you'd sent him."
-
-"I did send him," said Marcus. "What was in her?"
-
-"The flour was. What there was left. It was fifty sacks." It did not sound any better out loud. "They said that they'd hunt up something else that would float. The committee did."
-
-"I've had her up to Corvallis twice for oats," said Marcus. He looked at the order for a while longer. "Well, he's right, you know."
-
-"Who is?"
-
-"Judge Deady."
-
-"Right?" said Caleb. He had got up. "He was in *Portland*."
-
-"He'd have had to be somewhere. They had her in trust for somebody, and we took her, both of us, and nobody asked. If one of my captains did it I'd have his sword."
-
-"What would you have done?"
-
-Marcus thought about it. He gave it as long as he would have given a question about hay.
-
-"I'd have gone across for them," he said. "And he'd be right." He pulled over a clean sheet. "I can't feed the garrison at Vancouver without her till the ice is out. And I won't have you up in front of him. You'd tell him about it."
-
-He wrote it without stopping. It took four lines. Then he turned it round on the table so that Caleb could see.
-
-*The steamer was taken for the public service and will be kept while the service requires it. She was taken by my order. M. Vance, Brig. Genl. Comdg.*
-
-"That says it was your order," said Caleb.
-
-"It's my command."
-
-"I took her. I signed for her. He'll have the paper, with my name to it."
-
-"Then he'll see that you're very obedient," said Marcus.
-
-"It wasn't you that did it."
-
-"It's shorter this way." He laid down the pen. "There'd have to be another page."
-
-Caleb thought that there was something the matter with that. He had come up the stairs with a good deal to say. He had gone over that Thursday on most nights since. He sat down again, and he was going to begin on it, and the orderly from the island put his head in. He had a paper for the general. It had been a week coming down, he said, on account of the ice, and it was from those committee people at Salem.
-
-The ink on the other was still wet, and Marcus moved it to one side with one finger before he took it. It was not in an envelope. It had been folded in half, and in half, until it would not go any smaller, and it had got soft at the corners, and Caleb knew it. He had last had it in his hand, in the rain.
-
-Marcus opened it out. It was in pencil, a long row of names down the one side, and beside the lower ones somebody had since made a mark in ink.
-
-He had begun at the top, as he always did. Halfway down his finger stopped. He went on to the bottom, and then he folded it up again. He did it along the folds that were there, one after another, and pressed the last one down with his thumb.
-
-"What is it?" said Caleb.
-
-"There was some loss," said Marcus. "I'll see to it."
-
-The ice went by underneath. Caleb waited for the number. In October he had had to ask him three times, but he had got it.
-
-Marcus put the paper in the drawer.
-
-"How are the horses?" he said.
-
-"They're all right," said Caleb.
-
-"Did they get the hay?"
-
-"They got it. It was good hay." He looked at the drawer. Then he told him about the horses. There was a gray that had been coughing, and he told him about the gray.
+"I see it," said the captain.

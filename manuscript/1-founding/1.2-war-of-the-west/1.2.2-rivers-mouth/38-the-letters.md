@@ -21,7 +21,7 @@ unsaid: that the name read out at mess was never Caleb's: he knows who fired at 
 weight: set-piece
 target: 2000
 plants: the-slip
-note: CR-114 A2 to A5; L666, L668; G1 Q6, Q9, Q10. *Order:* the boy, the things, the men (three questions), the letters, the yard, the barrow, half the letters. The voice from the barrow is one line, *There's the renegade!*, with no explanation (chapter 21). Marcus says *Cal* once, in the dark, over the yard. The dead are forty-three of some nine hundred landed; about a hundred and twenty wounded or taken (MODEL). The five sailors sent home from Vancouver are half a clause. *The fish man* tells it before Caleb goes in, and Marcus gives it himself among his reasons, for the howitzers, in one clause: he has been shown it since. Caleb doesn't say that he has heard it. He is Klallam, unnamed, four lines at most, and needs a S'Klallam reader. *The saddle* is proposed: made by the regiment's saddler, for a boy of three, who will grow into it. `the-slip`: he will not have a form printed; in 1864 there is a drawer of them. Stage 3: Point Wilson's tide, the portage, the post; what a net shed was there in 1861; the yard at Tlatelolco (chapter 6 gives no measure; it is CR-114 A4's).
+note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Plants the renewal: the report goes to the legislatures in May. CR-114 A2 to A5; L666, L668; G1 Q6, Q9, Q10. *Order:* the boy, the things, the men (three questions), the letters, the yard, the barrow, half the letters. The voice from the barrow is one line, *There's the renegade!*, with no explanation (chapter 21). Marcus says *Cal* once, in the dark, over the yard. The dead are forty-three of some nine hundred landed; about a hundred and twenty wounded or taken (MODEL). The five sailors sent home from Vancouver are half a clause. *The fish man* tells it before Caleb goes in, and Marcus gives it himself among his reasons, for the howitzers, in one clause: he has been shown it since. Caleb doesn't say that he has heard it. He is Klallam, unnamed, four lines at most, and needs a S'Klallam reader. *The saddle* is proposed: made by the regiment's saddler, for a boy of three, who will grow into it. `the-slip`: he will not have a form printed; in 1864 there is a drawer of them. Stage 3: Point Wilson's tide, the portage, the post; what a net shed was there in 1861; the yard at Tlatelolco (chapter 6 gives no measure; it is CR-114 A4's).
 status: reviewed
 -->
 
@@ -69,7 +69,11 @@ Caleb hung the salmon on the nail. He thought of Daniel on the floor at home, in
 
 "Is that a fact," said Caleb. He had had it already, in the sand.
 
-"I put eight thousand men ashore at Veracruz. I didn't, General Scott did, I had two of the boats. We were all on the beach by ten at night, and nobody had so much as got his cartridges wet. I've thought about that. Nobody was shooting at us at Veracruz." He wiped the pen, though it was clean. "I told the Council that Casey would stop at Steilacoom and mind his stores. I believe I said that it was what I'd do. He came up in September with everything he had. I was at Vancouver, being congratulated."
+"I put eight thousand men ashore at Veracruz. I didn't, General Scott did, I had two of the boats. We were all on the beach by ten at night, and nobody had so much as got his cartridges wet. I've thought about that. Nobody was shooting at us at Veracruz." He wiped the pen, though it was clean. "I told the Council that Casey would stop at Steilacoom and mind his stores. I believe I said that it was what I'd do. He came up in September with everything he had. I was at Vancouver, being congratulated. There's to be a report. General Sherman's coming up to write it, and it goes to the legislatures. They'll have it on their desks in May, when they come to say whether they'll have Elias another year."
+
+"Will they?"
+
+"I'd have said so in September," said Marcus.
 
 "And the men?" said Caleb.
 
