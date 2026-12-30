@@ -94,9 +94,10 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 
 ### Chapter 43, r3 (author, 30 December 2026, 15:21): why the volley was fired
 
-- The mill guard is thirty-five men, not two companies. Half light; dust-colored coats that nobody would know. Eyre puts up his hand and hails twice; two men take hold of the sacks; the riders in back are getting their rifles up. Then he gives the word.
+- The mill guard is thirty-five men, not two companies. Dust-colored coats that nobody would know. Eyre puts up his hand and hails twice; two men take hold of the sacks; the riders in back are getting their rifles up. Then he gives the word.
 - **Eyre fires first, and nobody has fired before him.** Every later telling keeps that (1.2.4, and the return of 1864).
 - *Kept from canon* (`CR-105` A9): Pruett rides out ahead of his wagons and gets down at the doors.
+- **Chapter 43 is accepted (author, 17:04).** He cut "It was about half light": Caleb knows how light it was. *For every report:* nobody tells a man what he already knows for the reader's sake.
 
 ### Chapter 44, The Wrong Hour (r1, 30 December 2026)
 
