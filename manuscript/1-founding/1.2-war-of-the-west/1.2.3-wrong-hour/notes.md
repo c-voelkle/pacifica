@@ -173,3 +173,4 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **New, for the author:** why the list goes into English (Barboncito's own wish, since nobody at the table needs it); *whoever sent him* (a small extension of `CR-061` N2); Elias tells Caleb that he took the blame with Richmond's man; "They told me that there was an officer."
 - **For the Diné reader:** a parent's death said flatly before strangers; the long look at the end, and that he had not looked at Caleb before; the aunt who asks for the girl; Cebolleta; the wet blankets; Delgadito's words that are not put into anything; and from chapter 46 the scout's word.
 - **B2 needs `--window 5`** at the end of a section of six chapters, or the first one falls out of the packet.
+- Reading copy r1: https://claude.ai/artifact/GbS7KEmaq21ERCNwdDfyUj
