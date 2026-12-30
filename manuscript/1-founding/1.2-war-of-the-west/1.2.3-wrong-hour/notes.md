@@ -76,3 +76,13 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - *The hidden spine stays hidden.* He cut "the only thing on that road that they had not paid for".
 - *Animals:* the miller's white cat, and the one in the oven in chapter 46. No third cat in this section.
 - *The arms:* Eyre's men have breech-loaders. No ramrods on our side.
+
+### Chapter 43, The Yard (r1, 30 December 2026)
+
+- About 1,600 words against a target of 1,450. Checks clean; Caleb's mean sentence is short here (about 12), which suits the scene.
+- **Pass A.** Taken: Eyre's men stand across the road above the doors, so that a wagon can get to the doors and a ball can get to the sack; the camp is being struck and can be seen from the roof (nobody could have ridden there and back); more than one spade; the coat has a wound in it; Abigail's paragraph cut from a summary to a stove and a breakfast; Eyre's look said once; *He had shaved* cut.
+- **Pass B1.** Taken: Abigail by name; *the requisition* so that it isn't taken for Eyre's report; the rank; the folding of papers along their folds, which had become a formula (chapters 39 and 40); too many *somebody*s.
+- **Pass B2.** Taken: the strap is on the mule and nobody says anything about it; the son's line stops at *To my father*; the miller is on the page and has not heard any of it. It knew Pruett by the finger, and was moved most by *He had it in his hat*.
+- **New, for the author:** what Pruett was shouting. Canon has him ride out to talk; Eyre can't hear him for the wheels; the miller's son could.
+- **For 1.2.4 (CR-115 A13):** the folded paper that Caleb lays beside the road-book is *worn through at the creases* in canon, and on the page it has a hole that a mouse made (chapter 42). The page governs.
+- Reading copy r1: https://claude.ai/artifact/YXiGXqmBb6EdAF2AKN9SGk
