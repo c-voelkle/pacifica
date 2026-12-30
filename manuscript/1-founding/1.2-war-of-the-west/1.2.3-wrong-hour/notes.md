@@ -225,3 +225,4 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **OPEN, not holding the lock: the Diné reader** for Barboncito's scene (chapter 47, `said-twice`) and the scout's word (chapter 46, `the-ovens`). A change that the reader asks for reopens those two scenes only.
 - **For the author's one read:** the summaries of 1.2.3 and of I-5 (which was missing), and the ledger through chapter 47. A fresh reader checked them against the prose; about twenty-five slips corrected, most of them facts that I had from canon and the page doesn't state.
 - **The canon amendment** is `CR-115-R1`; it is integrated on his word, and `CR-114-R1` (1.2.2) is waiting too.
+- **`CR-115-R1` r2** after a fresh review: two new decisions for the author, `D-1` (the credit is six per cent in gold on the page, five in goods in the workbook) and `D-2` (Elias now knows of the village before he rides through it in January; for the brief of 1.2.4).
