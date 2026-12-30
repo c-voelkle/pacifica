@@ -137,3 +137,15 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 
 - His edits and two comments are in: a shorter 1841; "But they fed the mules" (the joke has to land without an apology in it); "the men in the ditch opened fire, and they did not stop" (no idiom that has to be puzzled out in a fight); blue coats in the grass.
 - *Don Salvador is beside Caleb in the dark before he speaks,* with a half-clause back to Sutter's gate. **For every chapter to come:** introduce a man before his joke and not in the middle of it.
+
+### Chapter 46, The Church Door (r1, 30 December 2026)
+
+- `the-ovens` about 1,310 words against 900, after cuts: the seed, the pot and the aprons are all needed. `the-graves` about 1,700 against 1,450. The mean sentence is short in both (talk).
+- **Pass A.** Taken: the price list has hung there a month (Canby held that river until October); the article covers the whole rising and its making, and not January at Taos alone; only one of the *judges* could read the letter; both judges are alive; the meeting of 1846 was over the ashes of a camp, before the war; Carson tells him only what the letter of 1847 left out; no second paper is announced; the horses are put in for the night; no speech about prices; the dogs are cut (chapter 2 has them); how it will look in the newspapers is cut.
+- *Not taken:* cutting "But they have received it." The test reader's strongest line. For the author.
+- **Pass B1.** Taken: Elias's letter about seed; whose families, and what they ask; why he is in New Mexico; how Carson came through the lines; whose house it is.
+- **Pass B2.** Understood the girl, the book and the article's last sentence beside *Who gave the word?* without help. Wants Elias and Caleb in one room.
+- **New, for the author:** the woman who told them where to look, and the man with the lance who shoes Carson's horse; eleven petitioners; two captains from Los Angeles; the wording of the article.
+- **The scout's word** is not given (*It was not Spanish*), so it can wait for the Diné reader. Whether a Sonoran would know one is a question for the same reader.
+- **For the lock:** `CR-061` K8 has Taos before Santa Fe; the storyline (L707) and the page have Santa Fe first.
+- *For 47:* the Navajo have been "coming in" since the middle of December, and are heard on the 30th: a clause for the wait. Elias meets the eleven families on Thursday the 18th, off the page.
