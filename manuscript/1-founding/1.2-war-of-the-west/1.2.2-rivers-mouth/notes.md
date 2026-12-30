@@ -154,3 +154,12 @@ All decisions and the words of the papers approved, with these catches worked in
 - **They saw it coming.** The mission of late 1861 is named: *I told you in the fall*, and *We sent them Turner.* The last page of the section now hands the reader to I-5 by name.
 - New: with New Orleans gone, Farragut could be spared for the Pacific.
 - One cold reader: 8 of 10, coherent, quick. Three points taken (who was there is printed by states; the Ninth and Tenth accounted for; the river's use to Pacifica).
+
+**30 December 2026, 10:50, SECTION LOCKED (G4).** The author: *"Ok this is much better. I would say the section stands."* The four chapters are locked as they stand in the Doc.
+
+- **Last blind reader, over the whole section:** no fault that must be fixed; ready to lock. Four small slips corrected at the lock, in the Doc and here: Elias told the Council that the house *had held* (he had seen for himself that it was in danger); the list is a *long row of names* (it ran over the fold and on to the other side); Vallejo had known him *for seventeen years* (since 1845, chapter 9); Doña Martina is *beyond Pico*.
+- **Left as they are,** though noticed: a finger that stops on a list in three scenes; paper worn by folding; whether his answer to the boy is ever given; the pale-eyed man is not placed.
+- **For the author's one read:** the readers' summary (`manuscript/review/memory/digest/1.2.2-rivers-mouth.md`) and the ledger.
+- **The canon amendment** is `CR-114-R1`, PROPOSED; it is integrated on his word.
+- **Open, not holding the lock:** a S'Klallam reader for the fish seller's lines and Kah Tai; whether Donohoe was in the city by 1850 (his firm was founded there late in 1849); the date and the paces of the yard at Tlatelolco (`CR-114` A4).
+- **Next:** 1.2.3, with the live-question rule on trial.

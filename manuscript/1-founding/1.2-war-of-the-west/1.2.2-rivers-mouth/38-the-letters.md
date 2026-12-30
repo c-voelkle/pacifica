@@ -6,6 +6,7 @@ canon = ["CR-114", "CR-059", "CR-091"]
 mode = "pov"
 mode_note = "Caleb throughout: he is the one who has to ask."
 draft = "r3"
+locked = 2026-12-30
 +++
 
 § the-letters · caleb · 1861-10
@@ -22,7 +23,7 @@ weight: set-piece
 target: 2000
 plants: the-slip
 note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Plants the renewal: the report goes to the legislatures in May. CR-114 A2 to A5; L666, L668; G1 Q6, Q9, Q10. *Order:* the boy, the things, the men (three questions), the letters, the yard, the barrow, half the letters. The voice from the barrow is one line, *There's the renegade!*, with no explanation (chapter 21). Marcus says *Cal* once, in the dark, over the yard. The dead are forty-three of some nine hundred landed; about a hundred and twenty wounded or taken (MODEL). The five sailors sent home from Vancouver are half a clause. *The fish man* tells it before Caleb goes in, and Marcus gives it himself among his reasons, for the howitzers, in one clause: he has been shown it since. Caleb doesn't say that he has heard it. He is Klallam, unnamed, four lines at most, and needs a S'Klallam reader. *The saddle* is proposed: made by the regiment's saddler, for a boy of three, who will grow into it. `the-slip`: he will not have a form printed; in 1864 there is a drawer of them. Stage 3: Point Wilson's tide, the portage, the post; what a net shed was there in 1861; the yard at Tlatelolco (chapter 6 gives no measure; it is CR-114 A4's).
-status: reviewed
+status: locked
 -->
 
 "Round?" said the man with the fish, and he took the pipe out of his mouth to laugh. Caleb had not seen any fire in it since he came up the beach.

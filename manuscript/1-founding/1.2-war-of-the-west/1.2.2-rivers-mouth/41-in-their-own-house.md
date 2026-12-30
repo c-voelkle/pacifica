@@ -5,6 +5,7 @@ turn = """He has kept the office without going to ask for it, and a cost he had 
 canon = ["CR-075", "CR-114", "CR-116", "CR-064", "CR-059"]
 mode = "mixed"
 mode_note = "The Chronicler has the vote, because Elias was not there; Elias has the sheet."
+locked = 2026-12-30
 +++
 
 § the-narrow-vote · chronicler · 1862-05
@@ -22,7 +23,7 @@ weight: scene
 target: 700
 plants: whose-hand
 note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* The count is held to the end. Hawaii's vote is left open here, and the opening bridge of 1.2.3 pays it (author, 08:45). Forensic. L738, L670; CR-075 E10; CR-114 A8; CR-116 A7; G1 Q13. *What carried it* is one sentence: the convention that Washington would reopen, the Oregon account, the houses' word, the offer of an armistice still at sea. *Starr King* is one sentence: he preached against the war that Sunday to a full church, and nobody stopped him. *Hawaii* is one sentence: it has still to vote, and wants something first, to do with a judge and a boat. The Chronicler says that the slip was honest and that it cost votes, and puts nothing beside the letter but its date. The margin is approved at G2 (it closes CR-075 E10.3's OPEN). The Council appointed him on 1 June 1861. *The seal:* the evenings of June were sealed at the end of `the-objects`; half a clause (approved at G2). *Not the method of `the-bankrupt`:* he opens on the pinhole, and the journal's silence about the Protector is one sentence.
-status: reviewed
+status: locked
 -->
 
 There is a hole at the head of the first page, with a ring of rust round it. The pin has gone. It went through a slip of paper first, and the slip is still there, held on by a spot of rust the size of a lentil.
@@ -37,7 +38,7 @@ Vallejo did what could be done with a speech. If they stood down now, he told th
 
 Nobody in the journal asks where the Protector was. I had taken it myself that he was at Monterey, with a war to run. But there was a new hotel that spring on Montgomery Street, the Russ House, and its register has survived, and on the page for Friday, the second of May, a guest has put himself down as *E. Thorne, Monterey*. It is the hand on the slip. From there to the Merchants' Exchange is a walk of five minutes.
 
-He had been told to stay in. The note is with his papers, and it was written on the Saturday, by Vallejo. "If you come, they will say that they were watched. Stay in, and let them be rude about you in comfort." Vallejo had known him for almost twenty years, and was fond of him, and he had the votes to find. A man who commands the army does not look, among the spectators, like someone who has come to ask for something. I take it that he did stay in.
+He had been told to stay in. The note is with his papers, and it was written on the Saturday, by Vallejo. "If you come, they will say that they were watched. Stay in, and let them be rude about you in comfort." Vallejo had known him for seventeen years, and was fond of him, and he had the votes to find. A man who commands the army does not look, among the spectators, like someone who has come to ask for something. I take it that he did stay in.
 
 There is one other letter among them, and nothing that Elias wrote that week mentions it. It is from his godfather, at San Pablo, in a hand that had got very large. It has been folded so often in the one place that it opens at the words *in their own house*. It is dated the thirty-first of May, 1861.
 
@@ -56,7 +57,7 @@ unsaid: that the paper is a month old, and what happened at the river has alread
 weight: scene
 target: 750
 note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Sherman runs hot, goes still at the number he does not say, and escapes into the map (author). *Revised (author, 30 December 2026, 10:39):* he works out by himself where the regiments are, and nobody shows him; his lines are taken again from the version before the re-cut; the danger to the river was seen in the fall of 1861, and Turner's mission was the answer to it (CR-063 N1, CR-113 A8), so he does not discover it here. *Hist.:* the 9th Iowa was at Pea Ridge and the 10th at New Madrid and Island Number Ten, so *off in Missouri* will do for both. L732, L740; CR-116 A3, A8; CR-064; the author's ending, 29 December 2026 (19:11). *The end is binding:* I-5 lost its paragraph on the river for it, and turns the page back to April. The passage at New Orleans failed between 20 and 24 April; the mail that tells it is still at sea, which fixes the day to about the 20th. Neither man says that the news is old. *In our history it was Sherman's own division at the church, and he did not see it* (*Hist.*): never pointed at, by him or by the narration. The sheet is not explained and not described again. Seven other Iowa regiments were at Shiloh (*Hist.*), so he must miss four numbers and not the state. The numbers are canon's (L672: the 11th and 13th, *followed by* the 15th and 16th) and stay. *Hist.:* the 15th and 16th were not mustered in until February and March 1862, so nobody may say that all four came before the winter. The Calculation Office's paper (chapter 36) said what *could* be landed by then, and named none; two went in the autumn, and two are only now arriving. Nobody says that the war is being won. Sherman asks nothing about the vote; Elias may have the year in his pocket in half a clause. Stage 3: the mail's days in April and May; the order of battle as printed; what the papers had about the river by the third week of April.
-status: reviewed
+status: locked
 -->
 
 "They were camped at a church," said Sherman. "That's what I can't get over. They put their tents up all round it, as if it was a revival, and there's forty thousand Rebels in the woods, and nobody dug a hole!"
