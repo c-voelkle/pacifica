@@ -98,7 +98,7 @@ All decisions and the words of the papers approved, with these catches worked in
 ## The re-cut (author, 30 December 2026, 08:04; branch `manuscript/1.2.2-recut`)
 
 - **Why:** read together, every scene opened a problem and solved it within some 2,000 words, so that nothing was still burning across a page break. The review the author sent calls it *a metronome of closed boxes*.
-- **One live question from October to May:** will the Protectorship be renewed? Marcus names it in chapter 38; Elias's private letter to Lincoln risks it; Alvarado would have found the votes; the crowd at Ralston's shouts it; the boat touches Honolulu; the count is held to the Chronicler's last line; Honolulu is still open when the section ends. **1.2.5 has to pay Hawaii's vote.**
+- **One live question from October to May:** will the Protectorship be renewed? Marcus names it in chapter 38; Elias's private letter to Lincoln risks it; Alvarado would have found the votes; the crowd at Ralston's shouts it; the boat touches Honolulu; the count is held to the Chronicler's last line; Honolulu is still open when the section ends. **The opening bridge of 1.2.3 pays Hawaii's vote** (`CR-115` A3.1).
 - **Moved:** `some-loss` from chapter 39 to the end of 40, after the burial and the bank; `the-counter` from 40 to the head of 41. Chapter 40 is now *High Water*. No chapter number changes.
 - **Cut:** the crossing, the courthouse and *I've had some*; the four-o'clock ending, the whistling teller, the bottle, the woman with the apron and the drayman's second joke; the Honolulu result; the banks and the Oregon accounts in Vallejo's speech.
 - **`the-run` rewritten:** the door that will not open, the rumor, the man who half knows him, the boy calling his name, the judge's order and the packet for Honolulu, one scuttle. It breaks off at eleven in the morning.
@@ -115,3 +115,9 @@ All decisions and the words of the papers approved, with these catches worked in
 - **One reader:** scored it 6.5 before revision. Taken: the decree is named and explained; what Elias weighs is that a law would take the other names off the sheet; the turned key and the last scuttle are cut.
 - **Kept against the reader:** *told as much in June, more than once* (author's wording, 29 December).
 - **Gone:** how near it was in January, the steak that went to the porter, and *You haven't got a cent in the place*.
+
+## The re-cut adopted (author, 30 December 2026, 08:45)
+
+- "I want to keep the re-cut. It's a massive upgrade." It is now the section's version; the branch is merged into `manuscript/1.2.2-brief`.
+- **Taken, all:** the votes in May go from the deathbed to Vallejo on the boards (*I do not know who is to talk to the river counties*); the letter to Lincoln is *not a paper to have read out in an assembly in May*; the carriage door no longer sticks; *a fellow named McArthur*; the record of `the-narrow-vote` no longer cites Hawaii's act.
+- **Hawaii** is settled in the bridge that opens 1.2.3, in two sentences, and not in 1.2.5.

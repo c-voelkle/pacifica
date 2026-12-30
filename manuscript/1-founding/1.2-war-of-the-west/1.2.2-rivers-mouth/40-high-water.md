@@ -19,7 +19,7 @@ build: Enters on the coffin being handed up out of a boat, and somebody saying *
 unsaid: that there is nobody now to answer
 weight: scene
 target: 1300
-note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Vallejo wanted him for the votes in May. The two ends stand as they were. L662, L1064; CR-112 D-44; CR-116 A5; G1. *His arithmetic leaves him here:* no figure but the six. He has meant to write to San Pablo since June, and one clause says so; the letter itself is at Monterey (amends CR-116 A5, which has it in his coat: there is a decree in his coat in the next scene). He knows that there were seven, because the page of June had the youngest on the mare, and the page must let the reader follow that. *Martina* is his godmother: at San Carlos her hand was on his shoulder and she pressed his fingers, hard and briefly (chapter 9). Now she does not come across to him. She never tells him who forbade it (L1064), and Vallejo is the one who does. Vallejo had taken it since July that he knew. *He knew that too* is the end of the talk. Pico says hardly a word. Castro has been dead two years, one clause. A third of the godchildren are men whose own notes were protested in 1855 (L662); one clause, or left out. Stage 3: the burial's day; where at Oakland one was buried in June 1861 (the Catholic cemetery is said to date from 1863); the children's names and ages; Martina's age; the state of the roads.
+note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Vallejo names May on the boards, in his own voice, and not at the deathbed (author, 08:45). L662, L1064; CR-112 D-44; CR-116 A5; G1. *His arithmetic leaves him here:* no figure but the six. He has meant to write to San Pablo since June, and one clause says so; the letter itself is at Monterey (amends CR-116 A5, which has it in his coat: there is a decree in his coat in the next scene). He knows that there were seven, because the page of June had the youngest on the mare, and the page must let the reader follow that. *Martina* is his godmother: at San Carlos her hand was on his shoulder and she pressed his fingers, hard and briefly (chapter 9). Now she does not come across to him. She never tells him who forbade it (L1064), and Vallejo is the one who does. Vallejo had taken it since July that he knew. *He knew that too* is the end of the talk. Pico says hardly a word. Castro has been dead two years, one clause. A third of the godchildren are men whose own notes were protested in 1855 (L662); one clause, or left out. Stage 3: the burial's day; where at Oakland one was buried in June 1861 (the Catholic cemetery is said to date from 1863); the children's names and ages; Martina's age; the state of the roads.
 status: reviewed
 -->
 
@@ -67,11 +67,15 @@ They were going down to the carriages, along some boards that had been laid for 
 
 The water was running down inside Elias's collar.
 
-"There is another thing, and I would rather that you had it from me. You will be thinking that a letter has gone astray. There was no letter. He was in his bed from the beginning of December, and we all knew what it was, and nobody sent for you, because he had forbidden it. He had us in one at a time and made us say it back to him. I told him that I could not find you the votes in May without him, and he said that he had written to you how it was to be done. He said that you had a war, and that one does not ask a man to get up and leave a war."
+"Now we have May to get through without him," said Vallejo, "and I do not know who is to talk to the river counties."
+
+The boards came to an end, and there was mud.
+
+"There is another thing, and I would rather that you had it from me. You will be thinking that a letter has gone astray. There was no letter. He was in his bed from the beginning of December, and we all knew what it was, and nobody sent for you, because he had forbidden it. He had us in one at a time and made us say it back to him. He said that you had a war, and that one does not ask a man to get up and leave a war."
 
 "I would have come," said Elias.
 
-They had got to the carriages. The door had swollen with the wet, and Vallejo had to put his boot against the step and pull, and it came open all at once, and let out a smell of wet leather.
+They had got to the carriages. Vallejo opened the door, and it let out a smell of wet leather.
 
 "He knew that too," said Vallejo, and held it for him.
 

@@ -62,7 +62,7 @@ He sat for a time with the pen in his hand. Across the plaza, behind the press i
 
 *Sir: Colonel Baker left this with me, and I believe that it was always yours. He told me that you had called a boy after him.*
 
-He signed it with his name and nothing after it. He had not asked the Council. There were two legislatures to be got through by the summer, and there would be people in both of them who could do something with a private letter to Abraham Lincoln. The British consul at San Francisco would put it in his bag for Lord Lyons, who was their minister at Washington, and Lord Lyons could walk across the street with it. He sealed it up with the cutting inside, and did it badly, and had to do it again.
+He signed it with his name and nothing after it. He had not told the Council. A private letter to Abraham Lincoln was not a paper to have read out in an assembly in May. The British consul at San Francisco would put it in his bag for Lord Lyons, who was their minister at Washington, and Lord Lyons could walk across the street with it. He sealed it up with the cutting inside, and did it badly, and had to do it again.
 
 Mr. Pardee was still out on the bench, in the middle of the four officers, telling them about the shirts.
 
