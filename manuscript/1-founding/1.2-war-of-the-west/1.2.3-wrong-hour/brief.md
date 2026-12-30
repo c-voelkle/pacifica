@@ -325,7 +325,18 @@ If approved, filed at the lock: Elias's four words, and when they arrive (Q3; am
 
 **Added at G3 (30 December 2026):**
 - *Caleb's order* is "That flour's been paid for. Don't let them load it." It amends the words in `CR-114` A7.1 and `CR-115` A5 (author, 13:44).
-- *The Council's four reasons* for the column: a road to Richmond that no navy can blockade, and four weeks long; that the Union could use the Gila against Los Angeles; the spring grass; Texas's claim to the valley. Hawaii's members vote for it, and move the entry of Sherman's objection as a courtesy (adds to `CR-061` C0a).
+- *The Council's four reasons* for the column: a road to Richmond that no navy can blockade, and four weeks long once there are stages on it; that the Union could use the Gila against Los Angeles; the spring grass; Texas's claim to the near side of the valley, sold to Washington in 1850. Hawaii's members vote for it, and move the entry of Sherman's objection as a courtesy (adds to `CR-061` C0a).
+
+**Added at Stage 5 (30 December 2026), for the one amendment at the lock:**
+- *The mill* (`CR-114` A7.1; `CR-115` A5, A13, A15; L696): thirty-five men, two hails, hands on the sacks, the riders' rifles coming up, Eyre fires first, seven hurt and five dead, seven hundred miles to San Antonio (`CR-061` has six); "He was saying good morning"; Caleb kept the watch and buried the requisition; the list has a mouse hole, and is not worn through at the creases; A15's "word for word" takes the new wording of the order. Eyre has read the resolution, and asked at the last spring what they do if the Texans won't treat.
+- *The Pima* won't take gold, and are paid in cloth (`CR-061` N1; L696).
+- *What Elias knows* (`CR-115` A6, A10, A11): an officer was left at the mill (Richmond's agent, 4 September); Elias told the agent that the mistake was his, and tells Caleb so; the report was ten days late in starting; Eyre had the advance.
+- *Valverde* (`CR-061` C10; `CR-066` EB-22): Eyre's men on the far bank, eighty yards off, one volley at the lead team, two guns taken; Canby's company on the Contadera gone by Tuesday; Salvador Vallejo's lancers came in September.
+- *The turret ship* (`CR-115` A6.1; L674): *inside* the bar; finished at Carquinez, taken apart, and shipped in three steamers.
+- *The credit* (`CR-068` G4, B8): as much again as in the first year, at six per cent. Lincoln's letter to Greeley can't be at Monterey by 4 September.
+- *Taos* (`CR-066` EB-24, EB-25; `CR-061` K5, K8): Santa Fe before Taos; eleven families bring Elias the petition; the article's wording; the man with the lance.
+- *Santa Fe* (`CR-061` N2, K4): Carson isn't in the room; the order reaches *whoever sent him*; no new debt holds a man to his work after 1 January, by an order of 30 December and not only by the compact.
+- *Lincoln's drawer* after the signature (Q9).
 
 ## 11. For Stage 3
 

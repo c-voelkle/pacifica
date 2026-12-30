@@ -5,16 +5,16 @@ turn = """The man his order killed is Henry Pruett, and only Eyre knows whose or
 canon = ["CR-115", "CR-114", "CR-105", "CR-061"]
 mode = "pov"
 mode_note = "Caleb alone. Nothing comes after the watch."
-draft = "r3"
+draft = "r4"
 +++
 
 § the-yard · caleb · 1862-07
 <!--
 where: the mill yard at Mesilla
-present: CT-CALEB, CT-EDWARD-EYRE, the miller's son (a calf's lashes), a corporal of the advance (has the only spade)
+present: CT-CALEB, CT-EDWARD-EYRE, the miller (cannot hear, and beams), the miller's son (a calf's lashes), a corporal of the advance (has the only spade)
 mentioned: CT-HENRY-PRUETT, CT-PASTOR-DAUGHTER, the man on the barrow
 turn: He knows the dead man by his hand, and the officer who fired looks at him a little too long.
-synopsis: The Texans have gone, with the wounded who could be moved, and left a wagon and five dead. One is lying by himself in front of the mill doors. A ball has gone through one of the stacked sacks, and it has emptied over him, and Caleb knows the hand before the face. The first finger is hard as horn where the awl goes. The paper in it is a requisition in proper form, so many sacks, with a line for the miller to sign, and at the foot *H. Pruett, Capt.* Eyre reports, and has it written down as well. Somebody rode out in front with a paper. He hailed them twice to halt. The first wagon got to the doors, and two men took hold of the sacks, and the ones in back were getting their rifles up. Nobody had fired. He does not say anything about the evening before, and he looks at Caleb a little longer than he needs to. The voice from the whiskey barrow says its one line. Caleb puts the paper back in the coat that it came from. He thinks of Abigail at the mission gate, and what he promised her there. He asks who has a spade, and digs with them. He asks after the Texans' camp. They're striking it, says Eyre; they'll be gone south by noon. The miller's son says what it was that the man was shouting. It was good morning, to his father, who is deaf. So there is nobody to call on at noon, and whatever they have to say about it is on its way to San Antonio. Eyre's paper goes into the saddlebag, and the watch with it. By night the watch has run down, and he can't stand it, and gets it out and winds it.
+synopsis: The Texans have gone, with the wounded who could be moved, and left a wagon and five dead. One is lying by himself in front of the mill doors. A ball has gone through one of the stacked sacks, and it has emptied over him, and Caleb knows the hand before the face. The first finger is hard as horn where the awl goes. The paper in it is a requisition in proper form, so many sacks, with a line for the miller to sign, and at the foot *H. Pruett, Capt.* Eyre reports, and has it written down as well. Somebody rode out in front with a paper. He hailed them twice to halt. The first wagon got to the doors, and two men took hold of the sacks, and the ones in back were getting their rifles up. Nobody had fired. He does not say anything about the evening before, and he looks at Caleb a little longer than he needs to. The voice from the whiskey barrow says its one line. Caleb puts the paper back in the coat that it came from. He thinks of Abigail with the stove going, and of the child in that house, ten years old. He asks who has a spade, and digs with them. He asks after the Texans' camp. They're striking it, says Eyre; they'll be gone south by noon. The miller's son says what it was that the man was shouting. It was good morning, to his father, who is deaf. So there is nobody to call on at noon, and whatever they have to say about it is on its way to San Antonio. Eyre's paper goes into the saddlebag, and the watch with it. By night the watch has run down, and he can't stand it, and gets it out and winds it.
 reveals: character: he looks at what he has done, and says nothing
 build: Enters on a sack with a hole in it, empty, and what it has gone over. Particulars: white flour on red dirt, and the flies coming to it; five dead men in five different coats, no two alike; the finger; the camp struck, in three lines; the strap on the mule, which has not moved; Eyre's exact report; *good morning*; the spade. Stops on the watch, going. *Leaves open* what he will write, and who will tell her.
 unsaid: that he fired nothing at Olompali either
@@ -68,7 +68,7 @@ He kept that. He buttoned up the coat, all the way, and brushed off the front of
 
 "They're striking the camp, General. My sergeant's on the roof with a glass. They'll be gone by then."
 
-So there would be nobody to call on. It was six hundred miles to San Antonio. They would be there in five or six weeks, with whatever they had to say about it.
+So there would be nobody to call on. It was seven hundred miles to San Antonio. They would be there in five or six weeks, with whatever they had to say about it.
 
 The miller's son was sitting on the step with his hands hanging down. He had not wiped his face. His father stood behind him in the doorway, looking from one of them to the other. He had not heard the firing, and nobody had told him how it had happened.
 

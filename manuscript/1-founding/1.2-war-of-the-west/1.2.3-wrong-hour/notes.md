@@ -179,3 +179,39 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 
 - They go twenty yards past the fire before Pruett's name; *quarters* and not *beds*; he cut "That was a good mule." With this all six chapters are accepted, and Stage 5 begins.
 
+## Stage 5 (30 December 2026)
+
+- **Scripts:** `outline.py check` 0 errors; `lint_canon` clean; `lint_walkons` 0 over the caps. Sentences run short in all three voices (Caleb 12.0 against 13, Elias 11.1 against 15, the Chronicler 19.8 against 21). Left.
+- **Pull test (Q14), two fresh readers, scored after each chapter:** 42: 8, 8. 43: 9, 9. 44: 7, 8. 45: 7, 7. 46: 7, 7. 47: 9, 9. *Passed:* no chapter under 6; from 43 on both remember what Caleb hasn't said. **Not passed:** neither names the brief's live question (the river and its people) at any chapter's end. Both carry *who gave the word, and will he say so to the one who has a right to know.* For the author: rule 8 of `PROCEDURE.md`.
+- **Section reader (B2):** strongest in 43 and 47; weakest in the first two pages of 42.
+- **Pass A over the section:** nothing blocks. The spine isn't said. One `unsaid` was on the page by design (`said-twice`), and the record has a new one. Two gaps for the author: why Elias didn't ask at Mesilla in November; the amendment's list (brief §10, now complete).
+- **Chronicler's referee:** quotations exact, no verdict of hindsight. Taken: the clerk, Butler, May, the offer to Lincoln, all eighteen. Not taken: thinning "and gave no other reason".
+- **Fact audit:** the changes below.
+
+| Ch. | Was | Is now | Why |
+|---|---|---|---|
+| 42 | whose name the clerk had never heard. | whose name the clerk had perhaps only heard said. | a guess has to sound like one |
+| 42 | What those payments bought is in the papers of the Union's General Butler. He had sat since the winter on an island off the coast of Mississippi with fifteen thousand men, waiting until the navy should have opened the river and he could go up and govern New Orleans. | What was waiting at the mouth of the river is in the papers of the Union's General Butler. He had fifteen thousand men on an island off the coast of Mississippi, some of them since the winter, until the navy should have opened the river and he could go up and govern New Orleans. | no paper shows what the payments bought; Butler came out only in March |
+| 42 | The flood committee had got its steamer back by then, and that was all that Honolulu had been waiting for. | In May the flood committee had got its steamer back, and that was all that Honolulu had been waiting for. | the paragraph before it ends in July |
+| 42 | By a road through there a letter would take four weeks, | By a road through there, once there were stages on it, a letter would take four weeks, | the mail from that valley alone took five weeks as things were |
+| 42 | Texas had claimed the whole of the valley since 1836, up to the head of the river, and there was a Texan army in it now, | Texas had claimed the near side of that valley in 1836, and had sold the claim to Washington in 1850, and there was a Texan army in it now, | the claim ran only to the river, and was sold |
+| 42 | The Protector was writing to Lincoln in the same weeks, to offer him an armistice on the lines as they stood, and he had none yet on the Rio Grande. | Before the month was out the Protector would be offering Lincoln an armistice that left to each side what it held, and he held nothing yet on the Rio Grande. | the offer came three weeks after the vote; the old wording repeated chapter 41 |
+| 42 | While the Council was choosing a general to go and meet them they were coming back | Before the general who was to meet them had left Monterey they were coming back | they left Santa Fe some days after the vote |
+| 42 | The Republic had been telling the world for sixteen years that it wanted that and no more, and only the summer before, in that room, eighteen of them had put up their hands | The Republic had told the world that it wanted that and no more, and only the summer before, in that room, all eighteen of them had put up their hands | the claim to the slope dates from 1861; eighteen was the whole Council |
+| 42 | They had been two days getting here from those trees, | They had been four days getting here from those trees, | the moon was up at sunset on 10 July, and not on the 12th |
+| 42 | he got as far as the mule. | he came to the mule. | "got as far as", six times in the section |
+| 43 | It was six hundred miles to San Antonio. | It was seven hundred miles to San Antonio. | the stage road was 650 from El Paso alone |
+| 44 | and he would have had to send after them, and fetch them back. | and he would have had to send after them, and it would have been fall before they could turn round. | chapter 42 says that they can't be fetched back |
+| 44 | He had got as far as what the Council would stand for seed. | He was at the place about what the Council would stand for seed. | "got as far as" |
+| 44 | The ribbon had got as far as the edge of the plate, and he lowered it down. | The ribbon had come down to the edge of the plate, and he let it lie there. | "got as far as" |
+| 44 | He had got the dead cigar as far as his mouth, and he took it away again. | He had put the dead cigar to his mouth, and he took it away again. | "got as far as" |
+| 45 | Two weeks after that, once Canby had gone off up the river, Caleb took his people across it at the Texans' ford and went by the fort in the dark, with rags on the wheels. Nobody was to talk. | Two weeks after that Caleb had his people over the river, at the Texans' ford, lying in the brush. Canby went off up the road, and the first night that it clouded over they went by the fort in the dark, with rags on the wheels. Nobody was to talk. | canon has them cross before Canby leaves; there was a bright moon that night |
+| 45 | Caleb had got as far as the end of the ditch by that time, | Caleb was at the end of the ditch by that time, | "got as far as" |
+| 45 | and Canby would eat until spring, and he | and Canby would have wagons, and would eat until spring, and he | the wagons are empty; two readers lost what was at stake |
+| 45 | He had wound it that morning, before he put his boots on. | He had wound it the night before, in the ditch, as he did every night. | canon: every night. The boy asks about it in 1.2.4 |
+| 46 | and he should have been at Santa Fe a week by now, with his boots off. | and he should have been at Santa Fe, with his boots off. | he got there only on the 12th |
+| 47 | and there they keep it in English." | and there they keep it in English too." | the Republic keeps its papers in both languages |
+| 47 | and I'll have it on every church door by Sunday." | and I'll have it on every church door from here to Socorro by Sunday." | five days won't reach Mesilla |
+| 47 | It was the first time in more than a year that they had been by themselves. | It was the first time since the spring that they had been by themselves. | Caleb was back at Monterey that spring |
+
+- *Not taken* (accepted text, taste): cutting the mule in 46, the last sentence of 44, the riveting, the flag's explanation, the surgeon's nails, the clerk's lozenge.

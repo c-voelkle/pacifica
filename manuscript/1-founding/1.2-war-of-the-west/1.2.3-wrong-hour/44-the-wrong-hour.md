@@ -5,7 +5,7 @@ turn = """The Republic ties itself to Richmond a few weeks before the war change
 canon = ["CR-115", "CR-068", "CR-061", "CR-114"]
 mode = "mixed"
 mode_note = "Elias, and then eighty words from the Chronicler, because nobody at Monterey can see into that drawer."
-draft = "r3"
+draft = "r4"
 +++
 
 § the-two-fans · elias · 1862-08
@@ -60,7 +60,7 @@ Her drawing was on the wall. Ericsson went over to it, and put his face close to
 
 "All of the day?"
 
-"'The starboard fan ran until dark, when we stopped it.' He says that without it they would have gone past her to Portland, and he does not know what he would have done about that." Elias knew. He had been awake over it. There ought to be eighteen hundred men on the Rio Grande by now, and he would have had to send after them, and fetch them back.
+"'The starboard fan ran until dark, when we stopped it.' He says that without it they would have gone past her to Portland, and he does not know what he would have done about that." Elias knew. He had been awake over it. There ought to be eighteen hundred men on the Rio Grande by now, and he would have had to send after them, and it would have been fall before they could turn round.
 
 Ericsson sat down. He did it all at once, on a crate with a lathe in it, and he put his hands on his knees and looked at them, and at the place on the right one where there was a finger gone.
 
@@ -117,7 +117,7 @@ The other was one sheet.
 
 He had read it at seven that morning, and at nine, and it was past two now. It was Thursday, the fourth of September. Fort Yuma had put its stamp on the cover, and so had Los Angeles, and he had counted back from the stamps, and it could not have left the river before the twenty-seventh or the twenty-eighth of July. It said the seventeenth. For ten days it had been lying about somewhere with the date on it. There was room on the sheet for a good deal more. Whose fire was it? Who had begun? The Council had said that those people were to be treated with and not fought. Elias had asked for the semicolon.
 
-He had another sheet in front of him, about wheat. He had got as far as what the Council would stand for seed.
+He had another sheet in front of him, about wheat. He was at the place about what the Council would stand for seed.
 
 "Now, I won't hurry you," said the gentleman from Richmond, coming in.
 
@@ -131,7 +131,7 @@ Everybody at Monterey liked him. He had been there since Christmas, and he remem
 
 "I've asked him."
 
-"He'd be made very welcome," said the agent. The ribbon had got as far as the edge of the plate, and he lowered it down. "There's one thing I'm to say, and I don't care to. I had a line from Franklin. The Texans stopped there two days, with their wounded, and one of them wrote. It came in your own bag. I must say you run a beautiful post." He went on turning. "It's about that mill."
+"He'd be made very welcome," said the agent. The ribbon had come down to the edge of the plate, and he let it lie there. "There's one thing I'm to say, and I don't care to. I had a line from Franklin. The Texans stopped there two days, with their wounded, and one of them wrote. It came in your own bag. I must say you run a beautiful post." He went on turning. "It's about that mill."
 
 "Yes," said Elias.
 
@@ -217,7 +217,7 @@ He looked round for somewhere to leave the note. He put it on the desk, next to 
 
 "Three million, nine hundred and fifty thousand," said Elias. "By the last census."
 
-"I thought you'd have it. We had everything up on that sheet. We had the price of coal at Valparaíso." He had got the dead cigar as far as his mouth, and he took it away again. "We never had them on it. Did we?"
+"I thought you'd have it. We had everything up on that sheet. We had the price of coal at Valparaíso." He had put the dead cigar to his mouth, and he took it away again. "We never had them on it. Did we?"
 
 "No," said Elias.
 
@@ -233,7 +233,7 @@ where: Washington
 present: CT-CHRONICLER
 mentioned: CT-ABRAHAM-LINCOLN
 turn: The reader learns that what Elias has just ruled out was written seven weeks ago.
-synopsis: Three sentences. On the twenty-second of July Lincoln had read his cabinet a paper that would free the slaves of every State still in rebellion at the new year. One of them thought that after such a summer it would sound like a cry for help, and Lincoln had put it away. It was waiting for a victory.
+synopsis: Three sentences. On the twenty-second of July Lincoln had read his cabinet a paper that would free the slaves of every State still in rebellion at the new year. Seward thought that after such a summer it would sound like a cry for help, and Lincoln had put it away. It was waiting for a victory.
 reveals: none: the drawer turns the scene before it and belongs to it
 cites: Lincoln's draft of 22 July 1862; the recollection of the painter who had it from Lincoln, 1866
 build: Enters on the date. Particulars: the drawer; the one word that he was waiting for. Stops on *victory*. *Leaves open* when.
