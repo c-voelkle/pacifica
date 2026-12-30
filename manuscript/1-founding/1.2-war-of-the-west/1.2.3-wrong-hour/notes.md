@@ -163,3 +163,13 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **Found on the way:** the book has one page for the day, since `CR-116` A24.1 puts that page on a table in 1865. When he turns back, the names are the same, or their fathers'.
 - About 1,660 words against 900. For the lock: raise the target.
 - **Chapter 46 is accepted (author, 30 December 2026, 22:26),** with one edit in the Doc: Carson says "I've eaten with them." His dialect stays light.
+
+### Chapter 47, The Officer (r1, 30 December 2026)
+
+- `said-twice` about 1,440 words against 1,300; `the-officer` about 500 against 600. The mean sentence is short (talk).
+- **Pass A.** Taken: Elias can't promise *a few months*, since the captive trade ends with the war (`CR-061` K4), so he says that he doesn't know when; the order forbids going and sending, and not buying; the commissioner signs first; no peach trees (Pruett's) and no "year of the big soldiers"; no claim about the Navajo language; no finger on wet ink; they asked twice what was keeping him; Elias has been back since the 18th; the English goes to Monterey; the road goes by El Paso.
+- **Pass B1 and B2.** Taken: the pen (Elias turns the sheet over and begins the order on the back of the list of houses); "They told me that there was an officer" (chapter 44); the debt clause in plain words, and "It did not touch the old ones"; three lines cut that explained.
+- **B2 on the section's question:** they have the river, and have not yet earned it; the ones who ask now are the ones they can't afford to answer. It wants the door in San Antonio, and somebody to go for María.
+- **New, for the author:** why the list goes into English (Barboncito's own wish, since nobody at the table needs it); *whoever sent him* (a small extension of `CR-061` N2); Elias tells Caleb that he took the blame with Richmond's man; "They told me that there was an officer."
+- **For the Diné reader:** a parent's death said flatly before strangers; the long look at the end, and that he had not looked at Caleb before; the aunt who asks for the girl; Cebolleta; the wet blankets; Delgadito's words that are not put into anything; and from chapter 46 the scout's word.
+- **B2 needs `--window 5`** at the end of a section of six chapters, or the first one falls out of the packet.
