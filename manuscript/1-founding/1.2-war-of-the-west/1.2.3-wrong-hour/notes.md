@@ -17,7 +17,7 @@
 - **Taken, all six in substance:** the first of January as a clock in chapters 46 and 47; Richmond's agent as an adversary; ten minutes at Valverde in which it is being lost; why April was a race, and Eyre's question at the last well; the Texans' camp struck; what stands behind Elias when Barboncito speaks. About 950 words more in targets.
 - **Changed against canon:** the Council voted *before* it could know of Glorieta (CR-061 C0a), so the Chronicler knows it and the Council does not; most of the column's losses fell at the narrows and not with Caleb (C10); Canby's wagons are his transport, since the convoy was already taken; Elias cannot get the compact signed before 1 January, only an order and a clause.
 - **Not taken:** that the Texan said he would be back *at first light*. If Caleb knew that, he would not have ridden off, and CR-114 A7.1 (the order he does not think about) would fall. The miller's son knows that he is coming, and not when.
-- Reading copy r2 (the one to read): https://claude.ai/artifact/BK8SVRZDjiDQQQkojYrKDc
+- Reading copy r2: https://claude.ai/artifact/BK8SVRZDjiDQQQkojYrKDc
 
 ### Second outside review of the records: motion, ground, armies (30 December 2026, 12:23)
 
@@ -33,3 +33,4 @@
 - **Carson** at fifty-two: height, build, clothes, how he spoke.
 - **Ground and season:** the bitter wells of the Gila road; Mesilla's ditches and mountains in July; Valverde in October (the ford, its depth and cold, when the cottonwoods turn); the Rio Abajo in December; Taos and Santa Fe in snow; the room in the Palace of the Governors and its fireplace.
 - **The breech-loader** the column carries, and its rate of fire.
+- **Reading copy r3 (the one to read for G2):** https://claude.ai/artifact/DaEpug9Cxd543zUnyFZ5au
