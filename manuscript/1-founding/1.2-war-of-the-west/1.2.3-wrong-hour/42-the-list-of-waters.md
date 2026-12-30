@@ -6,6 +6,7 @@ canon = ["CR-115", "CR-114", "CR-061", "CR-075", "CR-063"]
 mode = "mixed"
 mode_note = "The Chronicler has the Council's words; Caleb has the road, because he never saw them as more than a paper."
 draft = "r3"
+locked = 2026-12-30
 +++
 
 § the-resolution · chronicler · 1862-04/1862-07
@@ -22,7 +23,7 @@ unsaid: that the last clause will be broken, and by whom
 weight: scene
 target: 700
 note: CR-115 A3.1; CR-061 C0a; CR-075 (C7.2); L694, L696, L740, L670; G1 Q1, Q2. *Must be plain on the page* (author, 30 December, 12:01): the one place, and the road that no blockade can touch, in one clean sentence. The resolution is of the first days of April and the news of New Orleans came later: he may tell them out of order, and says so. He says that Turner was paid and not that he was right (CR-115 A3.1). Hawaii is two sentences. Nothing here hints at Mesilla. *Butler's men* leave the Gulf after the Seven Days, in July (L740), so the span of his papers runs a little past June. The archive's slot.
-status: drafted
+status: locked
 -->
 
 He is down as *L. Turnor, engineer, New Orleans*, and he was paid to the thirtieth of June.
@@ -56,7 +57,7 @@ unsaid: that Pruett may be with the Texans
 weight: scene
 target: 1500
 note: CR-115 A4, A17; L696. *Which way it runs* has to be plain within a page, in things. The reader last saw Pruett in chapter 24 and I-2, so he needs a reminder in a clause: the saddler who held up Caleb's other side on the Jornada, and who married Abigail. *Abigail by name, once.* Why he hasn't shown the letter: he promised her at the mission gate (I-2); one clause. *Eyre's question* (review, 30 December, 12:18): it gives him a voice before the mill, and it is the only time in the section that Caleb is asked how. A saddler of fifty-one is at home in San Antonio, he supposes, if he thinks of it at all. *The last water is good* (Stage 3): Cooke's Spring, with forty-six dry miles after it to the river. The bitter wells come earlier. The Pima woman won't have the coin, and sells for cloth, by the yard; nobody draws the moral (author, 12:41). The cupful is Apache Pass's and not the last spring's. The men's green coats are the color of the road by now: half a clause (G2, decision 8). Apache Pass is his officers' fight and one flat line, with no joke. The mule is a joke of Pruett's in the list, and the only one that the scene needs. Stage 3: the wells of the Gila in June; Pima sellers; whether the woman or a man would weigh; the column's order of march.
-status: drafted
+status: locked
 -->
 
 *A mule will drink here,* said Caleb's paper, *and a horse will not.*
@@ -138,7 +139,7 @@ unsaid: that the order can be heard in two ways
 weight: set-piece
 target: 1150
 note: CR-114 A7.1 (the words are fixed); CR-115 A5; L696; G1 Q5. The evening has no shadow in it. *The river has moved* (Stage 3): that summer it broke a new channel west of the town, so the column has come round from the north, and Mesilla lies between a new river and a dying one. *One bank* (author, 12:41): the mill, the Texans' camp and the road that Caleb rides north before light are all on the east side of the new river, so he can turn the horse and ride straight back. *The strap:* no name, no San Antonio, no long grace; Caleb must not be able to know. *The night is one sentence.* *The wagons* (review, 12:18): the son knows that they are coming, and not when. If Caleb knew that it was first light he would never have ridden off, and the order would be a different one (CR-114 A7.1). Nobody else is by when he speaks to Eyre. Neither man sees that it cuts across the resolution, and the page does not say so. He is to treat with the Texans and means to, at noon. *Where they are and when he will see them is on the page* (outline review). Stage 3: the mill, its owner and son in 1862; the alcaldes; how far up the road he could hear a volley; where the Texans were camped.
-status: drafted
+status: locked
 -->
 
 The miller held up ten fingers, and his son took hold of one of them and folded it down.

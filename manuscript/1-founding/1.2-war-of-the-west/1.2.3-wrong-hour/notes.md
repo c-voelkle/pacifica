@@ -216,3 +216,12 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 
 - *Not taken* (accepted text, taste): cutting the mule in 46, the last sentence of 44, the riveting, the flag's explanation, the surgeon's nails, the clerk's lozenge.
 - **Reading copy for G4 (whole section, with the change list at its end):** https://claude.ai/artifact/CpwxL9ehVy5YsPhGLrhMPy
+
+## SECTION LOCKED (G4; author, 30 December 2026, 23:26)
+
+- **His decisions:** the line about Mesilla goes in; the live-question rule stays, and the pull test asks whether readers name an active, unresolved question, whether it is the external spine or the personal undertow (`PROCEDURE.md`, Stage 1 item 8 and Stage 5 item 5); the opening of 42 stays; the canon list (`brief.md`, section 10) is approved; lock with the Diné reader open.
+- **By the new wording the pull test is passed:** no chapter's end under 6, and both readers named a question that is alive at the end of every chapter from 43 on. *What they carried:* who gave the word, and will he say so to the one who has a right to know?
+- **Two changes at the lock,** in the Doc and here. 44: "He was down to what the Council would stand for seed." 47, after the mule: "I came through there in November. I didn't like to ask the alcalde about my own general."
+- **OPEN, not holding the lock: the Diné reader** for Barboncito's scene (chapter 47, `said-twice`) and the scout's word (chapter 46, `the-ovens`). A change that the reader asks for reopens those two scenes only.
+- **For the author's one read:** the summaries of 1.2.3 and of I-5 (which was missing), and the ledger through chapter 47. A fresh reader checked them against the prose; about twenty-five slips corrected, most of them facts that I had from canon and the page doesn't state.
+- **The canon amendment** is `CR-115-R1`; it is integrated on his word, and `CR-114-R1` (1.2.2) is waiting too.

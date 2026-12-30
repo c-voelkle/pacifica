@@ -6,6 +6,7 @@ canon = ["CR-115", "CR-114", "CR-105", "CR-061"]
 mode = "pov"
 mode_note = "Caleb alone. Nothing comes after the watch."
 draft = "r4"
+locked = 2026-12-30
 +++
 
 § the-yard · caleb · 1862-07
@@ -21,7 +22,7 @@ unsaid: that he fired nothing at Olompali either
 weight: set-piece
 target: 1450
 note: CR-115 A5, A18; CR-114 A3, A7.1; CR-105 A9 (Pruett rode out under no flag, to talk to his government's suppliers); G1 Q6, Q12. *Abigail in things and not in summary* (never *he had made her a widow*). A child in a house in San Antonio is one clause, and he does not know that it is a boy. *There's the renegade!* is one line, the second of three in the movement; no explanation. The requisition goes into the ground with him: decency, and it leaves no name in the file; the scene does not remark on the second. He thinks of the pot at Tlatelolco, once. *The losses* (outline review): canon's dozen are twelve killed and hurt, five of them dead; the column has none, and the report says so. *The camp struck* (review, 12:18): three lines, before the spade, and no reckoning of what Richmond will do. *Eyre's return* goes in the saddlebag here, for 1864 (CR-114 A7.1). Eyre does nothing wrong on the page, and *he fires first* (author, 30 December, 15:21): the guard is thirty-five men and not two companies; two hails, hands on the sacks, rifles coming up; no Texan shot before the word, or the order would not be the cause (CR-114 A7.1). *The Texans* wear what they have left after Glorieta: homespun, a Mexican blanket, somebody's blue trousers. Pruett's coat is a plain one. *The saddler's stitching is on the miller's mule and nowhere else* (author, G2): nothing about the harness on his own horse. *July:* it is hot by the time that they dig. *The humor stops here.* Stage 3: a commissary's requisition; the rear guard's strength and commander that week; where Texans would be buried; Pruett's horse.
-status: drafted
+status: locked
 -->
 
 The sack had a hole in it that you could have stopped with your thumb. It was low down, at one corner, and most of the flour had run out.

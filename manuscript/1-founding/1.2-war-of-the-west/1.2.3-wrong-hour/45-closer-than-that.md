@@ -6,6 +6,7 @@ canon = ["CR-115", "CR-061", "CR-114"]
 mode = "pov"
 mode_note = "Caleb alone: three pieces of a campaign that only he could have."
 draft = "r3"
+locked = 2026-12-30
 +++
 
 § closer-than-that · caleb · 1862-10
@@ -21,7 +22,7 @@ unsaid: why he says it twice
 weight: set-piece
 target: 2500
 note: CR-115 A7; CR-061 C10, Part I; L698, L703; G1 Q3, Q10. *The ten minutes* (review, 12:18) are the middle of the scene, and he does not know how they will come out. What Canby would save is his wagons and mules, the fort's legs: the convoy itself was taken days before. Most of the column's two hundred fell at the narrows with the other party (CR-061 C10), and he hears that at night. *His exact order works,* and nobody lays it beside the other one. *The ground:* the battery's black ridge stands east of the fort. The Mesa de la Contadera, black too, is another place, at the ford, and Canby has a company on it (L698); one of the two is enough for the page. *The lancers* are Californios, with their own saddles and serapes, and get two lines. *Breech-loaders* show in how fast it goes and are not explained. The campaign is not retold: the walls at the narrows, Chivington and the light column are a clause each. The losses are about four hundred and two hundred (MODEL), and he sees some of them. He buries nobody by name. The Union's soldiers are good, and so are their officers. Why he doesn't answer the letter: it will be opened by whoever opens letters, and it isn't a thing to put in one. *The two sides of him in 1841* are chapter 5's. Salvador Vallejo has two or three lines, dry. Stage 3: the day of the battle, so that the mail can come on it; Caleb's own place in it; the ground; the flag that he could see.
-status: drafted
+status: locked
 -->
 
 "I'd figured on every ten miles, General," said the teamster. "That's about a day, with the guns."

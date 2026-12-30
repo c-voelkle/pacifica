@@ -6,6 +6,7 @@ canon = ["CR-115", "CR-061", "CR-066", "CR-110"]
 mode = "pov"
 mode_note = "Caleb, then Elias: the lower river and the upper, in the same fortnight."
 draft = "r4"
+locked = 2026-12-30
 +++
 
 § the-ovens · caleb · 1862-12
@@ -22,7 +23,7 @@ weight: set-piece
 target: 900
 plants: the-stewards-book, whose-houses
 note: CR-115 A8, A2; L709; G1 Q7. No speech about money, and no thought about it. It is one village and not the valley. *Thin as a watch glass* is meant, and is used once: he has Pruett's watch in the saddlebag, and the page doesn't say so (author, G2). The owner is no villain. The price list is on the church door, with Elias's name at the foot of it: one line. *Two sentences at most* on how Santa Fe fell (outline review). He goes on to Santa Fe and out to the line at Cañoncito. Three people here return in 1865 (CR-116 A24.1): the owner, the steward and the girl. *The book has one page for the day,* with some forty names and measures, since that page is on the table in 1865. *One smoke,* from the owner's house. The women go to the steward unasked (author's review, 21:11). Needs the Diné reader for the scout's word (G1 Q13); if it can't be right he says something in Spanish, and she answers a moment late. Stage 3: the ovens and their firing in winter; peons paid in corn; the villages' names.
-status: drafted
+status: locked
 -->
 
 Caleb put his hand on the oven as he went by it, the way you will with a stove, and it was cold, and there was a cat in it.
@@ -113,7 +114,7 @@ weight: set-piece
 target: 1450
 pays-off: carsons-answer, vengeance-given-up
 note: CR-066 Part E (EB-22 to EB-25); CR-110 K7; L707, L711; G1 Q4, Q11, Q15. What the Colonel did in January 1847 stays unknown. *Elias asked in September who gave the word at Mesilla, and has had no answer. He drove through it in November and didn't ask an alcalde about his own general*: half a clause at most here, or in the last scene. Nobody lays that beside the article. The boy serves nobody anything (author, 12:01). *He is about four* (Stage 3; author, 12:41). The sources differ on his people, so the narration doesn't name them. No Chronicler and no fair copy. *Drafted from the build and not from the synopsis* (author, G2): the first line is Carson's, in the wind, and the first of January comes in on the walk or at the signing. The patrones *urge* a campaign (L711); they don't threaten. *What Elias knows by now* (outline review): Lincoln's paper came out in September and was in the papers before he left Monterey. He had told Sherman that it couldn't be before the spring. *The clock* (review, 12:18): the first of January is on the page here, in the next scene and in the last. No speech, and no word for how it will look. The compact itself can't be signed before the spring (L711), so what he can still get before the day is an order and a clause. What the paper does at Honolulu is 1.2.5's, and is not foreshadowed. Carson can't read, and puts his name to nothing until it has been read out to him (Stage 3): Elias reads him the article by the fire, as he once read him Plutarch, and nobody says so. Carson's resignation is one clause. Stage 3: where the graves were, and whether marked; Juan Carson's age, how he came, and whether he was living in December 1862; the house; Josefa; pins for Carson.
-status: drafted
+status: locked
 -->
 
 "That one's the Frenchman," said Carson.

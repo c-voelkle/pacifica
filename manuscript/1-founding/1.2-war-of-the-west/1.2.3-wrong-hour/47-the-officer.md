@@ -5,7 +5,8 @@ turn = """Elias has a road to Texas, and learns who is a widow at the end of it.
 canon = ["CR-115", "CR-061", "CR-114", "CR-116"]
 mode = "pov"
 mode_note = "Caleb for both: he hears everything twice, and then has to say something once."
-draft = "r3"
+draft = "r4"
+locked = 2026-12-30
 +++
 
 § said-twice · caleb · 1862-12
@@ -21,7 +22,7 @@ unsaid: that the order against the raids is written on the back of the list of h
 weight: set-piece
 target: 1300
 note: CR-115 A10; CR-061 N2, K4; L711. It is Barboncito's scene. Nothing in it leans on Caleb's trouble. *The two doors* (review, 12:18): the hay, the fort and Glorieta are three lines before Barboncito comes in, and nobody brings them up while he speaks. *The first of January* is canon's own date for the peons' debts (CR-061 A2), and it is Lincoln's day as well. Nobody remarks on it. The order and the signing are on the page. *Votes* is not said, and no one puts the two together. De la Guerra has the clause against new peonage from Caleb's steward: one line (CR-115 A8). Carson is not in the room, though canon would allow it (CR-061 N2); he has said his part. *No names* (Stage 3; author, 12:41): whose child, from where, how old, in whose house. Some have no house, and María's is one that he does not know, so that Caleb's *she had shoes* tells him something (CR-115 A10). *The interpreter* is Jesús Arviso, unnamed. Caleb has it from de la Guerra, who says it as a recommendation and before Barboncito comes in; nobody remarks on it. Needs a Diné reader before drafting is final (G1 Q13). Delgadito has a line if he wants one. Stage 3: the interpreters' real names; the room; the delegation; the wording of the order.
-status: drafted
+status: locked
 -->
 
 Barboncito said one thing, not loud, and stopped.
@@ -113,7 +114,7 @@ unsaid: what he told Eyre at the mill door, and that there is a child
 weight: scene
 target: 600
 note: CR-115 A10, A11; CR-114 A3, A7.1; L734; G1 Q4 with the author's beat (12:01): the answer lands and is accepted before he goes on, and it must not read as changing the subject. *Never* "It was Eyre": he will not hang it on him. He tells no lie here, and has told none. Elias knows from chapter 25 that Pruett married Abigail. He last saw her on 31 May 1851. The question why it was not in the report belongs to 1.2.4 (CR-115 A11). *Thursday* is 1 January 1863. 1.2.4 opens on the road.
-status: drafted
+status: locked
 -->
 
 "I think that was the hardest thing I've done this year," said Elias.
@@ -130,7 +131,7 @@ The moon was up, and you could see everything. Some of the boys had a fire going
 
 "I wrote back."
 
-"You told me about a mule."
+"You told me about a mule. I came through there in November. I didn't like to ask the alcalde about my own general."
 
 They got over a bad place. Elias let go of his sleeve.
 

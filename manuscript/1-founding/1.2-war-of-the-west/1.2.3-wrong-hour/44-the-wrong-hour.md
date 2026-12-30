@@ -5,7 +5,8 @@ turn = """The Republic ties itself to Richmond a few weeks before the war change
 canon = ["CR-115", "CR-068", "CR-061", "CR-114"]
 mode = "mixed"
 mode_note = "Elias, and then eighty words from the Chronicler, because nobody at Monterey can see into that drawer."
-draft = "r4"
+draft = "r5"
+locked = 2026-12-30
 +++
 
 § the-two-fans · elias · 1862-08
@@ -21,7 +22,7 @@ unsaid: that a question saved the river
 weight: scene
 target: 700
 note: CR-115 A6.1, D-13; L674, L676; CR-114-R1 D-3: Ericsson has not forgiven Elias for sending Turner south, so he asks whether he is alive and not where he is. The locked chapters 33 and 34 have the question and the two fans; it is not explained again beyond a clause. The likeness to Logan's bad link in I-5 is never pointed at. Whether the letter arrives is not told. The section's one comedy. *Belt* and never *strap*, which is Pruett's (outline review). One clause says that she was finished in the spring and sent out to the river, since the reader last saw her unbuilt. The reader knows what happened at Mesilla, and Elias does not. Stage 3: the day of the fight; the ship's name (OPEN in canon); whether *Portland* and the column's recall can be said so flatly.
-status: drafted
+status: locked
 -->
 
 "Again," said Ericsson. "From the coal."
@@ -104,7 +105,7 @@ weight: set-piece
 target: 2200
 plants: who-gave-the-word
 note: CR-115 A6; CR-068 B8; L734, L742; G1 Q3, Q9. *The center of the section.* *The agent is an adversary, with perfect manners* (review, 12:18). He never threatens, and mentions Mesilla in one exchange. Elias takes it on himself, as he did Port Townsend, and this time he doesn't know what he is taking. The four words come out of that, and are a small thing on a big day. The European orders and the mail are invented. The credit is two sentences. Richmond is a debtor and never an ally: nobody uses the word. The report leaves out three things (Pruett, who gave the word, what Caleb had said), and the reader knows all three. *No one compares him with Caleb*, who also paid promptly while other people bore the cost. The slaves are on the page as people who will bear it, in Sherman's mouth or Elias's own thought, once and plainly. Sherman keeps his post. His reason is his own and not a sermon. The unsaid is chapter 1's (`the-slope`). The agent is unnamed. The spring's armistice offer has had no answer (L734), half a clause. Stage 3: why seven weeks; how the credit was written; who spoke for Richmond on the coast.
-status: drafted
+status: locked
 -->
 
 *Dolores has got her strength back,* it said, *and has eaten a hat.*
@@ -117,7 +118,7 @@ The other was one sheet.
 
 He had read it at seven that morning, and at nine, and it was past two now. It was Thursday, the fourth of September. Fort Yuma had put its stamp on the cover, and so had Los Angeles, and he had counted back from the stamps, and it could not have left the river before the twenty-seventh or the twenty-eighth of July. It said the seventeenth. For ten days it had been lying about somewhere with the date on it. There was room on the sheet for a good deal more. Whose fire was it? Who had begun? The Council had said that those people were to be treated with and not fought. Elias had asked for the semicolon.
 
-He had another sheet in front of him, about wheat. He was at the place about what the Council would stand for seed.
+He had another sheet in front of him, about wheat. He was down to what the Council would stand for seed.
 
 "Now, I won't hurry you," said the gentleman from Richmond, coming in.
 
@@ -243,7 +244,7 @@ weight: bridge
 target: 80
 plants: the-desk
 note: CR-068 B8; G1 Q9: last in the chapter and not first. No name of a battle. *Hist.:* the cabinet meeting of 22 July 1862 and Seward's advice; Stage 3 checks both, and whether the advice can stand in this war as it stood in ours.
-status: drafted
+status: locked
 -->
 
 On the twenty-second of July Abraham Lincoln had read his cabinet a paper that freed the slaves in every State that should still be in rebellion at the new year. Seward, his Secretary of State, was for it, but he thought that after such a summer it would be taken for a cry for help, and Lincoln had put it back in the drawer. It was there on the fourth of September. It was waiting for a victory.
