@@ -6,6 +6,7 @@ canon = ["CR-068", "CR-114", "CR-059"]
 mode = "pov"
 mode_note = "Elias, then Caleb: one man with a letter and one with flour, in the same week."
 draft = "r6"
+locked = 2026-12-30
 +++
 
 § bakers-cutting · elias · 1861-12
@@ -21,7 +22,7 @@ unsaid: whom he thinks the marked passage is about
 weight: scene
 target: 900
 note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* He has not asked the Council, and both legislatures vote by the summer. CR-068 B3, B6; L654; CR-116 A4; G1 Q4, Q5. *The sheet* stays at the Council house: he thinks of it and does not take it out. One sentence of the address at most, and it is real: Stage 3 fixes the text. The page reads only the third letter: its two sentences are Stage 4's to propose. Of the first two the reader gets the beginning of a line each. *The original goes east; the copy stays* (it matters in 1863); the scene does not say why. *Baker's office:* he is "the American minister" nowhere without *Lincoln's* or *envoy* beside it, so that nobody takes him for a clergyman (author, 29 December 2026, 19:51). The man who carried his refusal east is dead, and he does not say that he sent him. Nobody remarks that Burns was Lincoln's favorite. Baker was fifty and a senator's friend; the reader last saw him with cold coffee in the anteroom (chapter 37). Stage 3: how the news came and on what day; the consul's name; which edition of Burns; Baker's regiment.
-status: reviewed
+status: locked
 -->
 
 "Who's to pay to Christmas?" said Mr. Pardee, at the top of his voice.
@@ -89,7 +90,7 @@ unsaid: that he believed her
 weight: set-piece
 target: 1150
 note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Whether he reached them is learned in `some-loss`, a chapter on. *Rewritten on the author's word (29 December 2026, 21:55): a real triage and not a mistake; it overrides what follows where they differ.* CR-114 A3, A6; L670; G1 Q7. *Hist.:* the *Onward* at Salem on 3 December; the crest at Salem on the 3rd and at Champoeg on the 5th. The scene gives him two words for the day, *Tuesday* and *Thursday*, and nothing else, so that Marcus's question in the next scene can be answered. The woman tells him plainly once that the farms have been promised a boat. He hears it, and thinks of the people here. He must be right about the two hundred. *On the Jornada he learned what waiting costs* is behind it, and gets a clause at most. The flood is seen from one bank; chapter 19 has done the city. Stage 3: the boat, her size and her captain; the height of water; what the farms below were; how two hundred people were fed.
-status: reviewed
+status: locked
 -->
 
 A sack had burst on the landing plank, and there was a child down on her hands and knees, licking up the flour.

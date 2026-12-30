@@ -5,6 +5,7 @@ turn = """Everything comes at once, and nobody tells anybody the whole of it."""
 canon = ["CR-112", "CR-116", "CR-069", "CR-114", "CR-059"]
 mode = "pov"
 mode_note = "Elias, then Caleb, then Elias: three weeks of January at three places on the coast, and what they come to in March."
+locked = 2026-12-30
 +++
 
 § six-children · elias · 1862-01
@@ -20,7 +21,7 @@ unsaid: that there is nobody now to answer
 weight: scene
 target: 1300
 note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Vallejo names May on the boards, in his own voice, and not at the deathbed (author, 08:45). L662, L1064; CR-112 D-44; CR-116 A5; G1. *His arithmetic leaves him here:* no figure but the six. He has meant to write to San Pablo since June, and one clause says so; the letter itself is at Monterey (amends CR-116 A5, which has it in his coat: there is a decree in his coat in the next scene). He knows that there were seven, because the page of June had the youngest on the mare, and the page must let the reader follow that. *Martina* is his godmother: at San Carlos her hand was on his shoulder and she pressed his fingers, hard and briefly (chapter 9). Now she does not come across to him. She never tells him who forbade it (L1064), and Vallejo is the one who does. Vallejo had taken it since July that he knew. *He knew that too* is the end of the talk. Pico says hardly a word. Castro has been dead two years, one clause. A third of the godchildren are men whose own notes were protested in 1855 (L662); one clause, or left out. Stage 3: the burial's day; where at Oakland one was buried in June 1861 (the Catholic cemetery is said to date from 1863); the children's names and ages; Martina's age; the state of the roads.
-status: reviewed
+status: locked
 -->
 
 "Mind his feet," said somebody in the boat, in Spanish.
@@ -45,7 +46,7 @@ A canful went wide. It hit a small stone that was standing at the very edge of t
 
 He read the month again. He tried to put the days in their order, the mare, and the Monday when the letter came, and Marcus Vance blotting something with his eyes turned away, and they would not go into a row. The rain had begun to fill up the letters.
 
-When he raised his head Doña Martina was looking at him. She was straight across from him, behind the small boy. At San Carlos she had kept her hand on his shoulder all through the questions, and when it was over she had taken hold of his fingers and pressed them, hard, so that he should know he had got them right. She had seen what he was reading. He thought that she would come round to him; there were boards down behind Vallejo, and there was room on them. She looked for a little longer. Then she drew the small boy in against her skirt, and turned to the priest, and nodded, and he began, water or no water.
+When he raised his head Doña Martina was looking at him. She was across from him, beyond Pico, behind the small boy. At San Carlos she had kept her hand on his shoulder all through the questions, and when it was over she had taken hold of his fingers and pressed them, hard, so that he should know he had got them right. She had seen what he was reading. He thought that she would come round to him; there were boards down behind Vallejo, and there was room on them. She looked for a little longer. Then she drew the small boy in against her skirt, and turned to the priest, and nodded, and he began, water or no water.
 
 The box went down a certain way and stopped there, afloat, and the men on the ropes looked at one another.
 
@@ -92,7 +93,7 @@ unsaid: that somebody taught Ralston this, in 1855, and that it was Sherman
 weight: scene
 target: 1000
 note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Whether Ralston held is learned at the counter, five weeks later. The four-o'clock ending, the whistling teller, the bottle and the second joke are gone. L684; CR-069 P9; CR-116 A6. *The one scene in the section in which the count comes out*, and the word may be used at the counter. The line, never *the run*, in Elias. If anybody knows him in the street, he pretends not to. *Sherman's lesson* is unsaid here because chapter 36 has him tell it (*a line round the block*). No line points at June's forecast on the sheet, which looks proved today and isn't. The Reserve Bank stands ready and is not needed, one clause or none. *Why the vote will be held here:* the legislature came down by boat the week before (*Hist.*, 22 to 24 January), and one clause gives it. Stage 3: the day the mail came; the house's address and hours; what a drayman could have saved.
-status: reviewed
+status: locked
 -->
 
 The man in front of Elias sat down on the curb, and began to take off his boot.
@@ -167,7 +168,7 @@ weight: scene
 target: 1050
 plants: barn-roof
 note: *Re-cut (author, 30 December 2026, 08:04): no scene closes its own box.* Moved from chapter 39: told after the burial and the bank, though it happens in the same weeks. It tells what became of the far bank. *Revised with the scene before it (author, 21:55): two serious men, and both have a hand in it.* CR-114 A6; L670 (Marcus thinks the judge is right, and refuses in his own name); G1 Q6, Q8. The drafter knows the number and nobody on the page gives one. *The words are* "I'll see to it" *and not* "it's seen to" (author, 29 December 2026, 19:51): he has known it for as long as it takes to fold a paper. One room, no break. *The order of things:* he signs before the list comes, so he refuses the judge without knowing; that is kinder to him, and it leaves him nothing to undo it with. Caleb recognizes the folded sheet and does not ask. Marcus does not say *Cal* here (CR-114 A2: at Port Townsend and in 1864 only). He gives no reason for signing. The second ink is the names of the dead, and the page says only that there is a second ink. Hawaii's vote is named once (re-cut). `barn-roof`: he means to tell him when the water is down; it is never told. Stage 3: where the command sat; how Deady would word an order; the state of the river in January.
-status: reviewed
+status: locked
 -->
 
 Caleb watched his brother try to get the judge's seal off a bill for hay. It was red wax, as big as a dollar, and somebody had put the one down on top of the other before it was hard. Marcus had a penknife to it, and was going round the edge.
@@ -248,7 +249,7 @@ Caleb thought that there was something the matter with that. He had come up the 
 
 The ink on the other was still wet, and Marcus moved it to one side with one finger before he took it. It was not in an envelope. It had been folded in half, and in half, until it would not go any smaller, and it had got soft at the corners, and Caleb knew it. He had last had it in his hand, in the rain.
 
-Marcus opened it out. It was in pencil, a long row of names down the one side, and beside the lower ones somebody had since made a mark in ink.
+Marcus opened it out. It was in pencil, a long row of names, and beside the lower ones somebody had since made a mark in ink.
 
 He had begun at the top, as he always did. Halfway down his finger stopped. He went on to the bottom, and then he folded it up again. He did it along the folds that were there, one after another, and pressed the last one down with his thumb.
 
@@ -274,19 +275,19 @@ where: Ralston's counter, and the wharf beyond it, San Francisco
 present: CT-ELIAS, CT-RALSTON, CT-JOSEPH-DONOHOE
 mentioned: the house that is shipping, CT-PABLO-DE-LA-GUERRA
 turn: He comes with his hand on the decree, and lets ten thousand rifles go sooner than draw it, because the gold in January came back when nobody had ordered it to.
-synopsis: Twenty minutes before the gun on the steamer day of 1 March, a dray goes past Ralston's window with nine boxes of gold for London, ten thousand rifles' worth. Six houses have signed a sheet that says they will send no more. Ralston's own partner has the pen and will not use it: the street was mud twelve years ago, and New York will shut them out for good. He asks Elias whether he is going to stop the boxes. Elias undoes two buttons and takes hold of the decree, and does not answer. Ralston sees it, and has two men to win. He puts down a soldier's green Treasury note, with a twenty off the Yuba on top of it: in five years New York will come out here to borrow. Lend what, says Donohoe; in January they shut the door with three stacks left. Elias had not been told. Ralston owns to it, and says that the same people brought it back in the morning, and who told them to? Elias lays the decree on the counter, and says no. That's ten thousand rifles, says Donohoe. Yes. Donohoe signs, till the war's over and no longer, and shuts his door. The gun goes. Nobody comes out of the back room.
+synopsis: Twenty minutes before the gun on the steamer day of 1 March, a dray goes past Ralston's window with nine boxes of gold for London, ten thousand rifles' worth. Six houses have signed a sheet that says they will send no more. Ralston's own partner has the pen and will not use it: the street was mud twelve years ago, and New York will shut them out for good. He asks Elias whether he is going to stop the boxes. Elias undoes two buttons and takes hold of the decree, and does not answer. Ralston sees it, and has two men to win. He puts down a soldier's green Treasury note, with a twenty off the Yuba on top of it: in five years New York will come out here to borrow. Borrow what, says Donohoe; in January they shut the door with three stacks left. Elias had not been told. Ralston owns to it, and says that the same people brought it back in the morning, and who told them to? Elias lays the decree on the counter, and says no. Why didn't he sign it in January? They brought it back without. Then Donohoe has a condition: if Monterey ever prints a note like that one, his gold goes on the next boat. He signs, till the war's over and no longer, and shuts his door. The gun goes. Nobody comes out of the back room.
 reveals: institutions: the coast means to keep its gold and be a capital, and one partner does not believe in it
 build: Enters on the dray and the shotguns. Particulars: two buttons, and the hand that stays in the coat; the green note with the gold on top of it, and later the decree with the coffee on top of it; the mule under the planks; three stacks. Stops after the gun, on the door that nobody comes out of.
 unsaid: that the partners will part over this in 1864; that the drayman is the one who stood in front of him
 weight: scene
 target: 650
-note: *Rewritten three times (author, 30 December 2026, 08:36, 09:31 and 09:42: Elias undecided until the end, and the three stacks thrown in the fight): the fight is on the page, and what is at stake is something one can see.* No accounts, no Eugene Kelly, no Mr. Sather. L684; CR-069 P3, P4, P10, P12; the bankers who come to borrow are 1867's. *Pablo de la Guerra's twenty millions* is chapter 37's line. The Union's five-dollar demand note of 1861, green on the back, payable in coin until 30 December (*Hist.*). Nine boxes of some twenty-two thousand dollars; an Enfield at about twenty dollars. Donohoe was Eugene Kelly's partner in a San Francisco store founded in the latter part of 1849 (so 'fifty is likely; no source seen gives the day he landed); [G] the mule, though mules were lost in the mud of Montgomery Street that winter. Shipping to London breaks no law; the holdouts are not named.
-status: reviewed
+note: *Donohoe's condition (author, 30 December 2026, 10:17): if Monterey prints paper, his gold goes.* *Rewritten three times (author, 30 December 2026, 08:36, 09:31 and 09:42: Elias undecided until the end, and the three stacks thrown in the fight): the fight is on the page, and what is at stake is something one can see.* No accounts, no Eugene Kelly, no Mr. Sather. L684; CR-069 P3, P4, P10, P12; the bankers who come to borrow are 1867's. *Pablo de la Guerra's twenty millions* is chapter 37's line. The Union's five-dollar demand note of 1861, green on the back, payable in coin until 30 December (*Hist.*). Nine boxes of some twenty-two thousand dollars; an Enfield at about twenty dollars. Donohoe was Eugene Kelly's partner in a San Francisco store founded in the latter part of 1849 (so 'fifty is likely; no source seen gives the day he landed); [G] the mule, though mules were lost in the mud of Montgomery Street that winter. Shipping to London breaks no law; the holdouts are not named.
+status: locked
 -->
 
 The dray went by the window at a walk, with nine iron-bound boxes on it, and two men were sitting on the boxes, and each of them had a shotgun across his knees.
 
-"That's two hundred thousand dollars," said Ralston. "That's ten thousand Enfield rifles, with the bayonets."
+"Two hundred thousand dollars," said Ralston. "That's ten thousand Enfield rifles, with the bayonets."
 
 It was twenty minutes to twelve, on the first of March. At noon the British steamer would fire her gun and go, and in six weeks those boxes would be in London, to New York's credit, and it was London that had the rifles. There was no law against it. There was only a sheet on the counter, for nine houses to sign, that they would send no more until the war was over. Six had signed. The boxes were from one that wouldn't. The pen was in the hand of Ralston's own partner, Joseph Donohoe, and Donohoe had not put it to the paper.
 
@@ -294,23 +295,23 @@ It was twenty minutes to twelve, on the first of March. At noon the British stea
 
 Elias undid two buttons, and put his hand inside his coat.
 
-The decree had been wet through in January, and had dried to the shape of his ribs, and it wanted only his name. There was an officer on the wharf with six men. He could have those boxes back on the planks before the gun. And the six names would be off that sheet by dinnertime, for nobody keeps his word to the police. He could hear the wheels. He had hold of the edge.
+The decree had been wet through in January, and had dried to the shape of his ribs, and it wanted only his name. There was an officer on the wharf with six men. He could have those boxes back on the planks before the gun. And the six names would be off that sheet by dinnertime. He could hear the wheels. He had hold of the edge.
 
-Ralston had seen the buttons. He looked at the hand, and at the pen, and he went round behind the counter, quickly for so big a man, and put a banknote down in front of Donohoe. The back of it was green.
+Ralston had seen the buttons. He looked at the hand, and at the pen, and he went round behind the counter, quickly for so big a man, and put a green banknote down in front of Donohoe.
 
 "A woman brought me that yesterday. Her brother's with McClellan, and he sent it home. It's his pay. It says that the United States will give her five dollars for it, on demand, and there's nobody to demand it of! They're paying the army in that, Joe!" He slapped a twenty-dollar piece down on top of it. "And that's off the Yuba. You know where the rest of them went? Forty millions a year. I've stood on that wharf and watched it go, for eight years, and what did they ever send us back? Shirts! There isn't a brick on Wall Street that we didn't dig. And now it's staying. All but nine boxes. Put it in the shipyards, put it down the mines, lend it to him! You give me five years, and they'll come out here to borrow. *New York* will. They'll stand out there on top of your mule with their hats off."
 
-"Lend it?" said Donohoe. "Lend *what*? You had three stacks!"
+"Borrow?" said Donohoe. "Borrow *what*? You had three stacks!"
 
 One of the tellers had stopped with his hand in a drawer.
 
 "Five weeks ago, Billy! You shut that door at four o'clock, and there were three stacks on this counter, and I stood here and looked at them. And you'll lend to New York?"
 
-Elias had been on the other side of that window, with his cheek against it. He had watched four men paid by the clock. Three stacks was a quarter of an hour. Nobody had told him that. He had told the Council that the house was never in danger.
+Elias had been on the other side of that window, with his cheek against it. He had watched four men paid by the clock. Three stacks was a quarter of an hour. Nobody had told him that. He had told the Council that the house had held.
 
 "Three," said Ralston. He had gone red to the ears. "And I gave the steak to the porter, for I couldn't have got it down. And who was out there in the morning, Joe? The same ones! They'd had it in the house for one night, and they didn't like it. There was a drayman had four hundred dollars in his boots. Who told them to bring it back? Did you?" He had not looked round, but it was not Donohoe that he was asking. "Did *he*?"
 
-It was ten minutes to. One could not hear the wheels any more.
+It was ten minutes to. The wheels had gone quiet.
 
 "Well?" said Donohoe, to Elias.
 
@@ -318,13 +319,21 @@ Elias took his hand out of his coat, and the decree came out with it. He put it 
 
 "No," he said.
 
-"That's ten thousand rifles," said Donohoe.
+"How long have you had that?" said Donohoe.
 
-"Yes," said Elias.
+"Since January."
 
-Donohoe looked at him as he might have looked at a man who wanted money.
+"Why didn't you put your name to it?"
 
-"You're cracked," he said. "The pair of you." He bent down and signed, and he bore on it so that the nib spread. "It says till the war's over. I wrote that. And then we're a bank again, Billy, and we go back to New York. I'll hold you to it."
+"The people in that line brought their gold back without it," said Elias.
+
+Donohoe pushed out his lower lip. His eyes narrowed, and went down to Elias's open coat and up again, as they would have gone over a man who wanted money. Then he looked at the green note.
+
+"New York didn't ask," he said. "They shut the door in a morning, and sent us paper. If you ever print one of those at Monterey, ours goes on the next boat, decree or no decree."
+
+"I know it will," said Elias.
+
+"You're cracked," said Donohoe. "The pair of you. It says till the war's over. I wrote that. And then we're a bank again, Billy, and we go back to New York. I'll hold you to it." He bent down and signed, and he bore on it so that the nib spread.
 
 He went into the back room, and shut the door.
 

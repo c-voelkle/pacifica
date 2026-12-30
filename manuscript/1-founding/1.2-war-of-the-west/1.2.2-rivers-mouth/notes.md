@@ -139,3 +139,27 @@ All decisions and the words of the papers approved, with these catches worked in
 - What moves Donohoe is the price Elias pays (*That's ten thousand rifles.* *Yes.*).
 - The coin lies flat on the note, and the coffee later on the decree. Nothing stands on edge.
 - *Don't bring a decree for it* replaces *Ask me for it in gold*. Gone: the threat to print names in the *Alta*.
+
+### The author's edits in the Doc (30 December 2026, 10:05 to 10:20)
+
+- *That's ten thousand rifles* / *Yes* is out: Ralston has done that sum already.
+- Donohoe signs on a condition, from the author's own draft: *If you ever print one of those at Monterey, ours goes on the next boat, decree or no decree.* Canon to keep: Pacifica printing paper money would break the Agreement.
+- Elias's reason is said aloud: *They brought it back without.*
+- Small cuts by the author: *for nobody keeps his word to the police*; the green banknote in one phrase; *Borrow what?*; *The wheels had gone quiet.*
+
+## `sheet-one`, revised (author, 30 December 2026, 10:39)
+
+- The author liked the version before the re-cut better: some of Sherman's lines were stronger, and the re-cut read as chaotic. Its lines are back (*That's what I can't get over*; *He did*; *They're very regular people*), and the still point and the escape stay.
+- **Sherman is quick.** *Where in the nation are they?* is out. He stops before the sixteenth and says *That's Casey's four*, and fetches the sheet himself.
+- **They saw it coming.** The mission of late 1861 is named: *I told you in the fall*, and *We sent them Turner.* The last page of the section now hands the reader to I-5 by name.
+- New: with New Orleans gone, Farragut could be spared for the Pacific.
+- One cold reader: 8 of 10, coherent, quick. Three points taken (who was there is printed by states; the Ninth and Tenth accounted for; the river's use to Pacifica).
+
+**30 December 2026, 10:50, SECTION LOCKED (G4).** The author: *"Ok this is much better. I would say the section stands."* The four chapters are locked as they stand in the Doc.
+
+- **Last blind reader, over the whole section:** no fault that must be fixed; ready to lock. Four small slips corrected at the lock, in the Doc and here: Elias told the Council that the house *had held* (he had seen for himself that it was in danger); the list is a *long row of names* (it ran over the fold and on to the other side); Vallejo had known him *for seventeen years* (since 1845, chapter 9); Doña Martina is *beyond Pico*.
+- **Left as they are,** though noticed: a finger that stops on a list in three scenes; paper worn by folding; whether his answer to the boy is ever given; the pale-eyed man is not placed.
+- **For the author's one read:** the readers' summary (`manuscript/review/memory/digest/1.2.2-rivers-mouth.md`) and the ledger.
+- **The canon amendment** is `CR-114-R1`, PROPOSED; it is integrated on his word.
+- **Open, not holding the lock:** a S'Klallam reader for the fish seller's lines and Kah Tai; whether Donohoe was in the city by 1850 (his firm was founded there late in 1849); the date and the paces of the yard at Tlatelolco (`CR-114` A4).
+- **Next:** 1.2.3, with the live-question rule on trial.
