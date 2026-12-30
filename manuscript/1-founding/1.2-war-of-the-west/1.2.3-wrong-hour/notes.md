@@ -115,3 +115,13 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 
 - Two comments and his own edits, all in: Elias looks at the drawing on the wall before "You did", so that he has it from Ericsson's own work; the four words are bare because three desks read the mail; the first paragraph names Elias and gets him to Carquinez before the report is described.
 - **For every chapter to come:** in a scene with two men, *Elias* and not *one* ("Elias could see it in his face").
+
+### Chapter 45, Closer Than That (r1, 30 December 2026)
+
+- About 2,940 words against 2,500: the fight needed its ground. Mean sentence 12.9 against 13; short on purpose.
+- **Pass A.** Taken: the battery is six miles off by the fort, so it is off the page; Caleb knows Valverde on the first morning (Tuesday), and the fight is Thursday; Eyre's men lie on the *other* bank, so that the infantry wades past them; the fort is six miles from the ditch, and he rides back; men are killed and hit; the order is given twice and not three times (*Say I'm not here* is cut), and Eyre doesn't look at him; Carson's name comes from the lieutenant; Canby is a general; the volley comes when the wagon is between the trees; the convoy was taken first, and Canby went up after it; four similes cut.
+- **Pass B1.** Taken: Canby and Fort Craig get a side; the wagons are empty; half of the column came over the Gila in September. *The hardest thing that he did all day* is cut.
+- **Pass B2.** It thought of the mill at once when he gave the order, and nobody on the page does. It wanted to know what the wagons were for, and where the trees stood; both are clearer.
+- **New, for the author:** the order is to shoot the lead team, and not the driver. He nearly shouts it early himself. Eyre's men let a thousand men wade by. The receipt, the tablecloth and the flag left up after sundown are invented. The four words have printed themselves off, wet, at the head of the page.
+- **Different from the record:** it no longer stops on the watch (chapter 43 does). He answers the letter, all but the last line, and tells Elias how Dolores is.
+- **For the lock:** the Union's company on the Contadera is gone by Tuesday (half a clause); `CR-061` C10 doesn't say what became of it.
