@@ -130,3 +130,12 @@ All decisions and the words of the papers approved, with these catches worked in
 - Back in: *three stacks*, and the steak that went to the porter. Out: Kelly, Sather, the books, the long decree, *told as much in June*.
 - A cold reader scored the excitement 7 of 10 and felt the stakes; four of five cuts taken.
 - **Placement confirmed (author, 09:31):** it ends chapter 40, and the Chronicler opens 41.
+
+## `the-counter`, third rewriting (review sent by the author, 30 December 2026, 09:42)
+
+- **Elias does not answer** until the end. Ralston sees the hand in the coat, and pitches to two men.
+- **The three stacks are Donohoe's**, thrown in front of the teller, and Elias hears it for the first time.
+- What decides it: the depositors brought the gold back in the morning, and nobody had told them to. New to canon: Elias had told the Council that the house was never in danger.
+- What moves Donohoe is the price Elias pays (*That's ten thousand rifles.* *Yes.*).
+- The coin lies flat on the note, and the coffee later on the decree. Nothing stands on edge.
+- *Don't bring a decree for it* replaces *Ask me for it in gold*. Gone: the threat to print names in the *Alta*.
