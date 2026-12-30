@@ -125,3 +125,4 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **New, for the author:** the order is to shoot the lead team, and not the driver. He nearly shouts it early himself. Eyre's men let a thousand men wade by. The receipt, the tablecloth and the flag left up after sundown are invented. The four words have printed themselves off, wet, at the head of the page.
 - **Different from the record:** it no longer stops on the watch (chapter 43 does). He answers the letter, all but the last line, and tells Elias how Dolores is.
 - **For the lock:** the Union's company on the Contadera is gone by Tuesday (half a clause); `CR-061` C10 doesn't say what became of it.
+- Reading copy r1: https://claude.ai/artifact/Psv3RQ8dFTMiEtpzFkEQDa
