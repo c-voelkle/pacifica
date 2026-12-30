@@ -271,71 +271,63 @@ Marcus put the paper in the drawer.
 § the-counter · elias · 1862-03
 <!--
 where: Ralston's counter, and the wharf beyond it, San Francisco
-present: CT-ELIAS, CT-RALSTON, CT-JOSEPH-DONOHOE, Mr. Sather, the sixth name
-mentioned: the two houses that would not sign, Eugene Kelly, CT-KAIULANI
-turn: He does not draw the decree, and the houses keep their gold at home; and he takes for consent what Ralston has forced from his own partner.
-synopsis: Twenty minutes before the gun on the steamer day of 1 March, a dray goes past Ralston's window with nine boxes for London. It belongs to one of the two houses that would not sign the Agreement. Donohoe has the pen, and will not use it: it is Eugene Kelly's whole trade, and the two will take their accounts. He asks Elias whether he is going to stop them. Elias has the decree in his coat, and the assembly sits a few streets off and votes in May. He undoes two buttons, and says no. Ralston says what will happen to a house that ships: by April nobody on the street will take its paper. Donohoe signs, and says that it holds until the war is over, and that he will hold Ralston to that. He shuts his door. Elias gives up the decree, and the coffee goes on it. The gun goes, and the gold with it. Ralston is looking at his partner's door.
-reveals: institutions: the houses hold their gold at home by their own word, not all of them, and at a price between two partners
-build: Enters on the dray and the shotguns. Particulars: two buttons; the nib spread; the decree that will not lie flat, and the coffee on it. Stops after the gun, on the door that nobody comes out of.
-unsaid: that the partners will part over this in 1864; and that he has been told once before to go and ask, by a man who was not talking about bankers
+present: CT-ELIAS, CT-RALSTON, CT-JOSEPH-DONOHOE
+mentioned: the two houses that would not sign, CT-PABLO-DE-LA-GUERRA
+turn: He does not draw the decree, and sees what the man in front of him is after: not to keep New York out, but to take its place.
+synopsis: Twenty minutes before the gun on the steamer day of 1 March, a dray goes past Ralston's window with nine boxes of gold for London, ten thousand rifles' worth. Six houses have signed a sheet that says they will send no more. Ralston's own partner has the pen, and will not use it: the street was mud twelve years ago, and New York will shut them out for good. He asks Elias whether he is going to stop the boxes. Elias has the decree in his coat, and undoes two buttons, and says no. Ralston puts a green Treasury note on the counter, a soldier's pay that nobody will redeem, and stands a twenty-dollar piece on its edge beside it. The gold is all still here. In five years New York will come out here to borrow. Donohoe signs, till the war's over and no longer, and shuts his door. Ralston stands his coffee on the decree, and says how near it was in January. The gun goes, and the coin falls over. Nobody comes out of the back room.
+reveals: institutions: the coast means to keep its gold and be a capital, and one partner does not believe in it
+build: Enters on the dray and the shotguns. Particulars: two buttons; the green note and the coin on its edge; the mule under the planks; three stacks, and the steak that went to the porter. Stops after the gun, on the door that nobody comes out of.
+unsaid: that the partners will part over this in 1864, and that the coin fell
 weight: scene
 target: 650
-note: *Rewritten (author, 30 December 2026, 08:36): the fight is on the page, before the decision and not after it.* L684; CR-069 P3, P4 (Donohoe keeps the letter of the Agreement and wants it ended; they quarrel in private and part as friends in 1864), P10; CR-116 A6. Elias does not notice the crack, and the narration does not say so. *Order a banker, and it'll be in London before you've blotted the thing* (chapter 36) is behind *Till Tuesday*. Shipping to London breaks no law; the holdouts are not named, and the page must not suggest a real house. That January held is told by the porter's coal scuttle and by Ralston's being there. [G] what a house could do to another that would not sign.
+note: *Rewritten twice (author, 30 December 2026, 08:36 and 09:31): the fight is on the page, and what is at stake is something one can see.* No accounts, no Eugene Kelly, no Mr. Sather. L684; CR-069 P3, P4, P10, P12; the bankers who come to borrow are 1867's. *Pablo de la Guerra's twenty millions* is chapter 37's line. The Union's five-dollar demand note of 1861, green on the back, payable in coin until 30 December (*Hist.*). Nine boxes of some twenty-two thousand dollars; an Enfield at about twenty dollars. [V] whether Donohoe was in San Francisco by 1850; [G] the mule, though mules were lost in the mud of Montgomery Street that winter. Shipping to London breaks no law; the holdouts are not named.
 status: reviewed
 -->
 
-The dray went by the window at a walk, with two men sitting on the boxes, and each of them had a shotgun across his knees.
+The dray went by the window at a walk, with nine iron-bound boxes on it, and two men were sitting on the boxes, and each of them had a shotgun across his knees.
 
-"How many was that?" said Donohoe. He had the pen in his hand, and he had not put it to the paper.
+"That's two hundred thousand dollars," said Ralston. "That's ten thousand Enfield rifles, with the bayonets."
 
-"Nine," said Ralston.
+It was twenty minutes to twelve, on the first of March. At noon the British steamer would fire her gun and go, and in six weeks those boxes would be in London, to New York's credit, and it was London that had the rifles. There was no law against it. There was a sheet on the counter, nine lines, and the houses that signed it would send no more until the war was over. Six had signed. Two had told Ralston to go to the devil, and the boxes were from one of those. The pen was in the hand of his own partner, Joseph Donohoe, and Donohoe had not put it to the paper.
 
-It was twenty minutes to twelve, on the first of March, and at noon the British steamer would fire her gun and go. The war had stopped the ships for New York. But a house could still box its gold for London, by Panama, and London sold it on to New York, and nobody on Montgomery Street was obliged to know. There was a sheet on the counter, nine lines, by which the houses that signed would send no more of it until the war was over, and would show one another their books. It had six names. Ralston had been the whole of February getting them. Two houses had said no to him, and those nine boxes belonged to one of the two.
+"I was here in 'fifty," said Donohoe. "There was a mule went down in the mud in front of that door, and they couldn't get her out, so they laid planks across her. She's there now. That's how long there's been a street. And you want to stand on that, Billy, and tell New York that it can't have its gold?" He had a dry, tired voice. "They'll shut us out for good. We won't be a bank. We'll be a counter in a mudhole, with a flag on it, and they vote on the flag in May." He turned round to where Elias was sitting, on a clerk's stool, at the end. "I beg your pardon," he said. "Are you going to stop them?"
 
-"If he's not on there, I'm not," said Mr. Sather. His was the sixth name. It was his porter who had run across the street in January with the coal scuttle. He had stayed standing at the counter, near enough to the sheet to take it back.
-
-"He'll sign," said Ralston.
-
-Joseph Donohoe had written most of the nine lines himself. He wore black alpaca sleeves over his own, to save the cuffs, and he was reading it through as if it had come from somebody else's lawyer. "This is Eugene's whole trade," he said. Eugene was Mr. Kelly, their partner, in New York. "Gold's at a premium there now. It'll be higher next month, and the month after. I'll sit in that room and read what it's got to, and I'll have put my name to it that I can't sell him any. And those two can." He had not said it to Ralston. He was looking down the counter to the end, where there was a clerk's stool. "Are you going to stop them?" he said.
-
-The decree was in Elias's coat. It had eleven articles, and by the first of them nobody might send a dollar in coin out of the country, and it had been in there for five weeks, since the morning after the line, when Ralston had come up the hill out of breath and asked him for a month. It had been wet through and had dried on him, and he could feel the edge of it when he breathed. It wanted only his name. There was a customs officer on that wharf with six men, and it was four streets, and he could have those boxes back on the planks before the gun. By one o'clock they would know it at the Merchants' Exchange, where the assembly sat, that the Protector had laid his hand on a private man's gold; and in ten weeks they would vote. Mr. Sather had his hand beside the sheet. He would want his name back, if there was going to be a law. They all would. Elias got that in order quite quickly. But it was nine boxes, and it was going to the enemy, and he could hear the wheels.
+The decree was in Elias's coat. It had been there for five weeks, and it had been wet through, and had dried to the shape of his ribs. It wanted only his name. It was four streets to the wharf, and there was an officer on it with six men, and he could have those boxes back on the planks before the gun. It was three streets to the room where the assembly sat. And the six names would be off that sheet by dinnertime, for nobody keeps his word to a man who has sent the police. He could hear the wheels.
 
 He had undone two buttons.
 
 "No," he said.
 
-Donohoe waited to see whether there was any more of it. Then he turned round. "What does stop them?" he said. "What do I get for it, Billy? They ship and we don't. They'll have our accounts by the summer."
+"Good," said Ralston. He had gone behind the counter, and he came back with something in each hand, and put the one down in front of Donohoe. It was a banknote, and the back of it was green. "A woman brought me that on Tuesday. Her brother's with McClellan. It's his pay. It says that the United States will give her five dollars for it, on demand." He let him read it. "There's nobody to demand it of. They've locked up every ounce they had. They're paying the army in that, Joe!"
 
-"It'll be in the *Alta* tomorrow who shipped, and how much," said Ralston. "It always is." He was still looking down the street, the way that the dray had gone. He had a pleasant voice, and he did not raise it. "We're showing each other our books. They're not showing theirs. So let them go to London. By April there won't be a house here that takes their paper. Nobody'll clear for them. Nobody'll carry them over a Sunday. And the next time there's a line in this street they can stand and look at it."
+The other was a twenty-dollar piece. He stood it on its edge, beside the note, and took his finger away, and it stayed up.
 
-Mr. Sather had begun to study his hat.
+"That's off the Yuba. It's never been anywhere. You know where the rest of them went? Forty millions a year. I've stood on that wharf and watched it go, twice a month, for eight years, and what did they ever send us back? Shirts! There isn't a brick on Wall Street that we didn't dig. And now it's here. All but nine boxes. Nobody ever let it pile up before!"
 
-"And Eugene?" said Donohoe.
+"Billy," said Donohoe.
 
-"Eugene can see which coast this house is on."
+"So put it in the shipyards, put it down the mines, lend it to him!" That was Elias. "And every month that it doesn't come, that paper's worth less, and they print some more. You give me five years. They'll come out here to borrow. *New York* will. They'll stand out on that sidewalk with their hats off, on top of your mule, and wipe their feet."
 
-"It's his house too. It's got his money in it."
+One of the tellers had stopped with his hand in a drawer.
 
-"It's got mine," said Ralston.
+"You're cracked," said Donohoe, but he did not say it at once. He was looking at the coin. "And those two?"
 
-It was nine minutes to twelve by the clock over the vault. Donohoe bent down and signed. He bore on it so that the nib spread, and he did not blot it.
+"It'll be in the *Alta* tomorrow who shipped," said Ralston, quite pleasantly. "By April there won't be a house in this city that takes their paper. They can try London for some."
 
-"It says till the war's over," he said. "I wrote that. I'll hold you to it."
+Donohoe bent down and signed. He bore on it so that the nib spread.
+
+"It says till the war's over," he said. "I wrote that. And then we're a bank again, Billy, and we go back to New York. I'll hold you to it."
 
 He went into the back room, and shut the door.
 
-Mr. Sather blotted it for him.
-
-"Well," said Ralston, "that's seven." He came along the counter with his coffee. "Is that it?"
-
-Elias had got it out. It had come out the shape of his ribs, and it would not lie flat. He pushed down the one end of it, and the other came up.
+Elias had got the decree out. It would not lie flat. He pushed down the one end of it, and the other came up.
 
 "It would have held," he said.
 
-"Till Tuesday," said Ralston, and stood the cup on it, and some of the coffee went over.
+"Till Tuesday," said Ralston, and stood his coffee on it, and some of the coffee went over. He looked at his hand. "I saw you in January," he said. "You were up against my window. We shut the door that night with three stacks on the counter. I gave the steak to the porter."
 
-There was a ring round the third article directly. Elias looked at that, and at the other sheet, with the seven names. They had been asked, and they had done it. He had been told as much in June, more than once, and he had not believed it of bankers. There would be a loan to raise by the summer, if he was still there to raise it, and there was nothing yet from Victoria about the boat. He was thinking how it would be if one went round for the loan, too, and asked them for it in coin, when the gun went, down at the wharf, and the pen jumped a little in the tray.
+Three stacks was a quarter of an hour. Five weeks ago the man had been that far from having no bank, and he was going to have New York wipe its feet. *There are twenty millions of them,* Pablo de la Guerra had said in July, and nobody at the table had anything to put against it. Elias looked at the note. They could go on printing those until the presses wore out. He looked at the other one, on its edge.
 
-"There they go," said Ralston.
+"You'll want a loan by the summer," said Ralston. "Ask me for it in gold."
 
-He was not looking at the street any more. He had turned his head toward the back room, and he stood like that, with his hand on the counter. Nobody came out of it.
+Down at the wharf the gun went. The pen jumped in the tray, and the twenty fell over, and rolled, and Ralston put his hand flat on it without looking. He was looking at the back room. Nobody came out of it.

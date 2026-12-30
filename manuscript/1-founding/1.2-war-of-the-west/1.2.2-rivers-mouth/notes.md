@@ -122,3 +122,11 @@ All decisions and the words of the papers approved, with these catches worked in
 - **Taken, all:** the votes in May go from the deathbed to Vallejo on the boards (*I do not know who is to talk to the river counties*); the letter to Lincoln is *not a paper to have read out in an assembly in May*; the carriage door no longer sticks; *a fellow named McArthur*; the record of `the-narrow-vote` no longer cites Hawaii's act.
 - **Hawaii** is settled in the bridge that opens 1.2.3, in two sentences, and not in 1.2.5.
 - **`the-counter` moves to the end of chapter 40** (author, 30 December 2026, 09:09: he missed the Chronicler at the beginning of 41). Chapter 41 opens on the pinhole again, and chapter 40 ends on Donohoe's shut door.
+
+## `the-counter`, second rewriting (author, 30 December 2026, 09:31)
+
+- "The reader doesn't care about eugene's trade." Now the stake is on the counter: a soldier's green note that nobody will redeem, and a twenty-dollar piece off the Yuba, stood on its edge. Ralston does not mean to keep New York out; he means to have it come out here and borrow.
+- Donohoe's case is the mule under the planks. He signs *till the war's over*, and then back to New York: that is 1864.
+- Back in: *three stacks*, and the steak that went to the porter. Out: Kelly, Sather, the books, the long decree, *told as much in June*.
+- A cold reader scored the excitement 7 of 10 and felt the stakes; four of five cuts taken.
+- **Placement confirmed (author, 09:31):** it ends chapter 40, and the Chronicler opens 41.
