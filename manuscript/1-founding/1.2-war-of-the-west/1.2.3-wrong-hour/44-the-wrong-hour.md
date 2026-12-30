@@ -1,6 +1,6 @@
 +++
 dateline = "Carquinez, Monterey and Washington · July – September 1862"
-synopsis = """Elias reads Marcus's report on the turret ship aloud to Ericsson, who learns that a question of Turner's has saved the river. In September he widens the credit at Richmond. Sherman will not carry it there. Caleb's report on Mesilla is on the desk, with nobody's name in it. Elias explains why Lincoln cannot free anybody before the spring. In Washington there has been a paper in a drawer since July."""
+synopsis = """Elias reads Marcus's report on the turret ship aloud to Ericsson, who learns which of her fans ran. In September he widens the credit at Richmond. Sherman will not carry it there. Caleb's report on Mesilla is on the desk, with nobody's name in it. Elias explains why Lincoln cannot free anybody before the spring. In Washington there has been a paper in a drawer since July."""
 turn = """The Republic ties itself to Richmond a few weeks before the war changes its meaning."""
 canon = ["CR-115", "CR-068", "CR-061", "CR-114"]
 mode = "mixed"
@@ -12,14 +12,14 @@ mode_note = "Elias, and then eighty words from the Chronicler, because nobody at
 where: Ericsson's office above the yard, Carquinez
 present: CT-ELIAS, CT-ERICSSON, a clerk with the mail (recites the postmarks)
 mentioned: CT-MARCUS-I, CT-LOGAN-TURNER, the river pilot, the ship's engineer
-turn: Ericsson learns that his apprentice's question has saved the ship, and that he never thanked him.
-synopsis: Ericsson will not sit down, so Elias has to read it to him. Marcus names everybody, the pilot and the firemen too. It was the fourth day off the bar, and the coal was half slate, and the men had their heads up the hatch for air. Elias hears it as he reads it. He was there when Turner asked. A sea wet the strap that drove the port fan, and it flew off. With one fan she could go or she could turn her turret, and her engineer gave everything to the turret. The pilot had her anchored where the Union's ships had to come to her. Leather, shouts Ericsson. Who puts leather in a ship? "You did," says Elias. The starboard fan ran. If it had not, they would have gone past her to Portland, and the column would have had to come back from the Rio Grande. Ericsson sits down. He asks if Turner is alive. Then he asks what sort of paper a person can get in this office. The clerk has nothing from the Gila.
+turn: Ericsson hears which fan ran, and for the first time asks for paper to write to an apprentice.
+synopsis: Ericsson will not sit down, so Elias has to read it to him. Marcus names everybody, the pilot and the firemen too. It was the fourth day off the bar, and the coal was half slate, and the men had their heads up the hatch for air. Elias hears it as he reads it. He was there when Turner asked. A sea wet the belt that drove the port fan, and it flew off. With one fan she could go or she could turn her turret, and her engineer gave everything to the turret. The pilot had her anchored where the Union's ships had to come to her. Leather, shouts Ericsson. Who puts leather in a ship? "You did," says Elias. The starboard fan ran. If it had not, they would have gone past her to Portland, and the column would have had to come back from the Rio Grande. Ericsson sits down. He asks if Turner is alive. Then he asks what sort of paper a person can get in this office. The clerk has nothing from the Gila.
 reveals: technology: a ship is saved by the part that was doubled because someone asked what fails
-build: Enters on Ericsson telling him to read it again from the coal. Particulars: the wet strap; the hand with the finger gone; the sheet of paper. Stops on the clerk going through the mail, and nothing in it from the Gila. *Closes* the ship; *leaves* the column out of sight.
+build: Enters on Ericsson telling him to read it again from the coal. Particulars: the wet belt; the hand with the finger gone; the sheet of paper. Stops on the clerk going through the mail, and nothing in it from the Gila. *Closes* the ship; *leaves* the column out of sight.
 unsaid: that a question saved the river
 weight: scene
 target: 700
-note: CR-115 A6.1, D-13; L674, L676; CR-114-R1 D-3: Ericsson has not forgiven Elias for sending Turner south, so he asks whether he is alive and not where he is. The locked chapters 33 and 34 have the question and the two fans; it is not explained again beyond a clause. The likeness to Logan's bad link in I-5 is never pointed at. Whether the letter arrives is not told. The section's one comedy. The reader knows what happened at Mesilla, and Elias does not. Stage 3: the day of the fight; the ship's name (OPEN in canon); whether *Portland* and the column's recall can be said so flatly.
+note: CR-115 A6.1, D-13; L674, L676; CR-114-R1 D-3: Ericsson has not forgiven Elias for sending Turner south, so he asks whether he is alive and not where he is. The locked chapters 33 and 34 have the question and the two fans; it is not explained again beyond a clause. The likeness to Logan's bad link in I-5 is never pointed at. Whether the letter arrives is not told. The section's one comedy. *Belt* and never *strap*, which is Pruett's (outline review). One clause says that she was finished in the spring and sent out to the river, since the reader last saw her unbuilt. The reader knows what happened at Mesilla, and Elias does not. Stage 3: the day of the fight; the ship's name (OPEN in canon); whether *Portland* and the column's recall can be said so flatly.
 status: stub
 -->
 
@@ -31,7 +31,7 @@ mentioned: CT-CALEB, CT-ABRAHAM-LINCOLN, CT-MARCUS-I
 turn: He lends Richmond more on the day that Sherman refuses to carry it, and sees the hole in Caleb's report.
 synopsis: Caleb's report is seven weeks old. There was firing at the mill at Mesilla, and it gives the losses on both sides as numbers. Caleb names every mule he ever met, and here he has named nobody. Elias has a letter to him on the desk about wheat, and at the foot of it he writes: *Who gave the word?* It goes in the bag. Richmond's agent comes, and mentions Mesilla once, politely, and Elias regrets it. They both want the paper signed. The credit goes out by Matamoros, a neutral port that the Union's navy can watch and may not close; and by next year, if the column does its work, there will be a road. Sherman won't take the mission south. He says it standing still, with his cigar out. The Republic may lend what it likes, and he will not carry it there. He asks what happens when Lincoln makes it a war about the slaves. Elias tells him, very well, why Lincoln can't do that before the spring. Sherman goes. Elias signs.
 reveals: economy: a government can be lent its independence, at interest, through somebody else's harbor
-build: Enters on the agent's pear, or on a mule named in Caleb's last letter but one. Particulars: the numbers with no names; the four words; Sherman's dead cigar; the pen. Stops on the signature. *Closes* the credit; *leaves open* the four words.
+build: Enters on a mule, by name, in Caleb's last letter but one. Particulars: the numbers with no names; the agent's pear; the four words; Sherman's dead cigar; the pen. Stops on the signature. *Closes* the credit; *leaves open* the four words.
 unsaid: that he once wrote a report like Caleb's
 weight: set-piece
 target: 1900
@@ -48,7 +48,7 @@ mentioned: CT-ABRAHAM-LINCOLN
 turn: The reader learns that what Elias has just ruled out was written seven weeks ago.
 synopsis: Three sentences. On the twenty-second of July Lincoln had read his cabinet a paper that would free the slaves of every State still in rebellion at the new year. One of them thought that after such a summer it would sound like a cry for help, and Lincoln had put it away. It was waiting for a victory.
 reveals: none: the drawer turns the scene before it and belongs to it
-cites: Lincoln's draft of 22 July 1862; a cabinet member's diary, July 1862
+cites: Lincoln's draft of 22 July 1862; the recollection of the painter who had it from Lincoln, 1866
 build: Enters on the date. Particulars: the drawer; the one word that he was waiting for. Stops on *victory*. *Leaves open* when.
 unsaid: when it will come
 kind: bridge

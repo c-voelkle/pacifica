@@ -2918,21 +2918,22 @@ canon = ["CR-068 B8"]
 note = "To be checked at Stage 3."
 
 [[doc]]
-id = "cabinet-diary-july-1862"
-title = "a cabinet member's diary, July 1862"
-aliases = ["a cabinet member's diary"]
-kind = "diary"
+id = "cabinet-recollection-1866"
+title = "a painter's recollection of Lincoln on the drawer, 1866"
+aliases = ["the recollection of the painter who had it from Lincoln"]
+kind = "memoir"
 standing = "analogue"
-date = "1862-07-22"
-creator = "a member of Lincoln's cabinet"
-audience = "himself"
-agenda = "to have it down that day"
-says = "That the paper was read, and that it was thought better to wait for a success."
-omits = "How long."
-credibility = "written close to the day"
-held = "Washington"
-differs = "In our world the advice to wait is known from later recollection; Stage 3 settles whose word he has."
+date = "1866"
+creator = "a painter who had sat with Lincoln for some months"
+audience = "buyers of his book"
+agenda = "to tell what he had been told"
+says = "That the Secretary of State advised waiting for a success, so that it should not sound like a cry for help, and that Lincoln put the paper by."
+omits = "Anything that Lincoln did not choose to tell him."
+credibility = "told years afterward, by a man who admired him"
+held = "printed"
+differs = "In our world this is Francis Carpenter's book. Here Lincoln has lost his office by then, and the painter's months with him are Stage 3's to check."
 canon = ["CR-068 B8"]
+note = "Replaces a diary of July 1862, on the outline reviewer's finding: the advice to wait is known from later recollection."
 
 [[silence]]
 id = "paiute-dead-1860"

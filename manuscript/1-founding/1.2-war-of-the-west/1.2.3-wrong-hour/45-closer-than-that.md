@@ -1,7 +1,7 @@
 +++
 dateline = "The Jornada del Muerto and Valverde · October 1862"
 synopsis = """Caleb lays water along the Jornada in plain sight, on the ground where he was carried in 1841. At Valverde the column takes Canby's wagons and cannot keep his men out of the fort. The surgeons go in under a flag. In the evening the mail comes up, with a letter about wheat and four words at the foot of it."""
-turn = """They win the battle, and the fort's flag is still up in the morning."""
+turn = """They win the battle, and at dark the fort's flag is still up."""
 canon = ["CR-115", "CR-061", "CR-114"]
 mode = "pov"
 mode_note = "Caleb alone: three pieces of a campaign that only he could have."
@@ -13,7 +13,7 @@ where: the Jornada del Muerto; Valverde and the river road below it
 present: CT-CALEB, CT-EDWARD-EYRE, CT-SALVADOR-VALLEJO, a teamster (hums hymns), a surgeon (fastens his cuffs with horseshoe nails)
 mentioned: CT-EDWARD-CANBY, CT-KIT-CARSON, CT-MARSHALL-HOWE, CT-HENRY-PRUETT, CT-ELIAS
 turn: He wins the river road and not the fort, and is asked by letter what he has not told.
-synopsis: The barrels go down along the Jornada where Canby's pickets can count them. That is what they are for. How far apart does he want them? asks the teamster. Closer than that, says Caleb. In 1841 he crossed it on a boy's neck, with Pruett on the other side of him. His knee finds Valverde before the map does, and he tells Salvador Vallejo about the mule. This time he says how: he tells Eyre where to stand, how far off, at what, and when to stop, and then he tells him again. "Yes, General," says Eyre, and looks at him. They fight for the wagons, by the river, in the cottonwoods, from two sides at once. Carson's New Mexicans stand as well as anybody he has seen, and he would have liked to have them. Canby gets a thousand men back into the fort and not one wagon. Caleb sends his surgeons in under a flag, and Canby sends out a receipt. The flag is still up over the fort. The mail comes that evening. He reads down through the wheat to the end of it, and puts it in the saddlebag with the watch.
+synopsis: The barrels go down along the Jornada where Canby's pickets can count them. That is what they are for. How far apart does he want them? asks the teamster. Closer than that, says Caleb. In 1841 he crossed it on a boy's neck, with Pruett on the other side of him. His knee finds Valverde before the map does, and he tells Salvador Vallejo about the mule. He tells Eyre where to stand, how far off, at what, and when to stop, and then he tells him again. Eyre gives him the distance back, and says "Yes, General." They fight for the wagons, by the river, in the cottonwoods, from two sides at once. Carson's New Mexicans stand as well as anybody he has seen, and he would have liked to have them. Canby gets a thousand men back into the fort and not one wagon. Caleb sends his surgeons in under a flag, and Canby sends out a receipt. The flag is still up over the fort. The mail comes that evening. He reads down through the wheat to the end of it, and puts it in the saddlebag with Eyre's paper and the watch.
 reveals: character: after July he gives every order twice, with the distance in it
 build: Enters on the teamster's question about the barrels. Particulars: a bung that he tries with his thumb; the knee; the order said twice; a wagon jammed between two felled trees; the receipt. Stops on the letter and the watch, with the fort's flag against the light. *Leaves open* the fort, and the four words.
 unsaid: why he says it twice
