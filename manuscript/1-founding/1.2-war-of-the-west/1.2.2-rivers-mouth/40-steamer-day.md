@@ -29,7 +29,7 @@ They had him up on the rail by then, and four men on the landing had got hold of
 
 Elias was getting his dead out of the gazette that winter. This one had been in Tuesday's, in four lines, between the height of the river at Sacramento and a strayed mule, and he had read about the mule as well before he understood what the others had said. *At his residence, San Pablo, after a long illness, Don Juan B. Alvarado, formerly Governor.* There had been no letter. He supposed that it was behind somewhere, like all the rest of the mail, and he had got the navy to raise steam in the oldest of its steamers, and had come up the coast in his black coat, being sick. It had given him time to think of the letter that he owed. He had had one from San Pablo in his drawer since June, and he had always meant to answer it properly, when he had an afternoon.
 
-Alvarado was his godfather. He had stood at his right hand at the font at San Carlos, when Elias was twenty-one and knew everything.
+Alvarado had stood at his right hand at the font at San Carlos, when Elias was twenty-one and knew everything.
 
 They said the Mass for him at St Mary's, with a bucket standing in the aisle, and carried him out to the burying ground at a walk, and there they had to wait, because the grave would not stay dug. The water came in at the sides. A man was down in it to his thighs, bailing with a milk can, and after every canful he looked up, in case they should have decided to begin.
 
@@ -91,7 +91,7 @@ note: L684; CR-069 P9; CR-116 A6. *The one scene in the section in which the cou
 status: reviewed
 -->
 
-The man in front of Elias sat down on the curb, in the rain, and began to take off his boot.
+The man in front of Elias sat down on the curb, and began to take off his boot.
 
 It was a quarter past nine on Monday morning, and the line at Donohoe and Ralston's already went down Montgomery Street as far as a hatter's. The mail had come in from Panama the day before. New York had stopped paying in coin. The banks there had shut their gold up on the thirtieth of December, all of them in one morning, and Washington had shut up its own, and anybody with a claim on either of them could have paper for it and be thankful. By breakfast the whole city had heard that. The next thing that it heard was that Ralston had a partner in New York, a Mr. Kelly, and it put its coat on and went out.
 
@@ -192,7 +192,3 @@ There was a ring round the third article directly. Elias looked at that, and at 
 "I had a fellow go through the books for you that night. You haven't got a cent in the place."
 
 "No," said Elias.
-
-"Have you had anything to eat?" said Ralston.
-
-Down at the wharf the steamer fired her gun, and the pen jumped a little in the tray. Nobody in the street looked up.
