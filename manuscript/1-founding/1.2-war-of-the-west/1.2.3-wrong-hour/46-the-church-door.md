@@ -134,7 +134,7 @@ He was on his way to Texas, and he should have been at Santa Fe a week by now, w
 
 "I've got two captains who'd do it tonight," said Elias. "They're from Los Angeles. One of them's a lawyer. I wouldn't let them do it tonight. I'd do it properly. Both of the judges are alive. The most of the jury is. I'd give them every single thing that he didn't get, and somebody to read them the evidence in whatever language they liked. They've been sitting down to dinner in this town for fifteen years."
 
-"I know it," said Carson. "I've eat with them."
+"I know it," said Carson. "I've eaten with them."
 
 He moved off then, between the graves, toward the gate. He walked as if the ground was something that he had heard about and did not altogether trust, and Elias, who was a head taller, had to step out to keep up with him.
 
