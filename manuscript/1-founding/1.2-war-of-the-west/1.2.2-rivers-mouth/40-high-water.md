@@ -45,7 +45,7 @@ A canful went wide. It hit a small stone that was standing at the very edge of t
 
 He read the month again. He tried to put the days in their order, the mare, and the Monday when the letter came, and Marcus Vance blotting something with his eyes turned away, and they would not go into a row. The rain had begun to fill up the letters.
 
-When he raised his head Doña Martina was looking at him. She was straight across from him, behind the small boy. At San Carlos she had kept her hand on his shoulder all through the questions, and when it was over she had taken hold of his fingers and pressed them, hard, so that he should know he had got them right. She had seen what he was reading. He thought that she would come round to him; there were boards down along the foot, and there was room on them. She looked for a little longer. Then she drew the small boy in against her skirt, and turned to the priest, and nodded, and he began, water or no water.
+When he raised his head Doña Martina was looking at him. She was straight across from him, behind the small boy. At San Carlos she had kept her hand on his shoulder all through the questions, and when it was over she had taken hold of his fingers and pressed them, hard, so that he should know he had got them right. She had seen what he was reading. He thought that she would come round to him; there were boards down behind Vallejo, and there was room on them. She looked for a little longer. Then she drew the small boy in against her skirt, and turned to the priest, and nodded, and he began, water or no water.
 
 The box went down a certain way and stopped there, afloat, and the men on the ropes looked at one another.
 
@@ -78,7 +78,7 @@ They had got to the carriages. The door had swollen with the wet, and Vallejo ha
 § the-run · elias · 1862-01
 <!--
 where: the street before Donohoe, Ralston & Co., San Francisco
-present: CT-ELIAS, CT-RALSTON, the drayman ahead of him in the line (his bankbook buttoned into his boot), a man who says he knows him (pale eyes, a newspaper on his head), the rumor-monger on the wagon wheel (roars, holding on by the lamp), the boy with the pouch
+present: CT-ELIAS, CT-RALSTON, the drayman ahead of him in the line (his bankbook buttoned into his boot), a man who says he knows him (pale eyes, a newspaper on his head), the rumor-monger on the wagon wheel (roars), the boy with the pouch
 mentioned: CT-JOSEPH-DONOHOE, CT-MARCUS-I, CT-MATTHEW-DEADY
 turn: He goes to see a run from the outside, and a second fire reaches him in the middle of it.
 synopsis: The mail steamer has brought it: New York has stopped paying in coin. By nine there is a crowd down Montgomery Street, and Ralston's house is at the head of it, because his partner is in New York. Elias stands in it with a decree in his coat. The door sticks, and what goes down the line is that it is shut, and the crowd comes up. Against the glass he sees Ralston behind his gold, cutting up a beefsteak that he does not eat, and reckons that the counter will be bare by noon. A man on a wagon wheel says that the Protector has spent the money on Oregon. Another half knows his face. Then a boy comes up the line calling his name, with a paper off the Columbia steamer: the judge at Portland has ordered General Vance to give up a steamer, and the packet for Honolulu sails at four. One coal scuttle of gold comes across the street. The boy asks if there is an answer.
@@ -105,17 +105,17 @@ The man had got his bankbook out, bent to the shape of his leg. He was a drayman
 
 "Then get out of the line."
 
-He did not get out of it. He had been eleven days at a hotel up the hill, because there was no road south, and he had a paper inside his coat that he had sat up until two o'clock to write. It forbade any person whatever to send gold or silver coin out of the Republic. These people would only take theirs home. But any house that had a partner in New York, who was being asked for gold and had none, could box its own up on the next steamer day and send it to him round by London, and there would be no line for that. It wanted his name. Ralston had told him in June that one didn't order a banker, one asked him; but there had been nobody in the street in June.
+He did not get out of it. He had been eleven days at a hotel up the hill, because the navy had wanted its steamer back and there was no road south, and he had a paper inside his coat that he had sat up until two o'clock to write. It forbade any person whatever to send gold or silver coin out of the Republic. These people would only take theirs home. A house with a partner in New York could box its gold up on the next steamer day, and send it to him round by London, and nobody would have to stand in line for that. It wanted his name. Ralston had told him in June that one didn't order a banker, one asked him; but there had been nobody in the street in June.
 
 Up at the front there was a shout, and then a good many.
 
-The door had stuck. It opened outward, and they were packed against it, and a clerk on the inside was putting his shoulder to it and calling to them to stand back, for Christ's sake, stand back, he couldn't open it. That was at the front. What went down the line was that it was shut. "They've shut it!" It got to the hatter's and it came back, and it came back with everybody behind it. Elias went forward with his arms against his sides. He did not walk. Something broke, and a woman cried out, low down, where nobody ought to have been, and he saw the drayman get his back against the bricks and both his hands on the wall above her and hold there, with his face going dark. Then the glass was in front of him, and he had his cheek on it, and he was looking in.
+The door would not open. It opened outward, and they were packed against it, and a clerk on the inside was putting his shoulder to it and calling to them to stand back, for Christ's sake, stand back, he couldn't open it. That was at the front. What went down the line was that it was shut. "They've shut it!" It got to the hatter's and it came back, and it came back with everybody behind it. Elias went forward with his arms against his sides. He did not walk. Something broke, and a woman cried out, low down, where nobody ought to have been, and he saw the drayman get his back against the bricks and both his hands on the wall above her and hold there, with his face going dark. Then the glass was in front of him, and he had his cheek on it, and he was looking in.
 
 They had lit every gas jet in the place. The gold was out on the counter, in stacks of twenties, where the street could see it. Behind it, with his sleeves rolled above the elbow and a napkin in his neck, sat William Ralston, eating a beefsteak. He would cut a piece, and say something to the man at the counter, and laugh. He cut it small. He had cut the whole of it small, and moved it about the plate, and as long as Elias had his face to that window he did not put any of it in his mouth.
 
-Elias counted the stacks. He could not have helped it. He watched four men paid, by the clock over the vault, and what was on the counter would last at that rate until about noon.
+The weight went off his back a little at a time. They had got the door open, about as far as would let one man through, and the drayman had got the woman on her feet, and had her by the elbow, and was swearing at somebody. Elias counted the stacks. He could not have helped it. He watched four men paid, by the clock over the vault, and what was on the counter would last at that rate until about noon.
 
-"There's nothing in there!" A big man in a good coat had got up on the wheel of a wagon, and was holding on by the lamp. "That's all there is, what you can see! You want to know where the rest of it's gone? It's gone to Oregon! Ask the Protector! He's had the Reserve Bank open since August, to buy flour for a lot of damned Oregonians, and it's your money, and he never asked you!"
+"There's nothing in there!" A big man in a good coat had got up on the wheel of a wagon, and was holding on by the lamp. "That's all there is, what you can see! You want to know where the rest of it's gone? It's gone to Oregon! The Protector's had it out of the Reserve Bank since August, to feed a lot of damned Oregonians! It's your money! Did he ask you?"
 
 It was wrong by about two thirds, and Elias had the figures.
 
@@ -133,15 +133,15 @@ It was wrong by about two thirds, and Elias had the figures.
 
 "That's not where it was," said the man.
 
-There was a boy coming up the line from the hatter's. He was coming under people's arms, with a leather pouch held over his head, and as he came he was calling out a name, at the top of his voice, as they had told him to at the hotel. It was Elias's.
+There was a boy coming up the line from the hatter's. He was coming under people's arms, with a leather pouch held over his head, and as he came he was calling out a name, as they had told him to at the hotel. One could not make it out yet for the shouting. It was Elias's.
 
 The man on the left had turned his head to listen. Elias got an arm loose, and then a shoulder, and went back down the wall against all of them with his collar up, and took hold of the boy by the jacket, and put him in a doorway, and stood in front of him.
 
 "Don't say that again," he said. "Give it to me."
 
-It had come off the Columbia steamer, an hour ago. It was in his own clerk's hand, copied in a hurry, and the wet had got to it already. The judge at Portland had ordered General Vance to give up a steamer. It had been got from a relief committee in the flood, by an officer with a carbine. He was to give her up forthwith, or show by what law he held her. That was a week old, and there was no word of what the general had answered. Below it the clerk had put a line of his own. The packet for Honolulu sailed at four, and did he wish the kingdom to be told?
+It had come off the Columbia steamer, an hour ago. It was in his own clerk's hand, copied in a hurry, and the wet had got to it already. The judge at Portland had ordered General Vance to give up a steamer. It had been got from a relief committee in the flood, by an officer with a carbine. It was dated the twentieth, and there was no word of what the general had answered. Below it the clerk had put a line of his own. The packet for Honolulu sailed at four, and did he wish the kingdom to be told?
 
-He read it twice. The kingdom voted in May as well.
+He read it twice. The kingdom voted in May as well, and it was Victoria who would tell it how.
 
 "Let him by!" There was a man running across from one of the houses over the way, without a hat, with a coal scuttle in both arms, and the crowd opened, and shut again behind him, and what was in the scuttle was not coal. Everybody had heard it. For a moment nobody shouted at all.
 
@@ -172,7 +172,7 @@ Caleb watched his brother try to get the judge's seal off a bill for hay. It was
 
 There was ice in the river at Portland. You could hear it going along the piles under the floor, and the store down below had a dead smell of apples. Marcus had come down from the Sound in November and left a man up there to keep an eye on Casey, and he had two rooms over the store for the whole of the Northwest. He had shelves up already. Caleb took the other chair, and did not put his boots to the stove. He had been a month in the towns up above Salem, digging out wells and burying cattle, and he had not run into a judge in any of them.
 
-"'It appearing to this court,'" Marcus read, "'that the steamer *Onward*, being then in the lawful charge of the committee for the relief of sufferers by the flood, and laden with provision for certain of them, was in December last taken out of that charge at Salem by an officer under arms, and that she has since been kept from it, and is kept from it still; it is ordered that she be given up to the said committee forthwith, or that the general commanding show by what law he holds her.'" He laid it down. "That's all one sentence," he said. "It's rather well done. It'll be in Honolulu by the end of the month. They vote on Elias down there as well."
+"'Portland, the twentieth of January,'" Marcus read. "'It appearing to this court that the steamer *Onward*, being then in the lawful charge of the committee for the relief of sufferers by the flood, and laden with provision for certain of them, was in December last taken out of that charge at Salem by an officer under arms, and that she has since been kept from it, and is kept from it still; it is ordered that she be given up to the said committee forthwith, or that the general commanding show by what law he holds her.'" He laid it down. "That's all one sentence," he said. "It's rather well done. It'll be in Honolulu by the middle of February."
 
 "There were twenty-nine people on that bank," said Caleb. "They'd burned their wagon. There was a man there had been dead since the day before, and his wife was keeping his boots dry."
 
@@ -222,7 +222,7 @@ Marcus did not say anything to that. "What day was it?" he said.
 
 Marcus thought about it. He gave it as long as he would have given a question about hay.
 
-"I'd have gone across for them," he said. "And he'd be right." He pulled over a clean sheet. "I can't feed the garrison at Vancouver without her till the ice is out. And I won't have you up in front of him. You'd tell him about it."
+"I'd have gone across for them," he said. "And he'd be right." He pulled over a clean sheet. "I can't feed the garrison at Vancouver without her. Nothing else will go through the ice. And I won't have you up in front of him. You'd tell him about it."
 
 He wrote it without stopping. It took four lines. Then he turned it round on the table so that Caleb could see.
 

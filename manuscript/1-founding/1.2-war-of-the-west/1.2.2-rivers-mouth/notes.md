@@ -94,3 +94,16 @@ All decisions and the words of the papers approved, with these catches worked in
 - **Voice check:** the Chronicler's sentences are short (mean 18 against 21 to 26), and so are Elias's, because Sherman does the talking. Left for the author's ear.
 - **Length:** about 880 and 980 words against 700 and 750.
 - **Reading copy:** https://claude.ai/artifact/PkfvM6wd55uFLF1T8rzNQR (r2; checked by hash).
+
+## The re-cut (author, 30 December 2026, 08:04; branch `manuscript/1.2.2-recut`)
+
+- **Why:** read together, every scene opened a problem and solved it within some 2,000 words, so that nothing was still burning across a page break. The review the author sent calls it *a metronome of closed boxes*.
+- **One live question from October to May:** will the Protectorship be renewed? Marcus names it in chapter 38; Elias's private letter to Lincoln risks it; Alvarado would have found the votes; the crowd at Ralston's shouts it; the boat touches Honolulu; the count is held to the Chronicler's last line; Honolulu is still open when the section ends. **1.2.5 has to pay Hawaii's vote.**
+- **Moved:** `some-loss` from chapter 39 to the end of 40, after the burial and the bank; `the-counter` from 40 to the head of 41. Chapter 40 is now *High Water*. No chapter number changes.
+- **Cut:** the crossing, the courthouse and *I've had some*; the four-o'clock ending, the whistling teller, the bottle, the woman with the apron and the drayman's second joke; the Honolulu result; the banks and the Oregon accounts in Vallejo's speech.
+- **`the-run` rewritten:** the door that will not open, the rumor, the man who half knows him, the boy calling his name, the judge's order and the packet for Honolulu, one scuttle. It breaks off at eleven in the morning.
+- **`sheet-one` rewritten** on the author's three notes: hot and uneven, dead still at the *four*, then away into the map.
+- **Not followed:** the vote does not come after `sheet-one`, because I-5 needs Sherman's river last; and the vote's result was not in its first paragraph, as the review has it, but in its fourth.
+- **Two readers of the whole re-cut.** Pull at the breaks, 0 to 10: the letters 5, Baker 5, the boat 9, the burial 3, the bank 9, some loss 9, the counter 2, the vote 6, the sheet 4. Their continuity faults are fixed (dates, the navy's steamer, two stuck doors, the vote's columns).
+- **Still weakest:** `the-counter`, which closes its box.
+- **The letter of 31 May** opens at *in their own house*, as in chapter 37. Its counsel is still not quoted in full.

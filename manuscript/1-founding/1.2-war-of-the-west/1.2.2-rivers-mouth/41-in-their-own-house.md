@@ -27,7 +27,7 @@ The pen ran dry on the sixth name, and Ralston took it from Mr. Sather, whose co
 
 "Go ahead," he said. "It's good for the rest of it."
 
-Elias was at the end of the counter, on a clerk's stool, out of the way. It was the first of March, and it had stopped raining. The road to Monterey had been open for a week, and he had stayed for this. People were walking up and down Montgomery Street in the sun as if they had been told that it was only lent to them. It was a steamer day besides, and nobody had come in for an hour but bankers. On any other there would have been boxes of gold going out at that door until noon. The war had stopped the ships for New York, but a house could still send its coin there round by London, on the British steamers, and there had been more of it every month. That was what the paper on the counter was for. No house that signed would send coin to New York by way of London, or sell a bill on New York, or take an order from there, until the war was over. It came to nine lines, and there was no penalty in it.
+Elias was at the end of the counter, on a clerk's stool, out of the way. It was the first of March, and it had stopped raining. The road to Monterey had been open for a week, and he had stayed for this. He had written to Victoria in January about the boat at Salem, and there was nothing from her yet. People were walking up and down Montgomery Street in the sun as if they had been told that it was only lent to them. It was a steamer day besides, and nobody had come in for an hour but bankers. On any other there would have been boxes of gold going out at that door until noon. The war had stopped the ships for New York, but a house could still send its coin there round by London, on the British steamers, and there had been more of it every month. That was what the paper on the counter was for. No house that signed would send coin to New York by way of London, or sell a bill on New York, or take an order from there, until the war was over. It came to nine lines, and there was no penalty in it.
 
 "And if one of them does it all the same?" Elias had said.
 
@@ -49,7 +49,7 @@ Donohoe signed. He put no flourish on it, and went into the back again and shut 
 
 "There's two that wouldn't," Ralston said. "I'm not going to tell you who." He had seen that Elias had something in his hand. "Is that it?"
 
-The decree had been in his coat for five weeks. He had been going to sign it the morning after the line, before the gold that had come back in at the door could go out again in boxes, and Ralston had come up the hill to his hotel, out of breath, and asked him for a month. It had been wet through in January, and had dried on him, and it had come out the shape of his ribs and would not lie flat.
+The decree had been in his coat for five weeks. He had been going to sign it the morning after the line, before the gold that had come back in at the door could go out again in boxes, and Ralston had come up the hill to his hotel, out of breath, and asked him for a month. The paper had been wet through in January, and had dried on him, and it had come out the shape of his ribs and would not lie flat.
 
 "That's it," said Elias. "It goes further than yours. It's got eleven articles." He pushed down one end of it, and the other came up. "It's a good one."
 
@@ -65,7 +65,7 @@ There was a ring round the third article directly. Elias looked at that, and at 
 
 "How near was it?"
 
-"We shut the door at four with three stacks on the counter." He drank some of the coffee, and put it back where it had been. "I couldn't get that steak down. I've never been able to look at one since. I had a fellow go through the books for you that night. You haven't got a cent in the place."
+"We shut the door at four with three stacks on the counter." He drank some of the coffee, and put it back where it had been. "I gave the steak to the porter. I had a fellow go through the books for you that night. You haven't got a cent in the place."
 
 "No," said Elias.
 
@@ -91,7 +91,7 @@ There is a hole at the head of the first page, with a ring of rust round it. The
 
 The report under it is General Sherman's, on what happened at Port Townsend, and it was printed for the two legislatures in 1862. This was the clerk's copy in California's assembly, which lay where any member could read it, and when they had finished with it they sent it back to Monterey, and somebody filed it there as it came. It is a very fair report. It has the tide in it, and the portage, and the guns on the bank, and it will not blame General Marcus Vance for having failed at what his government had asked of him. It does leave one thing out, which is that Sherman had told the Council so beforehand. The slip puts that in. "General Sherman warned us of Casey in June. I heard him, and ordered it."
 
-It has no greeting, and nobody signed it. I do not think that anyone in the room needed to be told, since half of them must have had that handwriting at home, on the deed to the farm. What Sherman said in June had been said behind closed shutters, and then sealed up by a vote, and it was Elias Thorne who had asked for the seal. He broke it in the week when he could least afford to. The assembly was sitting at the Merchants' Exchange in San Francisco, and on Tuesday, the sixth of May, it was to say whether he should be Protector for another year.
+It has no greeting, and nobody signed it. I do not think that anyone in the room needed to be told, since half of them must have had that handwriting at home, on the deed to the farm. What Sherman said in June had been said behind closed shutters, and then sealed up by a vote, and it was Elias Thorne who had asked for the seal. He broke it in the week when he could least afford to. The assembly had been flooded out of Sacramento, and was sitting at the Merchants' Exchange in San Francisco, and on Tuesday, the sixth of May, it was to say whether he should be Protector for another year.
 
 One would like to think that the slip helped him. A farmer from one of the river counties, who had lost his barn that winter, had come down meaning to vote for the year, and he wrote to his brother the day after to say why he had not. He had read the report, and then he had read what was pinned to it. "I had thought it was bad luck. If they were told, that is another thing." He does not say whether there were others.
 
@@ -101,9 +101,9 @@ Nobody in the journal asks where the Protector was. I had taken it myself that h
 
 He had been told to stay in. The note is with his papers, and it was written on the Saturday, by Vallejo. "If you come, they will say that they were watched. Stay in, and let them be rude about you in comfort." Vallejo had known him for almost twenty years, and was fond of him, and he had the votes to find. A man who commands the army does not look, among the spectators, like someone who has come to ask for something. I take it that he did stay in.
 
-There is one other letter in the same box, and nothing that Elias wrote that week mentions it. It is from his godfather, at San Pablo, in a hand that had got very large, and it is dated the thirty-first of May, 1861.
+There is one other letter among them, and nothing that Elias wrote that week mentions it. It is from his godfather, at San Pablo, in a hand that had got very large. It has been folded so often in the one place that it opens at the words *in their own house*. It is dated the thirty-first of May, 1861.
 
-The clerk has the names in two columns, and he has ruled a line under each. There are thirty-nine in the one and thirty-five in the other. Six members had not answered.
+The clerk has the names in two columns, and he has ruled a line under each. There are thirty-nine *Ayes* and thirty-five *Noes*. Six members had not answered.
 
 § sheet-one · elias · 1862-05
 <!--
@@ -135,7 +135,7 @@ He had stopped talking. Elias took it that he had gone back to the battle, until
 
 "Lathrop," said Sherman. "He owes me for a horse."
 
-The thumb went on again, faster than before. It went to the foot of Ohio, and came off the paper, and he let out his breath.
+The thumb went on again, faster than before. It went to the foot of Ohio, and came off the paper, and he wiped it on his coat.
 
 "Iowa," he said. "Here's Iowa. They had them by the acre. Second, Third, Sixth, Seventh, Eighth. Twelfth, they took the whole Twelfth. Fourteenth. Where's the Eleventh? There's no Eleventh. There's no Thirteenth, they send them down the river in order, they'd got up to sixteen, it was in the paper last month, there's no Fifteenth, there's no Sixteenth. That's four. Where in the nation are they? That's four regiments, they'd have been right there, he'd have had them at the church, he hadn't anybody else to put there!"
 

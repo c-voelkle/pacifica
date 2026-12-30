@@ -102,13 +102,13 @@ There were two hundred and one of them, since a girl had been born Wednesday nig
 
 The *Onward* had been up the main street on Tuesday herself. She was a sternwheeler, and she drew two feet of water. She had tied up to one chimney after another and put a board across to whoever was sitting on the roof, and she had got off forty, and gone on up to Corvallis the same afternoon for wood and flour. Everybody on the rise knew her. When she came round the bend again they had cheered. She had not come for them. She had only put in to mend the plank.
 
-"Take ten," said the woman from the relief committee. She had been sitting on the sacks by the wheelhouse door, a long-jawed woman in a man's gumboots, and she had got up when she saw the child. "I'd have had them off already if anybody had told me. Ten will do you till Saturday. I can't leave you more than that. The rest is for the farms."
+"Take ten," said the woman from the relief committee. She had been sitting on the sacks by the foot of the ladder, a long-jawed woman in a man's gumboots, and she had got up when she saw the child. "I'd have had them off already if anybody had told me. Ten will do you till Saturday. I can't leave you more than that. The rest is for the farms."
 
 "Ten'll do it," said Caleb. "Thank you, ma'am."
 
 He had not come down about the flour. He had come down about the boat.
 
-There were people on the other side. You had to know where to look, out past the drift, where the bottoms were. It was a strip of ground with some oaks on it, and it had been longer on Monday. There had been five fires over there on Monday night. On Tuesday, when the *Onward* had gone, he had sent a canoe, and the two men in it had come ashore a mile down without it, and one of them was still in bed. There were three fires that night. Last night there had been one. They had oaks to burn, and he supposed that they had no axe.
+There were people on the other side. You had to know where to look, out past the drift, where the bottoms were. It was a strip of ground with some oaks on it, and it had been longer on Monday. There had been five fires over there on Monday night. On Tuesday the *Onward* had had the roofs to see to, and when she was gone he had sent a canoe, and the two men in it had come ashore a mile down without it, and one of them was still in bed. There were three fires that night. Last night there had been one. They had oaks to burn, and he supposed that they had no axe.
 
 "She could get over there," he said to the captain. "There's nothing else that can."
 
@@ -116,7 +116,7 @@ There were people on the other side. You had to know where to look, out past the
 
 "What's at Champoeg?"
 
-"The farms are," said the woman. "All down along the river to it, forty miles. They sent a boy up to us on a mule, round by the hills. He went back last night to tell them there's a boat today." She had a paper out from inside her dress, folded up small to keep dry. "You've got a hill here. You've got a floor for them to lie down on, and it quit on you Tuesday. It hasn't quit down there. What went by you then is only getting to them now, and they haven't got a hill. Those people across there are cold. I know that they're cold. They're not going to drown."
+"The farms are," said the woman. "All down along the river to it, forty miles. They sent a boy up to us on a mule, round by the hills. He went back Tuesday night to tell them there'd be a boat today." She had a paper out from inside her dress, folded up small to keep dry. "You've got a hill here. You've got a floor for them to lie down on, and it quit on you Tuesday. It hasn't quit down there. What went by you then is only getting to them now, and they haven't got a hill. Those people across there are cold. I know that they're cold. They're not going to drown."
 
 "They were down to one fire," said Caleb. He turned to the captain. "What if I sent the flour down in the scow?"
 
@@ -148,7 +148,7 @@ The captain had taken his hand away from his neck. "I go where the committee say
 
 "I know it."
 
-He got up on the deck. He had his carbine on his back, and he took it off, and at the wheelhouse he laid it along the sill, on the inside, with the muzzle to the river.
+He went up the ladder to the wheelhouse, and the captain came up after him. He had his carbine on his back, and he took it off, and laid it along the sill, on the inside, with the muzzle to the river.
 
 "You don't need that," said the captain.
 
@@ -162,7 +162,7 @@ The woman was folding the list, in half, and in half, until it would not go any 
 
 The *Onward* backed off. The current had her at once, and swung her, and there was a knock somewhere underneath that they all felt in their feet. The wheel stopped, and went ahead. Caleb held on to the sill, beside the carbine, and looked over the river for the trees. He could see the trees. He could not see anybody under them.
 
-"There's one coming," he said.
+"Mind that," he said.
 
 It was a whole fir, with the root on it, and it was rolling.
 
