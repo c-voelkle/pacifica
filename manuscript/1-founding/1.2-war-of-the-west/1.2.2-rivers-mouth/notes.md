@@ -107,3 +107,4 @@ All decisions and the words of the papers approved, with these catches worked in
 - **Two readers of the whole re-cut.** Pull at the breaks, 0 to 10: the letters 5, Baker 5, the boat 9, the burial 3, the bank 9, some loss 9, the counter 2, the vote 6, the sheet 4. Their continuity faults are fixed (dates, the navy's steamer, two stuck doors, the vote's columns).
 - **Still weakest:** `the-counter`, which closes its box.
 - **The letter of 31 May** opens at *in their own house*, as in chapter 37. Its counsel is still not quoted in full.
+- **Reading copy of the whole section:** https://claude.ai/artifact/UU24z4RTdcxhzsbQ4Bcgoc (imported from the branch, 30 December 2026).
