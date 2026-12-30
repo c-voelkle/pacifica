@@ -102,3 +102,4 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **Different from the brief (Q3):** the four words are written after the agent has gone, and not before he comes. He has just refused to ask Richmond, so he asks Caleb.
 - **For the lock (canon amendment):** `CR-068` G4 has Elias reading Lincoln's letter to Greeley (22 August) before he signs. By the mails of chapters 37 and 41 it can't be at Monterey by 4 September. It is off the page, and so is the second battle at Bull Run.
 
+- Reading copy r1: https://claude.ai/artifact/5vgiGzyVdRTfqKBkTDk84L
