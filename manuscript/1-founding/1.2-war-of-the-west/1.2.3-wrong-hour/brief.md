@@ -1,6 +1,6 @@
 # 1.2.3 The Wrong Hour: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`. **Revision 4 (30 December 2026), for G1:** the live question of revision 3, with a simpler ending and a shorter chapter 42, after three outside reviews the author forwarded (11:10, 11:46 and 11:56) and the lock of 1.2.2 (10:50). §12 says what was taken and what was not. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L696`) are `book-agent/revision/master_storyline.md` as of 30 December 2026. *(new)* marks what this brief adds to the change requests. Every *(new)* item is a proposal until the author decides it, and has its question in §9.
+Stage 1 of `manuscript/PROCEDURE.md`. **G1 passed: author, 30 December 2026, 12:01** (every question as recommended, with three tweaks worked in here: Q1, Q4 and Q15). Revision 5. It has the live question of revision 3, with a simpler ending and a shorter chapter 42, after three outside reviews the author forwarded (11:10, 11:46 and 11:56) and the lock of 1.2.2 (10:50). §12 says what was taken and what was not. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L696`) are `book-agent/revision/master_storyline.md` as of 30 December 2026. *(new)* marks what this brief adds to the change requests. Every *(new)* item is approved with G1, and has its question in §9.
 
 **This section is the trial of the live question** (`PROCEDURE.md`, Stage 1, item 8). §1 and §2 are built on it, and §9 begins with it.
 
@@ -101,7 +101,7 @@ Caleb has 8,700 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 
 ### Scene by scene: what the change requests don't yet settle
 
-**1. The bridge.** `CR-115` A3.1 governs, with Hawaii added (author, 30 December, 08:45). §8 has its question. It tells, in this order: the line below New Orleans held, and what that was worth; Honolulu renewed, once the army had been made to obey the judge about the steamer; the Council's resolution, and what Sherman said against it. **It stops on the resolution's own words,** and on Sherman's objection to them. The reader takes both into the desert.
+**1. The bridge.** `CR-115` A3.1 governs, with Hawaii added (author, 30 December, 08:45). §8 has its question. It tells, in this order: the line below New Orleans held, and what that was worth; Honolulu renewed, once the army had been made to obey the judge about the steamer; the Council's resolution, and what Sherman said against it. *It says in one plain sentence what the valley is worth* (author, 12:01): the one place where the Union can still keep the Republic and Richmond apart, and a road between them that no blockade can touch. **It stops on the resolution's own words,** and on Sherman's objection to them. The reader takes both into the desert.
 
 **2. The list of waters.** `CR-115` A4 governs. It opens on Pruett's hand: a mule will drink here, and a horse will not.
 - He reads it from the bottom up, because Pruett drove it the other way. That has to be plain within a page, in things and not in explanation.
@@ -152,7 +152,7 @@ Caleb has 8,700 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 - *Two threads pay here.* `carsons-answer`: Maxwell read Elias's letter of 1848 aloud to Carson, and Carson says what he made of it. `vengeance-given-up`: the man with the best right to it gives it up, and makes Elias do the same.
 - The Colonel's conduct in January 1847 stays where it is, unknown.
 - Elias wants the trial. He signs that nobody will be asked who gave the order.
-- *The boy in Carson's house (new, Q15).* Carson had a Navajo son, Juan, adopted (*Hist.*: [National Park Service](https://nps.gov/foun/learn/historyculture/kit-carson.htm)). He brings the coffee, or holds the horses. He is one of the family, and somebody took him from somewhere.
+- *The boy in Carson's house (new, Q15).* Carson had a Navajo son, Juan, adopted (*Hist.*: [National Park Service](https://nps.gov/foun/learn/historyculture/kit-carson.htm)). He holds the horses, and serves nobody anything, since the girl has just brought the chocolate in the scene before (author, 12:01). He is one of the family, and somebody took him from somewhere.
 - *The end (new, Q15).* The Navajo have come in to Santa Fe and are waiting for Elias. The patrones want a campaign against them (L711), and Elias needs the patrones' names on the compact. He'll be asked for the children, Carson says. He had better find out whose houses they are in, before he asks anybody to sign. *So the reader wonders whether he has just given up the trial for a paper that may not be signed.*
 
 **11. Barboncito.** `CR-115` A10 governs. Names, places and ages, and each is said twice, by way of Spanish.
@@ -164,7 +164,8 @@ Caleb has 8,700 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 - Elias tells him about Taos: it is the hardest thing he has done this year. Caleb says that he expects it was right.
 - Then Elias asks him to his face what he asked in September. *Who gave the word?* He passed Mesilla in November and didn't ask there. One doesn't ask an alcalde about one's own general.
 - "Eyre had the advance," says Caleb. "They were my men." All of it is true. He gives the name because he has been asked for it, and he puts himself in front of it. *He leaves out the evening, and nobody on the page notices.*
-- He goes on before Elias can say anything. *One of the dead was Henry Pruett.* He has the watch.
+- *A beat* (author, 12:01). Elias takes it. It is a soldier's answer, and as far as he knows it is settled. They walk on.
+- Then Caleb says that there is one more thing. *One of the dead was Henry Pruett.* He has the watch. *It must not read as changing the subject.*
 - Elias knows who that makes a widow, and the other thing goes out of his head.
 - "We'll take it to her," says Caleb. "The both of us." **End of the section.** The road to Texas is open, and this is what is at the end of it. He knows that there is a child in that house, and whose, and doesn't say that either. One look, and no word.
 
@@ -230,7 +231,7 @@ Caleb has 8,700 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 | Delgadito | CT-DELGADITO | Stage 3 | | present |
 
 **On paper or in a clause:** Marcus Vance, Edward Canby, Logan Turner, Abraham Lincoln, Lucien Maxwell, Judge Deady, Victoria, Joseph West.
-**Walk-ons:** a Pima grain seller; the miller and his son; the alcalde; Richmond's agent; a clerk at Carquinez; a teamster; the owner, the steward and the girl called María (all three return in 1865); a Sonoran scout; two interpreters.
+**Walk-ons:** a Pima grain seller; the miller and his son; the alcalde; Richmond's agent; a clerk at Carquinez; a teamster; the owner, the steward and the girl called María (all three return in 1865); a Sonoran scout; two interpreters; Juan Carson, who holds the horses.
 **Off the page:** Abigail, Silas, Hisa, Kiyoshi, Lot, Frémont.
 
 ## 5. What the earlier sections hand over
@@ -280,11 +281,13 @@ Caleb has 8,700 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 
 **Archive slot:** the list of payments. *Not* a paper with nail holes: chapter 41 had the pinhole.
 
-## 9. The questions, each with a recommendation
+## 9. The questions, decided
+
+All approved as recommended (author, 30 December 2026, 12:01). Three carry a tweak: Q1 (the bridge says what the valley is worth to the whole war), Q4 (a beat before Pruett's name) and Q15 (the boy holds the horses).
 
 **Q1. The live question.** *Nobody in the valley asked them to come. Can they take the Rio Grande from the Union before the winter, and will its people have them?* (§1). *Recommended:* yes. The first two revisions built on Caleb's silence. Nothing in the world turned on that.
 
-**Q1b. The rule, as we now have it.** *Recommended* for item 8 of `PROCEDURE.md`, still on trial: *Each section carries one live question from its first chapter to its last. The brief states it in a sentence, and says what turns on the answer, whichever way it falls. Every chapter ends on something that pulls. No scene is tied to the question by force; at most half may close their own.* Both of my earlier questions would have failed the second sentence. I change the file only on your word.
+**Q1b. The rule, as we now have it.** *Recommended* for item 8 of `PROCEDURE.md`, still on trial: *Each section carries one live question from its first chapter to its last. The brief states it in a sentence, and says what turns on the answer, whichever way it falls. Every chapter ends on something that pulls. No scene is tied to the question by force; at most half may close their own.* Both of my earlier questions would have failed the second sentence. The file is changed (author, 12:01).
 
 **Q2. Where the section opens.** Revision 1 put the list before the bridge. *Recommended now:* the bridge first, as `CR-115` has it. It answers Logan's shell and Honolulu at once, and the reader crosses the desert knowing whom Caleb may not fight.
 
