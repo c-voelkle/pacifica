@@ -150,3 +150,8 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **For the lock:** `CR-061` K8 has Taos before Santa Fe; the storyline (L707) and the page have Santa Fe first.
 - *For 47:* the Navajo have been "coming in" since the middle of December, and are heard on the 30th: a clause for the wait. Elias meets the eleven families on Thursday the 18th, off the page.
 - Reading copy r1: https://claude.ai/artifact/DzM6AVgJMJfF7LQKXcYM86
+
+### Chapter 46, r2 (author, 30 December 2026, 18:51)
+
+- The horses "were standing in the yard" (their first mention). Taos's plaza is packed snow with straw tracked across it: **chapter 47 owns the frozen ruts.** The dog in the plaza is cut as well.
+- Chapter 45: he cut the second passing of the fort.
