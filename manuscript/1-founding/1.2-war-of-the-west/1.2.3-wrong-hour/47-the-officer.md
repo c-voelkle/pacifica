@@ -1,0 +1,40 @@
++++
+dateline = "Santa Fe · the last days of December 1862"
+synopsis = """Barboncito will not speak of flour or passage. He says the names of children, and where each was taken. Elias gives the order against the next raid, and explains why he can't send home the ones who are already in the houses. That night he asks Caleb who gave the word at Mesilla, and Caleb tells him, and then he tells him who was killed."""
+turn = """Elias has a road to Texas, and learns who is a widow at the end of it."""
+canon = ["CR-115", "CR-061", "CR-114", "CR-116"]
+mode = "pov"
+mode_note = "Caleb for both: he hears everything twice, and then has to say something once."
++++
+
+§ said-twice · caleb · 1862-12
+<!--
+where: a room in the Palace of the Governors, Santa Fe
+present: CT-CALEB, CT-ELIAS, CT-BARBONCITO, CT-DELGADITO, CT-PABLO-DE-LA-GUERRA, the interpreter from Navajo (motionless as a sleeper), the interpreter from Spanish (lozenges)
+mentioned: the girl they call María
+turn: Barboncito gets an order against the next raid, and nothing for the children already in the houses.
+synopsis: Caleb has come ready to talk about flour. Barboncito asks for the children. It goes from Navajo into Spanish and from Spanish into English, and Caleb has the Spanish, so he hears each thing twice, and it is worse the second time. Barboncito makes no speech. He says a name, and where, and how old, and waits until it has been said in English, and then he says the next. After a while Caleb understands what he saw on the river road. He says so: a girl, about nine, in such a house. She had shoes. Barboncito asks what they call her. Then he asks what the general did. Caleb says that he drank the chocolate. Elias has the order written that day. Nobody is to go raiding for slaves again out of any country that the column holds. It won't send anyone home. The men who own those houses have to sign in the spring. Elias explains it, and he is right about the votes. Barboncito looks at Caleb while it is being translated.
+reveals: culture: a list of the stolen, kept whole in one man's head
+build: Enters on a name, said in Navajo, and a silence, and the same name coming round again. Particulars: the interpreter, who might be asleep; the ages; *I drank the chocolate*. Stops on Barboncito looking at Caleb while Elias is put into Navajo. *Leaves open* the children, and the signatures.
+unsaid: that Elias has chosen the owners' votes
+weight: set-piece
+target: 1200
+note: CR-115 A10; CR-061 N2, K4; L711. It is Barboncito's scene. Nothing in it leans on Caleb's trouble. The choice is on the page, and no one calls it by that name. De la Guerra has the clause against new peonage from Caleb's steward: one line (CR-115 A8). Carson is not in the room, though canon would allow it (CR-061 N2); he has said his part. Needs a Diné reader before drafting is final: whether the names of taken children would be said aloud at all, and how; the names themselves (G1 Q13). Delgadito has a line if he wants one. Stage 3: the interpreters' real names; the room; the delegation; the wording of the order.
+status: stub
+-->
+
+§ the-officer · caleb · 1862-12
+<!--
+where: the plaza at Santa Fe, at night
+present: CT-CALEB, CT-ELIAS
+mentioned: CT-EDWARD-EYRE, CT-HENRY-PRUETT, CT-PASTOR-DAUGHTER, CT-KIT-CARSON
+turn: He tells Elias who was killed, and not what he had said the evening before.
+synopsis: They walk back across the plaza. Taos was the hardest thing he has done this year, says Elias. Caleb says that he expects it was right. He wrote to him in September, says Elias, about Mesilla. Who gave the word? "Eyre had the advance," says Caleb. "They were my men." Elias nods. It is a soldier's answer, and he takes it, and they walk on a bit. Then Caleb says that there is one more thing. One of the dead was Henry Pruett. He has his watch. Elias stands still. He does not say her name. The road to San Antonio is open now, and he is going there in any case, to settle with Texas. "We'll take it to her," says Caleb. "The both of us."
+reveals: character: Caleb can say everything but the one sentence, and Elias does not hear that it is missing
+build: Enters on Elias saying that it was the hardest thing he has done this year. Particulars: a bonfire of piñon in the plaza; the watch, which he does not take out; one look. Stops on Caleb's last words. *Leaves open* the order, and the child in her house.
+unsaid: what he told Eyre at the mill door, and that there is a child
+weight: scene
+target: 600
+note: CR-115 A10, A11; CR-114 A3, A7.1; L734; G1 Q4 with the author's beat (12:01): the answer lands and is accepted before he goes on, and it must not read as changing the subject. *Never* "It was Eyre": he will not hang it on him. He tells no lie here, and has told none. Elias knows from chapter 25 that Pruett married Abigail. He last saw her on 31 May 1851. The question why it was not in the report belongs to 1.2.4 (CR-115 A11). 1.2.4 opens on the road.
+status: stub
+-->

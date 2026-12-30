@@ -2806,6 +2806,134 @@ credibility = "the instrument itself"
 held = "the kingdom's archives, Honolulu"
 canon = ["L670", "CR-059"]
 
+# ---------------------------------------------------------------- 1.2.3 (Stage 2, 30 December 2026; proposed until G2)
+
+[[doc]]
+id = "southern-mission-payments-1862"
+title = "the list of payments for the southern mission, 1862"
+aliases = ["the list of payments"]
+kind = "workaday"
+standing = "in-world"
+date = "1862-06-30"
+creator = "a clerk of the General Staff, Monterey"
+audience = "the auditors"
+agenda = "to account for gold spent in another country's war"
+says = "Names, trades and sums for the quarter to June 1862. Among them an L. Turner, engineer, at New Orleans, with his name misspelled."
+omits = "What any of them had done for it."
+credibility = "exact on the money"
+held = "the Thalassia Archive, the General Staff's accounts"
+canon = ["L740", "CR-115 A3.1", "CR-113"]
+note = "In-world, and invented. He uses it to say that Turner was alive and paid."
+
+[[doc]]
+id = "ship-island-order-july-1862"
+title = "the War Department's order for the troops at Ship Island, July 1862"
+aliases = ["the order for the troops at Ship Island"]
+kind = "letter"
+standing = "in-world"
+date = "1862-07"
+creator = "the War Department, Washington"
+audience = "General Butler, on the coast of Mississippi"
+agenda = "to find men for Virginia"
+says = "The army that had come to hold New Orleans is to go round to Fort Monroe, less a brigade."
+omits = "That there was no New Orleans to hold."
+credibility = "the order itself"
+held = "the Union's printed war records"
+canon = ["L740", "CR-063"]
+note = "In our world Butler's men held New Orleans from May 1862, and no such order was given."
+
+[[doc]]
+id = "council-resolution-april-1862"
+title = "the Council's resolution of April 1862"
+aliases = ["the resolution of April 1862"]
+kind = "law"
+standing = "in-world"
+date = "1862-04"
+creator = "the Confederal Council, at Monterey"
+audience = "the commander of the column"
+agenda = "to open the southern road, and to keep out of a quarrel with Richmond"
+says = "The road and the valley are to be opened and held against the Union's armies; Richmond's forces are to be treated with."
+omits = "What he is to do if they will not treat."
+credibility = "the instrument itself"
+held = "the Thalassia Archive, the Council's acts"
+canon = ["L696", "CR-061 C0a", "CR-075"]
+
+[[doc.quote]]
+text = "to open and hold the southern road and the valley of the Rio Grande, from Paso del Norte to its head, against the armies of the United States; with the forces of Richmond the commander is to treat and not to fight"
+first = "approved 13 November 2026 (CR-061 C0a); 42-the-list-of-waters.md, the-resolution"
+
+[[doc]]
+id = "council-minutes-april-1862"
+title = "the Council's minutes, April 1862, with the Inspector's objection"
+aliases = ["the minutes of April 1862"]
+kind = "register"
+standing = "in-world"
+date = "1862-04"
+creator = "the Council's clerk; the objection entered at the request of Hawaii's members"
+audience = "the Council"
+agenda = "to record a vote, and who had doubted it"
+says = "The reasons for the column; the vote; and General Sherman's objection, one line."
+omits = "Any answer to him."
+credibility = "a sealed sitting's own record"
+held = "the Thalassia Archive, the Council's minutes"
+canon = ["L696", "CR-075"]
+note = "That Victoria's party records it is canon (L696). The words are proposed."
+
+[[doc.quote]]
+text = "The valley is beyond the slope, and nobody in it has asked us to come."
+first = "proposed at G2, 30 December 2026; 42-the-list-of-waters.md, the-resolution"
+
+[[doc]]
+id = "column-price-list-1862"
+title = "the column's price list, 1862"
+aliases = ["the price list on the church door"]
+kind = "workaday"
+standing = "in-world"
+date = "1862-07"
+creator = "the civil commissioner, Pablo de la Guerra, over the Protector's name"
+audience = "anybody on the river with something to sell"
+agenda = "to be believed, after two armies that had not paid"
+says = "What the column gives for wheat, corn, flour and hay, in gold, in Spanish and English; that it pays before it takes."
+omits = "Who is to eat, when it is sold."
+credibility = "kept to the letter"
+held = "several copies, one of them in Santa Fe"
+canon = ["L696", "CR-061 C9"]
+
+[[doc]]
+id = "lincoln-draft-july-1862"
+title = "Lincoln's draft of 22 July 1862"
+aliases = ["Lincoln's draft"]
+kind = "law"
+standing = "analogue"
+date = "1862-07-22"
+creator = "Abraham Lincoln"
+audience = "his cabinet"
+agenda = "to tell them what he had decided"
+says = "That on the first of January next the slaves of any State then in rebellion shall be free."
+omits = "When it would be published."
+credibility = "his own hand"
+held = "Washington"
+differs = "In our world the war had gone otherwise in the West by that summer. The text is not quoted."
+canon = ["CR-068 B8"]
+note = "To be checked at Stage 3."
+
+[[doc]]
+id = "cabinet-diary-july-1862"
+title = "a cabinet member's diary, July 1862"
+aliases = ["a cabinet member's diary"]
+kind = "diary"
+standing = "analogue"
+date = "1862-07-22"
+creator = "a member of Lincoln's cabinet"
+audience = "himself"
+agenda = "to have it down that day"
+says = "That the paper was read, and that it was thought better to wait for a success."
+omits = "How long."
+credibility = "written close to the day"
+held = "Washington"
+differs = "In our world the advice to wait is known from later recollection; Stage 3 settles whose word he has."
+canon = ["CR-068 B8"]
+
 [[silence]]
 id = "paiute-dead-1860"
 question = "How many of Numaga's people were killed at Pyramid Lake and on the Truckee in June 1860?"

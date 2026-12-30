@@ -1,13 +1,15 @@
-# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
-# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
-# On trial here: the live question (PROCEDURE.md, Stage 1, item 8; author, 30 December 2026).
+# Stubbed at Stage 2 (manuscript/PROCEDURE.md) from brief.md, which passed G1 on 30 December 2026
+# (12:01): six chapters, twelve scenes, 13,330 words in targets.
+# On trial here: the live question (PROCEDURE.md, Stage 1, item 8; author, 30 December 2026):
+# Nobody in the valley asked them to come. Can they take the Rio Grande from the Union before the
+# winter, and will its people have them?
 title = "The Wrong Hour"
 span = "Apr–Dec 1862"
 when = "1862-04/1862-12"
 voices = ["caleb", "elias"]
 pov_note = "Caleb, Elias"
-synopsis = ""
-turn = ""
-chapters = []
-plan = "CR-115 A3 to A10: the bridge on New Orleans, which also says, in two sentences, that the army was made to obey the judge about the steamer, and that Honolulu renewed for the year on that condition (author, 30 December 2026, 08:45: the question 1.2.2 leaves open); the list of waters; the mill, evening and morning; the report from the Columbia; the wrong hour; the Jornada and the second Valverde; the village; the graves at Taos (Carson citing Jessie's fair copy); Barboncito. About 13,000 words."
+synopsis = """The Council sends a column up the Rio Grande, and Sherman says that nobody there has asked for it. Caleb crosses the desert by a list that Henry Pruett wrote for him, and at the first mill on the river an order of his gets Pruett killed. In September Elias lends Richmond more, on the day that Sherman refuses to carry it there and a few weeks before the war changes its meaning. In October the column beats Canby and cannot take his fort. In December Caleb finds a village with its receipts signed and its ovens cold. Elias buys the north with a trial that he wanted, and puts off the stolen children to keep the owners' votes. On the last night Caleb tells him who died at the mill, and not whose order it was."""
+turn = """They have the towns, and neither the fort nor the signatures, and each thing that brought them nearer has a price that somebody has not been told."""
+chapters = ["the-list-of-waters", "the-yard", "the-wrong-hour", "closer-than-that", "the-church-door", "the-officer"]
+plan = "CR-115 A3 to A10, as brief.md has them."
 plan_source = "CR-114 to CR-117 (author, 29 December 2026)"
