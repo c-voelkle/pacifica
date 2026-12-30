@@ -5,7 +5,7 @@ turn = """They win the battle, and at dark the fort's flag is still up."""
 canon = ["CR-115", "CR-061", "CR-114"]
 mode = "pov"
 mode_note = "Caleb alone: three pieces of a campaign that only he could have."
-draft = "r1"
+draft = "r2"
 +++
 
 § closer-than-that · caleb · 1862-10
@@ -48,11 +48,11 @@ It was six miles past that, and only starting to get gray, when they got down to
 
 "In 'forty-one. It belonged to the Mexican army."
 
-"Ah," said Don Salvador. He considered the wall. "So did I, that year," he said. "I should like to say that we were sorry. But I knew those mules."
+"Ah," said Don Salvador. He considered the wall. "So did I, that year," he said. "But they fed the mules."
 
-That was Tuesday. By Thursday they had a ditch there. There were a thousand men in it, and they had dug till their hands bled. The most of them had gone to California in the first place to dig a hole and get rich, and this was the first one that anybody had been glad to see. The cottonwoods had begun to turn, a branch here and a branch there, and there was a smell of cut wood from the ones that they had dropped across the road.
+That was Tuesday. They had slipped past the fort the night before with rags on the wheels, once Canby was up the road, and by Thursday they had a ditch there. There were a thousand men in it, and they had dug till their hands bled. The most of them had gone to California in the first place to dig a hole and get rich, and this was the first one that anybody had been glad to see. The cottonwoods had begun to turn, a branch here and a branch there, and there was a smell of cut wood from the ones that they had dropped across the road.
 
-It was all about wagons. Six hundred of Caleb's had come over the mountains and got the fort's flour for the winter, on its way down, and had dug in with it at the narrows, two days up the river. Canby had gone up there after it with thirteen hundred men and everything he had that rolled, and they had stood him off. So now he was coming home with his wagons empty, and Caleb was across his road. You could not get into that fort. Caleb had looked at it, and did not mean to try. But a fort does not go out and get its own dinner. If Canby got his wagons in, he could send them out again and haul until spring, from anywhere, and Caleb could sit down in front of him until he grew a beard. If he did not get them in, he had what was in the cellar.
+It was all about wagons. Six hundred of Caleb's had come over the mountains and got the fort's flour for the winter, on its way down, and had dug in with it at the narrows, two days up the river. Canby had gone up there after it with thirteen hundred men and everything he had that rolled, and they had stood him off. So now he was coming home with his wagons empty, and Caleb was across his road. There was no getting into that fort. Caleb had looked at it, and did not mean to try. But a fort does not go out and get its own dinner. If Canby got his wagons in, he could send them out again and haul until spring, from anywhere, and Caleb could sit down in front of him until he grew a beard. If he did not get them in, he had what was in the cellar.
 
 He found Eyre at the river end. There was a gap there, about as wide as a street, between the last of the ditch and the willows, and it was the only place that you could have got a wheel through. He had left it for them. On the north side of it, where they would come to them first, were two big trees, down, and not quite meeting.
 
@@ -72,7 +72,7 @@ Eyre had his book out, but he had not written in it. He had cut himself that mor
 
 They came at eight o'clock, out of the north, with the sun on one side of them, in blue coats, at a walk, and they were as good as he had been afraid they would be.
 
-They got to within two hundred yards. Then the ditch let go, and it did not leave off. It sounded like a stick going along a fence. A man could load lying on his belly, and there was not any space between the one time and the next. The blue line lay down, all together, and he thought that some of them had been told to. They crept. They had two guns up at the edge of the trees, and those began to knock the dirt in off the top of the ditch. A sergeant next to Caleb was telling him something about the water, and then he was sitting down with his back against the dirt and his mouth open, and had stopped. For half an hour nobody got anywhere, and that suited Caleb.
+They got to within two hundred yards. Then the men in the ditch opened fire, and they did not stop. It sounded like a stick going along a fence. A man could load lying on his belly, and there was not any space between the one time and the next. The blue line lay down, all together, and he thought that some of them had been told to. They crept. They had two guns up at the edge of the trees, and those began to knock the dirt in off the top of the ditch. A sergeant next to Caleb was telling him something about the water, and then he was sitting down with his back against the dirt and his mouth open, and had stopped. For half an hour nobody got anywhere, and that suited Caleb.
 
 Then there was a bugle at his back.
 
@@ -120,7 +120,7 @@ He rode down to the fort with them, as far as the pickets, with a flag, a good b
 
 "Tell them too," said Caleb.
 
-The sun went. There had been a rider in from the narrows before he left, and it had been worse up there than it was here, twice as bad. He ought to have started back. He sat there, down by the river, and looked at the fort. It was a mean sort of a place, a mud wall with a gate in it, and there must be seventeen hundred men inside of that by now, and no flour coming. He had won. Everybody had been telling him so since noon. He had been a dragoon, and there was something wrong with that fort, and it took him a minute to know what it was. It was a good half hour past sundown, and they had not taken in the flag. You could not see the color of it any longer. It was only a dark thing on a pole. But there was a light behind it yet, and they had left it up there so that he could see it.
+The sun went. There had been a rider in from the narrows before he left, and it had been worse up there than it was here, twice as bad. He ought to have started back. He sat there, down by the river, and looked at the fort. It was a mean sort of a place, a mud wall with a gate in it, and there must be seventeen hundred men inside of that by now, and no flour coming. He had won. Everybody had been telling him so since noon. There was something wrong with that fort, and it took him a minute to know what it was. It was a good half hour past sundown, and they had not taken in the flag. You could not see the color of it any longer. It was only a dark thing on a pole. But there was a light behind it yet, and they had left it up there so that he could see it.
 
 It was six miles, and he did it at a walk. They were still catching mules when he got there, and you could hear one that nobody could get near. The mail had come up from the crossing. There was a letter from Elias in it, and it had been opened, as they all were, and stuck down again a little to one side.
 

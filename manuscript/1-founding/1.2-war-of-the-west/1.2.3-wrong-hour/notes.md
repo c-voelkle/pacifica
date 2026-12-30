@@ -132,3 +132,8 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **Different from the record:** it no longer stops on the watch (chapter 43 does). He answers the letter, all but the last line, and tells Elias how Dolores is.
 - **For the lock:** the Union's company on the Contadera is gone by Tuesday (half a clause); `CR-061` C10 doesn't say what became of it.
 - Reading copy r1: https://claude.ai/artifact/Psv3RQ8dFTMiEtpzFkEQDa
+
+### Chapter 45, r2: accepted (author, 30 December 2026, 18:36)
+
+- His edits and two comments are in: a shorter 1841; "But they fed the mules" (the joke has to land without an apology in it); "the men in the ditch opened fire, and they did not stop" (no idiom that has to be puzzled out in a fight); blue coats in the grass.
+- *Don Salvador is beside Caleb in the dark before he speaks,* with a half-clause back to Sutter's gate. **For every chapter to come:** introduce a man before his joke and not in the middle of it.
