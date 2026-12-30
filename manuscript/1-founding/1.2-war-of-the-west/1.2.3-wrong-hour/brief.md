@@ -321,6 +321,8 @@ All approved as recommended (author, 30 December 2026, 12:01). Three carry a twe
 
 If approved, filed at the lock: Elias's four words, and when they arrive (Q3; amends `CR-115` A6 and L734); that he asks Caleb face to face, what Caleb answers, and how the section ends (Q4; amends A10 and adds to A11); Lincoln's desk after the signature (Q9; amends A6 and `CR-068` B8); the column's recall if the Columbia had been lost (adds to A6.1); Carson's warning and the boy (Q15; adds to A9 and to `CR-066` Part E); the strap (Q5) and the requisition (Q6; adds to A5 and to `CR-114` A7.1's table); where Caleb is while Elias goes to Taos (Q7; adds to `CR-061` C12); Ericsson asks whether Turner is alive (amends A6.1); no fair copy at Taos (Q11; amends `CR-110` D-37).
 
+**Added at G2 (30 December 2026, 12:30):** what the Republic's soldiers wear from 1862: a coat of dark green wool, a wide slouch hat and the eight-pointed star on the button. On the Gila the green fades to a dusty olive. Volunteers and auxiliaries (Vallejo's lancers, Carson's companies) wear their own. New canon; no CR says anything on it.
+
 ## 11. For Stage 3
 
 From `CR-115`'s list, what this section needs: the mill at Mesilla in 1862, its owner and his son; the round ovens, their name, and how often they were fired in winter; the villages between Socorro and Albuquerque; peons paid in corn, and seed sold in a high year; who interpreted from Navajo at Santa Fe; the Sonoran scout's word.
