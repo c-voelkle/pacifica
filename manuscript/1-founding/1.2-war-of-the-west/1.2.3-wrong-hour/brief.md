@@ -1,6 +1,6 @@
 # 1.2.3 The Wrong Hour: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`. **Revision 2 (30 December 2026), for G1:** it takes in an outside review the author forwarded (11:10) and the lock of 1.2.2 (10:50). §12 says what was taken and what was not. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L696`) are `book-agent/revision/master_storyline.md` as of 30 December 2026. *(new)* marks what this brief adds to the change requests. Every *(new)* item is a proposal until the author decides it, and has its question in §9.
+Stage 1 of `manuscript/PROCEDURE.md`. **Revision 3 (30 December 2026), for G1:** a new live question, after two outside reviews the author forwarded (11:10 and 11:46) and the lock of 1.2.2 (10:50). §12 says what was taken and what was not. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L696`) are `book-agent/revision/master_storyline.md` as of 30 December 2026. *(new)* marks what this brief adds to the change requests. Every *(new)* item is a proposal until the author decides it, and has its question in §9.
 
 **This section is the trial of the live question** (`PROCEDURE.md`, Stage 1, item 8). §1 and §2 are built on it, and §9 begins with it.
 
@@ -10,68 +10,68 @@ Stage 1 of `manuscript/PROCEDURE.md`. **Revision 2 (30 December 2026), for G1:**
 
 ## 1. The live question
 
-> **Caleb's order broke the Council's rule and killed the man who married Abigail. Elias is coming that way. Will Caleb tell him before he gets there?**
+> **Nobody in the valley asked them to come. Can they take the Rio Grande from the Union before the winter, and will its people have them?**
 
-It is a race, and Elias moves. In September he is at a desk in Monterey. In November he is at Mesilla, in December at Santa Fe, and in January he will be on the road to her door. At the end of the section Caleb has told him half.
+Sherman asks the second half of it in the first scene. He tells the Council that the valley is beyond the slope, and that nobody in it has asked (L696). Nothing that happens afterward quite answers him.
 
-**What the reader holds and Elias doesn't**
-- *The rule.* The Council said to treat with Richmond's men and not to fight them. Elias is lending Richmond gold in the same months.
-- *The man.* Henry Pruett is Abigail's husband. Elias knows that much of him (chapter 25), and not that he is dead.
-- *The child.* Pruett was raising Elias's child. Caleb and the reader know it (I-2). Neither has been told that it is a boy.
-- *The order.* Only Caleb and Eyre know what was said at the mill door.
+### What turns on it
 
-**Why Caleb doesn't say it.** He never plans to hide it, and in the autumn he makes up his mind to tell.
+New Mexico is the one place where the Union can still keep the Republic and Richmond apart (L694).
 
-| When | What he does | Why | What it leaves |
-|---|---|---|---|
-| July, the report | He gives numbers | He won't hang it on Eyre, and he can't clear Eyre without naming himself | a hole that Elias sees |
-| October, Elias's letter: *Who gave the word?* *(new)* | He decides to tell him to his face | It isn't a thing for a mailbag that the General Staff opens. Elias will be here by Christmas | a promise to himself |
-| December, a note to Elias *(new)* | *Come to me first when you are back.* | He means it | Elias reads it at Taos |
-| December, Santa Fe *(new)* | He says "They were my men," and then who the dead man was | Elias thinks that he has the answer already: Eyre. He takes it for a general standing up for his officer | the order |
+- **If they fail,** eighteen hundred men are at the wrong end of a desert in winter, with Canby in front of them and nothing to eat. The Union keeps its hold on the river, and the road to Texas stays shut.
+- **If they succeed,** the two wars against the Union join hands. There is a road between them that no blockade can touch. And the Republic is tied to Richmond, in the months when Lincoln is making the war one about slavery.
 
-### The section has two strands
+*So there is a price on both sides.* That is why it doesn't read as a victory march. Each thing that brings the valley nearer costs something that can't be shown to somebody.
 
-The first draft of this brief tied every scene to one question, and some of the ties were false. There is one live question, and it belongs to Caleb's strand. Elias has a pressure of his own: **what will he have to give away to hold Richmond and win New Mexico?** He gives up Sherman's blessing, then the trial at Taos, then the captives. The strands meet in chapter 47. Two friends have each just let something go so that the war can go on working, and neither knows it of the other.
+### Where it stands at the end
 
-*For the trial (Q1b):* a scene in the second strand doesn't have to touch the question. Every chapter has to end on something that pulls.
+They have Santa Fe, Albuquerque and Taos. They do not have Fort Craig, whose flag still flies across their road. They do not have the valley's signature either. The men who are to sign in the spring are the ones who own the peons and the captives. Both halves are open when the page turns to 1.2.4.
 
-### What each scene does
+### What each scene does to the question
 
 *Closes* means that what the scene opened on is settled by its last line. The rule allows six of the twelve, and this plan has four.
 
-| | Scene | Strand | What it does | What is still open when it ends | Closes? |
+| | Scene | What it does to the question | What it costs, or what presses | What is still open when it ends | Closes? |
 |---|---|---|---|---|---|
-| 1 | The bridge | both | Logan's line held, Honolulu renewed, and the Council said whom Caleb may not fight | whether that will hold on the river | **yes** |
-| 2 | The list of waters | Caleb | Pruett's handwriting takes him, well by well, to a town that the Texans hold | the top line, *Mesilla* | no |
-| 3 | The mill, evening to dawn | Caleb | The order is given, in eleven words, by a man thinking of supper. In the morning he hears a volley | who was hit | no |
-| 4 | The yard | Caleb | The question itself: Pruett is dead, and Eyre looks at Caleb a little too long | what he will write, and who will tell her | no |
-| 5 | The report from the Columbia | Elias | Marcus's report, with everybody's name in it | nothing has come from the Gila | **yes** (the ship) |
-| 6 | Lincoln's desk | Elias | Loads the next scene | what the paper is waiting for | no |
-| 7 | The wrong hour | both | Elias sees the hole in the report, and signs the credit. Then he asks: *Who gave the word?* | the letter is on the road | **yes** (the credit) |
-| 8 | The Jornada and Valverde | Caleb | The letter finds him on the evening of the battle, and he makes up his mind | whether he will do it | no |
-| 9 | The village | Caleb | He has done harm again, with everything paid for | the girl; the Protector is expected within the week | no |
-| 10 | The graves at Taos | Elias | He signs that nobody shall ask who gave the order | Caleb's note is waiting | **yes** (the trial he gives up) |
-| 11 | Barboncito | both | Somebody says names aloud and waits after each | what Caleb has sent for him to hear | no |
-| 12 | The officer *(new as a scene)* | both | Half of it is told | the order, and the child in her house | no |
+| 1 | The bridge | Asks it. New Orleans holds, Honolulu renews, and the Council sends a column up the river | They are to treat with Richmond's men and not fight them. Sherman objects | whether anyone there wants them | **yes** |
+| 2 | The list of waters | Gets them to the river | Wells, and a season that is running | the top line, *Mesilla*, and the Texans in it | no |
+| 3 | The mill, evening to dawn | The first town they come to likes them, and asks them for a guard | Eleven words, by a man thinking of supper | a volley | no |
+| 4 | The yard | Their first shots on the river were at Richmond's men | Henry Pruett | whether Richmond will swallow it, and who will tell his widow | no |
+| 5 | The report from the Columbia | The other end of the war holds. If the river had been lost, the column would have been called home *(new)* | one fan | nothing has come from the Gila | **yes** (the ship) |
+| 6 | The wrong hour | Richmond swallows it. Elias lends more, and the road gets its purpose | Sherman will not carry it there. The report has a hole in it | *Who gave the word?* | **yes** (the credit) |
+| 7 | Lincoln's desk *(moved, Q9)* | None that anybody at Monterey can see | what Elias has just said can't happen before spring has been in a drawer since July | when | no |
+| 8 | The Jornada and Valverde | They win the battle | They don't get the fort. Its flag is still up, and winter is coming | the fort; Elias's letter | no |
+| 9 | The village | It shows how the valley is having them | cold ovens, and everything paid for | how many more villages there are; the girl | no |
+| 10 | The graves at Taos | The north will come in, if Carson speaks for it | the trial that Elias wanted | whose houses the Navajo children are in | **yes** (the trial) |
+| 11 | Barboncito | Peace on the west side, or a second war behind them | the captives stay where they are, or the patrones don't sign | the signatures | no |
+| 12 | The officer *(new as a scene)* | The road to Texas is open for Elias to ride | whom he will find at the end of it | Abigail | no |
 
 **How the problems pile up.** The author's finding on 1.2.2 was that a war feels like one when troubles come in on top of each other. So no scene here waits for the last one to be over:
 - Caleb is asking about corn when the volley goes off.
 - Elias has Marcus's victory, Richmond's agent, Sherman on his feet and a report with a hole in it, all inside a few weeks.
-- The letter comes while the surgeons are still working.
+- Elias's letter comes while the surgeons are still working.
 - In December the compact, the captives, the graves and the road to Texas are all due before New Year.
+
+### The undertow: what Caleb doesn't say
+
+Mesilla is a mine laid under the victory. It isn't what the section waits for, and it goes off in 1.2.4.
+- **Why it matters to more people than Caleb.** His order cut across the Council's rule, in the months when Elias lends Richmond gold. The silence in his report does a little work in that room (`CR-115` A6). And the dead man is Abigail's husband, who was raising Elias's child. Caleb and the reader know that (I-2). Neither has been told that it is a boy.
+- **Why he is silent.** He won't hang it on Eyre, and he can't clear Eyre without naming himself. When Elias asks by letter, it isn't a thing for a mailbag that the General Staff opens. In Santa Fe he tells as much as he can.
+- *For the drafter:* it is on the page in chapters 42, 43 and 47, and in one line each of 44 and 45. Nobody broods on it in between.
 
 ### The hidden spine: it was paid for
 
-From `CR-115` A1. In every one of Caleb's scenes, and in both of Elias's great ones, somebody pays promptly and somebody else goes without. The Pima are paid, the miller is paid, the owner is paid, Richmond gets its credit and Carson gets his price.
+From `CR-115` A1. In every one of Caleb's scenes, and in both of Elias's great ones, somebody pays promptly and somebody else goes without. The Pima are paid, the miller is paid, the owner is paid, Richmond gets its credit and Carson gets his price. *It is also the answer that the Republic gives to Sherman:* nobody asked for us, but we pay.
 - It is never said. No character lines up two of these.
 - **The watch words are *paid* and *flour*** (`tics.toml`, at Stage 2). *Paid for* belongs to the mill and the village. Elsewhere people buy, owe, sign or settle.
 
-**What the reader should feel.** In 1.2.2 it was working. Here it is still working: the desert, the river, the credit and the peace with Taos all succeed. The reader knows one thing that would spoil it, and watches a good man carry it from room to room.
+**What the reader should feel.** In 1.2.2 it was working. Here it is still working: the desert, the river, the credit and the peace with Taos all succeed. The reader sees what each success is standing on.
 
 **What the section is not**
-- *A story about a cover-up.* Caleb is the same man, doing what he thinks is right. Nobody plots, and he is never sly. He sends for Elias himself.
+- *A victory march.* The pressure against them has to be real in every chapter: the desert, Canby, the winter, the men who own the captives, and a drawer in Washington.
+- *A story about a cover-up.* Caleb is the same man, doing what he thinks is right. Nobody plots, and he is never sly.
 - *A campaign history.* Three pieces of it are on the page, and only those that he alone could have (`CR-115` A7).
-- *A case against the Republic.* The prices are fair and the coin is good. Canby, Carson's men and the Coloradans are as good as anybody in it.
+- *A case against the Republic.* It did not come to rob anybody. The prices are fair and the coin is good. Canby, Carson's men and the Coloradans are as good as anybody in it.
 
 ### The relationship spine
 
@@ -91,9 +91,9 @@ From `CR-115` A1. In every one of Caleb's scenes, and in both of Elias's great o
 |---|---|---|---|
 | **42. The List of Waters** | The bridge (Chronicler, 650) · The list (Caleb, April to July, 1,600) · The mill, evening to dawn (Caleb, July, 1,100) | 3,350 | one volley, and he turns the horse |
 | **43. The Yard** | The yard (Caleb, the same morning and night, 1,400) | 1,400 | the watch, going |
-| **44. The Wrong Hour** | The report from the Columbia (Elias, Carquinez, August, 700) · Lincoln's desk (Chronicler, 80) · The wrong hour (Elias, Monterey, first week of September, 1,900) | 2,680 | four words under a letter |
-| **45. Closer Than That** | The Jornada and the second Valverde (Caleb, October, 2,200) | 2,200 | he will tell him to his face |
-| **46. The Church Door** | The village (Caleb, first days of December, 900) · The graves at Taos (Elias, middle of December, 1,300) | 2,200 | *Come to me first.* |
+| **44. The Wrong Hour** | The report from the Columbia (Elias, Carquinez, August, 700) · The wrong hour (Elias, Monterey, first week of September, 1,900) · Lincoln's desk (Chronicler, 80) | 2,680 | a drawer in Washington |
+| **45. Closer Than That** | The Jornada and the second Valverde (Caleb, October, 2,200) | 2,200 | the fort's flag is still up, and there is a letter |
+| **46. The Church Door** | The village (Caleb, first days of December, 900) · The graves at Taos (Elias, middle of December, 1,300) | 2,200 | whose houses the children are in |
 | **47. The Officer** | Barboncito (Caleb, Santa Fe, last days of December, 1,200) · The officer (Caleb, the same night, 600) | 1,800 | "We'll take it to her" |
 | | **Total** | **13,630** | |
 
@@ -101,7 +101,7 @@ Caleb has 9,000 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 
 ### Scene by scene: what the change requests don't yet settle
 
-**1. The bridge.** `CR-115` A3.1 governs, with Hawaii added (author, 30 December, 08:45). §8 has its question. It tells, in this order: the line below New Orleans held, and what that was worth; Honolulu renewed, once the army had been made to obey the judge about the steamer; the Council's resolution, and what Sherman said against it. **It stops on the resolution's own words,** so that the reader takes them into the desert.
+**1. The bridge.** `CR-115` A3.1 governs, with Hawaii added (author, 30 December, 08:45). §8 has its question. It tells, in this order: the line below New Orleans held, and what that was worth; Honolulu renewed, once the army had been made to obey the judge about the steamer; the Council's resolution, and what Sherman said against it. **It stops on the resolution's own words,** and on Sherman's objection to them. The reader takes both into the desert.
 
 **2. The list of waters.** `CR-115` A4 governs. It opens on Pruett's hand: a mule will drink here, and a horse will not.
 - He reads it from the bottom up, because Pruett drove it the other way. That has to be plain within a page, in things and not in explanation.
@@ -125,24 +125,27 @@ Caleb has 9,000 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 **5. The report from the Columbia.** `CR-115` A6.1 governs. It opens chapter 44, so that Marcus's full report and Caleb's empty one stand in one chapter, and nothing funny touches the yard.
 - Marcus's report names everybody, the pilot and the firemen too. Elias reads it aloud.
 - *Since 1.2.2's lock:* Ericsson has not forgiven Elias for sending Turner away (chapter 41; `CR-114-R1` D-3). So he does not ask *where* Turner is, as A6.1 has it. He asks whether he is alive.
+- *Why it is in this section* (new). Marcus says in a sentence what would have happened with one fan: they would have gone past her to Portland. Elias adds one clause of his own, that the column would have had to come back.
 - Nothing has come from the Gila. One line, in passing.
 
-**6. Lincoln's desk.** Three sentences, from `CR-068` B8. A change of voice is a scene of its own by the house rule, so it gets its § line (Q9). It says what the paper is and that it is waiting for a victory. It does not say when one will come.
-
-**7. The wrong hour.** `CR-115` A6 governs. Four things on one day: Richmond's agent, who mentions Mesilla once; Sherman's no; the credit, in two sentences; Caleb's report.
+**6. The wrong hour.** `CR-115` A6 governs, and this is the center of the section. Four things on one day: Richmond's agent, who mentions Mesilla once; Sherman's no; the credit, in two sentences; Caleb's report.
 - *What the report says* is what canon has: there was firing at the mill, and the losses on both sides as numbers.
 - *What Elias sees.* Caleb names every mule, and has named nobody. *For the drafter:* Elias wrote a careful report himself once, with one silence in it (chapter 1, `the-slope`). He knows the shape of the thing. The page does not say so.
-- He signs. It is a good day to be generous.
-- *The four words (new, Q3).* Late, under a letter about wheat: *Who gave the word?* He has every reason to ask. Pacifican soldiers fired on Richmond's against the Council's resolution, in the week that he lent Richmond more.
+- *The four words (new, Q3).* Before the agent comes in, at the foot of a letter to Caleb about wheat: *Who gave the word?* He has every reason to ask, since Pacifican soldiers have fired on Richmond's against the Council's resolution. Then he puts the letter in the bag. **It is a small thing on a big day, and not where the scene ends.**
+- *Why he does it.* Richmond has to be standing when the road reaches it. He explains to Sherman, very well, why Lincoln can't free anybody before the spring.
+- Sherman won't carry it there. He says so standing up, and goes. **Elias signs.**
+
+**7. Lincoln's desk.** Three sentences, from `CR-068` B8, under their own § line. *It comes after the signature (new, Q9).* It says what has been lying there since the twenty-second of July, and that it is waiting for a victory. It does not say when one will come. The chapter ends there.
 
 **8. The Jornada and the second Valverde.** `CR-115` A7 governs: the water, the knee, the wagons.
 - *This time he says how (new, Q10).* He tells Eyre where to stand, how far off, at what, and when to stop. He says it twice. Eyre says "Yes, General," and looks at him, and that is all that they ever say about July.
 - He sees Carson's New Mexicans stand, and would have liked to have them.
 - The surgeons go in under a flag. Canby sends back a receipt.
-- *The letter comes that evening.* He reads down through the wheat to the end of it. It will be opened at Monterey by whoever opens letters, and it isn't a thing to put in one. Elias will be here by Christmas. He'll tell him then. He puts the letter with the watch.
+- *They have won, and the flag is still up.* The fort is full of men and short of flour, and it stands across the road to everything that they have taken. It is October.
+- *The letter comes that evening.* He reads down through the wheat to the end of it. It will be opened at Monterey by whoever opens letters, and it isn't a thing to put in one. He puts it with the watch.
 
 **9. The village.** `CR-115` A8 governs, down to the steward's book. The date is the first days of December.
-- *The Protector is expected within the week.* The owner has heard it, and asks what he likes to eat.
+- *It is the question, in one place.* This is a village that has them, and is glad of the money, and has no bread. No line says so.
 - Caleb goes on to Santa Fe and out to the outposts at Cañoncito. When Elias comes up the river, he comes through the village after dark (Q7).
 
 **10. The graves at Taos.** `CR-066` Part E governs and is not reopened. The two have not sat together since the winter of 1835–36.
@@ -150,11 +153,13 @@ Caleb has 9,000 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 - The Colonel's conduct in January 1847 stays where it is, unknown.
 - Elias wants the trial. He signs that nobody will be asked who gave the order.
 - *What he believes by now (new, Q4).* He came through Mesilla in November, and asked there. It was Eyre's men, and Eyre who gave the word. He takes it that he has his answer. *Half a clause, before the grave.*
-- *The end (new).* An orderly has ridden up from Santa Fe with a note in Caleb's slow hand. *Come to me first when you are back.* Elias supposes that it is about flour.
+- *The boy in Carson's house (new, Q15).* Carson had a Navajo son, Juan, adopted (*Hist.*: [National Park Service](https://nps.gov/foun/learn/historyculture/kit-carson.htm)). He brings the coffee, or holds the horses. He is one of the family, and somebody took him from somewhere.
+- *The end (new, Q15).* The Navajo have come in to Santa Fe and are waiting for Elias. They'll ask him for the children, Carson says. He had better find out whose houses they are in, before he asks anybody to sign.
 
 **11. Barboncito.** `CR-115` A10 governs. Names, places and ages, and each is said twice, by way of Spanish.
 - It wins an order against the next raid. It sends nobody home, and Elias explains why, and he is right about the votes.
-- *It is Barboncito's scene.* Caleb's trouble does not lean on it, and no line compares the two. The talks have begun before the two men have had an hour alone.
+- *It is Barboncito's scene.* Caleb's trouble does not lean on it, and no line compares the two.
+- *What it does to the question.* The men who own those houses have the votes. Elias can have the captives home or the valley's signature, and he has to choose which to put off. He does it kindly, and it holds.
 
 **12. The officer *(new as a scene, Q4)*.** The same night, walking back.
 - Elias tells him about Taos: it is the hardest thing he has done this year. Caleb says that he expects it was right.
@@ -162,7 +167,7 @@ Caleb has 9,000 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 - "They were my men," says Caleb. *It is the nearest he comes.* Elias says that he would have said the same, and thinks the better of him.
 - Caleb has one thing left that he can say. *One of the dead was Henry Pruett.* He has the watch.
 - Elias knows who that makes a widow. He asks nothing more about the mill. *It is the reader who sees the question go by.*
-- "We'll take it to her," says Caleb. "The both of us." **End of the section.** He knows that there is a child in that house, and whose, and doesn't say that either. One look, and no word.
+- "We'll take it to her," says Caleb. "The both of us." **End of the section.** The road to Texas is open, and this is what is at the end of it. He knows that there is a child in that house, and whose, and doesn't say that either. One look, and no word.
 
 ### Dramatize, compress, leave out
 
@@ -180,6 +185,7 @@ Caleb has 9,000 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 
 | Line or CR | What it fixes | Status |
 |---|---|---|
+| L694 ("New Mexico is the one place it can keep") | What the valley is worth to both sides | proposed (CR-061) |
 | L696 ("No government ordered the clash at Mesilla") | The resolution, the march, the order at the mill, Pruett's death | mixed; CR-114 and CR-115 approved |
 | L698 ("Canby does not give up the river") to L703 | The autumn campaign and the second Valverde | approved; figures MODEL |
 | L674 ("In August Elias reads the report aloud") | The turret ship's two fans | CR-115 approved |
@@ -233,7 +239,7 @@ Caleb has 9,000 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 - **Paid here:** `carsons-answer`, `vengeance-given-up`.
 - **Advanced:** `pruett-watch` (it pays in 1.2.4). `flag-rule` is touched, since Pruett rode out under no flag and the surgeons go in under one. It pays in 1.2.4, with Mangas Coloradas.
 - **Passes through untouched:** `the-paper-money`, `barn-roof`, `whose-hand`.
-- **Planted (proposed):** `who-gave-the-word` (Elias's question; he gets the wrong answer at Mesilla, and Marcus gets the right one in 1864); `the-stewards-book` and `maria` (both 1865); `the-desk` (1.2.5).
+- **Planted (proposed):** `who-gave-the-word` (Elias's question; he gets the wrong answer at Mesilla, and Marcus gets the right one in 1864); `whose-houses` (the captives; 1865); `the-stewards-book` and `maria` (both 1865); `the-desk` (1.2.5).
 - **What Caleb brings from Oregon.** Marcus told him "There was some loss. I'll see to it," and he noticed, and talked about horses. In July he writes a report of the same kind himself. *Nobody points at it.*
 - **What the reader knows and Elias does not:** the child in San Antonio (I-2), the order at the mill, and Lincoln's paper.
 
@@ -277,13 +283,13 @@ Caleb has 9,000 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 
 ## 9. The questions, each with a recommendation
 
-**Q1. The live question.** *Will Caleb tell Elias before he gets there?* (§1). *Recommended:* yes. The first draft asked only whether he would say so, and to whom, which gave Elias nothing to do and left Abigail out.
+**Q1. The live question.** *Nobody in the valley asked them to come. Can they take the Rio Grande from the Union before the winter, and will its people have them?* (§1). *Recommended:* yes. The first two revisions built on Caleb's silence. Nothing in the world turned on that.
 
-**Q1b. The rule itself.** *Recommended,* as what we test here: one live question for the section; every chapter ends on something that pulls; no scene is tied to the question by force. The limit on closed scenes stays, as a help in planning. If you agree, I change item 8 in `PROCEDURE.md` to say so.
+**Q1b. A test for the rule.** *Recommended:* add one sentence to item 8 in `PROCEDURE.md`: *The brief also says what turns on the answer, whichever way it falls.* Both of my earlier questions would have failed it. The change that revision 2 asked for (no forced ties) is withdrawn, since this question doesn't need it. I change the file only on your word.
 
 **Q2. Where the section opens.** Revision 1 put the list before the bridge. *Recommended now:* the bridge first, as `CR-115` has it. It answers Logan's shell and Honolulu at once, and the reader crosses the desert knowing whom Caleb may not fight.
 
-**Q3. Elias asks.** In `CR-115` A6 he wonders why Caleb has named nobody, and goes on to the interest. *Recommended:* he signs, and late that day he adds four words to a letter, *Who gave the word?* It finds Caleb on the evening of the second Valverde. *Cost:* Elias is a little less blind in September. I think that he is more himself, since he notices everything and is too late with it.
+**Q3. Elias asks.** In `CR-115` A6 he wonders why Caleb has named nobody, and goes on to the interest. *Recommended:* that morning he puts four words at the foot of a letter, *Who gave the word?* He signs in the afternoon all the same. It finds Caleb on the evening of the second Valverde. *Cost:* Elias is a little less blind in September. I think that he is more himself, since he notices everything and is too late with it.
 
 **Q4. What Elias knows, and how the section ends.** He passes through Mesilla in November, and he would ask. *Recommended:* he does, and is told that it was Eyre. So he comes to Santa Fe sure of it, and lets Caleb off before he has been told anything. Caleb says "They were my men," which is true, and Elias hears loyalty. Then comes Pruett's name, and "We'll take it to her." *Cost:* it is close to the mill in March (`CR-115` A15), where Caleb repeats the order and Elias hears an excuse for Eyre. A15 would then have to be thinner. *Alternative:* he learns nothing at Mesilla, asks again at Santa Fe, and Pruett's name makes him forget the question. It is simpler, but Caleb is then stopped halfway here and again at Abigail's table.
 
@@ -291,11 +297,11 @@ Caleb has 9,000 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 
 **Q6. The requisition is signed.** Pruett's name is on the paper in his hand, and no change request says what becomes of it. *Recommended:* Caleb puts it back in his coat, and it is buried with him. Eyre sees him read it, so he knows that the general knew the man. He never asks.
 
-**Q7. Why they don't meet before Taos.** *Recommended:* Caleb is out at the line that has just formed at Cañoncito, east of Santa Fe, where a commander would be. Elias sleeps one night in the town and rides on to Taos. He came through the village after dark, which is why he gets down to read his price list only in January. *Withdrawn:* that he rode past Caleb asleep.
+**Q7. Why they don't meet before Taos.** *Recommended:* Caleb is out at the line that has just formed at Cañoncito, east of Santa Fe, where a commander would be. It takes half a sentence, and nothing is made of it. Elias sleeps one night in the town and rides on to Taos. He came through the village after dark, which is why he gets down to read his price list only in January. *Withdrawn:* that he rode past Caleb asleep, and the note that Caleb sent to Taos.
 
-**Q8. The report from the Columbia stays here.** It is the scene that has least to do with the live question. *Recommended:* keep it, at 700 words, as one of the four that may close. It stands in chapter 44, next to Caleb's report, and it is funny. It belongs to Elias's strand and needs no other tie.
+**Q8. The report from the Columbia stays here.** It is the scene that has least to do with the live question. *Recommended:* keep it, at 700 words, as one of the four that may close. It stands in chapter 44, next to Caleb's report, and it is funny. Its tie to the question is real but thin: if the Columbia had gone, so would the column.
 
-**Q9. Lincoln's desk.** *Recommended:* eighty words under their own § line, between the two scenes of chapter 44. It carries the reader from August to September. *Alternative:* an epigraph of two lines from the paper itself, which would be shorter and tells the reader less.
+**Q9. Lincoln's desk comes last in chapter 44.** `CR-115` A6 and `CR-068` B8 have it before the scene, so that the reader knows what Elias doesn't while he signs. *Recommended:* after it, eighty words, as the chapter's end. Elias has just explained why it can't be done before the spring, and then the reader is shown the drawer. *Cost:* the irony comes a page later. A reader who knows the date of the Proclamation has it all along. *Alternative:* before, as approved.
 
 **Q10. The order at Valverde.** *Recommended:* Caleb now says exactly how, twice. It is the only sign on the page of what July has done to him as a soldier. Nobody remarks on it.
 
@@ -305,11 +311,13 @@ Caleb has 9,000 words, Elias 3,900 and the Chronicler 730. The scenes of 1.2.2 r
 
 **Q13. Readers.** *Recommended:* a Diné reader for Barboncito's scene, for the names, for whether they would be said aloud at all, and for the scout's word to the girl. If the word can't be right, the scout says something in Spanish and she answers to it a moment late.
 
-**Q14. How we judge the trial.** *Recommended:* two fresh readers stop **after each chapter,** score its pull from 0 to 10, and say in a sentence what they want to find out next. (In 1.2.2 the re-cut's scene breaks ran from 2 to 9.) I would call it a success if no chapter end is under 6, and if both name some form of this question at the ends of chapters 43, 45 and 46. Asking only at the end would hide the dead places.
+**Q14. How we judge the trial.** *Recommended:* two fresh readers stop **after each chapter,** score its pull from 0 to 10, and say in a sentence what they want to find out next. (In 1.2.2 the re-cut's scene breaks ran from 2 to 9.) I would call it a success if no chapter end is under 6, and if both name some form of this question at the ends of at least four of the six. Asking only at the end would hide the dead places.
+
+**Q15. Carson and the children.** *Recommended:* yes, both the boy in his house and his warning at the end. It joins Taos to Barboncito. It lets the man who knows most about it say it, without a judgment. The Diné reader (Q13) should see this as well. Stage 3 settles the boy's age, and whether he was living that December.
 
 ## 10. For the section's canon amendment
 
-If approved, filed at the lock: Elias's four words, and when they arrive (Q3; amends `CR-115` A6 and L734); what he is told at Mesilla in November, and how the section ends (Q4; amends A10, A11 and A15); Caleb's note to Taos (adds to A9); the strap (Q5) and the requisition (Q6; adds to A5 and to `CR-114` A7.1's table); where Caleb is while Elias goes to Taos (Q7; adds to `CR-061` C12); Ericsson asks whether Turner is alive (amends A6.1); no fair copy at Taos (Q11; amends `CR-110` D-37).
+If approved, filed at the lock: Elias's four words, and when they arrive (Q3; amends `CR-115` A6 and L734); what he is told at Mesilla in November, and how the section ends (Q4; amends A10, A11 and A15); Lincoln's desk after the signature (Q9; amends A6 and `CR-068` B8); the column's recall if the Columbia had been lost (adds to A6.1); Carson's warning and the boy (Q15; adds to A9 and to `CR-066` Part E); the strap (Q5) and the requisition (Q6; adds to A5 and to `CR-114` A7.1's table); where Caleb is while Elias goes to Taos (Q7; adds to `CR-061` C12); Ericsson asks whether Turner is alive (amends A6.1); no fair copy at Taos (Q11; amends `CR-110` D-37).
 
 ## 11. For Stage 3
 
@@ -324,19 +332,21 @@ From `CR-115`'s list, what this section needs: the mill at Mesilla in 1862, its 
 - How far it is from Santa Fe to Cañoncito and to Taos, in December.
 - When the turret ship's fight took place, and what the ship is called (both OPEN in L674 and L676).
 - Eyre's age and trade in California; Carson's household at Taos that December.
+- Juan Carson: when he came to the house, how old he was, and whether he was living in December 1862.
 - The graves of the men hanged in 1847: where they lay, and whether they were marked.
 
-## 12. Revision 2: the outside review
+## 12. The outside reviews
 
-**Taken:** the approaching Elias, Abigail and the broken rule in the live question; two strands instead of false ties; *Who gave the word?* for *Who was the officer?*; the bridge first; the volley at the end of chapter 42; the yard alone in 43; the Columbia in 44; a chapter 46 that ends open; no near-miss with Caleb asleep; the requisition back in the coat; readers asked after each chapter; the end on Abigail's door.
+**First review (11:10).** *Still standing from it:* Who gave the word? for Who was the officer?; the bridge first; the volley at the end of chapter 42; the yard alone in 43; the Columbia in 44; the requisition back in the coat; readers asked after each chapter; the end on Abigail's door. *Gone with revision 3:* the approaching Elias as the question, the two strands, Caleb's note to Taos.
 
-**Changed**
-- *The village off the main road.* It can't be: they ride through it in January, and the garrison marches through it in April (`CR-115` A11, A16). Elias comes through in the dark.
-- *Pruett's name as a deflection.* If Elias asks and Caleb answers with something else, he is dodging. Q4 has Elias believe that he knows already.
-- *Carson's warning at the end of Taos.* Caleb's note does the same work and makes him the one who acts.
+**Second review (11:46).** *Taken:* the campaign for New Mexico as the question; Caleb's silence as the undertow; the credit, and not the four words, as the center of chapter 44; the pressure against them in every chapter.
 
-**Not taken:** that the letter in October is a stall. It is the point where he makes up his mind to tell.
+**Changed from it**
+- *The wording.* The review has the Republic "break through to Richmond" and lock the continent into three parts. The reader needs a question that can be seen in every scene. Sherman has already asked it.
+- *The stakes, cut to what canon carries.* The road doesn't feed Richmond with arms and coin in bulk. Those go by Matamoros (`CR-061` C0; `CR-115` A6). So losing New Mexico wouldn't starve Richmond, and I don't say that Pacifica would die of it.
+- *Alliance.* Richmond is the Republic's debtor and not its ally (`CR-114`, revision 5). No page uses the word.
+- *"The corridor is won."* It isn't, while Fort Craig stands and nobody has signed. That is where the question stays open.
 
 ## Sources used for this brief
 
-No new historical claims. The change requests in §3 carry their own sources. The scores of 1.2.2 are in its `notes.md` (30 December 2026).
+One new historical claim, Carson's adopted Navajo son ([National Park Service](https://nps.gov/foun/learn/historyculture/kit-carson.htm), read as a search extract). The change requests in §3 carry their own sources. The scores of 1.2.2 are in its `notes.md` (30 December 2026).
