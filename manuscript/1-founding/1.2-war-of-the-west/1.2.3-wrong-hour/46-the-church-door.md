@@ -5,7 +5,7 @@ turn = """The valley is theirs to feed and to persuade, and both have a price.""
 canon = ["CR-115", "CR-061", "CR-066", "CR-110"]
 mode = "pov"
 mode_note = "Caleb, then Elias: the lower river and the upper, in the same fortnight."
-draft = "r2"
+draft = "r3"
 +++
 
 § the-ovens · caleb · 1862-12
@@ -21,7 +21,7 @@ unsaid: that he has seen a stolen child
 weight: set-piece
 target: 900
 plants: the-stewards-book, whose-houses
-note: CR-115 A8, A2; L709; G1 Q7. No speech about money, and no thought about it. It is one village and not the valley. *Thin as a watch glass* is meant, and is used once: he has Pruett's watch in the saddlebag, and the page doesn't say so (author, G2). The owner is no villain. The price list is on the church door, with Elias's name at the foot of it: one line. *Two sentences at most* on how Santa Fe fell (outline review). He goes on to Santa Fe and out to the line at Cañoncito. Three people here return in 1865 (CR-116 A24.1): the owner, the steward and the girl. Needs the Diné reader for the scout's word (G1 Q13); if it can't be right he says something in Spanish, and she answers a moment late. Stage 3: the ovens and their firing in winter; peons paid in corn; the villages' names.
+note: CR-115 A8, A2; L709; G1 Q7. No speech about money, and no thought about it. It is one village and not the valley. *Thin as a watch glass* is meant, and is used once: he has Pruett's watch in the saddlebag, and the page doesn't say so (author, G2). The owner is no villain. The price list is on the church door, with Elias's name at the foot of it: one line. *Two sentences at most* on how Santa Fe fell (outline review). He goes on to Santa Fe and out to the line at Cañoncito. Three people here return in 1865 (CR-116 A24.1): the owner, the steward and the girl. *The book has one page for the day,* with some forty names and measures, since that page is on the table in 1865. *One smoke,* from the owner's house. The women go to the steward unasked (author's review, 21:11). Needs the Diné reader for the scout's word (G1 Q13); if it can't be right he says something in Spanish, and she answers a moment late. Stage 3: the ovens and their firing in winter; peons paid in corn; the villages' names.
 status: drafted
 -->
 
@@ -29,15 +29,15 @@ Caleb put his hand on the oven as he went by it, the way you will with a stove, 
 
 She had it all to herself. It was one of those round ones, made of mud, that they have out of doors on that river, and there was one to about every three houses. She opened an eye at him. He took his hand away and put his glove back on.
 
-It was the first week in December, and just about the hour for bread. He was on his way up to Santa Fe after the rest of them. The garrison had marched out of there in November, over the mountain, with its flag, and the column had gone in the same afternoon and taken the soldiers off the street corners. Caleb had stopped behind to see that Canby was shut in properly. He had been on the road since before it was light, with ten wagons and some scouts, and the mountains on his right hand were white halfway down. The ditches had run over into the road and frozen, as thin as a watch glass, and the horse broke it with every step and did not care for the noise.
+It was the first week in December, and just about the hour for bread. He was going up to Santa Fe after the rest of them, now that Canby was shut in properly, with ten wagons and some scouts. The garrison had marched out of there in November with its flag, and the column had gone in the same afternoon and taken the soldiers off the street corners. The mountains on his right hand were white halfway down. The ditches had run over into the road and frozen, as thin as a watch glass, and the horse broke it with every step and did not care for the noise.
 
-He looked up the street. There might have been forty houses. There was not any smoke.
+It was all the noise there was. He pulled up, and then there was not any. There might have been forty houses, and there was one smoke, a thin one, out of the big house by the church. He could not smell bread. Nobody was grinding corn. You will hear that in a place like this before you ever see a roof, stone on stone, and by the time that you get to the first wall there will be some children who want to know what is in the wagons. There was a door open across the way. The floor had been swept, and the broom was standing in the corner.
 
 The column's price list was up on the church door, in Spanish and in English, so much for wheat and so much for corn, in gold, with Elias's name printed at the foot of it. It had been there about a month. The wind had got at one corner, and somebody had put in another nail.
 
-"General!" It was the man who owned the fields there, and he had come out to his gate in a shawl, with both hands held out. "You will not go by my house. I would never forgive you."
+He heard a latch go. "General!" It was the man who owned the fields there, and he had come out to his gate in a shawl, with both hands held out. "You will not go by my house. I would never forgive you."
 
-It was a good house. There was a fire in it, a small one. He put Caleb in the chair next to it, and sat down across from him, and put his feet up on a strongbox. The Texans had taken the mattresses, he said. Now he would show the general something, and he had it ready, in a folder with a ribbon. They were the receipts. There was one for the wheat, and one for the corn, and there were the beans, every one of them signed and in two languages, and he laid them along the edge of the table as if he was dealing them.
+It was a good house, and it was warm. It smelled of piñon and cinnamon. He put Caleb in the chair next to the fire, and sat down across from him, and put his feet up on a strongbox with iron on the corners. The Union had taken the mules, he said, and the Texans had taken the mattresses, and then the general's young captain had come, and had knocked. He had wiped his feet! Now he would show the general something, and he had it ready, in a folder with a ribbon. They were the receipts. There was one for the wheat, and one for the corn, and there were the beans, every one of them signed and in two languages, and he laid them along the edge of the table as if he was dealing them.
 
 "And this one?" said Caleb.
 
@@ -59,7 +59,7 @@ A girl had come in with the chocolate. She had it on a tray, and she was watchin
 
 She had on a blue dress that had been let down, and she had shoes. It was very good chocolate, and he drank it.
 
-There were some men outside along the wall, when he came out, in the sun, what there was of it, with their hats on. They were not looking at him. They were looking at his wagons. There was a woman at the end of the wall with a pot on three stones and a handful of brush under it, and he said good day to her, and looked in, since she did not seem to mind. It was corncobs. They had been boiled before. The water had stopped taking any color off them.
+It was a good deal colder when he came out. There were some men along the wall, in the sun, what there was of it, with their hats on. They were not looking at him. They were looking at his wagons. There was a woman at the end of the wall with a pot on three stones and a handful of brush under it, and he said good day to her, and looked in, since she did not seem to mind. It was corncobs. They had been boiled before, and more than once, and the water was as clear as when it came out of the ditch.
 
 "Those are the people of the house," said the owner, who had come out after him in the shawl. "They grow it for me. They are paid in corn, naturally. This month I have had to give them my word."
 
@@ -71,9 +71,9 @@ There were some men outside along the wall, when he came out, in the sun, what t
 
 He had said it before he knew that he was going to, and he had hold of one side of the tailboard himself. It dropped. Nobody moved, and then the woman with the pot got up. She held out her apron by the corners. A corporal split a sack and put the scoop in, and it went into the apron, and a little of it smoked off on the wind, and she looked at that, where it went. Then they were all there. They came out of doors that he had thought were empty, with aprons, and with hats, and one had a drawer. There was a boy running, and somebody laughed, and for a minute or so it was all right.
 
-There was a man standing by the wheel with a book.
+Then he saw that they were not going home with it. They went up along the wagon to the front wheel, one after another, holding their aprons in front of them, and there they stopped and stood in a line. Nobody had told them to.
 
-He was the steward, a thin, careful man, with ink on his lower lip where he wet the pen. As each of them turned round with her apron full he asked her something, and wrote it down.
+There was a man at the wheel with a book. He was the steward, a thin, careful man, with ink on his lower lip where he wet the pen. Each of them said a name to him, looking at the ground, and then she said how much, and he wrote it down, and she went home.
 
 "What's he doing?" said Caleb.
 
@@ -81,19 +81,21 @@ He was the steward, a thin, careful man, with ink on his lower lip where he wet 
 
 "It's a present. You tell him that. It's from me."
 
-"Of course, General," said the steward. He bowed. He had heard it perfectly well, and he wrote it down. Then it came to him that the general might like to see, and he turned the book round on his arm, and held it up. There was a page for every man, and it went back to his father, on some of them, and you could not have found a blot. At the bottom of the page was what he owed, and under that, still wet, was today.
+"Of course, General," said the steward. He bowed. He had heard it perfectly well, and he wrote down the next one. Then it came to him that the general might like to see, and he turned the book round on his arm, and held it up. It was one page, with the day at the top of it, and the names down the one side, and then the measures, and at the end of every line was what the man owed now. You could not have found a blot.
 
-Caleb read down it. He read the next one.
+Caleb turned back a leaf. They were the same names. He turned back a good many, to where it was a different hand and the ink had gone brown, and they were still the same names, or their fathers'.
 
 "That's not what I'm giving it to them for," he said.
 
 "No, General," said the steward kindly. "But they have received it."
 
-They were still coming. He stood there and held the tailboard until the wagon was empty.
+The next one up was a girl with a baby tied on her. She had heard that. She looked at the flour, and she looked along at the wheel, where the steward was, and the corporal stood there with the scoop full. Then she held out her apron.
 
-The girl was in the gateway with the cups. One of the scouts was sitting there on his heels, a Sonoran, who whittled spoons and gave them away, and he held one out to her as she went by, and said a word to her, to be friendly. It was not Spanish. She stopped. She did not look at him or at the spoon. She looked at the ground in front of her shoes, and then she went on in with the cups.
+So it went on. The corporal put in the scoop, and it smoked a little, and she went up to the wheel and said a name, and the steward touched the pen to his lip, and wrote. The scoop went in. The pen went to the lip. Caleb had a star on his coat and a dozen men with carbines, and he held the tailboard. From there you could see the church, and the white sheet on the door of it. He stood there until the wagon was empty.
 
-They went on up the river. By noon there was another church tower, and some cottonwoods with nothing on them, and a road that turned off to it between two walls. He pulled up. He had nine wagons of it left, and they were wanted at Santa Fe. He sat and looked for the smoke.
+María was in the gateway with the tray and the empty cups. One of the scouts was sitting there on his heels, a Sonoran, who whittled spoons and gave them away, and he held one out to her as she went by, and said a word to her, to be friendly. It was not Spanish. The cups rattled. She had stopped. She looked round at the door of the house, and there was nobody in it. Then she looked at the ground in front of her shoes, and went on in past the spoon, with the tray held level.
+
+They went on up the river. By noon there was another church tower, and some cottonwoods with nothing on them, and a road that turned off to it between two walls. He pulled up. He had nine wagons of it left, and they were wanted at Santa Fe. He sat and looked for the smoke. There was something white on the church door over there, not much bigger than his thumbnail from where he was, and one corner of it was moving.
 
 The horse had started to turn in by himself. Caleb put him back on the road.
 

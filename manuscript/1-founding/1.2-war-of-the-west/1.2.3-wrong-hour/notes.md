@@ -155,3 +155,10 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 
 - The horses "were standing in the yard" (their first mention). Taos's plaza is packed snow with straw tracked across it: **chapter 47 owns the frozen ruts.** The dog in the plaza is cut as well.
 - Chapter 45: he cut the second passing of the fort.
+
+### Chapter 46, r3: `the-ovens` sharpened (review forwarded by the author, 30 December 2026, 21:11)
+
+- **Taken, all six in substance:** the stillness before the latch (one smoke, from the big house; nobody grinding; a swept floor and a broom); a warmer host (the captain knocked, and wiped his feet); the women go to the steward unasked, and one of them hesitates and holds out her apron; scoop, lip, write, with the sheet on the church door in sight; María's cups rattle, and she looks round at the house; something white on the second church door.
+- **Changed:** nothing on the page says why Caleb doesn't stop the book, nor that the white thing is the price list. María does one thing with the cups and none with her fingers.
+- **Found on the way:** the book has one page for the day, since `CR-116` A24.1 puts that page on a table in 1865. When he turns back, the names are the same, or their fathers'.
+- About 1,660 words against 900. For the lock: raise the target.
