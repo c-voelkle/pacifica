@@ -324,9 +324,9 @@ Elias took his hand out of his coat, and the decree came out with it. He put it 
 
 "Why didn't you put your name to it?"
 
-"They brought it back without," said Elias.
+"The people in that line brought their gold back without it," said Elias.
 
-Donohoe looked at him as he might have looked at a man who wanted money. Then he looked at the green note.
+Donohoe pushed out his lower lip. His eyes narrowed, and went down to Elias's open coat and up again, as they would have gone over a man who wanted money. Then he looked at the green note.
 
 "New York didn't ask," he said. "They shut the door in a morning, and sent us paper. If you ever print one of those at Monterey, ours goes on the next boat, decree or no decree."
 

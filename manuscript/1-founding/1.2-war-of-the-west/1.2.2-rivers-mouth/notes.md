@@ -146,3 +146,11 @@ All decisions and the words of the papers approved, with these catches worked in
 - Donohoe signs on a condition, from the author's own draft: *If you ever print one of those at Monterey, ours goes on the next boat, decree or no decree.* Canon to keep: Pacifica printing paper money would break the Agreement.
 - Elias's reason is said aloud: *They brought it back without.*
 - Small cuts by the author: *for nobody keeps his word to the police*; the green banknote in one phrase; *Borrow what?*; *The wheels had gone quiet.*
+
+## `sheet-one`, revised (author, 30 December 2026, 10:39)
+
+- The author liked the version before the re-cut better: some of Sherman's lines were stronger, and the re-cut read as chaotic. Its lines are back (*That's what I can't get over*; *He did*; *They're very regular people*), and the still point and the escape stay.
+- **Sherman is quick.** *Where in the nation are they?* is out. He stops before the sixteenth and says *That's Casey's four*, and fetches the sheet himself.
+- **They saw it coming.** The mission of late 1861 is named: *I told you in the fall*, and *We sent them Turner.* The last page of the section now hands the reader to I-5 by name.
+- New: with New Orleans gone, Farragut could be spared for the Pacific.
+- One cold reader: 8 of 10, coherent, quick. Three points taken (who was there is printed by states; the Ninth and Tenth accounted for; the river's use to Pacifica).
