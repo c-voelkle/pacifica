@@ -149,3 +149,4 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **The scout's word** is not given (*It was not Spanish*), so it can wait for the Diné reader. Whether a Sonoran would know one is a question for the same reader.
 - **For the lock:** `CR-061` K8 has Taos before Santa Fe; the storyline (L707) and the page have Santa Fe first.
 - *For 47:* the Navajo have been "coming in" since the middle of December, and are heard on the 30th: a clause for the wait. Elias meets the eleven families on Thursday the 18th, off the page.
+- Reading copy r1: https://claude.ai/artifact/DzM6AVgJMJfF7LQKXcYM86
