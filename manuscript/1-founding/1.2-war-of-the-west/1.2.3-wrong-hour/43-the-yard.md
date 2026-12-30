@@ -5,7 +5,7 @@ turn = """The man his order killed is Henry Pruett, and only Eyre knows whose or
 canon = ["CR-115", "CR-114", "CR-105", "CR-061"]
 mode = "pov"
 mode_note = "Caleb alone. Nothing comes after the watch."
-draft = "r1"
+draft = "r2"
 +++
 
 § the-yard · caleb · 1862-07
@@ -60,17 +60,17 @@ It would be, too. It would have the number of the wagons in it, and the yards, a
 
 "We left him the way he was, sir," said Eyre. "I haven't got his name. It's for the return."
 
-The requisition had flour on it, and a thumb mark that was red. Caleb folded it. He opened Pruett's coat, and there was a pocket on the inside, and he put it in there, and then he found that there was something in the pocket that was moving. It was a watch. It was going. He had his hand on it for some time.
+The requisition had flour on it, and a thumb mark that was red. Caleb folded it. He opened Pruett's coat, and there was a pocket on the inside, and he put it in there, and his fingers hit something hard and round in the bottom of it. It was a watch. When he got it out into his palm it was going. He knelt there with it for some time.
 
-He took that out. He buttoned up the coat, all the way, and brushed off the front of it. On the left side it had gone to paste, and that did not brush off.
+He kept that. He buttoned up the coat, all the way, and brushed off the front of it. On the left side it had gone to paste, and that did not brush off.
 
 "I'm to call on their colonel at noon," he said.
 
-"They're striking the camp, General. You can see it from the roof of the mill. They'll be gone by then."
+"They're striking the camp, General. My sergeant's on the roof with a glass. They'll be gone by then."
 
 So there would be nobody to call on. It was six hundred miles to San Antonio. They would be there in five or six weeks, with whatever they had to say about it.
 
-The miller's son was sitting on the step with his hands hanging down. He had not wiped his face. His father stood behind him in the doorway, looking from one of them to the other. He had not heard any of it, and nobody had told him yet.
+The miller's son was sitting on the step with his hands hanging down. He had not wiped his face. His father stood behind him in the doorway, looking from one of them to the other. He had not heard the firing, and nobody had told him how it had happened.
 
 The son said something, and Caleb had to ask him to say it again.
 

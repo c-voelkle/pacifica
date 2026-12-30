@@ -86,3 +86,19 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **New, for the author:** what Pruett was shouting. Canon has him ride out to talk; Eyre can't hear him for the wheels; the miller's son could.
 - **For 1.2.4 (CR-115 A13):** the folded paper that Caleb lays beside the road-book is *worn through at the creases* in canon, and on the page it has a hole that a mouse made (chapter 42). The page governs.
 - Reading copy r1: https://claude.ai/artifact/YXiGXqmBb6EdAF2AKN9SGk
+
+### Chapter 43, r2 (author, 30 December 2026, 14:52): the three inventions stand
+
+- *Kept:* "He was saying good morning. To my father."; Eyre's raised hand; the strap that nobody mentions. **1.2.4 honors the first.**
+- *Three fixes of his:* the fingers find something hard and round, and it is going when it is in the palm; the miller "had not heard the firing, and nobody had told him how it had happened"; the sergeant is on the roof with a glass.
+
+### Chapter 44, The Wrong Hour (r1, 30 December 2026)
+
+- About 2,900 words against 2,980. No errors. Elias's mean sentence is about 11 against a floor of 15, since nearly all of it is talk.
+- **Pass A.** Taken: Lincoln's word about Kentucky was in a private letter, so Elias argues from the order of May 1862 that Lincoln took back; Congress's act of 17 July 1862 is on the page, in Sherman's mouth; a hundred thousand men in Virginia, and nothing about the Columbia; no thirty-eight days, since there is no regular express yet; the armistice offered in April and the circular; the agent walks in the plaza and is not on the bench while Sherman talks; the ship was finished that winter and not begun; inside the bar and not off it (`CR-115` A6.1 has *off*); Seward by name; *victory* is kept for the drawer.
+- **Pass B1.** Taken: the fight was in June; Sherman has stood still once before, over the names; what the money buys; Turner by name; one squaring of papers and not two. *Not taken:* the card and its wording are in chapter 37.
+- **Pass B2.** Moved by "The flour is safe", the pear, and "How many are there?" It would cut the last sentence of the drawer; kept, since Elias no longer says *win* or *battle* before it. It wants the next chapter.
+- **Chronicler, two blind readers:** `the-drawer` is third and fourth of seven, and held throughout for both.
+- **Different from the brief (Q3):** the four words are written after the agent has gone, and not before he comes. He has just refused to ask Richmond, so he asks Caleb.
+- **For the lock (canon amendment):** `CR-068` G4 has Elias reading Lincoln's letter to Greeley (22 August) before he signs. By the mails of chapters 37 and 41 it can't be at Monterey by 4 September. It is off the page, and so is the second battle at Bull Run.
+
