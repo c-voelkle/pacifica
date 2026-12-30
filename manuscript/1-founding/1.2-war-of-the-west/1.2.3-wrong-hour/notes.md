@@ -34,3 +34,19 @@
 - **Ground and season:** the bitter wells of the Gila road; Mesilla's ditches and mountains in July; Valverde in October (the ford, its depth and cold, when the cottonwoods turn); the Rio Abajo in December; Taos and Santa Fe in snow; the room in the Palace of the Governors and its fireplace.
 - **The breech-loader** the column carries, and its rate of fire.
 - **Reading copy r3 (the one to read for G2):** https://claude.ai/artifact/DaEpug9Cxd543zUnyFZ5au
+
+## G2 passed (author, 30 December 2026, 12:30)
+
+"Yes to all with a few quick tweaks." All eight decisions as recommended. The tweaks:
+- *The uniform:* dark green wool coats and wide slouch hats; the star on the button stays. In the brief's list for the canon amendment.
+- *The Council's resolution* in the finding aid now has "and not to fight".
+- *The saddler's stitching* is on the miller's mule only; *the watch glass* is meant, and used once.
+- *`the-graves`* is drafted from the build: Carson's voice first, in the wind.
+- Chapter 42 is watched at G3 (3,350 words in targets; not past about 4,200).
+- The ledger of the reader memory is corrected: Pruett came out in 1849.
+
+## Stage 3 (30 December 2026)
+
+- `research.md`, from the author's library and the web; pins in `whereabouts.toml`.
+- **Changed in the records:** the bitter well is no longer the last one; the cottonwoods are turning; the river has moved at Mesilla; Carson has the paper read to him.
+- **Three decisions for the author** (`research.md`, section 4): Juan Carson was about four; the interpreter was a stolen child himself; whether Barboncito would say the names.

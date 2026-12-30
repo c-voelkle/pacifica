@@ -362,3 +362,36 @@ person = "CT-THOMAS-STARR-KING"
 when = "1862-01/1862-05"
 at = ["San Francisco"]
 source = "L738; San Francisco directories of 1862 and 1863: pastor of the Unitarian church on Stockton Street"
+
+# --- 1.2.3 The Wrong Hour (Stage 3, 30 December 2026) ------------------------------------------
+
+[[pin]]
+person = "CT-CALEB"
+when = "1862-07"
+at = ["Mesilla"]
+source = "L696 (CR-061, CR-115)"
+
+[[pin]]
+person = "CT-SHERMAN"
+when = "1862-09-01/1862-09-07"
+at = ["Monterey"]
+source = "CR-115 A6: he refuses the mission in the first week of September"
+
+[[pin]]
+person = "CT-CALEB"
+when = "1862-10"
+at = ["Valverde", "Jornada"]
+source = "L698; CR-061 C10"
+
+[[pin]]
+person = "CT-KIT-CARSON"
+when = "1862-12"
+at = ["Taos"]
+source = "L707 (CR-066 EB-23): a private man again since November"
+note = "Canon governs. History: in the field against the Mescalero from October 1862."
+
+[[pin]]
+person = "CT-BARBONCITO"
+when = "1862-12-28/1862-12-31"
+at = ["Santa Fe"]
+source = "CR-061 N2; 1.2.3 brief"
