@@ -50,3 +50,16 @@
 - `research.md`, from the author's library and the web; pins in `whereabouts.toml`.
 - **Changed in the records:** the bitter well is no longer the last one; the cottonwoods are turning; the river has moved at Mesilla; Carson has the paper read to him.
 - **Three decisions for the author** (`research.md`, section 4): Juan Carson was about four; the interpreter was a stolen child himself; whether Barboncito would say the names.
+- **Decided (author, 12:41): all three as recommended,** with three guards (`research.md`, section 4) and three corrections for chapter 42: the cupful is Apache Pass's; the Pima woman won't take gold; Caleb's ride on 17 July stays on the mill's side of the river. Drafting begins.
+
+## Stage 4
+
+### Chapter 42, The List of Waters (r1, 30 December 2026)
+
+- About 3,400 words. The checks are clean. The mean sentence is a little under both profiles (Caleb 12.9 against 13, the Chronicler about 20.5 against 21); left, since the readers don't mind it.
+- **Pass A (canon and craft).** Taken: the Council can't have known in early April that Santa Fe had fallen (five weeks of mail), so it knows of Valverde and supposes the rest; Pruett's note at the last water faces the way that he was going (*46 miles from the river*); the list begins at the Rio Grande; Caleb tells Eyre about the Texan and his wagons, so that *them* has somebody in it; the price is by the sack; the formula of papers that say nothing is cut to one.
+- **Pass B1 (continuity).** Taken: *no army east* (the vote of July 1861, chapter 37) set beside Sherman's objection; the armistice offered in the same weeks; the Texans have moved out of the town; the enslaved hands of I-5, who are on another paymaster's roll; the commission house.
+- **Pass B2 (the natural-memory reader).** Taken: the mill no longer opens on a deaf man shouted at (chapter 39 does); a mouse and not a fold has made the hole in the paper; the crossing is explained before the mill; why the general buys his own corn; *What sort of a man was he?* "A Texan." It guessed Pruett from the stitching and wants the next chapter. *Not taken:* a hint at the child in Pruett's letter.
+- **Chronicler, two blind readers:** second and third of seven, behind approved passages. Both skimmed at Honolulu, which has been cut to two sentences since.
+- **For the author:** the Apaches' spring is *the only thing on that road that they had not paid for*. New in-world words: the clause of Hawaii's act. The Texan's answer and the alcalde's river are invented.
+- Reading copy r1 (G3): https://claude.ai/artifact/P1H9EBDw4hTCTcF3i9L41b

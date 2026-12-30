@@ -53,7 +53,7 @@ Stage 3 of `manuscript/PROCEDURE.md`, 30 December 2026, after G2 (12:30). This f
 1. **The parties:** trains were split so that no more than eighty animals went ahead of the next eighty, a day apart [S: Hunt, pdf 107]. That is the dust two miles behind.
 2. **Slow water:** at the desert wells and at Apache Pass it was dipped by the cupful as it ran in, and to water the animals could take a full day. One gallon each. The barley was soaked, so that the horses would thirst less [S: Hunt, pdf 107, 125].
 3. **What the Pima took for wheat: cloth.** A yard of *manta* bought 13 pounds of wheat [S: Hunt, pdf 105]. She can weigh by the gourd against the yard. (The column offers coin [C]; she may prefer the cloth.) The Confederates had taken 1,500 sacks of wheat from the miller there and, since they couldn't move it, gave it to the Pima [S: Hunt, pdf 91]. So the column may be buying it a second time.
-4. **The last water is good water.** Cooke's Spring: "plenty water; no wood". Then nothing for **45.69 miles** to the river at Picacho, six miles above Mesilla [S: OR pdf 368, the road as measured in March 1863]. *So the bitter well with the white crust can't be the last one.* It moves to the road before it: the Gila below the Salt River runs brackish [S: Tyler], and there is an alkali flat below Apache Pass [S: Nelson]. Corrected in the record.
+4. **The last water is good water.** Cooke's Spring: "plenty water; no wood". Then nothing for **45.69 miles** to the river at Picacho, six miles above Mesilla [S: OR pdf 368, the road as measured in March 1863]. *So the bitter well with the white crust can't be the last one.* It moves to the road before it: the Gila below the Salt River runs brackish [S: Tyler], and there is an alkali flat below Apache Pass [S: Nelson]. Corrected in the record. (And the cupful of item 2 belongs to the wells and the Pass, not here.)
 5. **The dry stretch before that:** 35 miles from San Simon without water [S: OR pdf 368].
 6. **They marched from dusk to dawn,** and came in caked with dust [S: Nelson].
 7. **Tucson** was empty of its Confederates [C; S].
@@ -138,11 +138,13 @@ Stage 3 of `manuscript/PROCEDURE.md`, 30 December 2026, after G2 (12:30). This f
 
 ## 3. What the records changed for this
 
-- `the-list-of-waters`: the bitter well goes into the road; the last water is good, and slow.
+- `the-list-of-waters`: the bitter well goes into the road; the last water is good.
 - `closer-than-that`: the cottonwoods are turning.
 - `the-flour`, `the-graves`: notes on the moved river, and on the paper read aloud.
 
-## 4. For the author, before drafting
+## 4. Decided by the author (30 December 2026, 12:41)
+
+*All three as recommended.* Three guards: the boy's people stay unnamed; de la Guerra, and not Caleb's own head, tells the reader about the interpreter; some of Barboncito's children have no house, and María's is not one that he knows.
 
 1. **Juan Carson was about four.** He came to the house in 1861, at about three [S~: *Taos News*]; another account has him bought at four [S~: History Colorado, which calls him Apache]. The second says that Josefa traded the Utes a young horse for him. So he can't hold the horses in December 1862. *Recommended:* he holds the end of one rope in both hands, and believes that he is holding the horse. Carson has the bridle. He still whistles, and serves nobody anything.
    - *The other way:* an older boy. Sides gives the household a second one, Juan Bautista, and a girl, María Dolores. But Juan is the one who was raised as a son.

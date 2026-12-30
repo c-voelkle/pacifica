@@ -2806,6 +2806,10 @@ credibility = "the instrument itself"
 held = "the kingdom's archives, Honolulu"
 canon = ["L670", "CR-059"]
 
+[[doc.quote]]
+text = "the command in Oregon having complied with the order of the court"
+first = "drafted 30 December 2026; 42-the-list-of-waters.md, the-resolution"
+
 # ---------------------------------------------------------------- 1.2.3 (Stage 2, 30 December 2026; proposed until G2)
 
 [[doc]]
