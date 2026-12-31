@@ -63,3 +63,11 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 `research.md`, from the author's library and the web; four pins in `whereabouts.toml`. Four questions for him before drafting (`research.md` §4): the lying crates, seven half turns, the table a week after the door, Lincoln out of the gauges. The records already have them as recommended.
 
 **Stage 3 decided (author, 31 December 2026, 13:10):** all four yes, with a limit on each (`research.md` §4), and a photograph of Canby. Drafting begins with chapter 48.
+
+## Stage 4
+
+**Chapter 48, r1** (31 December 2026): drafted, and read by three fresh readers (Pass A, B1, B2) before the author. https://claude.ai/artifact/6YJWVYMiCefRY38R5rQpta
+- *Taken:* the Jornada, which the first draft left out; whose seed; Sherman's fields cut (he saw no battle in 1846); the standing orders and Colonel West named before his paper; San Antonio named; Lincoln's paper on the road ahead of them; the deadlines thinned (Honolulu's vote is kept for chapter 52); Elias's happiness said once; *partera* for *partida*.
+- *Kept against a reader:* both scenes open on a voice (approved at G2); "That was reasonable", which is Caleb's own thought about the guard in chapter 42.
+- *Pull (B2):* 8. Wants to know whether Caleb tells Elias before they reach the step.
+- *For the author:* two readers ask where "She wanted them so" comes from. The road south runs 1,119 words against 900, mostly the Jornada.

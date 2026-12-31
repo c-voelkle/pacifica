@@ -25,13 +25,13 @@ status: drafted
 
 "*Midwife,*" said Elias.
 
-He had his finger on it. The printer at Santa Fe had been up for two nights, and in the Spanish he had got hold of the wrong word, so that by the order of the thirtieth of December no midwife was to go out from any town that the column held, to take any person of the Navajo nation, for sale or for service or for any other reason. The English was all right. There were three sheets on the church door now, the prices, which had been there since the fall, and under them the one about the raids and the one about the debts, with de la Guerra's name at the foot of each and his own beneath that, and there was a new nail in every corner.
+He had his finger on it. The printer at Santa Fe had been up for two nights, and in the Spanish he had set *partera* for *partida,* so that by the order of the thirtieth of December no midwife was to go out from any town that the column held, to take any person of the Navajo nation, for sale or for service or for any other reason. The English was all right. There were three sheets on the church door now, the prices, which had been there since the fall, and under them the one about the raids and the one about the debts, with de la Guerra's name at the foot of each and his own beneath that, and there was a new nail in every corner.
 
 "They'll know what's meant," said Caleb.
 
 "I expect the midwives will take care."
 
-But he was pleased with it. He had written that order on the back of a list, on a Tuesday afternoon, while Barboncito went through the names, and here it was Tuesday again, and it was a hundred miles down the river and nailed up. He read it through to the end, and then he turned round and looked across the way, where there was a big house with a gate to it. Caleb had told him about this village more than once, and he had not told it well.
+But he was pleased with it. He had written that order on the back of a list, on a Tuesday afternoon, while Barboncito went on from one child to the next, and here it was Tuesday again, and it was a hundred miles down the river and nailed up. He read it through to the end, and then he turned round and looked across the way, where there was a big house with a gate to it. Caleb had told him about this village, and he had not told it well.
 
 "Is that the one?"
 
@@ -41,21 +41,23 @@ The gate had opened already. The owner was coming over to them in a shawl, with 
 
 He looked up the street while he was being talked to. It was past seven, and cold, and the moon was going down white over the hills on the other side of the river. There was one smoke, and it was from the house. Caleb had the horses, and he stood with his back to them all, looking at an oven.
 
-He would be wanting to see whether it had done any good yet. Elias had caught himself at that too, at the last place, where it had been up for two days. You could not look for anything before the spring, when there was seed in the ground and it was going to be the man's own corn. He said so to Caleb when they were on the road again.
+He would be wanting to see whether the orders had done any good yet. Elias had caught himself at that too, at the last place, where they had been up for a day. But you could not look for anything before the spring, when there was seed in the ground. He said so to Caleb when they were on the road again.
 
 "I guess not," said Caleb.
 
-They had an ambulance and eight mules, and ten men, and a corporal who sang, and the two of them rode in front to keep out of the dust. It was nearly a thousand miles. The Texans' legislature would sit from the first Monday in February for five weeks, and it had to be got to give up the old claim to this valley before it went home. The Colonel Reily who was to sign for Richmond had a brigade, and it was wanted in Louisiana, and Honolulu voted in April. So they had very little time, and there was nothing whatever to be done about it but ride, and Elias could not remember when he had enjoyed anything so much. He had not had Caleb to himself for more than an evening in ten years. He talked about freight, and why a cart cost less than a wagon and came to more, and what the port at Matamoros charged, and Caleb said, "Is that so?" at the right places, and now and then he told him something about a mule. Henry Pruett's watch was in his saddlebag. They were to take it to Pruett's widow, the both of them, and that had been Caleb's idea.
+The two of them rode in front, to keep out of the dust of an ambulance and eight mules, and ten men, and a corporal who sang. It was nearly a thousand miles to San Antonio, and Lincoln's paper would be there before them. The Texans' legislature was to meet on the first Monday in February, and before it went home it had to give up its old claim to this valley, which it had sold to Washington once already. Then there was a Colonel Reily, who was to sign for Richmond, and who had a brigade, and might be ordered off with it any day. So they had very little time, and there was nothing whatever to be done about it but ride. He had not had Caleb to himself for more than an evening in ten years. He talked about freight, and why a cart cost less than a wagon and came to more, and what the port at Matamoros charged, and Caleb said, "Is that so?" at the right places. Caleb had left the column to Colonel West, with a page of standing orders, and he fretted about the page as far as Belén. In his saddlebag he had Henry Pruett's watch. They were taking it to Pruett's widow, the both of them. Texas would have told her by now that he was dead, but not how, and that would be for them to do.
 
-Above Fort Craig one of Caleb's captains took them up through the rocks on their stomachs, to where you could see down into the place. It had mud walls, and a black stone gateway that would have done for a cathedral, and Canby's flag was up over it. Elias had the glass for a quarter of an hour, and counted the horses that were standing outside, and measured what was left of the hay against the wall, and divided the one by the other.
+Above Fort Craig one of Caleb's captains took them up through the rocks on their stomachs, to where you could see down into the place. It had mud walls, and a high black gateway, of all things, built of lava, and Canby's flag was up over that. Elias had the glass for a quarter of an hour, and counted the horses that were standing outside, and measured what was left of the hay against the wall, and divided the one by the other.
 
 "April," he said.
 
-He held out the glass, and Caleb shook his head. He would have done the sum already, having had since October to do it in, and it was like him to let somebody else have the saying of it.
+He held out the glass, and Caleb shook his head. He would have done the sum already. He had had since October to do it in.
 
-They came to Mesilla on the thirteenth, toward two in the afternoon. The road went by it on the edge of the fields, where the stubble was, and over that you could see some big bare trees, and a ditch, and more than one roof.
+Below the fort it was the Jornada, and they took it by night, with the moon coming up late. They had crossed it once before, on foot, going the same way, with Pruett on the other side of Caleb to hold him up. There did not seem to be anything to say about that, and neither of them said it.
 
-"Which was it?" said Elias.
+They were at Mesilla the day after they came out of it, toward two in the afternoon. The road went by the place on the edge of the fields, where the stubble was, and over that you could see some big bare trees, and a ditch, and more than one roof.
+
+"Which was it?" said Elias. He had not asked, in November.
 
 Caleb pointed with his chin. It was a long low building, very white, and the wheel was going.
 
@@ -63,7 +65,7 @@ Caleb pointed with his chin. It was a long low building, very white, and the whe
 
 "They'd got him down as lost on the retreat. He was theirs to report."
 
-That was reasonable. It was a thing that you had to think of, with another government's dead, and he was not sure that he would have thought of it himself. He had pulled up, for he would have liked to go over and see how the ground lay. It was only a step, and there were three hours of light, but Caleb had not stopped, and Elias had known other soldiers who did not care to be shown their own fields. Sherman was the same.
+That was reasonable. Elias had pulled up, for he would have liked to go over and see how the ground lay. It was only a step, and there were three hours of light, but Caleb had not stopped. A good many soldiers did not care to be shown their own fields.
 
 "I'd like to have a look at it," he called after him.
 
@@ -111,13 +113,13 @@ status: drafted
 
 "Four foot eight and a half," said Elias.
 
-He had drawn it in the dirt with a stick, two lines and some ties, and the Texans' over the top of it. They had built theirs at five foot six, and had put it into a law, and so on the day when the two roads met there would have to be a platform, with men on it in their shirts, taking flour out of one car and putting it into another, and they would be doing that for a hundred years on account of nine and a half inches.
+He had drawn it in the dirt with a stick, two lines and some ties, and the Texans' over the top of it. They had built theirs at five foot six, and had put it into a law, and so on the day when the two railroads met there would have to be a platform, with men on it in their shirts, taking flour out of one car and putting it into another, and they would be doing that for a hundred years on account of nine and a half inches.
 
 "Which one's wrong?" said Caleb.
 
 "Theirs."
 
-It was the third of February, and they had two more nights. The moon had come up as the sun went down, and it was full, and they had hardly needed to light a fire. The corporal had sung himself out. Elias had been happy for a month, and it surprised him a little when he counted it up.
+It was the third of February, and in two days they would be at San Antonio. The moon had come up as the sun went down, and it was full, and they had hardly needed to light a fire. The corporal had sung himself out. Elias had been happy for a month, and it surprised him a little when he counted it up.
 
 Caleb was sitting the other way round, with his back to the fire, winding the watch. He did it every night at about this time, and he always turned away to do it, and put his head down. Pruett had been a praying man, and Elias took it for something of that kind, and left off talking until it was over.
 
@@ -133,7 +135,7 @@ One of the mules blew. Elias had the stick in his hand still, and he looked into
 
 He leaned over and scratched one of the lines deeper. "You could lay a third rail, of course," he said, "if it came to that."
 
-Caleb was on his feet already, and was buttoning the watch into his coat.
+Caleb was on his feet already, and was putting the watch away.
 
 "I'll see to the mules," he said.
 
