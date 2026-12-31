@@ -91,3 +91,5 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - *Kept against a reader:* the curtain (the author's, 11:53), and "Rifles" as the opening.
 - *Pull (B2):* 8. He thinks that the boy may half know. *Listen for:* too many things read right in one morning.
 - `CR-115` A13 has coin in the box; for the section's canon amendment (brief §10).
+
+**Chapter 49, the author's comment** (13:55): Caleb says "Mrs. Pruett" at the table. The slip into "Miss Merritt" is out.
