@@ -123,3 +123,5 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - *Kept against a reader:* "Smaller than that", which answers "Closer than that" (chapter 45); "So the road was open" (brief §2); "since San Antonio", the one sign of the stiffness between them; the ending.
 - *New, for the author:* the miller's fingers (chapter 42), which close the mill scene.
 - *Pull (B2):* 7. The last image leans on María, last seen in chapter 46.
+
+**Chapter 52, the author's answers** (31 December 2026, 18:55): the nine fingers, the look and the ending stay; not a word more of María. Two polishes are in: one mule from the first paragraph on, and "She had worn a blue dress." With this all five chapters are read, and Stage 5 begins.

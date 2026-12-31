@@ -25,7 +25,7 @@ status: drafted
 
 "Thirty-eight," said Elias. "Thirty-nine. Forty."
 
-Caleb had the mule's off forefoot up on his knee, and watched him do it. He was walking it off from the doors of the mill, with that long step of his that was a yard exactly. At forty he turned round in the road and looked back.
+Caleb had the off forefoot of the miller's mule up on his knee, and watched him do it. She was tied where she always was, in the shade there, with the strap on. Elias was walking it off from the doors of the mill, with that long step of his that was a yard exactly. At forty he turned round in the road and looked back.
 
 It was very close. The old miller had come out into the doorway, white all over, and was beaming at him. The son was away with the new carts, on the El Paso road, and doing well by it. The father had taken Elias for a customer, and he held up both his hands, with all the fingers out.
 
@@ -33,7 +33,7 @@ It was very close. The old miller had come out into the doorway, white all over,
 
 "It's ten dollars," said Caleb. "It's nine if you wait."
 
-The mule was tied where she always was, in the shade there, with the strap on. Elias had been round in back by himself, with his hat off, and he had been gone some time, and when he came out again he had not said anything about it. He had gone to the doors and begun to count.
+Elias had been round in back by himself, with his hat off, and he had been gone some time, and when he came out again he had not said anything about it. He had gone to the doors and begun to count.
 
 He came back along the road now, and he did not count it.
 
@@ -139,4 +139,4 @@ They came to the village on the sixth day, toward noon. The bread had just been 
 
 The water was in the ditch. About half of the fields had been sown. The other half was last year's stubble, and there were crows in it. The sheets were all up on the church door yet, but the sun had been at the top one, and there was not much of it left to read. There was smoke from two of the ovens.
 
-Caleb had pulled up, to let them by. He looked along the wall for the girl, the one that they called María. She had had a blue dress on. There was smoke from the chimney of the big house, too, and the gate was open. Nobody was standing in it.
+Caleb had pulled up, to let them by. He looked along the wall for the girl, the one that they called María. She had worn a blue dress. There was smoke from the chimney of the big house, too, and the gate was open. Nobody was standing in it.
