@@ -227,3 +227,5 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 - **The canon amendment** is `CR-115-R1`; it is integrated on his word, and `CR-114-R1` (1.2.2) is waiting too.
 - **`CR-115-R1` r2** after a fresh review: two new decisions for the author, `D-1` (the credit is six per cent in gold on the page, five in goods in the workbook) and `D-2` (Elias now knows of the village before he rides through it in January; for the brief of 1.2.4).
 - **Reading copy of the summaries and the new ledger entries:** https://claude.ai/artifact/FmaAMibfReHQ9bNWp7tB6t
+
+**31 December 2026, 08:51, one change after the lock** (chapter 44, `the-credit`; author). The loan to Richmond is drawn in goods and not in gold, at five per cent and not six. `CR-068` (CT28) and the workbook have it so (author, 14 November 2026), and gold sent abroad in September would undo what Elias did in March (chapter 40). The draft had it wrong. The agent's list in England loses the caps, which now come from California. The ledger and `CR-115-R1` (r3) follow; `D-1` is closed.

@@ -333,7 +333,7 @@ If approved, filed at the lock: Elias's four words, and when they arrive (Q3; am
 - *What Elias knows* (`CR-115` A6, A10, A11): an officer was left at the mill (Richmond's agent, 4 September); Elias told the agent that the mistake was his, and tells Caleb so; the report was ten days late in starting; Eyre had the advance.
 - *Valverde* (`CR-061` C10; `CR-066` EB-22): Eyre's men on the far bank, eighty yards off, one volley at the lead team, two guns taken; Canby's company on the Contadera gone by Tuesday; Salvador Vallejo's lancers came in September.
 - *The turret ship* (`CR-115` A6.1; L674): *inside* the bar; finished at Carquinez, taken apart, and shipped in three steamers.
-- *The credit* (`CR-068` G4, B8): as much again as in the first year, at six per cent. Lincoln's letter to Greeley can't be at Monterey by 4 September.
+- *The credit* (`CR-068` G4, B8): as much again as in the first year, in goods, at five per cent (corrected 31 December 2026). Lincoln's letter to Greeley can't be at Monterey by 4 September.
 - *Taos* (`CR-066` EB-24, EB-25; `CR-061` K5, K8): Santa Fe before Taos; eleven families bring Elias the petition; the article's wording; the man with the lance.
 - *Santa Fe* (`CR-061` N2, K4): Carson isn't in the room; the order reaches *whoever sent him*; no new debt holds a man to his work after 1 January, by an order of 30 December and not only by the compact.
 - *Lincoln's drawer* after the signature (Q9).

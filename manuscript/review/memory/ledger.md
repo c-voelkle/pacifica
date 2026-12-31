@@ -132,7 +132,7 @@ Through chapter 47 (30 December 1862). The two interchapters after chapter 31, I
 | The American storehouse at Sausalito | There by treaty since 1848; sealed by the Protector in June 1861; 340 barrels of beef. |
 | The London debt | Paid off in 1859; the last bonds came home canceled. |
 | The column to the Rio Grande | Voted in April 1862; eighteen hundred men by the Gila, more in September. Pays gold at a price posted on the church doors. At the end of 1862 it has the river from Mesilla to Santa Fe, except Fort Craig, and the pass to the east is the Union's. |
-| The loan to Richmond | Doubled on 4 September 1862, at six per cent, in gold, by Matamoros; what is for the war stops when both governments take an armistice. Lincoln had not answered the offer of April. |
+| The loan to Richmond | Doubled on 4 September 1862, at five per cent, in goods and not in gold, by Matamoros; what is bought in England is paid for there; what is for the war stops when both governments take an armistice. Lincoln had not answered the offer of April. |
 | The compact of the valley | To be signed in the spring of 1863, if it is signed. One article is the amnesty for 1847, for both sides. |
 | The two orders of 30 December 1862 | No party may go out to take Navajo people; whoever goes, and whoever sent him, is tried. No new debt holds a man to his work after 1 January. The old debts, and the children already in the houses, stay as they are. |
 | The fleet, July 1861 | Both ironclad steamers are gone to the Columbia with Marcus and four transports. The Bay has three old steamers and Ericsson's turret ship, "a hull without a lid", which has no date and is to have two fans. |

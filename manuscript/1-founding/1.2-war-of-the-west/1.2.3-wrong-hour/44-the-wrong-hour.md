@@ -5,7 +5,7 @@ turn = """The Republic ties itself to Richmond a few weeks before the war change
 canon = ["CR-115", "CR-068", "CR-061", "CR-114"]
 mode = "mixed"
 mode_note = "Elias, and then eighty words from the Chronicler, because nobody at Monterey can see into that drawer."
-draft = "r5"
+draft = "r6"
 locked = 2026-12-30
 +++
 
@@ -124,7 +124,7 @@ He had another sheet in front of him, about wheat. He was down to what the Counc
 
 Everybody at Monterey liked him. He had been there since Christmas, and he remembered people's children. He sat down where he could see the clock and not appear to, and asked whether those were the Mission pears, and whether he might, and he took out a little pearl knife of his own.
 
-"It's only that they shut the window at four," he said. "And then there isn't a boat until the sixteenth. I've got my letters written. I've got them here." He patted his coat. "It's shoes, mostly. You'd be surprised. There's a man in Northampton, in England, can let me have thirty thousand pair, and there's the caps, and some gray cloth, and they could have it all in Virginia by the new year. Or I can write to them all again, and say that I was too soon." He had started at the stalk. He held the pear still, and turned the knife, and the peel began to come away from it in a ribbon. "I wouldn't like to do that. They've been very patient in Northampton."
+"It's only that they shut the window at four," he said. "And then there isn't a boat until the sixteenth. I've got my letters written. I've got them here." He patted his coat. "It's shoes, mostly. You'd be surprised. There's a man in Northampton, in England, can let me have thirty thousand pair, and there's some gray cloth, and they could have it all in Virginia by the new year. Or I can write to them all again, and say that I was too soon." He had started at the stalk. He held the pear still, and turned the knife, and the peel began to come away from it in a ribbon. "I wouldn't like to do that. They've been very patient in Northampton."
 
 "It's drawn up," said Elias. "It wants my name, and it wants somebody to take it."
 
@@ -160,7 +160,7 @@ The peel came off. It was all in one piece, and he laid it round the edge of the
 
 When the door had shut Elias took up the letter about the wheat. He finished the sentence that he was in the middle of. He asked after Caleb's knee. Everything for the column went through the hands of the General Staff, and was opened at three desks, and he knew all three of the men, and what their wives were like. It had better be something that nobody but Caleb could make anything of. He dipped the pen. *Who gave the word?* he wrote, at the foot of it, under the wheat, and he folded it up before it was properly dry and put it in the bag with the rest.
 
-The other thing was four sheets. It lent Richmond as much again as she had had from him in the first year, in gold, and it said in plain words, for anybody to read, that whatever of it was for the war would stop on the day when both governments took an armistice. He had offered them one in April. Lincoln had not written back. There had been a circular, in the newspapers. The gold would go out by the neutral Mexican port of Matamoros, where the Union's navy could lie off the bar and count the ships and might not close it, and by next year, if Caleb did what he had been sent to do, there would be a road. He had been through the figures until he could have sung them. They held. A government at Richmond that had shoes on kept a hundred thousand of Lincoln's men in Virginia to look at it, and the steamers that fed them, and he was getting that at six per cent.
+The other thing was four sheets. It lent Richmond as much again as she had had from him in the first year, and she was to have it in goods. He had not kept the gold at home in March to send it to Virginia in September. The rifles and the caps would come out of the Republic's own shops, and what had to be bought in England would be paid for in England. And it said in plain words, for anybody to read, that whatever of it was for the war would stop on the day when both governments took an armistice. He had offered them one in April. Lincoln had not written back. There had been a circular, in the newspapers. It would all go in by the neutral Mexican port of Matamoros, where the Union's navy could lie off the bar and count the ships and might not close it, and by next year, if Caleb did what he had been sent to do, there would be a road. He had been through the figures until he could have sung them. They held. A government at Richmond that had shoes on kept a hundred thousand of Lincoln's men in Virginia to look at it, and the steamers that fed them, and he was getting that at five per cent.
 
 "I'm not going," said Sherman.
 
