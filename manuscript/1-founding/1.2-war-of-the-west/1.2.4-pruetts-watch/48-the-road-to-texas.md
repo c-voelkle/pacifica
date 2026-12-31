@@ -101,13 +101,13 @@ where: a camp two nights west of San Antonio
 present: CT-ELIAS, CT-CALEB
 mentioned: CT-PASTOR-DAUGHTER, CT-HENRY-PRUETT
 turn: He says something kind to the fire, and Caleb gets up.
-synopsis: "Four foot eight and a half," says Elias. The Texans have built theirs at five foot six, and put it into a law, and somebody will be lifting freight across a platform for a hundred years. The moon is full, and they hardly need the fire. He has been happy for a month. Caleb is winding the watch, with his back to the fire, as he does every night. Pruett was a praying man, and Elias takes it for something of that kind and doesn't remark on it. He supposes that she will give him a scolding. He has it coming, and he would know her voice anywhere. He hopes that she had children, he says to the fire, she wanted them so. Then he says that you could lay a third rail, if it came to that. Caleb is already on his feet. He is going to see to the mules. They have been seen to.
+synopsis: "Four foot eight and a half," says Elias. The Texans have built theirs at five foot six, and put it into a law, and somebody will be lifting freight across a platform for a hundred years. The moon is full, and they hardly need the fire. He has been happy for a month. Caleb is winding the watch, with his back to the fire, as he does every night. Pruett was a praying man, and Elias takes it for something of that kind and doesn't remark on it. He supposes that she will give him a scolding. He has it coming. He hopes that she had children, he says to the fire. Then he says that you could lay a third rail, if it came to that. Caleb is already on his feet. He is going to see to the mules. They are all standing along the rope with their blankets on.
 reveals: character: he is afraid of her, and in good spirits
 build: Enters on his voice, on a number. Particulars: Caleb's back; a mule that shifts on the picket line; the third rail. Stops on the mules. *Leaves open* the door they are two days from.
 unsaid: that there is another boy, in Japan, and that he has known it since 1859
 weight: scene
 target: 400
-note: CR-115 A11; L744; Q1c. *The order of the beats is the author's (G1, 11:12):* the children, then the rail at once, with Caleb already getting up, then the mules. The chapter closes on the mules and not on the gauges. *No locked page has told the reader of the boy in Japan* (checked, 31 December 2026), and this one gives no sign that anything is kept back: he only leaves the subject a sentence sooner than he would another. So he may not say, or think, that he has one son of his own, or that Kalanimoku is his first or only one; the boy in Honolulu is best left out. He doesn't go back over 1851: her voice, and no more. The fire is dry. *Lincoln isn't in it* (Stage 3): news of his choice of a gauge couldn't have come so far.
+note: CR-115 A11; L744; Q1c. *The order of the beats is the author's (G1, 11:12):* the children, then the rail at once, with Caleb already getting up, then the mules. The chapter closes on the mules and not on the gauges. *No locked page has told the reader of the boy in Japan* (checked, 31 December 2026), and this one gives no sign that anything is kept back: he only leaves the subject a sentence sooner than he would another. So he may not say, or think, that he has one son of his own, or that Kalanimoku is his first or only one; the boy in Honolulu is best left out. He doesn't go back over 1851. The fire is dry. *Lincoln isn't in it* (Stage 3): news of his choice of a gauge couldn't have come so far.
 status: drafted
 -->
 
@@ -127,8 +127,6 @@ Caleb was sitting the other way round, with his back to the fire, winding the wa
 
 "She might," said Caleb.
 
-"I'd know her voice anywhere."
-
 One of the mules blew. Elias had the stick in his hand still, and he looked into the fire.
 
 "I hope that she had children," he said.
@@ -139,4 +137,4 @@ Caleb was on his feet already.
 
 "I'll see to the mules," he said.
 
-Elias could see them from where he sat, all eight of them, along the rope in the moonlight, with their blankets on. They had been seen to.
+Elias could see them from where he sat, all eight of them, along the rope in the moonlight, with their blankets on.

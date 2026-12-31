@@ -79,3 +79,5 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - *Kept against a reader:* "and it was all so". Pass A calls it a nudge; B2 calls it excellent, "true, and a lie".
 - *Pull (B2):* 9.
 - *Owed to chapter 50:* that Pruett was calling good morning. Two readers noticed that Caleb leaves it out.
+
+**Chapter 48, the author's own edits** (in the reading copy, 31 December 2026, 13:44), merged into r2: "I'd know her voice anywhere" cut; "She wanted them so" cut; the last line, "They had been seen to", cut, so that the chapter ends on the mules with their blankets on. *For the drafting to come:* he takes out the line that says what the reader has just seen.
