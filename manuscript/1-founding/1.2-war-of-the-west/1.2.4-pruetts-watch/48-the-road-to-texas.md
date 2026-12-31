@@ -119,7 +119,7 @@ He had drawn it in the dirt with a stick, two lines and some ties, and the Texan
 
 "Theirs."
 
-It was the third of February, and in two days they would be at San Antonio. The moon had come up as the sun went down, and it was full, and they had hardly needed to light a fire. The corporal had sung himself out. Elias had been happy for a month, and it surprised him a little when he counted it up.
+It was the third of February, and in two days they would be at San Antonio. The moon had come up as the sun went down, and it was full, and they had hardly needed to light a fire. The corporal had sung himself out. Elias had his boots off. He had got them heeled at El Paso, and they were going over on the outsides again already, the way that his boots always did. He had been happy for a month, and it surprised him a little when he counted it up.
 
 Caleb was sitting the other way round, with his back to the fire, winding the watch. He did it every night at about this time, and he always turned away to do it, and put his head down. Pruett had been a praying man, and Elias took it for something of that kind, and left off talking until it was over.
 

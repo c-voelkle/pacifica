@@ -25,19 +25,19 @@ status: drafted
 
 Caleb knocked with his left hand, because he had the watch in the other.
 
-It was a white stone house, with a porch along the front of it, and a cedar fence, and some wagon going by had left a rag of cotton on the top rail. There was a card in the window about rooms. You could smell beans. Elias was behind him, in a clean shirt, which he had put on at the last creek, in back of the ambulance, and Caleb had not remarked on it. He had left off talking somewhere around the plaza.
+It was a white stone house, with a porch along the front of it, and a cedar fence, and some wagon going by had left a rag of cotton on the top rail. A card in the window said rooms. They had asked for Pruett's at the plaza, and a man had pointed. You could smell beans. Elias was behind him, in a clean shirt that he had put on at the last creek. Caleb had not remarked on it. Elias had left off talking somewhere around the plaza.
 
 Somebody was coming, quickly, and then the door opened, and it was her.
 
-There was some gray in her hair, and she was thinner in the face, and she had a spoon with her. Her eyes were as blue as they had ever been, and they were on Caleb. She did not look past him, though she must have seen that there was another one. It was eleven years and a half since she had told him a thing over a gate, and he had said yes, ma'am, and gone on into town, and he knew what she was asking him now as well as if she had said it. He moved his head. It was not much. No.
+There was some gray in her hair, and she was thinner in the face, and she had a spoon with her. Her eyes were as blue as they had ever been, and they were on Caleb. She did not look past him, though she must have seen that there were two of them. It was eleven years and a half since she had told him a thing over a gate, and he had said yes, ma'am, and gone on into town, and he knew what she was asking him now. He moved his head. It was not much. No.
 
 Then she looked at the other one.
 
 "Eli," she said.
 
-Elias did not say anything. He was looking behind her. There was a boy there in the passage, who had come to see who it was, with a harness buckle that he was turning over and over. He was going to be tall. He had stopped with his feet rolled out, so that he stood on the edges of them, and Caleb had only known one other person in his life who did that.
+Elias did not say anything. He was looking behind her. There was a boy there in the passage, who had come to see who it was, with a harness buckle that he was turning over and over. He was going to be tall. He had stopped with his feet rolled over, so that he stood on the outsides of them, and Caleb had only known one other person in his life who did that.
 
-He had been with Elias in front of two governors, and a court, and any number of generals, and Elias had always found something to say. Now he stood there holding his hat. His lips were moving, the least bit. They did that when he went down a column.
+He had been with Elias in front of two governors, and a court, and any number of generals, and Elias had always found something to say. He stood there holding his hat. His lips were moving, the least bit. They did that when he went down a column.
 
 "You'd better come in," said Mrs. Pruett. "Wipe your feet, Eli."
 
@@ -49,25 +49,25 @@ There was a sack on the step. He wiped them, the one and then the other, and he 
 
 She nodded. She went ahead of them down the passage. "I had a paper from Austin that says he was lost on the retreat," she said, with her back to them, "and I had one of his teamsters on that porch with his arm in a sling, and he said it was a mill, and it was Californians. I've got nine for dinner. You'll have to tell me while I do this. Silas, get them a chair."
 
-The kitchen was at the back, and there was a window in it so deep that she kept her pans there. She had the table laid along both sides. The boy brought two chairs, and put them down where she pointed, and then he got up on the wood box himself, over against the wall, where he had the light behind him.
+The kitchen was at the back, and there was a window in it so deep that she kept her pans there. She had the table laid along both sides. The boy brought two chairs, and put them down where she pointed, and then he got up on the wood box himself, under the window, where he had the light behind him.
 
 "That's Mr. Vance," she told him, "and Mr. Thorne. They were in Mexico with your father."
 
 "Yes, sir," said the boy to the two of them. He had a good look at Elias, and then he saw what it was that Caleb was holding.
 
-Caleb put it on the table, by a plate. The key was with it, on its loop of tape. She did not pick it up. She put out one finger and laid the tape straight, and he saw that it was the same small hem that there was on the dish towel.
+Caleb put it on the table, by a plate. The key was with it, on its loop of tape. She did not pick it up. She put out one finger and laid the tape straight, and he saw that it was the same small hem as on the dish towel.
 
 "Where is he?"
 
-"In back of the mill, Miss Merritt," said Caleb. "With the other four. It's good ground. I filled in that end of it."
+"In back of the mill, Miss Merritt," said Caleb. "With the other four. They're in the one grave, and it's good ground. I filled in his end of it."
 
-She let that go by, what he had called her. "Did he have his coat on?"
+She let that go by. "Did he have his coat on?"
 
 "Yes, ma'am. It was buttoned."
 
 She turned round to the stove, and did something with the spoon, and she turned back. She was waiting for him.
 
-He told her, and it did not take long. There had been some flour, that the column had bought and paid for, and it was stacked in front of the doors. Henry had come for it, before sunup, with four wagons, and he rode on up ahead of them by himself, and got down. He was holding a paper. It was all made out properly, there was even a cross on it where the man was to sign. There were some soldiers across the road. The officer had called to them to stop, and called again, but there were the wheels, and it was not likely that anybody heard. It was the first volley. "I wasn't there," he said. "I was four miles up the river. I came down after."
+He told her, and it did not take long. There had been some flour, that the column had bought and paid for, and it was stacked in front of the doors. Henry had come for it before sunup, and he rode on up ahead of his wagons by himself, and got down. He was holding a paper. It was all made out properly, with a cross on it to show the man where to sign. There were some soldiers across the road. The officer had called to them to stop, twice, and he did not think that he was heard, with four wagons coming on, and then a couple of the men had hold of the sacks. There was the one volley. "I wasn't there," he said. "I was four miles up the river. I came down after."
 
 She had listened to it standing up, with her hand on the back of a chair. Elias had his hat on his knees and was looking into it.
 
@@ -91,7 +91,7 @@ Caleb had to think. There would have been some gray by then, over the mountains,
 
 "Yes," he said. "It was getting light, and it was forty yards. He could."
 
-The boy thought that over. He did not say if it was what he had wanted to know.
+The boy thought that over.
 
 When Caleb looked round again she was at the stove. She had taken hold of the big pot by both its ears, and was moving it over to where it was not so hot.
 
@@ -114,24 +114,26 @@ status: drafted
 
 "How long?" said Elias.
 
-He was folding his coat.
+He was folding his coat. Caleb sat on the bed with one boot off, and he had been going to do the other.
 
 "Since July," said Caleb. "Of 'fifty-one."
 
-Elias got the one sleeve to lie, and then the other, and it slid, and he did it over. They had a room on the gallery, with the window open. The army had its wagons standing next door for the night, in front of the old church there, and the moon was on them. He put the coat on a chair and squared it with the edge.
+They had stayed to dinner, since there was no way not to. They had passed the beans to nine boarders, and one of those had asked Mr. Thorne what line he was in, and Elias had said that he was in freight. As far as Caleb knew that was the last thing that he had said to anybody.
+
+He got the sleeves to lie, and one of them slid, and he did it over. They had a room on the gallery, with the window open. The Texans had their wagons standing next door for the night, in front of the old church there, and the moon was coming up behind it. He laid the coat over a chair.
 
 "Marcus tells me things," he said. "Sherman tells me things, he does it at the top of his voice. I suppose that Sister Lusk could have told me this one, if it had ever come into my head to ask Sister Lusk."
 
-He was perfectly quiet about it. You would have had to know him. Caleb had known him since he was seventeen, and he had never seen him as angry as that.
+He was perfectly quiet about it. You would have had to know him.
 
 "She asked me," said Caleb.
 
 "I can see that she asked you."
 
-Down in the taproom somebody laughed, and a chair went over. Caleb had got one boot off, and he had been going to do the other, and he was holding the bootjack.
+Down in the taproom somebody laughed, and a chair went over. Caleb had picked up the bootjack.
 
 "Eleven years," said Elias. He moved the coat a quarter of an inch. "Is there anything else?"
 
-It was an iron one, made like a beetle, with a pair of horns to catch the heel. Somebody had painted eyes on it once, and there was only the one left.
+It was a piece of board with a notch in it for the heel. Somebody had cut his name on it, and the name of his town, and he had run out of board.
 
 "No," said Caleb.

@@ -71,3 +71,11 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - *Kept against a reader:* both scenes open on a voice (approved at G2); "That was reasonable", which is Caleb's own thought about the guard in chapter 42.
 - *Pull (B2):* 8. Wants to know whether Caleb tells Elias before they reach the step.
 - *For the author:* two readers ask where "She wanted them so" comes from. The road south runs 1,119 words against 900, mostly the Jornada.
+
+**Chapter 48, r2 in the repo** (31 December 2026): five line changes from the review that the author forwarded at 13:26 ("She wanted them so" cut; "There was nothing to say about that"; the watch not put away; the widow in a clause), and one plant that chapter 49 needs: his boots, going over on the outsides. The author is still reading r1.
+
+**Chapter 49, r1** (31 December 2026): drafted, and read by three fresh readers. https://claude.ai/artifact/P1AnDgdVwovUJtDMxHB9nk
+- *Taken:* the moon behind the old church, which faces west; the feet planted in 48; the dinner, so that nobody wonders whether they talked; one volley, and hands on the sacks (`CR-115-R1` A2); the grave; Caleb on the bed in the second line of the hotel; the bootjack a board, since the iron beetle is a later thing, and nothing on it that could be a sign; four explanations cut.
+- *Kept against a reader:* "and it was all so". Pass A calls it a nudge; B2 calls it excellent, "true, and a lie".
+- *Pull (B2):* 9.
+- *Owed to chapter 50:* that Pruett was calling good morning. Two readers noticed that Caleb leaves it out.
