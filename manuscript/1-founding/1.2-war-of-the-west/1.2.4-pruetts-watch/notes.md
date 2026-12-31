@@ -158,3 +158,5 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - **For the author's one read:** the summary of 1.2.4 and the ledger through chapter 52.
 - **The canon amendment** is `CR-115-R2`, proposed; it is integrated on his word.
 - **Reading copy of the amendment, the summary and the new ledger rows:** https://claude.ai/artifact/1DB642M3Lg6aGasMRieUFc
+
+**31 December 2026:** `CR-115-R2` approved, with `D-1` and the way Kalanimoku stands (author, 20:09), and integrated. Two words changed in the reader memory at his asking: Eyre is a lieutenant colonel, and the article speaks of the crossings of the Texas line.
