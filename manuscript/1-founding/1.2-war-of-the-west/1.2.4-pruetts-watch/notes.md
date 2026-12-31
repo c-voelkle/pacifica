@@ -104,4 +104,4 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - *Pull (B2):* 8.
 - *Open:* Reily has the line taken out after his general has signed. He says that he will write to Houston.
 
-**Chapter 50, the author's comment** (15:22): "Who showed you that?" is not what a boy of eleven asks an old man. Now he says what he sees: "My father looks at the back," in the present, and nobody remarks on it.
+**Chapter 50, the author's comment** (15:22): "Who showed you that?" is not what a boy of eleven asks an old man. Now he says what he sees: "My father always looked at the back." Caleb: "I had it from him."

@@ -57,7 +57,7 @@ Silas had never told anybody about the wagons. He did four more, and the only on
 
 He watched the trace as well. Mr. Vance's hands were too big for it, but he put both needles through the one hole and drew them up even. At the end of the row he looked at the back, where mostly people looked at the front.
 
-"My father looks at the back," said Silas.
+"My father always looked at the back," said Silas.
 
 "I had it from him," said Mr. Vance. "In Mexico. He didn't think a great deal of how I did it."
 
