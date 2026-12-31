@@ -20,8 +20,54 @@ unsaid: that he has been given a kind reason three times and has made up every o
 weight: scene
 target: 900
 note: CR-115 A11 as CR-115-R1 A9 amends it; brief §2, scene 1; Q1b, Q3. Three stops, joined in the prose, with sums and good company between them. *He isn't dim about the oven* (author, 31 December 2026, 12:27): he remembers what Caleb told him about this village, and he gives Caleb credit for thinking about the remedy, as he is himself. The orders forbid a new debt and a new raid, and they don't move flour; he knows that, and has the spring in his head. *One thing at each stop,* set down plainly, and never a hint that he ought to look again. He came up this road in November and saw the mill town from the coach, so nothing here is new to him but the order and the house. *The reader needs in a clause:* where they are going and with what (the watch, for Pruett's widow; the articles with Texas); and that Reily and the legislature at Austin won't wait. He thinks of her name once here at most, and not of 1851. The orders went up by the first Sunday in January, and it is the one about the debts that bears on this village, and nobody says so. No one compares the smoke with the paper. Stage 3: how they traveled and with whom; how they got by Fort Craig; the days at each place.
-status: stub
+status: drafted
 -->
+
+"*Midwife,*" said Elias.
+
+He had his finger on it. The printer at Santa Fe had been up for two nights, and in the Spanish he had got hold of the wrong word, so that by the order of the thirtieth of December no midwife was to go out from any town that the column held, to take any person of the Navajo nation, for sale or for service or for any other reason. The English was all right. There were three sheets on the church door now, the prices, which had been there since the fall, and under them the one about the raids and the one about the debts, with de la Guerra's name at the foot of each and his own beneath that, and there was a new nail in every corner.
+
+"They'll know what's meant," said Caleb.
+
+"I expect the midwives will take care."
+
+But he was pleased with it. He had written that order on the back of a list, on a Tuesday afternoon, while Barboncito went through the names, and here it was Tuesday again, and it was a hundred miles down the river and nailed up. He read it through to the end, and then he turned round and looked across the way, where there was a big house with a gate to it. Caleb had told him about this village more than once, and he had not told it well.
+
+"Is that the one?"
+
+"That's it," said Caleb.
+
+The gate had opened already. The owner was coming over to them in a shawl, with both hands held out, and he had the two orders by heart. They were very fine, somebody should have said it long ago, and he had read them out to his wife. His name would be wanted on the compact in the spring, and his brother-in-law's after it, and most of what lay between here and Belén would come in behind those two, and Elias stood still in the road and let himself be embraced. The shawl smelled of cinnamon. There was chocolate, said the owner, made this very moment. Elias said that they were expected at Socorro. There would be a girl with the tray, and that would have to wait until there was a court to bring it to, and he did not think that he could drink the man's chocolate in the meantime.
+
+He looked up the street while he was being talked to. It was past seven, and cold, and the moon was going down white over the hills on the other side of the river. There was one smoke, and it was from the house. Caleb had the horses, and he stood with his back to them all, looking at an oven.
+
+He would be wanting to see whether it had done any good yet. Elias had caught himself at that too, at the last place, where it had been up for two days. You could not look for anything before the spring, when there was seed in the ground and it was going to be the man's own corn. He said so to Caleb when they were on the road again.
+
+"I guess not," said Caleb.
+
+They had an ambulance and eight mules, and ten men, and a corporal who sang, and the two of them rode in front to keep out of the dust. It was nearly a thousand miles. The Texans' legislature would sit from the first Monday in February for five weeks, and it had to be got to give up the old claim to this valley before it went home. The Colonel Reily who was to sign for Richmond had a brigade, and it was wanted in Louisiana, and Honolulu voted in April. So they had very little time, and there was nothing whatever to be done about it but ride, and Elias could not remember when he had enjoyed anything so much. He had not had Caleb to himself for more than an evening in ten years. He talked about freight, and why a cart cost less than a wagon and came to more, and what the port at Matamoros charged, and Caleb said, "Is that so?" at the right places, and now and then he told him something about a mule. Henry Pruett's watch was in his saddlebag. They were to take it to Pruett's widow, the both of them, and that had been Caleb's idea.
+
+Above Fort Craig one of Caleb's captains took them up through the rocks on their stomachs, to where you could see down into the place. It had mud walls, and a black stone gateway that would have done for a cathedral, and Canby's flag was up over it. Elias had the glass for a quarter of an hour, and counted the horses that were standing outside, and measured what was left of the hay against the wall, and divided the one by the other.
+
+"April," he said.
+
+He held out the glass, and Caleb shook his head. He would have done the sum already, having had since October to do it in, and it was like him to let somebody else have the saying of it.
+
+They came to Mesilla on the thirteenth, toward two in the afternoon. The road went by it on the edge of the fields, where the stubble was, and over that you could see some big bare trees, and a ditch, and more than one roof.
+
+"Which was it?" said Elias.
+
+Caleb pointed with his chin. It was a long low building, very white, and the wheel was going.
+
+"I went over the report again," said Elias. "You never put him in. Pruett."
+
+"They'd got him down as lost on the retreat. He was theirs to report."
+
+That was reasonable. It was a thing that you had to think of, with another government's dead, and he was not sure that he would have thought of it himself. He had pulled up, for he would have liked to go over and see how the ground lay. It was only a step, and there were three hours of light, but Caleb had not stopped, and Elias had known other soldiers who did not care to be shown their own fields. Sherman was the same.
+
+"I'd like to have a look at it," he called after him.
+
+"It'll be there when we come back," said Caleb.
 
 § a-safe-conduct · chronicler · 1863-01
 <!--
@@ -38,8 +84,14 @@ weight: bridge
 target: 100
 pays-off: flag-rule
 note: L711; brief §2, scene 2. *The Chronicler doesn't speak.* The voice is his only because the outline has no other for a paper; the section's page has no word of his (brief §8). The printed words are in the finding aid. *Mesilla, and no "yesterday"* (author, 12:27): Pinos Altos is some eighty miles off, so the paper doesn't say when he was brought in. Stage 3: Elias and Caleb must have left Mesilla before the eighteenth, or Caleb would have signed it himself. It stands between the mill and the fire because its date does. Nobody points at it, then or later.
-status: stub
+status: drafted
 -->
+
+*Headquarters of the Column, Mesilla, January 18th, 1863.*
+
+*The bearer is Mangas Coloradas, a chief of the Apaches. He came in under a white flag, and was brought to these headquarters by certain citizens who disregarded it. By the standing order of this column a man who comes in under a flag goes home under one. All officers and soldiers of the Republic, and all persons whatsoever, will let him pass to his people, with his horse and his arms.*
+
+*J. R. West, Colonel, Commanding.*
 
 § the-fire · elias · 1863-01/1863-02
 <!--
@@ -54,5 +106,35 @@ unsaid: that there is another boy, in Japan, and that he has known it since 1859
 weight: scene
 target: 400
 note: CR-115 A11; L744; Q1c. *The order of the beats is the author's (G1, 11:12):* the children, then the rail at once, with Caleb already getting up, then the mules. The chapter closes on the mules and not on the gauges. *No locked page has told the reader of the boy in Japan* (checked, 31 December 2026), and this one gives no sign that anything is kept back: he only leaves the subject a sentence sooner than he would another. So he may not say, or think, that he has one son of his own, or that Kalanimoku is his first or only one; the boy in Honolulu is best left out. He doesn't go back over 1851: her voice, and no more. The fire is dry. *Lincoln isn't in it* (Stage 3): news of his choice of a gauge couldn't have come so far.
-status: stub
+status: drafted
 -->
+
+"Four foot eight and a half," said Elias.
+
+He had drawn it in the dirt with a stick, two lines and some ties, and the Texans' over the top of it. They had built theirs at five foot six, and had put it into a law, and so on the day when the two roads met there would have to be a platform, with men on it in their shirts, taking flour out of one car and putting it into another, and they would be doing that for a hundred years on account of nine and a half inches.
+
+"Which one's wrong?" said Caleb.
+
+"Theirs."
+
+It was the third of February, and they had two more nights. The moon had come up as the sun went down, and it was full, and they had hardly needed to light a fire. The corporal had sung himself out. Elias had been happy for a month, and it surprised him a little when he counted it up.
+
+Caleb was sitting the other way round, with his back to the fire, winding the watch. He did it every night at about this time, and he always turned away to do it, and put his head down. Pruett had been a praying man, and Elias took it for something of that kind, and left off talking until it was over.
+
+"Abigail's going to give me a scolding," he said then. "I've got it coming. She'll do it on the step. I don't suppose she'll ask us in until she's got to the end of it."
+
+"She might," said Caleb.
+
+"I'd know her voice anywhere."
+
+One of the mules blew. Elias had the stick in his hand still, and he looked into the fire.
+
+"I hope that she had children," he said. "She wanted them so."
+
+He leaned over and scratched one of the lines deeper. "You could lay a third rail, of course," he said, "if it came to that."
+
+Caleb was on his feet already, and was buttoning the watch into his coat.
+
+"I'll see to the mules," he said.
+
+Elias could see them from where he sat, all eight of them, along the rope in the moonlight, with their blankets on. They had been seen to.
