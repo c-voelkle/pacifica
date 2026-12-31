@@ -1,6 +1,6 @@
 # 1.2.4 Pruett's Watch: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, revision 3 (31 December 2026), **for G1**, after two outside reviews that the author forwarded (10:54 and 11:06). §12 says what was taken and what was not. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L744`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
+Stage 1 of `manuscript/PROCEDURE.md`, revision 4 (31 December 2026). **G1 passed: author, 31 December 2026, 11:12** (Q1 to Q15 as recommended, Q1b and Q1c included, with two notes for Stage 2, worked in at scenes 3 and 4). Two outside reviews came before it; §12 and §13 say what was taken and what was not. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L744`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
 
 **Already decided (author, 29 to 31 December 2026):** the scenes, their eyes and their substance (`CR-115` A11 to A16, `D-1`, `D-5` to `D-9`, `D-11`, `D-14`, `D-15`); Caleb's case against himself (`CR-114` A3); the end of chapter 47, which settles that they go together and why it isn't a letter.
 
@@ -122,10 +122,10 @@ Caleb has 4,400 words, Silas 3,200 and Elias 1,300. Scenes have been running 15 
 - He has been happy for three weeks. It is the longest that they have had together in ten years.
 - *What he expects of her* is a scolding. She is the one person left who knew him before he was anything. That is as far back as it goes.
 - Caleb winds the watch with his back to the fire. Elias takes it for piety.
-- He says that he hopes she had children, since she wanted them so. He says it to the fire. Caleb gets up to see to the mules. They have been seen to. **The chapter ends there.**
+- He says that he hopes she had children, since she wanted them so. He says it to the fire. Then he is back at the rail gauges (below). Caleb is already getting up to see to the mules. They have been seen to. **The chapter ends there,** on the mules and not on the gauges (author, G1).
 - *What the page must not hide (new, Q1c).* He has a son himself, whom he has never seen and has told nobody about: the boy in Japan (canon; since 1859). A close scene in which he talks of children and it doesn't cross his mind would be a cheat. So he drops the subject one sentence sooner than he would drop any other, and goes back to rail gauges. The prose gives no reason. *Stage 2 checks what the locked pages have already let the reader know.*
 
-**4. The door.** `CR-115` A12, `CR-105` A9 and L744 govern.
+**4. The door.** `CR-115` A12, `CR-105` A9 and L744 govern. *The stub is framed from Caleb's side of the step* (author, G1): he has kept her promise and she has to see that he has; he is asked "Were they yours, Mr. Vance?"; and he is trying to get out "The evening before, I". What it does to Elias is only what Caleb can see.
 
 - *From here on Elias is seen from outside,* to the end of the section. The reader has just been in his head, in the best of spirits, and now can't get in.
 - *She opens it and looks at Caleb first.* It is a question, eleven years old. He moves his head a little, no. Then she looks at the other one, and says "Eli".
@@ -266,7 +266,7 @@ Caleb has 4,400 words, Silas 3,200 and Elias 1,300. Scenes have been running 15 
 |---|---|---|
 | Elias (POV) | `elias.toml` | Chapter 48 only. Ground, water, sums. He is happy, and it is dry. He misreads Caleb and is never corrected |
 | Caleb (POV) | `caleb.toml` | As in 1.2.3. The humor is there at the door for a page, and goes. No word of law, *conscience* or *guilt* |
-| Silas (POV) | **to be written** (`silas.md`, `silas.toml`) | Close third, past tense. Faces first, then hands, then what is said. He names no feelings, his own least of all. He knows leather, wagons and who is about to ask for credit |
+| Silas (POV) | `silas.md`, `silas.toml` (31 December 2026, for the author's reading) | Close third, past tense. Faces first, then hands, then what is said. He names no feelings, his own least of all. He knows leather, wagons and who is about to ask for credit |
 | The safe-conduct | a document | West's own official English, with nothing around it |
 
 - **Silas is not a small Elias and not a small Caleb.** Elias reckons, and Caleb sees animals. This boy watches people, and tells nobody what he saw.
@@ -293,7 +293,9 @@ Caleb has 4,400 words, Silas 3,200 and Elias 1,300. Scenes have been running 15 
 
 None. It is the first section of the movement without him. *Recommended:* leave it so. He knows only that the General Staff sealed two papers on Mesilla, and he would have to guess. The safe-conduct stands alone, as a reader would find it in a folder.
 
-## 9. The questions for G1
+## 9. The questions, decided
+
+All approved as recommended (author, 31 December 2026, 11:12).
 
 **Q1. The live question.** *Two things lie across the road to Texas: five dead men at Mesilla, and a flag at Fort Craig. Can they get the road open before the spring, and what will it cost them to have it?* (§1). *Recommended:* yes. It is outside both men, it has clocks, and there's a price whichever way it falls. The door, the watch and the name are what is found along that road.
 
@@ -301,7 +303,7 @@ None. It is the first section of the movement without him. *Recommended:* leave 
 
 **Q1c. The boy in Japan.** *Recommended:* as in scene 3. He leaves the subject a sentence too soon, and nobody says why. *The alternatives:* one plain clause that he knows about the other boy, which tells the reader too much too early in this section; or nothing at all, which cheats.
 
-**Q2. The table.** A new scene of about 900 words, in which Texas asks who is to answer for Mesilla, and Elias says that there was no order. *Recommended:* yes. Three reasons: the outer story gets a room and an opponent; Caleb's "No" has a consequence within two weeks; and canon's sentence that both governments prefer to forget it is shown happening. *The cost:* his silence is now holding up a treaty, which is heavier than anything in the change requests. It stays inside what he has done already, since his only words are ones he has used before. *The review says to leave every meeting off the page,* and to let the newspaper and the wagons carry the treaty. I've taken half of that: the scene is cut from 900 words to 600, and nobody bargains in it. I would still keep it. It's the one scene in San Antonio that isn't about the family, and the best guard against the section becoming a domestic one. *The alternative:* cut it. The section then has 8,300 words and the lie has no consequence before 1864.
+**Q2. The table.** A new scene of about 600 words, in which Texas asks who is to answer for Mesilla, and Elias says that there was no order. *Recommended:* yes. Three reasons: the outer story gets a room and an opponent; Caleb's "No" has a consequence within two weeks; and canon's sentence that both governments prefer to forget it is shown happening. *The cost:* his silence is now holding up a treaty, which is heavier than anything in the change requests. It stays inside what he has done already, since his only words are ones he has used before. *The review says to leave every meeting off the page,* and to let the newspaper and the wagons carry the treaty. I've taken half of that: the scene was 900 words in the first revision, and nobody bargains in it. I would still keep it. It's the one scene in San Antonio that isn't about the family, and the best guard against the section becoming a domestic one. *The alternative:* cut it. The section then has 8,300 words and the lie has no consequence before 1864.
 
 **Q3. The village in January** (`CR-115-R1` `D-2`). *Recommended:* Elias reads his order with pleasure, asks "Is that the one?", and lets the owner embrace him, because he needs the man's name in the spring. He doesn't go in. *The alternative:* they ride by at night. `CR-117` A1 then changes one sentence: he saw his price list, his order, and the outside of a house.
 

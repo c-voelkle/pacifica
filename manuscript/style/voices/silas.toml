@@ -1,0 +1,21 @@
+# Silas Pruett at eleven, in the point-of-view layer (section 1.2.4, San Antonio, February 1863). Built 31 December
+# 2026 from CR-115 A13, A14 and the brief of 1.2.4 (G1 the same day). The sheet, with the register tests, is silas.md.
+# Provisional: set again on the first draft of chapter 50.
+name = "Silas Pruett"
+layer = "pov"
+character = "CT-SILAS-CLAIMANT"
+profile = """Close third person, past tense; he is eleven. Faces first, then hands, then what is said. From that he draws one small conclusion, about what the man wants or will do next, and says how he knows. House rules from a saddler's bench and a boarders' table, one to a page at most. He does something small about it and tells nobody. In each scene he gets one thing wrong, given as plain fact.
+
+Plain sentences, a little shorter than Caleb's. His joints are "because", "so", "when", "then". Things have their right names. No jokes, almost no likenesses, no reckoning for its own sake.
+
+Never: a feeling named, or a throat or stomach in its place; praise for his eye; a saying fit for a sampler; anything past the day. "His father" is Henry Pruett, everywhere."""
+
+[targets]
+"share_sent_over_40w_%" = [0, 3]
+"sent_len_mean" = [9, 14]
+"share_sent_under_8w_%" = [20, 45]
+"which_per_1k" = [0, 1]
+"seemed_perhaps_per_1k" = [0, 1]
+"semicolons_per_1k" = [0, 1]
+"dashes_per_1k" = [0, 0]
+"elias_words_per_1k" = [0, 0]

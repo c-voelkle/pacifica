@@ -6,3 +6,7 @@
 **31 December 2026, 10:54:** first outside review of the brief, forwarded by the author. Revision 2: seven guardrails against melodrama, the hidden spine (*on good grounds*), about 9,000 words. The table stays as a question, cut to 600. What was not taken is in the brief, §12.
 
 **31 December 2026, 11:06:** second outside review, forwarded by the author. Revision 3: chapter 48 in Elias's eyes, the fire as its own scene at the end of it, a stiff parting at the mill, the washerwoman asks for the line, Silas walks in late and guesses wrong. New: Q1c, the boy in Japan.
+
+**G1 passed (author, 31 December 2026, 11:12):** Q1 to Q15 as recommended, with Q1b and Q1c. Two notes for Stage 2: at the fire Elias is back at the gauges before or as Caleb gets up, so that the chapter closes on the mules; the stub of the door is framed from Caleb's side.
+
+**Silas's voice sheet** (`manuscript/style/voices/silas.md`), with two register tests, is for the author to read before Stage 2 (Q9).
