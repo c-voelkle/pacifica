@@ -284,7 +284,7 @@ Caleb has 4,400 words, Silas 3,200 and Elias 1,300. Scenes have been running 15 
 | The boy to Caleb | **the boy**, and **Silas** once, when Abigail says it |
 | Henry Pruett to Silas | **his father**, everywhere and to the end. Never *the man who raised him* |
 | Elias and Caleb to Silas | **Mr. Thorne** and **Mr. Vance**; **the old man** once |
-| Abigail | **Mrs. Pruett** to the Texans; **Miss Merritt** once, by a slip of Caleb's *(new)*; **Eli** is hers alone |
+| Abigail | **Mrs. Pruett** to the Texans and to Caleb (author, 31 December 2026, 13:55); **Eli** is hers alone |
 | The town | **San Antonio**; the hotel is **the hotel** (a real one is there since 1859, *Hist.*) |
 | The enemy | **the Union** to Silas's Texans is **the Yankees**; to Caleb, **the Americans** |
 | The dead at the mill | **five** |
