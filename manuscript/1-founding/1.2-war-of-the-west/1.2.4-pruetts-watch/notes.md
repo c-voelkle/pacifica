@@ -61,3 +61,5 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 ## Stage 3 (31 December 2026)
 
 `research.md`, from the author's library and the web; four pins in `whereabouts.toml`. Four questions for him before drafting (`research.md` §4): the lying crates, seven half turns, the table a week after the door, Lincoln out of the gauges. The records already have them as recommended.
+
+**Stage 3 decided (author, 31 December 2026, 13:10):** all four yes, with a limit on each (`research.md` §4), and a photograph of Canby. Drafting begins with chapter 48.

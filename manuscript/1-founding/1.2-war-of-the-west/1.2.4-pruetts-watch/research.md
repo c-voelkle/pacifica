@@ -122,7 +122,7 @@ Stage 3 of `manuscript/PROCEDURE.md`, 31 December 2026, after G2 (12:58). This f
 2. **Broth first.** At Paso del Norte the locked page gives the prisoners a mug of broth and a tortilla, the day after they came in [C: chapter 5]. So Caleb has a kettle as well as the loaves, and it is broth that he remembers. The small pieces are right for starved men [G].
 3. By his walk: men who are badly off for food go slowly, with their feet flat, and stop at a step [G]. Scurvy: gums, old wounds that open, legs [G].
 4. **The sergeant.** The old dragoon regiments were given new names as cavalry in August 1861 [G]. An old sergeant doesn't care for it. A man who was eighteen in 1833 would be forty-eight [G]. He wears a stripe on the sleeve for every enlistment [G].
-5. Canby: West Point; calm and earnest, and not a talker [S: Nelson]. His face and height: **[V]**. "Thin and exact" is canon's [C: CR-115 A16].
+5. Canby: West Point; calm and earnest, and not a talker [S: Nelson]. Clean-shaven, pale eyes, ears that stand well out, the hair brushed across a high forehead; tall and spare [S~: a studio photograph, sent by the author]. It shows a major general's two stars and buttons in threes, which he had from 1864 [G]; in 1863 one star, and buttons in pairs. "Thin and exact" is canon's [C: CR-115 A16].
 6. Sowing on that river is in March and April [G].
 
 ## 3. Changed in the records
@@ -134,7 +134,9 @@ Stage 3 of `manuscript/PROCEDURE.md`, 31 December 2026, after G2 (12:58). This f
 - `the-name`: twenty-one miles, and the cottonwoods.
 - `fort-craig`: the gateway, and the broth of chapter 5.
 
-## 4. For the author, before drafting
+## 4. For the author, before drafting: decided (31 December 2026, 13:10)
+
+**All four yes, each with a limit:** one lying box and not three, and no canned peaches; the word *half-turns* on the page; the Friday, with the San Antonio paper printing the articles early in the next week; Lincoln out, and the argument is with the Texas statute.
 
 1. **The crates.** *Recommended:* yes. "The box says CANNED GOODS" and none of the four men is smoking.
 2. **Seven half turns.** I found no watchmaker's figure for a pocket watch. *Recommended:* seven, as reckoned above. The sense of it holds whatever the number is.
