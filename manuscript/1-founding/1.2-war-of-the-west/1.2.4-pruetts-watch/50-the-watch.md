@@ -27,13 +27,13 @@ status: drafted
 
 "Rifles," said Silas.
 
-Mr. Vance turned round to look. He had a trace held in the clamp between his knees, with a needle in each hand, and he kept them still while the wagon went by.
+Mr. Vance looked round. He had a trace held in the clamp between his knees, with a needle in each hand, and he kept them still while the wagon went by.
 
 "How do you know?"
 
 "They're long, and they don't rattle."
 
-The shop doors stood open, because the light was better. It was cotton that went down that road, to the river and Matamoros, and other things that came back up it. All of the wagons had lint in the grease of their hubs. The white dust came in with them and got on the leather, so Silas had to wipe everything down before school. This morning he had been let off school, but he had wiped it down anyway.
+The doors of his father's shop stood open on the street, because the light was better. It was cotton that went down that road, to the Rio Grande and Matamoros, and other things that came back up it. All of the wagons had lint in the grease of their hubs. The white dust came in with them and got on the leather, so Silas had to wipe everything down before school. This morning he had been let off school, but he had wiped it down anyway.
 
 Mr. Vance had come by himself. When people came about his father they took the good stool and held their hats. Mr. Vance had looked along the wall, where the work was hanging, and taken down a trace that had been there since Monday, because the neighbor who helped them only came in afternoons. Then he asked where the wax was.
 
@@ -51,17 +51,17 @@ The one behind that was a big wagon, with six mules to it, and it had one small 
 
 Mr. Vance went on looking until the last man was round the corner by the wheelwright's.
 
-"I'd have gone right up and asked him for a light," he said.
+"I'd have gone right up and asked them for a light," he said.
 
 Silas had never told anybody about the wagons. He did four more, and the only one that he missed was a load of chairs.
 
-He watched the trace as well. Mr. Vance's hands were too big for it, but he put both needles through the one hole and drew them up even. When he got to the turn he looked at the back, where mostly people looked at the front.
+He watched the trace as well. Mr. Vance's hands were too big for it, but he put both needles through the one hole and drew them up even. At the end of the row he looked at the back, where mostly people looked at the front.
 
 "Who showed you that?"
 
 "Your father did," said Mr. Vance. "In Mexico. He didn't think a great deal of how I did it."
 
-Silas waited. Next would be that his father was brave. They had been telling him that since September. They got quieter for it, and they looked at something over his head.
+Silas waited. Next would be that his father was brave. They had been telling him that since September. They got quiet before they said it, and they looked at something over his head.
 
 "He was particular about a pot," said Mr. Vance.
 
@@ -69,11 +69,11 @@ Silas waited. Next would be that his father was brave. They had been telling him
 
 "We had one pot, for the three of us. We were in a kind of a jail. He had Mr. Thorne scour it out with sand, every night, and then he'd put his finger in and go round it, and Mr. Thorne would have to do it over. And Sundays he said grace on it. He'd start in on the pot and he'd get as far as the Congress of Texas. You had your eyes shut. You could hear it getting cold."
 
-It was out before Silas knew that he was going to laugh. Nobody had told him a true thing about his father in five months.
+Silas laughed before he knew that he was going to.
 
 "My mother used to put the lid back on," he said.
 
-Mr. Vance had to stop sewing. He laughed without making any noise about it, and he wiped his eyes on the back of his wrist, on account of the wax.
+Mr. Vance had to stop sewing. He was laughing too, only you couldn't hear it, and he wiped his eyes on the back of his wrist, because of the wax.
 
 The watch was on the bench, by the awls, where Silas could see it. He had been thinking about it since he went to bed.
 
@@ -89,7 +89,7 @@ Mr. Vance had just picked up the trace. He put the needles through, and drew the
 
 "It didn't seem right to let it stop," said Mr. Vance.
 
-Silas looked at him. He wasn't lying. When they lied about the rent they gave you more than you had asked for, and Mr. Vance had given him just what he asked. It was all true. But there was something standing in back of it. You could tell when there was a man behind a curtain, even if the curtain hung straight, and he could tell that there was, and he couldn't make out what.
+Silas looked at him. He wasn't lying. When boarders lied they looked right at you, to see how it was going, and Mr. Vance was looking at the trace. But there was something standing in back of it. It was like a man behind a curtain. The curtain hung straight, and he couldn't make out what it was.
 
 He straightened the awls.
 
@@ -97,21 +97,21 @@ He straightened the awls.
 
 Mr. Vance finished the stitch that he was on. "He was saying good morning," he said. "He was calling it out, to the miller. The miller's deaf."
 
-That was him exactly. He said it to everybody. He said it to people clear across the street, and they had to put down whatever they had and say it back. Silas laughed again, but not for so long.
+That was his father exactly. He said it to everybody. He said it to people clear across the street, and they had to put down whatever they had and say it back. Silas laughed again, but not for so long.
 
 "So nobody heard him," he said.
 
-Mr. Vance took a new thread, and pulled it over the wax. One pull was enough. He did it three times.
+Mr. Vance took a new thread to wax it. Mostly he gave it three pulls. This time he did it seven or eight.
 
 "Caleb," said somebody.
 
-It was the other one, Mr. Thorne. He had stopped in the doorway, where he was in the light. He took his hat off, but then he had the hat, so he tried it in his left hand and after that in his right.
+It was the other one, Mr. Thorne. He had stopped in the doorway. He looked like he hadn't slept, but he had shaved. He took his hat off, and held it in his left hand and after that in his right.
 
 "Colonel Reily's sent over," he said. "He'll see us at two."
 
 "All right," said Mr. Vance.
 
-He didn't go. He looked at the collars, and the bench, and the shelf over it. He had on a good coat. His boots were good too. Somebody had put new heels on them, not very long ago, but they were worn down on the outsides already. He was standing on the outsides now. Silas's mother had it out with Silas about that around once a month, because of what it did to the leather. Nobody else's went that way. His father's used to go at the toe.
+Mr. Thorne didn't go. He looked at the collars, and the bench, and the shelf over it. He had on good boots. The heels were nearly new, but they were gone on the outsides already. He was standing that way now. Silas's mother had it out with Silas about that around once a month, because of what it did to the leather. His father's used to go at the toe.
 
 Silas put his feet flat.
 
@@ -119,35 +119,35 @@ Silas put his feet flat.
 
 "Yes, sir," said Silas.
 
-Mr. Thorne put on his hat and went off up the street, which was the wrong way for the hotel.
+Mr. Thorne put on his hat and went off up the street. It was the wrong way for the hotel.
 
-Silas looked at the doorway for some time, and then he looked at Mr. Vance.
+Silas watched him as far as the wheelwright's.
 
 "Is that why he came?"
 
-Mr. Vance had got to the end of the row. He made it fast, and cut the thread, and rubbed the place down with his thumb.
+Mr. Vance made the thread fast, and cut it, and rubbed the place down with his thumb.
 
 "You'd better ask your mother," he said.
 
-There was a bridle that wanted oil. Silas got the rag and did the whole of it, in under the buckles too, where it mattered, and then he hung it up. By that time Mr. Vance had another piece of work off the wall. He hadn't said anything.
+There was a bridle that wanted oil. Silas got the rag and did the whole of it, in under the buckles too, where it mattered, and then he hung it up. By that time Mr. Vance had another piece of work off the wall.
 
 "Do you want to see something?" said Silas.
 
-It was on the shelf over the bench, a small fat book with a strap on it that his father had made. It had every road that he was ever on. Silas didn't show it to people. He found the page that he liked.
+It was on the shelf over the bench, a small fat book with a strap on it that his father had made. It had every road in it that his father was ever on. Silas found the page that he liked.
 
 "*A mule will drink here,*" he read, "*and a horse will not.*"
 
-Mr. Vance put down his work. He felt in his coat for a paper, which he unfolded on the bench and laid down flat next to the book. It was one sheet, in pencil, in his father's writing. It was the same words, one under the other all the way down, except where there was a hole in it.
+Mr. Vance put down his work. He felt in his coat for a paper, which he unfolded on the bench and laid down flat next to the book. It was one sheet, in pencil, in the same writing as the book. The words were the same too, one under the other all the way down, except where there was a hole in it.
 
-"He made me that when he got to the end," said Mr. Vance. "A mouse had it, one winter. I never have known what that one was. We came by there with eighteen hundred men."
+"He gave me that when he got to the end," said Mr. Vance. "A mouse had it, one winter. I never have known what that one was. We came by there with eighteen hundred men."
 
 Silas put his finger on the place in the book. "*Picacho,*" he read. "*A hole on the north side, if there has been rain. Do not depend on it.*"
 
 "We depended on it," said Mr. Vance.
 
-They did the rest of them together. Silas read it out of the book, and Mr. Vance followed along on the paper with an awl, up from the bottom, since that was how he'd had to use it. He knew them all. He would say the next one before Silas got there. So they came to the top.
+They did the rest of them together, up from the bottom, because Mr. Vance had been going the other way. Silas read them out of the book, and Mr. Vance followed along on the paper with an awl. He knew the most of them by heart. He would say the next one before Silas got there. So they came to the top.
 
-That one wasn't in pencil. In the book his father had squeezed it in afterward, up the side. *Mesilla. There is a mill. Good flour. Ask for the son, the father is deaf.* On the paper it was in ink, and it was somebody else's hand, a big square one.
+In the book his father had squeezed that one in afterward, up the side. *Mesilla. There is a mill. Good flour. Ask for the son, the father is deaf.* On the paper it was in ink, and it was somebody else's hand, a big square one.
 
 "That's you," said Silas.
 
@@ -155,7 +155,7 @@ That one wasn't in pencil. In the book his father had squeezed it in afterward, 
 
 "So he told you about the mill."
 
-"He did," said Mr. Vance. "He put it in a letter."
+"He did," said Mr. Vance. "He wrote me a letter, six or seven years back."
 
 Silas looked at the one line, and then at the other one.
 

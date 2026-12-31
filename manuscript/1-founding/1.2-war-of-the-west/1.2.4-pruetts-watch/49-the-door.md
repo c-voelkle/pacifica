@@ -35,9 +35,9 @@ Then she looked at the other one.
 
 "Eli," she said.
 
-Elias did not say anything. He was looking behind her. There was a boy there in the passage, who had come to see who it was, with a harness buckle that he was turning over and over. He was going to be tall. He had stopped with his feet rolled over, so that he stood on the outsides of them, and Caleb had only known one other person in his life who did that.
+Elias did not say anything. He was looking behind her. There was a boy there in the passage, who had come to see who it was, with a harness buckle that he was turning over and over. He was going to be tall. He had stopped with his feet rolled over, so that he stood on the outsides of them.
 
-He had been with Elias in front of two governors, and a court, and any number of generals, and Elias had always found something to say. He stood there holding his hat. His lips were moving, the least bit. They did that when he went down a column.
+Elias stood there holding his hat. His lips were moving, the least bit.
 
 "You'd better come in," said Mrs. Pruett. "Wipe your feet, Eli."
 

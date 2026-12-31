@@ -83,3 +83,11 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 **Chapter 48, the author's own edits** (in the reading copy, 31 December 2026, 13:44), merged into r2: "I'd know her voice anywhere" cut; "She wanted them so" cut; the last line, "They had been seen to", cut, so that the chapter ends on the mules with their blankets on. *For the drafting to come:* he takes out the line that says what the reader has just seen.
 
 **G3 passed; chapter 48 approved** (author, 31 December 2026, 13:47). Chapter 49 is with him; chapter 50 begun on his word.
+
+**Chapter 49, the author's comment** (13:50): was the way he stands planted earlier? Only in 48. The recap is cut from 49 (the feet, and the lips on a column), and two plants are proposed to him in locked chapters 5 and 47. *Waiting for his yes.*
+
+**Chapter 50, r1** (31 December 2026): drafted, and read by three fresh readers. https://claude.ai/artifact/6nN1KRczKHawCvmYMu3WX2
+- *Taken:* "a true thing about his father" cut, since Caleb had told him one the day before; the rent rule, which by its own terms made Caleb a liar; the curtain untangled; the new heels told once; Mr. Thorne's face; three waxings made into the usual and today; whose shop it is; the letter given its years, since the last line leans on it.
+- *Kept against a reader:* the curtain (the author's, 11:53), and "Rifles" as the opening.
+- *Pull (B2):* 8. He thinks that the boy may half know. *Listen for:* too many things read right in one morning.
+- `CR-115` A13 has coin in the box; for the section's canon amendment (brief §10).
