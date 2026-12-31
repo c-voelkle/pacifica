@@ -2962,12 +2962,12 @@ creator = "Joseph R. West, commanding the column in Caleb Vance's absence"
 audience = "whoever might stop the bearer on his way home"
 agenda = "to get him home alive"
 says = "That he came in under a white flag, and is to pass home under it."
-omits = "Who the persons were."
+omits = "Who the citizens were, and when they brought him in."
 credibility = "an order, signed and dated"
 held = "the bearer's; a copy in the column's letter book, Monterey"
 canon = ["L711", "CR-061"]
-note = "Printed words for the author at G2. In our world Mangas Coloradas was killed in the custody of West's soldiers that night."
+note = "Printed words as the author amended them at G2 (31 December 2026, 12:27). In our world he was taken at Pinos Altos on 17 January and held at Fort McLane, some fifteen miles off; here it is Mesilla, about eighty, so no day of his coming in is given. In our world Mangas Coloradas was killed in the custody of West's soldiers that night."
 
 [[doc.quote]]
-text = "Headquarters of the Column, Mesilla, January 18th, 1863. The bearer is Mangas Coloradas, a chief of the Apaches. He came in under a white flag, and was brought to these headquarters yesterday by persons who had not respected it. By the standing order of this column a man who comes in under a flag goes home under one. All officers and soldiers of the Republic, and all persons whatsoever, will let him pass to his people, with his horse and his arms. J. R. West, Colonel, Commanding."
+text = "Headquarters of the Column, Mesilla, January 18th, 1863. The bearer is Mangas Coloradas, a chief of the Apaches. He came in under a white flag, and was brought to these headquarters by certain citizens who disregarded it. By the standing order of this column a man who comes in under a flag goes home under one. All officers and soldiers of the Republic, and all persons whatsoever, will let him pass to his people, with his horse and his arms. J. R. West, Colonel, Commanding."
 first = "proposed at Stage 2 for 48-the-road-to-texas.md; the author decides at G2"
