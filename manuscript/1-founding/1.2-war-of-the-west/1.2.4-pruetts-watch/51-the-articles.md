@@ -126,7 +126,7 @@ She gave the sheet a turn. "My boy drives for one of the freighters," she said. 
 
 "It's above there. I can look it up."
 
-He went in for the road-book. He kept it by his bed now. His mother was at the stove. He had asked her, like Mr. Vance said to, what Mr. Thorne came for. She said that it was the road, and he hadn't known about the rest of it until she opened the door. Then she told Silas the rest. It took her about as long as the beans. He had told her what his father was calling out at the mill. "He would have," she said, and did he mean to eat that.
+He went in for the road-book. He kept it by his bed now. His mother was at the stove. He had asked her, like Mr. Vance said to, what Mr. Thorne came for. She said that it was the road, and Mr. Thorne hadn't known there was a Silas until she opened the door. Then she told him how that was. It took her about as long as the beans. He had told her what his father was calling out at the mill. "He would have," she said, and did he mean to eat that.
 
 He brought the book out open.
 
@@ -160,7 +160,7 @@ So there was something else, and Silas figured that it was the boarders. Mr. Tho
 
 Then Mr. Thorne had the door open, and Silas was standing there with the wood.
 
-Mr. Thorne looked at him. All that week he had mostly looked at Silas's collar, or at what he was carrying.
+Mr. Thorne looked at him. All that time he had mostly looked at Silas's collar, or at what he was carrying.
 
 "What would you like to have?" he said.
 

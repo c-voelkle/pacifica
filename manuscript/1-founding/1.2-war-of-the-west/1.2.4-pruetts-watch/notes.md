@@ -125,3 +125,26 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - *Pull (B2):* 7. The last image leans on María, last seen in chapter 46.
 
 **Chapter 52, the author's answers** (31 December 2026, 18:55): the nine fingers, the look and the ending stay; not a word more of María. Two polishes are in: one mule from the first paragraph on, and "She had worn a blue dress." With this all five chapters are read, and Stage 5 begins.
+
+## Stage 5 (31 December 2026)
+
+- **Scripts:** `outline.py check` 0 errors; `lint_canon` clean; `lint_walkons` 0 over the caps. Sentences run a little short (Caleb 11.6 against 13; Silas 46.7 per cent under eight words, against 45). Left.
+- **Pull test, two fresh readers, scored after each chapter:** 48: 8, 8. 49: 9, 9. 50: 8, 8. 51: 7, 7. 52: 7, 7. *Passed.* *What they carried:* Caleb's sentence from the mill door, which gets a new listener each time.
+- **Section reader (B2):** strongest in 49 and 50; weakest in the long paragraph of 48 (the pull reader and Pass A say the same).
+- **Pass A over the section:** nothing blocks; the spine isn't said; the guardrails hold. The peach trees have no work and no war in them (guardrail 3): an exception, by design.
+- **Fact audit:** the changes below. In our own light table the moon at the village sets about 7:56, and not at half past eight; the prose is right.
+
+| Ch. | Was | Is now | Why |
+|---|---|---|---|
+| 48 | It was nearly a thousand miles to San Antonio, | It was close on nine hundred miles to San Antonio, | they are a hundred miles down the road already |
+| 48 | So they had very little time, and there was nothing whatever to be done about it but ride. He had not had | He had not had | the two deadlines have just said it; two readers sagged in this paragraph |
+| 48 | They had crossed it once before, on foot, | They had crossed it together once before, on foot, | each of them had been over it that fall by himself |
+| 51 | She said that it was the road, and he hadn't known about the rest of it until she opened the door. Then she told Silas the rest. It took her | She said that it was the road, and Mr. Thorne hadn't known there was a Silas until she opened the door. Then she told him how that was. It took her | a reader had to go back to be sure of what he had been told |
+| 51 | All that week he had mostly looked | All that time he had mostly looked | it is twelve days |
+| 52 | You could hear the ditch going in under the floor. | The ditch was going in under the floor. | "you could" three times in half a page |
+| 52 | There were kettles going too, with some beef in them, and they would have that first. | There were kettles going today, with some beef in them, and they would have that first. | it read as if it were still 1841 |
+| 52 | That was seven weeks on a quarter ration, or it might be eight. | That was six weeks on a quarter ration, or it might be seven. | canon has the quarter ration from the first of March |
+| 52 | all the way to the bottom, like a man going down a bill. | all the way to the bottom. | the price and the nod in 51 are the better use of it |
+
+- *Not taken* (approved text, or taste): cutting the safe-conduct; a new chapter at "Read me that one again"; ending the kitchen on the watch; "it's good ground"; the paper in the coat (in the hat in chapter 43, seven months before); the curtain's second sentence; scenes that open on a voice.
+- **Reading copy for G4 (whole section, with the change list at its end):** https://claude.ai/artifact/LtoYYWHPsaTNDwURRSpv9c

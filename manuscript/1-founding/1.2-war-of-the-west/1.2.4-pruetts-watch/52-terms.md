@@ -53,7 +53,7 @@ Elias looked at him. He had not looked at him as long as that since San Antonio.
 
 Caleb let the mule have her foot back.
 
-It was as fine a day as you could want. You could hear the ditch going in under the floor. Honolulu was to vote on the Protector again this spring, and he had to be home for it, with the Gila to get over first, and his escort was waiting up the road with the horses' heads turned west. He got on, and sat there, and he looked up the river, to where the fort would be, if you could have seen a hundred miles.
+It was as fine a day as you could want. The ditch was going in under the floor. Honolulu was to vote on the Protector again this spring, and he had to be home for it, with the Gila to get over first, and his escort was waiting up the road with the horses' heads turned west. He got on, and sat there, and he looked up the river, to where the fort would be, if you could have seen a hundred miles.
 
 "April," he said. "I told you."
 
@@ -87,11 +87,11 @@ The cook looked at the bread, and then at him. He had the loaves out on a plank,
 
 "No," said Caleb. "Then you give them another one. After a while."
 
-In 'forty-one, when they came in off the Llano, there had been a big cheerful fellow who got hold of a whole loaf and ate it, and he was dead by dark. There were kettles going too, with some beef in them, and they would have that first. It was broth that they gave Caleb at Paso del Norte, and a tortilla the day after, and he had asked for another one, and they would not let him have it.
+In 'forty-one, when they came in off the Llano, there had been a big cheerful fellow who got hold of a whole loaf and ate it, and he was dead by dark. There were kettles going today, with some beef in them, and they would have that first. It was broth that they gave Caleb at Paso del Norte, and a tortilla the day after, and he had asked for another one, and they would not let him have it.
 
 The plank was in the road in front of the gate of Fort Craig. It was a tall gate, with an arch to it, made of black lava, and there was nothing behind it but mud. Canby's flag was up. Nothing had been signed. There was a sentry on the wall, straight over the kettles, with the steam going up past him, and he was looking at the hills on the other side of the river.
 
-They had eaten the horses. A man came out to see to the gate, and Caleb watched him do it. He kept his feet flat, and did not lift them any more than he had to. There was a wheel rut there, about as deep as your hand, and when he came to it he stopped, and had a look at it, and then he went over. That was seven weeks on a quarter ration, or it might be eight.
+They had eaten the horses. A man came out to see to the gate, and Caleb watched him do it. He kept his feet flat, and did not lift them any more than he had to. There was a wheel rut there, about as deep as your hand, and when he came to it he stopped, and had a look at it, and then he went over. That was six weeks on a quarter ration, or it might be seven.
 
 Then Canby came out. Caleb had had a receipt from him, and a civil message about a ditch, and had shut him up in there and kept him there all winter, and he had never laid eyes on the man. He was tall and spare, with no beard, and pale eyes, and his ears stood out. He had brushed his coat. It had been cut for somebody with more to put in it. He had Caleb's paper in his hand, and he had plainly read all of it. They were to keep their rifles, and their flag, and nobody was a prisoner.
 
@@ -113,7 +113,7 @@ Caleb told him.
 
 "In gold."
 
-Canby took that and went through it, all the way to the bottom, like a man going down a bill. "I offered paper," he said.
+Canby took that and went through it, all the way to the bottom. "I offered paper," he said.
 
 The cook moved some of the bread over for him, and he signed it there on the plank.
 
