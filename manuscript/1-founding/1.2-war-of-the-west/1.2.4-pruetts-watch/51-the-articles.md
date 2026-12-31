@@ -5,6 +5,7 @@ turn = """Elias signs for five dead men on Caleb's word, and won't give one boy 
 canon = ["CR-061", "CR-068", "CR-105", "CR-115"]
 mode = "pov"
 mode_note = "Caleb at the table and by himself afterward, since he is the one who knows; then Silas, who sees faces."
+locked = 2026-12-31
 +++
 
 § the-table · caleb · 1863-02
@@ -21,7 +22,7 @@ weight: scene
 target: 600
 plants: no-order
 note: L713, L696; CR-061 C8; Q2, Q12. *It isn't a conference.* The articles are not argued: the reader gets them in the next scene, from the newspaper. Reily is no fool and no villain. *Magruder isn't in the room* (author, 12:58): his signature came from Houston ahead of the sheet, in half a clause and without his name, and L713 stands. Three men and a clerk. *Reily's relief* is a tired officer's, and not cynical, and nobody laughs. *The window* is deep, in a white wall, and there is a stone trough down in the plaza. It is the plaza of chapter 4, where Elias was sixteen. Nobody says so. If Elias looks out once, Caleb doesn't know at what. Caleb's words are the ones he used at Santa Fe, and true. Nothing says that he might have spoken. *He never told Elias in so many words that there was no order:* he said "Eyre had the advance" and "They were my men", and then "No" to another question. Elias made the rest himself, and the drafter must not give Caleb a denial that he didn't make. *The clerk's knife (new)* shows the forgetting done: a line scraped out of a treaty. Stage 3: where Reily could be, and on what day; his rank and age; how a fair copy was corrected.
-status: drafted
+status: locked
 -->
 
 Colonel Reily had the pen in his hand. From the chair by the window Caleb could see that it was dry. The articles were lying on the table in two copies, and Reily's own general had signed the both of them already, at Houston, and had not asked anything. Reily had mud on him to the knee. His regiment had marched on Tuesday without him, and he ought to have been three days down the road after it.
@@ -73,7 +74,7 @@ unsaid: that there would be somebody to do it, if he had said four words more to
 weight: scene
 target: 350
 note: New (the author's forwarded review, 31 December 2026, 12:46); for G2. *The one time that the peaches aren't funny.* They have run through chapters 5, 6, 21, 38 and 42. *The turn is changed from the review against the locked page:* in chapter 6 Pruett talked every Sunday about "what he meant to do about the borers in them", and Caleb "listened for it all the same". So he was told the cure, and he was listening to the man. *No knife:* the clerk has just had one in his hand. *Two autumns,* and not one: Pruett went with Sibley's brigade in November 1861. The knee is Valverde's, and isn't explained. No thought of the mill, the treaty or the boy, and no word for what he feels. No sign that the boy has been here. He tells nobody that he went. Stage 3: where such a place would be; peach buds in the middle of February; borers and what was done about them in the 1850s; lime.
-status: drafted
+status: locked
 -->
 
 There were seven of them. Caleb had thought that there would be more.
@@ -103,7 +104,7 @@ target: 1200
 plants: the-line
 pays-off: the-name
 note: CR-115 A14; L744, L713; Q7, Q8, Q13. *A reader has to know for certain that she told him the truth* (author, 12:27), without the word *father*: he asked, and she told him. *Not "yes"* (B2): it isn't why Mr. Thorne came, since he didn't know until the door. She doesn't brush him off. *Nothing joins Dorcas to the passage,* and no word points from one to the other (the hidden spine). He tells nobody what her hands did. *He is wrong about the boarders,* and it is put down as a fact. *That he sees through the reasons* has to come from the face and from the flat "It is the boarders", and is never put as "that wasn't why" (`silas.md` §1). There is no second look here: Mr. Thorne is nothing to him yet, so he has an answer at once, and the wrong one. *His mother asks so that it has been asked,* and she isn't surprised. *The nod (new; review, 12:46):* he knows a clean refusal when he hears one. He offers nothing else and doesn't stop. The boy sees respect, and hasn't a word for it. Nobody says *father* of Mr. Thorne. No pain on the page, and no pause that stands for it. *The entry about the line* is from Pruett's trip to the river with harness in the fifties (chapter 42), not from 1849: there was no such line then. *Dorcas* (the author asked for another name, 31 December 2026, 12:58: Hannah is Elias's mother) belongs to the hotel: one plain clause. She isn't seen again. The article on the credit's terms, printed the same week (L744), is half a line of the paper if anywhere. "The old man" is Mr. Vance, once, at the end. Stage 3: the line above El Paso, how far, what stood there, whether marked; who drove on that road, and what held them; how a white boy of eleven would have spoken to her and of her; the newspaper; the day they left.
-status: drafted
+status: locked
 -->
 
 "Read me that one again," said Dorcas.

@@ -148,3 +148,12 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 
 - *Not taken* (approved text, or taste): cutting the safe-conduct; a new chapter at "Read me that one again"; ending the kitchen on the watch; "it's good ground"; the paper in the coat (in the hat in chapter 43, seven months before); the curtain's second sentence; scenes that open on a voice.
 - **Reading copy for G4 (whole section, with the change list at its end):** https://claude.ai/artifact/LtoYYWHPsaTNDwURRSpv9c
+
+**Two suggestions accepted by the author in the reading copy** (31 December 2026, by 19:53). Chapter 52: Canby signs as soon as the sentry has swallowed, and "I offered paper" is said on the road, going by Socorro; and Victoria is named once, by a letter at El Paso.
+
+## SECTION LOCKED (G4; author, 31 December 2026, 19:53)
+
+- **His last five points,** in the Doc and here. 49: "She let that go by" is cut, since it had answered the slip into "Miss Merritt". 48: a new paragraph at "Elias had not had Caleb to himself". 48: the boots lose "the way that his boots always did". 52: the miller holds up both hands, with one finger folded down. 52: Caleb is getting a stone out of the hoof with a nail.
+- *Two are not quite as he sent them.* The boots stay in 48, shortened: chapter 47 plants the lips and not the feet, so without this line the feet would have nothing nearer than chapter 5. The miller folds a finger and not a thumb, as his son did for him in chapter 42.
+- **For the author's one read:** the summary of 1.2.4 and the ledger through chapter 52.
+- **The canon amendment** is `CR-115-R2`, proposed; it is integrated on his word.

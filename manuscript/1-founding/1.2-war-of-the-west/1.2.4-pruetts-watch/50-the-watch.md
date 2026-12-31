@@ -5,6 +5,7 @@ turn = """The boy sees that something is standing behind Mr. Vance, and thinks i
 canon = ["CR-115", "CR-105", "CR-022"]
 mode = "pov"
 mode_note = "Silas alone, for the first time in the book: he is the only one who sees that there is something to see."
+locked = 2026-12-31
 +++
 
 § the-watch · silas · 1863-02
@@ -22,7 +23,7 @@ target: 2000
 plants: the-road-book
 pays-off: pruett-watch
 note: **Fewer catches (author, 31 December 2026, 17:20):** one thing read in the street, one thing remembered (the half-turns), one hunch, one likeness. He isn't a detective. No rifles, no tools, no rule about liars, no counting of the wax, no boot leather; and there is a wagon that he can't tell. What follows is older where it differs. *One box lies, and only one* (author, 31 December 2026, 13:10): the caps, marked CANNED GOODS. Rifles and tools are told by how they ride. Not peaches. He trusts words last, and he doesn't remark on it. *The word* half-turns *or the half twist of the key has to be on the page.* CR-115 A13; Q5, Q6; `style/voices/silas.md`. *The order of things is fixed* (brief §2): wagons, trace, father, watch, good morning, doorway, road-book. *The sheet's limits bind it (author, 31 December 2026, 11:53):* two or three house rules in the scene and never two on a page; "because" only where the reader couldn't see it; the man behind the curtain is the one place where the wordless thing is said, and at the road-book there is only the second look. He likes Mr. Vance, and laughs, and isn't watching for an opening. *The reader's first page of him* has to say in passing who he is and whose shop it is. *Nobody else is in the shop, and nobody is named* (author, 12:58). If the reader has to know how the work gets done, it is half a clause: a neighbor comes in afternoons. *No peaches here* (the author's forwarded review, 12:46): they are kept for Caleb, in the next chapter. *Seven half turns (new; the number is reckoned, `research.md` §2):* a watch of that kind runs about thirty hours on four or five full turns of the key (author, 12:27), and the hand lets go and takes hold again at each half. Count what the wrist does, and say so. Caleb didn't know how many it took (chapter 43). A watch that had been let stop since July would have taken more. It makes the question an observation and not a guess. *What his mother told him* that evening is in the-name, in a sentence. "The old man" isn't used here: it is kept for the end of chapter 51. Mr. Thorne has two lines at the most, and Silas answers "Yes, sir". He never thinks a word for him. The mouse's well is the one short of Tucson (chapter 42), and the top line on Caleb's paper is in Caleb's ink. No tears, and no hand on a shoulder. Stage 3: the wagons, the caps, the bench, a trace and its mending; what a road-book was; the exact number of turns, and the motion, for a key-wound watch of the 1840s, from a watchmaker's source.
-status: drafted
+status: locked
 -->
 
 "It says canned goods," said Mr. Vance.

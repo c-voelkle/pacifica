@@ -5,6 +5,7 @@ turn = """One of his two silences is told for him at a door, and he keeps the ot
 canon = ["CR-022", "CR-105", "CR-114", "CR-115"]
 mode = "pov"
 mode_note = "Caleb alone, so that Elias is shut from the moment she opens the door."
+locked = 2026-12-31
 +++
 
 § the-door · caleb · 1863-02
@@ -20,7 +21,7 @@ unsaid: what he told Eyre, and that he can still say it
 weight: set-piece
 target: 1300
 note: CR-115 A12; CR-105 A9; L744; Q4. *Framed from Caleb's side of the step (author, G1):* he has kept her promise and she has to see that he has; he is asked "Were they yours?"; he is trying to get out "The evening before, I". What it does to Elias is only what Caleb can see. *The word* father *means Henry Pruett.* Nobody says *son*. She says "Silas" once, to have him fetch a chair or take his elbows off something. Caleb calls her Mrs. Pruett, and never by the old name (author, 31 December 2026, 13:55). The boy's question isn't clever: he wants to know. *The grave (new):* she would ask, and the answer is plain, back of the mill, with the other four, and Caleb filled in his end. He knows from the miller's son that Pruett was calling good morning, and he doesn't get to it here (Q6). *The feet (new):* the way of standing is all that Caleb has. The worn boots are the boy's to find, in the next chapter, and nothing here mentions them. The way he stands comes back at Honolulu in 1.2.5. *The key* is on its loop of tape (chapter 43): the boy will need it that night. *"Wipe your feet" (new; the author's forwarded review, 31 December 2026, 12:46):* she is the one person who isn't impressed by him, and it takes three words (the author cut the name, 14:02; "Eli" stays at the door, once). Then "Were they yours, Mr. Vance?", with nothing between them. That is the only ease in the scene. She doesn't cry, and nobody goes back over 1851. The humor is there for a page, and goes. Two or three things of the town at most, and none of them explained: cut limestone, white dust, cotton on a fence, coffee made from something else. Stage 3: the house, its street, what was for dinner; the hour; Texas's paper to a widow.
-status: drafted
+status: locked
 -->
 
 Caleb knocked with his left hand, because he had the watch in the other.
@@ -61,7 +62,7 @@ Caleb put it on the table, by a plate. The key was with it, on its loop of tape.
 
 "In back of the mill, Mrs. Pruett," said Caleb. "With the other four. They're in the one grave, and it's good ground. I filled in his end of it."
 
-She let that go by. "Did he have his coat on?"
+"Did he have his coat on?"
 
 "Yes, ma'am. It was buttoned."
 
@@ -109,7 +110,7 @@ weight: set-piece
 target: 300
 plants: anything-else
 note: CR-115 A12, D-7; CR-114 A3; L744. The words "Is there anything else?" are kept for this place (author, 29 December 2026, 11:36). *Dry, and about being the last to be told,* and not about the boy: he has no word for him yet, and says none. Not the watch in his hands. No thought of Caleb's before the "No" or after it, and nothing in the narration that calls it anything. *The old church* is the Alamo, a quartermaster's depot in those years, next door to the hotel and not across from it; its name needn't be said, and nobody looks at it twice. The example of who else could have told him is the drafter's to choose; it must be cold and a little funny.
-status: drafted
+status: locked
 -->
 
 "How long?" said Elias.

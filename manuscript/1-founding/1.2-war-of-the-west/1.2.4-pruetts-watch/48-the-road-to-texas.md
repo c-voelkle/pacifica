@@ -5,6 +5,7 @@ turn = """They are nearly there, and only one of them knows what they are riding
 canon = ["CR-115", "CR-115-R1", "CR-061", "CR-022"]
 mode = "mixed"
 mode_note = "Elias has the road, because the pleasure of it is his; one paper stands in it by itself."
+locked = 2026-12-31
 +++
 
 § the-road-south · elias · 1863-01
@@ -20,7 +21,7 @@ unsaid: that he has been given a kind reason three times and has made up every o
 weight: scene
 target: 900
 note: CR-115 A11 as CR-115-R1 A9 amends it; brief §2, scene 1; Q1b, Q3. Three stops, joined in the prose, with sums and good company between them. *He isn't dim about the oven* (author, 31 December 2026, 12:27): he remembers what Caleb told him about this village, and he gives Caleb credit for thinking about the remedy, as he is himself. The orders forbid a new debt and a new raid, and they don't move flour; he knows that, and has the spring in his head. *One thing at each stop,* set down plainly, and never a hint that he ought to look again. He came up this road in November and saw the mill town from the coach, so nothing here is new to him but the order and the house. *The reader needs in a clause:* where they are going and with what (the watch, for Pruett's widow; the articles with Texas); and that Reily and the legislature at Austin won't wait. He thinks of her name once here at most, and not of 1851. The orders went up by the first Sunday in January, and it is the one about the debts that bears on this village, and nobody says so. No one compares the smoke with the paper. Stage 3: how they traveled and with whom; how they got by Fort Craig; the days at each place.
-status: drafted
+status: locked
 -->
 
 "*Midwife,*" said Elias.
@@ -45,7 +46,9 @@ He would be wanting to see whether the orders had done any good yet. Elias had c
 
 "I guess not," said Caleb.
 
-The two of them rode in front, to keep out of the dust of an ambulance and eight mules, and ten men, and a corporal who sang. It was close on nine hundred miles to San Antonio, and Lincoln's paper would be there before them. The Texans' legislature was to meet on the first Monday in February, and before it went home it had to give up its old claim to this valley, which it had sold to Washington once already. Then there was a Colonel Reily, who was to sign for Richmond, and who had a brigade, and might be ordered off with it any day. He had not had Caleb to himself for more than an evening in ten years. He talked about freight, and why a cart cost less than a wagon and came to more, and what the port at Matamoros charged, and Caleb said, "Is that so?" at the right places. Caleb had left the column to Colonel West, with a page of standing orders, and he fretted about the page as far as Belén. In his saddlebag he had Henry Pruett's watch, for the widow. Texas would have told her by now that he was dead, but not how, and that would be for them to do.
+The two of them rode in front, to keep out of the dust of an ambulance and eight mules, and ten men, and a corporal who sang. It was close on nine hundred miles to San Antonio, and Lincoln's paper would be there before them. The Texans' legislature was to meet on the first Monday in February, and before it went home it had to give up its old claim to this valley, which it had sold to Washington once already. Then there was a Colonel Reily, who was to sign for Richmond, and who had a brigade, and might be ordered off with it any day.
+
+Elias had not had Caleb to himself for more than an evening in ten years. He talked about freight, and why a cart cost less than a wagon and came to more, and what the port at Matamoros charged, and Caleb said, "Is that so?" at the right places. Caleb had left the column to Colonel West, with a page of standing orders, and he fretted about the page as far as Belén. In his saddlebag he had Henry Pruett's watch, for the widow. Texas would have told her by now that he was dead, but not how, and that would be for them to do.
 
 Above Fort Craig one of Caleb's captains took them up through the rocks on their stomachs, to where you could see down into the place. It had mud walls, and a high black gateway, of all things, built of lava, and Canby's flag was up over that. Elias had the glass for a quarter of an hour, and counted the horses that were standing outside, and measured what was left of the hay against the wall, and divided the one by the other.
 
@@ -86,7 +89,7 @@ weight: bridge
 target: 100
 pays-off: flag-rule
 note: L711; brief §2, scene 2. *The Chronicler doesn't speak.* The voice is his only because the outline has no other for a paper; the section's page has no word of his (brief §8). The printed words are in the finding aid. *Mesilla, and no "yesterday"* (author, 12:27): Pinos Altos is some eighty miles off, so the paper doesn't say when he was brought in. Stage 3: Elias and Caleb must have left Mesilla before the eighteenth, or Caleb would have signed it himself. It stands between the mill and the fire because its date does. Nobody points at it, then or later.
-status: drafted
+status: locked
 -->
 
 *Headquarters of the Column, Mesilla, January 18th, 1863.*
@@ -108,7 +111,7 @@ unsaid: that there is another boy, in Japan, and that he has known it since 1859
 weight: scene
 target: 400
 note: CR-115 A11; L744; Q1c. *The order of the beats is the author's (G1, 11:12):* the children, then the rail at once, with Caleb already getting up, then the mules. The chapter closes on the mules and not on the gauges. *No locked page has told the reader of the boy in Japan* (checked, 31 December 2026), and this one gives no sign that anything is kept back: he only leaves the subject a sentence sooner than he would another. So he may not say, or think, that he has one son of his own, or that Kalanimoku is his first or only one; the boy in Honolulu is best left out. He doesn't go back over 1851. The fire is dry. *Lincoln isn't in it* (Stage 3): news of his choice of a gauge couldn't have come so far.
-status: drafted
+status: locked
 -->
 
 "Four foot eight and a half," said Elias.
@@ -119,7 +122,7 @@ He had drawn it in the dirt with a stick, two lines and some ties, and the Texan
 
 "Theirs."
 
-It was the third of February, and in two days they would be at San Antonio. The moon had come up as the sun went down, and it was full, and they had hardly needed to light a fire. The corporal had sung himself out. Elias had his boots off. He had got them heeled at El Paso, and they were going over on the outsides again already, the way that his boots always did. He had been happy for a month, and it surprised him a little when he counted it up.
+It was the third of February, and in two days they would be at San Antonio. The moon had come up as the sun went down, and it was full, and they had hardly needed to light a fire. The corporal had sung himself out. Elias had his boots off. He had got them heeled at El Paso, and they were going over on the outsides again already. He had been happy for a month, and it surprised him a little when he counted it up.
 
 Caleb was sitting the other way round, with his back to the fire, winding the watch. He did it every night at about this time, and he always turned away to do it, and put his head down. Pruett had been a praying man, and Elias took it for something of that kind, and left off talking until it was over.
 
