@@ -26,7 +26,7 @@ status: drafted
 
 "What am I to tell five families?" said Colonel Reily.
 
-He had the pen in his hand, and he had not dipped it. The articles were lying in front of him, in two copies, and the general commanding had signed the both of them already, at Houston, and had not asked anything. Reily's regiment had marched on Tuesday without him. He had mud on him to the knee and he ought to have been a day down the road after it, and he had said so twice.
+He had the pen in his hand. Caleb had the chair by the window, and could see that it was dry. The articles were lying on the table in two copies, and Reily's own general had signed the both of them already, at Houston, and had not asked anything. Reily had mud on him to the knee. His regiment had marched on Tuesday without him, and he ought to have been three days down the road after it.
 
 "Some of those men were mine," he said. "There's one of the families lives four streets from here. I go by the gate."
 
@@ -42,23 +42,23 @@ Elias had been sitting with an arm over the back of his chair. He had talked ver
 
 "I suppose that he has a name."
 
-He had. Elias had been carrying it since Santa Fe. He looked across at Reily very pleasantly, and with one finger he moved the inkwell a little nearer to him. "I've said that it was mine," he said.
+He had. Elias had been carrying it since Santa Fe. He looked across at Reily like a friend, and with one finger he moved the inkwell a little nearer to him. "I've said that it was mine," he said.
 
-Reily had been a lawyer, and then he had been sent to one government after another with letters, and he must have known what a thing sounds like when it has been said before. He turned round in his chair. He was a soldier now, and he asked the soldier.
+Reily had been a lawyer before the war. He turned round in his chair. He was a soldier now, and he asked the soldier.
 
 "Is that so, General?"
 
-There was a window there, cut deep in the wall, and down in the plaza a man was letting his team drink at the stone trough. The off mule had her nose in it up to the eyes. Caleb had been looking at her.
+The window was cut deep in the wall, and down in the plaza a man was letting his team drink at the stone trough. The off mule had her nose in it up to the eyes. Caleb had been looking at her.
 
 "They were my men," he said.
 
-Reily thought about that. Then he nodded, as one officer does to another, and Caleb nodded.
+Reily thought about that. Then he nodded, as one officer does to another.
 
-"Then I don't see that either of us needs to bring it up," said Reily. "We have them down as lost on the retreat. God knows that enough of them were." He rubbed his eyes with the back of the hand that had the pen in it. "They'd sooner have it that way, I think," he said. "The families." And he pushed the sheets across the table to the clerk. "There's a line about it in the ninth. That had better come out."
+"Then I don't see that either of us needs to bring it up," said Reily. "We have them down as lost on the retreat. God knows that enough of them were." He rubbed his eyes with the back of the hand that had the pen in it. "They'd sooner have it that way, I think," he said. "The families." And he pushed the sheets across the table to the clerk. "There's a line about it in the ninth. That had better come out. I'll write to Houston."
 
-The clerk was a boy with a cold. He had a small steel knife for it, and he put his face down sideways, close to the paper, and began to scrape. He went at it from the back end, a word at a time, so that for some while it said that the two governments regretted. Then it said the two governments. Then he blew on it. He shook some powder over the place, out of a box with holes in the lid, and he sneezed, and begged their pardon, and rubbed it with the end of a bone until it shone, and you could have written anything you liked there. After that he did the other one.
+The clerk had a small steel knife for it. He put his face down sideways, close to the paper, and began to scrape. He was left-handed, and he went at it from the back end, a word at a time, so that for some while it said that the two governments regretted. Then it said the two governments. Then he blew on it. He shook some powder over the place, out of a box with holes in the lid, and he sneezed, and begged their pardon, and rubbed it with the end of a bone until it shone. After that he did the other one.
 
-Reily held it up to the window.
+Reily held the first one up to the light.
 
 "That's very neat," he said, and he dipped the pen.
 
@@ -80,9 +80,9 @@ status: drafted
 
 There were seven of them. Caleb had thought that there would be more.
 
-They stood in a row beside an old ditch, where the river made a bend, a few miles below the town. He had come straight to the place without asking anybody, because he had been told the way to it so often. The old lady was dead. The door of the house was tied shut with a strip of rawhide, and somebody had taken the bucket off the well.
+They stood in a row beside an old ditch, where the river made a bend, a few miles below the town. He had come straight to the place without asking anybody, because he had been told the way to it so often. The old lady was dead, Mrs. Pruett had said. The door of the house was tied shut with a strip of rawhide, and somebody had taken the bucket off the well.
 
-The trees were bare. On the south side of one or two of them there were some buds, no bigger than shot. They had been looked after once. They had been cut back properly, and the trunks had been limed, to about the height of a man's knee, and two winters of rain had had the most of it off. Down where the first one went into the ground there was a lump of gum on it, the color of a pipe stem, and there was dust in the gum, like the dust from a saw.
+It was early yet for a peach tree, and they were bare, but on the south side of one or two of them there were some buds, no bigger than shot. They had been looked after once. They had been cut back properly, and the trunks had been limed, to about the height of a man's knee, and two winters of rain had taken the most of it off. Down where the first one went into the ground there was a lump of gum on it, the color of a pipe stem, and there was dust in the gum, like the dust from a saw.
 
 He got down. The one knee did not want to. He put his thumbnail to the gum, and it was soft. It was the same on the next one, and he went along the row, and they all had it.
 
@@ -104,23 +104,23 @@ weight: set-piece
 target: 1200
 plants: the-line
 pays-off: the-name
-note: CR-115 A14; L744, L713; Q7, Q8, Q13. *A reader has to know for certain that she told him the truth* (author, 12:27), without the word *father*: he asked, and she said yes. She doesn't brush him off. *Nothing joins Dorcas to the passage,* and no word points from one to the other (the hidden spine). He tells nobody what her hands did. *He is wrong about the boarders,* and it is put down as a fact. *That he sees through the reasons* has to come from the face and from the flat "It is the boarders", and is never put as "that wasn't why" (`silas.md` §1). There is no second look here: Mr. Thorne is nothing to him yet, so he has an answer at once, and the wrong one. *His mother asks so that it has been asked,* and she isn't surprised. *The nod (new; review, 12:46):* he knows a clean refusal when he hears one. He offers nothing else and doesn't stop. The boy sees respect, and hasn't a word for it. Nobody says *father* of Mr. Thorne. No pain on the page, and no pause that stands for it. *The entry about the line* is from Pruett's trip to the river with harness in the fifties (chapter 42), not from 1849: there was no such line then. *Dorcas* (the author asked for another name, 31 December 2026, 12:58: Hannah is Elias's mother) belongs to the hotel: one plain clause. She isn't seen again. The article on the credit's terms, printed the same week (L744), is half a line of the paper if anywhere. "The old man" is Mr. Vance, once, at the end. Stage 3: the line above El Paso, how far, what stood there, whether marked; who drove on that road, and what held them; how a white boy of eleven would have spoken to her and of her; the newspaper; the day they left.
+note: CR-115 A14; L744, L713; Q7, Q8, Q13. *A reader has to know for certain that she told him the truth* (author, 12:27), without the word *father*: he asked, and she told him. *Not "yes"* (B2): it isn't why Mr. Thorne came, since he didn't know until the door. She doesn't brush him off. *Nothing joins Dorcas to the passage,* and no word points from one to the other (the hidden spine). He tells nobody what her hands did. *He is wrong about the boarders,* and it is put down as a fact. *That he sees through the reasons* has to come from the face and from the flat "It is the boarders", and is never put as "that wasn't why" (`silas.md` §1). There is no second look here: Mr. Thorne is nothing to him yet, so he has an answer at once, and the wrong one. *His mother asks so that it has been asked,* and she isn't surprised. *The nod (new; review, 12:46):* he knows a clean refusal when he hears one. He offers nothing else and doesn't stop. The boy sees respect, and hasn't a word for it. Nobody says *father* of Mr. Thorne. No pain on the page, and no pause that stands for it. *The entry about the line* is from Pruett's trip to the river with harness in the fifties (chapter 42), not from 1849: there was no such line then. *Dorcas* (the author asked for another name, 31 December 2026, 12:58: Hannah is Elias's mother) belongs to the hotel: one plain clause. She isn't seen again. The article on the credit's terms, printed the same week (L744), is half a line of the paper if anywhere. "The old man" is Mr. Vance, once, at the end. Stage 3: the line above El Paso, how far, what stood there, whether marked; who drove on that road, and what held them; how a white boy of eleven would have spoken to her and of her; the newspaper; the day they left.
 status: drafted
 -->
 
 "Read me that one again," said Dorcas.
 
-She had one end of a sheet round the post of the well, and she was twisting the other. She did the washing for the hotel. They were cleaning out the ditch behind it this week, and there was no water in it, so his mother let her have the use of the yard. Her arms were blue to the elbow from the indigo.
+She had one end of a sheet round the post of the well, and she was twisting the other. She belonged to the hotel, and did the washing. They were cleaning out the ditch behind it this week, so there was no water, and Silas's mother let her have the use of the yard. Her hands were blue round the nails from the indigo.
 
-Silas was on the chopping block with the newspaper. He read nicely, everybody said so. It was the piece about the new road, and it took up most of the front. He had read her the stages, and the mails, and what cotton would pay. Mostly she said "Is that right" at the end of each one.
+He was on the chopping block with the newspaper. He read nicely, everybody said so. It was the piece about the new road, and it took up most of the front. He had read her the stages, and what they voted at Austin, and what cotton would pay. She said "Is that right" to those.
 
-"*No fugitive from service shall be let pass at the crossings of the Texas line,*" he read. "*But any such person as shall have reached the soil of the Republic is free, and shall not be given up.*"
+"*No fugitive from service or labor shall be permitted to pass at the crossings of the Texas line,*" he read. "*But any such person as shall have reached the soil of the Republic is free, and shall not be given up.*"
 
 "That's the end of it?"
 
 "That's the end of that one. Then it's hides."
 
-She gave the sheet a turn. "My boy drives for Mr. Lytle," she said. "He says they've all got to stop at El Paso now, and put it on other people's carts."
+She gave the sheet a turn. "My boy drives for one of the freighters," she said. "He says they'll all have to stop at El Paso now, and put it on other people's carts."
 
 "It's in here," said Silas. He found her the place.
 
@@ -128,11 +128,11 @@ She gave the sheet a turn. "My boy drives for Mr. Lytle," she said. "He says the
 
 "It's above there. I can look it up."
 
-He went in for the road-book. His mother was at the stove. He had asked her that same evening if that was why Mr. Thorne came. She said that it was, and she told him, and it took her about as long as the beans. He had told her what his father was calling out at the mill. "He would have," she said, and did he mean to eat that.
+He went in for the road-book. He kept it by his bed now. His mother was at the stove. He had asked her, like Mr. Vance said to, if that was why Mr. Thorne came. She said no, because Mr. Thorne hadn't known it himself until she opened the door. Then she told him the rest. It took her about as long as the beans. He had told her what his father was calling out at the mill. "He would have," she said, and did he mean to eat that.
 
 He brought the book out open.
 
-"*Cottonwoods,*" he read. "*Twenty-one miles above Franklin. A grove, and one house. The line is here.*"
+"*Cottonwoods,*" he read. "*Twenty-one miles above Franklin. A grove, and one house. The line is here.*" Franklin was El Paso, he told her. It was what his father called it.
 
 "Has it got a mark on it?"
 
@@ -140,11 +140,11 @@ He looked. "It doesn't say."
 
 "But there's trees."
 
-"Yes. It's the only ones, he's got it here. There aren't any more for eighteen miles."
+"Yes. And the house. There isn't another one for eighteen miles."
 
 Dorcas went on twisting the sheet. Mostly she stopped when the water did. There wasn't any more water coming out of that one, and she gave it another turn, and then another. Silas looked at the ground under it. Then she shook it out and hung it up, and got the corners even, and asked him what they had to say about hides.
 
-After that he split the kindling. It was mesquite, which went every way but straight, and it was slow. He carried it in with his arms full, up to the chin. The kitchen door was open about a hand, so he would have to push it with the wood.
+After that he split the kindling. It was mesquite, which went every way but straight, and it was slow. He carried it in with his arms full, up to the chin. The kitchen door was open about a hand. He would have to push it with the wood.
 
 "Then I'm not going to California," his mother was saying, "and you'll send it by the quarter, for his schooling, and I'll write you what it went for. I don't want any over." She said it the way that she went down a list for the store. "And is he to have your name?"
 
@@ -152,15 +152,15 @@ It was the same voice. She was cutting up an onion.
 
 Silas could see Mr. Thorne. He was standing by the table with his hat in his hand. His face stopped, and then it went on again, and it was very pleasant.
 
-"In law he's Henry Pruett's," he said. "It's in the church book. It would have to go before the court here to be changed, and the whole town would have it by night, Abigail, you'd have it at your own table. And I'd be taking him from a dead man. I don't believe that I've got the right to do that."
+"In law he's Henry Pruett's," he said. "It's in the church book. It would have to go before the court, and the whole town would have it by night, Abigail, you'd have it at your own table. And I'd be taking him from a dead man. I don't believe that I've got the right to do that."
 
-They were good reasons. He looked at her for the first one, and he looked at the onion for the others. When a boarder couldn't pay he gave you one reason. When he wasn't going to he had three.
+They were good reasons. He looked at her for the first one, and he looked at the onion for the others. When a man couldn't pay for a collar he gave you one reason. When he wasn't going to he had three.
 
 It was the boarders. Mr. Thorne had to do with governors, and he wouldn't want it known that she took in teamsters.
 
 "You always did have it worked out, Eli," said his mother. She scraped the onion off into the pot.
 
-Then the door opened, and there was Silas with the wood.
+Then Mr. Thorne had the door open, and Silas was standing there with the wood.
 
 Mr. Thorne looked at him. All that week he had mostly looked at Silas's collar, or at what he was carrying.
 
@@ -170,12 +170,12 @@ Silas got a better hold on the wood.
 
 "I've got a watch," he said.
 
-Mr. Thorne nodded. It was how a man did when he had asked the price, and been told it, and it was the right price. He turned sideways, so as not to catch the wood with his coat, and went by him down the passage to the front door.
+Mr. Thorne nodded, the way a man did when he had asked the price and been told it. He turned sideways, so as not to catch the wood with his coat, and went off up the passage to the front door.
 
 Silas put the kindling in the box. It wouldn't all go in.
 
 "That's a good deal of wood," said his mother.
 
-They rode off on the Thursday, down toward the ford, the two of them in front and the wagon behind. Silas had come out on the step. Mr. Thorne sat up very straight, and he was saying something to the corporal, and he didn't turn his head. It was the old man who looked back.
+They rode off on the Thursday, down toward the ford, the two of them in front and the wagon behind. Silas had come out on the step. Mr. Thorne was saying something to the corporal. It was the old man who looked back.
 
 Silas put up his hand.
