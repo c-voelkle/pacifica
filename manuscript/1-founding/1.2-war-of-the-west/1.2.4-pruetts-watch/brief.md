@@ -55,6 +55,7 @@ The mine laid at Mesilla goes off here, and nobody hears it. Caleb has two thing
 - *For the drafter:* nobody broods on it. It is one line in a scene, or a thing his hands do.
 
 **What the section is not**
+
 - *A reunion.* She is glad to see neither of them, and she is civil.
 - *A reckoning.* Nobody finds Caleb out, and nobody accuses the Republic.
 - *A diplomatic history.* One table and one afternoon. The articles are on the page where they touch somebody.
@@ -88,6 +89,7 @@ Caleb has 7,050 words and Silas 3,800. Scenes have been running 15 to 35 per cen
 ### Scene by scene: what the change requests don't yet settle
 
 **1. The road south.** `CR-115` A11 governs, as `CR-115-R1` amends it. Four stops on one road, joined in the prose, with no break: the village, the fort, the mill, a fire in Texas.
+
 - *The village (new, Q3).* The order against the raids is up under the price list, and both have Elias's name at the foot. He gets down to read it, and is pleased. Then he looks across at the big house. "Is that the one?" It is. The owner is already coming out with both hands held out, and his name is wanted in the spring. Elias lets himself be embraced, and won't come in. There is smoke from the big house, and from nowhere else.
 - *The fort (new here, one paragraph).* They pass it by Caleb's lines, by day. Elias takes the glass, counts what horses he can see, and works it out: April. He is right to the week.
 - *The mill.* "It'll be there when we come back."
@@ -98,6 +100,7 @@ Caleb has 7,050 words and Silas 3,800. Scenes have been running 15 to 35 per cen
 **2. A safe-conduct.** Joseph West's paper for Mangas Coloradas, in West's words, with its date and no frame around it: that this man came in under a flag, and is to be let pass home under it by all persons whatsoever (L711). The reader has just left Caleb at the fire, and before that has seen a man shot who carried no flag. *Nobody points at it.* It pays `flag-rule`.
 
 **3. The door.** `CR-115` A12, `CR-105` A9 and L744 govern.
+
 - *She opens it and looks at Caleb first.* It is a question, eleven years old. He moves his head a little, no. Then she looks at the other one, and says "Eli".
 - *Behind her stands a boy with Elias's build.* The page doesn't say *son*. Elias says nothing at all, and Caleb has never seen that before.
 - *What she knows already (new, Q4).* Thirty of Henry's men came home to that town in September. She has the paper that says he was lost on the retreat, and she has had one of his teamsters on her porch with his arm in a sling. So she knows that it was at a mill, and that it was Californians. "Were they yours, Mr. Vance?" "Yes, ma'am."
@@ -105,10 +108,12 @@ Caleb has 7,050 words and Silas 3,800. Scenes have been running 15 to 35 per cen
 - By the time he has answered it she is on her feet, seeing to the stove. The scene ends on her back, or on the watch on the table, going.
 
 **4. The hotel.** The same night, under its own § line. Elias is angrier than Caleb has ever seen him, and very quiet. Eleven years. "She asked me," says Caleb. Elias can see that. Then: "Is there anything else?"
+
 - *A beat before he answers.* There is something in his hands, and it is a thing of the room and not the watch.
 - "No," says Caleb. **The chapter ends there.** Not a word after it.
 
 **5. The watch.** `CR-115` A13 governs. Silas's first scene in the book, and the center of the section. It needs his voice sheet first (Q9).
+
 - *The order of things:* the wagons in the street; the trace that Caleb mends; the truth about his father; the watch; what his father was saying; the other one in the doorway; the road-book.
 - *The box (changed, Q5).* The change request has a small box of coin go by, with four men walking beside it. Since chapter 44 the loan goes in goods. So it is caps, and the boy knows it because none of the four is smoking.
 - *Good morning (new, Q6).* The boy asks whether his father said anything. Caleb is the only man alive on this side of the desert who knows. "He was saying good morning," he says. "To the miller. The miller's deaf." The boy laughs, because that is him exactly. Then he thinks, and says, "So nobody heard him." It is the best thing that Caleb has to give, and it makes the other thing worse.
@@ -117,6 +122,7 @@ Caleb has 7,050 words and Silas 3,800. Scenes have been running 15 to 35 per cen
 - *The road-book, last.* The same hand and the same waters, and only the top line is different. Caleb's sheet has a mouse hole in it, and in the book the boy can read him the well that the mouse ate. "So he told you about the mill." "He did." **"That was good of him," says the boy.** The chapter ends there.
 
 **6. The table (new, Q2).** Caleb's eyes. A room in San Antonio, about the middle of February: Colonel Reily for Richmond, General Magruder for the district, Elias, Caleb, a clerk.
+
 - *Why it is here.* Without it the section's outer story happens in a newspaper. And it is where Caleb's "No" does its first work in the world.
 - *Reily* wants the road and is in a hurry, since his brigade is going to Louisiana. He is no fool. He commanded some of those men. Before he puts his name beside the Republic's he'd like to know what he is to tell five families, one of which lives four streets off. Was it an order?
 - *Elias* has asked, and has been told. "There was no order," he says. "It was a mistake, and I've said that it was mine."
@@ -127,6 +133,7 @@ Caleb has 7,050 words and Silas 3,800. Scenes have been running 15 to 35 per cen
 - It is short, and dry, and good-humored nearly to the end.
 
 **7. The name.** `CR-115` A14 governs. Silas's eyes, with the washerwoman first and the passage after.
+
 - *Breakfast (new, one or two lines, Q6).* He has told his mother what his father was saying. She said, "He would have," and went out to the pump, and was a long time about it.
 - *The washerwoman (sharpened, Q7).* She belongs to the hotel, and she has the boy read her the articles because he reads so nicely. When he comes to the line she asks to have it again. She has a son who drives for a freighter on the El Paso road, and the wagons are to stop at El Paso now, and change to other people's carts. She asks how wide the river is there. He knows, because it's in the road-book.
 - *He tells nobody.* The narration says what her hands did, and no more.
@@ -137,12 +144,14 @@ Caleb has 7,050 words and Silas 3,800. Scenes have been running 15 to 35 per cen
 - When they ride off it is the old man who looks back. **The chapter ends on that.** *Donner is twenty-four years away, and nobody says a word about it.*
 
 **8. The mill again.** `CR-115` A15 governs. They part here.
+
 - *Who is there (changed, Q10).* The change request has a new miller's boy. The son would be a danger: he knows what Pruett was shouting, and that Caleb had been told of the Texan. So he is off with the new carts, on the road that the articles have made, and doing well by it. The old man is there, deaf and white, and beams at Elias. The mule has the strap on.
 - Elias paces it off. "What can Eyre have been thinking of?" **"That flour'd been paid for,"** says Caleb. Elias nods. *It is the order in its own words, and he hears an excuse for Eyre.*
 - *What it leaves.* Elias has been a little careful with him since San Antonio, and here he puts it right, as he would: he says that in Caleb's place he would have kept her promise too. He means it. It is forgiveness, for the wrong thing. *(new, Q11)*
 - Then Elias goes west, and Caleb north.
 
 **9. Fort Craig.** `CR-115` A16 and `CR-114` A3 govern. The terms are humane, and he knows what he is looking at.
+
 - *The bread* is at the gate before the paper is signed, and in small pieces.
 - *Canby* is thin, exact and courteous. "I offered paper," he says.
 - *The sergeant* salutes the general and looks past the man. The barrow voice comes here, for the third time and the last.
@@ -178,6 +187,7 @@ Caleb has 7,050 words and Silas 3,800. Scenes have been running 15 to 35 per cen
 **The change requests behind it:** `CR-115` A11 to A18; `CR-115-R1` A3, A9, A15, A16; `CR-114` A3, A7.1; `CR-061` C8, C12, N5, S1 to S6; `CR-105` A9; `CR-022`; `CR-108-R10` (the name).
 
 **Where the sources disagree**
+
 1. *The village in January.* `CR-115` A11 has Elias read his price list with pleasure and learn nothing. Since chapter 47 he has heard of the house, the girl and the steward's book. Q3.
 2. *What the town knows.* L744 has Caleb tell the widow how Henry died. But his men went home to San Antonio with their wounded. Q4.
 3. *Coin or goods.* `CR-115` A13 sends Elias's coin past the shop. The loan is in goods (chapter 44; author, 31 December). Q5.
@@ -186,6 +196,7 @@ Caleb has 7,050 words and Silas 3,800. Scenes have been running 15 to 35 per cen
 6. *How far a runaway goes.* From San Antonio the way out was Mexico, some hundred and fifty miles off (*Hist.*, Stage 3), and not New Mexico at seven hundred. So the washerwoman needs a reason to ask about this line. Q7.
 
 **Author stances that bind the section**
+
 - Caleb is the same man at every step, and each step makes him a little more complicit. He never turns into a schemer (29 December, 09:56). His silence is honorable and not evasive (10:59).
 - "Is there anything else?" belongs to this section, and is not used again (29 December, 11:36).
 - Americans are not the butt of jokes, and soldiers' service is not made small.
