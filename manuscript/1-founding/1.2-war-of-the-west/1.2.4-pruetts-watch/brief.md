@@ -171,7 +171,7 @@ Caleb has 4,400 words, Silas 3,200 and Elias 1,300. Scenes have been running 15 
 - *Elias's reasons are good ones,* and the boy, who watches his face, sees that they aren't the reason. *He guesses the wrong one (new):* it's the boarders. Mr. Thorne has to do with governors, and doesn't care for it known that she takes in teamsters. He puts it down as a fact. The reader knows of Victoria, and of a son not yet three, and of the vote.
 - "You always did have it worked out, Eli."
 - "What would you like to have?" The boy says that he has a watch.
-- When they ride off it is the old man who looks back. The boy puts up his hand, as one does to somebody who has made one laugh about peach borers. **The chapter ends on that.**
+- When they ride off it is the old man who looks back. The boy puts up his hand, as one does to somebody who has made one laugh. **The chapter ends on that.**
 
 **9. The mill again.** `CR-115` A15 governs. They part here.
 
@@ -333,7 +333,7 @@ All approved as recommended (author, 31 December 2026, 11:12).
 
 ## 10. For the section's canon amendment
 
-If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and `CR-117` A1); what the widow knew (Q4; amends A12); the caps (Q5; amends A13); who is told of the greeting (Q6; L744); the washerwoman's son (Q7; amends A14); the table, and what the two governments agreed to forget (Q2; adds to `CR-061` C8 and L713); the miller's son (Q10; amends A15); the road in Elias's eyes, and West's paper between the mill and the fire (Q1b; amends A11); the question about the report asked at the mill, although `CR-115-R1` has the plaza replace it (scene 1).
+If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and `CR-117` A1); what the widow knew (Q4; amends A12); the caps (Q5; amends A13); who is told of the greeting (Q6; L744); the washerwoman's son (Q7; amends A14); the table, and what the two governments agreed to forget (Q2; adds to `CR-061` C8 and L713); the miller's son (Q10; amends A15); the road in Elias's eyes, and West's paper between the mill and the fire (Q1b; amends A11); the peach borers taken out of the shop and given a scene of Caleb's (amends A13); the question about the report asked at the mill, although `CR-115-R1` has the plaza replace it (scene 1).
 
 ## 11. For Stage 3
 

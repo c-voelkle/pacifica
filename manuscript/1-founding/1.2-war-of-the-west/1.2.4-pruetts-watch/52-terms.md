@@ -19,7 +19,7 @@ build: Enters on the count. Particulars: the yard step; the strap; the miller, b
 unsaid: that those were the words
 weight: scene
 target: 600
-note: CR-115 A15; CR-114 A7.1; CR-061 C12; Q10, Q11. In chapter 42 the words were "That flour's been paid for. Don't let them load it." *He gives him the first sentence and not the second.* The reader has to be able to catch it, so nothing in the narration may lean on it. They part a little stiffly, nothing is said about San Antonio, and nobody says why. *The grave (new):* one sentence, and Elias alone. The forty yards are Eyre's (chapter 43). A fine day. Stage 3: the river in March, and whether the graves would have stood; the new carts; Elias's way home, and his dates.
+note: CR-115 A15; CR-114 A7.1; CR-061 C12; Q10, Q11. In chapter 42 the words were "That flour's been paid for. Don't let them load it." *He gives him the first sentence and not the second.* The reader has to be able to catch it, so nothing in the narration may lean on it. They part a little stiffly, nothing is said about San Antonio, and nobody says why. *The grave (new):* one sentence, and Elias alone. **It isn't to be cut in the drafting** (review, 12:46): it is the only time after the door that the reader sees that much of him. The forty yards are Eyre's (chapter 43). A fine day. Stage 3: the river in March, and whether the graves would have stood; the new carts; Elias's way home, and his dates.
 status: stub
 -->
 

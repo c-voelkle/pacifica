@@ -34,3 +34,19 @@ Reading copy for G2: https://claude.ai/artifact/LCiNEeyjUgfArcDYWqbNng
 Four points, all taken: Elias's reason at the oven is one that a clever man would find; West's paper loses "yesterday" and gains "certain citizens who disregarded it"; the watch takes nine half turns, and Stage 3 fixes the number and the motion; two guards for the drafting, that Abigail plainly told the boy, and that the big house isn't deserted. He raised nothing against the rest of the seven.
 
 *Checked:* Mangas Coloradas was taken at Pinos Altos and held at Fort McLane, about fifteen miles off (*Hist.*), and in our world he was dead by the morning of the eighteenth. The paper gives no day for his coming in, so Mesilla stands.
+
+### Outside review of the records: the town, the peaches, two turns (forwarded by the author, 31 December 2026, 12:46)
+
+**Taken:** limestone, cotton lint, the Alamo as a depot, the closed ditch, mesquite, a German who has stopped having opinions; the peaches out of the shop and into a scene of Caleb's after the table (350 words); Abigail easy with Elias for one line; Elias's nod at "I've got a watch"; Reily's laugh; the grave protected.
+
+**Changed**
+- *Caleb "never once learned the cure".* The locked chapter 6 says that he was told it every Sunday. He can't remember it.
+- *"Since July."* Pruett marched with Sibley in November 1861 (*Hist.* for the brigade), so the trees have been let go for two autumns.
+- *The pocketknife* is a thumbnail, because the clerk's knife is two pages back.
+- *The Alamo across the plaza.* The hotel was built next to the depot.
+- *Fremantle* was at San Antonio on 24 to 26 April 1863, some two months after these chapters, and not on 3 April. He found trade nearly at a standstill. Stage 3 has to square that with the cotton wagons in February.
+- *Mr. Behrens* belongs to the voice tests only, so the journeyman is Mr. Lindner.
+
+**Not taken:** the unfinished scrape in the dirt that would be the boy's. It explains too much, and it asks why he stopped.
+
+**More for Stage 3:** the week in which the ditches were cleaned (the city council gave such orders in February and March; UTSA archaeological report 161, search extract); the Main Plaza in 1863; where the headquarters was; whether people were sold at the depot in the war, as a marker says; what the town drank for coffee.
