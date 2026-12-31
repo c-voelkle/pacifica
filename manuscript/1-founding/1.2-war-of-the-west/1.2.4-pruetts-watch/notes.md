@@ -105,3 +105,5 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - *Open:* Reily has the line taken out after his general has signed. He says that he will write to Houston.
 
 **Chapter 50, the author's comment** (15:22): "Who showed you that?" is not what a boy of eleven asks an old man. Now he says what he sees: "My father always looked at the back." Caleb: "I had it from him."
+
+**Chapter 50, the author's comment** (15:43): "because of the wax" made it sound as if Silas couldn't tell that Caleb was crying. He sees it now, says nothing, and looks at the watch.

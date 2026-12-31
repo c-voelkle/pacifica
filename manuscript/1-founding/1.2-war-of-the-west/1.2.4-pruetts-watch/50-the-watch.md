@@ -73,9 +73,9 @@ Silas laughed before he knew that he was going to.
 
 "My mother used to put the lid back on," he said.
 
-Mr. Vance had to stop sewing. He was laughing too, only you couldn't hear it, and he wiped his eyes on the back of his wrist, because of the wax.
+Mr. Vance had to stop sewing. He was laughing too, only you couldn't hear it. He wiped his eyes on the back of his wrist. Then he was done laughing, and he wiped them again, and Silas looked at the watch.
 
-The watch was on the bench, by the awls, where Silas could see it. He had been thinking about it since he went to bed.
+It was on the bench, by the awls. He had been thinking about it since he went to bed.
 
 His father always gave it seven half-turns. With a key you couldn't do it all in one, because your wrist had to let go and take hold again, and he used to count them out loud. If he missed a night, and it stopped, then it took nine. Last night at the kitchen table Silas had wound it himself, and counted. It took seven. His father had been dead since July.
 
