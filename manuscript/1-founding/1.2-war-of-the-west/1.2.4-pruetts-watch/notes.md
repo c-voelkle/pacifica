@@ -2,3 +2,5 @@
 
 **31 December 2026, 09:29:** the author asks for the brief. Revision 1 is for G1: fourteen questions (§9). New against `CR-115`: the live question of the road, the table scene, what the widow already knows, the greeting told to the boy, the washerwoman's son, the miller's son away, the caps instead of coin.
 - Reading copy r1: https://claude.ai/artifact/PzYm4JAiZPqYnYPmPhd6Xy
+
+**31 December 2026, 10:54:** first outside review of the brief, forwarded by the author. Revision 2: seven guardrails against melodrama, the hidden spine (*on good grounds*), about 9,000 words. The table stays as a question, cut to 600. What was not taken is in the brief, §12.
