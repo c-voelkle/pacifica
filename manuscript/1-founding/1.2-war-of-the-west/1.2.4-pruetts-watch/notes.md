@@ -113,3 +113,5 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 **Chapter 51, the author's comment** (17:55): books are not really Silas's thing. "He read nicely, everybody said so" is out; he reads to her because the other job is the kindling. `CR-115` A14 has "he reads so nicely": for the canon amendment (brief §10).
 
 **Chapter 51, the author's comment** (18:01): he didn't understand "It was the boarders." As a bare fact it didn't read as the boy's guess, or say what boarders have to do with a name. Now both are on the page.
+
+**Chapter 51, the author's edits** (18:04), merged from the reading copy: the scene opens on Reily with the pen in his hand, seen from Caleb's chair, and "What am I to tell five families?" is cut. *Raised with him:* "Some of those men were mine" now has nothing before it, and Mesilla isn't named in the scene.
