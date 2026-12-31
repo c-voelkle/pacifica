@@ -117,3 +117,9 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 **Chapter 51, the author's edits** (18:04), merged from the reading copy: the scene opens on Reily with the pen in his hand, seen from Caleb's chair, and "What am I to tell five families?" is cut. *Raised with him:* "Some of those men were mine" now has nothing before it, and Mesilla isn't named in the scene.
 
 **Chapters 50 (r2) and 51 approved** (author, 31 December 2026, 18:16). In 51: "at Mesilla" in Reily's first line; "the news from Austin", so that nobody takes the cession for passed; and the article on the line in a treaty's own dry words, from the review that he sent. *One word changed from it:* "any person **found** upon the soil", and not "already upon", which would leave out everybody who crosses after February (`master_storyline` L713: whoever reaches it is free).
+
+**Chapter 52, r1** (31 December 2026): drafted, and read by three fresh readers. https://claude.ai/artifact/J2zDQs1Crp459BwRXLWD5i
+- *Taken:* Caleb in the first lines of the mill; Elias back from the forty yards before the two of them talk; whose vote it is (Honolulu's); the terms in a sentence (rifles, flag, nobody a prisoner); kettles, and no sill in a wagon gate; the sergeant on the Washita, since the sick never got to the Wichita town (chapter 6); "Yankees" out; the man and the loaf shown and not explained.
+- *Kept against a reader:* "Smaller than that", which answers "Closer than that" (chapter 45); "So the road was open" (brief §2); "since San Antonio", the one sign of the stiffness between them; the ending.
+- *New, for the author:* the miller's fingers (chapter 42), which close the mill scene.
+- *Pull (B2):* 7. The last image leans on María, last seen in chapter 46.
