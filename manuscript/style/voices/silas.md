@@ -1,6 +1,6 @@
 # Silas Pruett at eleven: his voice
 
-The voice sheet for Silas Pruett (`CT-SILAS-CLAIMANT`) in the point-of-view layer, for section 1.2.4 (San Antonio, February 1863). He is born in December 1851, so he is eleven. The measured targets are in `silas.toml`. Revision 4, 31 December 2026, after the author's ear tests (11:41), after an outside review that the author forwarded (11:27; §9) and Hemingway's "My Old Man", which he sent (11:34). Built the same day on `CR-115` A13 and A14 and on the brief of 1.2.4 (§1, §6; G1 the same day). **For the author to read.** The grown man of 1870 and after needs a sheet of his own, built on this one.
+The voice sheet for Silas Pruett (`CT-SILAS-CLAIMANT`) in the point-of-view layer, for section 1.2.4 (San Antonio, February 1863). He is born in December 1851, so he is eleven. The measured targets are in `silas.toml`. **Approved by the author, 31 December 2026, 11:53** (revision 5, with his three limits worked in), after his ear tests (11:41), after an outside review that the author forwarded (11:27; §9) and Hemingway's "My Old Man", which he sent (11:34). Built the same day on `CR-115` A13 and A14 and on the brief of 1.2.4 (§1, §6; G1 the same day). The grown man of 1870 and after needs a sheet of his own, built on this one.
 
 The test: a reader who has just spent a chapter with Caleb should know by the third sentence that this is somebody else. Those two are the hardest to tell apart. Both watch men, in plain words.
 
@@ -12,7 +12,7 @@ The test: a reader who has just spent a chapter with Caleb should know by the th
 2. **What a thing does mostly, and what it is doing today.** This is his own way of thinking, and nobody else in the book has it. "He ate one biscuit. On other days it was four." He knows the usual run of a boarder, a mule or a wagon, and he sees where today is off it. *Two or three to a page. Always a thing that he has seen for himself, and never the pattern "it wasn't this, it was that".*
 3. **Who has the say.** Who speaks first, whom the others look at before they answer, who is working hard at looking easy.
 4. **From that, one small conclusion,** about what the man wants or is going to do in the next five minutes. "He was going to ask for credit." It is never about what sort of man he is.
-5. **House rules.** He has them from the boarders' table and the bench. A man who had it laid it by his plate before he sat down. They are about paying, lying and leather, and there are two to a page at most. *If a rule would do for a sampler, it goes.*
+5. **House rules.** He has them from the boarders' table and the bench. A man who had it laid it by his plate before he sat down. They are about paying, lying and leather. **One to a page at most, and two or three in a scene** (author, 31 December 2026, 11:53). *Habits of the shop and the table only, and never a rule about "people" with "always" or "never" in it: that is the too-knowing boy of §8. If a rule would do for a sampler, it goes.*
 6. **He does something small, and it gets him a better look.** He takes the butter round to the side where he can see the hands. He says that he can do the stitch if somebody holds the mule. It is always a thing that a boy in a shop would do anyway.
 7. **He tells nobody.** Asked, he gives the least that is true. "A collar."
 
@@ -25,7 +25,7 @@ One thing in each scene, and the reader can see it. **He reads the man right and
 **So there are two ways for him to miss a thing** (author's ear, 31 December 2026, 11:41: "inchoate, nonverbal intelligence").
 
 - *With people who are nothing to him* he has an answer at once, and it is the wrong one. They owed him money. It's the boarders.
-- *Where it comes near him,* with his mother, his father or Caleb, he has no answer. He knows that something is there before he has a word for it, and the page has none either. He looks at the thing a second time. **Mostly the second look is all there is.** Once in the section it is said outright, and that is the man behind a curtain. He puts it away and goes on with what he was doing.
+- *Where it comes near him,* with his mother, his father or Caleb, he has no answer. He knows that something is there before he has a word for it, and the page has none either. He looks at the thing a second time. **Mostly the second look is all there is.** Once in the section it is said outright, and that is the man behind a curtain, in chapter 50. *Nowhere else in chapters 50 and 51* (author, 11:53). He puts it away and goes on with what he was doing.
 
 *(The faces that he can't read come later, at Jolo and in 1906, and belong to the grown man.)*
 
@@ -45,7 +45,7 @@ He is neither the wounded orphan nor the child who talks like a wise adult, and 
 
 - **Plain, and a little shorter than Caleb's.** Eight to fourteen words, with now and then a longer one that follows somebody's hands.
 - **Few "and"s.** Caleb lays one thing beside the next with "and", about forty-five to a thousand words in his locked chapters. The boy has thirty-two at most. He puts two short sentences side by side, the usual thing and today's.
-- **His joints** are "because", "so", "when" and "then". He says how he knows. Caleb doesn't trouble to.
+- **His joints** are "because", "so", "when" and "then". He says how he knows. Caleb doesn't trouble to. **But only where the reader couldn't see it for himself:** that it hurts the wrist, that liars say ten and not eleven. Everywhere else the two facts stand side by side with no "so" between them (author, 11:53).
 - **Things have their right names:** hame, trace, collar pad, skiving knife. No explaining, and no lists of them.
 - **Figures are money, or how many.** He never works anything out for the pleasure of it, as Elias does.
 - **Almost no likenesses.** One in the section, and it is about a man behind a curtain.
@@ -105,7 +105,7 @@ Invented, to fix the voice on dull events. Not draft text, and none of it may go
 >
 > Silas took his time over the stitch, because he could see the board from there. It was pine, when the rest of the wagon was oak. It had been cut short, and at one end some old paint showed, the tail of a big white letter. The hand moved along until it covered that too.
 >
-> They went off without asking what they owed. People with a collar to mend asked that first, so it wasn't the collar. They had wanted to know if his father was in, and they liked it that he wasn't. They owed him money.
+> They went off without asking what they owed. People with a collar to mend asked that first. They had wanted to know if his father was in, and they liked it that he wasn't. They owed him money.
 >
 > Mr. Behrens asked who it had been.
 >
@@ -142,6 +142,8 @@ Invented, to fix the voice on dull events. Not draft text, and none of it may go
 > "Then she's got two," said his mother. "Do those pinch?"
 >
 > He said that they didn't. He looked at the peg again. There was something about it, and he couldn't make out what.
+
+*In a chapter it would end on "He looked at the peg again."*
 
 ## 8. Calibration
 

@@ -16,3 +16,11 @@
 **The voice sheet, revision 3** (31 December 2026, after the author sent Hemingway's "My Old Man", 11:34): where the boy likes somebody he stops one man short; how the gap is made. Ear tests follow in the conversation.
 
 **The voice sheet, revision 4** (31 December 2026, 11:41): the author told the three voices apart by ear, and chose the ending in which the boy has no guess ("inchoate, nonverbal intelligence"). In chapter 50 the watch gets a second look and no conclusion.
+
+## Stage 2 (31 December 2026)
+
+Silas's voice approved (author, 11:53) with three limits: one house rule to a page, "because" only where the reader could not see it, and the second look by itself everywhere but at the curtain. "We are ready to go on to Stage 2."
+
+Ten scene records in five chapters, one paper with its card, 9,000 words in targets. New in the records and for G2: the outsides of the feet and the boots (49, 50); eleven turns (50); where the dead man lies (49, 52); the line about Mesilla scraped out of the fair copy (51); Hannah, by name (51); the words of West's paper (48).
+
+No locked page tells the reader of the boy in Japan (Q1c, checked).

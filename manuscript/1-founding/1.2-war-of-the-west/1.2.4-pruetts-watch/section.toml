@@ -1,12 +1,15 @@
-# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
-# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
+# Stubbed at Stage 2 (manuscript/PROCEDURE.md) from brief.md, which passed G1 on 31 December 2026
+# (11:12): five chapters, ten scenes; 9,000 words in targets.
+# The live question (PROCEDURE.md, Stage 1, item 8):
+# Two things lie across the road to Texas: five dead men at Mesilla, and a flag at Fort Craig. Can
+# they get the road open before the spring, and what will it cost them to have it?
 title = "Pruett's Watch"
 span = "Jan–Apr 1863"
 when = "1863-01/1863-04"
 voices = ["elias", "caleb", "silas"]
 pov_note = "Elias (the road south), Caleb, Silas *(enters, age 11)*"
-synopsis = ""
-turn = ""
-chapters = []
-plan = "CR-115 A11 to A16: the road to Texas; West's safe-conduct (document); the door; the watch; the name, with the washerwoman and the article on the line (the first plant of the shut Southern border); the mill again; Fort Craig. About 10,000 words. Silas's voice sheet has to be written first."
+synopsis = """Elias and Caleb ride nine hundred miles to San Antonio, to open the road to Texas and to take Henry Pruett's watch to his widow. She opens the door, and there is a boy of eleven behind her. That night Elias, who has learned that Caleb knew of him all along, asks whether there is anything else, and Caleb says no. On that word Elias tells Richmond that nobody gave an order at Mesilla, and the articles are signed. The boy sees that something is wrong with the way the watch was kept going, and can't tell what. Elias refuses him his name, for good reasons. In March, at the mill, Caleb tells Elias the order in its own words and isn't heard. In April Fort Craig comes out on fair terms, and its men are fed on the road past a village that has nothing to eat."""
+turn = """The road is open, and nobody who paid for it was asked."""
+chapters = ["the-road-to-texas", "the-door", "the-watch", "the-articles", "terms"]
+plan = "CR-115 A11 to A16, as brief.md has them."
 plan_source = "CR-114 to CR-117 (author, 29 December 2026)"
