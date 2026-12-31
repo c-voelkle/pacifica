@@ -149,7 +149,7 @@ Caleb has 4,400 words, Silas 3,200 and Elias 1,300. Scenes have been running 15 
 - *Elias in the doorway,* who doesn't know what to do with his hands. "Is that why he came?" Caleb says that he'd better ask his mother. That tells him.
 - *The road-book, last.* The same hand and the same waters, and only the top line is different. Caleb's sheet has a mouse hole in it, and in the book the boy can read him the well that the mouse ate. "So he told you about the mill." "He did." **"That was good of him," says the boy.** The chapter ends there.
 
-**7. The table (new, Q2).** Caleb's eyes, 600 words, and one question. It is not a conference. A room in San Antonio, about the middle of February: Colonel Reily for Richmond, General Magruder for the district, Elias, Caleb, a clerk.
+**7. The table (new, Q2).** Caleb's eyes, 600 words, and one question. It is not a conference. A room in San Antonio, about the middle of February: Colonel Reily for Richmond, General Magruder for the district, Elias, Caleb, a clerk. *(Author, 31 December 2026, 12:58: Magruder is out of the room. He has signed at Houston, and isn't named.)*
 
 - *Why it is here.* Without it the section's outer story happens in a newspaper. And it is where Caleb's "No" does its first work in the world.
 - *Reily* wants the road and is in a hurry, since his brigade is going to Louisiana. He is no fool. He commanded some of those men. Before he puts his name beside the Republic's he'd like to know what he is to tell five families, one of which lives four streets off. Was it an order?
@@ -333,7 +333,7 @@ All approved as recommended (author, 31 December 2026, 11:12).
 
 ## 10. For the section's canon amendment
 
-If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and `CR-117` A1); what the widow knew (Q4; amends A12); the caps (Q5; amends A13); who is told of the greeting (Q6; L744); the washerwoman's son (Q7; amends A14); the table, and what the two governments agreed to forget (Q2; adds to `CR-061` C8 and L713); the miller's son (Q10; amends A15); the road in Elias's eyes, and West's paper between the mill and the fire (Q1b; amends A11); the peach borers taken out of the shop and given a scene of Caleb's (amends A13); the question about the report asked at the mill, although `CR-115-R1` has the plaza replace it (scene 1).
+If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and `CR-117` A1); what the widow knew (Q4; amends A12); the caps (Q5; amends A13); who is told of the greeting (Q6; L744); the washerwoman's son (Q7; amends A14); the table, and what the two governments agreed to forget, with Magruder's signature sent from Houston (Q2; adds to `CR-061` C8 and L713); the miller's son (Q10; amends A15); the road in Elias's eyes, and West's paper between the mill and the fire (Q1b; amends A11); the peach borers taken out of the shop and given a scene of Caleb's (amends A13); the question about the report asked at the mill, although `CR-115-R1` has the plaza replace it (scene 1).
 
 ## 11. For Stage 3
 

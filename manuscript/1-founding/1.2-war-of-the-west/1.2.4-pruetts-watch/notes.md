@@ -21,7 +21,7 @@
 
 Silas's voice approved (author, 11:53) with three limits: one house rule to a page, "because" only where the reader could not see it, and the second look by itself everywhere but at the curtain. "We are ready to go on to Stage 2."
 
-Ten scene records in five chapters, one paper with its card, 9,000 words in targets. New in the records and for G2: the outsides of the feet, seen by Caleb (49), and the boots, found by the boy (50); the count of turns (50); where the dead man lies (49, 52); the line about Mesilla scraped out of the fair copy (51); Hannah, by name (51); half of the order said over at the mill (52); the words of West's paper (48).
+Ten scene records in five chapters, one paper with its card, 9,000 words in targets. New in the records and for G2: the outsides of the feet, seen by Caleb (49), and the boots, found by the boy (50); the count of turns (50); where the dead man lies (49, 52); the line about Mesilla scraped out of the fair copy (51); the washerwoman, by name (51); half of the order said over at the mill (52); the words of West's paper (48).
 
 No locked page tells the reader of the boy in Japan (Q1c, checked).
 
@@ -50,3 +50,10 @@ Four points, all taken: Elias's reason at the oven is one that a clever man woul
 **Not taken:** the unfinished scrape in the dirt that would be the boy's. It explains too much, and it asks why he stopped.
 
 **More for Stage 3:** the week in which the ditches were cleaned (the city council gave such orders in February and March; UTSA archaeological report 161, search extract); the Main Plaza in 1863; where the headquarters was; whether people were sold at the depot in the war, as a marker says; what the town drank for coffee.
+
+## G2 (author, 31 December 2026, 12:58)
+
+Asked whether G2 is passed with all eleven points as recommended, the author changed two and left the rest, which is read as **G2 passed**:
+- *The washerwoman* can't be Hannah: that is Elias's mother (`CR-108` D-31). She is **Dorcas**.
+- *Magruder* is cut from the table. He has signed at Houston.
+- *The journeyman* goes. Nobody but the boy, Caleb and Elias is in the shop; at most "a neighbor comes in afternoons" (he suggested mornings, but the scene is a morning).
