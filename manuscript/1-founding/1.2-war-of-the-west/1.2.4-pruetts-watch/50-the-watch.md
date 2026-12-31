@@ -57,9 +57,9 @@ Silas had never told anybody about the wagons. He did four more, and the only on
 
 He watched the trace as well. Mr. Vance's hands were too big for it, but he put both needles through the one hole and drew them up even. At the end of the row he looked at the back, where mostly people looked at the front.
 
-"Who showed you that?"
+"My father looks at the back," said Silas.
 
-"Your father did," said Mr. Vance. "In Mexico. He didn't think a great deal of how I did it."
+"I had it from him," said Mr. Vance. "In Mexico. He didn't think a great deal of how I did it."
 
 Silas waited. Next would be that his father was brave. They had been telling him that since September. They got quiet before they said it, and they looked at something over his head.
 
