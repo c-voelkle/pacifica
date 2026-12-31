@@ -26,3 +26,5 @@ Ten scene records in five chapters, one paper with its card, 9,000 words in targ
 No locked page tells the reader of the boy in Japan (Q1c, checked).
 
 **Fresh-context outline review** (31 December 2026): four must-fix and twelve should-fix points, all taken. The door is open a hand's breadth; three papers on the church door and not two; the line is scraped out before Reily signs; Caleb never said that there was no order; "the old man" kept for the end of 51; the road-book's entry on the line is of the fifties. Of its four choices: fourteen turns instead of eleven, the stance and the boots divided between the two chapters, only Reily laughs, and the question about the report kept and listed in the brief's §10.
+
+Reading copy for G2: https://claude.ai/artifact/LCiNEeyjUgfArcDYWqbNng
