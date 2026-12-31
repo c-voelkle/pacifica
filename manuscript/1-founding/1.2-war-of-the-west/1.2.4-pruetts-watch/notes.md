@@ -157,3 +157,4 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - *Two are not quite as he sent them.* The boots stay in 48, shortened: chapter 47 plants the lips and not the feet, so without this line the feet would have nothing nearer than chapter 5. The miller folds a finger and not a thumb, as his son did for him in chapter 42.
 - **For the author's one read:** the summary of 1.2.4 and the ledger through chapter 52.
 - **The canon amendment** is `CR-115-R2`, proposed; it is integrated on his word.
+- **Reading copy of the amendment, the summary and the new ledger rows:** https://claude.ai/artifact/1DB642M3Lg6aGasMRieUFc
