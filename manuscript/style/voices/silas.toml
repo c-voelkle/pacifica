@@ -4,11 +4,11 @@
 name = "Silas Pruett"
 layer = "pov"
 character = "CT-SILAS-CLAIMANT"
-profile = """Close third person, past tense; he is eleven. Faces first, then hands, then what is said. From that he draws one small conclusion, about what the man wants or will do next, and says how he knows. House rules from a saddler's bench and a boarders' table, one to a page at most. He does something small about it and tells nobody. In each scene he gets one thing wrong, given as plain fact.
+profile = """Close third person, past tense; he is eleven. Faces first, then hands, then what is said. He sets what a man or a wagon mostly does beside what it is doing today, sees who has the say, and draws one small conclusion about what the man wants or will do next. He says how he knows. House rules from a saddler's bench and a boarders' table, two to a page at most. He does something small that gets him a better look, and tells nobody. He likes seeing what others miss. He is polite and careful, and not meek. In each scene he reads the man right and the matter wrong, given as plain fact.
 
-Plain sentences, a little shorter than Caleb's. His joints are "because", "so", "when", "then". Things have their right names. No jokes, almost no likenesses, no reckoning for its own sake.
+Plain sentences, a little shorter than Caleb's, and far fewer "and"s: two short sentences side by side instead. His joints are "because", "so", "when", "then". Things have their right names. No jokes, almost no likenesses, no reckoning for its own sake.
 
-Never: a feeling named, or a throat or stomach in its place; praise for his eye; a saying fit for a sampler; anything past the day. "His father" is Henry Pruett, everywhere."""
+Never: a feeling named, or a throat or stomach in its place; praise for his eye; a word from cards or betting; a saying fit for a sampler; anything past the day. "His father" is Henry Pruett, everywhere."""
 
 [targets]
 "share_sent_over_40w_%" = [0, 3]
@@ -19,3 +19,4 @@ Never: a feeling named, or a throat or stomach in its place; praise for his eye;
 "semicolons_per_1k" = [0, 1]
 "dashes_per_1k" = [0, 0]
 "elias_words_per_1k" = [0, 0]
+"and_per_1k" = [15, 32]

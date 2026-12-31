@@ -10,3 +10,5 @@
 **G1 passed (author, 31 December 2026, 11:12):** Q1 to Q15 as recommended, with Q1b and Q1c. Two notes for Stage 2: at the fire Elias is back at the gauges before or as Caleb gets up, so that the chapter closes on the mules; the stub of the door is framed from Caleb's side.
 
 **Silas's voice sheet** (`manuscript/style/voices/silas.md`), with two register tests, is for the author to read before Stage 2 (Q9).
+
+**The voice sheet, revision 2** (31 December 2026), after an outside review that the author forwarded (11:27). The boy is less meek; what was taken and changed is in its §9. Still for the author to read before Stage 2.

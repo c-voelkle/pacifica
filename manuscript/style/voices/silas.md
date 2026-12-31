@@ -1,33 +1,41 @@
 # Silas Pruett at eleven: his voice
 
-The voice sheet for Silas Pruett (`CT-SILAS-CLAIMANT`) in the point-of-view layer, for section 1.2.4 (San Antonio, February 1863). He is born in December 1851, so he is eleven. The measured targets are in `silas.toml`. Built 31 December 2026 on `CR-115` A13 and A14 and on the brief of 1.2.4 (§1, §6; G1 the same day). **For the author to read.** The grown man of 1870 and after needs a sheet of his own, built on this one.
+The voice sheet for Silas Pruett (`CT-SILAS-CLAIMANT`) in the point-of-view layer, for section 1.2.4 (San Antonio, February 1863). He is born in December 1851, so he is eleven. The measured targets are in `silas.toml`. Revision 2, 31 December 2026, after an outside review that the author forwarded (11:27; §9). Built the same day on `CR-115` A13 and A14 and on the brief of 1.2.4 (§1, §6; G1 the same day). **For the author to read.** The grown man of 1870 and after needs a sheet of his own, built on this one.
 
 The test: a reader who has just spent a chapter with Caleb should know by the third sentence that this is somebody else. Those two are the hardest to tell apart. Both watch men, in plain words.
+
+**Where he is going, for whoever writes him:** the card player of `CR-105` A4, "smart as well as brave", who turns down the examinations as a tiger won't train for the circus (author, 5 December 2026). The boy is polite and he is careful. He isn't meek. None of this is ever said or hinted at on the page, and the narration has no word from cards or betting in it (`CR-105` A4b).
 
 ## 1. How his mind moves
 
 1. **Faces first, then hands, then what is said.** It comes in that order on the page, and the words come last because he trusts them least.
-2. **He draws the small conclusion,** about what the man wants or is going to do in the next five minutes. "He was going to ask for credit." It is never about what sort of man he is.
-3. **He goes by house rules.** He has them from the boarders' table and the bench. A man who had it laid it by his plate before he sat down. They are about paying, lying and leather, and there is one to a page at most. *If a rule would do for a sampler, it goes.*
-4. **He does something small about it.** He takes the butter round to the other side. He goes in and sweeps up.
-5. **He tells nobody.** Asked, he gives the least that is true. "A collar."
+2. **What a thing does mostly, and what it is doing today.** This is his own way of thinking, and nobody else in the book has it. "He ate one biscuit. On other days it was four." He knows the usual run of a boarder, a mule or a wagon, and he sees where today is off it. *Two or three to a page. Always a thing that he has seen for himself, and never the pattern "it wasn't this, it was that".*
+3. **Who has the say.** Who speaks first, whom the others look at before they answer, who is working hard at looking easy.
+4. **From that, one small conclusion,** about what the man wants or is going to do in the next five minutes. "He was going to ask for credit." It is never about what sort of man he is.
+5. **House rules.** He has them from the boarders' table and the bench. A man who had it laid it by his plate before he sat down. They are about paying, lying and leather, and there are two to a page at most. *If a rule would do for a sampler, it goes.*
+6. **He does something small, and it gets him a better look.** He takes the butter round to the side where he can see the hands. He says that he can do the stitch if somebody holds the mule. It is always a thing that a boy in a shop would do anyway.
+7. **He tells nobody.** Asked, he gives the least that is true. "A collar."
 
 ## 2. What he gets wrong
 
-One thing in each scene, and the reader can see it. His eyes are good, and he doesn't know enough. He sees that a reason isn't the real one, and then he picks a wrong one out of what he knows: boarders, bills, harness. The prose gives his guess as a plain fact and doesn't correct it.
+One thing in each scene, and the reader can see it. **He reads the man right and the matter wrong.** In this section he is never mistaken about a face: if he sees that a reason isn't the real one, it isn't. But he can only guess at the real one out of what he knows, which is boarders, bills and harness, so he makes it too small. The prose gives his guess as a plain fact and doesn't correct it. *(The faces that he can't read come later, at Jolo and in 1906, and belong to the grown man.)*
 
-## 3. What the page never says
+## 3. What he likes, and why he keeps quiet
 
-- **What he feels.** No word for it, and no throat, stomach or eyes in its place. If he minds a thing, he gets on with a job, and the page says what the job was.
-- **That he is observant.** Nobody praises him for it, and he doesn't think of it as a gift. He thinks that everybody can see it.
-- **That he hasn't told.** Once in a scene at the most.
-- **What comes after.** Nothing past the day.
+- **He likes it.** Most people miss things, and it pleases him that he doesn't. It shows in how long he looks. The page has no word for it, and nobody praises him for his eye.
+- **Wagons he'll show off about.** He tells Caleb what is in each one, and how he knows, because he wants him to see that he can.
+- **People he keeps to himself.** If you tell a man how you knew, he won't do it again. That is the reason with a boarder. *It is for whoever writes him, and he never says it or thinks it.*
+- **With the washerwoman it is another reason.** What he saw there is hers. The page gives neither reason, and only says what her hands did.
+- **With Caleb he forgets to be careful.** He likes him, and he laughs. If he is watching for an opening in that scene as well, the chapter is lost.
 
-He is neither the wounded orphan nor the child who talks like a wise adult. He is a boy with chores and a trade in the house, and he likes the trade.
+**What the page never says:** what he feels (no word for it, and no throat, stomach or eyes in its place; if he minds a thing he gets on with a job, and the page says what the job was); that he hasn't told, more than once in a scene; anything past the day.
+
+He is neither the wounded orphan nor the child who talks like a wise adult, and he isn't a small sharper either. He is a boy with chores and a trade in the house, and he likes the trade.
 
 ## 4. The sentence
 
 - **Plain, and a little shorter than Caleb's.** Eight to fourteen words, with now and then a longer one that follows somebody's hands.
+- **Few "and"s.** Caleb lays one thing beside the next with "and", about forty-five to a thousand words in his locked chapters. The boy has thirty-two at most. He puts two short sentences side by side, the usual thing and today's.
 - **His joints** are "because", "so", "when" and "then". He says how he knows. Caleb doesn't trouble to.
 - **Things have their right names:** hame, trace, collar pad, skiving knife. No explaining, and no lists of them.
 - **Figures are money, or how many.** He never works anything out for the pleasure of it, as Elias does.
@@ -37,18 +45,29 @@ He is neither the wounded orphan nor the child who talks like a wise adult. He i
 
 ## 5. How he speaks
 
-Little, and politely: "sir", "ma'am", "Mr. Vance". His questions are short and practical, and they go to the one thing that a grown man had hoped to get past. Could he see his face? Who's been winding it? He doesn't know that they are hard questions.
+Little, and politely: "sir", "ma'am", "Mr. Vance". His questions are short and practical, and they go to the one thing that a grown man had hoped to get past. **He knows that they are hard to answer.** He asks once, in an ordinary voice, and then he waits and looks. He may ask once more to have the fact exactly ("Every night?"). He doesn't argue or press.
+
+- *"Who's been winding it?"* He has thought about it all night, and he watches what the answer does.
+- *Could he see his face?* This one isn't put to see what Caleb does. He wants to know. It is his father.
 
 ## 6. The nearest voices
 
 | | They share | What keeps them apart |
 |---|---|---|
-| **Caleb** | men, watched; plain words | Caleb knows what he is looking at, finds it a little funny, and waits. The boy says how he knows, isn't joking, and gets something wrong |
+| **Caleb** | men, watched; plain words | Caleb knows what he is looking at, finds it a little funny, and waits. He puts things in a row. The boy sets today against other days, says how he knows, isn't joking, and gets the size of it wrong |
 | **Elias** | a quick mind; the way he stands | Elias looks at the ground and works out what it costs. The boy looks at a man and sees what he wants |
-| **Logan** | he says what will happen next | Logan hears a machine and sets to work on it. The boy sees a face, and keeps out of its way |
+| **Logan** | he says what will happen next | Logan hears a machine and sets to work on it. The boy sees a face, gets where he can see it better, and says nothing |
 | **Abigail** | the house, the table, the bill | She closes a thing with a verdict. He leaves it lying |
 
 **What he calls people:** *his father* is Henry Pruett, everywhere. *His mother.* *Mr. Vance* and *Mr. Thorne*; *the old man* once.
+
+**Books to have in one's ear, never on the page.** None is followed closely.
+
+- **Hemingway, "My Old Man."** The nearest. A jockey's boy, sharp about everything but the thing closest to his own father. That is chapter 50. *Leave* the slang and the hero-worship.
+- **Twain, *Huckleberry Finn*,** the chapters with the King and the Duke. A boy who sees through grown men and stays civil. *Leave* the dialect, the comedy and the river.
+- **Kipling, *Kim*.** He likes looking. *Leave* the high spirits, and any idea that he is in training for something.
+- **Portis, *True Grit*.** No awe of grown men. *Leave* the talk; the boy says a tenth as much.
+- **Yardley, *The Education of a Poker Player*** (already the author's model for the man, `CR-105` A4). What a man says he wants, beside how hard he works at not wanting it.
 
 ## 7. Register tests
 
@@ -56,43 +75,63 @@ Invented, to fix the voice on dull events. Not draft text, and none of it may go
 
 **In the street, November 1862**
 
-> A wagon had stopped in front of the shop, and two men got down. The older one had a long face and kept it turned away. The younger one was smiling before he was across the street. He had his thumbs in his belt, and the belt was new.
+> Two men got down from a wagon in front of the shop. The younger one was smiling before he was across the street, when most people waited until they were in the door.
 >
 > "Your pa in?" he said.
 >
 > "No, sir," said Silas. "Mr. Behrens does the work now. He's at his dinner."
 >
-> They only wanted a stitch in a collar, the young man said. It wouldn't take anybody five minutes. He said it loud enough for the whole street. The other one still hadn't looked round. He was leaning on the wagon with one hand behind him, flat against the side, where a new board had been nailed on over an old one. A man didn't lean like that to rest, because it hurt the wrist.
+> The young man looked round at the other one, who nodded. Then he said that they only wanted a stitch in a collar.
 >
-> Silas went and looked at the collar. It wanted a new pad, and that was an hour. He said that he could put a stitch in it if somebody would hold the mule. Nobody said anything about paying, so he didn't either. When they had gone round the corner he went in and swept up.
+> The other one hadn't come over. He was leaning on the wagon with one hand flat behind him, where a new board had been nailed on over an old one. A man didn't lean like that to rest, because it hurt the wrist.
+>
+> Silas looked at the collar. It wanted a new pad, and that was an hour. "I can put a stitch in it, sir," he said, "if somebody holds the mule."
+>
+> The mule was asleep, with the older man right beside its head. He didn't move, so the young one had to come round and hold it.
+>
+> Silas took his time over the stitch, because he could see the board from there. It was pine, when the rest of the wagon was oak. It had been cut short, and at one end some old paint showed, the tail of a big white letter. The hand moved along until it covered that too.
+>
+> They went off without asking what they owed. People with a collar to mend asked that first, so it wasn't the collar. They had wanted to know if his father was in, and they liked it that he wasn't. They owed him money.
 >
 > Mr. Behrens asked who it had been.
 >
 > "A collar," said Silas.
 
+*Right:* they are hiding the board, the older one has the say, and they are glad that his father is out. *Wrong:* it isn't a bill. The reader has seen the letter, and can think whose wagon it was.
+
 **At the table, a Saturday**
 
 > Mr. Teague came down with his hair wet. He had shaved, and cut himself under the ear, and he said good morning to everybody twice. He ate one biscuit. On other days it was four.
 >
-> Silas put the coffee by him. Mr. Teague had both hands on the edge of the table, and they moved a little apart and came back. When a man had it, he laid it by his plate before he sat down. Silas took the butter round to the far side, so as to be out of the way.
+> Silas put the coffee by him. Mr. Teague had both hands on the edge of the table, where they moved a little apart and came back. When a man had it, he laid it by his plate before he sat down. Silas took the butter round to the far side, where he could see the hands.
 >
 > "Mrs. Pruett," said Mr. Teague, "that is the best biscuit I've had in Texas."
 >
 > "It's Saturday, Mr. Teague," said his mother. She had her back to them.
 >
-> He said yes, ma'am, it was. There was a man at the depot who owed him eleven dollars, and he had this man's word that it would be Monday. She said that Monday would do. Then she turned round and gave him two more biscuits, and he ate them looking at the plate.
+> He said yes, ma'am, it was. There was a man at the depot who owed him eleven dollars, and he had this man's word that it would be Monday. She said that Monday would do. Then she turned round and gave him two more biscuits, so she believed him. He ate them looking at the plate.
 >
-> The man at the depot was real. Mr. Teague had said eleven, and when people made it up they said ten. His mother said afterward that there wasn't any such man, and would he bring the wood in.
+> His mother said afterward that there wasn't any such man, and would he bring the wood in.
+>
+> Silas brought the wood in. The man at the depot was real. Mr. Teague had said eleven, and when people made it up they said ten.
+
+*Right:* Mr. Teague hasn't got it, and the man at the depot is real. *Wrong:* why she gave him the biscuits.
 
 ## 8. Calibration
 
 Measured with `voice_check.py`'s own functions. The bands are provisional. They are set again on the first draft of chapter 50 and approved at the section's lock.
 
-| | words | mean | over 40 | under 8 |
-|---|---|---|---|---|
-| **Targets** (provisional) | | **9–14** | **0–3%** | **20–45%** |
-| In the street | 208 | 9.9 | 0% | 42.9% |
-| At the table | 211 | 11.7 | 0% | 44.4% |
-| Both | 419 | 10.7 | 0% | 43.6% |
+| | words | mean | over 40 | under 8 | "and" per 1,000 |
+|---|---|---|---|---|---|
+| **Targets** (provisional) | | **9–14** | **0–3%** | **20–45%** | **15–32** |
+| In the street | 283 | 10.9 | 0% | 34.6% | 14.1 |
+| At the table | 217 | 10.8 | 0% | 50.0% | 32.3 |
+| Both | 500 | 10.9 | 0% | 41.3% | 22.0 |
+| *Caleb, chapters 38 to 47, for comparison* | 14,728 | 11.6 | | 44.4% | 44.8 |
 
-Caleb's bands are 13 to 17 for the mean, but his last chapters ran at about 12. So length won't keep the two apart. What does is §1: the order that he sees in, and that he says how he knows.
+*Over two thousand words the short sentences would tire a reader if they came in rows. After two or three of them there is a longer one, on "because", "so" or "when".* The length of the sentence won't keep the two apart. The "and" will help, and so will §1.
+
+## 9. What was taken from the review
+
+- **Taken:** the boy made less meek throughout (§1.6, §3, §6); today set against other days as his own way of thinking (§1.2), with fewer "and"s, which Caleb's locked chapters bear out; who has the say (§1.3); right about the man and wrong about the matter (§2); he knows that the questions are hard (§5); the pleasure in it (§3); the reading list; both tests.
+- **Changed:** *why he tells nobody* is a note for the writer and not a thought of his, and it doesn't hold for the washerwoman. *"Lays a question on the table", "holds his card"* are put in plain words (`CR-105` A4b). *His question about the officer's face* isn't a test of Caleb. *"Never asks twice"* gives way to "Every night?" (`CR-115` A13). *"Always right"* holds for this section only, since canon has him misread men later. *In the first test* he doesn't leave it at having found the men out: he goes on to a wrong reason, as §2 asks.
