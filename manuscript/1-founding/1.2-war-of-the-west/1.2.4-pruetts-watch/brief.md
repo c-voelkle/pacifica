@@ -66,7 +66,7 @@ Two refusals stand side by side in chapter 51. The articles turn a runaway back 
 
 On paper this is a melodrama: a secret child, an old love at a door, a boy who overhears, a friend with something on his conscience. These rules bind Stage 2 and Stage 4.
 
-1. **The word *father* belongs to Henry Pruett.** When anybody says it aloud, it means him. Nobody says *my son*, *your son*, *his father* of Elias, or any word for a child born so. What Elias is to the boy goes by in a look, a way of standing, and "Is that why he came?"
+1. **The word *father* belongs to Henry Pruett.** When anybody says it aloud, it means him. Nobody says *my son*, *your son*, *his father* of Elias, or any word for a child born so. What Elias is to the boy goes by in a look, a way of standing, and "Why did he come?"
 2. **No tears, no speeches, no *how could you*.** Nobody goes back over 1851, not even Elias at the fire. The reader has I-2.
 3. **Every scene in San Antonio has work going on in it,** and the war comes in at the door or the window: a price, a wagon, a newspaper, a man who wants a bridle by Friday.
 4. **Caleb doesn't debate it with himself.** No rehearsed sentence, no wondering whether to tell. He thinks about water, mules and frozen ground. What he leaves unsaid shows once in each scene, in something he does: he gets up, he holds the horses, he turns his back to the fire.
@@ -146,7 +146,7 @@ Caleb has 4,400 words, Silas 3,200 and Elias 1,300. Scenes have been running 15 
 - *The box (changed, Q5).* The change request has a small box of coin go by, with four men walking beside it. Since chapter 44 the loan goes in goods. So it is caps, and the boy knows it because none of the four is smoking.
 - *Good morning (new, Q6).* The boy asks whether his father said anything. Caleb is the only man alive on this side of the desert who knows. "He was saying good morning," he says. "To the miller. The miller's deaf." The boy laughs, because that is him exactly. Then he says, "So nobody heard him." Caleb goes on with the trace.
 - *The watch.* "Who's been winding it?" The boy sees that there is something behind the answer, as he would see a man behind a curtain.
-- *Elias in the doorway,* who doesn't know what to do with his hands. "Is that why he came?" Caleb says that he'd better ask his mother. That tells him.
+- *Elias in the doorway,* who doesn't know what to do with his hands. "Why did he come?" Caleb says that he'd better ask his mother. That tells him. *(Changed from "Is that why he came?": author, 31 December 2026, 17:20.)*
 - *The road-book, last.* The same hand and the same waters, and only the top line is different. Caleb's sheet has a mouse hole in it, and in the book the boy can read him the well that the mouse ate. "So he told you about the mill." "He did." **"That was good of him," says the boy.** The chapter ends there.
 
 **7. The table (new, Q2).** Caleb's eyes, 600 words, and one question. It is not a conference. A room in San Antonio, about the middle of February: Colonel Reily for Richmond, General Magruder for the district, Elias, Caleb, a clerk. *(Author, 31 December 2026, 12:58: Magruder is out of the room. He has signed at Houston, and isn't named.)*

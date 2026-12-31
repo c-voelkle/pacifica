@@ -1,6 +1,6 @@
 +++
 dateline = "San Antonio · February 1863"
-synopsis = """In the morning Mr. Vance comes back by himself and mends a trace in the shop. Silas shows him that he can tell what is in the wagons, and hears the truth about his father, who prayed too long and was funny. He asks who has been winding the watch. Then he gets down his father's road-book, and lays Mr. Vance's paper beside it."""
+synopsis = """In the morning Mr. Vance comes back by himself and mends a trace in the shop. Silas knows what is in a box that says something else, and hears the truth about his father, who prayed too long and was funny. He asks who has been winding the watch. Then he gets down his father's road-book, and lays Mr. Vance's paper beside it."""
 turn = """The boy sees that something is standing behind Mr. Vance, and thinks it was good of his father to have told him about the mill."""
 canon = ["CR-115", "CR-105", "CR-022"]
 mode = "pov"
@@ -13,49 +13,45 @@ where: the saddler's shop that was Henry Pruett's, San Antonio
 present: CT-SILAS-CLAIMANT, CT-CALEB, CT-ELIAS
 mentioned: CT-HENRY-PRUETT, CT-PASTOR-DAUGHTER, CT-EDWARD-EYRE
 turn: He asks who has been winding it, gets a true answer, and doesn't know what is wrong with it.
-synopsis: "Rifles," says Silas. Mr. Vance turns round to look. They ride long, and quiet. The next one is tools, because the mules lean. There is lint in the grease of every hub, and white dust over all of it. Then there is a small box in a big wagon, with four men walking beside it, and nobody walks beside cotton. CANNED GOODS, it says. Caps, says Silas. Mr. Vance wants to know how he can tell, and he says that none of them is smoking. Mr. Vance is mending a trace, and does it right. He says that Silas's father was particular about a pot, and prayed so long over it that it got cold, and made another man scour it with sand. People have been telling Silas since September that his father was brave. He laughs. Then he asks. His father gave that watch seven half-turns every night, because with a key the wrist has to let go and take hold again, and Silas wound it himself last night, and it took seven. "Who's been winding it?" "I have," says Mr. Vance. "Every night?" "It didn't seem right to let it stop." It is a true answer, and there is something standing behind it, like a man behind a curtain. Did his father say anything? He was saying good morning, says Mr. Vance. To the miller. The miller's deaf. That is him exactly. "So nobody heard him," says Silas, and Mr. Vance goes on with the trace. The other one comes to the door, with a message about Colonel Reily, and doesn't know what to do with his hands. His boots are worn down on the outsides. Silas's are too, and his mother has it out with him about once a month. When he has gone Silas looks from the door to Mr. Vance. "Is that why he came?" He had better ask his mother, says Mr. Vance. Silas gets the road-book down off the shelf. Mr. Vance has a paper with a mouse hole in it, and it is the same waters in the same hand, and Silas can read him the well that the mouse ate. Only the top line is different. In the book it is his father's writing, and on the paper it isn't. "So he told you about the mill." "He did." Silas looks at the two lines again. "That was good of him," he says.
+synopsis: "It says canned goods," says Mr. Vance. It's caps, says Silas. There is one small box in a big wagon, and four men walking beside it, and none of them is smoking. (One like it came open at the corner before Christmas.) The next one has a cover on, and he doesn't know. Mr. Vance is mending a trace, and does it right. He says that Silas's father was particular about a pot, and prayed so long over it that it got cold, and made another man scour it with sand. People have been telling Silas since September that his father was brave. He laughs. Then he asks. His father gave that watch seven half-turns every night, because with a key the wrist has to let go and take hold again, and Silas wound it himself last night, and it took seven. "Who's been winding it?" "I have," says Mr. Vance. "Every night?" "It didn't seem right to let it stop." It is a true answer, and there is something standing behind it, like a man behind a curtain. Did his father say anything? He was saying good morning, says Mr. Vance. To the miller. The miller's deaf. That is him exactly. "So nobody heard him," says Silas, and Mr. Vance goes on with the trace. The other one comes to the door, with a message about Colonel Reily, and doesn't know what to do with his hands. He is standing on the outsides of his feet, and Silas's mother is always after Silas to quit that. Silas puts his flat. When he has gone he asks Mr. Vance, "Why did he come?" He had better ask his mother, says Mr. Vance. Silas gets the road-book down off the shelf. Mr. Vance has a paper with a mouse hole in it, and it is the same waters in the same hand, and Silas can read him the well that the mouse ate. Only the top line is different. In the book it is his father's writing, and on the paper it isn't. "So he told you about the mill." "He did." Silas looks at the two lines again. "That was good of him," he says.
 reveals: character: a boy who reads men, and what he does with what he can't read
-build: Enters on "Rifles." Particulars: the box that nobody smokes beside; seven half turns of a key; the outsides of two pairs of boots; the paper laid on the open book. Stops on "That was good of him." *Leaves open* what is behind the curtain.
-unsaid: that his father was killed by the man who is mending the trace; and what the man in the doorway is to him, past "Is that why he came?"
+build: Enters on "It says canned goods." Particulars: the box that nobody smokes beside; seven half turns of a key; two people standing on the outsides of their feet; the paper laid on the open book. Stops on "That was good of him." *Leaves open* what is behind the curtain.
+unsaid: that his father was killed by the man who is mending the trace; and what the man in the doorway is to him
 weight: set-piece
 target: 2000
 plants: the-road-book
 pays-off: pruett-watch
-note: *One box lies, and only one* (author, 31 December 2026, 13:10): the caps, marked CANNED GOODS. Rifles and tools are told by how they ride. Not peaches. He trusts words last, and he doesn't remark on it. *The word* half-turns *or the half twist of the key has to be on the page.* CR-115 A13; Q5, Q6; `style/voices/silas.md`. *The order of things is fixed* (brief §2): wagons, trace, father, watch, good morning, doorway, road-book. *The sheet's limits bind it (author, 31 December 2026, 11:53):* two or three house rules in the scene and never two on a page; "because" only where the reader couldn't see it; the man behind the curtain is the one place where the wordless thing is said, and at the road-book there is only the second look. He likes Mr. Vance, and laughs, and isn't watching for an opening. *The reader's first page of him* has to say in passing who he is and whose shop it is. *Nobody else is in the shop, and nobody is named* (author, 12:58). If the reader has to know how the work gets done, it is half a clause: a neighbor comes in afternoons. *No peaches here* (the author's forwarded review, 12:46): they are kept for Caleb, in the next chapter. *Seven half turns (new; the number is reckoned, `research.md` §2):* a watch of that kind runs about thirty hours on four or five full turns of the key (author, 12:27), and the hand lets go and takes hold again at each half. Count what the wrist does, and say so. Caleb didn't know how many it took (chapter 43). A watch that had been let stop since July would have taken more. It makes the question an observation and not a guess. *What his mother told him* that evening is in the-name, in a sentence. "The old man" isn't used here: it is kept for the end of chapter 51. Mr. Thorne has two lines at the most, and Silas answers "Yes, sir". He never thinks a word for him. The mouse's well is the one short of Tucson (chapter 42), and the top line on Caleb's paper is in Caleb's ink. No tears, and no hand on a shoulder. Stage 3: the wagons, the caps, the bench, a trace and its mending; what a road-book was; the exact number of turns, and the motion, for a key-wound watch of the 1840s, from a watchmaker's source.
+note: **Fewer catches (author, 31 December 2026, 17:20):** one thing read in the street, one thing remembered (the half-turns), one hunch, one likeness. He isn't a detective. No rifles, no tools, no rule about liars, no counting of the wax, no boot leather; and there is a wagon that he can't tell. What follows is older where it differs. *One box lies, and only one* (author, 31 December 2026, 13:10): the caps, marked CANNED GOODS. Rifles and tools are told by how they ride. Not peaches. He trusts words last, and he doesn't remark on it. *The word* half-turns *or the half twist of the key has to be on the page.* CR-115 A13; Q5, Q6; `style/voices/silas.md`. *The order of things is fixed* (brief §2): wagons, trace, father, watch, good morning, doorway, road-book. *The sheet's limits bind it (author, 31 December 2026, 11:53):* two or three house rules in the scene and never two on a page; "because" only where the reader couldn't see it; the man behind the curtain is the one place where the wordless thing is said, and at the road-book there is only the second look. He likes Mr. Vance, and laughs, and isn't watching for an opening. *The reader's first page of him* has to say in passing who he is and whose shop it is. *Nobody else is in the shop, and nobody is named* (author, 12:58). If the reader has to know how the work gets done, it is half a clause: a neighbor comes in afternoons. *No peaches here* (the author's forwarded review, 12:46): they are kept for Caleb, in the next chapter. *Seven half turns (new; the number is reckoned, `research.md` §2):* a watch of that kind runs about thirty hours on four or five full turns of the key (author, 12:27), and the hand lets go and takes hold again at each half. Count what the wrist does, and say so. Caleb didn't know how many it took (chapter 43). A watch that had been let stop since July would have taken more. It makes the question an observation and not a guess. *What his mother told him* that evening is in the-name, in a sentence. "The old man" isn't used here: it is kept for the end of chapter 51. Mr. Thorne has two lines at the most, and Silas answers "Yes, sir". He never thinks a word for him. The mouse's well is the one short of Tucson (chapter 42), and the top line on Caleb's paper is in Caleb's ink. No tears, and no hand on a shoulder. Stage 3: the wagons, the caps, the bench, a trace and its mending; what a road-book was; the exact number of turns, and the motion, for a key-wound watch of the 1840s, from a watchmaker's source.
 status: drafted
 -->
 
-"Rifles," said Silas.
+"It says canned goods," said Mr. Vance.
 
-Mr. Vance looked round. He had a trace held in the clamp between his knees, with a needle in each hand, and he kept them still while the wagon went by.
+"Yes, sir," said Silas. "It's caps. For the rifles."
+
+It was a big wagon, with six mules to it, and it had the one small box in the middle of the bed. Four men were walking alongside, two and two. Mr. Vance had a trace held in the clamp between his knees, with a needle in each hand, and he kept them still while he looked.
 
 "How do you know?"
 
-"They're long, and they don't rattle."
-
-The doors of his father's shop stood open on the street, because the light was better. It was cotton that went down that road, to the Rio Grande and Matamoros, and other things that came back up it. All of the wagons had lint in the grease of their hubs. The white dust came in with them and got on the leather, so Silas had to wipe everything down before school. This morning he had been let off school, but he had wiped it down anyway.
-
-Mr. Vance had come by himself. When people came about his father they took the good stool and held their hats. Mr. Vance had looked along the wall, where the work was hanging, and taken down a trace that had been there since Monday, because the neighbor who helped them only came in afternoons. Then he asked where the wax was.
-
-"What's this one?" he said.
-
-"Tools. Picks, I guess, or shovels. It doesn't look like much, but the mules are leaning."
-
-The one behind that was a big wagon, with six mules to it, and it had one small box in the middle of the bed. Four men were walking alongside, two and two. Nobody walked beside cotton. CANNED GOODS, it said on the box.
-
-"Those are caps," said Silas. "For the rifles."
-
-"It says canned goods."
-
-"Yes, sir. None of them's smoking."
+"None of them's smoking."
 
 Mr. Vance went on looking until the last man was round the corner by the wheelwright's.
 
 "I'd have gone right up and asked them for a light," he said.
 
-Silas had never told anybody about the wagons. He did four more, and the only one that he missed was a load of chairs.
+One like it had come open at that corner before Christmas, and everybody on the street had picked up caps until dinner. Silas didn't mention that.
 
-He watched the trace as well. Mr. Vance's hands were too big for it, but he put both needles through the one hole and drew them up even. At the end of the row he looked at the back, where mostly people looked at the front.
+The doors of his father's shop stood open, because the light was better. It was cotton that went down that road, to the Rio Grande and Matamoros, and other things that came back up it. All of the wagons had lint in the grease of their hubs. The white dust came in with them and got on the leather, so Silas had to wipe everything down before school. This morning he had been let off school, but he had wiped it down anyway.
+
+Mr. Vance had come by himself. When people came about his father they took the good stool and held their hats. Mr. Vance had looked along the wall, where the work was hanging, and taken down a trace that had been there since Monday, because the neighbor who helped them only came in afternoons. Then he asked where the wax was.
+
+"What's that one?" he said.
+
+It had a cover on it, and was tied down all the way round.
+
+"I don't know, sir," said Silas.
+
+He was watching the trace. Mr. Vance's hands were too big for it, but he put both needles through the one hole and drew them up even. At the end of the row he looked at the back, where mostly people looked at the front.
 
 "My father always looked at the back," said Silas.
 
@@ -89,7 +85,7 @@ Mr. Vance had just picked up the trace. He put the needles through, and drew the
 
 "It didn't seem right to let it stop," said Mr. Vance.
 
-Silas looked at him. He wasn't lying. When boarders lied they looked right at you, to see how it was going, and Mr. Vance was looking at the trace. But there was something standing in back of it. It was like a man behind a curtain. The curtain hung straight, and he couldn't make out what it was.
+Silas looked at him. It was a good answer. But there was something standing in back of it, like a man behind a curtain. The curtain hung straight, and he couldn't make out what it was.
 
 He straightened the awls.
 
@@ -101,7 +97,7 @@ That was his father exactly. He said it to everybody. He said it to people clear
 
 "So nobody heard him," he said.
 
-Mr. Vance took a new thread to wax it. Mostly he gave it three pulls. This time he did it seven or eight.
+Mr. Vance took a new thread, and began to wax it.
 
 "Caleb," said somebody.
 
@@ -111,7 +107,7 @@ It was the other one, Mr. Thorne. He had stopped in the doorway. He looked like 
 
 "All right," said Mr. Vance.
 
-Mr. Thorne didn't go. He looked at the collars, and the bench, and the shelf over it. He had on good boots. The heels were nearly new, but they were gone on the outsides already. He was standing that way now. Silas's mother had it out with Silas about that around once a month, because of what it did to the leather. His father's used to go at the toe.
+Mr. Thorne didn't go. He looked at the collars, and the bench, and the shelf over it. He was standing on the outsides of his feet. Silas's mother was always after Silas to quit that, because of what it did to the leather.
 
 Silas put his feet flat.
 
@@ -119,11 +115,9 @@ Silas put his feet flat.
 
 "Yes, sir," said Silas.
 
-Mr. Thorne put on his hat and went off up the street. It was the wrong way for the hotel.
+Mr. Thorne put on his hat and went off up the street. Silas watched him as far as the wheelwright's.
 
-Silas watched him as far as the wheelwright's.
-
-"Is that why he came?"
+"Why did he come?" he said.
 
 Mr. Vance made the thread fast, and cut it, and rubbed the place down with his thumb.
 

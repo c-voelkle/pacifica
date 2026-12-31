@@ -16,6 +16,8 @@ The test: a reader who has just spent a chapter with Caleb should know by the th
 6. **He does something small, and it gets him a better look.** He takes the butter round to the side where he can see the hands. He says that he can do the stitch if somebody holds the mule. It is always a thing that a boy in a shop would do anyway.
 7. **He tells nobody.** Asked, he gives the least that is true. "A collar."
 
+8. **Not all of it at once** (author, 31 December 2026, 17:20, on chapter 50, where he came out as a detective). One sharp catch to a scene, and it should be something that he has had a chance to learn. There is something else that he can't tell. The habits above are for choosing from, and not for stacking.
+
 ## 2. What he gets wrong
 
 One thing in each scene, and the reader can see it. **He reads the man right and the matter wrong.** In this section he is never mistaken about a face: if he sees that a reason isn't the real one, it isn't. But he can only guess at the real one out of what he knows, which is boarders, bills and harness, so he makes it too small. The prose gives his guess as a plain fact and doesn't correct it. 
