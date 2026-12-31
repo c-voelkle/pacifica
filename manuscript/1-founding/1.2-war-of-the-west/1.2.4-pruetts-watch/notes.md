@@ -21,6 +21,8 @@
 
 Silas's voice approved (author, 11:53) with three limits: one house rule to a page, "because" only where the reader could not see it, and the second look by itself everywhere but at the curtain. "We are ready to go on to Stage 2."
 
-Ten scene records in five chapters, one paper with its card, 9,000 words in targets. New in the records and for G2: the outsides of the feet and the boots (49, 50); eleven turns (50); where the dead man lies (49, 52); the line about Mesilla scraped out of the fair copy (51); Hannah, by name (51); the words of West's paper (48).
+Ten scene records in five chapters, one paper with its card, 9,000 words in targets. New in the records and for G2: the outsides of the feet, seen by Caleb (49), and the boots, found by the boy (50); fourteen turns (50); where the dead man lies (49, 52); the line about Mesilla scraped out of the fair copy (51); Hannah, by name (51); half of the order said over at the mill (52); the words of West's paper (48).
 
 No locked page tells the reader of the boy in Japan (Q1c, checked).
+
+**Fresh-context outline review** (31 December 2026): four must-fix and twelve should-fix points, all taken. The door is open a hand's breadth; three papers on the church door and not two; the line is scraped out before Reily signs; Caleb never said that there was no order; "the old man" kept for the end of 51; the road-book's entry on the line is of the fifties. Of its four choices: fourteen turns instead of eleven, the stance and the boots divided between the two chapters, only Reily laughs, and the question about the report kept and listed in the brief's §10.

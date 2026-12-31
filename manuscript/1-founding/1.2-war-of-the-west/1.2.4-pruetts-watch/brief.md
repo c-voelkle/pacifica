@@ -333,7 +333,7 @@ All approved as recommended (author, 31 December 2026, 11:12).
 
 ## 10. For the section's canon amendment
 
-If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and `CR-117` A1); what the widow knew (Q4; amends A12); the caps (Q5; amends A13); who is told of the greeting (Q6; L744); the washerwoman's son (Q7; amends A14); the table, and what the two governments agreed to forget (Q2; adds to `CR-061` C8 and L713); the miller's son (Q10; amends A15); the road in Elias's eyes, and West's paper between the mill and the fire (Q1b; amends A11).
+If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and `CR-117` A1); what the widow knew (Q4; amends A12); the caps (Q5; amends A13); who is told of the greeting (Q6; L744); the washerwoman's son (Q7; amends A14); the table, and what the two governments agreed to forget (Q2; adds to `CR-061` C8 and L713); the miller's son (Q10; amends A15); the road in Elias's eyes, and West's paper between the mill and the fire (Q1b; amends A11); the question about the report asked at the mill, although `CR-115-R1` has the plaza replace it (scene 1).
 
 ## 11. For Stage 3
 

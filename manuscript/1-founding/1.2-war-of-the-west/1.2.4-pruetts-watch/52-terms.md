@@ -1,6 +1,6 @@
 +++
 dateline = "Mesilla and Fort Craig · March – April 1863"
-synopsis = """At the mill Elias paces off the ground and asks what Eyre can have been thinking of. He gets the order in its own words, and nods, and rides home to his vote. In April Fort Craig has eaten its horses. Caleb gives its garrison bread and good terms, and rides north beside them past the village whose corn it was."""
+synopsis = """At the mill Elias paces off the ground and asks what Eyre can have been thinking of. He gets the order in its own words, and nods, and rides home to his vote. In April Fort Craig has eaten its horses. Caleb gives its garrison bread and good terms, and rides north beside them past the village whose wheat it was."""
 turn = """The road to Texas is open, and Caleb rides up it past the people who paid for it."""
 canon = ["CR-115", "CR-115-R1", "CR-114", "CR-061"]
 mode = "pov"
@@ -26,7 +26,7 @@ status: stub
 § fort-craig · caleb · 1863-04
 <!--
 where: Fort Craig, and the river road north to the village
-present: CT-CALEB, CT-EDWARD-CANBY, a cook of the column (cuts with a carpenter's square), a sergeant of dragoons (frostbite, long ago), the garrison marching out, the people along the wall
+present: CT-CALEB, CT-EDWARD-CANBY, a cook of the column (cuts with a carpenter's square), a sergeant of dragoons (frostbitten), the garrison marching out, the people along the wall
 mentioned: the owner of the wheat, the girl they call María
 turn: He starves out nine hundred and fifty men as decently as it can be done, and rides with them past the village.
 synopsis: "Smaller than that," says Caleb. The cook has the loaves on a plank at the gate of Fort Craig, and has been cutting them in half. A full loaf will kill a man in that state. They gave it to Caleb in small pieces at Paso del Norte, in 'forty-one, and he asked for more, and did not get it. The flag is still up, and nothing is signed. The garrison ate its horses in March. He can tell by the way that they walk how many weeks it has been. Canby comes out to him, thin and exact, with his coat brushed. He asks what the general gave for the Socorro wheat, and Caleb tells him. "I offered paper," says Canby. It is arms and colors, and nobody shot at, and rations to Fort Union, and Canby reads all of it. The flag comes down, and somebody folds it. So the road is open. They march out by companies. In the second there is an old sergeant of dragoons with one ear. He was a corporal at the Wichita village in 1834. Caleb takes his hat off. *There's the renegade!* The sergeant salutes the general, and looks past the man. Caleb rides north beside them for the first days. The column's wagons go along with the bread. They come to the village, and the people are out along the wall, with their hats on, and watch nine hundred and fifty soldiers go by eating. Half of the fields haven't been sown. There is smoke from two of the ovens. Caleb looks for the girl. The gate of the big house is open, and there's nobody in it.
