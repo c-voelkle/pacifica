@@ -395,3 +395,27 @@ person = "CT-BARBONCITO"
 when = "1862-12-28/1862-12-31"
 at = ["Santa Fe"]
 source = "CR-061 N2; 1.2.3 brief"
+
+[[pin]]
+person = "CT-ELIAS"
+when = "1863-02-05/1863-02-19"
+at = ["San Antonio"]
+source = "L744, L713; 1.2.4 research.md §1"
+
+[[pin]]
+person = "CT-CALEB"
+when = "1863-02-05/1863-02-19"
+at = ["San Antonio"]
+source = "L744, L713; 1.2.4 research.md §1"
+
+[[pin]]
+person = "CT-JAMES-REILY"
+when = "1863-02-06/1863-02-13"
+at = ["San Antonio"]
+source = "L713 (CR-061 C8). Canon governs. History: his regiment took the road for Louisiana on 10 February 1863 (OR I, 15)"
+
+[[pin]]
+person = "CT-EDWARD-CANBY"
+when = "1862-10/1863-04"
+at = ["Fort Craig", "Valverde"]
+source = "L698, L715 (CR-061). Canon governs. History: gone east in the fall of 1862"

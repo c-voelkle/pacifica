@@ -65,3 +65,5 @@ The scene numbers below are the Project document's (now chapters, see the table)
 ## Change after the lock: the Chronicler, 25 December 2026, 05:47
 
 In `roll-of-deeds` the companies read the roll aloud "to this day", not "in 1922"; in `carsons-letter` the accession card has "gone brown since". Both keep a reader from placing the Chronicler in the 1930s. `locked` keeps its date.
+
+**31 December 2026, 13:51, one change after the lock** (chapter 5, `the-jornada`; author). A plant for chapter 49, where Silas stands the same way: the boy walks on the outsides of his feet, and Caleb sees it with his head down.

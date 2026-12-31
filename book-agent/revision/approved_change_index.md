@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 133 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 134 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2349,6 +2349,22 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - A Diné reader for Barboncito's scene and the scout's word.
 - Whether María is the girl whom Barboncito lists.
 - Whether Logan Turner ever hears from Ericsson.
+
+### CR-115-R2 — Section 1.2.4, Pruett's Watch: the door, the "No", the articles and the fort (January–April 1863)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- The two orders on the church door in January 1863 (A1).
+- The "No" at San Antonio stands; the order at the mill was a right one, and no later page treats it as a crime (A6; L744).
+- Caleb tells Silas about the good morning; his mother tells him who Elias is (A7, A8; L744).
+- Reily asks whether it was an order; Elias says that there was none and keeps the officer's name; the line in the ninth article is scraped out (A9; L713).
+- The printed words of the article on the Texas line (A9; L713).
+- Eyre is put on the list for full colonel because Caleb asks (A13; L744).
+- Fort Craig keeps its rifles and its flag, and passes the village (A15; L715).
+- Elias, Silas and Kalanimoku stand on the outsides of their feet (A16).
+
+**Still open:**
+- What Dorcas's son does; no page says.
 
 ### Author-approved editorial safeguards
 

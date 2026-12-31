@@ -1,0 +1,24 @@
+# Chronicler cards for 1.2.4 (PROCEDURE.md, "Chronicler passages"). One paper, and no passage of his:
+# West's safe-conduct stands by itself (brief, section 8). Check: python3 tools/chronicler.py cards 1.2.4
+#
+# Written at Stage 2, 31 December 2026. The author decides the paper's printed words at G2.
+
+[card.a-safe-conduct]
+job = "epigraph"
+question = "What did the column do with a man who came in under a flag?"
+lens = "determining-factors"
+foil = ""
+docs = ["west-safe-conduct-1863"]
+background = []
+collision = ""
+linger = "All persons whatsoever."
+limit = "none needed: the paper stands alone"
+speculation = "none"
+already_dramatized = ["Eyre looked for a flag at the mill, and there wasn't one (chapter 43): not referred to"]
+silences = []
+frame = false
+stops_on = "West's name."
+hangs_on = "The paper."
+must_survive = ["he came in under a white flag", "he goes home under one", "West's name and the date, 18 January 1863"]
+exemplars = ["the-narrow-vote"]
+note = "L711. No word of the Chronicler's before it or after it."
