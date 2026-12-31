@@ -6201,7 +6201,26 @@ more_quotes = [
   "The amnesty becomes an article of the Rio Grande compact, and Carson the compact's broker in the Hispano towns.",
   "The captive article brings the compact's unwilling clause forward.",
 ]
-open = "Signed at Santa Fe in the spring of 1863. Its abolition clause is carried out by the ordinance of 1865–66 (C-1866-NM-ABOLITION)."
+open = "The Taos article, which also forbids asking who gave the order, was signed by Elias and Carson on 15 December 1862 (CR-115-R1). Signed at Santa Fe in the spring of 1863. Its abolition clause is carried out by the ordinance of 1865–66 (C-1866-NM-ABOLITION)."
+
+[[commitment]]
+id = "C-1862-TWO-ORDERS"
+name = "The two orders of 30 December 1862"
+kind = "law"
+parties = ["PAC", "NM", "NAVAJO"]
+from = 1862
+owes = [
+  { by = "PAC", to = "NAVAJO", what = "no party goes out from a place the column holds to take Navajo people; whoever goes, and whoever sent him, is tried" },
+  { by = "PAC", to = "NM", what = "no new debt holds anyone to his work after 1 January 1863" },
+]
+status = "APPROVED"
+cr = "CR-115-R1"
+section = 10
+quote = "On that day, 30 December, an order forbids any party to go out from a place that the column holds to take Navajo people; whoever goes is tried, and whoever sent him."
+more_quotes = [
+  "de la Guerra writes the order of 30 December 1862, by which no new debt holds anyone to his work after the first of January",
+]
+open = "Orders of the column's civil commissioner, signed by de la Guerra and Elias; confirmed by the compact of 1863. The children already in the houses, and the old debts, are untouched until the peace."
 
 [[commitment]]
 id = "C-1863-PUEBLOS"
@@ -6232,8 +6251,8 @@ owes = [
 status = "APPROVED"
 cr = "CR-061"
 section = 10
-quote = "The towns' slaving expeditions are forbidden, the Navajo raids stop, and at the beginning of May the agreement is signed at Cubero with de la Guerra."
-open = "Signed May 1863; replaced by the homeland treaty of 1865 (C-1863-NAVAJO) is not stated."
+quote = "The Navajo raids stop, and at the beginning of May the agreement is signed at Cubero with de la Guerra."
+open = "The towns' expeditions are forbidden by the order of 30 December 1862 (C-1862-TWO-ORDERS). Signed May 1863; replaced by the homeland treaty of 1865 (C-1863-NAVAJO) is not stated."
 
 [[commitment]]
 id = "C-1865-SANTA-RITA"
@@ -6319,11 +6338,11 @@ kind = "loan"
 parties = ["PAC", "CSA"]
 from = 1863
 owes = [
-  { by = "PAC", to = "CSA", what = "credit lent at interest for independence, spent in Europe" },
+  { by = "PAC", to = "CSA", what = "credit lent at interest for independence, drawn in goods and not in gold; what is bought in Europe is paid there" },
 ]
 conditions = [
   "it falls due if Richmond treats for reunion",
-  "the war advances end when both governments accept an armistice (published in the spring of 1862); they end with the armistice of 1865",
+  "the war advances end when both governments accept an armistice (printed in the act of 4 September 1862); they end with the armistice of 1865",
 ]
 status = "APPROVED"
 cr = "CR-068"
@@ -6335,7 +6354,7 @@ more_quotes = [
   "the credit is lent at interest so that the South is not conquered and the Pacific taken next",
   "Pacifica's war advances to Richmond end with the armistice, as it published in 1862.",
 ]
-open = "The credit runs from 1861–62; from = the printed terms of February 1863. Amount and interest are MODEL (CR-068). The offer to lend or stand surety on the customs for compensated emancipation when Richmond asks is an offer, not a term. The supply route is C-1863-MATAMOROS."
+open = "The credit runs from 1861–62; from = the printed terms of February 1863. Amount is MODEL (CR-068); five per cent (CR-115-R1; the widened credit was signed on 4 September 1862). The offer to lend or stand surety on the customs for compensated emancipation when Richmond asks is an offer, not a term. The supply route is C-1863-MATAMOROS."
 
 [[commitment]]
 id = "C-1862-COIN-BONDS"

@@ -163,3 +163,5 @@ All decisions and the words of the papers approved, with these catches worked in
 - **The canon amendment** is `CR-114-R1`, PROPOSED; it is integrated on his word.
 - **Open, not holding the lock:** a S'Klallam reader for the fish seller's lines and Kah Tai; whether Donohoe was in the city by 1850 (his firm was founded there late in 1849); the date and the paces of the yard at Tlatelolco (`CR-114` A4).
 - **Next:** 1.2.3, with the live-question rule on trial.
+
+**31 December 2026:** `CR-114-R1` (r2, after a fresh review) approved and integrated with `CR-115-R1` (author, 08:54). `D-4`, why Donohoe leaves in 1864, goes to the brief of 1.2.6.
