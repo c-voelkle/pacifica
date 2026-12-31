@@ -156,7 +156,7 @@ Silas could see Mr. Thorne. He was standing by the table with his hat in his han
 
 They were good reasons. He looked at her for the first one, and he looked at the onion for the others. When a man couldn't pay for a collar he gave you one reason. When he wasn't going to he had three.
 
-It was the boarders. Mr. Thorne had to do with governors, and he wouldn't want it known that she took in teamsters.
+So there was something else, and Silas figured that it was the boarders. Mr. Thorne had to do with governors. He wouldn't want anybody with his name carrying biscuits to teamsters.
 
 "You always did have it worked out, Eli," said his mother. She scraped the onion off into the pot.
 
