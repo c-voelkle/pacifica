@@ -20,8 +20,80 @@ unsaid: what he told Eyre, and that he can still say it
 weight: set-piece
 target: 1300
 note: CR-115 A12; CR-105 A9; L744; Q4. *Framed from Caleb's side of the step (author, G1):* he has kept her promise and she has to see that he has; he is asked "Were they yours?"; he is trying to get out "The evening before, I". What it does to Elias is only what Caleb can see. *The word* father *means Henry Pruett.* Nobody says *son*. She says "Silas" once, to have him fetch a chair or take his elbows off something. "Miss Merritt" slips out of Caleb once. The boy's question isn't clever: he wants to know. *The grave (new):* she would ask, and the answer is plain, back of the mill, with the other four, and Caleb filled in his end. He knows from the miller's son that Pruett was calling good morning, and he doesn't get to it here (Q6). *The feet (new):* the way of standing is all that Caleb has. The worn boots are the boy's to find, in the next chapter, and nothing here mentions them. The way he stands comes back at Honolulu in 1.2.5. *The key* is on its loop of tape (chapter 43): the boy will need it that night. *"Wipe your feet, Eli" (new; the author's forwarded review, 31 December 2026, 12:46):* she is the one person who isn't impressed by him, and it takes four words. Then "Were they yours, Mr. Vance?", with nothing between them. That is the only ease in the scene. She doesn't cry, and nobody goes back over 1851. The humor is there for a page, and goes. Two or three things of the town at most, and none of them explained: cut limestone, white dust, cotton on a fence, coffee made from something else. Stage 3: the house, its street, what was for dinner; the hour; Texas's paper to a widow.
-status: stub
+status: drafted
 -->
+
+Caleb knocked with his left hand, because he had the watch in the other.
+
+It was a white stone house, with a porch along the front of it, and a cedar fence, and some wagon going by had left a rag of cotton on the top rail. There was a card in the window about rooms. You could smell beans. Elias was behind him, in a clean shirt, which he had put on at the last creek, in back of the ambulance, and Caleb had not remarked on it. He had left off talking somewhere around the plaza.
+
+Somebody was coming, quickly, and then the door opened, and it was her.
+
+There was some gray in her hair, and she was thinner in the face, and she had a spoon with her. Her eyes were as blue as they had ever been, and they were on Caleb. She did not look past him, though she must have seen that there was another one. It was eleven years and a half since she had told him a thing over a gate, and he had said yes, ma'am, and gone on into town, and he knew what she was asking him now as well as if she had said it. He moved his head. It was not much. No.
+
+Then she looked at the other one.
+
+"Eli," she said.
+
+Elias did not say anything. He was looking behind her. There was a boy there in the passage, who had come to see who it was, with a harness buckle that he was turning over and over. He was going to be tall. He had stopped with his feet rolled out, so that he stood on the edges of them, and Caleb had only known one other person in his life who did that.
+
+He had been with Elias in front of two governors, and a court, and any number of generals, and Elias had always found something to say. Now he stood there holding his hat. His lips were moving, the least bit. They did that when he went down a column.
+
+"You'd better come in," said Mrs. Pruett. "Wipe your feet, Eli."
+
+There was a sack on the step. He wiped them, the one and then the other, and he was some time about it.
+
+"Were they yours, Mr. Vance?" she said.
+
+"Yes, ma'am," said Caleb.
+
+She nodded. She went ahead of them down the passage. "I had a paper from Austin that says he was lost on the retreat," she said, with her back to them, "and I had one of his teamsters on that porch with his arm in a sling, and he said it was a mill, and it was Californians. I've got nine for dinner. You'll have to tell me while I do this. Silas, get them a chair."
+
+The kitchen was at the back, and there was a window in it so deep that she kept her pans there. She had the table laid along both sides. The boy brought two chairs, and put them down where she pointed, and then he got up on the wood box himself, over against the wall, where he had the light behind him.
+
+"That's Mr. Vance," she told him, "and Mr. Thorne. They were in Mexico with your father."
+
+"Yes, sir," said the boy to the two of them. He had a good look at Elias, and then he saw what it was that Caleb was holding.
+
+Caleb put it on the table, by a plate. The key was with it, on its loop of tape. She did not pick it up. She put out one finger and laid the tape straight, and he saw that it was the same small hem that there was on the dish towel.
+
+"Where is he?"
+
+"In back of the mill, Miss Merritt," said Caleb. "With the other four. It's good ground. I filled in that end of it."
+
+She let that go by, what he had called her. "Did he have his coat on?"
+
+"Yes, ma'am. It was buttoned."
+
+She turned round to the stove, and did something with the spoon, and she turned back. She was waiting for him.
+
+He told her, and it did not take long. There had been some flour, that the column had bought and paid for, and it was stacked in front of the doors. Henry had come for it, before sunup, with four wagons, and he rode on up ahead of them by himself, and got down. He was holding a paper. It was all made out properly, there was even a cross on it where the man was to sign. There were some soldiers across the road. The officer had called to them to stop, and called again, but there were the wheels, and it was not likely that anybody heard. It was the first volley. "I wasn't there," he said. "I was four miles up the river. I came down after."
+
+She had listened to it standing up, with her hand on the back of a chair. Elias had his hat on his knees and was looking into it.
+
+"He'd want them to sign for it," she said.
+
+"Yes, ma'am."
+
+It was a good clean kitchen, and the beans were going, and outside a man was talking Spanish to an ox. She had asked him, and he had told her, and it was all so.
+
+"The evening before, I," said Caleb.
+
+"Could he see his face?" said the boy.
+
+They all looked at him. He was sitting just as he had been, with his heels against the wood box.
+
+"Whose face?" said Caleb.
+
+"The officer's. Could my father see it?"
+
+Caleb had to think. There would have been some gray by then, over the mountains, and Eyre would have been standing out in front of the others with his arm up. He had that long upper lip, and he would have shaved it.
+
+"Yes," he said. "It was getting light, and it was forty yards. He could."
+
+The boy thought that over. He did not say if it was what he had wanted to know.
+
+When Caleb looked round again she was at the stove. She had taken hold of the big pot by both its ears, and was moving it over to where it was not so hot.
 
 § the-hotel · caleb · 1863-02
 <!--
@@ -37,5 +109,29 @@ weight: set-piece
 target: 300
 plants: anything-else
 note: CR-115 A12, D-7; CR-114 A3; L744. The words "Is there anything else?" are kept for this place (author, 29 December 2026, 11:36). *Dry, and about being the last to be told,* and not about the boy: he has no word for him yet, and says none. Not the watch in his hands. No thought of Caleb's before the "No" or after it, and nothing in the narration that calls it anything. *The old church* is the Alamo, a quartermaster's depot in those years, next door to the hotel and not across from it; its name needn't be said, and nobody looks at it twice. The example of who else could have told him is the drafter's to choose; it must be cold and a little funny.
-status: stub
+status: drafted
 -->
+
+"How long?" said Elias.
+
+He was folding his coat.
+
+"Since July," said Caleb. "Of 'fifty-one."
+
+Elias got the one sleeve to lie, and then the other, and it slid, and he did it over. They had a room on the gallery, with the window open. The army had its wagons standing next door for the night, in front of the old church there, and the moon was on them. He put the coat on a chair and squared it with the edge.
+
+"Marcus tells me things," he said. "Sherman tells me things, he does it at the top of his voice. I suppose that Sister Lusk could have told me this one, if it had ever come into my head to ask Sister Lusk."
+
+He was perfectly quiet about it. You would have had to know him. Caleb had known him since he was seventeen, and he had never seen him as angry as that.
+
+"She asked me," said Caleb.
+
+"I can see that she asked you."
+
+Down in the taproom somebody laughed, and a chair went over. Caleb had got one boot off, and he had been going to do the other, and he was holding the bootjack.
+
+"Eleven years," said Elias. He moved the coat a quarter of an inch. "Is there anything else?"
+
+It was an iron one, made like a beetle, with a pair of horns to catch the heel. Somebody had painted eyes on it once, and there was only the one left.
+
+"No," said Caleb.
