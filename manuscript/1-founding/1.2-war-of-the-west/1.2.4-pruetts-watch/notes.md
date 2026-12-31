@@ -115,3 +115,5 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 **Chapter 51, the author's comment** (18:01): he didn't understand "It was the boarders." As a bare fact it didn't read as the boy's guess, or say what boarders have to do with a name. Now both are on the page.
 
 **Chapter 51, the author's edits** (18:04), merged from the reading copy: the scene opens on Reily with the pen in his hand, seen from Caleb's chair, and "What am I to tell five families?" is cut. *Raised with him:* "Some of those men were mine" now has nothing before it, and Mesilla isn't named in the scene.
+
+**Chapters 50 (r2) and 51 approved** (author, 31 December 2026, 18:16). In 51: "at Mesilla" in Reily's first line; "the news from Austin", so that nobody takes the cession for passed; and the article on the line in a treaty's own dry words, from the review that he sent. *One word changed from it:* "any person **found** upon the soil", and not "already upon", which would leave out everybody who crosses after February (`master_storyline` L713: whoever reaches it is free).

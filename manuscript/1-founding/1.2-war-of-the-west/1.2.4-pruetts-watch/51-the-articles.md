@@ -26,7 +26,7 @@ status: drafted
 
 Colonel Reily had the pen in his hand. From the chair by the window Caleb could see that it was dry. The articles were lying on the table in two copies, and Reily's own general had signed the both of them already, at Houston, and had not asked anything. Reily had mud on him to the knee. His regiment had marched on Tuesday without him, and he ought to have been three days down the road after it.
 
-"Some of those men were mine," he said. "There's one of the families lives four streets from here. I go by the gate."
+"Some of those men at Mesilla were mine," he said. "There's one of the families lives four streets from here. I go by the gate."
 
 Elias had been sitting with an arm over the back of his chair. He had talked very well all morning, about freight. He had talked well for a week, to everybody, and to Caleb he had been polite.
 
@@ -110,9 +110,9 @@ status: drafted
 
 She had one end of a sheet round the post of the well, and she was twisting the other. She belonged to the hotel, and did the washing. They were cleaning out the ditch behind it this week, so there was no water, and Silas's mother let her have the use of the yard. Her hands were blue round the nails from the indigo.
 
-He was on the chopping block with the newspaper. He wasn't much for reading, but it was that or the kindling. It was the piece about the new road, and it took up most of the front. He had read her the stages, and what they voted at Austin, and what cotton would pay. She said "Is that right" to those.
+He was on the chopping block with the newspaper. He wasn't much for reading, but it was that or the kindling. It was the piece about the new road, and it took up most of the front. He had read her the stages, and the news from Austin, and what cotton would pay. She said "Is that right" to those.
 
-"*No fugitive from service or labor shall be permitted to pass at the crossings of the Texas line,*" he read. "*But any such person as shall have reached the soil of the Republic is free, and shall not be given up.*"
+"*No person held to service or labor shall be permitted to pass at the crossings of the Texas line,*" he read. "*Nothing in these articles shall be construed to require the surrender of any person found upon the soil of the Republic, where no such service is known to the law.*"
 
 "That's the end of it?"
 
