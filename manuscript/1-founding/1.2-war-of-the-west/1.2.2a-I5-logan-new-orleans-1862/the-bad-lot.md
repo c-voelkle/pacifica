@@ -6,6 +6,7 @@ canon = ["CR-063", "CR-107"]
 mode = "pov"
 mode_note = "First person, the house form for interchapters: told from inside the time, no listener, no knowledge after 18 April 1862. Three days, straight ahead, in the simple past, with the present tense for general truths of the river and the shop (brief.md, section 4, r6). Nobody is quoted (logan.md)."
 draft = "r9"
+locked = 2026-12-29
 +++
 
 § the-bad-lot · logan · 1862-04

@@ -1,12 +1,14 @@
-# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
-# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
+# 1.2.2. Stubbed at Stage 2 (manuscript/PROCEDURE.md) from brief.md, which passed G1 on
+# 29 December 2026 (19:11): four chapters, nine scenes, 9,450 words in targets. The seven scenes of
+# the change requests are nine records here: the boat and the line at Ralston's are each cut in two
+# at their gap of a month.
 title = "The River's Mouth"
 span = "Oct 1861–May 1862"
 when = "1861-10/1862-05"
 voices = ["caleb", "elias"]
 pov_note = "Caleb, Elias"
-synopsis = ""
-turn = ""
-chapters = []
+synopsis = """The question from October is whether the Protectorship will be renewed in May, and everything that happens leans on it. Forty-three men are dead at Port Townsend, and the report goes to the legislatures. In December Elias writes privately to Lincoln, and Caleb takes a relief steamer from the people on a list to fetch the people he can see. In January the man who could have found the votes is buried, there is a run on Ralston's, and Marcus refuses a judge in his own name and tells his brother that there was some loss. In March the bankers keep their gold at home because they were asked. In May California votes, Honolulu has not, and Sherman looks for four Iowa regiments in the lists from Shiloh and cannot find them."""
+turn = """Everything goes as Elias reckoned, and each scene leaves one thing on the table that it cost."""
+chapters = ["the-letters", "the-boat", "high-water", "in-their-own-house"]
 plan = "Port Townsend and the letters (CR-114 A5); Baker's cutting; the boat (CR-114 A6); the funeral at Oakland, with Valentín's stone; the line at Ralston's; the narrow vote (Chronicler); sheet one (CR-116 A4 to A8). Caleb is in Oregon from October 1861 to February 1862."
 plan_source = "CR-114 to CR-117 (author, 29 December 2026)"

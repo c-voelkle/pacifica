@@ -330,3 +330,68 @@ person = "CT-WYLLIE"
 when = "1860-08/1861-07"
 at = ["Honolulu"]
 source = "Kuykendall, The Hawaiian Kingdom II (1953), pp. 65-66: answers the American commissioner at Honolulu, summer 1861; CR-075 D1.2: his estimate comes by the June steamer"
+
+# --- 1.2.2 The River's Mouth (Stage 3, 29 December 2026) ---------------------------------------
+
+[[pin]]
+person = "CT-CALEB"
+when = "1861-10/1862-01"
+not_at = ["Monterey", "San Francisco", "Oakland", "Sacramento"]
+source = "CR-114 D-2: lent to his brother's command in the Northwest from October 1861 to February 1862"
+
+[[pin]]
+person = "CT-ELIAS"
+when = "1862-01-16/1862-03-01"
+at = ["San Francisco", "Oakland"]
+source = "1.2.2 brief, G1 Q12: one stay, from the burial at Oakland to the steamer day of 1 March"
+
+[[pin]]
+person = "CT-ELIAS"
+when = "1862-05-02/1862-05-07"
+at = ["San Francisco"]
+source = "1.2.2 G2, the-narrow-vote: he signs the register of the Russ House on Friday, 2 May 1862"
+
+[[pin]]
+person = "CT-VALLEJO"
+when = "1862-05-03/1862-05-06"
+at = ["San Francisco"]
+source = "L738 (CR-075): he reads Baker's note to the assembly, which sits at the Merchants' Exchange"
+
+[[pin]]
+person = "CT-THOMAS-STARR-KING"
+when = "1862-01/1862-05"
+at = ["San Francisco"]
+source = "L738; San Francisco directories of 1862 and 1863: pastor of the Unitarian church on Stockton Street"
+
+# --- 1.2.3 The Wrong Hour (Stage 3, 30 December 2026) ------------------------------------------
+
+[[pin]]
+person = "CT-CALEB"
+when = "1862-07"
+at = ["Mesilla"]
+source = "L696 (CR-061, CR-115)"
+
+[[pin]]
+person = "CT-SHERMAN"
+when = "1862-09-01/1862-09-07"
+at = ["Monterey"]
+source = "CR-115 A6: he refuses the mission in the first week of September"
+
+[[pin]]
+person = "CT-CALEB"
+when = "1862-10"
+at = ["Valverde", "Jornada"]
+source = "L698; CR-061 C10"
+
+[[pin]]
+person = "CT-KIT-CARSON"
+when = "1862-12"
+at = ["Taos"]
+source = "L707 (CR-066 EB-23): a private man again since November"
+note = "Canon governs. History: in the field against the Mescalero from October 1862."
+
+[[pin]]
+person = "CT-BARBONCITO"
+when = "1862-12-28/1862-12-31"
+at = ["Santa Fe"]
+source = "CR-061 N2; 1.2.3 brief"

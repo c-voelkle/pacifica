@@ -6,6 +6,7 @@ canon = ["CR-063", "CR-107"]
 mode = "pov"
 mode_note = "First person, simple past, with the present for general truths of the shop. One night. Peyton is quoted and nobody else is (brief.md, section 5)."
 draft = "r4"
+locked = 2026-12-29
 +++
 
 § the-right-ones · logan · 1863-05-17

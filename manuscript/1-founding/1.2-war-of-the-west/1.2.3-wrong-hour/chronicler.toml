@@ -1,0 +1,51 @@
+# Chronicler cards for 1.2.3 (PROCEDURE.md, "Chronicler passages"). Two passages.
+# Check with: python3 tools/chronicler.py cards 1.2.3
+#
+# Written at Stage 2, 30 December 2026, from the brief's section 8 as decided at G1. The papers are in
+# archive/finding_aid.toml under "1.2.3"; the author decides them on the record sheet at G2.
+
+archive_slot = "the-resolution"   # the list of payments with Turner's name in it (brief, section 8)
+
+[card.the-resolution]
+job = "compression"
+question = "How much of its own war did the Council mean to give its general, and what did it tell him to leave alone?"
+lens = "competing-priorities"
+foil = "It sent him to conquer New Mexico."
+docs = ["southern-mission-payments-1862", "ship-island-order-july-1862", "hawaii-renewal-may-1862", "council-resolution-april-1862", "council-minutes-april-1862"]
+background = ["column-price-list-1862"]
+collision = "(For the drafter, not for the page.) Two papers of one government, a few weeks apart. The resolution says to treat with Richmond's men and not to fight them. The price list says that the column pays before it takes, so what it has paid for is its own. At a mill door, on one morning, nobody could keep both."
+linger = "The resolution's last clause."
+limit = "Whether anyone on the Council thought that the clause would be needed. The minutes do not discuss it."
+speculation = "none"
+already_dramatized = [
+  "Logan and the bad link (I-5): he is named once, as paid; what he did is not told again",
+  "the steamer and the judge (chapters 39 and 40): one clause",
+  "California's vote (chapter 41): not mentioned",
+]
+silences = []
+frame = false
+stops_on = "The resolution's own words: with the forces of Richmond to treat, and not to fight."
+hangs_on = "L. Turner's name, misspelled, in a column of payments."
+must_survive = ["the line below New Orleans held, and Turner was paid", "the Council voted while it thought that the Texans still had Santa Fe, and they were already beaten and coming back down the river", "no Union army in the Gulf; its men went to Virginia", "Honolulu renewed, once the army had obeyed the judge about the steamer", "New Mexico is the one place where the Union can still keep the Republic and Richmond apart, and a road there cannot be blockaded", "four reasons, numbered: the road, the Gila, the season, Texas's claim", "Sherman: nobody in the valley has asked, and it is his alone; Hawaii votes for the column", "treat with Richmond's men, and do not fight them"]
+exemplars = ["the-narrow-vote"]
+note = "L694, L696, L740, L670; CR-061 C0a; CR-115 A3.1. He knows that two papers on Mesilla were sealed in 1864 (CR-114 A7), and says nothing of them here. Of the Neutral Belt: *there*, never *our*. Sherman's objection gets its full weight, and so does the Council's reason."
+
+[card.the-drawer]
+job = "compression"
+question = "Why was the paper still in the drawer?"
+lens = "before-and-after"
+foil = "He had not made up his mind."
+docs = ["lincoln-draft-july-1862"]
+background = ["cabinet-recollection-1866"]
+collision = ""
+linger = "The word *victory*."
+limit = "none needed in eighty words"
+speculation = "none"
+already_dramatized = ["Elias on why it cannot be done before the spring (the scene before): not referred to"]
+silences = []
+frame = false
+stops_on = "That it was waiting for a victory."
+hangs_on = "A paper put back in a drawer."
+must_survive = ["it frees the slaves of the States in rebellion at the new year", "it was read to the cabinet on 22 July 1862", "it is waiting for a victory"]
+exemplars = ["the-narrow-vote"]
+note = "Short form. CR-068 B8; G1 Q9."

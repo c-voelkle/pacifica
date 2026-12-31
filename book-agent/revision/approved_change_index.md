@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 131 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 133 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2311,6 +2311,44 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 - D-11: whether Elias reads the Mobile figures in a chapter of his own.
 - Peyton's age.
 - Logan's businesses and fate after the war.
+
+### CR-114-R1 — Section 1.2.2, The River's Mouth: the boat, the list, the counter and the sheet (October 1861–May 1862)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Port Townsend's losses (A1; L668).
+- The steamer, the farms down to Champoeg and the part of the list that Caleb read (A2, A3; L670).
+- Baker's cutting reaches Elias only in December 1861 (A4; L654; amends CR-068 B3).
+- The run ends with three stacks at four o'clock, and the gold comes back in the morning (A5; L684; amends CR-069 P9).
+- The nine boxes, the unsigned decree and Donohoe's condition (A5; L684; amends CR-069 P10).
+- California renews on 6 May 1862, thirty-nine to thirty-five, and Elias's slip breaks the seal of June (A7; L738).
+- Logan is sent because of what Sherman feared, and Ericsson does not forgive it (A10; L516).
+
+**Still open:**
+- D-4: why Donohoe leaves in 1864; for the brief of 1.2.6.
+- The senate's margin of May 1862.
+- A S'Klallam reader for the fish seller's lines.
+- Whether Donohoe was in San Francisco by 1850.
+
+### CR-115-R1 — Section 1.2.3, The Wrong Hour: the mill, the four words, the article and the order (April–December 1862)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- Caleb's words to Eyre, and that he had been told of the Texan's wagons (A1; L696).
+- The volley: two hails, the sacks, the rifles coming up, and nobody fired before Eyre (A2; L696).
+- Pruett was calling good morning to the deaf miller; Caleb and the son know it (A3; L696).
+- The Council's four reasons (A7; L696).
+- Who gave the word? Asked on 4 September, not answered in October, asked again on 30 December 1862 (A8, A9, A16; L734).
+- The credit of 4 September 1862 is drawn in goods at five per cent (A11; L734).
+- The Taos article also forbids asking who gave the order (A15; L707).
+- Two orders of 30 December 1862: no raids, and no new debt holds anyone to his work (A16; L709, L711).
+- The Republic's soldiers wear dark green wool, a slouch hat and the eight-pointed star on the button (A17).
+
+**Still open:**
+- D-2: what Elias sees in the village in January 1863; for the brief of 1.2.4.
+- A Diné reader for Barboncito's scene and the scout's word.
+- Whether María is the girl whom Barboncito lists.
+- Whether Logan Turner ever hears from Ericsson.
 
 ### Author-approved editorial safeguards
 
