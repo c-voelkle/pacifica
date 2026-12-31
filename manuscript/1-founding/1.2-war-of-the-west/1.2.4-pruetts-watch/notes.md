@@ -57,3 +57,7 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - *The washerwoman* can't be Hannah: that is Elias's mother (`CR-108` D-31). She is **Dorcas**.
 - *Magruder* is cut from the table. He has signed at Houston.
 - *The journeyman* goes. Nobody but the boy, Caleb and Elias is in the shop; at most "a neighbor comes in afternoons" (he suggested mornings, but the scene is a morning).
+
+## Stage 3 (31 December 2026)
+
+`research.md`, from the author's library and the web; four pins in `whereabouts.toml`. Four questions for him before drafting (`research.md` §4): the lying crates, seven half turns, the table a week after the door, Lincoln out of the gauges. The records already have them as recommended.
