@@ -49,7 +49,7 @@ There was not a person at the table who needed it in English. Barboncito thought
 
 So they went all the way. There was a girl of four. There were two brothers, and they had been sold apart. There was a girl who was twelve when they took her, out of the corn, in the canyon, four years ago, and she had a child now. She was at Albuquerque, in a house with a long porch and two walnut trees. Caleb knew it. He had shaken hands with the man at eleven o'clock.
 
-Elias had been making a list of the houses. He was quick at it, he had them in two columns. He wrote that one down, and looked at it. Then he turned the sheet over, and began on something else.
+Elias had been making a list of the houses. He was quick at it, he had them in two columns. His lips moved when he went down them. He wrote that one down, and looked at it. Then he turned the sheet over, and began on something else.
 
 "It is a girl," said the man. "Her mother is dead. Her mother's sister asks for her. She was six, and she will be nine. She was getting wood. They sold her at Abiquiu, to somebody from the river. He has no house for that one."
 

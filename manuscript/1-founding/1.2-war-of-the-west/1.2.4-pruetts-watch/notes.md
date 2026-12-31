@@ -84,7 +84,7 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 
 **G3 passed; chapter 48 approved** (author, 31 December 2026, 13:47). Chapter 49 is with him; chapter 50 begun on his word.
 
-**Chapter 49, the author's comment** (13:50): was the way he stands planted earlier? Only in 48. The recap is cut from 49 (the feet, and the lips on a column), and two plants are proposed to him in locked chapters 5 and 47. *Waiting for his yes.*
+**Chapter 49, the author's comment** (13:50): was the way he stands planted earlier? Only in 48. The recap is cut from 49 (the feet, and the lips on a column), and two plants are proposed to him in locked chapters 5 and 47. He said yes (13:51), and both are in.
 
 **Chapter 50, r1** (31 December 2026): drafted, and read by three fresh readers. https://claude.ai/artifact/6nN1KRczKHawCvmYMu3WX2
 - *Taken:* "a true thing about his father" cut, since Caleb had told him one the day before; the rent rule, which by its own terms made Caleb a liar; the curtain untangled; the new heels told once; Mr. Thorne's face; three waxings made into the usual and today; whose shop it is; the letter given its years, since the last line leans on it.
