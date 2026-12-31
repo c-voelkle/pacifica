@@ -1,6 +1,6 @@
 # Silas Pruett at eleven: his voice
 
-The voice sheet for Silas Pruett (`CT-SILAS-CLAIMANT`) in the point-of-view layer, for section 1.2.4 (San Antonio, February 1863). He is born in December 1851, so he is eleven. The measured targets are in `silas.toml`. Revision 3, 31 December 2026, after an outside review that the author forwarded (11:27; §9) and Hemingway's "My Old Man", which he sent (11:34). Built the same day on `CR-115` A13 and A14 and on the brief of 1.2.4 (§1, §6; G1 the same day). **For the author to read.** The grown man of 1870 and after needs a sheet of his own, built on this one.
+The voice sheet for Silas Pruett (`CT-SILAS-CLAIMANT`) in the point-of-view layer, for section 1.2.4 (San Antonio, February 1863). He is born in December 1851, so he is eleven. The measured targets are in `silas.toml`. Revision 4, 31 December 2026, after the author's ear tests (11:41), after an outside review that the author forwarded (11:27; §9) and Hemingway's "My Old Man", which he sent (11:34). Built the same day on `CR-115` A13 and A14 and on the brief of 1.2.4 (§1, §6; G1 the same day). **For the author to read.** The grown man of 1870 and after needs a sheet of his own, built on this one.
 
 The test: a reader who has just spent a chapter with Caleb should know by the third sentence that this is somebody else. Those two are the hardest to tell apart. Both watch men, in plain words.
 
@@ -21,6 +21,11 @@ The test: a reader who has just spent a chapter with Caleb should know by the th
 One thing in each scene, and the reader can see it. **He reads the man right and the matter wrong.** In this section he is never mistaken about a face: if he sees that a reason isn't the real one, it isn't. But he can only guess at the real one out of what he knows, which is boarders, bills and harness, so he makes it too small. The prose gives his guess as a plain fact and doesn't correct it. 
 
 **And where he likes somebody, he stops one man short** (after "My Old Man", which the author sent, 31 December 2026, 11:34). Joe Butler knows that the race was crooked. He puts it on the jockey, and goes no further, though his father has the winnings in his pocket. The boy in chapter 50 does the same. He sees that there is something behind Caleb's answer. He never asks himself what it has to do with Caleb.
+
+**So there are two ways for him to miss a thing** (author's ear, 31 December 2026, 11:41: "inchoate, nonverbal intelligence").
+
+- *With people who are nothing to him* he has an answer at once, and it is the wrong one. They owed him money. It's the boarders.
+- *Where it comes near him,* with his mother, his father or Caleb, he has no answer. He knows that something is there before he has a word for it, and the page has none either. He looks at the thing a second time. **Mostly the second look is all there is.** Once in the section it is said outright, and that is the man behind a curtain. He puts it away and goes on with what he was doing.
 
 *(The faces that he can't read come later, at Jolo and in 1906, and belong to the grown man.)*
 
@@ -126,6 +131,18 @@ Invented, to fix the voice on dull events. Not draft text, and none of it may go
 
 *Right:* Mr. Teague hasn't got it, and the man at the depot is real. *Wrong:* why she gave him the biscuits.
 
+**The peg** *(the author chose this ending of three, 31 December 2026, 11:41)*
+
+> There were new boots on his chair on Monday. They were Mr. Krause's make, with the double sole. His mother said that they were overdue.
+>
+> When he brought the wood in, the peg by the back door was empty. Her saddle mostly hung there. He asked if it wanted mending, because he could do that. She said that she had lent it to Mrs. Krause.
+>
+> "She's got a saddle," said Silas.
+>
+> "Then she's got two," said his mother. "Do those pinch?"
+>
+> He said that they didn't. He looked at the peg again. There was something about it, and he couldn't make out what.
+
 ## 8. Calibration
 
 Measured with `voice_check.py`'s own functions. The bands are provisional. They are set again on the first draft of chapter 50 and approved at the section's lock.
@@ -139,6 +156,8 @@ Measured with `voice_check.py`'s own functions. The bands are provisional. They 
 | *Caleb, chapters 38 to 47, for comparison* | 14,728 | 11.6 | | 44.4% | 44.8 |
 
 *Over two thousand words the short sentences would tire a reader if they came in rows. After two or three of them there is a longer one, on "because", "so" or "when".* The length of the sentence won't keep the two apart. The "and" will help, and so will §1.
+
+**By ear (31 December 2026, 11:41).** One mule sale in three voices, unmarked: Caleb, Silas, and a Silas who is too knowing. The author told all three apart. What makes the third one wrong is that he has general rules about people ("always", "nobody ever"), sums a man up, and is pleased with himself for keeping quiet.
 
 ## 9. What was taken from the review
 
