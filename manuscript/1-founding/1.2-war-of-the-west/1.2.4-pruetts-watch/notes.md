@@ -4,3 +4,5 @@
 - Reading copy r1: https://claude.ai/artifact/PzYm4JAiZPqYnYPmPhd6Xy
 
 **31 December 2026, 10:54:** first outside review of the brief, forwarded by the author. Revision 2: seven guardrails against melodrama, the hidden spine (*on good grounds*), about 9,000 words. The table stays as a question, cut to 600. What was not taken is in the brief, §12.
+
+**31 December 2026, 11:06:** second outside review, forwarded by the author. Revision 3: chapter 48 in Elias's eyes, the fire as its own scene at the end of it, a stiff parting at the mill, the washerwoman asks for the line, Silas walks in late and guesses wrong. New: Q1c, the boy in Japan.

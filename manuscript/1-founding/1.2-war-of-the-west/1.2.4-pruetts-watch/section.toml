@@ -3,8 +3,8 @@
 title = "Pruett's Watch"
 span = "Jan–Apr 1863"
 when = "1863-01/1863-04"
-voices = ["caleb", "silas"]
-pov_note = "Caleb, Silas *(enters, age 11)*"
+voices = ["elias", "caleb", "silas"]
+pov_note = "Elias (the road south), Caleb, Silas *(enters, age 11)*"
 synopsis = ""
 turn = ""
 chapters = []

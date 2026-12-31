@@ -1,10 +1,10 @@
 # 1.2.4 Pruett's Watch: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, revision 2 (31 December 2026), **for G1**, after an outside review that the author forwarded (10:54). §12 says what was taken and what was not. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L744`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
+Stage 1 of `manuscript/PROCEDURE.md`, revision 3 (31 December 2026), **for G1**, after two outside reviews that the author forwarded (10:54 and 11:06). §12 says what was taken and what was not. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L744`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
 
 **Already decided (author, 29 to 31 December 2026):** the scenes, their eyes and their substance (`CR-115` A11 to A16, `D-1`, `D-5` to `D-9`, `D-11`, `D-14`, `D-15`); Caleb's case against himself (`CR-114` A3); the end of chapter 47, which settles that they go together and why it isn't a letter.
 
-**Span:** the first days of January to the middle of April 1863. **POV:** Caleb, and for the first time Silas, who is eleven. No Chronicler. **Length:** about 9,000 words in five chapters (the reader's 48 to 52). **Seams:** before it, chapter 47 stops in the plaza at Santa Fe on "We'll take it to her. The both of us." After it, I-6 opens at Vicksburg in May 1863, on the night that half an army marches out.
+**Span:** the first days of January to the middle of April 1863. **POV:** Elias on the road south, then Caleb, and for the first time Silas, who is eleven. No Chronicler. **Length:** about 9,000 words in five chapters (the reader's 48 to 52). **Seams:** before it, chapter 47 stops in the plaza at Santa Fe on "We'll take it to her. The both of us." After it, I-6 opens at Vicksburg in May 1863, on the night that half an army marches out.
 
 ## 1. The live question
 
@@ -32,23 +32,25 @@ The column was sent for a road to Richmond that no navy can blockade (chapter 42
 
 ### What each scene does to the question
 
-*Closes* means that what the scene opened on is settled by its last line. The rule allows four of the nine, and this plan has three.
+*Closes* means that what the scene opened on is settled by its last line. The rule allows five of the ten, and this plan has three.
 
 | | Scene | What it does to the question | What it costs, or what presses | What is still open when it ends | Closes? |
 |---|---|---|---|---|---|
-| 1 | The road south | They ride along it. It goes under the guns of one fort and past one mill | Caleb has two things to say, and nine hundred miles to say them in | he hasn't said either | no |
-| 2 | A safe-conduct | The other end of the road is kept open by a man who honors a flag | — | — (a document, 150 words) | **yes** |
-| 3 | The door | The first dead man has a widow, and she has a boy | what Elias sees behind her | "The evening before, I," | no |
-| 4 | The hotel | The man who has to sign for the Republic has had the ground go from under him, and he has one more question about Mesilla | how long he has known | "Is there anything else?" "No." | no |
-| 5 | The watch | What the road carries goes by a shop door, and an eleven-year-old can read it | who has been winding it | what is standing behind the old man | no |
-| 6 | The table *(new)* | Texas will sign, if somebody accounts for Mesilla. Elias does, on Caleb's word | He tells them that there was no order. Caleb is in the room | the resolution at Austin; the other thing | **yes** (the articles) |
-| 7 | The name | The road is signed, and here is one thing that Elias won't sign | a line in it is read aloud to a woman whom it concerns | what the boy will do with it | no |
-| 8 | The mill again | They open it from the west, and part on it | the order, word for word, and he doesn't hear it | the fort | no |
-| 9 | Fort Craig | The flag comes down, and the road is open | how it was opened | whom they march past | **yes** (the fort) |
+| 1 | The road south | They ride along it. It goes under the guns of one fort and past one mill | the owner's name on the compact; a flag that he gives until April | "It'll be there when we come back" | no |
+| 2 | A safe-conduct | The other end of the road is kept open by a man who honors a flag | — | — (a document, 100 words) | **yes** |
+| 3 | The fire | They are nearly there, and he is happy | whom he is going to see | he hopes that she had children, and Caleb gets up | no |
+| 4 | The door | The first dead man has a widow, and she has a boy | what Elias sees behind her | "The evening before, I," | no |
+| 5 | The hotel | The man who has to sign for the Republic has had the ground go from under him, and he has one more question about Mesilla | how long he has known | "Is there anything else?" "No." | no |
+| 6 | The watch | What the road carries goes by a shop door, and an eleven-year-old can read it | who has been winding it | what is standing behind the old man | no |
+| 7 | The table *(new)* | Texas will sign, if somebody accounts for Mesilla. Elias does, on Caleb's word | He tells them that there was no order. Caleb is in the room | the resolution at Austin; the other thing | **yes** (the articles) |
+| 8 | The name | The road is signed, and here is one thing that Elias won't sign | a line in it is read aloud to a woman whom it concerns | what the boy will do with it | no |
+| 9 | The mill again | They open it from the west, and part on it | the order, word for word, and he doesn't hear it | the fort | no |
+| 10 | Fort Craig | The flag comes down, and the road is open | how it was opened | whom they march past | **yes** (the fort) |
 
 ### The undertow: is there anything else?
 
 The mine laid at Mesilla goes off here, and nobody hears it. Caleb has two things to say. One was Abigail's to tell, and the door tells it for him. The other is his own.
+- On the road Elias sees everything that Caleb does about it, and reads all of it kindly and wrong.
 - He begins to say it once, and a boy's question stops him. He is asked for it outright, and says no. Then he sits by while Elias builds on that answer.
 - *It gets harder by the hour, and then they have left.* The reader ought to want him to say it at every turn, and to see each time why he doesn't.
 - The boy is the only one who notices that anything is there.
@@ -65,7 +67,7 @@ Two refusals stand side by side in chapter 51. The articles turn a runaway back 
 On paper this is a melodrama: a secret child, an old love at a door, a boy who overhears, a friend with something on his conscience. These rules bind Stage 2 and Stage 4.
 
 1. **The word *father* belongs to Henry Pruett.** When anybody says it aloud, it means him. Nobody says *my son*, *your son*, *his father* of Elias, or any word for a child born so. What Elias is to the boy goes by in a look, a way of standing, and "Is that why he came?"
-2. **No tears, no speeches, no *how could you*.** Nobody goes back over 1851. The reader has I-2.
+2. **No tears, no speeches, no *how could you*.** Nobody goes back over 1851, not even Elias at the fire. The reader has I-2.
 3. **Every scene in San Antonio has work going on in it,** and the war comes in at the door or the window: a price, a wagon, a newspaper, a man who wants a bridle by Friday.
 4. **Caleb doesn't debate it with himself.** No rehearsed sentence, no wondering whether to tell. He thinks about water, mules and frozen ground. What he leaves unsaid shows once in each scene, in something he does: he gets up, he holds the horses, he turns his back to the fire.
 5. **The watch is a watch.** He winds it at night, because he can't stand it stopped. It lies on a table. The boy asks who has been winding it, and in the last scene there he says that he has one. No ticking in a silence, nothing about time, and no scene closes on it.
@@ -82,7 +84,7 @@ On paper this is a melodrama: a secret child, an old love at a door, a boy who o
 
 | Pair | From | To |
 |---|---|---|
-| **Caleb and Elias** | The easiest month they have had in ten years | A parting at a mill, on good terms, over something that only one of them knows |
+| **Caleb and Elias** | The easiest month they have had in ten years | A parting at a mill, a little stiff, over something that only one of them knows |
 | **Abigail and Elias** | A question under a lamp that he neither refused nor answered (the walk home, 1851) | "You always did have it worked out, Eli" |
 | **Abigail and Caleb** | "Yes, ma'am," at a gate | He kept that promise, and he has another thing that he doesn't tell her |
 | **Silas and Henry Pruett** | A father who was lost on a retreat | A father who was saying good morning |
@@ -95,30 +97,37 @@ On paper this is a melodrama: a secret child, an old love at a door, a boy who o
 
 | Ch. | Scenes (eyes, date, ~words) | Words | It ends on |
 |---|---|---|---|
-| **48. The Road to Texas** | The road south (Caleb, January, 1,000) · A safe-conduct (document, 18 January, 100) | 1,100 | a man who came in under a flag goes home under one |
+| **48. The Road to Texas** | The road south (Elias, January, 900) · A safe-conduct (document, 18 January, 100) · The fire (Elias, end of January, 400) | 1,400 | Caleb gets up to see to the mules |
 | **49. The Door** | The door (Caleb, San Antonio, early February, 1,300) · The hotel (Caleb, the same night, 300) | 1,600 | "No" |
 | **50. The Watch** | The watch (Silas, the next morning, 2,000) | 2,000 | "That was good of him" |
-| **51. The Articles** | The table (Caleb, about two weeks later, 600) · The name (Silas, the same week, 1,300) | 1,900 | the old man looks back |
-| **52. Terms** | The mill again (Caleb, late March, 700) · Fort Craig (Caleb, April, 1,600) | 2,300 | the people along the wall |
-| | **Total** | **8,900** | |
+| **51. The Articles** | The table (Caleb, about two weeks later, 600) · The name (Silas, the same week, 1,200) | 1,800 | the old man looks back |
+| **52. Terms** | The mill again (Caleb, late March, 600) · Fort Craig (Caleb, April, 1,600) | 2,200 | the people along the wall |
+| | **Total** | **9,000** | |
 
-Caleb has 5,500 words and Silas 3,300. Scenes have been running 15 to 35 per cent over, so the finished section may come to 11,000 or 12,000.
+Caleb has 4,400 words, Silas 3,200 and Elias 1,300. Scenes have been running 15 to 35 per cent over, so the finished section may come to 11,000 or 12,000.
 
 ### Scene by scene: what the change requests don't yet settle
 
-**1. The road south.** `CR-115` A11 governs, as `CR-115-R1` amends it. Short. Four stops on one road, joined in the prose, with no break: the village, the fort, the mill, a fire in Texas. Between them it is water, mules and frozen ground.
+**1. The road south (now in Elias's eyes, Q1b).** `CR-115` A11 governs its substance, as `CR-115-R1` amends it. Three stops, joined in the prose: the village, the fort, the mill. Between them it is ground, water and sums, and good company.
 
-- *The village (new, Q3).* The order against the raids is up under the price list, and both have Elias's name at the foot. He gets down to read it, and is pleased. Then he looks across at the big house. "Is that the one?" It is. The owner is already coming out with both hands held out, and his name is wanted in the spring. Elias lets himself be embraced, and won't come in. There is smoke from the big house, and from nowhere else.
-- *The fort (new here, two or three sentences).* Elias takes the glass, counts what horses he can see, and works it out: April.
-- *The mill.* "It'll be there when we come back."
-- *The fire.* Elias has been happy for three weeks, and it's good company. He hopes that she had children, since she wanted them so. He says it to the fire. Caleb gets up to see to the mules.
-- *Why it was not in the report.* Elias asks once. Caleb says that the Texans had him down as lost on the retreat, and that he was theirs to report. It is true.
-- He winds the watch with his back to the fire. Elias takes it for piety.
+- *The village (new, Q3).* The order against the raids is up under the price list, and both have his name at the foot. He gets down to read it, and is pleased. Then he looks across at the big house. "Is that the one?" It is. The owner is already coming out with both hands held out, and his name is wanted in the spring. Elias lets himself be embraced, and won't come in. There is smoke from the big house, and from nowhere else. Caleb is holding the horses and looking at the ovens.
+- *The fort (new here, two or three sentences).* He takes the glass, counts what horses he can see, and works it out: April.
+- *The mill.* He asks which one it was. Caleb points with his chin. And why was Pruett not in the report? The Texans had him down as lost on the retreat, and he was theirs to report. It is true, and it's enough for Elias. He would like to see the place. "It'll be there when we come back."
+- *What he sees and misreads.* One thing at each stop, set down plainly. He is a good observer and a contented one, so he has a kind reason ready each time. The page never hints that he ought to look again.
 
-**2. A safe-conduct.** Joseph West's paper for Mangas Coloradas, in West's words, with its date and no frame around it: that this man came in under a flag, and is to be let pass home under it by all persons whatsoever (L711). The reader has just left Caleb at the fire, and before that has seen a man shot who carried no flag. *Nobody points at it.* It pays `flag-rule`.
+**2. A safe-conduct.** Joseph West's paper for Mangas Coloradas, in West's words, with its date (18 January) and no frame around it: that this man came in under a flag, and is to be let pass home under it by all persons whatsoever (L711). It stands between the mill and the fire, which is where its date falls. The reader has just left the place where a man was shot who carried no flag. *Nobody points at it.* It pays `flag-rule`.
 
-**3. The door.** `CR-115` A12, `CR-105` A9 and L744 govern.
+**3. The fire (its own scene, Elias).** The last night or two before San Antonio.
 
+- He has been happy for three weeks. It is the longest that they have had together in ten years.
+- *What he expects of her* is a scolding. She is the one person left who knew him before he was anything. That is as far back as it goes.
+- Caleb winds the watch with his back to the fire. Elias takes it for piety.
+- He says that he hopes she had children, since she wanted them so. He says it to the fire. Caleb gets up to see to the mules. They have been seen to. **The chapter ends there.**
+- *What the page must not hide (new, Q1c).* He has a son himself, whom he has never seen and has told nobody about: the boy in Japan (canon; since 1859). A close scene in which he talks of children and it doesn't cross his mind would be a cheat. So he drops the subject one sentence sooner than he would drop any other, and goes back to rail gauges. The prose gives no reason. *Stage 2 checks what the locked pages have already let the reader know.*
+
+**4. The door.** `CR-115` A12, `CR-105` A9 and L744 govern.
+
+- *From here on Elias is seen from outside,* to the end of the section. The reader has just been in his head, in the best of spirits, and now can't get in.
 - *She opens it and looks at Caleb first.* It is a question, eleven years old. He moves his head a little, no. Then she looks at the other one, and says "Eli".
 - *Behind her stands a boy with Elias's build.* The page doesn't say *son*. Elias says nothing at all, and Caleb has never seen that before.
 - *What she knows already (new, Q4).* Thirty of Henry's men came home to that town in September. She has the paper that says he was lost on the retreat, and she has had one of his teamsters on her porch with his arm in a sling. So she knows that it was at a mill, and that it was Californians. "Were they yours, Mr. Vance?" "Yes, ma'am."
@@ -126,12 +135,12 @@ Caleb has 5,500 words and Silas 3,300. Scenes have been running 15 to 35 per cen
 - *What Caleb gives her* is what Eyre told him: the paper in his hand, out in front of the wagons, one volley. He begins on the next thing. "The evening before, I," and the boy asks whether his father could see the officer's face. At that distance he could.
 - By the time he has answered it she is on her feet, seeing to the stove. The scene ends on that.
 
-**4. The hotel.** The same night, under its own § line. Elias is angrier than Caleb has ever seen him, and very quiet. It is dry, and it is about being the last to be told. Eleven years. He doesn't say a word about the boy himself. "She asked me," says Caleb. Elias can see that. Then: "Is there anything else?"
+**5. The hotel.** The same night, under its own § line. Elias is angrier than Caleb has ever seen him, and very quiet. It is dry, and it is about being the last to be told. Eleven years. He doesn't say a word about the boy himself. "She asked me," says Caleb. Elias can see that. Then: "Is there anything else?"
 
 - *A beat before he answers.* There is something in his hands, and it is a thing of the room and not the watch.
 - "No," says Caleb. **The chapter ends there.** Not a word after it.
 
-**5. The watch.** `CR-115` A13 governs. Silas's first scene in the book, and the center of the section. It needs his voice sheet first (Q9).
+**6. The watch.** `CR-115` A13 governs. Silas's first scene in the book, and the center of the section. It needs his voice sheet first (Q9).
 
 - *The order of things:* the wagons in the street; the trace that Caleb mends; the truth about his father; the watch; what his father was saying; the other one in the doorway; the road-book.
 - *The box (changed, Q5).* The change request has a small box of coin go by, with four men walking beside it. Since chapter 44 the loan goes in goods. So it is caps, and the boy knows it because none of the four is smoking.
@@ -140,7 +149,7 @@ Caleb has 5,500 words and Silas 3,300. Scenes have been running 15 to 35 per cen
 - *Elias in the doorway,* who doesn't know what to do with his hands. "Is that why he came?" Caleb says that he'd better ask his mother. That tells him.
 - *The road-book, last.* The same hand and the same waters, and only the top line is different. Caleb's sheet has a mouse hole in it, and in the book the boy can read him the well that the mouse ate. "So he told you about the mill." "He did." **"That was good of him," says the boy.** The chapter ends there.
 
-**6. The table (new, Q2).** Caleb's eyes, 600 words, and one question. It is not a conference. A room in San Antonio, about the middle of February: Colonel Reily for Richmond, General Magruder for the district, Elias, Caleb, a clerk.
+**7. The table (new, Q2).** Caleb's eyes, 600 words, and one question. It is not a conference. A room in San Antonio, about the middle of February: Colonel Reily for Richmond, General Magruder for the district, Elias, Caleb, a clerk.
 
 - *Why it is here.* Without it the section's outer story happens in a newspaper. And it is where Caleb's "No" does its first work in the world.
 - *Reily* wants the road and is in a hurry, since his brigade is going to Louisiana. He is no fool. He commanded some of those men. Before he puts his name beside the Republic's he'd like to know what he is to tell five families, one of which lives four streets off. Was it an order?
@@ -151,27 +160,27 @@ Caleb has 5,500 words and Silas 3,300. Scenes have been running 15 to 35 per cen
 - *Magruder* has two lines at most. The articles themselves aren't argued here: the reader gets them in the next scene, from the newspaper.
 - It is dry, and good-humored nearly to the end.
 
-**7. The name.** `CR-115` A14 governs. Silas's eyes, with the washerwoman first and the passage after.
+**8. The name.** `CR-115` A14 governs. Silas's eyes, with the washerwoman first and the passage after.
 
 - *Breakfast (new, one or two lines, Q6).* He has told his mother what his father was saying. She said, "He would have," and asked whether he meant to eat that.
-- *The washerwoman (sharpened, Q7).* She belongs to the hotel, and she has the boy read her the articles because he reads so nicely. When he comes to the line she asks to have it again. She has a son who drives for a freighter on the El Paso road, and the wagons are to stop at El Paso now, and change to other people's carts. She asks how wide the river is there. He knows, because it's in the road-book.
+- *The washerwoman (sharpened, Q7).* She belongs to the hotel, and she has the boy read her the articles because he reads so nicely. When he comes to the line she asks to have it again. She has a son who drives for a freighter on the El Paso road, and the wagons are to stop at El Paso now, and change to other people's carts. She asks where the line is, above El Paso. He looks it up in the road-book: so many miles, and what stands there. She asks whether it's marked.
 - *It comes directly before the passage,* and nothing joins the two (the hidden spine, §1).
 - *He tells nobody.* The narration says what her hands did, and no more.
-- *The passage.* He isn't listening at a door. He has come in from the yard with an armful of kindling, or the newspaper, and they are between him and the kitchen. He stands there because he can't put it down without a noise. He never says that he was hurt, and the prose doesn't say it for him.
-- *What she wants* is put as plain business. She won't come to California. The money is for the boy's schooling, and none is for her. Then there is the name. *Why she asks (new, Q8):* in 1851 she wanted him to have Father's name, and Henry's, and he has them. She doesn't want the name for the look of it. The boy knows now, and she won't have him find out later that his father was asked nothing. She asks so that it has been asked, and she says it in the same voice as the money.
-- *Elias's reasons are good ones,* and the boy, who watches his face, sees that they aren't the reason. The reader knows of Victoria, and of a son not yet three, and of the vote.
+- *The passage. He walks in on the end of it.* He is coming in from the yard with an armful of kindling, and hears half a minute. He never says that he was hurt, and the prose doesn't say it for him.
+- *What is settled before he is near enough* goes by in half a clause, through the door: California, no; money for schooling, yes. What he hears is the name. *Why she asks (new, Q8):* in 1851 she wanted him to have Father's name, and Henry's, and he has them. She doesn't want the name for the look of it. The boy knows now, and she won't have him find out later that his father was asked nothing. She asks so that it has been asked, and she says it in the same voice as the money.
+- *Elias's reasons are good ones,* and the boy, who watches his face, sees that they aren't the reason. *He guesses the wrong one (new):* it's the boarders. Mr. Thorne has to do with governors, and doesn't care for it known that she takes in teamsters. He puts it down as a fact. The reader knows of Victoria, and of a son not yet three, and of the vote.
 - "You always did have it worked out, Eli."
 - "What would you like to have?" The boy says that he has a watch.
 - When they ride off it is the old man who looks back. The boy puts up his hand, as one does to somebody who has made one laugh about peach borers. **The chapter ends on that.**
 
-**8. The mill again.** `CR-115` A15 governs. They part here.
+**9. The mill again.** `CR-115` A15 governs. They part here.
 
 - *Who is there (changed, Q10).* The change request has a new miller's boy. The son would be a danger: he knows what Pruett was shouting, and that Caleb had been told of the Texan. So he is off with the new carts, on the road that the articles have made, and doing well by it. The old man is there, deaf and white, and beams at Elias. The mule has the strap on.
 - Elias paces it off. "What can Eyre have been thinking of?" **"That flour'd been paid for,"** says Caleb. Elias nods. *It is the order in its own words, and he hears an excuse for Eyre.*
-- *What it leaves.* Elias has been a little careful with him since San Antonio, and here he puts it right in one sentence, getting on his horse: he'd have kept a promise like that too, he supposes. It is forgiveness, for the wrong thing. *(new, Q11)*
+- *They part a little stiffly.* Nothing is said about San Antonio. Elias has one dry remark about the fort and the month, and gets on his horse. The line about the flour stands alone.
 - Then Elias goes west, and Caleb north.
 
-**9. Fort Craig.** `CR-115` A16 and `CR-114` A3 govern. It opens in April, with the horses already eaten. No siege is recounted, and no ceremony. It has five things in it, and it closes the section hard.
+**10. Fort Craig.** `CR-115` A16 and `CR-114` A3 govern. It opens in April, with the horses already eaten. No siege is recounted, and no ceremony. It has five things in it, and it closes the section hard.
 
 - *The bread* is at the gate before the paper is signed, and in small pieces.
 - *Canby* is thin, exact and courteous. "I offered paper," he says.
@@ -231,7 +240,7 @@ Caleb has 5,500 words and Silas 3,300. Scenes have been running 15 to 35 per cen
 |---|---|---|---|---|
 | Caleb Vance | CT-CALEB | c. 1816 | about 46 | POV |
 | Silas Pruett | CT-SILAS-CLAIMANT | December 1851 | 11 | POV. *Pruett*, always |
-| Elias Thorne | CT-ELIAS | c. 1824 | 38 | seen, never POV here |
+| Elias Thorne | CT-ELIAS | c. 1824 | 38 | POV in chapter 48; from the door on, seen from outside |
 | Abigail Pruett | CT-PASTOR-DAUGHTER | c. 1822 | 40 | cornflower-blue eyes; keeps a house with boarders |
 | Henry Pruett | CT-HENRY-PRUETT | c. 1811 | dead at 51 | a hand in a road-book; a pot; peach borers |
 | James Reily | CT-JAMES-REILY | Stage 3 | | one scene |
@@ -255,13 +264,14 @@ Caleb has 5,500 words and Silas 3,300. Scenes have been running 15 to 35 per cen
 
 | Voice | Profile | Rules that bind |
 |---|---|---|
-| Caleb (POV) | `caleb.toml` | As in 1.2.3. The humor is easy on the road, and goes at the door. No word of law, *conscience* or *guilt* |
+| Elias (POV) | `elias.toml` | Chapter 48 only. Ground, water, sums. He is happy, and it is dry. He misreads Caleb and is never corrected |
+| Caleb (POV) | `caleb.toml` | As in 1.2.3. The humor is there at the door for a page, and goes. No word of law, *conscience* or *guilt* |
 | Silas (POV) | **to be written** (`silas.md`, `silas.toml`) | Close third, past tense. Faces first, then hands, then what is said. He names no feelings, his own least of all. He knows leather, wagons and who is about to ask for credit |
 | The safe-conduct | a document | West's own official English, with nothing around it |
 
 - **Silas is not a small Elias and not a small Caleb.** Elias reckons, and Caleb sees animals. This boy watches people, and tells nobody what he saw.
 - **He is neither of the two children that fiction keeps for this:** the wounded orphan, and the one who talks like a wise adult. He has grown up around a bench and a boarders' table. He knows leather, loads, and when a man is hedging about the bill.
-- **He gets one thing wrong in each scene,** and the reader sees it.
+- **He gets one thing wrong in each scene,** and the reader sees it. In the shop: that it was good of Mr. Vance to have been told about the mill. In the passage: that it's the boarders.
 - **He tells nobody what he has seen:** not Caleb about the watch, nor his mother about Elias, nor anyone about the washerwoman. What he has been *told* he may pass on, and he passes on the good morning.
 - **Abigail** is the woman of I-2. She trims a truth to a shape that she can carry, and she closes a subject by turning to the stove.
 - **Elias** is cold when he is angry, and exact.
@@ -287,6 +297,10 @@ None. It is the first section of the movement without him. *Recommended:* leave 
 
 **Q1. The live question.** *Two things lie across the road to Texas: five dead men at Mesilla, and a flag at Fort Craig. Can they get the road open before the spring, and what will it cost them to have it?* (§1). *Recommended:* yes. It is outside both men, it has clocks, and there's a price whichever way it falls. The door, the watch and the name are what is found along that road.
 
+**Q1b. The road in Elias's eyes.** `CR-115` A11 has it in Caleb's. *Recommended:* Elias's. What the scene lives on is his: the pleasure at the door, the sum at the fort, the fire, and taking the winding for piety. Caleb's part of it is all outside already. And when Abigail opens the door, the reader has just been shut out of a man whom he was riding with. `CR-115` `D-1` stands: the door and the hotel are Caleb's.
+
+**Q1c. The boy in Japan.** *Recommended:* as in scene 3. He leaves the subject a sentence too soon, and nobody says why. *The alternatives:* one plain clause that he knows about the other boy, which tells the reader too much too early in this section; or nothing at all, which cheats.
+
 **Q2. The table.** A new scene of about 900 words, in which Texas asks who is to answer for Mesilla, and Elias says that there was no order. *Recommended:* yes. Three reasons: the outer story gets a room and an opponent; Caleb's "No" has a consequence within two weeks; and canon's sentence that both governments prefer to forget it is shown happening. *The cost:* his silence is now holding up a treaty, which is heavier than anything in the change requests. It stays inside what he has done already, since his only words are ones he has used before. *The review says to leave every meeting off the page,* and to let the newspaper and the wagons carry the treaty. I've taken half of that: the scene is cut from 900 words to 600, and nobody bargains in it. I would still keep it. It's the one scene in San Antonio that isn't about the family, and the best guard against the section becoming a domestic one. *The alternative:* cut it. The section then has 8,300 words and the lie has no consequence before 1864.
 
 **Q3. The village in January** (`CR-115-R1` `D-2`). *Recommended:* Elias reads his order with pleasure, asks "Is that the one?", and lets the owner embrace him, because he needs the man's name in the spring. He doesn't go in. *The alternative:* they ride by at night. `CR-117` A1 then changes one sentence: he saw his price list, his order, and the outside of a house.
@@ -297,7 +311,7 @@ None. It is the first section of the movement without him. *Recommended:* leave 
 
 **Q6. Good morning: who is told.** *Recommended:* the boy, in the shop, because he asks. He tells his mother himself, at breakfast. *The alternatives:* Caleb tells her at the door, which softens that scene; or he tells nobody, which would be one silence too many.
 
-**Q7. The washerwoman.** *Recommended:* she has a son who drives for a freighter, so he will stand at that line lawfully, with a load. She asks how wide the river is at El Paso. It gives her a reason that a listener would believe, and it makes the article about somebody. She isn't seen again, and neither is the son. *The alternative:* she asks how far it is, as in `CR-115` A14.
+**Q7. The washerwoman.** *Recommended:* she has a son who drives for a freighter, so he will stand at that line lawfully, with a load. She asks where the line is, above El Paso, since that is what the article is about. (The river there is the border with Mexico, and he would know it.) It gives her a reason that a listener would believe, and it makes the article about somebody. She isn't seen again, and neither is the son. *The alternative:* she asks how far it is, as in `CR-115` A14.
 
 **Q8. Why she asks for the name.** *Recommended:* so that it has been asked, once, and the boy need never wonder. She isn't surprised by the answer. *The review* has her ask for it as a plain matter of standing. That is how she says it. The reason underneath stays this one.
 
@@ -305,7 +319,7 @@ None. It is the first section of the movement without him. *Recommended:* leave 
 
 **Q10. The miller's son.** *Recommended:* he is away with the new carts. The deaf father is there, and the mule with the strap.
 
-**Q11. What Elias forgives.** *Recommended:* at the mill he tells Caleb that he would have kept her promise too. It ends his anger honestly, and it is about the wrong thing. It is one sentence, said while he does something else. *The alternative:* nothing is said, and they part a little stiffly.
+**Q11. How they part at the mill.** *Recommended:* a little stiffly, with nothing said about her promise. The first two revisions had Elias forgive him for it, in one sentence. It was a second irony on top of the first, and it mended him too soon.
 
 **Q12. "Is there anything else?" and the table, in that order.** The table needs a day or two in the middle of February. *Recommended:* the shop scene comes between them, so that the lie is told, the boy sees that something is there, and only then does Elias use it.
 
@@ -317,7 +331,7 @@ None. It is the first section of the movement without him. *Recommended:* leave 
 
 ## 10. For the section's canon amendment
 
-If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and `CR-117` A1); what the widow knew (Q4; amends A12); the caps (Q5; amends A13); who is told of the greeting (Q6; L744); the washerwoman's son (Q7; amends A14); the table, and what the two governments agreed to forget (Q2; adds to `CR-061` C8 and L713); the miller's son (Q10; amends A15); what Elias forgives (Q11).
+If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and `CR-117` A1); what the widow knew (Q4; amends A12); the caps (Q5; amends A13); who is told of the greeting (Q6; L744); the washerwoman's son (Q7; amends A14); the table, and what the two governments agreed to forget (Q2; adds to `CR-061` C8 and L713); the miller's son (Q10; amends A15); the road in Elias's eyes, and West's paper between the mill and the fire (Q1b; amends A11).
 
 ## 11. For Stage 3
 
@@ -329,6 +343,7 @@ If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and
 - West's official style; the safe-conducts of the time; Mangas Coloradas and the dates of January 1863.
 - The road: Santa Fe to San Antonio, nine hundred miles in about thirty days in January, by what vehicle. The dates at the village, the fort and Mesilla.
 - A saddler's shop: harness and tools, what an eleven-year-old would do in it, what a road-book looked like.
+- The Texas line above El Paso in 1863: how many miles, what stood there, whether it was marked. Drivers who were slaves on that road, with Mexico in sight the whole way: what held them, and who fetched them back.
 - Percussion caps: how they were boxed and carried.
 - When the moon was up on the road, and on the night at the hotel.
 
@@ -346,6 +361,16 @@ If approved, filed at the lock: the village (Q3; amends `CR-115` A11, `D-14` and
 - *The distance to the line.* Mexico is far nearer, so it isn't a reason. She has a son on the El Paso road (Q7).
 - *Coffee at seven dollars a pound,* until Stage 3 has a source for that winter in San Antonio.
 - *"950 well-fed Union prisoners".* They go out on terms with their arms, and they have been starved. They are fed on the road.
+
+## 13. The second outside review (31 December 2026, 11:06)
+
+**Taken:** the road in Elias's eyes; the door and the hotel strictly Caleb's; the dry fire; the stiff parting at the mill (Q11); her question aimed at the line and not at the river (Q7); the boy walking in late; his wrong guess, chosen now; West's paper between the mill and the fire, so that the chapter ends on the fire; the question about the report moved to the mill; more room for the road (1,300 words with the fire).
+
+**Changed a little**
+- *Where the line can be found.* The review suggests Doña Ana or Mesilla. Both are well inside New Mexico. The line itself is some miles above El Paso; Stage 3 finds what stood there.
+- *What the boy guesses.* The review has Elias ashamed of a boarding house or a saddler's widow. A boy of eleven wouldn't think of the widow, so it's the boarders.
+
+**Added:** the boy in Japan (Q1c). The switch puts us inside Elias's head while he talks about children, and there is something in there.
 
 ## Sources used for this brief
 
