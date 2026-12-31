@@ -1,6 +1,6 @@
 # Silas Pruett at eleven: his voice
 
-The voice sheet for Silas Pruett (`CT-SILAS-CLAIMANT`) in the point-of-view layer, for section 1.2.4 (San Antonio, February 1863). He is born in December 1851, so he is eleven. The measured targets are in `silas.toml`. Revision 2, 31 December 2026, after an outside review that the author forwarded (11:27; §9). Built the same day on `CR-115` A13 and A14 and on the brief of 1.2.4 (§1, §6; G1 the same day). **For the author to read.** The grown man of 1870 and after needs a sheet of his own, built on this one.
+The voice sheet for Silas Pruett (`CT-SILAS-CLAIMANT`) in the point-of-view layer, for section 1.2.4 (San Antonio, February 1863). He is born in December 1851, so he is eleven. The measured targets are in `silas.toml`. Revision 3, 31 December 2026, after an outside review that the author forwarded (11:27; §9) and Hemingway's "My Old Man", which he sent (11:34). Built the same day on `CR-115` A13 and A14 and on the brief of 1.2.4 (§1, §6; G1 the same day). **For the author to read.** The grown man of 1870 and after needs a sheet of his own, built on this one.
 
 The test: a reader who has just spent a chapter with Caleb should know by the third sentence that this is somebody else. Those two are the hardest to tell apart. Both watch men, in plain words.
 
@@ -18,7 +18,11 @@ The test: a reader who has just spent a chapter with Caleb should know by the th
 
 ## 2. What he gets wrong
 
-One thing in each scene, and the reader can see it. **He reads the man right and the matter wrong.** In this section he is never mistaken about a face: if he sees that a reason isn't the real one, it isn't. But he can only guess at the real one out of what he knows, which is boarders, bills and harness, so he makes it too small. The prose gives his guess as a plain fact and doesn't correct it. *(The faces that he can't read come later, at Jolo and in 1906, and belong to the grown man.)*
+One thing in each scene, and the reader can see it. **He reads the man right and the matter wrong.** In this section he is never mistaken about a face: if he sees that a reason isn't the real one, it isn't. But he can only guess at the real one out of what he knows, which is boarders, bills and harness, so he makes it too small. The prose gives his guess as a plain fact and doesn't correct it. 
+
+**And where he likes somebody, he stops one man short** (after "My Old Man", which the author sent, 31 December 2026, 11:34). Joe Butler knows that the race was crooked. He puts it on the jockey, and goes no further, though his father has the winnings in his pocket. The boy in chapter 50 does the same. He sees that there is something behind Caleb's answer. He never asks himself what it has to do with Caleb.
+
+*(The faces that he can't read come later, at Jolo and in 1906, and belong to the grown man.)*
 
 ## 3. What he likes, and why he keeps quiet
 
@@ -63,7 +67,12 @@ Little, and politely: "sir", "ma'am", "Mr. Vance". His questions are short and p
 
 **Books to have in one's ear, never on the page.** None is followed closely.
 
-- **Hemingway, "My Old Man."** The nearest. A jockey's boy, sharp about everything but the thing closest to his own father. That is chapter 50. *Leave* the slang and the hero-worship.
+- **Hemingway, "My Old Man."** The nearest (read again for this sheet). A jockey's boy, sharp about everything but the thing closest to his own father. That is chapter 50. How it is done:
+    - *The boy is out of the way when it is said.* He is sent for a newspaper, and comes back to faces and a spoon. He gives us those and doesn't say what the talk was.
+    - *What gives it away is told as an ordinary thing,* among others, and some lines before he draws his wrong conclusion. The two never stand side by side.
+    - *What follows from it is only the next fact.* They leave town three days later. No "because".
+    - *He asks a good question, a little to one side of the right one.*
+    - *Leave* the slang, the feelings that Joe names, and the end, where strangers say it aloud. Nobody tells Silas.
 - **Twain, *Huckleberry Finn*,** the chapters with the King and the Duke. A boy who sees through grown men and stays civil. *Leave* the dialect, the comedy and the river.
 - **Kipling, *Kim*.** He likes looking. *Leave* the high spirits, and any idea that he is in training for something.
 - **Portis, *True Grit*.** No awe of grown men. *Leave* the talk; the boy says a tenth as much.
@@ -134,4 +143,5 @@ Measured with `voice_check.py`'s own functions. The bands are provisional. They 
 ## 9. What was taken from the review
 
 - **Taken:** the boy made less meek throughout (§1.6, §3, §6); today set against other days as his own way of thinking (§1.2), with fewer "and"s, which Caleb's locked chapters bear out; who has the say (§1.3); right about the man and wrong about the matter (§2); he knows that the questions are hard (§5); the pleasure in it (§3); the reading list; both tests.
+- **From the story itself, afterwards:** that he stops one man short (§2), and how the gap is made (§6).
 - **Changed:** *why he tells nobody* is a note for the writer and not a thought of his, and it doesn't hold for the washerwoman. *"Lays a question on the table", "holds his card"* are put in plain words (`CR-105` A4b). *His question about the officer's face* isn't a test of Caleb. *"Never asks twice"* gives way to "Every night?" (`CR-115` A13). *"Always right"* holds for this section only, since canon has him misread men later. *In the first test* he doesn't leave it at having found the men out: he goes on to a wrong reason, as §2 asks.

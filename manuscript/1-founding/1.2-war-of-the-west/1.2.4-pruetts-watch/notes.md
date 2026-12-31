@@ -12,3 +12,5 @@
 **Silas's voice sheet** (`manuscript/style/voices/silas.md`), with two register tests, is for the author to read before Stage 2 (Q9).
 
 **The voice sheet, revision 2** (31 December 2026), after an outside review that the author forwarded (11:27). The boy is less meek; what was taken and changed is in its §9. Still for the author to read before Stage 2.
+
+**The voice sheet, revision 3** (31 December 2026, after the author sent Hemingway's "My Old Man", 11:34): where the boy likes somebody he stops one man short; how the gap is made. Ear tests follow in the conversation.
