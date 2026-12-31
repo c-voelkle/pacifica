@@ -93,3 +93,5 @@ Asked whether G2 is passed with all eleven points as recommended, the author cha
 - `CR-115` A13 has coin in the box; for the section's canon amendment (brief §10).
 
 **Chapter 49, the author's comment** (13:55): Caleb says "Mrs. Pruett" at the table. The slip into "Miss Merritt" is out.
+
+**Chapter 49 approved** (author, 31 December 2026, 14:02: "Once we add those two plants as discussed, ch49 is done"). The plants are in chapters 5 and 47. His two edits are merged: "Wipe your feet." without the name, so that "Eli" is said once, and "Elias wiped them".
