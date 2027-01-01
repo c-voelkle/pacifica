@@ -1,12 +1,15 @@
-# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
-# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
+# Stubbed at Stage 2 (manuscript/PROCEDURE.md) from brief.md, which passed G1 on 1 January 2027
+# (10:00): eight chapters, twelve scenes; 12,450 words in targets.
+# The live question (PROCEDURE.md, Stage 1, item 8):
+# The Protector governs on a small kingdom's word, given for one year at a time. Its heir is dead, and
+# its king will not come out of his room. Who will give Hawaii's word now, and will it still be yes?
 title = "The Proclamation in Honolulu"
 span = "Aug 1862–Nov 1863"
 when = "1862-08/1863-11"
-voices = ["victoria", "elias"]
+voices = ["victoria", "elias", "chronicler"]
 pov_note = "Victoria, Elias"
-synopsis = ""
-turn = ""
-chapters = []
-plan = "CR-116 A9 to A16: the prince; good Hawaiian; the society and the smallpox ship; the speech; that night; the parade; the strays (the adding machine, the relays and the gun trials, L787); sheet two; the crown for a day."
+synopsis = """The king of Hawaii loses his only child and shuts his door, and his sister goes on signing the kingdom's papers. Lincoln's Proclamation is read out on the porches in good Hawaiian. A ship from California lands smallpox that nobody may stop, and in April the legislature leaves the Protector's renewal lying, and Victoria lets it. Elias crosses the ocean to be asked why his gold stands behind four million slaves. He grants it, and has his year by two votes. That night he tells her about the boy in Texas, and she offers the boy a room, and she is asleep before he can tell her about the other. He makes an ally at Salt Lake, and prints his terms, and strikes out the last thing that he was sure of. In November the king dies, and for two hours the kingdom is hers."""
+turn = """Hawaii's word is still yes, and it has passed to a man who thinks that a year is too short."""
+chapters = ["the-prince", "good-hawaiian", "clean-papers", "their-faces", "that-night", "the-parade", "the-strays", "for-a-day"]
+plan = "CR-116 A9 to A16, as brief.md has them."
 plan_source = "CR-114 to CR-117 (author, 29 December 2026)"

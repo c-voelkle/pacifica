@@ -18,3 +18,26 @@
 - *Already done:* the clause on the Columbia (scene 11 and chapter 44, 09:39).
 - *Added:* what the reader brings from chapter 45 (`the-creek`), and a warning about chapters that close on an object.
 - G1 is still the author's: the questions in §9 are open, except Q6.
+
+**G1 passed (author, 1 January 2027, 10:00):** "Sounds good, please do those three." Q1 to Q17 and Q6b as recommended in revision 4. The outside reader's suggestion of a Northwest clause in the Terms is not taken: the author's decision of 09:39 stands, and the clause is in sheet two.
+
+## Stage 2 (1 January 2027)
+
+Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in the finding aid, and the four pieces of the speech (`brief.md`, §12). For G2.
+
+**Changed or added while stubbing, for the author:**
+- *Quarantine (corrects `CR-116` A11).* The change request says that the kingdom has no officer who can hold a ship. *Hist.:* it had laws for it from the 1830s, and a Board of Health. So the harbor master can hold any ship but one of the Confederation's with clean papers.
+- *Her mother.* *Hist.:* Kīnaʻu, as kuhina nui, ordered the first examination of foreign ships for smallpox in 1836 ([National Library of Medicine](https://www.nlm.nih.gov/nativevoices/timeline/290.html)). Victoria holds the same office and can't. One sentence in chapter 55.
+- *The interpreter (chapter 56)* makes Elias's admission kinder, and Elias puts it back.
+- *The vote:* the two houses sit together to hear him and vote in turn. Representatives fourteen to twelve (MODEL).
+- *Kagoshima (Q6b)* is in sheet two and not in the strays, where it would fall beside "Nothing happens to them".
+- *June 1858.* The brief had the boy at Kagoshima conceived in the spring. The night at the mint is June 1858 (I-3) and the wedding November (chapter 31). Corrected in the brief and in chapter 57.
+- *Endings.* The brief warned about chapters that close on an object. 53 now ends on her hand held out for the next paper, 55 on what she adds to the letter, 56 on Elias still going along the bench after the vote is read.
+
+**Sources added:** the Board of Health's power to order an infected vessel off (Civil Code, sections 296 and 298, as cited in later cases and by the [Judiciary History Center](https://jhchawaii.net/?p=4964)); the two houses until 1864 ([Hawaii State Archives](https://digitalarchives.hawaii.gov:8080/index.php/legislature-of-the-hawaiian-kingdom)). Read as search extracts; to be read in full at Stage 3. The moon on 28 May 1863 was eleven days old (reckoned).
+
+**The outline review (Stage 2, item 5; a fresh reader, 1 January 2027).** Twelve findings, all taken, one of them in a different form.
+- *Errors:* Monterey's account is printed at Honolulu from her copy, since the mails leave no time for anything else; the Terms are of the last days of August (`CR-068` CT24), thirteen weeks after the speech and not ten; the Chronicler no longer says that Elias had no need to mention his dismissal, which is the preface's argument; the offer to Richmond is a loan of its own, in peace, and not on the terms of the war credit; Sherman said *Two years* and the clerk wrote it; the three papers don't lie on one table.
+- *Turns and `unsaid`:* the porch has a turn now; three records no longer state what they say is unsaid.
+- *Endings:* *clean papers* ends on the harbor master, spelling the name twice. Her letter in the next scene carries the boy's haircut.
+- *The speech:* the reviewer found that the house would notice if Elias kept quiet about the Texas line. He says it himself, in the words of the article in chapter 51.

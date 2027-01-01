@@ -1,6 +1,6 @@
 # 1.2.5 The Proclamation in Honolulu: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, revision 4 (1 January 2027), **for G1**. The questions in §9 are the author's to decide, except Q6, which is settled. Revision 2 gave Elias his reason on the night (scene 7) and prepared the reader for the boy at Kagoshima in chapter 44. Revision 3 follows an outside review: the mails now have time to cross (scenes 5 and 6), Salt Lake has a bargain in it (scene 8), chapter 59 has one ending (scene 11), and Q6b is mended. Revision 4 takes in a second reading of it, and the changes made to chapters 44 and 45 on the same morning. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L746`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
+Stage 1 of `manuscript/PROCEDURE.md`, revision 4 (1 January 2027). **G1 passed (author, 1 January 2027, 10:00):** every question in §9 as recommended, Q6b among them. §12, the speech, was added afterwards and is the author's to decide. Revision 2 gave Elias his reason on the night (scene 7) and prepared the reader for the boy at Kagoshima in chapter 44. Revision 3 follows an outside review: the mails now have time to cross (scenes 5 and 6), Salt Lake has a bargain in it (scene 8), chapter 59 has one ending (scene 11), and Q6b is mended. Revision 4 takes in a second reading of it, and the changes made to chapters 44 and 45 on the same morning. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L746`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
 
 **Already decided (author, 29 to 31 December 2026):** the nine scenes, their eyes and their substance (`CR-116` A9 to A16, `D-1`, `D-2`, `D-4`, `D-11`, `D-12`, `D-14`, `D-16`, `D-17`); how Kalanimoku stands (`CR-115-R2` A16); "Is there anything else?" is not used again. **Since revision 1 (1 January 2027):** why Elias does not tell her, and how the night ends; the packet in chapter 44 (Q6).
 
@@ -162,7 +162,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 - *What the boy is telling him,* at length and in Hawaiian, is about the ship. Elias gets *iron*, and *no sail*, and a number that can't be right. The boy waits to be understood, on the outsides of his feet.
 - He tells her in order, as he does. Her questions are the ones that one asks about a child. Then the offer, in the voice in which she would tell him where the lamp is.
 - **She doesn't ask whether there are others.** She is tired out. She has carried a sick king, an epidemic and a vote.
-- **Why he doesn't tell her (author, 1 January 2027).** Silas costs her nothing. He came before her, and nobody had told Elias. The other boy can't be told without his age, and she can count. He is four, so it was the spring of 1858, when her brother was still saying no, and she had refused another man and sung about it so that all Honolulu knew why. Elias thought he had lost her. She had not given up.
+- **Why he doesn't tell her (author, 1 January 2027).** Silas costs her nothing. He came before her, and nobody had told Elias. The other boy can't be told without his age, and she can count. He is four, so it was June of 1858, five months before the wedding, when her brother was still saying no, and she had refused another man and sung about it so that all Honolulu knew why. Elias thought he had lost her. She had not given up.
 - *What goes on in his head, in this order:*
     1. Relief. He was ready for her to be angry, and she offers the boy a room.
     2. He means to tell her. He has never been so near it, and it is her kindness that brings him there.
@@ -256,7 +256,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 4. *The Proclamation in Hawaiian.* `CR-068` G4 knew of no printing, and there was one (scene 2).
 5. *ʻĪʻī.* He sits for the kingdom in the Council at Monterey (chapters 32 and 36). In 1863 he is at Honolulu. Q13.
 6. *Where the ship comes in the order.* `CR-116` places the society after the vote is put over. Q3.
-7. *Quarantine.* `CR-116` A11 says that the kingdom has no officer who can hold a Confederation ship. It is not yet known what rules Honolulu had before 1856, and what the Articles took from them. Stage 3, before Stage 2 fixes the harbor master's words.
+7. *Quarantine.* `CR-116` A11 says that the kingdom has no officer who can hold a Confederation ship. It is not yet known what rules Honolulu had before 1856, and what the Articles took from them. *Settled at Stage 2, see `notes.md`:* there was a law, and the Articles made an exception to it.
 
 **Author stances that bind the section**
 
@@ -333,7 +333,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 |---|---|---|---|
 | **The Terms** (ch. 58, 350) | essay in the short form | Why did a man who held nearly everything he had gone to war for print the least that he would take? | that he was being magnanimous; or that he was afraid |
 
-- *Why it is here.* The preface tells the Americans that the Protector can be dismissed every twelvemonth by either legislature. Some ten weeks before it was printed he had stood in front of one of them. The Chronicler has the preface and Honolulu's journal, and he puts them side by side.
+- *Why it is here.* The preface tells the Americans that the Protector can be dismissed every twelvemonth by either legislature. Some thirteen weeks before it was printed he had stood in front of one of them. The Chronicler has the preface and Honolulu's journal, and he puts them side by side.
 - *What he may not say:* that Honolulu taught him to. No paper says it.
 - *His own world:* he is used to a world in which these six heads are the ground that later treaties stand on, and an American reader's surprise at them is what surprises him. One clause.
 - *If it is cut (Q9),* the Terms are a sentence in sheet two, as `CR-116` has them.
@@ -397,6 +397,43 @@ If approved, filed at the lock: the ship before the vote (Q3; amends the order o
 - The moon on 28 May 1863.
 - When Ii dies in this history, and what danger was left to the boy and his mother by 1863.
 - The shelling of Kagoshima: the day, and how soon the news could reach Monterey (Q6b).
+
+## 12. The speech: the four pieces we hear
+
+Draft 2, 1 January 2027, after the outline review, for the author to decide (Q5; `CR-068` PP4c held the text for him). The scene is chapter 56, `their-faces`, in Victoria's eyes. The speech is long, and these are the parts that the page prints, about 250 words of it. The lines in italics say what stands between them. ʻĪʻī's question isn't counted.
+
+**1. He begins in Hawaiian.** *It is given as English with something a little wrong in it. The word that he opens with is a seaman's, and isn't printed: he has called the chiefs of Hawaii what a boatswain calls the starboard watch. Silence, then the old noble, then all of them. Then he goes on.*
+
+> "I have that from a sailor," he said. "I have all of it from a sailor. I ask you to hear what is under it. You gave me a year, and three days of it are still alive. I have come so that you can look at me, and ask."
+
+*ʻĪʻī gets up.*
+
+> "Mr. Lincoln has written to the coloured people of San Francisco," he said. "He says that your Republic looks at every child, to see what it can do. That is so. I have seen it done. And he says that there are four million whom nobody will look at, and that your gold stands behind that. I should like to know why it does."
+
+**2. He grants it, and says what the gold is for.** *In English now, and the interpreter puts it over, and makes it kinder. Elias stops him and says the third sentence again in Hawaiian.*
+
+> "It does," said Elias. "I signed for it. It stands behind the men who hold them. It's lent, Judge, at interest, and it's to come back in gold, and I lent it so that the South shouldn't be conquered. If Washington puts down eleven States, it will have half a million men under arms, and it will have got used to winning. We're what is west of that. And then there is only you."
+
+**3. He makes no condition, and no claim.** *She is watching the faces, and he is watching them too.*
+
+> "I made no condition about the slaves. You'll want to know whether I tried to, and I didn't. We don't allow it on our ground, and you don't on yours. A man who gets to our ground is free, and I have signed that he isn't to be let across to it. You've read that. I don't say that the loan does those people any good. Nobody asked them. I didn't either."
+
+**4. What he offers.** *Then the member for Hilo, who likes to have things explained to him.*
+
+> "If Richmond should want money to buy them free, when there's peace, it can have a loan for that, or we'll stand surety for one, on the customs. It will be printed, where they can see it."
+>
+> "And if they do not want it?" said the member for Hilo.
+>
+> "Then they won't ask," said Elias, "and I've lent them the other all the same."
+
+### What is canon in it, and what is new
+
+- **Canon (`CR-068` PP4c, L746), in its order:** the gold does stand behind the men who hold the four million; it is lent at interest, so that the South is not conquered and the Pacific taken next; no condition about slavery; he doesn't claim that it helps the slave, or that the enslaved were asked; the offer of a loan, or surety on the customs, for freeing them; both countries forbid slavery on their own ground.
+- **New:** "You'll want to know whether I tried to, and I didn't." Canon says that there is no condition. It doesn't say that he never raised it. This makes the admission worse, and I think better.
+- **New:** the interpreter who makes it kinder, and Elias undoing it.
+- **New:** the last exchange. ʻĪʻī never makes a point twice, so somebody else has to ask the next question, and the answer leaves Elias with nothing to stand on.
+- **New here, and in the locked pages already (chapter 51):** the crossings of the Texas line. This house has read the articles, and the member for Hilo asked in April who the line was shut to. If Elias left it out, the room would notice.
+- **Left out on purpose:** that the credit falls due if Richmond goes back to the Union. `CR-068` has it printed with this answer, and she needn't hear it. Also left out is the poor debtor who ought to train his four million. It is in `CR-068` and it is good economics, and in that room it would sound like a price on them. It can be in the part that she doesn't hear.
 
 ## Sources used for this brief
 
