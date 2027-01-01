@@ -61,3 +61,5 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 ## Stage 3 (1 January 2027)
 
 **Four corrections from the first research (author, 11:31: "make the four changes"):** the prince is laid under a tamarind, since the coral tomb is full (53); Wyllie moves the proclamation and Allen seconds it (60); she signs *Kaahumanu* (60); the houses' hall is no longer upstairs (55, 56). The rest is in `research.md`.
+
+`research.md` and eight pins in `whereabouts.toml` (11:31 to noon). Three decisions wait for the author in its §4: June 1858 against `CR-027` A7, the king's shut door, and where the wailing in the yard belongs. Most sources are read as extracts or stored copies, and no printed book was open.

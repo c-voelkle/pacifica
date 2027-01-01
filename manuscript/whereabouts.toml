@@ -419,3 +419,53 @@ person = "CT-EDWARD-CANBY"
 when = "1862-10/1863-04"
 at = ["Fort Craig", "Valverde"]
 source = "L698, L715 (CR-061). Canon governs. History: gone east in the fall of 1862"
+
+# --- 1.2.5 The Proclamation in Honolulu (Stage 3, 1 January 2027) -------------------------------
+
+[[pin]]
+person = "CT-ALEXANDER"
+when = "1862-08-27/1862-09-07"
+at = ["Honolulu"]
+source = "Hackler, Hawaiian Journal of History 26 (1992), pp. 36-41: at the palace from the death to the funeral"
+
+[[pin]]
+person = "CT-ELIAS"
+when = "1863-05-28"
+at = ["Honolulu"]
+source = "L746 (CR-068, CR-116): the speech and the vote; 1.2.5 brief, scene 6"
+
+[[pin]]
+person = "CT-ELIAS"
+when = "1863-07-24"
+at = ["Salt Lake"]
+source = "L690 (CR-060 D5): the Legion parades and the compact is signed"
+
+[[pin]]
+person = "CT-BRIGHAM-YOUNG"
+when = "1863-07-24"
+at = ["Salt Lake"]
+source = "L690 (CR-060 D5)"
+
+[[pin]]
+person = "CT-KAIULANI"
+when = "1863-11-30"
+at = ["Honolulu"]
+source = "Privy Council minutes, 30 November 1863 (Punawaiola): presiding at 11; L794"
+
+[[pin]]
+person = "CT-JOHN-PAPA-II"
+when = "1863-11-30"
+at = ["Honolulu"]
+source = "Privy Council minutes, 30 November 1863 (Punawaiola)"
+
+[[pin]]
+person = "CT-WYLLIE"
+when = "1863-11-30"
+at = ["Honolulu"]
+source = "Privy Council minutes, 30 November 1863 (Punawaiola): moves the proclamation"
+
+[[pin]]
+person = "CT-DAVID-KALAKAUA"
+when = "1863-11-30"
+at = ["Honolulu"]
+source = "Privy Council minutes, 30 November 1863 (Punawaiola): secretary"

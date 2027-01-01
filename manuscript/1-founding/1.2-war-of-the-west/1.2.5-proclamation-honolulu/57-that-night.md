@@ -10,7 +10,7 @@ draft = "stub"
 
 § that-night · elias · 1863-05
 <!--
-where: their room in her father's house, at the corner of the palace yard, with the windows open
+where: their room in her father's house, at the corner of the palace yard, Honolulu, with the windows open
 present: CT-ELIAS, CT-KAIULANI, CT-LOST-SON
 mentioned: CT-SILAS-CLAIMANT, CT-PASTOR-DAUGHTER, CT-HENRY-PRUETT, CT-UEHARA-HISA, CT-KIYOSHI, CT-ALEXANDER
 turn: She makes room for the one boy, and he can't find the first word about the other in time.
