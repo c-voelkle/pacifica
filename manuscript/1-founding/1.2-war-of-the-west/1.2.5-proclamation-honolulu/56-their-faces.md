@@ -5,7 +5,7 @@ turn = """He has the year, and everybody in the house has heard him say what is 
 canon = ["CR-116", "CR-068", "CR-115"]
 mode = "pov"
 mode_note = "Victoria. He is seen from the outside all through, and the one thing she can't place is the one the reader knows."
-draft = "r2"
+draft = "r3"
 +++
 
 § their-faces · victoria · 1863-05
@@ -14,7 +14,7 @@ where: the wharf at Honolulu, on a packet day; and nine days afterwards the hall
 present: CT-KAIULANI, CT-ELIAS, CT-JOHN-PAPA-II, CT-LOT, the house's interpreter (unblinking), an old noble (snores), the member for Hilo, the clerk who calls the names, both houses
 mentioned: CT-ALEXANDER, CT-ABRAHAM-LINCOLN, CT-LOST-SON, the seaman who corrected his Hawaiian, CT-WYLLIE
 turn: He is asked the thing he can't answer well, and he grants it, and they give him the year.
-synopsis: "I could have stopped it," says Victoria. "I did not." He has one foot on the wharf. It is a packet day, and there are hogsheads of sugar standing in the sun, sweating, and drays backing, and everybody in Honolulu who expects a letter; the wind is blowing her ribbons across her mouth and she holds them down to say it. Behind him are the masts, and the bright water, and the white line where the reef is. He has been two weeks at sea and the salt has dried on his coat. He is very brown, and there is less of him than she sent out, and there is something else, which is new, and she puts it down to the war. He thinks it over. She had written to him at El Paso that people were reading Lincoln's paper on their porches, and that the king was no better, and she hadn't said *come*. He says that he had better go and see them, then. // On Thursday the twenty-eighth the two houses sit together. The shutters are back on the harbor side, and across the made ground where the fort used to be one can see the second ship on the slip, in her frames, with half her plates on, and too bright to look at for long. He begins in Hawaiian. He has had two weeks in the forecastle with a seaman who put it right for him, and the greeting is perfect. Then he asks for their attention, in the words in which a seaman has always had it asked of him, and tells the chiefs of Hawaii to belay that noise. Nobody has been making any. Nobody moves. One can hear them riveting, down at the slip, and it must have been going on all the morning. The old noble at the end, who was three years in a whaler, looks round for the mate and begins to laugh, and then they all do, and after that they listen. ʻĪʻī gets up. He asks it as gently as he asks everything. Why does the Republic's gold stand behind four million who will never be looked at? It does, says Elias. The interpreter puts it over, and makes it kinder than it was, and Elias stops him, and says it again himself, in his bad Hawaiian: it stands behind the men who hold them. Then he says what it is for. He goes along the benches as he speaks, and looks at each of them, one after another, and doesn't hurry, as if somebody had told him to. She has never seen him do it. She wonders where he got it. By the window Lot has got up, and sat down, and got up again. He isn't bored. He thinks it a disgrace that they should keep the man standing there, and he has said so to the member next to him, not quietly. The nobles give it by a good many. Then the clerk calls the representatives by name, and she keeps the count on her fingers under her fan. It is twelve and twelve when the clerk comes to the last two, and the member from Hilo keeps him waiting, because he is looking at Elias. It is fourteen to twelve. Elias isn't looking at the clerk. He has three faces left at the end of the last bench, and he is finishing them.
+synopsis: "I could have stopped it," says Victoria. "I did not." He has one foot on the wharf. It is a packet day, and there are hogsheads of sugar standing in the sun, sweating, and drays backing, and everybody in Honolulu who expects a letter; the wind is blowing her ribbons across her mouth and she holds them down to say it. Behind him are the masts, and the bright water, and the white line where the reef is. He has been two weeks at sea and the salt has dried on his coat. He is very brown, and there is less of him than she sent out, and there is something else, which is new, and she puts it down to the war. He thinks it over. She had written to him at El Paso that people were reading Lincoln's paper on their porches, and that the king was no better, and she hadn't said *come*. He says that he had better go and see them, then. // On Thursday the twenty-eighth the two houses sit together. The shutters are back on the harbor side, and across the made ground where the fort used to be one can see the second ship on the slip, in her frames, with half her plates on, and too bright to look at for long. He begins in Hawaiian. He has had two weeks in the forecastle with a seaman who put it right for him, and the greeting is perfect. Then he asks for their attention, in the words in which a seaman has always had it asked of him, and tells the chiefs of Hawaii to belay that noise. Nobody has been making any. Nobody moves. One can hear them riveting, down at the slip, and it must have been going on all the morning. The old noble at the end, who was three years in a whaler, looks round for the mate and begins to laugh, and then they all do, and after that they listen. ʻĪʻī gets up. He asks it as gently as he asks everything. Why does our credit stand behind four million who will never be looked at? It does, says Elias. The interpreter puts it over, and makes it kinder than it was, and Elias stops him, and says it again himself, in his bad Hawaiian: it stands behind the men who hold them. Then he says what it is for. He goes along the benches as he speaks, and looks at each of them, one after another, and doesn't hurry, as if somebody had told him to. She has never seen him do it. She wonders where he got it. By the window Lot has got up, and sat down, and got up again. He isn't bored. He thinks it a disgrace that they should keep the man standing there, and he has said so to the member next to him, not quietly. The nobles give it by a good many. Then the clerk calls the representatives by name, and she keeps the count on her fingers under her fan. It is twelve and twelve when the clerk comes to the last two, and the member from Hilo keeps him waiting, because he is looking at Elias. It is fourteen to twelve. Elias isn't looking at the clerk. He has three faces left at the end of the last bench, and he is finishing them.
 reveals: alternate history: the man who commands two countries can be sent for by the smaller, and asked
 build: Enters on "I could have stopped it." Particulars: his foot on the hot planks, and the salt dried white on his coat; the joke that he didn't make, and the riveting on the slip, which can be heard for the first time; the interpreter's kindness, and Elias undoing it; the ship in the window; Lot, who can't sit still; her fingers under the fan. Stops on him finishing the last bench after the vote has been read. *Closes* the vote.
 unsaid: who told him to let them look at his face; that his answer isn't as good as the question
@@ -33,7 +33,7 @@ It was a packet day. Half the town had come down for its letters, and the people
 
 "I need only have got up," she said. "They were waiting for me to do it. I did not put that in the letter."
 
-"No," said Elias. "I thought that there was something. It was very exact."
+"No," said Elias. "I thought that there was something."
 
 He brought the other foot down. He stood there with his box beside him and thought it over from the one end to the other, and she waited for him to ask her why. She had been getting the answer ready since April. She had it in English, and it was short, and she was not sure that it was true.
 
@@ -41,7 +41,7 @@ There was something else in his face, which was new, and it was not anger, and i
 
 "I'd better go and see them, then," he said.
 
-She took him home. The boy had been told to stand still on the top step, and he stood still, and looked his father over from the boots up, and asked him in Hawaiian whether he had come in a ship. Elias got the word for ship. He did not ask her why on that day, or on the next.
+She took him home. The boy had been told to stand still on the top step, and he stood still, and looked his father over from the boots up, and asked him in Hawaiian whether he had come in a ship. Elias got the word for ship.
 
 They had fixed it for a Thursday, nine days off, so that the members from the other islands could be there, and some of them called on him in the meantime. He gave them coffee, and said that he would rather be asked in front of the others.
 
@@ -49,7 +49,7 @@ Victoria sat with the nobles, in the middle, and the representatives were on eit
 
 There was no chair for Elias. He stood on the floor in front of the clerk's table, in the coat, which had been brushed, with the benches round him on three sides.
 
-He began in Hawaiian. He had never had much of it, and what he had was bad. But there had been a seaman from Kaʻū in the packet, and he had sat in the forecastle with the man every evening for two weeks and been put right, and he had told her so, and she had not liked to ask for a sample. The greeting was perfect. He gave them their titles, in their order, and nothing was left out. Then he wished to ask for their attention. He had only ever heard that done on a deck, and he used the words that are used there, and told the chiefs of Hawaiʻi to belay that noise.
+He began in Hawaiian. He had never had much of it, and what he had was bad. But there had been a seaman from Kaʻū in the packet, and he had sat in the forecastle with the man every evening for two weeks and been put right, and he had told her so, and she had not liked to ask for a sample. The greeting was perfect. He gave them their titles, in their order, and nothing was left out. Then he wished to ask for their attention, which he clearly hadn't thought to practice with the seaman. He used the words that are used on deck, and told the chiefs of Hawaiʻi to belay that noise.
 
 Nobody had been making any.
 
@@ -57,13 +57,13 @@ Nobody moved. One could hear them riveting, down at the slip, and it must have b
 
 At the end of the nobles' bench there was an old man who had run away to sea at fifteen, and been three years in a whaler before his family got him back. He had had his chin on his chest. He sat up, and looked round for the mate, and saw the Protector, and he began to laugh, without any sound at first, holding on to his knees. Then the man next to him had it, and it went along the bench and over to the representatives on both sides, and the member with the hymnbook had to take off his spectacles and wipe them, and every time that it had nearly stopped somebody said the words over again. It was a good while before it was quiet again, and it was not the same quiet.
 
-"My teacher was a sailor," said Elias, in English. "I think that you have heard him. You gave me a year, and three days of it are still alive. I have come to be asked."
+"My teacher was a sailor," said Elias, in English. "I think that you have heard him. You gave me a year, and three days of it remain. I have come to be asked."
 
 The interpreter put that over. He had stood at that table for eleven years, between ministers and consuls and commissioners, and he was known never to blink.
 
 ʻĪʻī got up. He was a judge as well as a noble, and he sat for the kingdom at Monterey, and he knew the reasons as well as anybody did, and he folded his hands and spoke in Hawaiian, rather low, so that one had to lean to get it. The interpreter put it into English after him.
 
-"Mr. Lincoln has written to the colored people of San Francisco," he said. "He says that your Republic will look at any child who comes, to see what it can do. That is so. I have seen it done. And he says that there are four million whom nobody will look at, and that your gold stands behind that. I should like to know why it does."
+"Mr. Lincoln has written to the colored people of San Francisco," he said. "He writes that Pacifica will look at any child who comes, to see what it can do. That is so. I have seen it done. And he says that there are four million whom nobody will look at, and that our credit stands behind that. I should like to know why it does."
 
 He sat down again.
 
@@ -77,7 +77,7 @@ Elias held up his hand. He had understood that much. He turned away from the int
 
 There was not a sound on the benches. The interpreter had blinked.
 
-"It's lent, Judge, at interest," said Elias, "and it comes back in gold. It was lent so that the South shouldn't be conquered. If Washington puts down eleven States, it will have half a million men under arms, and it will have got used to winning. We're what is west of that. And then there is only you."
+"The loan went in goods, at interest," said Elias, "and it comes back in gold. It was lent so that the South shouldn't be conquered. If Washington puts down eleven States, it will have half a million men under arms, and it will have got used to winning. We are what is west of that, the coast first, and then these islands."
 
 He went on. He told them how much it was, and on what day it fell due, and she did not hear all of it, because she had seen what he was doing.
 
@@ -87,9 +87,9 @@ Some of them did not care for it. The planter looked at the ceiling as soon as h
 
 Her brother Lot had got up, by the window, and sat down, and now he was up again. "How long do they mean to keep him standing there?" he said to the noble next to him, and he did not say it quietly. "He has come two thousand miles. They ought to be ashamed of themselves." It was the rule, the noble said, for anybody who came to be questioned. Lot said that he did not care whose rule it was, and sat down.
 
-"I made no condition about the slaves," Elias was saying. "You'll want to know whether I tried to, and I didn't. We don't allow it on our ground, and you don't on yours. A man who reaches our ground is free, and I have signed to shut the crossings against him. You've read that. I don't say that the loan does those people any good. Nobody asked them. I didn't either."
+"I made no condition about the slaves," Elias was saying. "You'll want to know whether I tried to, and I didn't. We don't allow slavery, neither on the coast nor here. A man who reaches our ground is free, and I have signed to shut the crossings against him. You've read that. I don't say that the loan does those people any good. Nobody asked them. I didn't either."
 
-The interpreter looked at him, and then he gave it to them as it was. Nobody coughed. The member from Hilo had put his finger back on the place, and he was reading it again, with his lips moving, as if it might say something else now that the man was there.
+The interpreter looked at him, and then he gave it to them as it was. Nobody made a sound. The member from Hilo had put his finger back on the place, and he was reading it again, with his lips moving, as if it might say something else now that the man was there.
 
 Elias had come to the nobles. He came to the old whaler, who grinned at him, and he came to ʻĪʻī. That was a long one. Neither of them had any expression that she could have described. Then he had come to her. She had thought that he would pass over her, or that there would be something in it for her to keep. He gave her exactly what he had given the young man from Maui. She saw how tired his eyes were, and that the new thing was still in them. In April, when it was she who was being looked at, she had looked at a shutter. She felt her face grow hot, and she did not look away from him.
 

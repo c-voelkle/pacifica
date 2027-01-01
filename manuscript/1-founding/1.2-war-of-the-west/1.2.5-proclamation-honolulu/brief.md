@@ -410,6 +410,8 @@ If approved, filed at the lock: the ship before the vote (Q3; amends the order o
 
 ## 12. The speech: the four pieces we hear
 
+**Superseded in part (author, 1 January 2027, 22:48).** The text of record is now chapter 56, r3. ʻĪʻī and Elias both say *we* and *our* for Pacifica, and not *your Republic* and *you*; the loan went in goods; it is *our credit* that stands behind the four million.
+
 Draft 3, 1 January 2027, after the outline review and an outside reading, for the author to decide (Q5; `CR-068` PP4c held the text for him). The scene is chapter 56, `their-faces`, in Victoria's eyes. The speech is long, and these are the parts that the page prints, about 250 words of it. The lines in italics say what stands between them. ʻĪʻī's question isn't counted.
 
 **1. He begins in Hawaiian.** *It is given as English with something a little wrong in it. The greeting is perfect. Then he asks for their attention in the words in which a seaman has always had it asked of him, and tells the chiefs of Hawaii to belay that noise. The Hawaiian isn't printed. Silence, then the old noble, then all of them. Then he goes on.*

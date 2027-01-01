@@ -115,3 +115,7 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *For the Hawaiian reader (Q15):* the deck words; the word for what is shut up in a fist.
 - *For the lock:* `CR-068` has California vote on the news of Honolulu's vote, and the year ends three days after this one. The mail takes more than two weeks. The page says nothing of California.
 
+**Chapter 56, r3 (author, 1 January 2027, 22:48):** his edits from the reading copy. ʻĪʻī and Elias speak of Pacifica as *we*, since the meeting is of one country's people and not of two sides. The loan went in goods, and comes back in gold (ledger, "The loan to Richmond"), so it is *our credit* that stands behind the four million. Elias hadn't thought to practice the last line with the seaman, who would have warned him. "Three days of it remain."
+- *Why it is better:* ʻĪʻī sat in the Council that made the loan an object of the war, and *our* puts him among those who have to answer.
+- *For the chapters to come:* in the mouth of either country's people, the Confederation is *we*. Lincoln's own word in chapter 54 is still *a republic*.
+
