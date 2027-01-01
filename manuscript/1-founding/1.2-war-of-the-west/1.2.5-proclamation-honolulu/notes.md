@@ -103,3 +103,15 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 
 **Chapter 55, r4 (1 January 2027).** Reading copy: https://claude.ai/artifact/BCHLwSvqunCNUMTNu2JqVk. **18:20, the author:** cut 250 to 300 words "without losing a drop of dread". Cut: most of the talk between the order and the steam, the steamer's being an ordinary one, the glances at the rail, the sleeping old man, the weeks to Monterey, and the setup at the sea wall and in the register. The sick man is gray, like ashes, and not yellow. "Twelve days" stands once, in the house on the shore, and the legislature says "since March".
 - *Learned:* when the panic is rising, a rule is stated once, by one person, and nobody argues it.
+
+**G3 passed for chapter 55 (author, 1 January 2027, 21:30):** "I'm pretty happy with ch 55. you can start drafting ch 56 next." Revision 5 carries his edits from the reading copy, and what came of his comments there.
+- *What they teach:* a speech says at once whom it is spoken to; Victoria acts when she can, and something outside her stops her; people sit down for her everywhere (54, 55), so a crowd never jostles her; Emma is hands-on and as good as Victoria, and her absence has a reason (she goes from door to door for the hospital, and is in its wards every day).
+
+**Chapter 56, r2 (1 January 2027), for the author.** Reading copy: https://claude.ai/artifact/AGSLXCGsEmPpENHck9MjAA. Drafted, then read by Pass A, B1 and B2. The speech is the approved text (draft 3), word for word.
+- *Taken:* the benches are laid out, so that the last three faces are representatives and have voted no; Victoria's own hand goes up, seven weeks late; Lot's outburst comes before the worst admission and not after it, and the member from Hilo goes back to the line about the crossings; ʻĪʻī asks in Hawaiian, and knows the reasons already; the boy meets his father, in three sentences; Lot is "her brother"; why Elias has to stand.
+- *Added in drafting:* she looks at his wrists on the plank; the old noble was three years in a whaler, so he knows the words; Elias comes to her face too, and gives her what he gives everybody; the vote stands at twelve and twelve, and Hilo makes them wait ("I am looking at him").
+- *Kept against Pass A:* the interpreter who blinks (B2 thinks that it finishes the moment), and the last sentence, which is the record's.
+- *Open, for the author:* "three days of it are still alive" stopped two readers of three. It is approved text, and stands. One reader wanted a second unfriendly question.
+- *For the Hawaiian reader (Q15):* the deck words; the word for what is shut up in a fist.
+- *For the lock:* `CR-068` has California vote on the news of Honolulu's vote, and the year ends three days after this one. The mail takes more than two weeks. The page says nothing of California.
+
