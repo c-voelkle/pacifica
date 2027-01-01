@@ -43,3 +43,9 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *The speech:* the reviewer found that the house would notice if Elias kept quiet about the Texas line. He says it himself, in the words of the article in chapter 51.
 
 - Reading copy of the records, for G2: https://claude.ai/artifact/DazXvZnkDcNvtNZsgLprnS
+
+**1 January 2027, 10:46: two outside readings of the G2 packet, forwarded by the author.** The first recommends yes to all seven questions. G2 is still the author's to give.
+- *Taken:* the clause on the Sound is Sherman's and not Marcus's; the paper money is getting on for two years old (L631); the sailor's slip is one of register, since no Hawaiian seaman would teach a wrong name for the chiefs; the speech no longer says "so that you can look at me", which gave away Alvarado's letter; four smaller cuts in the speech.
+- *Taken in its second form:* the house is told what it is voting for. The first form, "You voted the fifth object", isn't so: the Council voted it.
+- *Changed:* "Forgive the salt in it" is "I think that you have heard him".
+- *Kept for the Hawaiian reader:* the possessive that makes the chiefs his property.

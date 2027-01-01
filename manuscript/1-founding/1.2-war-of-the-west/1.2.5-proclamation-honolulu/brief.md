@@ -400,11 +400,11 @@ If approved, filed at the lock: the ship before the vote (Q3; amends the order o
 
 ## 12. The speech: the four pieces we hear
 
-Draft 2, 1 January 2027, after the outline review, for the author to decide (Q5; `CR-068` PP4c held the text for him). The scene is chapter 56, `their-faces`, in Victoria's eyes. The speech is long, and these are the parts that the page prints, about 250 words of it. The lines in italics say what stands between them. ʻĪʻī's question isn't counted.
+Draft 3, 1 January 2027, after the outline review and an outside reading, for the author to decide (Q5; `CR-068` PP4c held the text for him). The scene is chapter 56, `their-faces`, in Victoria's eyes. The speech is long, and these are the parts that the page prints, about 250 words of it. The lines in italics say what stands between them. ʻĪʻī's question isn't counted.
 
-**1. He begins in Hawaiian.** *It is given as English with something a little wrong in it. The word that he opens with is a seaman's, and isn't printed: he has called the chiefs of Hawaii what a boatswain calls the starboard watch. Silence, then the old noble, then all of them. Then he goes on.*
+**1. He begins in Hawaiian.** *It is given as English with something a little wrong in it. The greeting is perfect. Then he asks for their attention in the words in which a seaman has always had it asked of him, and tells the chiefs of Hawaii to belay that noise. The Hawaiian isn't printed. Silence, then the old noble, then all of them. Then he goes on.*
 
-> "I have that from a sailor," he said. "I have all of it from a sailor. I ask you to hear what is under it. You gave me a year, and three days of it are still alive. I have come so that you can look at me, and ask."
+> "My teacher was a sailor," he said. "I think that you have heard him. You gave me a year, and three days of it are still alive. I have come to be asked."
 
 *ʻĪʻī gets up.*
 
@@ -412,11 +412,11 @@ Draft 2, 1 January 2027, after the outline review, for the author to decide (Q5;
 
 **2. He grants it, and says what the gold is for.** *In English now, and the interpreter puts it over, and makes it kinder. Elias stops him and says the third sentence again in Hawaiian.*
 
-> "It does," said Elias. "I signed for it. It stands behind the men who hold them. It's lent, Judge, at interest, and it's to come back in gold, and I lent it so that the South shouldn't be conquered. If Washington puts down eleven States, it will have half a million men under arms, and it will have got used to winning. We're what is west of that. And then there is only you."
+> "It does," said Elias. "I signed for it. It stands behind the men who hold them. It's lent, Judge, at interest, and it comes back in gold. It was lent so that the South shouldn't be conquered. If Washington puts down eleven States, it will have half a million men under arms, and it will have got used to winning. We're what is west of that. And then there is only you."
 
 **3. He makes no condition, and no claim.** *She is watching the faces, and he is watching them too.*
 
-> "I made no condition about the slaves. You'll want to know whether I tried to, and I didn't. We don't allow it on our ground, and you don't on yours. A man who gets to our ground is free, and I have signed that he isn't to be let across to it. You've read that. I don't say that the loan does those people any good. Nobody asked them. I didn't either."
+> "I made no condition about the slaves. You'll want to know whether I tried to, and I didn't. We don't allow it on our ground, and you don't on yours. A man who reaches our ground is free, and I have signed to shut the crossings against him. You've read that. I don't say that the loan does those people any good. Nobody asked them. I didn't either."
 
 **4. What he offers.** *Then the member for Hilo, who likes to have things explained to him.*
 
@@ -424,13 +424,14 @@ Draft 2, 1 January 2027, after the outline review, for the author to decide (Q5;
 >
 > "And if they do not want it?" said the member for Hilo.
 >
-> "Then they won't ask," said Elias, "and I've lent them the other all the same."
+> "Then they won't ask," said Elias, "and the war loan stands all the same. If you give me the year, that goes with it."
 
 ### What is canon in it, and what is new
 
 - **Canon (`CR-068` PP4c, L746), in its order:** the gold does stand behind the men who hold the four million; it is lent at interest, so that the South is not conquered and the Pacific taken next; no condition about slavery; he doesn't claim that it helps the slave, or that the enslaved were asked; the offer of a loan, or surety on the customs, for freeing them; both countries forbid slavery on their own ground.
 - **New:** "You'll want to know whether I tried to, and I didn't." Canon says that there is no condition. It doesn't say that he never raised it. This makes the admission worse, and I think better.
 - **New:** the interpreter who makes it kinder, and Elias undoing it.
+- **New:** "If you give me the year, that goes with it." The kingdom puts its own hand on the gold by voting yes, and somebody has to tell it so. He can't say that this house voted the loans: that was the Council's fifth object, at Monterey in 1861 (chapter 37).
 - **New:** the last exchange. ʻĪʻī never makes a point twice, so somebody else has to ask the next question, and the answer leaves Elias with nothing to stand on.
 - **New here, and in the locked pages already (chapter 51):** the crossings of the Texas line. This house has read the articles, and the member for Hilo asked in April who the line was shut to. If Elias left it out, the room would notice.
 - **Left out on purpose:** that the credit falls due if Richmond goes back to the Union. `CR-068` has it printed with this answer, and she needn't hear it. Also left out is the poor debtor who ought to train his four million. It is in `CR-068` and it is good economics, and in that room it would sound like a price on them. It can be in the part that she doesn't hear.
