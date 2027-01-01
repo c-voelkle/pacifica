@@ -5,7 +5,7 @@ turn = """They win the battle, and at dark the fort's flag is still up; and Linc
 canon = ["CR-115", "CR-061", "CR-114", "CR-068"]
 mode = "pov"
 mode_note = "Caleb, for three pieces of a campaign that only he could have; then Elias, who doesn't know yet that it is won."
-draft = "r4"
+draft = "r5"
 locked = 2027-01-01
 +++
 
@@ -87,7 +87,7 @@ They came at the river end. It gave. It went back ten yards, and it went back tw
 
 And here were the wagons.
 
-He heard them before he saw them. They had started them from way back in the trees, at a run, and the first was out in the open already with six mules to it and the canvas cracking. The driver was standing up. He had his feet apart, and the lines in one hand, and he was whipping them, left side and right side, and yelling, and he had no hat, and he could not have been more than twenty. There was another behind him. There was a whole string of them. Caleb was at the end of the ditch by that time, on the bad leg, with a rifle that he had picked up. He was yelling as well. There were not enough people there to yell at. The half of his men were looking the wrong way, and the other half were going backward, and he saw how it would be. They were going to get in. They would go in through that gate with the driver standing up, and Canby would have wagons, and would eat until spring, and he would have come all this way since April, and dug a hole.
+He heard them before he saw them. They had started them from way back in the trees, at a run, and the first was out in the open already with six mules to it and the canvas cracking. The driver was standing up. He had his feet apart, and the lines in one hand, and he was whipping them, left side and right side, and yelling, and he had no hat, and he could not have been more than twenty. There was another behind him. There was a whole string of them. Caleb was at the end of the ditch by that time, on the bad leg, with a rifle that he had picked up. He was yelling as well. There were not enough people there to yell at. The half of his men were looking the wrong way, and the other half were going backward, and he saw how it would be. They were going to get in. They would go in through that gate with the driver standing up, and Canby would have wagons, and would eat until spring, and Caleb would have come all this way since April, and dug a hole.
 
 On the other side of the river there was nothing at all. You could see hats in the grass there, a row of them. The wagon was a hundred yards from the trees, and it was sixty, and it was thirty. Nobody had fired. The lead mules saw the trees, and laid their ears back, and the boy hit them, and they put their heads down and went in between. They were through. There were two through, and there were four. Caleb would have fired himself. He opened his mouth to holler across at them.
 

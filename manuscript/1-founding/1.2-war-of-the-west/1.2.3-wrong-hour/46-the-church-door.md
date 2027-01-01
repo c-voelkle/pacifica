@@ -5,7 +5,7 @@ turn = """The valley is theirs to feed and to persuade, and both have a price.""
 canon = ["CR-115", "CR-061", "CR-066", "CR-110"]
 mode = "pov"
 mode_note = "Caleb, then Elias: the lower river and the upper, in the same fortnight."
-draft = "r5"
+draft = "r6"
 locked = 2027-01-01
 +++
 
@@ -94,7 +94,7 @@ The next one up was a girl with a baby tied on her. She had heard that. She look
 
 So it went on. The corporal put in the scoop, and it smoked a little, and she went up to the wheel and said a name, and the steward touched the pen to his lip, and wrote. The scoop went in. The pen went to the lip. Caleb had a star on his coat and a dozen men with carbines, and he held the tailboard. From there you could see the church, and the white sheet on the door of it. He stood there until the wagon was empty.
 
-María was in the gateway with the tray and the empty cups. One of the scouts was sitting there on his heels, a Sonoran, who whittled spoons and gave them away, and he held one out to her as she went by, and said a word to her, to be friendly. It was not Spanish. The cups rattled. She had stopped. She looked round at the door of the house, and there was nobody in it. Then she looked at the ground in front of her shoes, and went on in past the spoon, with the tray held level.
+María was in the gateway with the tray and the empty cups. One of the scouts was sitting there on his heels, a Sonoran, who whittled spoons and gave them away, and he held one out to her as she went by, and said a word to her, to be friendly. It was not Spanish. The cups rattled. She had stopped. She looked round at the door of the house, and there was nobody in it. Then she looked at the ground in front of her shoes, and went on in, past the spoon.
 
 They went on up the river. By noon there was another church tower, and some cottonwoods with nothing on them, and a road that turned off to it between two walls. He pulled up. He had nine wagons of it left, and they were wanted at Santa Fe. He sat and looked for the smoke. There was something white on the church door over there, not much bigger than his thumbnail from where he was, and one corner of it was moving.
 
@@ -197,7 +197,7 @@ When they came out the light had started to go, and it had got a great deal cold
 
 "I can see that," said Elias.
 
-He thanked him. The boy looked up at Carson, to know if it was all right to let go now.
+He thanked the boy, who looked up at Carson, to know if it was all right to let go now.
 
 Carson had begun to get the saddle off Elias's horse. "You've got Navajos," he said. "They were coming in to Santa Fe when I heard, a couple of the big men. They want to talk to you about the children."
 
