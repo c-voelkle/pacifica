@@ -5,23 +5,23 @@ turn = """The Republic ties itself to Richmond a few weeks before the war change
 canon = ["CR-115", "CR-068", "CR-061", "CR-114"]
 mode = "mixed"
 mode_note = "Elias, and then eighty words from the Chronicler, because nobody at Monterey can see into that drawer."
-draft = "r6"
-locked = 2026-12-30
+draft = "r7"
+locked = 2027-01-01
 +++
 
 § the-two-fans · elias · 1862-08
 <!--
 where: Ericsson's office above the yard, Carquinez
 present: CT-ELIAS, CT-ERICSSON, a clerk with the mail (recites the postmarks)
-mentioned: CT-MARCUS-I, CT-LOGAN-TURNER, the river pilot, the ship's engineer
+mentioned: CT-MARCUS-I, CT-LOGAN-TURNER, CT-UEHARA-HISA, the river pilot, the ship's engineer
 turn: Ericsson hears which fan ran, and for the first time asks for paper to write to an apprentice.
-synopsis: Ericsson will not sit down, so Elias has to read it to him. Marcus names everybody, the pilot and the firemen too. It was the fourth day inside the bar, and the coal was half slate, and the men had their heads up the hatch for air. Elias hears it as he reads it. He was there when Turner asked. A sea wet the belt that drove the port fan, and it flew off. With one fan she could go or she could turn her turret, and her engineer gave everything to the turret. The pilot had her anchored where the Union's ships had to come to her. Leather, shouts Ericsson. Who puts leather in a ship? "You did," says Elias. The starboard fan ran. If it had not, they would have gone past her to Portland, and the column would have had to come back from the Rio Grande. Ericsson sits down. He asks if Turner is alive. Then he asks what sort of paper a person can get in this office. The clerk has nothing from the Gila.
+synopsis: Ericsson will not sit down, so Elias has to read it to him. Marcus names everybody, the pilot and the firemen too. It was the fourth day inside the bar, and the coal was half slate, and the men had their heads up the hatch for air. Elias hears it as he reads it. He was there when Turner asked. A sea wet the belt that drove the port fan, and it flew off. With one fan she could go or she could turn her turret, and her engineer gave everything to the turret. The pilot had her anchored where the Union's ships had to come to her. Leather, shouts Ericsson. Who puts leather in a ship? "You did," says Elias. The starboard fan ran. If it had not, they would have gone past her to Portland, and the column would have had to come back from the Rio Grande. Ericsson sits down. He asks if Turner is alive. Then he asks what sort of paper a person can get in this office. Elias gives the clerk a small heavy packet for the Naha brig, for the mission's interpreter, and tells him that he needn't put it down. The clerk has nothing from the Gila.
 reveals: technology: a ship is saved by the part that was doubled because someone asked what fails
 build: Enters on Ericsson telling him to read it again from the coal. Particulars: the wet belt; the hand with the finger gone; the sheet of paper. Stops on the clerk going through the mail, and nothing in it from the Gila. *Closes* the ship; *leaves* the column out of sight.
-unsaid: that a question saved the river
+unsaid: that a question saved the river; whom the packet is for, and why it is not to be entered
 weight: scene
 target: 700
-note: CR-115 A6.1, D-13; L674, L676; CR-114-R1 D-3: Ericsson has not forgiven Elias for sending Turner south, so he asks whether he is alive and not where he is. The locked chapters 33 and 34 have the question and the two fans; it is not explained again beyond a clause. The likeness to Logan's bad link in I-5 is never pointed at. Whether the letter arrives is not told. The section's one comedy. *Belt* and never *strap*, which is Pruett's (outline review). One clause says that she was finished in the spring and sent out to the river, since the reader last saw her unbuilt. The reader knows what happened at Mesilla, and Elias does not. Stage 3: the day of the fight; the ship's name (OPEN in canon); whether *Portland* and the column's recall can be said so flatly.
+note: CR-115 A6.1, D-13; L674, L676; CR-114-R1 D-3: Ericsson has not forgiven Elias for sending Turner south, so he asks whether he is alive and not where he is. The locked chapters 33 and 34 have the question and the two fans; it is not explained again beyond a clause. The likeness to Logan's bad link in I-5 is never pointed at. Whether the letter arrives is not told. *The packet* (author, 1 January 2027): it prepares chapter 57, where the reader learns of the boy. The name on it is the one that Hisa had him write in his book in I-3. Nobody explains it, and Elias doesn't think about it. The money goes through Satsuma's house at Kagoshima and never in his name (CR-098 C1). The section's one comedy. *Belt* and never *strap*, which is Pruett's (outline review). One clause says that she was finished in the spring and sent out to the river, since the reader last saw her unbuilt. The reader knows what happened at Mesilla, and Elias does not. Stage 3: the day of the fight; the ship's name (OPEN in canon); whether *Portland* and the column's recall can be said so flatly.
 status: locked
 -->
 
@@ -86,6 +86,16 @@ The clerk had come in with the mail that had been sent up after him, and he sort
 "Paper, sir?"
 
 "To write on!"
+
+Elias had taken a small packet out of his coat, and he laid it with the letters that were to go. It was heavy for its size.
+
+"That's for the Naha brig," he said.
+
+The clerk turned it over. *For the mission's interpreter,* it said. He had his pen in the ink already. "What shall I put it down to, sir?"
+
+"It isn't the Republic's," said Elias. "You needn't put it down."
+
+The clerk looked at the pen, and wiped it.
 
 "Is there anything from the Gila?" said Elias.
 

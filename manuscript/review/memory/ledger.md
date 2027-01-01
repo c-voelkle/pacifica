@@ -228,6 +228,7 @@ Through chapter 52 (April 1863). The two interchapters after chapter 31, I-3 (Ed
 | That the advice on Kalama Island was Elias's, and the license the Republic's | Elias, Victoria (December 1858) | Alexander, as far as the page has shown. ʻĪʻī looked on and nodded at "good advice" (ch. 36); the page does not say that he knows. The Council has not been told |
 | Elias's line to Montgomery, and that a Southern agent then came | Victoria (May 1861); the Council, from him (July) | Baker, who was told "everything that'll be printed"; the public |
 | What Elias has besides the letters to the South: asked "And that is all?", he said "That is all of those" (ch. 35) | Elias. The page does not say what else there is | Victoria, as far as the page has shown |
+| A packet for the Naha brig, *For the mission's interpreter*, that Elias will not have entered (August 1862, ch. 44) | Elias; the clerk saw the name on it. The page does not say what is in it or why | Ericsson was in the room and took no notice; Victoria, as far as the page has shown |
 | The seal on the kingdom's islands | The Council, Victoria, Sherman | Baker, who has the five objects; Washington |
 | That the Council's first vote on the answer failed | The Council; Baker was told "you very nearly had them" | Washington, unless Baker says so |
 | Why the lump of pitchblende reads too strong | Nobody; a query in the margin | — |

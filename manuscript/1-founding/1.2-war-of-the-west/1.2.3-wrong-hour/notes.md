@@ -233,3 +233,5 @@ He read r1 in the Claude Doc, with seven comments and edits of his own, all in r
 **31 December 2026:** `CR-115-R1` (r3) approved and integrated with `CR-114-R1` (author, 08:54). `D-2`, what Elias sees in the village in January 1863, goes to the brief of 1.2.4.
 
 **31 December 2026, 13:51, one change after the lock** (chapter 47, `said-twice`; author). A plant for chapter 49, where Silas's lips move over his father's roster: Elias's lips move when he goes down his columns.
+
+**1 January 2027, 05:58, one change after the lock** (chapter 44, `the-two-fans`; author). Elias gives the clerk a packet for the Naha brig, *For the mission's interpreter,* and will not have it entered. It is the sign that prepares the boy at Kagoshima, whom the reader learns of in chapter 57. A line from Hisa with the boy's height was considered and dropped (the units, and too pointed). One word differs from what the author read in the chat: Elias *laid* the packet with the letters, because *put it down* comes twice more. The digest follows.

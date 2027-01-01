@@ -1,8 +1,8 @@
 # 1.2.5 The Proclamation in Honolulu: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, revision 1 (31 December 2026), **for G1**. The questions in §9 are the author's to decide. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L746`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
+Stage 1 of `manuscript/PROCEDURE.md`, revision 2 (1 January 2027), **for G1**. The questions in §9 are the author's to decide, except Q6, which is settled. Revision 2 gives Elias his reason on the night (scene 7) and prepares the reader for the boy at Kagoshima in chapter 44. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L746`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
 
-**Already decided (author, 29 to 31 December 2026):** the nine scenes, their eyes and their substance (`CR-116` A9 to A16, `D-1`, `D-2`, `D-4`, `D-11`, `D-12`, `D-14`, `D-16`, `D-17`); how Kalanimoku stands (`CR-115-R2` A16); "Is there anything else?" is not used again.
+**Already decided (author, 29 to 31 December 2026):** the nine scenes, their eyes and their substance (`CR-116` A9 to A16, `D-1`, `D-2`, `D-4`, `D-11`, `D-12`, `D-14`, `D-16`, `D-17`); how Kalanimoku stands (`CR-115-R2` A16); "Is there anything else?" is not used again. **Since revision 1 (1 January 2027):** why Elias does not tell her, and how the night ends; the packet in chapter 44 (Q6).
 
 **Span:** 27 August 1862 to 30 November 1863. **POV:** Victoria and Elias, with one short Chronicler passage if Q9 is approved. **Length:** about 12,500 words in eight chapters (the reader's 53 to 60). **Seams:** before it, I-6 ends on the road out of Vicksburg on the night of 17 May 1863. The section then goes back nine months. After it, 1.2.6 opens in March 1864, when Caleb brings Marcus two papers.
 
@@ -38,7 +38,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, revision 1 (31 December 2026), **for G1**.
 | 4 | Clean papers | A ship shows her what the kingdom has already given away | some houses in four streets | the name of the ship, written down | **yes** (the sickness is held) |
 | 5 | The guest in the porch | The house puts the vote over, and she lets it | five weeks to the end of the term | what she leaves out of her letter | no |
 | 6 | Their faces | He crosses the ocean, and is asked | he has to grant the point | how long a narrow yes will last | **yes** (the vote) |
-| 7 | That night | The word is given, and he owes her one | he tells her about one boy | what she didn't ask | no |
+| 7 | That night | The word is given, and he owes her one | he tells her about one boy, and means to tell her about the other | he was a minute late, and glad of it | no |
 | 8 | The parade | He spends the new year of power on a new ally | he will not ask Honolulu about it | the wire from the East: Lincoln isn't stopping | no |
 | 9 | The Terms *(new)* | He prints that either legislature can dismiss him | — (a document and its reader, 350 words) | whether anybody will take them | no |
 | 10 | The strays | The war will need better guns and more time | what becomes of what is struck out | — | **yes** (the tables) |
@@ -47,11 +47,11 @@ Stage 1 of `manuscript/PROCEDURE.md`, revision 1 (31 December 2026), **for G1**.
 
 ### The undertow: what she didn't ask
 
-In San Antonio Elias asked Caleb for the whole of it and did not get it. Here he tells the truth twice in a day, at noon to a house full of strangers and at night to his wife. The second time he stops one short, and she leaves the door open for him.
+In San Antonio Elias asked Caleb for the whole of it and did not get it. Here he tells the truth twice in a day, at noon to a house full of strangers and at night to his wife. The second time he gets as far as her name, and she is asleep.
 
-- *Nobody lies and nobody suspects.* It is an offer, and he doesn't take all of it.
-- The reader knows from that page on, and is alone with it. Victoria learns it in 1881.
-- *It isn't pointed at again in this section.* The only later sign is a payment that goes out with the autumn mail, in one clause (Q6).
+- *Nobody lies and nobody suspects.* He means to tell her, and that is why he isn't a monster. His fault is that he's relieved, and then that there's a morning and he doesn't use it.
+- The reader has had one sign of it, in chapter 44, and is sure from this page on. Victoria learns it in 1881.
+- *It isn't pointed at again in this section,* unless the author wants the news from Kagoshima in chapter 59 (Q6b).
 
 ### The hidden spine: the ones who are left out of the count
 
@@ -69,7 +69,7 @@ On paper this section has a dead child, a plague ship, a great speech, a confess
 3. **The speech is heard, and not reprinted.** We are in her eyes. She hears about a third of it, and watches faces for the rest (Q5).
 4. **No one in Honolulu says that the Republic is in the right.** ʻĪʻī's question is better than the answer, and the page lets it be so.
 5. **The two papers are never on one table** (`CR-116` A10). Nobody compares Mankato with the Proclamation.
-6. **She doesn't suspect, and he doesn't squirm.** One reason, a true one, and he lies awake.
+6. **She doesn't suspect, and he isn't cold.** He has a husband's reason and not a minister's. Nobody interrupts him: Caleb was cut off by the boy's question at San Antonio, and it would look like the same trick.
 7. **Peirce's rule is right,** and the reader should admire it.
 8. **Nothing points forward** to Hilo, to 1865 or to 1881.
 
@@ -100,7 +100,7 @@ On paper this section has a dead child, a plague ship, a great speech, a confess
 | **54. Good Hawaiian** | The porch (Victoria, early 1863, 600) · Another page (Victoria, some weeks later, 700) | 1,300 | "Is there another page?" |
 | **55. Clean Papers** | Clean papers (Victoria, March and April 1863, 1,000) · The guest in the porch (Victoria, late April, 600) | 1,600 | her letter, and what isn't in it |
 | **56. Their Faces** | Their faces (Victoria, the landing and Thursday, 28 May 1863, 2,300) | 2,300 | the count |
-| **57. That Night** | That night (Elias, the same, 1,200) | 1,200 | he listens to her breathe |
+| **57. That Night** | That night (Elias, the same, 1,200) | 1,200 | he says her name, and she's asleep |
 | **58. The Parade** | The parade (Elias, Salt Lake, 24 July 1863, 1,200) · The Terms (Chronicler, August 1863, 350) | 1,550 | "dismissed every twelvemonth" |
 | **59. The Strays** | The strays (Elias, Carquinez, autumn 1863, 900) · Sheet two (Elias, Monterey, the same weeks, 900) | 1,800 | a line struck out with the ruler |
 | **60. For a Day** | For a day (Victoria, Monday, 30 November 1863, 1,400) | 1,400 | Lot, on how long a year is |
@@ -157,10 +157,24 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 - *What the boy is telling him,* at length and in Hawaiian, is about the ship. Elias gets *iron*, and *no sail*, and a number that can't be right. The boy waits to be understood, on the outsides of his feet.
 - He tells her in order, as he does. Her questions are the ones that one asks about a child. Then the offer, in the voice in which she would tell him where the lamp is.
-- **She doesn't ask whether there are others.**
-- *The other boy (Q6).* No locked page has told the reader. It is told here plainly, once: at Kagoshima there is a man whom he pays *(how often is for Stage 2)*, and a boy who is four. He knows the sum by heart. He has never been told what the boy looks like.
-- His reason is a true one. It is a matter of state, and there is a name in it that isn't his to give. He listens to her breathe.
-- *She has told him hers on the wharf.* No line reminds us of it.
+- **She doesn't ask whether there are others.** She is tired out. She has carried a sick king, an epidemic and a vote.
+- **Why he doesn't tell her (author, 1 January 2027).** Silas costs her nothing. He came before her, and nobody had told Elias. The other boy can't be told without his age, and she can count. He is four, so it was the spring of 1858, when her brother was still saying no, and she had refused another man and sung about it so that all Honolulu knew why. Elias thought he had lost her. She had not given up.
+- *What goes on in his head, in this order:*
+    1. Relief. He was ready for her to be angry, and she offers the boy a room.
+    2. He means to tell her. He has never been so near it, and it is her kindness that brings him there.
+    3. He does the sum as she would do it. In the rain at Nuʻuanu he told her two things that she wouldn't hear from anybody else, and there was a third.
+    4. He sees what it would do to what she has just said. She gave the room freely, and now she would have to wonder what she had given it to.
+    5. He looks for the first word, and it takes him too long.
+- *The reader is prepared.* In chapter 44 he sent a packet to *the mission's interpreter* and wouldn't have it entered. Here the same words bring it back, and one sentence is enough: she had a boy, and he was four. Nothing else is explained. Her name isn't used.
+- *The reason of state* gets one clause at most, and he knows that it has worn thin. The purge that made the child dangerous was Ii's. *(Hist.: Ii was killed in March 1860; Stage 3 checks it against canon.)*
+- *The end.* She is asleep on his arm. In the direction of:
+
+> He had it. He would begin with the year, since she would get to the year in any case. "Victoria," he said.
+>
+> She did not answer. Her hand was open on his chest, and it had got heavy. He lay and listened to her breathe, and what he felt, before he felt anything else, was that he had been let off.
+
+- *The morning* is not a scene. One clause in chapter 58 may say that they talked about the ship.
+- *She has told him hers on the wharf* (Q4). No line reminds us of it.
 
 **8. The parade.** `CR-116` A14 and L690 govern. *Cut to 1,200 words, with one thing added.*
 
@@ -257,7 +271,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 | Frederick Genth | CT-FREDERICK-GENTH | 1820 | 43 | a line or two |
 | Brigham Young | CT-BRIGHAM-YOUNG | 1801 | 62 | the parade |
 
-**In thought or on paper:** Silas; Kiyoshi (CT-KIYOSHI, born 1859), and the interpreter, whose name Elias does not think; Lincoln; Marcus.
+**In thought or on paper:** Silas; Kiyoshi (CT-KIYOSHI, born 1859), and the mission's interpreter (CT-UEHARA-HISA), whose name Elias does not think; Lincoln; Marcus.
 **Without an ID:** her father, Mataio Kekūanāoʻa, in the Council room on 30 November. Named once.
 **Walk-ons:** the reader on the porch; the harbor master; the old woman who knows faces; the old noble who laughs; the seaman; the captain with the tide table; the visitor from the mission.
 **Off the page:** Caleb, Abigail, Hisa, Logan, Vallejo, the bishop.
@@ -267,9 +281,9 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 - **Paid here:** `ask-in-person` (1861) in chapter 56; `the-paper-money` (1861) in chapter 59; `ruled-sheet`, a further payment.
 - **Advanced:** `the-line` (one of the three papers); `struck-readings` (I-8); `the-interpreter` (what came of that night in Edo); `anything-else` (1887).
 - **Planted (proposed):** `the-ships-name` (1864); `room-in-this-house` (1881); `the-space-above` (1865); `a-short-time` (1865).
-- **What the reader knows and Victoria does not:** the letter from San Pablo; from chapter 57, the boy at Kagoshima.
+- **What the reader knows and Victoria does not:** the letter from San Pablo; the packet in chapter 44; from chapter 57, the boy at Kagoshima.
 - **What the reader knows and Elias does not:** what Caleb said at the mill; that she had stood by with the ship in her mind.
-- *Checked:* no locked page says that there is a child in Japan. I-3 ends on the fire, and chapter 48 on Elias dropping the subject of children a sentence too soon.
+- **The boy at Kagoshima, as far as the pages go:** I-3 (the night in Edo, and the name that she has him write in the book); chapter 35 ("That is all of those"); chapter 44 (the packet, added on 1 January 2027); chapter 48 (he drops the subject of children a sentence too soon). None of them says that there is a child.
 
 ## 6. Voices and layers
 
@@ -320,7 +334,9 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 **Q5. One day for the speech and the vote, and how much of the speech.** *Recommended:* he lands in the third week of May, and the house sits on Thursday, 28 May 1863, three days before the term is out. Of the speech we hear about 250 words, in four short pieces, with her eyes between them. The rest is said to be long. `CR-068` holds the text back for the author: I would draft the four pieces for Stage 2, so that you can decide them before there is a scene around them.
 
-**Q6. The reader learns of the boy at Kagoshima here.** It is the largest thing in the section that nobody has told you in so many words. `CR-116` A13 puts it in his mind that night, and until now the plan was that the reader would meet Kiyoshi in Hisa's second interchapter, in 1877. *Recommended:* tell it here, in five or six plain sentences, without Hisa's name. A close scene in which he lies awake over it cannot hide what it is. *The alternative:* he thinks only that there is something else. That would be the third time that the book has winked at the reader about it.
+**Q6. The reader and the boy at Kagoshima. Settled (author, 1 January 2027).** The reader is sure of him on this night, and is prepared for it by the packet in chapter 44. That chapter has been reopened for those lines. Elias isn't silent out of policy: he means to speak, and she has gone to sleep. *Considered and dropped:* a line from Hisa with the boy's height, and a mark on the doorpost in chapter 56.
+
+**Q6b. The news from Kagoshima (new).** In August 1863 British ships shell Kagoshima and burn the glassworks (L452). By the autumn Elias would have heard, and he wouldn't know whether the boy was alive. *Recommended:* one clause in chapter 59, among the mail: the brig is in, and there's a list of the glassmen who are coming, and he reads it through to the end and then reads it again. Nobody asks him why. It makes him pay a little for having been let off. *The alternative:* leave it out, and 1.2.6 or a later section tells of the glassmen.
 
 **Q7. The society's name.** *Recommended:* in 1863 it is some women in a house, with their sleeves up, and nobody has called it anything. The name and the officers come in August 1864, as in history. L781 then says that she *begins* it in 1863. *The alternative:* canon as it stands, founded in 1863.
 
@@ -346,7 +362,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 ## 10. For the section's canon amendment
 
-If approved, filed at the lock: the ship before the vote (Q3; amends the order of `CR-116` A10 and A11); what she tells him on the wharf (Q4; amends A10); the day (Q5; amends A12); what the reader learns (Q6; `CR-098` C1, `CR-107`'s plan for Hisa's second interchapter); the society (Q7; L781); the Hawaiian printing of the Proclamation (corrects `CR-068` G4); the Terms as a Chronicler passage (Q9); the hours of 30 November and the visitor (Q11; amends A16, L794); Lot's remark (Q12).
+If approved, filed at the lock: the ship before the vote (Q3; amends the order of `CR-116` A10 and A11); what she tells him on the wharf (Q4; amends A10); the day (Q5; amends A12); what the reader learns, and why he doesn't tell her (Q6; amends `CR-116` A13, notes `CR-098` C1 and `CR-099` C); the packet in chapter 44 (Q6; a note in `CR-115-R1`); the society (Q7; L781); the Hawaiian printing of the Proclamation (corrects `CR-068` G4); the Terms as a Chronicler passage (Q9); the hours of 30 November and the visitor (Q11; amends A16, L794); Lot's remark (Q12).
 
 ## 11. For Stage 3
 
@@ -362,6 +378,8 @@ If approved, filed at the lock: the ship before the vote (Q3; amends the order o
 - The Privy Council's minutes of 30 November 1863, in full; where the king died; when the guns were fired.
 - What the missionaries said to her that year, and which of them.
 - The moon on 28 May 1863.
+- When Ii dies in this history, and what danger was left to the boy and his mother by 1863.
+- The shelling of Kagoshima: the day, and how soon the news could reach Monterey (Q6b).
 
 ## Sources used for this brief
 
