@@ -5,8 +5,8 @@ turn = """The valley is theirs to feed and to persuade, and both have a price.""
 canon = ["CR-115", "CR-061", "CR-066", "CR-110"]
 mode = "pov"
 mode_note = "Caleb, then Elias: the lower river and the upper, in the same fortnight."
-draft = "r4"
-locked = 2026-12-30
+draft = "r5"
+locked = 2027-01-01
 +++
 
 § the-ovens · caleb · 1862-12
@@ -139,7 +139,7 @@ He was on his way to Texas, and he should have been at Santa Fe, with his boots 
 
 He moved off then, between the graves, toward the gate. He walked as if the ground was something that he had heard about and did not altogether trust, and Elias, who was a head taller, had to step out to keep up with him.
 
-The snow in the plaza was packed hard, with straw tracked across it, and there was nobody about. It was the fifteenth of December. On the first of January Lincoln's paper would be the law. It had come out in September, on the back of a battle, two and a half weeks after Elias had told Sherman that it could not be before the spring. He had thought about that conversation most of the way across Arizona. He wanted something signed by then, here, with this year's date on it.
+The snow in the plaza was packed hard, with straw tracked across it, and there was nobody about. It was the fifteenth of December. On the first of January Lincoln's paper would be the law. He had thought about that most of the way across Arizona. He wanted something signed by then, here, with this year's date on it.
 
 "They're coming home," said Carson. "My boys. Canby's letting them out a company at a time, he can't feed them. I gave him back my commission when I heard Santa Fe was gone, and he was decent about it, and your general let me by." He had his head down, into the wind. "There's some in there whose fathers are back in that yard. Then there's some whose uncles put them in it. They've been under the one blanket since a year ago, two and two, and I don't know as they ever said a word about it. They're bringing their rifles. They'll come in with me, if I say so, under their own captains. But they won't be yours. They'll swear to the country, and not to you, and you're not to send them against the Union, because I told them you wouldn't."
 

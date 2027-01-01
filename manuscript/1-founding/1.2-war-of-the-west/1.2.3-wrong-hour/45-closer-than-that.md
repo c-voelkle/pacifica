@@ -1,12 +1,12 @@
 +++
-dateline = "The Jornada del Muerto and Valverde · October 1862"
-synopsis = """Caleb lays water along the Jornada in plain sight, on the ground where he was carried in 1841. At Valverde the column takes Canby's wagons and cannot keep his men out of the fort. The surgeons go in under a flag. In the evening the mail comes up, with a letter about wheat and four words at the foot of it."""
-turn = """They win the battle, and at dark the fort's flag is still up."""
-canon = ["CR-115", "CR-061", "CR-114"]
+dateline = "The Jornada del Muerto, Valverde and Monterey · October 1862"
+synopsis = """Caleb lays water along the Jornada in plain sight, on the ground where he was carried in 1841. At Valverde the column takes Canby's wagons and cannot keep his men out of the fort. The surgeons go in under a flag. In the evening the mail comes up, with a letter about wheat and four words at the foot of it. Eleven days later, at Monterey, Sherman brings Elias the paper that he had said could not come before the spring."""
+turn = """They win the battle, and at dark the fort's flag is still up; and Lincoln has done what Elias said he couldn't."""
+canon = ["CR-115", "CR-061", "CR-114", "CR-068"]
 mode = "pov"
-mode_note = "Caleb alone: three pieces of a campaign that only he could have."
-draft = "r3"
-locked = 2026-12-30
+mode_note = "Caleb, for three pieces of a campaign that only he could have; then Elias, who doesn't know yet that it is won."
+draft = "r4"
+locked = 2027-01-01
 +++
 
 § closer-than-that · caleb · 1862-10
@@ -132,3 +132,70 @@ He read it by the fire, with his leg out straight. It was about seed wheat. The 
 The surgeon's boy went by with a bucket. They had got that mule, or it had stopped.
 
 Caleb took the letter over to the saddlebag and put it in with Eyre's paper, and the watch. It was going. He had wound it the night before, in the ditch, as he did every night. Then he borrowed a pencil, and wrote to Elias. He said that they had had a fight, and had got the wagons, and that there was a report coming. He said that the wheat sounded all right to him, and he would go and see the people about it himself. The knee was fair. There was half the page left. He put down that Dolores was well, and had been no help to anybody.
+
+§ the-creek · elias · 1862-10-27
+<!--
+where: the Protector's office, Monterey
+present: CT-ELIAS, CT-SHERMAN
+mentioned: CT-ABRAHAM-LINCOLN, CT-CALEB, CT-EDWARD-CANBY, Richmond's agent
+turn: Elias learns that Lincoln has done it, and that nothing but an armistice stops what he signed.
+synopsis: Sherman has run across the plaza with Sunday's newspaper. Eleven days ago the boat before brought the battle on the Antietam, which Elias read as a draw, and he has slept well since. Lincoln has used it. The paper leaves out the four slave States that stayed in, and is dated six weeks before Illinois votes. Can he call back the shoes? They are ordered. Only an armistice stops the rest. Elias had better go down to the river. Sherman picks up the agent's sample shoe and looks at the sole, and there is nothing on it but the size.
+reveals: character: each of Elias's three reasons was sound, and the paper goes round all of them
+build: Enters on Kentucky. Particulars: the newspaper folded small; the date at the bottom; the left shoe holding down the mail. Stops on the shoe set down again. *Leaves open* what the Republic will look like on New Year's Day.
+unsaid: "with your name on their shoes" (chapter 44)
+weight: scene
+target: 560
+pays-off: the-desk
+note: Added after the lock (author, 1 January 2027). CR-068 B8, G4. *The mails:* New York boats of the 1st, 11th and 21st, about twenty-five days (1.2.2 research): the battle about 16 October, the paper of 22 September on the boat of 1 October, in on Sunday the 26th. The ruled sheet is not got down (CR-116 A3: three times only, next in autumn 1863). Nobody explains the shoe; it is a sample that the agent had already, since nothing ordered on 4 September could be back. The reader knows that Valverde is won, and Elias doesn't. The shoe and the Saturday boat are invented.
+status: locked
+-->
+
+"What does he do about Kentucky?" said Elias.
+
+"Nothing," said Sherman. "He's left it out."
+
+Sherman had got hold of the newspaper first. It had come in on Sunday's steamer, and this was Monday, the twenty-seventh of October. He had read it standing up in his own office, and run across the plaza with it in his shirtsleeves, and told Elias the whole of it from the doorway in about four words. Now he was walking, to the window and back, with the thing folded small in his hand.
+
+The boat before that had brought the battle. It was at a creek in Maryland, the Antietam, and the New York papers had it down for a great victory. Elias had gone through it with a pencil. Lee had stood there the whole of the next day, in front of them, waiting to be hit again, and then he had taken his guns home over the Potomac in the night, and McClellan had let him. That had come eleven days ago. Elias had slept very well since.
+
+"How can he leave it out?"
+
+"Like this," said Sherman, and he found the place. "'All persons held as slaves within any State, or designated part of a State, the people whereof shall then be in rebellion.' Then is New Year's Day. If you've stayed in, you keep yours."
+
+"Give it here."
+
+It was mostly law, and as dry as a bill of lading. Elias went down it for the four States, and they were not in it anywhere. He had stood at that window and named them over. It came to three million and a half, when you had taken those out. At the bottom was the date, the twenty-second of September. They would be voting in Illinois a week from tomorrow, and Lincoln had given them six weeks to read it in.
+
+"He hadn't got anything to say it on the back of," said Elias.
+
+"He had that creek."
+
+"That was a draw. I showed it to you. You said that it was a draw."
+
+"It was," said Sherman. "He's used it."
+
+He had got round to the desk. There was a shoe on it, a brown one, a left, holding down the mail. The gentleman from Richmond had brought it in on Friday so that Elias could see the stitching.
+
+"Can you call those back?" said Sherman.
+
+"The order went on the fourth. He'll have the leather cut."
+
+"The rest of it, then. What stops it?"
+
+"An armistice."
+
+"What else?"
+
+Elias had written it himself, in plain words, for anybody to read. "Nothing else," he said.
+
+Sherman went to the window. Down on the bench they had got hold of a paper too, and one of them was reading it out to the others, and kept having to go back.
+
+"Nine weeks," said Elias. "What have we got from Caleb?"
+
+"Nothing this month. He might be in Santa Fe. He might be in the fort, eating Canby's beef."
+
+"I'd better go down there."
+
+"There's a boat for San Pedro on Saturday," said Sherman.
+
+He picked up the shoe. He bent it, and it was good leather, and he put his thumb along the seam. Then he turned it over and looked at the sole. There was nothing on it but the size. He set it down again on top of the mail.
