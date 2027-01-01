@@ -1,6 +1,6 @@
 # 1.2.5 The Proclamation in Honolulu: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, revision 2 (1 January 2027), **for G1**. The questions in §9 are the author's to decide, except Q6, which is settled. Revision 2 gives Elias his reason on the night (scene 7) and prepares the reader for the boy at Kagoshima in chapter 44. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L746`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
+Stage 1 of `manuscript/PROCEDURE.md`, revision 3 (1 January 2027), **for G1**. The questions in §9 are the author's to decide, except Q6, which is settled. Revision 2 gave Elias his reason on the night (scene 7) and prepared the reader for the boy at Kagoshima in chapter 44. Revision 3 follows an outside review: the mails now have time to cross (scenes 5 and 6), Salt Lake has a bargain in it (scene 8), chapter 59 has one ending (scene 11), and Q6b is mended. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L746`) are `book-agent/revision/master_storyline.md` as of 31 December 2026. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
 
 **Already decided (author, 29 to 31 December 2026):** the nine scenes, their eyes and their substance (`CR-116` A9 to A16, `D-1`, `D-2`, `D-4`, `D-11`, `D-12`, `D-14`, `D-16`, `D-17`); how Kalanimoku stands (`CR-115-R2` A16); "Is there anything else?" is not used again. **Since revision 1 (1 January 2027):** why Elias does not tell her, and how the night ends; the packet in chapter 44 (Q6).
 
@@ -36,13 +36,13 @@ Stage 1 of `manuscript/PROCEDURE.md`, revision 2 (1 January 2027), **for G1**. T
 | 2 | The porch | The people whose word it is have heard Lincoln | it is good Hawaiian | they ask to hear it from the top | no |
 | 3 | Another page | Monterey's answer goes through her hand, and it is no answer | she took trouble over it | "Is there another page?" | no |
 | 4 | Clean papers | A ship shows her what the kingdom has already given away | some houses in four streets | the name of the ship, written down | **yes** (the sickness is held) |
-| 5 | The guest in the porch | The house puts the vote over, and she lets it | five weeks to the end of the term | what she leaves out of her letter | no |
+| 5 | The guest in the porch | The house puts the vote over, and she lets it | seven weeks to the end of the term, and the mail takes nearly three | what she leaves out of her letter | no |
 | 6 | Their faces | He crosses the ocean, and is asked | he has to grant the point | how long a narrow yes will last | **yes** (the vote) |
 | 7 | That night | The word is given, and he owes her one | he tells her about one boy, and means to tell her about the other | he was a minute late, and glad of it | no |
-| 8 | The parade | He spends the new year of power on a new ally | he will not ask Honolulu about it | the wire from the East: Lincoln isn't stopping | no |
+| 8 | The parade | He spends the new year of power on a new ally, and tells nobody in Honolulu | a man's life, asked for and given while the horses go by | "And on the first of June?" | no |
 | 9 | The Terms *(new)* | He prints that either legislature can dismiss him | — (a document and its reader, 350 words) | whether anybody will take them | no |
 | 10 | The strays | The war will need better guns and more time | what becomes of what is struck out | — | **yes** (the tables) |
-| 11 | Sheet two | The two years are up, so he will have to ask again | his own best line, struck out | who will be there to be asked | no |
+| 11 | Sheet two | The two years are up, so he will have to ask again | his own side's best line, and nobody had doubted it | who will be there to be asked | no |
 | 12 | For a day | There is nobody above her for some hours | it was easy | what the new king thinks of a year | **yes** (the crown) |
 
 ### The undertow: what she didn't ask
@@ -98,11 +98,11 @@ On paper this section has a dead child, a plague ship, a great speech, a confess
 |---|---|---|---|
 | **53. The Prince** | The prince (Victoria, 27 August to September 1862, 1,300) | 1,300 | the space left on the paper for the king's name |
 | **54. Good Hawaiian** | The porch (Victoria, early 1863, 600) · Another page (Victoria, some weeks later, 700) | 1,300 | "Is there another page?" |
-| **55. Clean Papers** | Clean papers (Victoria, March and April 1863, 1,000) · The guest in the porch (Victoria, late April, 600) | 1,600 | her letter, and what isn't in it |
+| **55. Clean Papers** | Clean papers (Victoria, March and early April 1863, 1,000) · The guest in the porch (Victoria, about 9 April, 600) | 1,600 | her letter, and what isn't in it |
 | **56. Their Faces** | Their faces (Victoria, the landing and Thursday, 28 May 1863, 2,300) | 2,300 | the count |
 | **57. That Night** | That night (Elias, the same, 1,200) | 1,200 | he says her name, and she's asleep |
 | **58. The Parade** | The parade (Elias, Salt Lake, 24 July 1863, 1,200) · The Terms (Chronicler, August 1863, 350) | 1,550 | "dismissed every twelvemonth" |
-| **59. The Strays** | The strays (Elias, Carquinez, autumn 1863, 900) · Sheet two (Elias, Monterey, the same weeks, 900) | 1,800 | a line struck out with the ruler |
+| **59. The Strays** | The strays (Elias, Carquinez, November 1863, 900) · Sheet two (Elias, Monterey, some days later, 900) | 1,800 | a line struck out with the ruler |
 | **60. For a Day** | For a day (Victoria, Monday, 30 November 1863, 1,400) | 1,400 | Lot, on how long a year is |
 | | **Total** | **12,450** | |
 
@@ -137,11 +137,12 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 - The house by the shore; the old woman who looks at faces; the register, and what she learns to ask of it. It is held to that house and four streets.
 - She writes down the name of the ship, and does nothing with it yet. *It pays in 1864.*
 
-**5. The guest in the porch.** Late April. The house has three papers before it: Lincoln's, Monterey's, and the articles of San Antonio with the shut line in them.
+**5. The guest in the porch.** About 9 April 1863. The house has three papers before it: Lincoln's, Monterey's, and the articles of San Antonio with the shut line in them.
 
 - The mission members don't want a war with the country that their fathers came from. The planters look at the ceiling. Nobody attacks anybody. It is moved that the matter lie over to the end of the term, and it is all very polite.
 - She sits there and could stop it with a sentence. She doesn't. *Her reasons are not given.* The reader has the ship, the page that wasn't there, and the king's door.
 - She writes to Elias what the house has done. She doesn't write that she let it. **The chapter ends on the letter, sealed.**
+- *The mails (MODEL).* A sailing packet beats up to San Francisco in about eighteen days, and comes down in about thirteen (the research files of 1.1.5 and 1.2.1). So the letter that goes out about 9 April meets him at Monterey in the last days of the month, when he comes in from the Gila. He sails about 5 May, has his two weeks in the forecastle, and lands about the 19th.
 
 **6. Their faces.** The center of the section. `CR-116` A12 and `CR-068` PP4c govern.
 
@@ -162,10 +163,10 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 - *What goes on in his head, in this order:*
     1. Relief. He was ready for her to be angry, and she offers the boy a room.
     2. He means to tell her. He has never been so near it, and it is her kindness that brings him there.
-    3. He does the sum as she would do it. In the rain at Nuʻuanu he told her two things that she wouldn't hear from anybody else, and there was a third.
+    3. He does the sum as she would do it. In the rain at Nuʻuanu he told her two things that she wouldn't hear from anybody else. There was a third, the night in Edo, and he left it out. He didn't know of the boy yet.
     4. He sees what it would do to what she has just said. She gave the room freely, and now she would have to wonder what she had given it to.
     5. He looks for the first word, and it takes him too long.
-- *The reader is prepared.* In chapter 44 he sent a packet to *the mission's interpreter* and wouldn't have it entered. Here the same words bring it back, and one sentence is enough: she had a boy, and he was four. Nothing else is explained. Her name isn't used.
+- *The reader is prepared.* In chapter 44 he sent a packet to *the mission's interpreter* and wouldn't have it entered. Here the same words bring it back, and one sentence is enough: she had a boy, and he was four. Nothing else is explained. Her name isn't used. *One channel:* the Naha brig carries the packet to Satsuma's house at Kagoshima, and the house pays her (`CR-098` C1). If chapter 57 speaks of the house, it says so in those terms.
 - *The reason of state* gets one clause at most, and he knows that it has worn thin. The purge that made the child dangerous was Ii's. *(Hist.: Ii was killed in March 1860; Stage 3 checks it against canon.)*
 - *The end.* She is asleep on his arm. In the direction of:
 
@@ -173,26 +174,37 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 >
 > She did not answer. Her hand was open on his chest, and it had got heavy. He lay and listened to her breathe, and what he felt, before he felt anything else, was that he had been let off.
 
-- *The morning* is not a scene. One clause in chapter 58 may say that they talked about the ship.
+- *The morning* is not a scene, and it has to be felt, or the reader lets him off as easily as he does himself. One clause in chapter 58 does it: he had been there some days longer, and they had talked about the ship.
 - *She has told him hers on the wharf* (Q4). No line reminds us of it.
 
-**8. The parade.** `CR-116` A14 and L690 govern. *Cut to 1,200 words, with one thing added.*
+**8. The parade.** `CR-116` A14, L690 and `CR-060` D5 and D6 govern; `CR-015` asks for a scene of cold bargaining, and this is it. *Rebuilt in revision 3; 1,200 words.*
 
-- Two hours in the sun, and both men know what it is for. The one wife, and "She asks me enough."
-- *The wire (new).* `CR-068` G6 has him read of Vicksburg and Gettysburg off the wire at Salt Lake. Both are three weeks old by the 24th, so it is in his coat before the first company goes by, and Young has read it too. They talk about it without taking their eyes off the horses.
-- He won't ask Honolulu to vote on this ally, and Young knows why. One exchange.
+- *Eight weeks ago* he stood in front of a house and let it look at him. Now he is the one who is looking, at two hours of horsemen in the sun. Both men know what the parade is for, and they do their business without taking their eyes off it.
+- *What Elias wants:* three words in the travellers' article, **"of any date"**. Everybody knows what they are for. It is Mountain Meadows, in 1857. Young gives up one man, John D. Lee, and resents it. Elias asks about the others. They haven't been found.
+- *What Young wants:* the promise that the commissioners couldn't give him in December, that the Union's law won't be enforced in Deseret by arms. Elias gives it, aloud, on his own word.
+- *What he doesn't do.* "Will they vote on it, in your islands?" says Young. Elias says that there is nothing to vote on: it's an agreement about roads and wheat, and not an accession. That is true, and it is good law. He won't ask Honolulu to take a polygamous state into the Confederation in the middle of a war, and Young knows that as well.
+- *The one wife* stays, and comes late. "She asks me enough," says Elias. The reader has just seen what she didn't ask.
+- *The end (new).* Young wants to know how long the Protector's office runs. To the thirty-first of May, says Elias. "And on the first of June?" **The scene stops there,** with the Legion still going by. It brings the live question to Salt Lake in the mouth of a man who doesn't care about Honolulu.
+- Vicksburg and Gettysburg are three weeks old, and get one clause.
+- *For the drafter:* Elias is right about Lee and right in law about the vote, and nobody says that it's strange to hear him so sure.
 
 **9. The Terms (Chronicler; new, Q9).** §8.
 
 **10. The strays.** `CR-116` A14.1 governs, whole. Two small additions:
 - The captain with the soft tide table has the Honolulu bag aboard. In Victoria's letter the king has been out as far as the gate.
+- *The date:* the first half of November 1863. Kate Layne is nineteen only from 28 October.
+- *If Q6b is approved,* the news from Kagoshima is in the same bag or the next one, and takes one clause.
 - *Half the powder and three weeks* are the only figures. The bell stays.
 
-**11. Sheet two.** `CR-116` A15 governs. *It stands in one chapter with the strays (Q10):* in the first scene a man strikes out what falls too far off, and in the second two men do it to themselves. No one remarks on it.
+**11. Sheet two.** `CR-116` A15 governs, with its beats in a new order, so that the chapter has one ending. *It stands in one chapter with the strays (Q10):* in the first scene a man strikes out what falls too far off, and in the second two men do it to themselves. No one remarks on it.
 
-- Sherman tears the paper. Elias uses the ruler.
-- *The order of march* is still the end of it: a beautiful piece of work, and nobody to say it to who would mind.
-- *What it does to the question:* nobody says "another year". There is one line on the calendar, and it is 31 May.
+1. *Lincoln's public letter* is on the desk. Elias would rather talk about that, and Sherman won't.
+2. *Two years.* They are up. Sherman strikes out his own line, hard enough to tear the paper, and wants to know why he was wrong.
+3. *Marcus's letter* tells him: half the army got out of Vicksburg, and the river is shut below. The order of march for the night of 17 May is with it. It is a beautiful piece of work, says Elias, and nobody takes it up.
+4. *The line that nobody touched,* that a Treasury which pays in paper can't pay for long. Sherman kept a bank once. He read it and went on to the next one. They all did.
+5. **Elias strikes it out himself, and he has used the ruler. The chapter ends there.**
+
+- *What it does to the question:* nobody says "another year". If they were wrong about the two, he will be asking again in May.
 
 **12. For a day.** `CR-116` A16 governs. History is more exact than the change request, and better (Q11).
 
@@ -205,13 +217,13 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 ### Dramatize, compress, leave out
 
-- **One clause each:** the Union's draft, and the passage offered to men who leave it; Lee given up at Salt Lake; Port Hudson; the Council's vote on the Terms in September; the launch of the turret ship.
+- **One clause each:** the Union's draft, and the passage offered to men who leave it; Vicksburg and Gettysburg at Salt Lake; Lee's trial and hanging in the autumn; Port Hudson; the Council's vote on the Terms in September; the launch of the turret ship.
 - **Not told again:** San Antonio, beyond what he tells her; the renewals of 1861 and 1862; the promise of Kalama Island, which gets one look at most.
 - **Off the page:** the prince's funeral; Emma, except in a doorway; the Anglican bishop, beyond a clause; how the smallpox killed; Lincoln in his own person.
 
 ### Preparing what follows
 
-- **1.2.6 (1864):** the name of the ship; Lincoln's public letter, which lies on the desk in sheet two; Lot's opinion of a year.
+- **1.2.6 (1864):** the name of the ship; Lincoln's public letter, with which sheet two opens; Young's "And on the first of June?"; Lot's opinion of a year.
 - **1.2.7 (1865):** what it is to hold everything and hand it over; the sheet, which she will find.
 - **Movement 1.3 and after:** room in this house; Kalākaua with the pen in his hand.
 - **I-8 (1867):** the readings that Kate Layne goes on writing down.
@@ -235,7 +247,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 **Where the sources disagree**
 
-1. *The day of the speech.* `CR-116` has it in the third week of May; L746 has the renewal in the last week of the term; and A13 puts the speech and the vote on one day. Q5.
+1. *The day of the speech.* `CR-116` has it in the third week of May; L746 has the renewal in the last week of the term; and A13 puts the speech and the vote on one day. Q5. L746 also has him home from Texas "days after" the vote was put over. With the mail under sail it is nearer three weeks, and the words need a small change.
 2. *The society.* L781 has it founded in 1863. *Hist.:* it was founded on 8 August 1864. Q7.
 3. *A session in 1863.* *Hist.:* the legislature did not meet that year. Here it sits every spring, because the Protector's term ends every spring. No change needed. It had two houses until 1864, so there are two votes, or a joint sitting. Stage 3.
 4. *The Proclamation in Hawaiian.* `CR-068` G4 knew of no printing, and there was one (scene 2).
@@ -261,13 +273,13 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 | Kalanimoku | CT-LOST-SON | March 1860 | 2 and 3 | speaks Hawaiian first |
 | Alexander | CT-ALEXANDER | 9 February 1834 | 28, 29 | a door, a voice, and once out as far as the gate |
 | Lot | CT-LOT | 11 December 1830 | 31, 32 | |
-| John Papa ʻĪʻī | CT-JOHN-PAPA-II | 1800 | about 63 | |
+| John Papa ʻĪʻī | CT-JOHN-PAPA-II | August 1800 | 62, 63 | |
 | Emma | CT-EMMA | 1836 | 26 | in a doorway |
 | David Kalākaua | CT-DAVID-KALAKAUA | 1836 | 26, 27 | edits the other paper; secretary on 30 November |
 | Robert Wyllie | CT-WYLLIE | 1798 | 65 | 30 November, one line |
 | William Sherman | CT-SHERMAN | 1820 | 43 | sheet two |
 | Charles Peirce | CT-CHARLES-PEIRCE | 1839 | 24 | the strays |
-| Kate Layne | CT-KATE-BRANDEGEE | 1844 | 19 | the strays |
+| Kate Layne | CT-KATE-BRANDEGEE | 28 October 1844 | 19 | the strays; eighteen until late October |
 | Frederick Genth | CT-FREDERICK-GENTH | 1820 | 43 | a line or two |
 | Brigham Young | CT-BRIGHAM-YOUNG | 1801 | 62 | the parade |
 
@@ -280,6 +292,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 - **Paid here:** `ask-in-person` (1861) in chapter 56; `the-paper-money` (1861) in chapter 59; `ruled-sheet`, a further payment.
 - **Advanced:** `the-line` (one of the three papers); `struck-readings` (I-8); `the-interpreter` (what came of that night in Edo); `anything-else` (1887).
+- **Grazed and not moved:** `kalama-promise` (1858). Scene 7 remembers the rain at Nuʻuanu for what he left out there, and doesn't mention the island.
 - **Planted (proposed):** `the-ships-name` (1864); `room-in-this-house` (1881); `the-space-above` (1865); `a-short-time` (1865).
 - **What the reader knows and Victoria does not:** the letter from San Pablo; the packet in chapter 44; from chapter 57, the boy at Kagoshima.
 - **What the reader knows and Elias does not:** what Caleb said at the mill; that she had stood by with the ship in her mind.
@@ -326,7 +339,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 **Q1. The live question.** *The Protector governs on a small kingdom's word, given for one year at a time. Its heir is dead, and its king will not come out of his room. Who will give Hawaii's word now, and will it still be yes?* (§1). *Recommended:* yes. The narrower question, whether Honolulu will renew, is over in chapter 56, with four chapters to go.
 
-**Q2. The three scenes after the night.** This is the weak place of the plan. The parade, the strays and sheet two are all Elias's, none of them is in Honolulu, and the biggest scene is behind us. *Recommended:* keep them, short, in two chapters. Each gets one clause of news of the king, and sheet two is the turn: the two years are up, so he will have to ask again. *The alternative:* move the strays to the opening of 1.2.6. That section already has a long bridge and three heavy scenes. *If one has to go,* I would cut the parade to half a page inside the Terms.
+**Q2. The mainland stretch.** Chapters 58 and 59 are 3,350 words away from Honolulu, with the biggest scenes behind us. In revision 2 the parade was two men in the sun talking over old news. *Recommended now:* keep it at 1,200 words and give it its bargain. Elias gets Lee, and binds the Republic to a new ally that he will not put to Honolulu, eight weeks after he crossed an ocean to be looked at. It answers chapters 56 and 57 at once, and it gives the Terms their bite. "And on the first of June?" is new, and is yours to refuse. *The alternative:* Salt Lake in half a page beside the Terms. That is quicker, and then Lee has no scene, which `CR-015` asks for.
 
 **Q3. The ship before the vote.** `CR-116` tells the two papers and the vote first, and then the ship. *Recommended:* the ship comes in March, and the house puts the vote over in April. Then what she lets happen has something behind it that is hers, and the reader can work it out. *The cost:* a reader may take her silence for a reprisal. The price itself stays in 1864, as decided.
 
@@ -336,7 +349,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 **Q6. The reader and the boy at Kagoshima. Settled (author, 1 January 2027).** The reader is sure of him on this night, and is prepared for it by the packet in chapter 44. That chapter has been reopened for those lines. Elias isn't silent out of policy: he means to speak, and she has gone to sleep. *Considered and dropped:* a line from Hisa with the boy's height, and a mark on the doorpost in chapter 56.
 
-**Q6b. The news from Kagoshima (new).** In August 1863 British ships shell Kagoshima and burn the glassworks (L452). By the autumn Elias would have heard, and he wouldn't know whether the boy was alive. *Recommended:* one clause in chapter 59, among the mail: the brig is in, and there's a list of the glassmen who are coming, and he reads it through to the end and then reads it again. Nobody asks him why. It makes him pay a little for having been let off. *The alternative:* leave it out, and 1.2.6 or a later section tells of the glassmen.
+**Q6b. The news from Kagoshima.** In August 1863 British ships shell Kagoshima and burn the glassworks (L452). Word can reach Elias by early November. He wouldn't know whether the boy was alive. *Recommended:* one clause in chapter 59. Satsuma's house writes that the works are burned, and that the glass master and some of his men will come to Carquinez. Of the glass master's household it says nothing. Elias turns the sheet over, and there is nothing on the back. Nobody asks him what he was looking for. The reader knows from I-3 whose father blew the glass. *Changed from revision 2,* where he read a list of the glassmen twice, as if a child of four might be on it. *The alternative:* leave it out.
 
 **Q7. The society's name.** *Recommended:* in 1863 it is some women in a house, with their sleeves up, and nobody has called it anything. The name and the officers come in August 1864, as in history. L781 then says that she *begins* it in 1863. *The alternative:* canon as it stands, founded in 1863.
 
@@ -344,7 +357,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 **Q9. The Terms, in the Chronicler's hand.** `CR-116` has no Chronicler in this section, and 1.2.4 had none. *Recommended:* yes, 350 words. The Terms are the most important paper that Elias prints in the war, and they would otherwise be a clause. *The alternative:* none until 1.2.6, which has two.
 
-**Q10. The strays and sheet two in one chapter.** *Recommended:* yes. Something is struck out in each of them. The risk is that a reader sees the pattern as a pattern, so neither scene may use the other's words.
+**Q10. The strays and sheet two in one chapter.** *Recommended:* yes, and the chapter ends on the ruler. `CR-116` A15 went on past it, to the order of march and Lincoln's answer, and those now come first. The risk is that a reader sees the pattern as a pattern, so neither scene may use the other's words.
 
 **Q11. The hour and three quarters.** *Recommended:* build chapter 60 on the clock that history gives us, with the visitor from the mission in it. He offers her what the war's opponents want, and he offers it for good reasons. If she took it, the Protector would have to ask his own wife for his office. *She never gives that as her reason,* and I would have nobody say it. *The alternative:* `CR-116` as it stands, one paper and no visitor. It is quieter, and nothing is at stake in it.
 
@@ -358,11 +371,11 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 **Q16. The guardrails (§1).** *Recommended:* yes, all eight.
 
-**Q17. The pull test.** No chapter's end under 6. *What I expect readers to carry:* to chapter 56, whether he will come and what it will cost him; from 57 on, whether she will find out. *Where I expect trouble:* chapter 58.
+**Q17. The pull test.** No chapter's end under 6. *What I expect readers to carry:* to chapter 56, whether he will come and what it will cost him; from 57 on, whether she will find out, and who will be there to be asked in May. *Where I expect trouble:* still chapter 58, though it now ends on the Terms with Young's question just behind it.
 
 ## 10. For the section's canon amendment
 
-If approved, filed at the lock: the ship before the vote (Q3; amends the order of `CR-116` A10 and A11); what she tells him on the wharf (Q4; amends A10); the day (Q5; amends A12); what the reader learns, and why he doesn't tell her (Q6; amends `CR-116` A13, notes `CR-098` C1 and `CR-099` C); the packet in chapter 44 (Q6; a note in `CR-115-R1`); the society (Q7; L781); the Hawaiian printing of the Proclamation (corrects `CR-068` G4); the Terms as a Chronicler passage (Q9); the hours of 30 November and the visitor (Q11; amends A16, L794); Lot's remark (Q12).
+If approved, filed at the lock: the ship before the vote (Q3; amends the order of `CR-116` A10 and A11); what she tells him on the wharf (Q4; amends A10); the day (Q5; amends A12); what the reader learns, and why he doesn't tell her (Q6; amends `CR-116` A13, notes `CR-098` C1 and `CR-099` C); the packet in chapter 44 (Q6; a note in `CR-115-R1`); the society (Q7; L781); the Hawaiian printing of the Proclamation (corrects `CR-068` G4); the Terms as a Chronicler passage (Q9); the bargain at Salt Lake and Young's question (Q2; amends A14); the order of sheet two (Q10; amends A15); when the vote is put over, and "days after" in L746; the hours of 30 November and the visitor (Q11; amends A16, L794); Lot's remark (Q12).
 
 ## 11. For Stage 3
 
@@ -370,9 +383,9 @@ If approved, filed at the lock: the ship before the vote (Q3; amends the order o
 - The *Kuokoa* and *Ka Hoku o ka Pakipika* in January to April 1863: the Proclamation's date and wording; whether the second paper was still appearing by the spring.
 - Honolulu's port rules and health officers before 1856 and in 1863; vaccination; the epidemic of 1853, street by street.
 - The two houses: where they sat, how they voted, who the nobles were in 1862; whether ʻĪʻī and Kalākaua had seats.
-- Steamers between San Francisco and Honolulu: days out, and when April's news could reach Monterey.
+- Packets between San Francisco and Honolulu in April and May 1863: days out and back, and whether a naval steamer carried the mail. The dates in scene 5 rest on it.
 - An ironclad put together on a slip from sections: what one sees from a window in May.
-- Salt Lake on 24 July 1863: the parade, the heat, the wire and what was on it.
+- Salt Lake on 24 July 1863: the parade, the heat, the wire; where Lee was that summer, and how he was given up.
 - The proving of heavy guns; powder mills in California; Benjamin Peirce's criterion of 1852.
 - Whereabouts: Victoria between July 1861 and August 1862, and when Elias last saw her and the boy.
 - The Privy Council's minutes of 30 November 1863, in full; where the king died; when the guns were fired.
