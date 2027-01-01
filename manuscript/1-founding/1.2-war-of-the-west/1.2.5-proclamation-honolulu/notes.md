@@ -55,3 +55,9 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Taken with a change:* of the callbacks to chapter 28 that the reading offered for chapter 60, three are used (the step, the bars of sun, the king of France); the kou trees and the tomb go to chapter 53. The mail-day wharf is seen from where Victoria stands, with the harbor behind him.
 - *Found:* the wind in "another page" gives ʻĪʻī an honest reason for his question, and the harbor master keeps his distance from the sick house, so he has to call the ship's name twice.
 - The courthouse: [Honolulu Courthouse](https://en.wikipedia.org/wiki/Honolulu_Courthouse), and the filling of the Esplanade: [Images of Old Hawaiʻi](https://imagesofoldhawaii.com/honolulu-about-1850/). Search extracts; to be read at Stage 3.
+
+**G2 passed (author, 1 January 2027, 11:28):** "With these fixed we can proceed to Stage 3." The seven questions as in the reading copy: the speech in its third draft, the interpreter, fourteen to twelve, Kīnaʻu's sentence, the *Santa Inés*, the two papers, and Kagoshima in sheet two. The endings of 53, 55 and 56 in the brief's table now match the records.
+
+## Stage 3 (1 January 2027)
+
+**Four corrections from the first research (author, 11:31: "make the four changes"):** the prince is laid under a tamarind, since the coral tomb is full (53); Wyllie moves the proclamation and Allen seconds it (60); she signs *Kaahumanu* (60); the houses' hall is no longer upstairs (55, 56). The rest is in `research.md`.

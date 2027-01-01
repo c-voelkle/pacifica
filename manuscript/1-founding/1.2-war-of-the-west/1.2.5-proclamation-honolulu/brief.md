@@ -105,10 +105,10 @@ On paper this section has a dead child, a plague ship, a great speech, a confess
 
 | Ch. | Scenes (eyes, date, ~words) | Words | It ends on |
 |---|---|---|---|
-| **53. The Prince** | The prince (Victoria, 27 August to September 1862, 1,600) | 1,600 | the space left on the paper for the king's name |
+| **53. The Prince** | The prince (Victoria, 27 August to September 1862, 1,600) | 1,600 | her hand, held out for the next paper |
 | **54. Good Hawaiian** | The porch (Victoria, early 1863, 800) · Another page (Victoria, some weeks later, 850) | 1,650 | "Is there another page?" |
-| **55. Clean Papers** | Clean papers (Victoria, March and early April 1863, 1,400) · The guest in the porch (Victoria, about 9 April, 850) | 2,250 | her letter, and what isn't in it |
-| **56. Their Faces** | Their faces (Victoria, the landing and Thursday, 28 May 1863, 2,800) | 2,800 | the count |
+| **55. Clean Papers** | Clean papers (Victoria, March and early April 1863, 1,400) · The guest in the porch (Victoria, about 9 April, 850) | 2,250 | the boy's haircut, at the foot of her letter |
+| **56. Their Faces** | Their faces (Victoria, the landing and Thursday, 28 May 1863, 2,800) | 2,800 | Elias finishing the last bench, after the count |
 | **57. That Night** | That night (Elias, the same, 1,400) | 1,400 | he says her name, and she's asleep |
 | **58. The Parade** | The parade (Elias, Salt Lake, 24 July 1863, 1,300) · The Terms (Chronicler, August 1863, 350) | 1,650 | "dismissed every twelvemonth" |
 | **59. The Strays** | The strays (Elias, Carquinez, November 1863, 1,000) · Sheet two (Elias, Monterey, some days later, 950) | 1,950 | a line struck out with the ruler |
