@@ -12,3 +12,9 @@
 - *The review's yes to the other questions* is recorded as a reader's opinion. They stay open until the author decides them.
 
 **1 January 2027, 09:39 (author):** one clause on the Sound, quiet under Naglee, goes into sheet two (scene 11), and not into the Terms, which are a printed document about the office. Chapter 44 now explains why Marcus could be spared.
+
+**1 January 2027, 09:47: revision 4,** after a second outside reading that the author forwarded.
+- *Taken:* the articles' road from San Antonio to Honolulu (Stage 3); the two letters of Lincoln's kept apart; Lee and Naglee in the cast, `CR-015` and `CR-067` in the list; the seaman is only heard of; "She asks me enough" is banter.
+- *Already done:* the clause on the Columbia (scene 11 and chapter 44, 09:39).
+- *Added:* what the reader brings from chapter 45 (`the-creek`), and a warning about chapters that close on an object.
+- G1 is still the author's: the questions in §9 are open, except Q6.
