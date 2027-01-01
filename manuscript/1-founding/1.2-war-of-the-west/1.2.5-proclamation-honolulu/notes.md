@@ -100,3 +100,6 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Learned:* when the matter is a catastrophe, Victoria's restraint may not be the scene's. She acts, and fails, and we see it happen.
 - *Medicine:* the early rash feels like shot under the skin; the smell comes later, and she remembers it. The man and the boy caught it at the same place, before they sailed.
 - Target of the scene raised from 1,400 to 2,100.
+
+**Chapter 55, r4 (1 January 2027).** Reading copy: https://claude.ai/artifact/BCHLwSvqunCNUMTNu2JqVk. **18:20, the author:** cut 250 to 300 words "without losing a drop of dread". Cut: most of the talk between the order and the steam, the steamer's being an ordinary one, the glances at the rail, the sleeping old man, the weeks to Monterey, and the setup at the sea wall and in the register. The sick man is gray, like ashes, and not yellow. "Twelve days" stands once, in the house on the shore, and the legislature says "since March".
+- *Learned:* when the panic is rising, a rule is stated once, by one person, and nobody argues it.
