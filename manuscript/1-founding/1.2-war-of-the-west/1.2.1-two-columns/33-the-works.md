@@ -125,7 +125,7 @@ After Freiberg the margin fills. Klausthal wrote. Zürich's letter is kept with 
 § the-long-hall · elias · 1861-04-23
 <!--
 where: outside the long hall, Carquinez, on the way down to the yard
-present: CT-ELIAS, a father with a mule (ties his mule to the rail), his boy of eleven inside (strikes something out)
+present: CT-ELIAS, a father with a mule (supposes that somebody forgot to ask), his boy of eleven inside (strikes something out)
 mentioned: CT-KATE-BRANDEGEE
 turn: A father asks for the man one talks to, and there isn't one.
 synopsis: The school is sitting its spring examination, which anybody may sit. A man who has come four days with a mule looks in at the window at his boy and asks whom he is to talk to about him. Elias tells him how it goes. The man sees by his coat that he is somebody, and asks him for a word, and Elias will not say it.
