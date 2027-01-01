@@ -156,6 +156,7 @@ Through chapter 52 (April 1863). The two interchapters after chapter 31, I-3 (Ed
 | The naval school at Nagasaki | Kept by the Dutch navy for the shogun; the steamer *Japan*; the only town in the country that would have Peirce (I-4). |
 | The shogunate's mint, Edo | Where a koban's gold is shown to cost four pieces of silver there and twelve abroad (I-3). |
 | Assay office, Clay Street | Kohler's examination; ingots stamped F. D. Kohler. |
+| The examination at Carquinez | Spring and fall, open to anybody who comes, children and grown women too; the sheet in English and Spanish; a faulty balance to be found out; two markers, neither seeing the other's mark; a list on the door. The top of it get schooling, board and a place at the mint, the survey or the works; the rest may come again. Nobody asks whose child it is (ch. 33). Kate Layne came in by it. |
 | Carquinez | Elias's grant on the south shore; boatyard, powder works, assay furnace; Caleb built there. |
 | Sacramento | The mission house on the fort road (the crooked rail); the flood of January 1850; the oath square; the levee. |
 | Thalassia Archive | Where the archivist works, c. 2026. |

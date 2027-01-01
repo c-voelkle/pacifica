@@ -84,3 +84,4 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Kept against Pass A:* ʻĪʻī's look along the boards to the rail. The lost sheet makes his question an honest one; B2 thinks it the best thing in the scene.
 - *Open, for the author:* `CR-068` has the account answer the charge of the loans as well (a "guilty debtor", against a guilty party). In this chapter the account doesn't mention the loans, or ʻĪʻī's question has nothing under it. Recommended: amend `CR-068` at the lock.
 - *For the Hawaiian reader (Q15):* the canoe, and the verb of the load let down.
+- *16:26 (author, in the reading copy):* the examination is introduced in chapter 33 (new scene *the-long-hall*), and Lincoln's line says "would look at any child who came", since not every child is examined yet. ʻĪʻī quotes it in the same words in the speech (brief, §12).

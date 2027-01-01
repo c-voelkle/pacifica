@@ -129,7 +129,7 @@ Victoria has 10,050 words, Elias 4,650 and the Chronicler 350. It is the first t
 
 - She hears it before she sees who is reading. Somebody has put down two buckets, somebody else a pig in a sack. The reader is not good at figures and is very good at names.
 - *It is good Hawaiian.* The mission had it put over by somebody who took pains. She has time to admire a verb.
-- *Lincoln's letter to San Francisco's coloured citizens* is in the same paper or the next one. (It is the one of January. His public letter of the autumn is another, and belongs to scene 11.) He writes of a republic that examines every child for ability, and lends its gold so that four million may never be examined at all. The reader needs it here, because ʻĪʻī's question in May comes out of it.
+- *Lincoln's letter to San Francisco's coloured citizens* is in the same paper or the next one. (It is the one of January. His public letter of the autumn is another, and belongs to scene 11.) He writes of a republic that will examine any child who comes, and lends its gold so that four million may never be examined at all. The reader needs it here, because ʻĪʻī's question in May comes out of it.
 - *What the reader brings (chapter 45):* Sherman has read the paper to Elias, and we know which four States it leaves out. The porch explains none of that. It is new here only because of who is listening.
 - They ask to have it again from the top.
 - *History helps (new).* `CR-068` says that no Hawaiian printing of the Proclamation had been found. There is one: the *Kuokoa* reported it in Hawaiian in 1863. Stage 3 gets the date and the words.
@@ -418,7 +418,7 @@ Draft 3, 1 January 2027, after the outline review and an outside reading, for th
 
 *ʻĪʻī gets up.*
 
-> "Mr. Lincoln has written to the coloured people of San Francisco," he said. "He says that your Republic looks at every child, to see what it can do. That is so. I have seen it done. And he says that there are four million whom nobody will look at, and that your gold stands behind that. I should like to know why it does."
+> "Mr. Lincoln has written to the coloured people of San Francisco," he said. "He says that your Republic will look at any child who comes, to see what it can do. That is so. I have seen it done. And he says that there are four million whom nobody will look at, and that your gold stands behind that. I should like to know why it does."
 
 **2. He grants it, and says what the gold is for.** *In English now, and the interpreter puts it over, and makes it kinder. Elias stops him and says the third sentence again in Hawaiian.*
 

@@ -1,8 +1,8 @@
 +++
 dateline = "Carquinez · 23 April 1861"
-synopsis = """Elias goes up to Carquinez for a launching date, with seven states gone from the Union and his turret ship still unfinished. On the testing floor a boy of fourteen sets an engine from a drawing while Hallidie breaks a length of hoisting rope for a Washoe shaft. The Chronicler asks how Europe's barred scholars came to this strait and why Freiberg believed their journal. In the yard Ericsson spars with Elias over iron and coal, and two wet fellows are sewing a flag."""
+synopsis = """Elias goes up to Carquinez for a launching date, with seven states gone from the Union and his turret ship still unfinished. On the testing floor a boy of fourteen sets an engine from a drawing while Hallidie breaks a length of hoisting rope for a Washoe shaft. The Chronicler asks how Europe's barred scholars came to this strait and why Freiberg believed their journal. Outside the examination hall a father asks Elias for a word, and doesn't get it. In the yard Ericsson spars with Elias over iron and coal, and two wet fellows are sewing a flag."""
 turn = """Everything he sees here works, except the one thing he came for."""
-canon = ["CR-034", "CR-049", "CR-108-R11"]
+canon = ["CR-034", "CR-035", "CR-049", "CR-108-R11"]
 mode = "mixed"
 mode_note = "Opens live on Elias, in wind and noise. The Chronicler comes second and explains what the floor has left as a puzzle (author, 25 December 2026, 22:12)."
 draft = "r1"
@@ -121,6 +121,48 @@ The other paper in that number was Zeuner's, on his two circles, and he had no p
 It was Freiberg that answered first, and Freiberg is in Saxony too. "We have tried the construction on the engine of the Academy," says its mining journal for 1859, "at four settings, and find it to agree with the indicator." The reviewer did not sign. He had read the paper on the ore as well, and gone back to what it started from, a report of 1853 which showed that a mill in California was throwing most of its gold into the creek. It was the government's mill. The Superintendent of Mines had ordered the report printed, and his is the name at the foot of the sheet that went to London. By the time the review came the mill was roasting its ore as Genth said, and paying the school so much on every ton. That same year the Republic finished paying back what it had borrowed in London, and the last of the bonds came home canceled.
 
 After Freiberg the margin fills. Klausthal wrote. Zürich's letter is kept with the list, and asks for a second copy, and then for the author. By the end of 1860 there is a date beside most of the names, and the clerk, who must have been glad to see the last of it, has ruled a double line across the foot. Somebody has written underneath it all the same. It is a big, hurrying hand, and I know it from the papers of the Calculation Office to be Sylvester's. The address that he has put down is *Cambridge*, and there is nothing beside it.
+
+§ the-long-hall · elias · 1861-04-23
+<!--
+where: outside the long hall, Carquinez, on the way down to the yard
+present: CT-ELIAS, a father with a mule (ties his mule to the rail), his boy of eleven inside (strikes something out)
+mentioned: CT-KATE-BRANDEGEE
+turn: A father asks for the man one talks to, and there isn't one.
+synopsis: The school is sitting its spring examination, which anybody may sit. A man who has come four days with a mule looks in at the window at his boy and asks whom he is to talk to about him. Elias tells him how it goes. The man sees by his coat that he is somebody, and asks him for a word, and Elias will not say it.
+reveals: institutions: the examination is open to anybody who comes, and nobody is asked whose child he is
+build: Enters on the mule at the rail. Particulars: the feet that do not reach the floor; the sheet in two languages; the balance with something wrong with it. Stops on Elias's "Yes."
+unsaid: that it is a hard thing to do to a child
+weight: bridge
+target: 420
+note: Added after the lock (author, 1 January 2027, 16:26), because nothing in the book had shown the examination since the sergeant's (chapter 18), and Lincoln's letter in chapter 54 and ʻĪʻī's question in May rest on it. CR-035 C4, C6; CR-049 P2. Invented: the barber's son, the balance, the two markers, the list on the door, the two sittings a year. Open to anybody who comes, and not yet every child (chapter 2 has that later). The girl from Folsom is Kate Layne (chapter 34), and he does not know her name.
+status: locked
+-->
+
+A mule was tied to the rail outside the long hall, and the man who belonged to it was looking in at the window.
+
+Elias had to go by there to get down to the yard. They were sitting the spring examination. There were sixty or so at the tables, of all sizes. Nearest the glass was a boy of eleven whose feet did not reach the floor, and he had a grown woman on one side of him, in a seamstress's black, and on the other a colored boy with his collar buttoned, whose father kept a barber's shop in San Francisco. They all had the same sheet, in English down one side and Spanish down the other.
+
+"The small one is mine," said the man, in Spanish. "We have come four days. Who is it that I talk to?"
+
+"What about?"
+
+"About him. They asked him what he was called, and where from. They did not ask whose he was." He seemed to think that somebody had forgotten. "When a boy wants a place, his father goes to see a man."
+
+"There isn't a man," said Elias.
+
+He told him how it went. Anybody could sit it, spring and fall. In the afternoon they would each be given a balance with something wrong with it, and have to find out what. Two people marked every sheet, and neither saw what the other had put. On Friday there would be a list on that door, and the ones at the top of it got their schooling here and their board, and after that a place, at the mint or the survey or the works. The others got their sheets back with the mistakes marked, and could come again. A girl of fifteen had walked in last spring from Folsom, and she was up at the laboratory now.
+
+The man had been looking at Elias's coat. "You are somebody here," he said. "If you said a word for him."
+
+Elias thought of a counter on Clay Street, and a sergeant's hand, warm through his sleeve.
+
+"It'd do him harm," he said. "They'd say that it was me who passed."
+
+Inside, the boy had stopped writing. He looked at the ceiling, and his lips moved, and he bent down again and struck something out.
+
+"Then he is in there by himself," said the man.
+
+"Yes," said Elias.
 
 § the-strait · elias · 1861-04-23
 <!--

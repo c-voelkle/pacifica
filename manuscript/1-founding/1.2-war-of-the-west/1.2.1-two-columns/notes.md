@@ -155,3 +155,5 @@ R1–R8 decided (11:18) and in the stubs. The referee's fixes are in the five re
 **Open, not holding the lock:** a Hawaiian reader for Nāone, *kuʻu lei*, *e hiamoe*, *kālā*/*dala* and the count.
 
 **Resume here:** the pull request into `main`, on the author's word. Then interchapter I-5 (Logan Turner, New Orleans, spring 1862) or section 1.2.2.
+
+**1 January 2027, 16:26, chapter 33 reopened and relocked for one scene (author, in the reading copy of chapter 54).** He asks whether the examination was ever properly introduced. It wasn't: after the sergeant's (18) there are only mentions (2, 30, 34). **Accepted as drafted:** *the-long-hall*, between the Chronicler and Ericsson's yard. Anybody may sit, nobody is asked whose child he is, and Elias will not say a word for a boy. The summary and the ledger follow.
