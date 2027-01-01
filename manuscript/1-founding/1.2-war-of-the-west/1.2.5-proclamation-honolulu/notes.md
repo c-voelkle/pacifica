@@ -94,3 +94,9 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Kept:* she doesn't think about the ship in the second scene. The letter says that the sickness "had come in a ship", and no more.
 - *The calendar:* Monterey's account in the first week of March; the ship about 12 March; the boy is off the ship, since nobody infected in the town could have died by then; twelve clear days by 9 April.
 - *Invented:* the schoolteacher, the net mender, the whaler's pot, the hymnbook.
+
+**Chapter 55, r3 (1 January 2027).** Reading copy: https://claude.ai/artifact/NmfRwWVcQrZ2pFR8r9REfn. **17:01, the author:** the arrival is "much too calm and collected", and the horror is to be "dialed up big time", in three steps: unease at the black funnel, aversion at the sick man, and dismay when he can't be stopped. The arrival is written again on that plan, with what he supplied (the empty rail, the porter's arm, the lie, 1853 on the wharf itself).
+- *Added:* the cuff, and who has noticed; the steam, which drowns her order to the porters (a fresh reader asked why she doesn't simply give one); the others' hands on the same rope; the constables. The porter is followed to the end, and lives; the boy on the rail is the boy at the last window.
+- *Learned:* when the matter is a catastrophe, Victoria's restraint may not be the scene's. She acts, and fails, and we see it happen.
+- *Medicine:* the early rash feels like shot under the skin; the smell comes later, and she remembers it. The man and the boy caught it at the same place, before they sailed.
+- Target of the scene raised from 1,400 to 2,100.
