@@ -4,7 +4,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, revision 4 (1 January 2027). **G1 passed (
 
 **Already decided (author, 29 to 31 December 2026):** the nine scenes, their eyes and their substance (`CR-116` A9 to A16, `D-1`, `D-2`, `D-4`, `D-11`, `D-12`, `D-14`, `D-16`, `D-17`); how Kalanimoku stands (`CR-115-R2` A16); "Is there anything else?" is not used again. **Since revision 1 (1 January 2027):** why Elias does not tell her, and how the night ends; the packet in chapter 44 (Q6).
 
-**Span:** 27 August 1862 to 30 November 1863. **POV:** Victoria and Elias, with one short Chronicler passage if Q9 is approved. **Length:** about 12,500 words in eight chapters (the reader's 53 to 60). **Seams:** before it, I-6 ends on the road out of Vicksburg on the night of 17 May 1863. The section then goes back nine months. After it, 1.2.6 opens in March 1864, when Caleb brings Marcus two papers.
+**Span:** 27 August 1862 to 30 November 1863. **POV:** Victoria and Elias, with one short Chronicler passage if Q9 is approved. **Length:** about 15,000 words in eight chapters (raised for the scenery by the author, 1 January 2027, 11:20) (the reader's 53 to 60). **Seams:** before it, I-6 ends on the road out of Vicksburg on the night of 17 May 1863. The section then goes back nine months. After it, 1.2.6 opens in March 1864, when Caleb brings Marcus two papers.
 
 ## 1. The live question
 
@@ -75,6 +75,13 @@ On paper this section has a dead child, a plague ship, a great speech, a confess
 
 **A warning for Stage 2.** A blind reader of chapters 44 to 46 found that objects handled and put down keep closing scenes. This plan has a space on a paper, a sealed letter and a ruler at chapter ends. Each has to end on what somebody does, or doesn't say, and not on the thing.
 
+**The place (author, 1 January 2027, 11:20, on an outside reading).** The Honolulu of this section has weather, and it is the town of chapters 28 to 31: the palace yard with its cottages, the kou trees, the top step, the reef.
+
+- *It is never an establishing shot.* The light or the wind comes in where it does something: it takes a page over the rail, it makes a name be spelled twice, it shows who has stopped talking.
+- *Her own senses* are in `victoria.md`, §6: she hears before she sees, and knows windward from leeward. Elias notices damp.
+- *She isn't at a desk four times.* Chapter 53 is on a veranda, 54 on another, 55 on a sea wall and some steps, and only 60 has the table.
+- *The weather changes with the country:* warm and wet (57), dry (58), cold and foggy (59), bright after rain (60). Nobody compares them.
+
 **What the section is not**
 
 - *A debate on slavery.* One question is asked, and it is answered honestly, and it stays.
@@ -98,17 +105,17 @@ On paper this section has a dead child, a plague ship, a great speech, a confess
 
 | Ch. | Scenes (eyes, date, ~words) | Words | It ends on |
 |---|---|---|---|
-| **53. The Prince** | The prince (Victoria, 27 August to September 1862, 1,300) | 1,300 | the space left on the paper for the king's name |
-| **54. Good Hawaiian** | The porch (Victoria, early 1863, 600) · Another page (Victoria, some weeks later, 700) | 1,300 | "Is there another page?" |
-| **55. Clean Papers** | Clean papers (Victoria, March and early April 1863, 1,000) · The guest in the porch (Victoria, about 9 April, 600) | 1,600 | her letter, and what isn't in it |
-| **56. Their Faces** | Their faces (Victoria, the landing and Thursday, 28 May 1863, 2,300) | 2,300 | the count |
-| **57. That Night** | That night (Elias, the same, 1,200) | 1,200 | he says her name, and she's asleep |
-| **58. The Parade** | The parade (Elias, Salt Lake, 24 July 1863, 1,200) · The Terms (Chronicler, August 1863, 350) | 1,550 | "dismissed every twelvemonth" |
-| **59. The Strays** | The strays (Elias, Carquinez, November 1863, 900) · Sheet two (Elias, Monterey, some days later, 900) | 1,800 | a line struck out with the ruler |
-| **60. For a Day** | For a day (Victoria, Monday, 30 November 1863, 1,400) | 1,400 | Lot, on how long a year is |
-| | **Total** | **12,450** | |
+| **53. The Prince** | The prince (Victoria, 27 August to September 1862, 1,600) | 1,600 | the space left on the paper for the king's name |
+| **54. Good Hawaiian** | The porch (Victoria, early 1863, 800) · Another page (Victoria, some weeks later, 850) | 1,650 | "Is there another page?" |
+| **55. Clean Papers** | Clean papers (Victoria, March and early April 1863, 1,400) · The guest in the porch (Victoria, about 9 April, 850) | 2,250 | her letter, and what isn't in it |
+| **56. Their Faces** | Their faces (Victoria, the landing and Thursday, 28 May 1863, 2,800) | 2,800 | the count |
+| **57. That Night** | That night (Elias, the same, 1,400) | 1,400 | he says her name, and she's asleep |
+| **58. The Parade** | The parade (Elias, Salt Lake, 24 July 1863, 1,300) · The Terms (Chronicler, August 1863, 350) | 1,650 | "dismissed every twelvemonth" |
+| **59. The Strays** | The strays (Elias, Carquinez, November 1863, 1,000) · Sheet two (Elias, Monterey, some days later, 950) | 1,950 | a line struck out with the ruler |
+| **60. For a Day** | For a day (Victoria, Monday, 30 November 1863, 1,750) | 1,750 | Lot, on how long a year is |
+| | **Total** | **15,050** | |
 
-Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first time since 1.1.5 that she has carried chapters, and she opens the section and closes it.
+Victoria has 10,050 words, Elias 4,650 and the Chronicler 350. It is the first time since 1.1.5 that she has carried chapters, and she opens the section and closes it.
 
 ### Scene by scene: what the change requests don't yet settle
 
@@ -392,6 +399,9 @@ If approved, filed at the lock: the ship before the vote (Q3; amends the order o
 - Salt Lake on 24 July 1863: the parade, the heat, the wire; where Lee was that summer, and how he was given up.
 - The proving of heavy guns; powder mills in California; Benjamin Peirce's criterion of 1852.
 - Whereabouts: Victoria between July 1861 and August 1862, and when Elias last saw her and the boy.
+- *Honolulu in the open air, 1862 to 1863:* what birds (the mynah is said to have come in 1865, so there are none), what trees stood in the yard and the lanes, and what flowers in May and November; the palace is the coral house of 1844 and not the one of 1882.
+- *The courthouse on Queen Street:* which floor the houses sat on, which way it looked, and whether the slip can be seen from it.
+- Kalākaua's seat among the nobles, and whether the *Hoku* still appeared in April 1863.
 - The Privy Council's minutes of 30 November 1863, in full; where the king died; when the guns were fired.
 - What the missionaries said to her that year, and which of them.
 - The moon on 28 May 1863.

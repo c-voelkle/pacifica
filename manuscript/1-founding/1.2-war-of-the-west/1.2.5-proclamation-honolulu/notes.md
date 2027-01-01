@@ -49,3 +49,9 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Taken in its second form:* the house is told what it is voting for. The first form, "You voted the fifth object", isn't so: the Council voted it.
 - *Changed:* "Forgive the salt in it" is "I think that you have heard him".
 - *Kept for the Hawaiian reader:* the possessive that makes the chiefs his property.
+
+**1 January 2027, 11:20 (author), with an outside reading of the scenery that he forwarded:** "I give you a generous word budget for these scenery fixes." The targets go from 12,450 words to 15,050. His three fixes to characters are in: Lot is out of patience with the house (56); Kalākaua sits as a noble, with a pencil for his newspaper (55); the secretary is hatless, and no longer seasick on dry land.
+- *Corrected on the way:* in chapter 28 nobody sleeps in the big house and the king has his own cottage across the grass. The record of chapter 53 had a stair.
+- *Taken with a change:* of the callbacks to chapter 28 that the reading offered for chapter 60, three are used (the step, the bars of sun, the king of France); the kou trees and the tomb go to chapter 53. The mail-day wharf is seen from where Victoria stands, with the harbor behind him.
+- *Found:* the wind in "another page" gives ʻĪʻī an honest reason for his question, and the harbor master keeps his distance from the sick house, so he has to call the ship's name twice.
+- The courthouse: [Honolulu Courthouse](https://en.wikipedia.org/wiki/Honolulu_Courthouse), and the filling of the Esplanade: [Images of Old Hawaiʻi](https://imagesofoldhawaii.com/honolulu-about-1850/). Search extracts; to be read at Stage 3.
