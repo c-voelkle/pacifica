@@ -190,7 +190,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 **9. The Terms (Chronicler; new, Q9).** §8.
 
-**10. The strays.** `CR-116` A14.1 governs, whole. Two small additions:
+**10. The strays.** `CR-116` A14.1 governs, whole. What this brief adds:
 - The captain with the soft tide table has the Honolulu bag aboard. In Victoria's letter the king has been out as far as the gate.
 - *The date:* the first half of November 1863. Kate Layne is nineteen only from 28 October.
 - *If Q6b is approved,* the news from Kagoshima is in the same bag or the next one, and takes one clause.
