@@ -119,3 +119,11 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Why it is better:* ʻĪʻī sat in the Council that made the loan an object of the war, and *our* puts him among those who have to answer.
 - *For the chapters to come:* in the mouth of either country's people, the Confederation is *we*. Lincoln's own word in chapter 54 is still *a republic*.
 
+**G3 passed for chapter 56 (author, 1 January 2027, 22:52):** "I've approved all four wording fixes. We can proceed to drafting Ch 57." Revision 4 carries them.
+
+**Chapter 57, r2 (1 January 2027), for the author.** Reading copy: https://claude.ai/artifact/WXmio5zgKvSLVsr1Zcf3PX. Drafted, then read by Pass A, B1 and B2; in every measure of `elias.toml`. About 1,800 words; the target goes from 1,400 to 1,700.
+- *Taken:* it is said plainly that the second boy is his, where his mother was, and how he came to know ("the mission's interpreter, at Edo. She had a boy by him"); he begins the search for a first word from what he really said last time; her line about hiding them isn't repeated.
+- *Added:* "I thought that it was the war" (it answers chapter 56); whether Silas knows whose he is; the three reasons, which were good; "I mind the nine days"; her hand gets heavier, and he notices it, and goes on, so that it isn't only chance that saves him (B2).
+- *New to canon, for the lock:* word of the boy came by the Naha brig in the autumn of 1859, when Victoria was carrying Kalanimoku (`CR-098` C1 has the year and not the season), and he has sent a packet by every brig since, put down to nobody.
+- *Left alone:* he doesn't tell her that Caleb knew, and the page doesn't remark on it (guardrail 6).
+

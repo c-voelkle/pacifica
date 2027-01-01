@@ -5,7 +5,7 @@ turn = """He has the year, and everybody in the house has heard him say what is 
 canon = ["CR-116", "CR-068", "CR-115"]
 mode = "pov"
 mode_note = "Victoria. He is seen from the outside all through, and the one thing she can't place is the one the reader knows."
-draft = "r3"
+draft = "r4"
 +++
 
 § their-faces · victoria · 1863-05
@@ -49,7 +49,7 @@ Victoria sat with the nobles, in the middle, and the representatives were on eit
 
 There was no chair for Elias. He stood on the floor in front of the clerk's table, in the coat, which had been brushed, with the benches round him on three sides.
 
-He began in Hawaiian. He had never had much of it, and what he had was bad. But there had been a seaman from Kaʻū in the packet, and he had sat in the forecastle with the man every evening for two weeks and been put right, and he had told her so, and she had not liked to ask for a sample. The greeting was perfect. He gave them their titles, in their order, and nothing was left out. Then he wished to ask for their attention, which he clearly hadn't thought to practice with the seaman. He used the words that are used on deck, and told the chiefs of Hawaiʻi to belay that noise.
+He began in Hawaiian. He had never had much of it, and what he had was bad. But there had been a seaman from Kaʻū in the packet, and he had sat in the forecastle with the man every evening for two weeks and been put right, and he had told her so, and she had not liked to ask for a sample. The greeting was perfect. He gave them their titles, in their order, and nothing was left out. Then he wished to ask for their attention, which he had clearly not thought to practice with the seaman. He said it as it is said on deck, and told the chiefs of Hawaiʻi to belay that noise.
 
 Nobody had been making any.
 
@@ -87,9 +87,9 @@ Some of them did not care for it. The planter looked at the ceiling as soon as h
 
 Her brother Lot had got up, by the window, and sat down, and now he was up again. "How long do they mean to keep him standing there?" he said to the noble next to him, and he did not say it quietly. "He has come two thousand miles. They ought to be ashamed of themselves." It was the rule, the noble said, for anybody who came to be questioned. Lot said that he did not care whose rule it was, and sat down.
 
-"I made no condition about the slaves," Elias was saying. "You'll want to know whether I tried to, and I didn't. We don't allow slavery, neither on the coast nor here. A man who reaches our ground is free, and I have signed to shut the crossings against him. You've read that. I don't say that the loan does those people any good. Nobody asked them. I didn't either."
+"I made no condition about the slaves," Elias was saying. "You'll want to know whether I tried to, and I didn't. We don't allow slavery, on the coast or here. A man who reaches our ground is free, and I have signed to shut the crossings against him. You've read that. I don't say that the loan does those people any good. Nobody asked them. I didn't either."
 
-The interpreter looked at him, and then he gave it to them as it was. Nobody made a sound. The member from Hilo had put his finger back on the place, and he was reading it again, with his lips moving, as if it might say something else now that the man was there.
+The interpreter looked at him, and then he gave it to them as it was. Nobody spoke. The member from Hilo had put his finger back on the place, and he was reading it again, with his lips moving, as if it might say something else now that the man was there.
 
 Elias had come to the nobles. He came to the old whaler, who grinned at him, and he came to ʻĪʻī. That was a long one. Neither of them had any expression that she could have described. Then he had come to her. She had thought that he would pass over her, or that there would be something in it for her to keep. He gave her exactly what he had given the young man from Maui. She saw how tired his eyes were, and that the new thing was still in them. In April, when it was she who was being looked at, she had looked at a shutter. She felt her face grow hot, and she did not look away from him.
 

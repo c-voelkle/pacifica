@@ -5,7 +5,7 @@ turn = """She has given him more than he asked for, and he has let her do it wit
 canon = ["CR-116", "CR-115", "CR-098"]
 mode = "pov"
 mode_note = "Elias. The reader comes back inside him on the night when he has something to keep."
-draft = "stub"
+draft = "r2"
 +++
 
 § that-night · elias · 1863-05
@@ -14,13 +14,99 @@ where: their room in her father's house, at the corner of the palace yard, Honol
 present: CT-ELIAS, CT-KAIULANI, CT-LOST-SON
 mentioned: CT-SILAS-CLAIMANT, CT-PASTOR-DAUGHTER, CT-HENRY-PRUETT, CT-UEHARA-HISA, CT-KIYOSHI, CT-ALEXANDER
 turn: She makes room for the one boy, and he can't find the first word about the other in time.
-synopsis: The boy has got to the part about the iron. He is three, and he ought to have been asleep two hours ago, and he is standing at the end of the bed in the moonlight telling his father something long and important. It has rained, and the air that comes in is as thick as a cloth and smells of leaves, and it moves the net. Elias had dust in his teeth from January to April, and he can't get used to it. He has been breathing with his mouth open. Elias gets *iron*, and *no sail*, and a number that can't be right. The boy stops, and waits to be understood. He has his feet rolled over, so that he stands on the outsides of them. Elias has seen that, in February, in a passage in San Antonio. Victoria says over the part that he missed, and carries the boy off. When she comes back he tells her. He has got ready for it since Texas, and he goes through it in order: Abigail, and the year, and that nobody told him, and the boy. She hears it to the end. How old is he? Eleven. Has he your name? No. Has his mother enough? She will take it only for him. Who taught him? A saddler. He is dead. She thinks. If his mother should ever wish him schooled, she says, or taken in, there is room in this house. She says it as she would tell him where the lamp is. In her family they have always given children and taken them, and nobody has hidden one. He had got ready for her to be angry. He thanks her, and it is the wrong thing to say, and she lets it pass. The net goes out and comes in. She doesn't ask whether there are others. What he feels is a weight coming off him, and then that he is going to tell her the rest, now, while it is like this. There is the mission's interpreter. She had a boy, and he was four. Victoria can count. It would be the June of 1858, and they were married in the November. Her brother had still been saying no, and she had refused another man by then, and made a song about it. In the rain at Nuʻuanu he told her two things that she would not have had from anybody else, and he left the third out. He didn't know then that there was a boy. She has just given him a room, and she would have to lie there and wonder what she had given it to. So it had to be begun in the right place. He had it. He would begin with the year, since she would get to the year in any case. "Victoria," he said. She did not answer. Her hand was open on his chest, and it had got heavy. He listened to her breathe. A long way out there was the reef, which he had not noticed since supper, and what he felt, before he felt anything else, was that he had been let off.
+synopsis: "It is iron," says the boy. "All of it." He is three, and he ought to have been asleep two hours ago, and he is standing on the matting in the moonlight, telling his father about the ship in Hawaiian. It has rained, and the air that comes in is as thick as a cloth and smells of leaves, and it moves the net. Elias gets *iron*, and *no sail*, and a number that can't be right. The boy waits to be understood, with his feet rolled over, so that he stands on the outsides of them. Victoria says over the part that he missed, and carries him off. Then Elias tells her. He goes through it in order: Abigail, and the year, and that nobody told him, and the boy. She had thought that it was the war. How old is he? Eleven. Does he know whose he is? Has he your name? No; he gave three reasons. Who taught him his trade? Has his mother enough? If she should ever wish him schooled, she says, or taken in, there is room in this house. She says it as she would tell him where the lamp is. She minds the nine days, and doesn't mind the boy. In her family they have always given children and taken them, and it is hiding them that she has never understood. He thanks her as one does for a loan. He can breathe, and with the next breath he knows that he is going to tell her the rest, now. There is the mission's interpreter, at Edo. She had a boy by him, and he is four. He learned of it in the autumn of 1859, and has sent a packet by every brig. Victoria can count. It was the June of 1858, and they were married in the November, and she had never given him up. Her hand gets heavier, and he notices it, and goes on. In the rain at Nuʻuanu he told her two things, and there were three. She has just given him a room, and she would have to wonder whom she had given it to. So it has to be begun in the right place. He has it: he will begin with the year. "Victoria," he says. She doesn't answer. What he feels, before he feels anything else, is that he has been let off.
 reveals: culture: in her family a child is given and taken in, and it is no disgrace to anybody
-build: Enters on the boy, and the iron. Particulars: the net moving, and the smell of wet leaves, to a man who has had dust in his teeth since January; the outsides of his feet; her five questions; the weight of her hand; the reef. Stops on his being let off. *Leaves open* the other boy.
+build: Enters on the boy, and the iron. Particulars: the net moving, and the smell of wet leaves, to a man who has had dust in his teeth since January; the outsides of his feet; her questions; the weight of her hand, which he notices; the reef. Stops on his being let off. *Leaves open* the other boy.
 unsaid: her name, and that he could wake her
 weight: set-piece
-target: 1400
+target: 1700
 plants: room-in-this-house
 note: CR-116 A13; CR-115-R2 A16; CR-098 C1; brief, scene 7; Q6 (author, 1 January 2027: a husband's reason, and she is asleep). The order of what goes on in his head is the brief's five steps, and it is the scene. He is relieved first, then he means it, then he does the sum as she would do it, then he sees what it would do to what she has just said, then he looks for the word and takes too long. *Nobody interrupts.* The words "Is there anything else?" aren't used, and he doesn't think of Caleb. *The mission's interpreter* are chapter 44's words, and are all the identification there is. The reason of state (there is a name in it that isn't his to give) has one clause, and he knows that it has worn thin. She doesn't suspect, and no gesture of hers hints at it. She says nothing of the wharf. *Kalanimoku speaks Hawaiian,* given as good English with holes where Elias misses a word; no baby talk. Nuʻuanu is remembered for what he left out, and the island isn't mentioned (`kalama-promise`). *The moon* is eleven days old, high in the evening and down before three. `anything-else` is advanced and never named. Stage 3: when Ii dies in this history, and what danger is left; whether her brother was still refusing in June 1858. *The sum (checked at Stage 2):* the night at the mint is June 1858 (I-3), the wedding is that November and Nuʻuanu that December (chapter 31), and a child of that June is born about March 1859 and is four in May 1863. The brief had said *spring*; what Silas calls him. *Place, in his senses and not hers:* he notices damp, and what it is doing to his coat. The reef comes back as he lies there and isn't made to mean anything. Stage 3: what flowers at night in May; when he last slept in this house.
-status: stub
+status: drafted
 -->
+
+"It is iron," said the boy. "All of it."
+
+Elias had that. He had *iron* from the seaman, and he had *all* from the tax rolls. He was sitting on the edge of the bed in his shirt with the net pushed back over his shoulder, and his son Kalanimoku, who was three, and who ought to have been asleep two hours ago, was standing on the matting in the moonlight and telling him about the ship, in Hawaiian. Lot had taken him down to the slip that afternoon, and held him up to see, and he had been telling it ever since, to the women, and the cook, and his grandfather, and now he had got round to Elias.
+
+It had rained after supper. The windows stood open, and the air that came in was as thick as a cloth, and smelled of leaves, and moved the net. Elias had had dust in his teeth from January until April, and he could not get used to it. He had hung his coat over a chair an hour ago, and the sleeves were damp already.
+
+There was no sail on her, the boy was saying. Then there was something about a house, which went round, and somebody was inside it, and then a good deal that went by too fast, and at the end of it there was a number, which was far too big for the guns, and could not be right for the men.
+
+The boy had stopped. He was waiting, very politely, to be understood. He had on a shirt of Lot's, and he was holding it up in front with both fists to keep it off the floor, and he had rolled his feet over, so that he stood on the outsides of them.
+
+Elias looked at the feet. He had been looking at them for nine days, and he had seen it before that, in a passage, in Texas.
+
+"He says that there will be four hundred men in her," said Victoria, from the other side of the bed, "and that one of them is to be himself. That is the part that you missed." She had got up, and she said something to the boy that had *tomorrow* in it, and he considered it, and held up his arms, and she carried him off down the veranda. Elias could hear him begin again on the iron before they had got to the end.
+
+He lay down. He had been nine days in this house, and he had not told her. He had had it by heart since Texas, and he had meant to do it on the first night, and then there was the vote, and it had seemed to him that she ought not to have to sit on that bench and know it. It was a good reason, and it had stopped being one at about one o'clock that afternoon.
+
+She came back, and let down the net, and he told her before she could say good night.
+
+He went through it in order, since that was the only way he knew. There was a woman named Abigail, whom he had known since they were children in Missouri, and she had come out to California in the gold year and found him, and from the New Year of 1851 until that summer they had been together. Then she had married another man, very quickly, and gone to Texas with him, and Elias had thought that he knew why, and had been rather hurt about it. He had not known why. Nobody had told him that there was a child. He had gone to a house in San Antonio in February, to take a widow her husband's watch, and she had opened the door, and there was a boy behind her in the passage who had come to see who it was. He told it to the top of the net, where there was a darn, and when he had got to the end of it he stopped.
+
+She did not say anything for a little while.
+
+"I thought that it was the war," said Victoria. Then she said, "How old is he?"
+
+"Eleven."
+
+"Does he know whose he is?"
+
+"His mother's told him."
+
+"And has he your name?"
+
+"No. He has her husband's. She asked me for mine, and I gave her three reasons."
+
+"Were they good ones?"
+
+"Yes," said Elias.
+
+The net went out, and came in again. She let him lie there and hear it.
+
+"Who taught him his trade?" she said. "I suppose that he has one, if he is eleven."
+
+"Her husband did. Pruett was a saddler, I'd known him in Mexico. He's dead. He was shot last summer, over some flour, and it was our soldiers that did it." He heard her draw in her breath. "The boy can sew harness. I asked him what he would like to have, and he told me that he'd got a watch." He found that he was smiling up at the darn, and that it hurt.
+
+"Has his mother enough?"
+
+"She'll take it for his schooling, and she'll write to me what it went for. She won't have any over."
+
+"No," said Victoria. "I would not either."
+
+He waited for the rest of it. He had been ready for her to be angry, and had gone so far as to work out, coming down the Gila, what she would be angry at first, and what after that, and what he would say to each. She had turned on her side now, and he could see her thinking, with her cheek on her hand, as he had seen her think over a lease.
+
+"If she should ever wish him to go to school here," she said, "or if anything should happen to her, there is room in this house. You might tell her so when you write. I do not suppose that she will want it. But she ought to have it to refuse."
+
+She said it as she would have told him where the lamp was.
+
+"You don't mind it?" said Elias.
+
+"I mind the nine days. I do not mind him. He was before me, and he is a child." She sounded half asleep, and a little surprised at him. "In my family we have always given them to one another to bring up. Emma was given to her aunt. My mother gave away her sons, and kept me, and then she died, and ʻĪʻī had me. There is hardly anybody in this yard who has only the one mother. It is hiding them that I have never understood."
+
+"Thank you," he said, as one says it for a loan. She patted him twice on the chest, and left her hand there.
+
+He lay with his arms at his sides and breathed in the wet leaves, all the way down, and he did not think that he had got to the bottom of a breath since February. And with the next one he knew that he was going to tell her the other thing, and that he would do it now, tonight, while it was like this. He had never once been so near it.
+
+There was the mission's interpreter, at Edo. She had a boy by him, and he was four. Word of it had come by the Naha brig in the autumn of 1859, when Victoria was already carrying Kalanimoku, and he had thought that he would wait until she was stronger; and by every brig since then he had sent a packet, and had it put down to nobody.
+
+He had only to say it. There was a name in it that was not his to give, and he had leaned on that for four years, and he put his weight on it now and felt it go.
+
+But she could count. She would do it without meaning to, and he did it now, as she would. The boy had been four in March, and that made it the June of 1858, and Elias had been married to her in the November, in front of everybody at Kawaiahaʻo, with his hat in his hand and nowhere to put it. It was five months. The king had still been saying no, that June, and she had refused another man by then, and made a song about it, so that every boatman in the harbor knew whom she was waiting for; and Elias, who might have asked any one of them, had gone off to Japan believing that it was all over. She had not believed it for a day.
+
+Her hand had got heavier. He noticed that, and went on.
+
+And he had stood with her in the rain at Nuʻuanu, in the December, and told her that there were two things that she would not hear from anybody else, and both of them were the king's business. There had been three. He had not known yet that there was a boy, but he had known about the rest of it, and he had counted the things over on the road up, and got to two.
+
+She had just given him a room. She had given it as she gave everything, without asking what it was for, and if he told her now she would have to lie there and take it out again and look at it, and wonder which of them she had been giving it to.
+
+So it had to be begun in the right place. He saw that quite clearly. He could not begin with the woman, since that was where he had begun the last time, and she would think for a moment that he was telling her the same story over. If he began with Nuʻuanu, and what he had left out there, then she would know from the first word that it was something against her, and she would have to wait through all the rest to hear what it was. He would begin with the year. She would get to the year in any case, and it was better that she should have it from him than have to find it.
+
+He had it. It was six or seven words, and they were the right ones.
+
+"Victoria," he said.
+
+She did not answer. Her hand was open on his chest. He lay and listened to her breathe. She had sat on that bench from ten until one, and she had been at the boiling of sheets all the spring, and before that there had been the king to get through the winter. A long way out there was the reef, which he had not noticed since supper.
+
+And what he felt, before he had time to feel anything else, was that he had been let off.
