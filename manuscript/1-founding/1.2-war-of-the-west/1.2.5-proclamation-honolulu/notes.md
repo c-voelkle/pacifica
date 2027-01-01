@@ -72,3 +72,15 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Changed on the reviews:* the old woman gets down off her mat and sits lower than it (nobody stands before a chief, chapter 28; the record's turn is changed too); which room they are in; "her own boy"; what the prince died of, as far as anybody knew; that he was the only one; why she signs before the king does; the office's name, *Kaahumanu*; a letter to Elias, begun and turned over.
 - *Kept against two readers:* the ending on her hand, which the author approved at G2. It rhymes with Elias's at the end of chapter 37, and with hers in chapter 28.
 - *For the lock:* `CR-116` A9 says that she "signs for" the king. Here she signs in her own place, and his stays empty.
+
+**G3 passed for chapter 53 (author, 1 January 2027, 16:06):** "With my edits and this it should be fine. You can proceed to draft ch54." Revision 3 carries his own edits from the reading copy, the changes on his four comments, and "said Victoria" from the outside reading that he forwarded.
+- *What his edits teach, for the chapters to come:* no jokes about minor figures (the horses and the clerk's missing hat are cut); a gesture or custom is explained where it stands; a pronoun never leaves room for the wrong person (the old woman's teeth); and a reader checks the time of things ("if it's been like that all week, why explain it now?").
+- *Victoria and Emma, in three light beats:* the chairs (53), the linen and the stiff note (55, new), the question in Hawaiian (60, approved: it is Victoria who asks).
+
+**Chapter 54, r2 (1 January 2027), for the author.** Drafted, then read by Pass A, B1 and B2; in every measure of `victoria.toml`.
+- *Errors put right:* the order of December 1862 forbids going out to take the Navajo, not the sale of children (chapter 48, `CR-068`; the record had it wrong); "two countries", not "two republics"; the Proclamation opens on a day in September, and the year of independence is at its end; an old man can't nod to each of the States once the last has been read; Elias by his last letter.
+- *The thread between the scenes:* B2 wondered whether the author had forgotten the charge of the gold, and some readers would take the missing page for the Navajo children. So the reader on the porch turns the paper over to see whether it goes on, and on her third evening Victoria does the same with the last sheet. Neither scene mentions the other (guardrail 5).
+- *Cut:* a joke about fish, three sentences that told the reader what she felt, two of three silences, the church on the porch, the reef.
+- *Kept against Pass A:* ʻĪʻī's look along the boards to the rail. The lost sheet makes his question an honest one; B2 thinks it the best thing in the scene.
+- *Open, for the author:* `CR-068` has the account answer the charge of the loans as well (a "guilty debtor", against a guilty party). In this chapter the account doesn't mention the loans, or ʻĪʻī's question has nothing under it. Recommended: amend `CR-068` at the lock.
+- *For the Hawaiian reader (Q15):* the canoe, and the verb of the load let down.

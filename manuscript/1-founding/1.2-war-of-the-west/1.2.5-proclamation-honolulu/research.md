@@ -144,7 +144,7 @@ Stage 3 of `manuscript/PROCEDURE.md`, 1 January 2027, after G2 (11:28). This fil
 
 ## 4. For the author, before drafting
 
-*Decided (author, 1 January 2027, 14:17):* 1, June stays ("June and spring are not strictly mutually exclusive"); 2 and 3 as recommended. **4 is new and open:** in chapter 60 somebody has to ask Emma whether there is a child coming, in the half hour after her husband dies, before anybody can be king. *Recommended:* Victoria does it herself, before she sits down at her table, and we are told in two sentences. It is in the record for now.
+*Decided (author, 1 January 2027, 14:17):* 1, June stays ("June and spring are not strictly mutually exclusive"); 2 and 3 as recommended. **4 was new, and is decided (author, 16:06: as recommended; Victoria asks):** in chapter 60 somebody has to ask Emma whether there is a child coming, in the half hour after her husband dies, before anybody can be king. *Recommended:* Victoria does it herself, before she sits down at her table, and we are told in two sentences. It is in the record for now.
 
 1. **June 1858.** `CR-027` A7 (approved) has Kiyoshi conceived in the *spring* of 1858. In I-3, which is locked, it is June, and she is still calling him Mr. Thorne. Kiyoshi is born early in 1859 either way, and is four in May 1863. *Recommended:* June, as chapter 57 now has it, and a note to A7 at the lock.
 2. **The king's shut door.** In our world he and the queen received visitors on the day after the funeral, and moved up to Nuʻuanu about a week later. *Recommended:* keep the shut door. The papers on the veranda fall in the first ten days of September, when he is still in the cottage, and the move can be a clause in chapter 54.

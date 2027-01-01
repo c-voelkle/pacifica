@@ -5,7 +5,7 @@ turn = """The kingdom has lost its heir, and the king has shut his door on it.""
 canon = ["CR-116", "CR-027"]
 mode = "pov"
 mode_note = "Victoria alone. It is her first chapter since 1.1.5, and her voice is calibrated on it."
-draft = "r2"
+draft = "r3"
 +++
 
 § the-prince · victoria · 1862-08/1862-09
@@ -33,7 +33,7 @@ Victoria did not say anything. The sleeves hung down, and she was looking at tho
 
 The queen had come as far as the door. She was in black, and somebody had pinned it for her behind, and she was looking at the chairs, one after another, and then at the first one again.
 
-"There are enough, Emma," she said.
+"There are enough, Emma," said Victoria.
 
 Emma looked at her, and nodded, and went away again.
 
@@ -47,9 +47,9 @@ Henry Neilson had been the king's secretary, and his friend before that. Three y
 
 "You told him that it was not so?" she said.
 
-"I told him that it was not." Lot turned his hat round. "I do not know that. I am going to see about the horses."
+"I told him that it was not." Lot turned his hat round. "But I do not know."
 
-Nobody had asked for any horses. He went, and she heard him stop at the end of the veranda and blow his nose.
+He went, and she heard him stop at the end of the veranda and blow his nose.
 
 The women had sat down along the wall, and they were looking at her. They had sung under her at Kawaiahaʻo since she was a girl, and none of them would have thought of beginning. This was not for Kawaiahaʻo. She had made it on Wednesday night, and they had had it from her before it was light. It was his names, and she had put them in their order, from the first of them, and come down by his grandfathers, until they got to the ones that were only his. She shut her eyes and took her breath low and began.
 
@@ -61,7 +61,7 @@ Lot had come back. He was in the other doorway. He looked at the boy, and then h
 
 She did not stop, for one could not, in the middle of a name. She looked round to see what there was the matter with the child. There was nothing. He stood very straight. He was broad for two, and he had never had a cough, and his legs were good. *His legs are good,* she thought, and heard herself think it, and was for a moment nowhere at all in the line, and the women held it up until she was there again.
 
-Against the wall by the door, where there was sometimes a little air, sat the old woman who had sat there as long as Victoria could remember. She had a gap in front, where she had knocked out two of her own teeth when Victoria's grandfather died. On Sunday the boy had fallen over her feet, and she had told him what he was. She put one hand flat on the floor now, and then the other, and got herself off the mat and onto the boards. It took her some time. She pushed it along in front of her, out of the corner, to where the air was best, and sat back from it, lower than it was, with her eyes down.
+Against the wall by the door, where there was sometimes a little air, sat the old woman who had sat there as long as Victoria could remember. She had been a servant of the first Kamehameha's, and she had a gap in front where she had knocked out two of her own teeth when he died, as his people did. On Sunday the boy had fallen over her feet, and she had scolded him for it, as she would have scolded anybody's. Now she put one hand flat on the floor, and then the other, and got down off her mat onto the bare boards. It took her some time. She pushed the mat out of the corner, to where the air was best, and left it there for him, and sat back from it with her eyes down. One did not sit as high as a chief.
 
 Kalanimoku considered the mat. It was there, and he sat down on it.
 
@@ -71,11 +71,11 @@ They buried the prince on the second Sunday, if it was burying. The small white 
 
 That night there was a great moon, and nobody in the yard lay down. And on the Monday, or it may have been the Tuesday, she woke in her father's house before it was light. She lay and tried to think what had happened. It was quiet.
 
-The yard was like that all the week. The people had gone home to their taro. Nobody had hung a mat out. There was no child on any of the steps, from one end of the grass to the other, and she thought that there must be sickness, and asked; and it was explained to her that their mothers were keeping them in, for the king had a window on that side.
+When it was light she went out to look. The people had gone home to their taro. Nobody had hung a mat out. There was no child on any of the steps, from one end of the grass to the other, and she thought that there must be sickness, and asked; and it was explained to her that their mothers were keeping them in, for the king had a window on that side. They kept them in all that week.
 
 She had her table carried out on the veranda for the air, and there was none. There was a stone on each of the papers all the same. The last was a letter to Elias at Monterey, in which she had told him who was dead, and on what day. She had not found how to put the rest, and she had turned it over.
 
-Her clerk, who never had a hat, had written one of the others out fair. It was for a wharf at Lahaina. The timber was there already, in a schooner, and the schooner was asking for money for every day that it sat.
+Her clerk had written one of the others out fair. It was for a wharf at Lahaina. The timber was there already, in a schooner, and the schooner was asking for money for every day that it sat.
 
 "It is only that one that cannot wait, Your Highness," he said. "It ought to go to His Majesty first."
 
