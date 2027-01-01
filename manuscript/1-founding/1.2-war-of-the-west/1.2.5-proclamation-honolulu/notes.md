@@ -41,3 +41,5 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Turns and `unsaid`:* the porch has a turn now; three records no longer state what they say is unsaid.
 - *Endings:* *clean papers* ends on the harbor master, spelling the name twice. Her letter in the next scene carries the boy's haircut.
 - *The speech:* the reviewer found that the house would notice if Elias kept quiet about the Texas line. He says it himself, in the words of the article in chapter 51.
+
+- Reading copy of the records, for G2: https://claude.ai/artifact/DazXvZnkDcNvtNZsgLprnS
