@@ -95,6 +95,7 @@ Through chapter 52 (April 1863). The two interchapters after chapter 31, I-3 (Ed
 | Salvador Vallejo | The general's brother; was on the bench at Sutter's gate in 1846; three hundred lancers at Valverde. "But they fed the mules." | 12; 45 |
 | Edward Canby | The Union's general in New Mexico; shut in Fort Craig since October 1862 with no wagons; sent a receipt for two surgeons and his compliments on the ditch. Tall and spare, no beard, pale eyes. Signed in April 1863 and walked north with his men. "I offered paper." | 45 |
 | Richmond's agent | At Monterey since Christmas 1861; everybody likes him; peels a pear in one ribbon. Told Elias that an officer was left at the mill. Not named. | 44 |
+| Naglee | Could watch Casey if Marcus went to Richmond. The page says no more. | 44 |
 | Stone | Sherman would send him to Richmond, and not Marcus. The page says no more. | 44 |
 | The miller of Mesilla and his son | The father is deaf; the son told Caleb what Pruett had been shouting. In March 1863 the son is off with the new carts. The father shows his price on his fingers. | 42 |
 | The owner of the wheat, his steward | In a village about a day above Socorro, the big house by the church. The owner sold everything, the seed too, and is hospitable. The steward writes every measure in a book that goes back to the fathers. Not named. | 46 |
@@ -146,7 +147,7 @@ Through chapter 52 (April 1863). The two interchapters after chapter 31, I-3 (Ed
 | The fleet, July 1861 | Both ironclad steamers are gone to the Columbia with Marcus and four transports. The Bay has three old steamers and Ericsson's turret ship, "a hull without a lid", which has no date and is to have two fans. |
 | What can reach the Sound | The Calculation Office's answer in June 1861: four regiments before winter, if Washington starts now. |
 | The Confederation's flag | A red star of eight points, white-edged, on blue; from a boat flag sewn at Carquinez; first flown mid-July 1861. Asked for by Victoria because the American captain said that he had seen only the king's flag, and nothing to make the packet Pacifica's business. The king and the Republic keep their own. |
-| The Northwest, May 1862 | Portland and the Columbia are Marcus's; Oregon keeps its own judges. Casey holds Port Townsend, facing Marcus's people. |
+| The Northwest, summer 1862 | Portland and the Columbia are Marcus's; Oregon keeps its own judges. The Union's regulars at Walla Walla have marched home over the mountains. Casey holds Port Townsend with his Iowa men, and Marcus can watch him with half of what he has. |
 | Gold and New York | New York stopped paying in coin on 30 December 1861. From 1 March 1862 the signing houses of San Francisco send no gold by way of London until the war is over; at least one house would not sign. |
 | Treaty with Japan (1858) | Coin by assay; a mixed court under a Japanese president until a day in 1870; no missionaries by treaty; each side teaches the other. |
 | The eighteen treaties (1851) | Homelands never sold; goods never spirits; Native witnesses; road and flume leases at a royalty into each nation's Land Fund account. Only the Upper Mokelumne copy has the leave clause. |

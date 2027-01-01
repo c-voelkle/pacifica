@@ -200,7 +200,7 @@ Victoria has 7,900 words, Elias 4,200 and the Chronicler 350. It is the first ti
 
 1. *Lincoln's public letter* is on the desk. Elias would rather talk about that, and Sherman won't.
 2. *Two years.* They are up. Sherman strikes out his own line, hard enough to tear the paper, and wants to know why he was wrong.
-3. *Marcus's letter* tells him: half the army got out of Vicksburg, and the river is shut below. The order of march for the night of 17 May is with it. It is a beautiful piece of work, says Elias, and nobody takes it up.
+3. *Marcus's letter* tells him: half the army got out of Vicksburg, and the river is shut below. The order of march for the night of 17 May is with it. *One clause (author, 1 January 2027):* the Sound is quiet, and Naglee has it. Chapter 44 has told the reader why Marcus could be spared, and nothing is explained here. It is a beautiful piece of work, says Elias, and nobody takes it up.
 4. *The line that nobody touched,* that a Treasury which pays in paper can't pay for long. Sherman kept a bank once. He read it and went on to the next one. They all did.
 5. **Elias strikes it out himself, and he has used the ruler. The chapter ends there.**
 

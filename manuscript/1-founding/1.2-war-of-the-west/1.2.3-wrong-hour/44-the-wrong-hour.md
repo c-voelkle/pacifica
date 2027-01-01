@@ -5,7 +5,7 @@ turn = """The Republic ties itself to Richmond a few weeks before the war change
 canon = ["CR-115", "CR-068", "CR-061", "CR-114"]
 mode = "mixed"
 mode_note = "Elias, and then eighty words from the Chronicler, because nobody at Monterey can see into that drawer."
-draft = "r7"
+draft = "r8"
 locked = 2027-01-01
 +++
 
@@ -13,15 +13,15 @@ locked = 2027-01-01
 <!--
 where: Ericsson's office above the yard, Carquinez
 present: CT-ELIAS, CT-ERICSSON, a clerk with the mail (recites the postmarks)
-mentioned: CT-MARCUS-I, CT-LOGAN-TURNER, CT-UEHARA-HISA, the river pilot, the ship's engineer
+mentioned: CT-MARCUS-I, Silas Casey, CT-LOGAN-TURNER, CT-UEHARA-HISA, the river pilot, the ship's engineer
 turn: Ericsson hears which fan ran, and for the first time asks for paper to write to an apprentice.
-synopsis: Ericsson will not sit down, so Elias has to read it to him. Marcus names everybody, the pilot and the firemen too. It was the fourth day inside the bar, and the coal was half slate, and the men had their heads up the hatch for air. Elias hears it as he reads it. He was there when Turner asked. A sea wet the belt that drove the port fan, and it flew off. With one fan she could go or she could turn her turret, and her engineer gave everything to the turret. The pilot had her anchored where the Union's ships had to come to her. Leather, shouts Ericsson. Who puts leather in a ship? "You did," says Elias. The starboard fan ran. If it had not, they would have gone past her to Portland, and the column would have had to come back from the Rio Grande. Ericsson sits down. He asks if Turner is alive. Then he asks what sort of paper a person can get in this office. Elias gives the clerk a small heavy packet for the Naha brig, for the mission's interpreter, and tells him that he needn't put it down. The clerk has nothing from the Gila.
+synopsis: Ericsson will not sit down, so Elias has to read it to him. Marcus names everybody, the pilot and the firemen too. It was the fourth day inside the bar, and the coal was half slate, and the men had their heads up the hatch for air. Elias hears it as he reads it. He was there when Turner asked. A sea wet the belt that drove the port fan, and it flew off. With one fan she could go or she could turn her turret, and her engineer gave everything to the turret. The pilot had her anchored where the Union's ships had to come to her. Leather, shouts Ericsson. Who puts leather in a ship? "You did," says Elias. The starboard fan ran. If it had not, they would have gone past her to Portland, and the column would have had to come back from the Rio Grande. On his last page Marcus says that the Union's regulars at Walla Walla have marched home over the mountains, and that he can watch Casey with half of what he has. Ericsson sits down. He asks if Turner is alive. Then he asks what sort of paper a person can get in this office. Elias gives the clerk a small heavy packet for the Naha brig, for the mission's interpreter, and tells him that he needn't put it down. The clerk has nothing from the Gila.
 reveals: technology: a ship is saved by the part that was doubled because someone asked what fails
 build: Enters on Ericsson telling him to read it again from the coal. Particulars: the wet belt; the hand with the finger gone; the sheet of paper. Stops on the clerk going through the mail, and nothing in it from the Gila. *Closes* the ship; *leaves* the column out of sight.
 unsaid: that a question saved the river; whom the packet is for, and why it is not to be entered
 weight: scene
 target: 700
-note: CR-115 A6.1, D-13; L674, L676; CR-114-R1 D-3: Ericsson has not forgiven Elias for sending Turner south, so he asks whether he is alive and not where he is. The locked chapters 33 and 34 have the question and the two fans; it is not explained again beyond a clause. The likeness to Logan's bad link in I-5 is never pointed at. Whether the letter arrives is not told. *The packet* (author, 1 January 2027): it prepares chapter 57, where the reader learns of the boy. The name on it is the one that Hisa had him write in his book in I-3. Nobody explains it, and Elias doesn't think about it. The money goes through Satsuma's house at Kagoshima and never in his name (CR-098 C1). The section's one comedy. *Belt* and never *strap*, which is Pruett's (outline review). One clause says that she was finished in the spring and sent out to the river, since the reader last saw her unbuilt. The reader knows what happened at Mesilla, and Elias does not. Stage 3: the day of the fight; the ship's name (OPEN in canon); whether *Portland* and the column's recall can be said so flatly.
+note: *What the fan bought* (author, 1 January 2027): CR-115 A6.1 had it in Marcus's last line, and the draft had dropped it (CR-059 I3, the convention of July 1862). It is why Elias can spare Marcus in the next scene. CR-115 A6.1, D-13; L674, L676; CR-114-R1 D-3: Ericsson has not forgiven Elias for sending Turner south, so he asks whether he is alive and not where he is. The locked chapters 33 and 34 have the question and the two fans; it is not explained again beyond a clause. The likeness to Logan's bad link in I-5 is never pointed at. Whether the letter arrives is not told. *The packet* (author, 1 January 2027): it prepares chapter 57, where the reader learns of the boy. The name on it is the one that Hisa had him write in his book in I-3. Nobody explains it, and Elias doesn't think about it. The money goes through Satsuma's house at Kagoshima and never in his name (CR-098 C1). The section's one comedy. *Belt* and never *strap*, which is Pruett's (outline review). One clause says that she was finished in the spring and sent out to the river, since the reader last saw her unbuilt. The reader knows what happened at Mesilla, and Elias does not. Stage 3: the day of the fight; the ship's name (OPEN in canon); whether *Portland* and the column's recall can be said so flatly.
 status: locked
 -->
 
@@ -62,6 +62,8 @@ Her drawing was on the wall. Ericsson went over to it, and put his face close to
 "All of the day?"
 
 "'The starboard fan ran until dark, when we stopped it.' He says that without it they would have gone past her to Portland, and he does not know what he would have done about that." Elias knew. He had been awake over it. There ought to be eighteen hundred men on the Rio Grande by now, and he would have had to send after them, and it would have been fall before they could turn round.
+
+He turned over to the last page. "'Since I began this the regulars at Walla Walla have marched. They had sat up the river behind us all winter, on what they could buy, and now that nothing can come to them by water they have gone east over the mountains, by Mr. Mullan's road, with their flags. That leaves General Casey and his Iowa men at Port Townsend, and I can watch him with half of what I have.'"
 
 Ericsson sat down. He did it all at once, on a crate with a lathe in it, and he put his hands on his knees and looked at them, and at the place on the right one where there was a finger gone.
 
@@ -105,7 +107,7 @@ The clerk went back through what he had. "Honolulu," he said. "Portland. Stockto
 <!--
 where: the Protector's office, Monterey
 present: CT-ELIAS, CT-SHERMAN, Richmond's agent (peels a pear in one ribbon)
-mentioned: CT-CALEB, CT-ABRAHAM-LINCOLN, CT-MARCUS-I, Charles Stone of the General Staff
+mentioned: CT-CALEB, CT-ABRAHAM-LINCOLN, CT-MARCUS-I, CT-HENRY-NAGLEE, Silas Casey, Charles Stone of the General Staff
 turn: He lends Richmond more on the day that Sherman refuses to carry it, and sees the hole in Caleb's report.
 synopsis: Caleb's report is seven weeks old. There was firing at the mill at Mesilla, and it gives the losses on both sides as numbers. Caleb names every mule he ever met, and here he has named nobody. Richmond's agent comes, and peels a pear. The mail closes at four, and he has orders for Europe to send by it, on the strength of the credit, or not to send. He has heard about Mesilla. Does California mean to open the road to Texas, or to shut it? It was a mistake, says Elias, and he regrets it. Whose? says the agent. "Mine," says Elias. He doesn't know. The agent lets him see that he knows that he doesn't. He'll come back for the paper before four. There is a letter to Caleb on the desk about wheat, and at the foot of it Elias writes: *Who gave the word?* The credit goes out by Matamoros, a neutral port that the Union's navy can watch and may not close; and by next year, if the column does its work, there will be a road. Sherman won't take the mission south. He says it standing still, with his cigar out. The Republic may lend what it likes, and he will not carry it there. He asks what happens when Lincoln makes it a war about the slaves. Elias tells him, very well, why Lincoln can't do that before the spring. Sherman goes. It is ten minutes to four. Elias signs.
 reveals: economy: a government can be lent its independence, at interest, through somebody else's harbor
@@ -184,7 +186,7 @@ He had not knocked. He had the note in his hand that Elias had sent across at no
 
 "All right."
 
-"I'd have to send Marcus."
+"I'd have to send Marcus. Naglee can look at Casey for him."
 
 "Send Stone."
 

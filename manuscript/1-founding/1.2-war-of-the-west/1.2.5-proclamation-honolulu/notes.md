@@ -10,3 +10,5 @@
 - *Taken with a change:* the review put the postponement at 10 to 15 April on a mail of 10 to 14 days. Our own research has the packet beating up in about eighteen, so it is about 9 April.
 - *Added to it:* Young's "And on the first of June?"
 - *The review's yes to the other questions* is recorded as a reader's opinion. They stay open until the author decides them.
+
+**1 January 2027, 09:39 (author):** one clause on the Sound, quiet under Naglee, goes into sheet two (scene 11), and not into the Terms, which are a printed document about the office. Chapter 44 now explains why Marcus could be spared.
