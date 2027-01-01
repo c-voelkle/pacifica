@@ -45,7 +45,7 @@ Stage 3 of `manuscript/PROCEDURE.md`, 1 January 2027, after G2 (11:28). This fil
 ### 53 · The Prince
 
 1. **He lay in the State Room,** hung with black crepe, in white silk with a crimson ribbon across his heart. The palace was open to the town from eight to twelve on the 28th [S~: Hackler, pp. 37–38].
-2. He was baptized on Saturday the 23rd, in the queen's parlor, and died on the morning of Wednesday the 27th, on the narrow bed that had been the queen's when she was a child [S~: Hackler, pp. 34–36]. *The bed is the best thing in the pantry. Emma's, and one clause.*
+2. He was baptized on Saturday the 23rd, in the queen's parlor, and died on the morning of Wednesday the 27th, on the narrow bed that had been the queen's when she was a child [S~: Hackler, pp. 34–36]. *The bed is the best thing in the pantry. Emma's, and one clause.* The christening cup from Queen Victoria stood at his head [S~: Hackler, pp. 37–38].
 3. **Hawaiians sat under the trees and wailed** [S~: Hackler]. It is what the yard is full of in the first days. The stillness comes after.
 4. The king wore "weepers", white on black, which Wyllie had told him were the custom in Scotland [S~: Hackler, pp. 39–40].
 5. A small mausoleum was built in the shade of a large tamarind in front of the palace, because the old one was full [S~: Hackler; S~: Wikipedia]. The funeral was on Sunday, 7 September, at eleven. The coffin was of koa and kou.
@@ -146,7 +146,7 @@ Stage 3 of `manuscript/PROCEDURE.md`, 1 January 2027, after G2 (11:28). This fil
 
 *Decided (author, 1 January 2027, 14:17):* 1, June stays ("June and spring are not strictly mutually exclusive"); 2 and 3 as recommended. **4 is new and open:** in chapter 60 somebody has to ask Emma whether there is a child coming, in the half hour after her husband dies, before anybody can be king. *Recommended:* Victoria does it herself, before she sits down at her table, and we are told in two sentences. It is in the record for now.
 
-1. **June 1858.** `CR-027` A7 (approved) has Kiyoshi conceived in the *spring* of 1858. In I-3, which is locked, it is June, and she is still calling him Mr. Thorne. He is born early in 1859 either way, and is four in May 1863. *Recommended:* June, as chapter 57 now has it, and a note to A7 at the lock.
+1. **June 1858.** `CR-027` A7 (approved) has Kiyoshi conceived in the *spring* of 1858. In I-3, which is locked, it is June, and she is still calling him Mr. Thorne. Kiyoshi is born early in 1859 either way, and is four in May 1863. *Recommended:* June, as chapter 57 now has it, and a note to A7 at the lock.
 2. **The king's shut door.** In our world he and the queen received visitors on the day after the funeral, and moved up to Nuʻuanu about a week later. *Recommended:* keep the shut door. The papers on the veranda fall in the first ten days of September, when he is still in the cottage, and the move can be a clause in chapter 54.
 3. **The wailing in the yard.** People sat under the trees and wailed for days. *Recommended:* let the yard have it until the funeral, and make the stillness belong to the second week, when she is signing. The lament in the scene is then the last of many.
 

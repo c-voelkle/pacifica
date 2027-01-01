@@ -65,3 +65,10 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 `research.md` and eight pins in `whereabouts.toml` (11:31 to noon). Three decisions wait for the author in its §4: June 1858 against `CR-027` A7, the king's shut door, and where the wailing in the yard belongs. Most sources are read as extracts or stored copies, and no printed book was open.
 
 **14:17 (author):** June stays; the shut door and the wailing until the funeral as recommended; Kuykendall II supplied. Read for pp. 78–87 and 114–126. It gives the king's guilt (Neilson, already canon in `CR-076`), the prayer book that he is translating, the missionaries who did want Victoria for regent, and the question that had to be put to Emma (chapter 60; open). The scan went into the author's research folder as an alternate scan, since the book was there already.
+
+## Stage 4
+
+**Chapter 53, r2 (1 January 2027), for G3.** Drafted, then read by Pass A, B1 and B2; all in every measure of `victoria.toml`. Reading copy: https://claude.ai/artifact/YNMR6Sfr7R8KFGicMai3Au
+- *Changed on the reviews:* the old woman gets down off her mat and sits lower than it (nobody stands before a chief, chapter 28; the record's turn is changed too); which room they are in; "her own boy"; what the prince died of, as far as anybody knew; that he was the only one; why she signs before the king does; the office's name, *Kaahumanu*; a letter to Elias, begun and turned over.
+- *Kept against two readers:* the ending on her hand, which the author approved at G2. It rhymes with Elias's at the end of chapter 37, and with hers in chapter 28.
+- *For the lock:* `CR-116` A9 says that she "signs for" the king. Here she signs in her own place, and his stays empty.
