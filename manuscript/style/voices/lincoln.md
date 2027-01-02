@@ -35,7 +35,7 @@ The chapter reports the dismissal last. It doesn't say that it is the letter's l
 
 **The title.** "The Protector at Monterey", at first mention and after, without "so-called" and without comment. Monterey has been a foreign government since 1848 and its Protector holds a lawful office there. What he won't do is name the man.
 
-**Open:** every word.
+**Open:** the author's approval. A full draft stands in `book-agent/revision/CR-068-monterey-reply.md`.
 
 ## 2. How his mind moves
 
@@ -111,6 +111,7 @@ What each beat asks of him. The argument is `CR-068`'s; the third column is a wa
 | The house | the charge: his birth, the loan, the house | Elias quotes it back in *Two Houses*: "that I keep my mother's house divided". The words have to match |
 | Oregon | his answer to the wrong that Elias named: a later Congress passed the Enabling Act on 2 March 1861, and it was the landing that stopped the convention (`CR-068`, PP3 and PP8) | dates and acts, in order. Neither convinces the other |
 | Burch's address | a Pacifican legislator asked for the Rockies in June 1861; by 1863 the Republic holds Deseret's road and the Rio Grande (`CR-075` I-B11) | he doesn't know that the address lost. It is a fair reading, and wrong |
+| The two reservations | the first set beside the second head; the second read as a letter to the voters | a real question, asked once |
 | Dismissed every twelvemonth | he takes the man at his word | the last thing he says to Monterey, and made politely. Then he turns back to the hall |
 | The close | to the meeting: what the war is to settle, and the means | the cadence is let out here, and taken in again by something sober. Providence is conditional, if it comes in at all |
 
@@ -169,7 +170,16 @@ The first register tests (a hospital, some mules, a schoolhouse) are withdrawn. 
 
 **Where the voice is strongest:** the legal knot, with the object put first and the exceptions hung on it. **Where it is weakest:** the high register, which comes out as modern dignity, and dry humor.
 
-**PROPOSED, for the author to decide:** neither letter is written whole. Chapter 59, which is locked, already reports the autumn one and needs no more. Of the February refusal, the brief of 1.2.6 wants four or five lines, and the last thing heard of it is his sentence on elections (Q10; it replaces the long excerpt of `CR-116` A17 and D-15). Those lines are where this voice goes to work.
+**What revision 3 takes from it** (2 January 2027):
+
+- **Blunt before wry.** Where a dry remark offers itself, he says the plain or the ugly thing: what it is, who was shot, what was burned. One joke in a letter, and it has a fence in it.
+- **No winks.** A paragraph may not end on a bare auxiliary, on an irony, or on a remark about what somebody didn't say.
+- **Every practical paragraph has a statute, a date or a place in it,** and has to be right about all three. The long words come in with them (*residing*, *admission*, *ratifying*, *inhabitants*).
+- **The high page goes up stiffly.** "A just and beneficent policy", "this great trial", "the common treasure". If it wouldn't embarrass a modern stylist, it is too low. It is about the land and who it is kept for, since union and elections are February's.
+- **Each paragraph takes up what the last one left,** and he goes through the paper in front of him, head by head, and not through his own themes.
+- **Two weapons the earlier sheets missed,** both in the Terms themselves. The first reservation takes back the second head (a Territory may choose anything but to be a State). The second reservation is addressed to the Union's voters.
+
+**The use of it.** The book doesn't need either letter whole. Chapter 59 reports the autumn one, and the brief of 1.2.6 wants four or five lines of the February refusal (Q10). The author asked for the autumn letter in full all the same (2 January 2027, 18:11). It is `book-agent/revision/CR-068-monterey-reply.md`, a draft.
 
 ## 11. Measures
 
