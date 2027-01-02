@@ -33,3 +33,8 @@ Ten records in eight chapters (61 to 68), three Chronicler cards, seven papers a
 - *Kept:* 61, 65 and 66 still end on something said. Three in eight, and not in a row with 63 and 64 changed.
 
 - Reading copy of the records, for G2: https://claude.ai/artifact/592rim3h7dX4gi3kkhbrNi
+
+**2 January 2027, 18:05: an outside reading of the G2 records, forwarded by the author.** G2 is still the author's to give.
+- *Taken:* 61 ends on Sherman's remark, after the boy; the shoes are gone from 62; 63 ends on Donohoe's order, with the clocks at the door; the card line is cut from 65; the 19th of October is higher; Elias counts ten, eleven, and seven to come where he had six; one line of gladness in 67; the two remarks that look out of the book are gone from 68.
+- *Taken with a change:* the mark on the map is the operator's wet ink, off the dispatch, and not cigar ash, since it has to last six weeks. The sugar money goes to the 19th, where it is one more thing coming right, and not into the first movement beside Reily.
+- *Not taken:* that Soule's letter survived among Wynkoop's papers. The copy came from another family. The passage says only that it is a copy.
