@@ -9,7 +9,7 @@
 > Executive Mansion,  
 > Washington, October 8, 1863.
 >
-> His Excellency Gov. Edward Salomon.
+> Gov. Edward Salomon.
 >
 > My dear Sir:
 >
@@ -21,7 +21,7 @@
 >
 > In the preface Mr. Jefferson is called as a witness, and I make no objection to the witness. I have said, in print, that his principles are the definitions and axioms of free society, and I am not at liberty to deny him now because he is called by the other side. He did write to Mr. Astor, in 1813, that he viewed the settlement at the mouth of the Columbia as the germ of a great, free and independent empire on that side of our continent; and I do not find that he ever retracted it. I therefore say that a free and independent republic upon the Pacific is no offense against the fathers; and that if there be such a one, established by its own people, upon territory which was theirs to establish it upon, I know of no principle, either of Mr. Jefferson's or my own, which requires this Government to be its enemy. Some of our friends may regret that I say this. But it is true, and the Protector at Monterey, having raised the point, has a right to have it admitted.
 >
-> The question remains whether this is the one. Mr. Jefferson did not say an empire merely. He said *free*, and he said *independent*, and in the same sentence he spoke of liberty and self-government as spreading from that side as well as from this. Now, the government at Monterey is administered by a Protector, who has in his own hands the army, the navy, and the making of war and peace. It is confederated with a kingdom, and without the assent of the kingdom he can not continue in his place. I intend no disrespect to the king, whose people have as good a right to keep him as ours had to be rid of one; but it is not easy to suppose that Mr. Jefferson was looking for him there. And its credit is staked, at Richmond, upon the success of a government established for the avowed purpose of perpetuating slavery, and which, but for that purpose, would not have been established at all. I do not perceive how liberty and self-government are to be spread in that direction by that means, and the preface, which has a great deal to say of Mr. Jefferson, does not undertake to explain it.
+> The question remains whether this is the one. Mr. Jefferson did not say an empire merely. He said *free*, and he said *independent*, and in the same sentence he spoke of liberty and self-government as spreading from that side as well as from this. Now, the government at Monterey is administered by a Protector, who has in his own hands the army, the navy, and the making of war and peace. It is confederated with a kingdom, and without the assent of the kingdom he can not continue in his place. I intend no disrespect to the king, whose people have as good a right to keep him as ours had to be rid of one; but I do not find that Mr. Jefferson had any such arrangement in view. And its credit is staked, at Richmond, upon the success of a government established for the avowed purpose of perpetuating slavery, and which, but for that purpose, would not have been established at all. I do not perceive how liberty and self-government are to be spread in that direction by that means, and the preface, which has a great deal to say of Mr. Jefferson, does not undertake to explain it.
 >
 > As to the price, I am told it is a liberal one, and I do not know but it is; I have not had it computed, because the amount is not the difficulty. Suppose one of you to go out in the morning and find a man in possession of your north field, with his team and his hired men, plowing, and a part of your fence already burned for firewood. He is civil about it. He offers to pay you for the field, in gold; he assures you that he makes no claim to the house; and he says his price will be the same whether you whip him or he whips you, and that in the mean time he will go on plowing. Very possibly it is more than you would have asked him in the spring. But he made no application to you in the spring, and he does not now propose to go out if you decline. Is that a purchase? I had always understood that in a purchase the owner must be at liberty to keep the property. A price which is named by the man in possession, and which the owner must accept, or else go without both the money and the field, is a ransom; and I do not perceive that it is any the less a ransom for being a large one.
 >
@@ -71,6 +71,12 @@
 - The ransom is no longer a paradox. Oregon's history and Mr. Burch are shorter. The close is firmer.
 - *Not taken:* that "contracted with the master" overstates it. It is literal. The articles of San Antonio close the crossings of the Texas line (chapter 51), and the letter now says *articles*.
 - *Not taken:* "fields which their State will never forget", which comes too near the Gettysburg address. Antietam and Gettysburg are named instead.
+
+**After draft 2** (19:15): the author finds it some of the best writing in the book so far, and a shame to cut to an excerpt. The king's sentence in the fifth paragraph is flattened, and the salutation is plain.
+
+**Antietam and Gettysburg:** both battles stand (`CR-068` G4, G6 and CT10, by way of `CR-064` E5). No file says which regiments fought there. That Wisconsin's did, as in history, is assumed.
+
+**PROPOSED, where it could stand whole** (nothing is changed yet): as a document of its own between 1.2.5 and 1.2.6, after chapter 60, with two or three sentences of the Chronicler's over it. `CR-068` V3, approved, has him quote Lincoln's papers whole "so the reader can judge his reading of them". It gives Lincoln his own voice once, just before the section that asks whether he will lose, and he says himself that his place will be tried in a year. Chapter 59 doesn't need to change. *Against it:* 2,800 words with no scene, in front of a fast section, and a few lines that chapter 59 has already reported.
 
 **Kept for February** (PP8c): that we can't separate; aliens and friends; what secession does to elections.
 
