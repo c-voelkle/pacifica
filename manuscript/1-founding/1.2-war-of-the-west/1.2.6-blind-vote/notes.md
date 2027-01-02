@@ -31,3 +31,5 @@ Ten records in eight chapters (61 to 68), three Chronicler cards, seven papers a
 - *Unsaid:* two lines cut in 62 and one in 66.
 - *Devices:* the clerk and his chair are gone from 62; 63 ends on the last clock and 64 on the bag; one sum less in 61 and in 67.
 - *Kept:* 61, 65 and 66 still end on something said. Three in eight, and not in a row with 63 and 64 changed.
+
+- Reading copy of the records, for G2: https://claude.ai/artifact/592rim3h7dX4gi3kkhbrNi
