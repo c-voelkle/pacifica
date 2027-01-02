@@ -186,3 +186,9 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Still the weakest:* 58, because the Chronicler follows Young's question. *Missed by all four readers of both tests, or nearly:* why Victoria kept silent in April (56: she "was not sure that it was true").
 
 **The Chronicler moves (author, 2 January 2027, 13:55).** Chapter 58 ends on Young's question, and *The Terms* opens chapter 59, where Lincoln's letter now runs straight on to the desk in sheet two. Also in: the king's name (55), the coat changed at Monterey (58), "a good many things had since" and "settled a lease" (60), "that first June" (59), "a Union meeting he could not attend" (59).
+
+**Chapter 57, r7 (author, 2 January 2027, 14:21): she says why she didn't get up.** The brief (scene 5) had her reasons not given, and all four readers of the pull tests missed them. The author: "I don't see why it has to remain unsaid." She tells him in bed, after he has told her about Silas; the phrasing and the place are his. It comes between the breath that he can draw again and "the other thing".
+
+**Ready for G4 (2 January 2027, after 14:21).** All eight chapters as the author left them. Scripts: outline and canon clean, walk-ons 0 over, voices in band but for small misses (57's mean is 14.7 for 15; the Chronicler's semicolons are in the author's own list). A last proofreader found no typos and five small things, which wait as tracked changes in the full section's reading copy: https://claude.ai/artifact/Smi6Rby1igZ4UcAQZ4bgCu
+- *For the author's one read:* the summaries of I-6 (it was missing) and of 1.2.5, and the ledger through chapter 60.
+- *The canon amendment* is `CR-116-R1`, proposed, with D-1 and D-2 for him. `locked` is set on his word, and not before.
