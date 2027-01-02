@@ -141,3 +141,5 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *Invented:* Lee on the road since Monday; the band; the pen; that nobody asked about the sentence afterward. [V]: that Young wrote a bad hand; where the wire ran.
 - *Order in the journal:* the king's message comes before the Protector, as in chapter 56.
 
+**Chapter 57, r5 (author, 2 January 2027, 10:35):** his last edits, from the reading copy. The end is his: "And what he felt, before he had time to feel anything else, was that he was back out of range." It keeps the shape of the first draft's sentence, and puts the surveyor's word where the verdict was. Cut: the fixed point's not fading, and "she would think that he meant the same one".
+
