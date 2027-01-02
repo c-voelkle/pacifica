@@ -24,7 +24,7 @@ Never: an insult, a sneer at the man's origin, the man's name, a feeling confess
 "sent_len_mean" = [17, 23]
 "share_sent_over_40w_%" = [5, 14]
 "share_sent_under_8w_%" = [10, 22]
-"semicolons_per_1k" = [3, 9]
+"semicolons_per_1k" = [4, 16]   # widened on Basler's punctuation; the 1863 texts below are modernized
 "dashes_per_1k" = [0, 3]
 "which_per_1k" = [2, 7]
 "and_per_1k" = [26, 38]

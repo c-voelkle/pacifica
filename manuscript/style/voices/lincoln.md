@@ -1,6 +1,6 @@
 # Abraham Lincoln: his voice on paper
 
-The voice sheet for Lincoln (`CT-ABRAHAM-LINCOLN`) as a writer of public letters. It is built for one paper first, his reply to the Terms of Monterey in the autumn of 1863 (`CR-068` PP8), and will serve the ones after it: the refusal of *Two Houses* (PP8c), the offer of 1864 (PP9), the annual message (PP10). Measured targets are in `lincoln.toml`. Built 2 January 2027. **PROPOSED, for the author to read.** The letter's own text is the author's and isn't drafted here.
+The voice sheet for Lincoln (`CT-ABRAHAM-LINCOLN`) as a writer of public letters. It is built for one paper first, his reply to the Terms of Monterey in the autumn of 1863 (`CR-068` PP8), and will serve the ones after it: the refusal of *Two Houses* (PP8c), the offer of 1864 (PP9), the annual message (PP10). Measured targets are in `lincoln.toml`. Built 2 January 2027; revision 2 the same evening, after an outside review the author forwarded and a check of it against Basler. **PROPOSED, for the author to read.** The letter's own text is the author's and isn't drafted here.
 
 The test: read a paragraph aloud, slowly, to somebody who knows the Conkling letter. He should be annoyed at not being able to place it. If he says "that's very Lincoln", it has failed.
 
@@ -14,6 +14,8 @@ The test: read a paragraph aloud, slowly, to somebody who knows the Conkling let
 - If the Protector can be dismissed every twelvemonth, let it be tried.
 - It reaches Monterey on a Monday in November 1863, and Elias wants Sherman to hear "the part about the house".
 
+The chapter reports the dismissal last. It doesn't say that it is the letter's last sentence.
+
 **By `CR-068`** (PP8, G6):
 
 - He doesn't dispute Jefferson. He concedes that a free and independent republic on the Pacific is no offense against the fathers. It is the first time a President has said it in print.
@@ -21,7 +23,19 @@ The test: read a paragraph aloud, slowly, to somebody who knows the Conkling let
 - A price named by the man in possession is a ransom.
 - He answers Honolulu. The Protector calls the slave no business of his, and lends to the master.
 
-**Open:** the day, the place, the man it is addressed to, and every word.
+**The occasion** (the author left it to the drafter, 2 January 2027; PROPOSED): a meeting of Union men at **Milwaukee, Thursday, 15 October 1863**. The letter is dated a few days before, and addressed to **Governor Edward Salomon**.
+
+- Wisconsin votes on 3 November 1863 (*Hist.*), so there is a reason to hold a meeting and a reason to write to it. Springfield is taken: Conkling in September, *Two Houses* in February.
+- Lincoln knows the place. He spoke at the state fair there on 30 September 1859 (*Hist.*), to farmers, on labor and land.
+- The draft riot at Port Washington, twenty-five miles up the lake, was in November 1862. Salomon put it down with troops, and it cost him his renomination (*Hist.*). So the state has its own men who would sooner go west than serve, and they can now go by the Platte road with the Republic's passage printed for them (`CR-068` G5).
+- Salomon was born in Prussia. A letter about what makes a man's country his is sent to somebody who chose his.
+- The meeting is invented.
+
+**Who he is talking to.** Not Elias. He talks to the hall, and over it to the farmers and War Democrats who think the gold is a fair offer for land they will never see. Elias is *he*.
+
+**The title.** "The Protector at Monterey", at first mention and after, without "so-called" and without comment. Monterey has been a foreign government since 1848 and its Protector holds a lawful office there. What he won't do is name the man.
+
+**Open:** every word.
 
 ## 2. How his mind moves
 
@@ -36,6 +50,8 @@ Every page shows the first three.
 7. **He reads closely.** He catches the word that the other man has slid past. He did it to Elias in July 1861 (chapter 37: *having the power*), so Elias will be looking for it.
 
 **What the reply turns on** is habits 2 and 7 together: he grants Jefferson whole, and then reads him more slowly than Elias did.
+
+**The three books under it** are Blackstone, Euclid and the King James Bible. Euclid is why he exhausts the cases, and why a noun stays the same noun.
 
 ## 3. His temper
 
@@ -53,11 +69,18 @@ Every page shows the first three.
 - **Long words and short ones together.** "A wily agitator" stands in the same sentence as "a simple-minded soldier boy". He says *indispensable*, *proposition*, *controvert*, *retraction*. Strip them and he turns into a cracker-barrel.
 - **His repetitions are for exactness.** He says the same noun again where a stylist would vary it, because in a contract a new word means a new thing.
 - **Antithesis only where there are really two things.** "Not X but Y" for the music of it is out.
+- **Pairs, for exactness:** "did, or could"; "is done and omitted"; "peacefully and loyally"; "the public interest and my private interest". Two, and the second changes something.
+- **He says how sure he is.** "I suppose", "I think", "as I understand", "so far as I know", "quite likely": about three to the thousand words in the letters of 1863. More than that is a tic.
+- **His joints:** "Now," to turn a grant into its consequence; "As to"; "in relation to"; "But, to be plain". "If it be", "whether it be". "Shall" in the conditional: "if it shall turn out".
+- **A man in the crowd is spoken to as *you*** for a whole paragraph: "You say that you will not fight to free negroes." This is the Conkling letter's engine, and it belongs in this one.
+- **He can be ungainly.** "Web-feet", "dead-heads", "elder-stalk squirts". Something in the letter should make a fastidious friend wince.
 - **The cadence is let out once,** near the end, for a few sentences. Then something sober follows: "Still, let us not be over-sanguine."
 
-**The page.** US spelling. "Hon.", "My dear Sir", "Yours very truly". Italics for stress, at most once. "The Union", "this Government", "the insurgents". "Negro" and "colored" are his words and the period's, used where the sense needs them and not for color.
+**The page.** US spelling. "Hon.", "My dear Sir", "Yours very truly". Commas wherever the voice would rest, a good many more than we use. **Italics for the word that carries the distinction**, so that the reader on the platform leans on it: on one page of the Greeley letter Basler prints nine of them (*save*, *destroy*, *any*, *all*, *not*, *less*, *more*). Three to six in this letter. No contractions. "Cannot" as one word. "The Union", "this Government", "the insurgents". "Negro" and "colored" are his words and the period's, used where the sense needs them and not for color.
 
-## 5. Humor
+## 5. The supposed case
+
+It is there to settle something and not to amuse. If it is also funny, he hasn't noticed.
 
 - **One homely case, where the argument is hardest, and it does the arguing.** A man won't go on craving emetics in good health because he was given them in a sickness (to Corning). Two drunk men fight each other out of their own coats and into each other's (to Pierce, 1859).
 - **It comes from the farm, the courthouse, the doctor or the river,** and it is told straight.
@@ -70,7 +93,7 @@ Every page shows the first three.
 |---|---|---|
 | **The lawyer** | Corning, Birchard, Drake | the heads restated; Jefferson granted and read again |
 | **The neighbor** | Conkling, and the private letters of 1862 | the price and the man in possession; the dismissal |
-| **The last page** | the close of the Conkling letter; the message of December 1862 | the house, or the end, and not both |
+| **The last page** | the close of the Conkling letter; the message of December 1862 | the close only. The house is told quietly |
 
 ## 7. The argument and the voice
 
@@ -83,10 +106,11 @@ What each beat asks of him. The argument is `CR-068`'s; the third column is a wa
 | Jefferson | the grant, whole: he called Jefferson's principles "the definitions and axioms of free society" in 1859 | it has to cost him something, and he mustn't take it back in the next clause |
 | Is it this one? | the close reading: *free*, and *independent* | the king is a fact, named once. Hawaii is not a joke |
 | The price | a supposed case: who names it, and where he is standing when he does | the best place for the homely case |
-| The inhabitants decide | who counts the vote, and whose column is camped there | **a trap of his own making.** In 1848 he said that any portion of a people that can "may revolutionize, and make their own, of so much of the territory as they inhabit". Elias has the speech. He meets it, or keeps off |
+| The inhabitants decide | who counts the vote, and whose column is camped there | **a trap of his own making.** In 1848 he said that any portion of a people that can "may revolutionize, and make their own, of so much of the territory as they inhabit". Elias has the speech, and it was about the Mexican war. He doesn't bring it up, since nobody in the hall has. He puts the principle so that the old sentence can't be used against it: a vote is worth what it is worth with nobody's army at the polls |
 | Honolulu | one question, put plainly | no indignation. It is the strongest thing he has after the house |
 | The house | the charge: his birth, the loan, the house | Elias quotes it back in *Two Houses*: "that I keep my mother's house divided". The words have to match |
-| Dismissed every twelvemonth | he takes the man at his word | the page gives this last. It is an invitation, and is made politely |
+| Dismissed every twelvemonth | he takes the man at his word | the last thing he says to Monterey, and made politely. Then he turns back to the hall |
+| The close | to the meeting: what the war is to settle, and the means | the cadence is let out here, and taken in again by something sober. Providence is conditional, if it comes in at all |
 
 **Keep for February** (PP8c). "Physically speaking, we cannot separate", "Can aliens make treaties easier than friends can make laws?" and the argument from elections are his answer to *Two Houses*. So is the passage in the message of December 1862 that there is "no line, straight or crooked, suitable for a national boundary", and that the ones we have are "merely surveyor's lines, over which people may walk back and forth". He was a surveyor too, and so is the man he is answering. If all that is spent in the autumn, the winter letter has nothing left.
 
@@ -106,28 +130,14 @@ The Drake letter of 5 October 1863 does stand, since *Two Houses* quotes it. He 
 ## 9. Counterfeits
 
 - **The marble one:** "fourscore", "of the people, by the people", three nouns in a row, God on his side.
+- **The modern stylist:** dry, clipped, understated; a neat last line; a feeling left hanging. The first register tests of this sheet fell into it. When he lets the cadence out he goes *up*, into large plain abstractions ("demanding the loftiest views, and boldest action"), and isn't ashamed of them.
+- **The anachronist:** "self-determination", "status quo", "leverage", "rhetoric". "Bad faith" is his (December 1864) and may stand.
 - **The porch one:** "reckon", "folks", "I'm just a country lawyer", a joke every paragraph.
 - **The machine's.** The superseded draft of the February letter (`CR-068-two-houses.md`, old A13) is the specimen. Five of its six paragraphs end on a line of twelve words or fewer: "I call it begun." "Neither can anybody hope in it." "A fire burns longer when a neighbor carries wood to it." It has no "if" in 669 words, where the Conkling letter has twelve. And it never once supposes a case. He asserts there, and the real one reasons.
 
 ## 10. Register tests
 
-Invented, on dull matters, to fix the voice. They aren't draft text, and nothing in them may go into the letter.
-
-**The lawyer and the neighbor: to a committee, October 1863**
-
-> Gentlemen: Your paper of the 3rd, asking that the military hospital at your place be removed to some other, was handed me on Saturday, and I have read it twice through. You give three reasons for the removal. The first is, that the building was put up for a seminary, and is wanted for one. This is true, and I am sorry for it. The second is, that the sick men are a danger to the health of the town. As to this the Surgeon-General assures me there is no case of fever in the house, and has been none since June. If he is mistaken, let any physician among you say so over his own name, and it shall be looked into. The third is, that the citizens were not consulted before the house was taken. They were not. Probably they would have been, if the men had been able to give longer notice of the day on which they would be shot.
->
-> But let us take it that all three of your reasons are good. What, then, is to be done? There are two hundred and eleven men in the house, and they must be in some house. If you know of a better one, tell me where it stands, and whether the owner will let us have it, and I will see to the wagons. If you know of none, then what you ask is, in substance, that they be sent to some other town, which has not yet written to me. I think it probable that I should have its letter within the week. I could not grant that one without undoing yours, nor refuse it without giving the very reasons I now give you.
->
-> The arrangement will hardly please you; but bear with it, if you can, until the first of March, by which time, as the surgeons inform me, the greater part of the men will be either well enough to be moved, or past the need of it.
-
-**Patience, running out: to an officer, November 1862**
-
-> My dear Sir: Yours of this morning, in relation to the mules, is received. You say you can not move until you have four hundred more of them. On the 9th you could not move until you had three hundred. They were sent you, and I am told they arrived. It may be that the three hundred have made the four hundred necessary, in some way which is plain to a quartermaster, and I should be glad to have it explained. But will you please tell me, in one line, what number would be enough, supposing the enemy to remain where he is; and, in another, whether you have any assurance from him that he will?
-
-**The last page: on a schoolhouse, October 1863**
-
-> It is a small matter, as the times go, whether forty children in one township shall have a chimney to their schoolhouse or not. I would not have troubled you with so many words upon it, if it were only the chimney. But some of the men who would have built it are in Tennessee, and a few of them, as your letter tells me, are to stay there; and it can hardly have been any part of their purpose in going, that the work they left should be let alone because they had left it. Let it be built, then, and of brick, if brick can be had; and when the children are warm by it, as I hope they may be before Christmas, let somebody tell them whose work it was to have been.
+The first three (a hospital, some mules, a schoolhouse) are withdrawn. They were the modern stylist's: only 2.4% of their words had nine letters or more, against 7.5% in the Conkling letter, and every one of them ended on a neat turn. New ones were written for the author's blind test of 2 January 2027, which is kept outside the repo until he has answered it. Those that pass will stand here.
 
 ## 11. Measures
 
@@ -135,21 +145,31 @@ Invented, on dull matters, to fix the voice. They aren't draft text, and nothing
 
 | | words | mean | over 40 | under 8 | ; /1k | which /1k | and /1k | I, me, my /1k | open on "I" |
 |---|---|---|---|---|---|---|---|---|---|
-| **Targets** (provisional) | | **17–23** | **5–14%** | **10–22%** | **3–9** | **2–7** | **26–38** | **20–40** | **8–20%** |
+| **Targets** (provisional) | | **17–23** | **5–14%** | **10–22%** | **4–16** | **2–7** | **26–38** | **20–40** | **8–20%** |
 | Conkling, August 1863 | 1,668 | 19.0 | 6.8% | 15.9% | 4.2 | 3.0 | 28.2 | 24.0 | 14.8% |
 | Drake, October 1863 | 1,996 | 20.2 | 6.1% | 15.2% | 6.0 | 3.5 | 34.6 | 30.6 | 14.1% |
 | Hodges, April 1864 | 807 | 21.8 | 5.4% | 13.5% | 5.0 | 3.7 | 35.9 | 65.9 | 28.6% |
 | Corning, June 1863 | 3,718 | 32.9 | 31.0% | 7.1% | 5.1 | 5.9 | 31.7 | 21.7 | 9.7% |
 | Greeley, August 1862 | 396 | 24.8 | 6.2% | 6.2% | 10.1 | 5.1 | 30.3 | 100.8 | 31.2% |
 | Old A13 (the counterfeit) | 669 | 15.9 | 4.8% | 16.7% | 1.5 | 4.5 | 35.9 | 36.1 | 16.7% |
-| The three tests together | 587 | 21.0 | 7.1% | 10.7% | 6.8 | 6.8 | 27.3 | 32.4 | 10.7% |
 
+- **The 1863 letters are measured on a modernized text, and its punctuation is wrong.** Two letters of 1862 can be compared in both editions. To Schurz: Basler has about 90 commas to the thousand words and 17.5 semicolons, Gutenberg 35 and 13. To Bullitt: about 65 and 7.6, against 39 and 2.2. So the band for semicolons is widened on Basler's figures, and there is no band for commas yet. Sentence lengths aren't affected.
 - **The numbers catch little.** Old A13 misses three bands, and two of those narrowly. What gives it away is in section 9, and has to be read for.
-- **Long words, counted by hand** (nine letters or more, as a share of all): Conkling 7.5%, Drake 10.2%, old A13 4.2%, the three tests 2.4%. The tests are on mules and a chimney, but the letter needs to come well above them.
-- **Before the letter is approved:** three paragraphs of it among three little-known real ones, to a fresh reader and to the author.
+- **Counted by hand, and worth more than the table:**
+
+| | Conkling | Drake | Corning | old A13 | aim |
+|---|---|---|---|---|---|
+| words of nine letters or more | 7.5% | 10.2% | 10.9% | 4.2% | 6–10% |
+| the closing sentence of a paragraph, median words | 23 | 24 | 27.5 | 11 | 20 or more |
+| paragraphs that close on twelve words or fewer | 1 in 7 | none | none | 5 in 6 | 1 in 7 at most |
+| questions, of all sentences | 11% | 4% | 2% | 7% | 6–12% |
+| "if", to the thousand words | 7.2 | 1.0 | 4.0 | 0 | 4–8 |
+| words to a paragraph | 98 | 86 | 264 | 112 | 80–120 |
+
+- **The blind test** uses neutral subjects, since a passage that says *Monterey* gives itself away. The letter's own passages are read side by side with real ones.
 
 ## 12. Sources
 
 - **In the research folder, read for the ear:** *Collected Works*, ed. Basler. The two files there are volume 5 (October 1861 – December 1862) and volume 8 (September 1864 – April 1865). From 5: Greeley, Johnson, Bullitt, Belmont, the reply to the Chicago ministers, McClellan (13 October), Schurz (24 November), Wood, the annual message. From 8: Hurlbut, Weed, the last address.
 - **Also there, searched for these letters and not read through:** Burlingame, *Abraham Lincoln: A Life*, for how the public letters were written and received (an Illinois paper hostile to him laughed at Conkling's "web-feet"); Masters, *Lincoln the Man*, for the hostile reading.
-- **A gap in the folder: volumes 6 and 7.** They hold 1863, and with it every close model for this letter. Corning, Birchard, Conkling, Drake and Hodges, and the earlier pieces (the Lyceum address, the speech of January 1848, Pierce), were read in the Project Gutenberg edition of the *Writings*, which modernizes his punctuation. **Check any sentence against Basler before it is quoted as his.**
+- **A gap in the folder: volumes 6 and 7.** They hold 1863, and with it every close model for this letter. Corning, Birchard, Conkling, Drake and Hodges, and the earlier pieces (the Lyceum address, the speech of January 1848, Pierce), were read in the Project Gutenberg edition of the *Writings*, which modernizes his punctuation. **Check any sentence against Basler before it is quoted as his.** The University of Michigan has volume 6 online, but its site stopped the drafter at a check for robots on 2 January 2027; the author can open it, or add the volume to the folder.
