@@ -174,3 +174,13 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 **After the fresh readers (author, 2 January 2027, 13:11 and 13:15).** The small corrections are in (54, 55, 57, 58, 59, 60). As tracked changes in the section's reading copy, for him to accept: 53 ends on the wharf paper sent out with one name on it (his lines), and 60 gives a clause to why the ships' order couldn't go the same way; 55 has California's vote; 58's Chronicler ends on Washington and on a letter that doesn't name Elias; 59's first paragraph is trimmed for it, and the scene ends on Broderick's line, the only one not struck out. *Intended:* Victoria suspects nothing yet, and Hisa is paid off after this section.
 
 **The tracked changes accepted (author, 2 January 2027, 13:52)**, with his own: in 55 the harbor master has taken her papers without the second name all winter. So crossing the line on the wharf became her habit, and the one ship that she cannot hold is the first time that it fails her.
+
+**The pull test again (2 January 2027, after 13:52): passed.** Two new readers, all eight chapters in order, same questions, told nothing of the changes.
+
+| Chapter | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+|---|---|---|---|---|---|---|---|---|
+| Before | 6 / 6 | 7 / 7 | 8 / 7 | 7 / 7 | 9 / 8 | 5 / 5 | 5 / 5 | 8 / 7 |
+| After | 7 / 7 | 8 / 8 | 8 / 8 | 7 / 6 | 9 / 9 | 6 / 6 | 7 / 7 | 7 / 8 |
+
+- *What they carry out:* when Victoria will learn of the son at Kagoshima, and from whom; then whether Lot loosens the year, which is Elias's whole answer to Lincoln.
+- *Still the weakest:* 58, because the Chronicler follows Young's question. *Missed by all four readers of both tests, or nearly:* why Victoria kept silent in April (56: she "was not sure that it was true").
