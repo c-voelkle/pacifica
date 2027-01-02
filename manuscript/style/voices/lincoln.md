@@ -169,7 +169,7 @@ The first register tests (a hospital, some mules, a schoolhouse) are withdrawn. 
 
 **Where the voice is strongest:** the legal knot, with the object put first and the exceptions hung on it. **Where it is weakest:** the high register, which comes out as modern dignity, and dry humor.
 
-**PROPOSED, for the author to decide:** the autumn letter isn't written whole. Chapter 59, which is locked, already reports it and needs no more. What the book does have to show is a long excerpt of his refusal of *Two Houses* (`CR-116` A17), and that is where this voice goes to work. It should lean on the close reading and the legal knot.
+**PROPOSED, for the author to decide:** neither letter is written whole. Chapter 59, which is locked, already reports the autumn one and needs no more. Of the February refusal, the brief of 1.2.6 wants four or five lines, and the last thing heard of it is his sentence on elections (Q10; it replaces the long excerpt of `CR-116` A17 and D-15). Those lines are where this voice goes to work.
 
 ## 11. Measures
 
