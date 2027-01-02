@@ -1020,7 +1020,7 @@ from = 1862
 ended = 1867
 ended_by = "Deseret's accession on the exchange of ratifications in 1867 (C-1866-DESERET-CHARTER)"
 owes = [
-  { by = "PAC", to = "DESERET", what = "the Protector's pledge that the Union's law will not be enforced in Deseret by arms" },
+  { by = "PAC", to = "DESERET", what = "the Protector's own word, given aloud to Young on 24 July 1863 and not written in the Compact, that the Union's law will not be enforced in Deseret by arms; it enters the text at accession (CR-116-R1 A11, D-2)" },
   { by = "PAC", to = "DESERET", what = "published terms of passage; Deseret's courts and church property left alone; Deseret's wheat bought in gold" },
   { by = "PAC", to = "DESERET", what = "the garrison's posts named at the old Camp Floyd, the Bear River crossing and Fort Bridger, none within a day's ride of the city" },
   { by = "DESERET", to = "PAC", what = "supply of the road and passage to the interior campaigns; Lot Smith's cavalry and the Nauvoo Legion bound to the common defence of the roads and the valley" },

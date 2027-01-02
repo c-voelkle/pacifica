@@ -3,7 +3,7 @@
 
 ## Automatically synchronized approval ledger
 
-**Approved requests:** 134 · **Authority:** [change_requests.json](change_requests.json).
+**Approved requests:** 135 · **Authority:** [change_requests.json](change_requests.json).
 
 This ledger reflects approved requirements, outstanding qualifications, and the provisional timeline verbatim from the register. The chronological narrative above must separately integrate each approval.
 
@@ -2365,6 +2365,28 @@ This ledger reflects approved requirements, outstanding qualifications, and the 
 
 **Still open:**
 - What Dorcas's son does; no page says.
+
+### CR-116-R1 — Section 1.2.5, The Proclamation in Honolulu: the page not asked for, the question, the two boys, and the crown (August 1862 – November 1863)
+
+**Register status:** `approved_integrated_local_labels_retained`
+
+- One name on the kingdom's papers from September 1862, the king's place empty (A1; L781).
+- The smallpox ship comes before the vote is put over; Victoria's unsigned order about the ships stands behind Hawaii's price of 1864 (A3, A4; L746, L781).
+- Why Victoria let the postponement pass, told to Elias on 28 May 1863 (A5; L746).
+- California gives the year before Honolulu sits (A6; L746).
+- The loan went in goods and comes back in gold; Lincoln's charge is "lends to Richmond" (A8; CR-068).
+- Victoria knows of Silas and offers him room; Elias means to tell her of Kiyoshi, conceived June 1858, and she is asleep (A9; L746).
+- 30 November 1863: the visitor, the three lines, Lot's remark, carried to 1.2.7 (A10; L794).
+- The pledge to Young is Elias's own word, outside the Compact until accession (A11, D-2; L690).
+- Lincoln's letter on the Terms: no name, and let it be tried (A12; L752).
+- Peirce's promise of a sorting machine is a boast (A13).
+- Broderick's line is the one left standing on the sheet (A14).
+- The works at Kagoshima burned; the glass master comes to Carquinez (A15).
+
+**Still open:**
+- A reader of Hawaiian for the canoe, the word said of a load, the sailor's word and the fist.
+- Lancers in the Legion of 1863, the minute guns of 30 November, Alexander's asthma.
+- The text of Lincoln's letter of autumn 1863 (CR-068 PP8).
 
 ### Author-approved editorial safeguards
 

@@ -199,3 +199,5 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - The proofreader's five small changes accepted. `the-terms` stands at the head of chapter 59 in the files, as in A12 and the summary (moved at 13:55).
 - *His four corrections to the lock papers:* the place of `the-terms` (checked); ʻĪʻī out of A8, since he says "our credit"; Lot's remark aimed at 1.2.7 and not at 1.2.6, so that the length of the term isn't argued again there (the brief's "Preparing what follows" had 1.2.6, and is superseded); David Kalākaua in the ledger.
 - **`CR-116-R1` approved,** with `D-1` (the gold stands in *Two Houses*) and `D-2` (the pledge to Young is Elias's word, and comes into the text at Deseret's accession).
+- **`CR-116-R1` integrated** on 2 January 2027: storyline (L690, L746, L752, L781, L794), character bible and registry, the register and index, the Deseret entry of the commitments ledger, and CR-068's wording on the loan.
+- *Left for later:* the author's text of Lincoln's letter of autumn 1863, with its finding-aid entry and the New York paper's; a reader of Hawaiian; the lancers, the minute guns and Alexander's asthma.
