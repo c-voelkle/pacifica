@@ -109,6 +109,8 @@ What each beat asks of him. The argument is `CR-068`'s; the third column is a wa
 | The inhabitants decide | who counts the vote, and whose column is camped there | **a trap of his own making.** In 1848 he said that any portion of a people that can "may revolutionize, and make their own, of so much of the territory as they inhabit". Elias has the speech, and it was about the Mexican war. He doesn't bring it up, since nobody in the hall has. He puts the principle so that the old sentence can't be used against it: a vote is worth what it is worth with nobody's army at the polls |
 | Honolulu | one question, put plainly | no indignation. It is the strongest thing he has after the house |
 | The house | the charge: his birth, the loan, the house | Elias quotes it back in *Two Houses*: "that I keep my mother's house divided". The words have to match |
+| Oregon | his answer to the wrong that Elias named: a later Congress passed the Enabling Act on 2 March 1861, and it was the landing that stopped the convention (`CR-068`, PP3 and PP8) | dates and acts, in order. Neither convinces the other |
+| Burch's address | a Pacifican legislator asked for the Rockies in June 1861; by 1863 the Republic holds Deseret's road and the Rio Grande (`CR-075` I-B11) | he doesn't know that the address lost. It is a fair reading, and wrong |
 | Dismissed every twelvemonth | he takes the man at his word | the last thing he says to Monterey, and made politely. Then he turns back to the hall |
 | The close | to the meeting: what the war is to settle, and the means | the cadence is let out here, and taken in again by something sober. Providence is conditional, if it comes in at all |
 
@@ -167,7 +169,7 @@ The first register tests (a hospital, some mules, a schoolhouse) are withdrawn. 
 
 **Where the voice is strongest:** the legal knot, with the object put first and the exceptions hung on it. **Where it is weakest:** the high register, which comes out as modern dignity, and dry humor.
 
-**PROPOSED, for the author to decide:** the letter isn't given whole. The Chronicler reports it and quotes it in pieces, mostly from the close reading of the Terms, where the voice is strongest, and the lines that *Two Houses* has to quote back.
+**PROPOSED, for the author to decide:** the autumn letter isn't written whole. Chapter 59, which is locked, already reports it and needs no more. What the book does have to show is a long excerpt of his refusal of *Two Houses* (`CR-116` A17), and that is where this voice goes to work. It should lean on the close reading and the legal knot.
 
 ## 11. Measures
 
