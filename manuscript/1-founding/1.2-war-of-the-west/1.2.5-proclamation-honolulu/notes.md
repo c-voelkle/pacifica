@@ -158,3 +158,15 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *For the lock:* `CR-116` A14.1 says that the bell won't be of use to anybody for years, and that Peirce says so quite happily. The page now has him promise a sorting machine by next winter. *Decided (author, 12:22):* it is a boast, as befits him at twenty-four, and the machines will not be working by then. So the dates stand: the demonstrator of 1863 takes years of work (`CR-049`), and relay arithmetic is in service in 1868–1870 (`CR-077` §0). Only A14.1's sentence is amended, and nothing has to pay the promise. *For 1.2.6 and after:* next winter may pass without it, in a clause or not at all.
 
 **Chapter 59 r4 and chapter 60 r3 approved (author, 2 January 2027, 12:39)**, 60 with his own edits. His sentence replaces the drafter's "It had been easy": "Giving it away had taken nothing out of her, and she did not trust how little it had taken." He keeps the wharf there, which the drafter had cut. Both changes from the record stand, the member with the hymnbook and the order about the ships. Stage 5 begins: the whole section to fresh readers.
+
+**Stage 5, the whole section to six fresh readers (2 January 2027, after 12:39).** Scripts clean. Packets by hand, since `blind_packet.py --section` stops at I-6 (no digest yet). Pass A, B2, a fact audit, the Chronicler's referee and two pull tests. *No fix is made in the prose: the chapters are approved, and the list goes to the author.*
+
+| Chapter | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+|---|---|---|---|---|---|---|---|---|
+| First reader | 6 | 7 | 8 | 7 | 9 | 5 | 5 | 8 |
+| Second reader | 6 | 7 | 7 | 7 | 8 | 5 | 5 | 7 |
+
+- **The pull test isn't passed:** 58 and 59 are under 6 with both. 58 would have had 7 if it had stopped on Young's question; the Chronicler answers it. 59 ends on something settled, and its live wire (the letter from Satsuma's house) is in the middle.
+- *The question both carry out:* when Victoria will learn of Hisa and the boy, and from whom. Second: what Lot means by a short time.
+- *Refused after checking:* "She had known him for twelve years" (56) is right, since L407 has her at about thirteen when he first saw her.
+- *For the lock, the page against `CR-060`:* D5 has the pledge among what the Compact gives, and the news of Vicksburg meeting him at Salt Lake; D6 has Lee handed over at the signing. On the page the pledge is his word and not in the paper, the news comes at a stage station, and Lee goes to Camp Floyd.
