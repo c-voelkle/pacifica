@@ -1,0 +1,69 @@
+# Chronicler cards for 1.2.6 (PROCEDURE.md, "Chronicler passages"). Three passages.
+# Check with: python3 tools/chronicler.py cards 1.2.6
+#
+# Written at Stage 2, 2 January 2027, from the brief's section 8 as decided at G1. The papers are in
+# archive/finding_aid.toml under "1.2.6"; the author decides them on the record sheet at G2.
+
+archive_slot = "the-register"
+
+[card.the-register]
+job = "forensic"
+question = "Why would a general staff seal two papers on a fight that it had already reported?"
+lens = "internal-contradictions"
+foil = "He will find out."
+docs = ["general-staff-register-1864", "column-report-july-1862"]
+background = ["offer-to-the-people-1864"]
+collision = "The affair was reported in print, with the losses, in 1862. In March 1864 two more papers on it are received and sealed on the same day."
+linger = "*Not produced.*"
+limit = "What the papers said, and who emptied the folder."
+speculation = "marked"
+waive = ["budget"]
+waive_note = "Two witnesses are the least that a forensic passage can weigh, and this one has 250 words (author, G1, Q12 and §8)."
+already_dramatized = ["the scene before it: what Caleb brought, and what Marcus did. The Chronicler knows neither, and doesn't come near it"]
+silences = ["mesilla-folder"]
+frame = false
+stops_on = "*Asked for by the Assembly's committee on the war, October 1864. Not produced.*"
+hangs_on = "An empty folder, with a question mark of 1932."
+must_survive = ["the folder was empty when the archive was listed", "the entry in Marcus's hand", "his reasoning, which fits and is wrong", "the second line, and nothing after it"]
+exemplars = ["the-narrow-vote"]
+note = "CR-114 A7. He doesn't name Caleb or Pruett, because he has no reason to."
+
+[card.the-raise]
+job = "compression"
+question = "What did it cost Elias to hold the kingdom in the spring when Lincoln bid for it?"
+lens = "competing-priorities"
+foil = "Hawaii was loyal; or it was bought."
+docs = ["victoria-conditions-1864", "offer-to-the-people-1864"]
+background = ["honolulu-harbor-book-1863", "terms-of-monterey-1863"]
+collision = "Lincoln offers the kingdom its sugar market. The kingdom's answer goes to Monterey, and doesn't mention the sugar."
+linger = "The name of a ship."
+limit = "Why that ship. He can say that her papers were in order."
+speculation = "none"
+already_dramatized = ["the smallpox ship (chapter 55): he has only her name and her papers"]
+silences = []
+frame = false
+stops_on = "It had to be paid."
+hangs_on = "The last thing over the wire: a price for hides."
+must_survive = ["Washoe, without a shot, and three electors", "the wire shut, and the news a week old", "the offer is a good one", "the paper, whole", "the sugar contract, which isn't in her paper"]
+exemplars = ["the-narrow-vote"]
+note = "CR-116 A17, without the two letters (author, 2 January 2027, 15:05). Nothing on the length of the office."
+
+[card.dear-ned]
+job = "essay"
+question = "What does a man write to his friend who has been ordered to fire, and hasn't?"
+lens = "hidden-meanings"
+foil = "A comparison with the Republic."
+docs = ["soule-to-wynkoop-1864"]
+background = ["second-colorado-1864"]
+collision = "The camp had been told to come in, and told by the man whom the letter is to."
+linger = "*My Co. was the only one that kept their formation.*"
+limit = "Everything else that the letter tells. He says that it is there to be read."
+speculation = "none"
+already_dramatized = ["the safe-conduct for Mangas Coloradas (chapter 48): not mentioned"]
+silences = []
+frame = false
+stops_on = "*And we did not fire a shot.*"
+hangs_on = "*Dear Ned.*"
+must_survive = ["they had come in when they were told to, and Ned had told them", "his own words, a few, and nothing added to them", "the men were hundred-days men", "another regiment had gone to Missouri in January, and what for, in passing", "no because"]
+exemplars = ["the-narrow-vote"]
+note = "CR-097 A7 governs. The Union's crime and not Pacifica's."

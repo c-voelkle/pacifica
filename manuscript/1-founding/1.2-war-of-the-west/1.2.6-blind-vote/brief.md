@@ -1,6 +1,6 @@
 # 1.2.6 The Blind Vote: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, revision 3 (2 January 2027), for G1. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L798`) are `book-agent/revision/master_storyline.md` as of 2 January 2027. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
+Stage 1 of `manuscript/PROCEDURE.md`, revision 4. **G1 passed (author, 2 January 2027, 17:37):** Q1 to Q17 as recommended, with three notes, which are worked in below at Q5, Q6 and Q15. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L798`) are `book-agent/revision/master_storyline.md` as of 2 January 2027. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
 
 **What revision 3 changes,** after a second outside review that the author forwarded (17:26). What was taken differently, in both rounds, is in §12.
 
@@ -18,7 +18,7 @@ Stage 1 of `manuscript/PROCEDURE.md`, revision 3 (2 January 2027), for G1. This 
 - *Two Houses* and Lincoln's refusal are cut to a few lines. This replaces `CR-116` D-15.
 - The reader may suspect Sherman's letter until the returns are in.
 - An Assembly committee asks for the Mesilla file.
-- The answer comes on the last page of the returns.
+- The answer comes at the end of the returns, one page before the last (revision 3; author, 17:37).
 - Sand Creek stays as the coda, and `CR-097` A7 governs it.
 
 **Span:** the end of February to December 1864. **POV:** Elias and Caleb, with three short Chronicler passages. **Length:** about 15,500 words in eight chapters (the reader's 61 to 68); the last is a page and a half. **Seams:** before it, Lot is king, and says that a year is a short time to give a man. After it comes I-7, Logan at Mobile in February 1865.
@@ -213,7 +213,7 @@ Elias has 12,600 words, Caleb 1,700 and the Chronicler 1,200.
 - *His own count, that morning:* eleven. He needs twelve.
 - *Sherman says wait.* Lincoln's beaten, and he has only to sit still. A man who had told his brother nothing would say that. **So would a man who had told him, and was sorry.** Elias sees that he can't use the advice either way, and that he has done that himself, by not asking. He thanks him, and goes in.
 - *His reason, and it is a player's.* If they wait, then everybody votes on Lincoln's hand, and nobody has to say what he'd do with his own. Today they have to. If Lincoln has won, there's a war in the spring, and he has Marcus's orders opened and read: the ships, the day, what it costs. *Two things in them have to be heard.* Two regiments are to be raised in the valleys of the Sacramento and the San Joaquin, and Marcus has put down what he expects to lose by the end of April, in his own hand. And the kingdom's turret ship goes first, with the kingdom's men in her. **The reader has had her from a boy of three** (57). With eleven votes he goes home tonight, and no soldier will hear about it from him.
-- *The file* *(new, Q6).* De la Guerra has the line from the register. There are two papers on Mesilla, under seal. What's in them? Vallejo looks at Marcus. "I sealed them," says Marcus. He says nothing else. **Elias doesn't know,** and says so. He could have them fetched. He looks at Marcus, who has never in his life failed to give him a figure, and who gives him none. "I had the command," says Elias. "Put it down to me." He has bet on a paper that he hasn't read, and the reader has read it.
+- *The file* *(new, Q6).* De la Guerra has the line from the register. There are two papers on Mesilla, under seal. What's in them? Marcus has the next chair but one, and his orders are still lying open. "I sealed them," he says, as he would give the time. Vallejo asks whether anybody moves to have them opened. To move it is to say that the General Staff's seal is good for nothing, to the man who is to take them to war in March. Nobody moves it. **Elias doesn't know,** and says so. He could have them fetched. "I had the command," says Elias. "Put it down to me." He has bet on a paper that he hasn't read, and the reader has read it.
 - *Hawaii's price,* before the roll. ʻĪʻī has it on one sheet. After the war, no more renewals, and what comes then is to be written into the Articles, with the crown's rights in it. He hadn't been told. He hears her in it. He agrees, in two words. *One paragraph, and no comment.*
 - *The roll.* California first. **De la Guerra says no,** and it was one of the eleven. Then the member for the northern counties, who has been on his feet about flour since chapter 36 and was never in the count, says yes: the army buys his flour. Five to four.
 - So it needs seven of Hawaii's nine, and two are mission men and have been lost from the start. *All seven, then.* It is the same sum as Broderick's. He counts them in the anteroom with the door open. The two mission men come early, and it is five to six. Then there are six that he was sure of, and they go by at their own pace, and it is **eleven to six.** The last is the young member who once looked from one end of the room to the other for a second Sherman. He doesn't answer. A chair creaks. Elias has time to think what he would take home with him from the office, and how little of it there is. "Yes." *What the young man was thinking of is not told.*
@@ -238,7 +238,7 @@ Elias has 12,600 words, Caleb 1,700 and the Chronicler 1,200.
 - *Thursday.* It is Indiana, for McClellan. Thomas couldn't spare a man. Somebody goes across the way to tell Mr. Pease, who has heard the operator shout, and is paying for his room.
 - **Sherman, and the letter.** He saw Elias hold the envelope in September, and he saw the calendar in October. He has sat through three evenings in this room with a man who thought that he might have done it. Now that Indiana is in, he looks once at Decatur on the wall map. In the direction of: "McPherson found that by himself. He hasn't the men to go on with it. Minnie had the measles." He has some letters to write, he says, and he goes. *He doesn't say what he is talking about, and Elias doesn't pretend not to know.* The wording is for Stage 4.
 - **Elias has kept the pen** (chapter 59). Broderick's line goes to the left, and gets its date.
-- *Friday morning (Q15).* A San Francisco paper has come down, and it is printed, and he can hold it. In the one column Lincoln has spoken from a window, on the evening of the tenth, and has said that a free people can't put off its elections for a war *(Hist.)*. Elias would like to tell him something, and Baker is dead. In the next is a letter from a reader, who signs his name: what becomes of the four million now? He had an answer to that in Honolulu. **He looks for it. The chapter ends there.**
+- *Friday morning (Q15).* A San Francisco paper has come down, and it is printed, and he can hold it. In the one column Lincoln has spoken from a window, on the evening of the tenth, and has said that a free people can't put off its elections for a war *(Hist.)*. Elias gets out his copy of the old address (39), the one on the man who pulls down, and lays it beside the column. He would like to tell him so, and Baker was the only man who could have carried it. *Two sentences, and they are not to be cut (author, 17:37): they are the one quiet payment to Elias and Lincoln in the whole war.* In the next is a letter from a Black San Franciscan, who signs his name: what becomes of the four million now? He had an answer to that in Honolulu. **He looks for it. The chapter ends there.**
 
 **10. Sand Creek (Chronicler).** §8. Nobody in the section knows of it.
 
@@ -352,9 +352,9 @@ Elias has 12,600 words, Caleb 1,700 and the Chronicler 1,200.
 
 **Q4. Donohoe, and `CR-114-R1` D-4.** Why does he leave before the war is over? *Recommended:* not for the paper. He wants the way back to New York left open, and Ralston has slammed it by publishing the letter. Then he bets his own half of the stranded money on the Union. He is the one man in the section who reads the same facts and comes out on the other side, and by 1866 he will have doubled it. *His argument* is in chapter 63, and it is right: the paper comes back whether Lincoln wins a battle or McClellan signs a peace. *The alternative:* leave it a clause, as `CR-069` has it in private. That is quicker, and chapter 63 has no scene.
 
-**Q5. Reily's letter.** *Recommended:* it is among the captured ones. He told them at San Antonio that he would write to Houston, and the page has it. So the thing that Elias said to be decent to Caleb comes back in print. *For Stage 3:* how a letter of February 1863 came to be at sea.
+**Q5. Reily's letter.** *Recommended:* it is among the captured ones. He told them at San Antonio that he would write to Houston, and the page has it. So the thing that Elias said to be decent to Caleb comes back in print. *Author (17:37): it isn't to be forced onto a ship.* Reily fell at Franklin in Louisiana on 14 April 1863 *(Hist.)*, eight weeks after he said that he would write. So his copy is in the letter book that was taken with his baggage. *(Houston in chapter 51 is the town, where his general has his headquarters, and not Sam Houston.)* The rest of what Washington prints may still have been taken at sea (`CR-068` CT12).
 
-**Q6. The file in the chamber.** *Recommended:* de la Guerra asks, Marcus says that he sealed them, and Elias answers for them unread. He hides nothing, since he says that he doesn't know. *What it costs:* de la Guerra's vote, which he had counted. *The risk:* the Council could simply order the papers brought, and somebody has to say why it doesn't. I'd have Vallejo ask whether anyone moves it, and nobody does, because they all look at Marcus. *The alternative:* the committee's letter in October is the end of it, and the reader waits for a shoe that doesn't drop.
+**Q6. The file in the chamber.** *Recommended:* de la Guerra asks, Marcus says that he sealed them, and Elias answers for them unread. He hides nothing, since he says that he doesn't know. *What it costs:* de la Guerra's vote, which he had counted. *The risk:* the Council could simply order the papers brought, and somebody has to say why it doesn't. Vallejo asks whether anyone moves it, and nobody does. *Author (17:37): it is the weight of the office and not Marcus's stare.* His orders for the Sound have just been read out and are lying open on the table. To break his seal is to say, on the eve of that war, that the General Staff can't be believed. Each of them would rather that somebody else did it. *The alternative:* the committee's letter in October is the end of it, and the reader waits for a shoe that doesn't drop.
 
 **Q7. De la Guerra votes no.** L809 wants four noes from California, two of them constitutional men. *Recommended:* he is one. He has been in the book since the customs house, he came round last in July 1861, and the reader will have counted on him as Elias did. And the man who saves it is the member with the flour, who has never agreed with anybody. *Does it harm him later?* No: he governs Alaska from 1867, and it is to Elias's credit to send him.
 
@@ -372,7 +372,7 @@ Elias has 12,600 words, Caleb 1,700 and the Chronicler 1,200.
 
 **Q14. Marcus and Elias.** Marcus said in March that he would find the day to tell Elias. *Recommended:* in October he tells him that there are two papers, and that Elias would do better not to ask until this is over. Elias asks whether the man is fit to command. "Yes," says Marcus. *So Elias knows that it is an officer of his, and may guess at Eyre.* He is wrong, as he was before.
 
-**Q15. The end of chapter 67.** `CR-116` A19.1 has five beats after the news: the pen, the window, Baker, his gladness, the four million. Its news came in a newspaper, and a wire has no second column. *Changed in revision 3:* the pen is on Thursday night, and the rest on Friday morning with a printed paper, in about 250 words. So the answer isn't on the last page any more. It is on the one before it. *Recommended:* yes, and if it slows down, Baker goes first. *And whose letter?* *Recommended:* it is by a Black San Franciscan. The city had two Black newspapers in those years, the *Pacific Appeal* and, from 1865, the *Elevator* *(Hist., to verify)*, and the men who wrote for them would be asking. It makes the question somebody's, and he would be the first in this movement to put it to Elias without working for him. *The alternative:* a reader with no more said of him.
+**Q15. The end of chapter 67.** `CR-116` A19.1 has five beats after the news: the pen, the window, Baker, his gladness, the four million. Its news came in a newspaper, and a wire has no second column. *Changed in revision 3:* the pen is on Thursday night, and the rest on Friday morning with a printed paper, in about 250 words. So the answer isn't on the last page any more. It is on the one before it. *Recommended:* yes. *Author (17:37): Baker stays.* If it slows down, his gladness goes first. *And whose letter?* *Recommended:* it is by a Black San Franciscan. The city had two Black newspapers in those years, the *Pacific Appeal* and, from 1865, the *Elevator* *(Hist., to verify)*, and the men who wrote for them would be asking. It makes the question somebody's, and he would be the first in this movement to put it to Elias without working for him. *The alternative:* a reader with no more said of him.
 
 **Q16. The guardrails (§1).** *Recommended:* yes, all eight.
 
@@ -419,3 +419,49 @@ If approved, filed at the lock: the order and number of scenes (amends `CR-116` 
 - **"Lincoln's beaten, and so wait"** was to make Elias think that Sherman wants the Assembly to vote first. The Assembly votes when the news comes, whatever Elias does. What he sees is simpler: an innocent man and a guilty one would give him the same advice.
 - **"You don't settle with him. You beat him"** isn't used. Broderick doesn't talk in headlines.
 - **Marcus's estimate** is the cost to both the valleys and the kingdom. He lost forty-three men at Port Townsend and has not forgotten the figure.
+
+**At Stage 2** (the records govern where they differ from §2)
+
+- The newspaper in chapter 67 is Monday's, the 21st. Indiana is known on Thursday at four, and no San Francisco paper could have a reader's letter about it at Monterey by the next morning.
+- Elias tells the Council that with twelve votes he will dissolve the Assembly when the news comes (L809; `CR-068` CT17). Revision 3 had left it out. It is his answer to Mr. Pease.
+- The landing is in the last week of March, since it waits for the inaugural (`CR-068` G8).
+- Sand Creek ends on Soule's own words. The troops are mentioned in passing, before them, with what they were sent for.
+- Sherman's doubtful advice: the page gives only the innocent half of the thought, and the reader has the other.
+- Sherman says in September that Thomas wouldn't go to Decatur, and names Minnie.
+
+## 13. Words for G2
+
+In-world papers whose printed words the section needs. All are proposals, and the author decides them with the records.
+
+**Lincoln's sentence** (61; approved at G1, Q10; invention): *If those who lose an election may leave it, there is no use in our holding another.*
+
+**The register of the General Staff** (62; Chronicler):
+> *Two papers on the affair at Mesilla. Received 11 March 1864, and sealed. M. Vance.*
+> *Asked for by the Assembly's committee on the war, October 1864. Not produced.*
+
+**Victoria's paper** (63; Chronicler):
+> Honolulu, April 1864.
+>
+> The houses agree, upon three conditions.
+>
+> No people is to be joined to the Confederation by a decree. They are to be asked.
+>
+> What was promised at Carson in 1860 is to be kept, now that there are soldiers at Carson again.
+>
+> The kingdom alone shall say who lands at its own ports, out of any ship, whatever papers she carries.
+>
+> The reason for the third is the *Santa Inés*.
+>
+> Kaahumanu.
+
+**From Colonel Reily's letter book** (65; read by Elias in print):
+> *He told me that there was no order, and that it was a mistake, and his own. I asked him for the officer, and he would not give me the name. I do not think that he knew it was a good answer.*
+
+**Hawaii's price** (66; ʻĪʻī reads it):
+> *After the war the office is not to be renewed. What comes after it shall be written into the Articles, and the rights of the crown with it.*
+
+**Mr. Pease's note** (67):
+> *Mr. Pease hears that there is some news. Would Friday at ten be convenient, for the Assembly to take up Mr. Lincoln's offer? If it should not be needed he will be as glad as anybody.*
+
+**Soule's letter** (68; real, 14 December 1864): a few of his own sentences, as the National Park Service prints them; to be checked against Roberts and Halaas.
+> *They declared their intention to massacre the friendly Indians camped on Sand Creek.* … *I refused to fire and swore that none but a coward would.* … *My Co. was the only one that kept their formation, and we did not fire a shot.*

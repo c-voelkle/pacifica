@@ -3019,3 +3019,154 @@ note = "The figures are a model until Stage 3. In our world the legislature did 
 [[doc.quote]]
 text = "The Protector attended. Was asked a question by the Hon. John Ii, and answered it."
 first = "59-the-strays.md (approved by the author at G2, 1 January 2027)"
+
+# ---------------------------------------------------------------- 1.2.6 The Blind Vote
+
+[[doc]]
+id = "general-staff-register-1864"
+title = "the register of the General Staff, 1864"
+aliases = ["register of the General Staff"]
+kind = "register"
+standing = "in-world"
+date = "1864-03/1864-10"
+creator = "Marcus Vance, who filled in the slip, and a clerk, who added a line under it"
+audience = "the General Staff itself"
+agenda = "to show that a paper had been received, without showing what it was"
+says = "Two papers on the affair at Mesilla received and sealed on 11 March 1864; asked for by the Assembly's committee on the war in October, and not produced."
+omits = "What the papers were, who brought them, and who decided that they should not be produced."
+credibility = "exact about dates, and made to tell nobody anything"
+held = "the Thalassia Archive, with the folder, which is empty"
+canon = ["CR-114 A7"]
+note = "The first sealed entry in the book. The folder was empty when the archive was listed in 1932."
+
+[[doc.quote]]
+text = "Two papers on the affair at Mesilla. Received 11 March 1864, and sealed. M. Vance."
+first = "proposed at Stage 2 for 62-the-slip.md; the author decides at G2"
+
+[[doc.quote]]
+text = "Asked for by the Assembly's committee on the war, October 1864. Not produced."
+first = "proposed at Stage 2 for 62-the-slip.md; the author decides at G2"
+
+[[doc]]
+id = "column-report-july-1862"
+title = "the column's report of July 1862"
+aliases = ["column's report"]
+kind = "report"
+standing = "in-world"
+date = "1862-07"
+creator = "Caleb Vance, commanding the column"
+audience = "the General Staff, and then the newspapers"
+agenda = "to account for the losses without saying who was answerable"
+says = "That there was firing at the mill at Mesilla, and the losses."
+omits = "Who gave the word, and on whose order."
+credibility = "true, and short"
+held = "printed; the original at Monterey"
+canon = ["CR-114 A7.1"]
+note = "Check against chapters 42 to 44 at Stage 3 for what of it was printed."
+
+[[doc]]
+id = "victoria-conditions-1864"
+title = "Honolulu's conditions of April 1864"
+aliases = ["Victoria's conditions of April 1864", "Victoria's conditions"]
+kind = "workaday"
+standing = "in-world"
+date = "1864-04"
+creator = "Victoria, as Kuhina Nui, in her own hand"
+audience = "the Protector, who is her husband"
+agenda = "to be paid for the last time in the coin that was refused the first time"
+says = "The houses agree on three conditions: no people joined by decree; what was promised at Carson kept; the kingdom alone to say who lands at its ports. The reason for the third is the name of a ship."
+omits = "The sugar. What the ship had brought."
+credibility = "she means every word of it"
+held = "the kingdom's archives, Honolulu; the signed copy at Monterey"
+canon = ["L719", "CR-116 A17", "CR-060 C6", "CR-068 CT8"]
+note = "The text is in the section's brief.md, section 13, for the author's decision at G2."
+
+[[doc.quote]]
+text = "The kingdom alone shall say who lands at its own ports, out of any ship, whatever papers she carries."
+first = "proposed at Stage 2 for 63-the-raise.md; the author decides at G2"
+
+[[doc.quote]]
+text = "The reason for the third is the Santa Inés."
+first = "proposed at Stage 2 for 63-the-raise.md; the author decides at G2"
+
+[[doc]]
+id = "offer-to-the-people-1864"
+title = "Lincoln's offer to the people of Pacifica"
+aliases = ["offer to the people of Pacifica"]
+kind = "periodical"
+standing = "in-world"
+date = "1864-04"
+creator = "the Union's State Department, for the President; printed in neutral newspapers"
+audience = "the merchants of San Francisco and the planters of Hawaii, over the Protector's head"
+agenda = "to find out whether a country that can dismiss its Protector will"
+says = "If Pacifica leaves the Columbia and the Sound: no war claims, the old trade restored, the sailor's family paid, and Hawaiian sugar admitted free."
+omits = "That the Senate would have to agree to it."
+credibility = "meant, and not wholly in his gift"
+held = "printed at San Francisco and Honolulu"
+canon = ["L798", "CR-068 G8", "CR-068 PP9"]
+note = "No wording is fixed; the passage paraphrases."
+
+[[doc]]
+id = "honolulu-harbor-book-1863"
+title = "the harbor master's book at Honolulu, 1863"
+aliases = ["harbor master's book"]
+kind = "register"
+standing = "in-world"
+date = "1863"
+creator = "the harbor master"
+audience = "the collector of customs"
+agenda = "to record arrivals and fees"
+says = "The Santa Inés, steamer, from San Francisco, March 1863. Papers in order."
+omits = "What she brought."
+credibility = "accurate"
+held = "the kingdom's archives, Honolulu"
+canon = ["CR-116-R1", "L719"]
+note = "Background to the-raise."
+
+[[doc]]
+id = "soule-to-wynkoop-1864"
+title = "Captain Silas Soule to Major Edward Wynkoop, 14 December 1864"
+aliases = ["Soule to Major Edward Wynkoop", "Soule's letter"]
+kind = "letter"
+standing = "real"
+date = "1864-12-14"
+creator = "Silas Soule, captain, First Colorado Cavalry, at Fort Lyon"
+audience = "his friend and former commander, who had given the camp the army's word"
+agenda = "to let the one man know who had a right to, and to have somebody do something about it"
+says = "What the volunteers did at Sand Creek on 29 November, and that his company did not fire."
+omits = ""
+credibility = "an eyewitness within fifteen days, writing against his own officers and his own safety; Cramer's letter agrees with it"
+held = "a copy; it came to light in 2000 among family papers in Colorado"
+canon = ["L848", "CR-097 A7"]
+note = "Read as extracts from the National Park Service's transcription (home.nps.gov/sand, The Life of Silas Soule) and History Colorado (node 57215, a copy and not the original), 2 January 2027. To be checked word for word against Roberts and Halaas, Written in Blood, Colorado Heritage, Winter 2001, before it is printed."
+
+[[doc.quote]]
+text = "I refused to fire and swore that none but a coward would."
+first = "proposed at Stage 2 for 68-dear-ned.md; real words, to be checked at Stage 3"
+
+[[doc.quote]]
+text = "My Co. was the only one that kept their formation, and we did not fire a shot."
+first = "proposed at Stage 2 for 68-dear-ned.md; real words, to be checked at Stage 3"
+
+[[doc]]
+id = "second-colorado-1864"
+title = "the service of the Second Colorado, January 1864"
+aliases = []
+kind = "workaday"
+standing = "real"
+date = "1864-01"
+creator = "to be found at Stage 3"
+audience = ""
+agenda = ""
+says = "That the Second Colorado was sent to the Missouri border in January 1864, against guerrillas."
+omits = ""
+credibility = "from a secondary account so far"
+held = ""
+canon = ["CR-116 A20"]
+note = "Background only. Wikipedia, Colorado in the American Civil War, read 2 January 2027; find the order or the regiment's record (Official Records; Dyer) before it is printed."
+
+[[silence]]
+id = "mesilla-folder"
+question = "What were the two papers on Mesilla that the General Staff sealed in March 1864, and who emptied the folder?"
+canon = "CR-114 A7"
+witnesses = ["general-staff-register-1864", "column-report-july-1862"]

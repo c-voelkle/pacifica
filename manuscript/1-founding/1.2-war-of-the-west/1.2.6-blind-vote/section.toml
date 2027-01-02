@@ -1,12 +1,14 @@
-# Planned by CR-114 to CR-117 (author, 29 December 2026): no chapters yet. Write synopsis and turn
-# when the section is stubbed; `plan` points to the change requests, which hold the scenes.
+# Stubbed at Stage 2 (manuscript/PROCEDURE.md) from brief.md, which passed G1 on 2 January 2027
+# (17:37): eight chapters, ten scenes; 15,550 words in targets.
+# The live question (PROCEDURE.md, Stage 1, item 8):
+# The Union votes on 8 November. Have they done enough to make Lincoln lose?
 title = "The Blind Vote"
-span = "Jan–Nov 1864"
-when = "1864-01/1864-11"
-voices = ["elias", "caleb"]
+span = "Feb–Dec 1864"
+when = "1864-02/1864-12"
+voices = ["elias", "caleb", "chronicler"]
 pov_note = "Elias, Caleb"
-synopsis = ""
-turn = ""
-chapters = []
-plan = "The report (CR-114 A7); the bridge with *Two Houses*, Lincoln's refusal and Hawaii's price; sheet three; the blind vote; the news; Sand Creek (Chronicler) (CR-116 A17 to A20). The text of Lincoln's refusal is still to be written."
+synopsis = """Lincoln won't settle, and he has to stand for election in November. A man who counts votes for a living shows Elias that it takes four states, all of them, and one more. By the spring everything that Pacifica can do is done, and the wire goes dead. In March Caleb says on paper who gave the order at Mesilla, and his brother seals it. Lincoln makes the kingdom a good offer, and Elias outbids him with money that he hasn't got. In September Sherman shows him how Atlanta could be taken, and then seals a letter to his brother, a senator; in October somebody begins to do it. The Assembly means to wait for the news. Elias makes the Council vote before it can come, on a war, with the two sealed things lying between him and his friends, and has his twelve by one man. Then the returns come in, over three evenings, and it hangs on Indiana."""
+turn = """He has bet everything on a card that nobody could see, and it was the right one, and a stranger asks him what becomes of the four million."""
+chapters = ["the-count", "the-slip", "the-raise", "the-map", "the-packets", "the-blind-vote", "the-returns", "dear-ned"]
+plan = "CR-114 A7; CR-116 A17 to A20, as brief.md has them."
 plan_source = "CR-114 to CR-117 (author, 29 December 2026)"
