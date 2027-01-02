@@ -127,3 +127,9 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *New to canon, for the lock:* word of the boy came by the Naha brig in the autumn of 1859, when Victoria was carrying Kalanimoku (`CR-098` C1 has the year and not the season), and he has sent a packet by every brig since, put down to nobody.
 - *Left alone:* he doesn't tell her that Caleb knew, and the page doesn't remark on it (guardrail 6).
 
+**Chapter 57, r3 (2 January 2027).** Reading copy: https://claude.ai/artifact/SWxeYbNwvWda7VG5gxrYD7. **08:43, the author:** Elias's agonizing "in such explicit and self-conscious terms" is odd and Victorian. He is to think as a surveyor and like Vauban, with the self-serving structure kept underneath. First comes a flash of a moment shortly after I-3 closes (her throat and collarbone in the thin red edge from the furnace floor, her mouth open without a sound), and it is a brute fact of the landscape, from which everything else is laid off. Done, from "He lay with his arms at his sides" to the end.
+- *Taken from the book:* the forty paces of wet yard and the lantern (I-3), which is why she makes no sound; the Colonel, who made him say what he saw before he said what it meant (2).
+- *The end is changed:* not "let off", which passed sentence on him, but the breath. It is the same breath that he got by telling her the truth about Silas.
+- *His own edit in r2:* Elias had been "rather relieved" when Abigail married, and not hurt.
+- *Learned, for Elias:* no feelings named and no scruples argued. A fact is seen, then measured, then approached; what is wrong with him shows in the route that he chooses.
+
