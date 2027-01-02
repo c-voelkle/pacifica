@@ -5,7 +5,7 @@ turn = """The tables will come, and the war that they are for has no end that an
 canon = ["CR-116", "CR-063", "CR-068", "CR-117"]
 mode = "pov"
 mode_note = "Elias, twice. Neither scene refers to the other or uses its words."
-draft = "r5"
+draft = "r6"
 +++
 
 § the-strays · elias · 1863-11
@@ -82,7 +82,7 @@ mentioned: CT-MARCUS-I, CT-HENRY-NAGLEE, CT-GRANT, CT-ABRAHAM-LINCOLN, CT-RALSTO
 turn: Sherman crosses out his own two years, and Elias crosses out what nobody had thought to doubt.
 synopsis: Sherman comes out backward from behind the press with the sheet. Elias is answering Lincoln's letter. It came on Monday, from some meeting, and not once in it does he call Elias by his name. It says that a man born on the Missouri is lending to keep his mother's house divided. "Afterwards," says Sherman. It has been raining on Monterey since morning, and the stove smokes. He spreads the sheet and puts the inkwell on one end. *Two years.* It was up in the summer. He said it himself, and now he strikes it out himself, and the pen goes through. Well, why was he wrong? Marcus's letter tells him. Half of the army that ought to have been caught in Vicksburg got up and walked out of it in the night, and it's in front of Grant again, and below there are two hundred miles of river that nobody has opened. "He's got the door shut at the top, and it's open at the bottom," says Sherman. "What's the use of that?" The Sound is quiet, at any rate, says Sherman, and Naglee has it. Marcus has put in the order of march for the seventeenth of May, in his own hand. It is a beautiful piece of work, says Elias. Sherman is reading the sheet. There is a letter under the others from Satsuma's house. The works at Kagoshima are burned, and the glass master will come to Carquinez, and some of his men. Elias turns it over, and there is nothing on the back. Sherman's thumb has stopped on the right-hand side, on Ralston's line. It is as clean as the day that it went up. They have been paying Grant's army in greenbacks for twenty-one months, he says, and it stays. He kept a bank. He read that, and he went on to the next one. They all did. He holds the pen out, and then he sees that it's ruined, and looks about for another. Elias has one. *A Treasury that pays in paper cannot pay for long.* He strikes it out from end to end, and it is a very straight line, and he finds that he has used the ruler.
 reveals: economy: a government can pay an army in paper for the better part of two years, and the army stays
-build: Enters on Sherman, backward, with the sheet. Particulars: the pen going through; the order of march in Marcus's hand; a sheet turned over, and nothing on it; Sherman's thumb on the clean line. Stops on Elias striking it out, with the ruler. *Leaves open* how long it will go on, and who will give him the time.
+build: Enters on Sherman, backward, with the sheet. Particulars: the pen going through; the order of march in Marcus's hand; a sheet turned over, and nothing on it; Sherman's thumb on the clean line. After the ruler one line is left, Broderick's, that the Union will vote for peace in the fall of 1864. Stops on Elias keeping the pen. *Leaves open* how long it will go on, and who will give him the time.
 unsaid: that he'll have to ask for another year; what he was looking for on the back of the sheet
 weight: scene
 target: 950
@@ -91,7 +91,7 @@ note: CR-116 A15, in the brief's order (Q10); CR-068 PP8; L750; brief, scene 11;
 status: drafted
 -->
 
-Sherman came out backward from behind the old cedar press with his cigar in his teeth, dust on his sleeves, and a long roll of drawing paper under his arm. It had been raining on Monterey since before it was light, and the stove smoked. Elias was halfway down a sheet of his own, answering Mr. Lincoln's letter from Monday, which had come printed from some Eastern meeting and charged a man born on the Missouri with lending to Richmond to keep his mother's house divided, without once calling him by his name. Sherman pushed Monday's mail to one end of the desk, with Mr. Lincoln's letter on top.
+Sherman came out backward from behind the old cedar press with his cigar in his teeth, dust on his sleeves, and a long roll of drawing paper under his arm. It had been raining on Monterey since before it was light, and the stove smoked. Elias was halfway down a sheet of his own, answering Mr. Lincoln, whose letter had come on Monday. Sherman pushed the mail to one end of the desk, with Mr. Lincoln's letter on top.
 
 "I wanted you to hear the part about the house," said Elias.
 
@@ -113,7 +113,7 @@ Sherman was reading the sheet.
 
 Under Marcus's letter there was one from Satsuma's house, by the brig from Naha, to say that a British squadron had shelled Kagoshima for two days in August and burned the works there, and that the glass master would come to Carquinez, and some of his men, if there was a place for them. Elias turned it over, and there was nothing on the back but the ink coming through.
 
-Sherman had begun to go down the right-hand side with his thumb. Hardly a line there had been let alone. His own objections were written in between them, small, all the way down, and the thumb went down over them, and came to a place with white paper round it, and stopped. *A Treasury that pays in paper cannot pay for long.* That was Ralston, the banker, and it was as clean as on the day that it went up.
+Sherman had begun to go down the right-hand side with his thumb. Hardly a line there was still standing. They had had the sheet out before, and struck out whatever the war had settled, and his own objections were written in between, small, all the way down, and the thumb went down over them, and came to a place with white paper round it, and stopped. *A Treasury that pays in paper cannot pay for long.* That was Ralston, the banker, and it was as clean as on the day that it went up.
 
 "Twenty-one months," said Sherman. "They've been paying Grant's army in greenbacks for twenty-one months, half of it in arrears, and the men swear at it and stay in the ranks."
 
@@ -122,3 +122,9 @@ He tapped the line with his thumb. "I kept a bank. I had a line round the block.
 "We all did," said Elias.
 
 Sherman held the pen out to him across the desk, and then he saw that the point was splayed, and looked about for another. Elias had one, which had been lying ready on top of Mr. Lincoln. He drew the sheet toward him, and dipped, and began at the *A,* and struck it out to the end. It was a very straight line, and he looked at it, and found that he had used the ruler.
+
+There was one line left on that side. It was at the very foot, and it was Broderick's, who counted votes for a living, and had sent it down from Sacramento that June in pencil: *The Union will vote for peace in the fall of 'sixty-four.*
+
+"That's a year from now," said Sherman, and held out his hand for the pen.
+
+Elias kept it.

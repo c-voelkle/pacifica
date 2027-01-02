@@ -5,7 +5,7 @@ turn = """She has seen what the kingdom gave away, and the next time that it is 
 canon = ["CR-116", "CR-027", "CR-068"]
 mode = "pov"
 mode_note = "Victoria. The second scene doesn't refer to the first."
-draft = "r6"
+draft = "r7"
 +++
 
 § clean-papers · victoria · 1863-03/1863-04
@@ -39,7 +39,7 @@ She knew what it was before she had thought of the word. There was a smell that 
 
 Her mother had held the same office that Victoria did, and had shut that harbor to every foreign ship there was, with a word. Victoria had said the word, and she waited for him to run.
 
-He did not run. He had put out his hands, with the palms up, and they were shaking.
+He had taken her papers without the second name all winter, and now he did not run. He had put out his hands, with the palms up, and they were shaking.
 
 "She belongs to the Confederation, Your Highness, the same as we do. If she was French I could keep her out there until Christmas. Her papers are clean, they were signed at San Francisco. They can walk off her, every one of them, as if they had come from Maui. It is in the Articles."
 
@@ -127,7 +127,7 @@ They told him that too. He thanked them, and looked at the place a little longer
 
 Nobody was against the Protector. The member with the hymnbook said so twice. The Protector was the princess's husband, and everybody respected him. But the house had had a good deal to read this spring. It had had Mr. Lincoln, and then it had had Monterey, and the Hawaiian in that was very much admired, and now there was this. And their fathers had come out of that country, his own and some others', and one would be sorry to be at war with it longer than one need. The planters, who were getting twice what they used to for their sugar at San Francisco, looked at the ceiling. So he would only move that the matter lie over until the Protector's year was out. There might be more light on it then.
 
-His year was out on the last day of May. That was seven weeks, and a letter took nearly three of them to get to him. If the house had still said nothing on that day, he would not be Protector on the next one.
+His year was out on the last day of May. That was seven weeks, and a letter took nearly three of them to get to him. California had given him its year already, but he needed both. If the house had still said nothing on that day, he would not be Protector on the next one.
 
 Several of them were looking at Victoria. She sat with the nobles, in right of her office, and she could speak when she liked. They looked at her as people look at a door, when they have knocked. ʻĪʻī was across from her, with his spectacles shut up in their case, and he was the only one who looked at the floor. She need only say that her brother wished it settled today. She had the sentence ready. David Kalākaua was farther down the bench. He had asked her to marry him once, and she had refused him, with a song, and now he was a noble like the rest of them, and had a newspaper to fill besides, and he had his pencil up for it.
 
