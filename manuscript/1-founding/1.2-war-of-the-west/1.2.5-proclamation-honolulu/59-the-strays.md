@@ -5,7 +5,7 @@ turn = """The tables will come, and the war that they are for has no end that an
 canon = ["CR-116", "CR-063", "CR-068", "CR-117"]
 mode = "pov"
 mode_note = "Elias, twice. Neither scene refers to the other or uses its words."
-draft = "r2"
+draft = "r3"
 +++
 
 § the-strays · elias · 1863-11
@@ -30,7 +30,7 @@ The captain had it inside his coat, next to his shirt, and he had to unbutton to
 
 The captain looked at him quite kindly. "Is that what they told you?" he said.
 
-The bag from Honolulu was aboard, and Elias had had his own letter out of it before they left the wharf at San Francisco. The king had been out as far as the gate, Victoria wrote, and had stood there until the people in the road began to notice, and then her brother had walked back to the house, and nobody had held his arm. It was cold on the water. The fog lay in the tules on both sides of the strait, and when a gun went off ahead of them, the smoke came out over the water and lay down on top of it, and did not lift.
+The bag from Honolulu was aboard, and Elias had had his own letter out of it before they left the wharf at San Francisco. The king had been out as far as the gate, Victoria wrote, and had stood there until the people in the road began to notice, and then he had walked back to the house, and nobody had held his arm. It was cold on the water. The fog lay in the tules on both sides of the strait, and when a gun went off ahead of them, the smoke came out over the water and lay down on top of it, and did not lift.
 
 They were proving the navy's new guns on the marsh below the school, and at every shot the windows of the Calculation Office jumped in their frames. A gunner has to have a table, to tell him how high to lay his gun and how far she will throw, and the navy had asked for the whole Office, by name, with Charles Peirce at the top of the list. Elias had said that it might have the tables and not the people, and he had come up to see whether there were going to be any tables.
 
@@ -42,17 +42,19 @@ They were proving the navy's new guns on the marsh below the school, and at ever
 
 Elias pulled a stool up to the desk, and did one of them over for himself on the corner of the blotter, first with the stray left in, which gave him a range at which nobody had seen anything come down, and then without; and he looked at the two of them with a good deal of pleasure. The table for the first of the guns had taken three weeks, and half the powder that it would have taken the old way. In the next room the machine from Stockholm was stamping it in lead, and there was a new boy at the crank, with a dime novel propped against her, and when he came to the foot of a page she had to wait.
 
-"But that's nothing," said Peirce. "Come and see this." He pulled a sack off the bench, and there were two telegraph keys under it, and some coils of wire, and a bell that had been on somebody's door. "Press that one," he said, and Elias did, and the bell sat there. "Now the other. No, keep your finger down." The bell rang. "You see? She wants both." He pulled out two of the wires, put one of them between his teeth, and screwed them down again the other way about. "Now she'll ring for either."
+"But that's nothing," said Peirce. "Come and see this." He pulled a sack off the bench, and there were two telegraph keys under it, two glass battery jars, some coils of wire, and a bell that had been on somebody's door. "Press that one," he said, and Elias did, and the bell sat there. "Now the other. No, keep your finger down." The bell rang. "You see? She wants both." He pulled out two of the wires, put one of them between his teeth, and screwed them down again the other way about. "Now she'll ring for either."
 
 Elias pressed the left key, and it rang. He pressed the right, and it rang. He pressed them both together, and it rang.
 
 "Or for both," said Peirce, as if somebody had been contradicting him about it for years. He jerked his head at the next room. "She in there can add, and that's all that she can do. But suppose you had a roomful of these, and every one of them pressed the key of the next. It could be got to follow an argument."
 
-"Whose?" said Elias.
+Elias looked down at the two keys, and then toward the doorway where the crank was turning. "Could you get it to test a figure?" he said. "Take it if it's inside the line, and leave it out if it isn't?"
 
-"Anybody's! It won't be the least use to a soul for years." He pressed the key himself, and nothing came. "It sticks," he said, and hit it, and it rang, and went on ringing until Frederick Genth reached over and laid his hand on it.
+Peirce grinned. "Give me an instrument-maker and silver for the contacts, and I'll have one sorting your assays by next winter."
 
-Genth had his laboratory across the yard, and a balance in it that he had not been able to use since they began on the guns, and he had come over to sit by somebody else's stove. Elias liked the bell, and he tried it once more. But he had been thinking of the assays, and the rain, and the river gauges, where there was always some fellow who had gone down to read his in the dark.
+He pressed the key himself, and nothing came. "It sticks," he said, and hit it, and it rang, and went on ringing until Frederick Genth reached over and laid his hand on it.
+
+Genth had his laboratory across the yard, and a balance in it that he had not been able to use since they began on the guns, and he had come over to sit by somebody else's stove. Elias liked the bell, and he tried it once more. He was thinking of the assays, and the rain, and the river gauges, where there was always some fellow who had to go down to read his in the dark.
 
 "Why doesn't the whole school work by that rule of yours?" he said.
 
@@ -78,9 +80,9 @@ where: Elias's office, Monterey, and the press that the sheet is kept behind
 present: CT-ELIAS, CT-SHERMAN
 mentioned: CT-MARCUS-I, CT-HENRY-NAGLEE, CT-GRANT, CT-ABRAHAM-LINCOLN, CT-RALSTON, CT-UEHARA-HISA
 turn: Sherman crosses out his own two years, and Elias crosses out what nobody had thought to doubt.
-synopsis: "Read me that afterwards," says Sherman. Elias has Lincoln's letter on the desk. It came on Monday, and it is to some meeting, and not once in it does he call Elias by his name. It says that a man born on the Missouri is lending gold to keep his mother's house divided. Elias has the answer half made, and would like to talk about it. It has been raining on Monterey since morning, and the stove smokes. Sherman has gone round behind the press. He spreads the sheet and puts the inkwell on one end. *Two years.* It was up in the summer. He said it himself, and now he strikes it out himself, and the pen goes through. Well, why was he wrong? Marcus's letter tells him. Half of the army that ought to have been caught in Vicksburg got up and walked out of it in the night, and it's in front of Grant again, and below there are two hundred miles of river that nobody has opened. "He's got the door shut at the top, and it's open at the bottom," says Sherman. "What's the use of that?" The Sound is quiet, at any rate, says Sherman, and Naglee has it. Marcus has put in the order of march for the seventeenth of May, in his own hand. It is a beautiful piece of work, says Elias. Sherman is reading the sheet. There is a letter under the others from Satsuma's house. The works at Kagoshima are burned, and the glass master will come to Carquinez, and some of his men. Elias turns it over, and there is nothing on the back. "How are they paying him?" says Sherman. Who? Grant. That army. In paper, says Elias. It is getting on for two years. Sherman's thumb has stopped on the right-hand side, on Ralston's line. It is as clean as the day that it went up. He kept a bank, he says. He read that, and he went on to the next one. They all did. He holds the pen out, and then he sees that it's ruined, and looks about for another. Elias has one. *A Treasury that pays in paper cannot pay for long.* He strikes it out from end to end, and it is a very straight line, and he finds that he has used the ruler.
+synopsis: Sherman comes out backward from behind the press with the sheet. Elias is answering Lincoln's letter. It came on Monday, from some meeting, and not once in it does he call Elias by his name. It says that a man born on the Missouri is lending to keep his mother's house divided. "Afterwards," says Sherman. It has been raining on Monterey since morning, and the stove smokes. He spreads the sheet and puts the inkwell on one end. *Two years.* It was up in the summer. He said it himself, and now he strikes it out himself, and the pen goes through. Well, why was he wrong? Marcus's letter tells him. Half of the army that ought to have been caught in Vicksburg got up and walked out of it in the night, and it's in front of Grant again, and below there are two hundred miles of river that nobody has opened. "He's got the door shut at the top, and it's open at the bottom," says Sherman. "What's the use of that?" The Sound is quiet, at any rate, says Sherman, and Naglee has it. Marcus has put in the order of march for the seventeenth of May, in his own hand. It is a beautiful piece of work, says Elias. Sherman is reading the sheet. There is a letter under the others from Satsuma's house. The works at Kagoshima are burned, and the glass master will come to Carquinez, and some of his men. Elias turns it over, and there is nothing on the back. Sherman's thumb has stopped on the right-hand side, on Ralston's line. It is as clean as the day that it went up. They have been paying Grant's army in greenbacks for twenty-one months, he says, and it stays. He kept a bank. He read that, and he went on to the next one. They all did. He holds the pen out, and then he sees that it's ruined, and looks about for another. Elias has one. *A Treasury that pays in paper cannot pay for long.* He strikes it out from end to end, and it is a very straight line, and he finds that he has used the ruler.
 reveals: economy: a government can pay an army in paper for the better part of two years, and the army stays
-build: Enters on "Read me that afterwards." Particulars: the pen going through; the order of march in Marcus's hand; a sheet turned over, and nothing on it; Sherman's thumb on the clean line. Stops on Elias striking it out, with the ruler. *Leaves open* how long it will go on, and who will give him the time.
+build: Enters on Sherman, backward, with the sheet. Particulars: the pen going through; the order of march in Marcus's hand; a sheet turned over, and nothing on it; Sherman's thumb on the clean line. Stops on Elias striking it out, with the ruler. *Leaves open* how long it will go on, and who will give him the time.
 unsaid: that he'll have to ask for another year; what he was looking for on the back of the sheet
 weight: scene
 target: 950
@@ -89,15 +91,11 @@ note: CR-116 A15, in the brief's order (Q10); CR-068 PP8; L750; brief, scene 11;
 status: drafted
 -->
 
-"Read me that afterwards," said William Sherman.
+Sherman came out backward from behind the old cedar press with his cigar in his teeth, dust on his sleeves, and a long roll of drawing paper under his arm. It had been raining on Monterey since before it was light, and the stove smoked. Elias was halfway down a sheet of his own, answering Mr. Lincoln's letter from Monday, which had come printed from some Eastern meeting and charged a man born on the Missouri with lending to keep his mother's house divided, without once calling him by his name. Sherman pushed Monday's mail to one end of the desk, with Mr. Lincoln's letter on top.
 
-He had gone round behind the old cedar press, and there was nothing to be seen of him but the smoke of his cigar. Elias put the letter down. It had come on Monday, and it was one of Mr. Lincoln's, written to a meeting that he could not get away to, for somebody to read out from the platform, and it did not once call Elias by his name. There was a man at Monterey, it said, who had been born on the Missouri, and he was lending out his gold to keep his mother's house divided. Elias had thought on Monday that that was very well put, and he had half the answer made by now, and had been keeping it for somebody.
+"I wanted you to hear the part about the house," said Elias.
 
-"It's only the one part I want you to hear," he said. "It's about the house."
-
-"Afterwards," said Sherman.
-
-It had been raining on Monterey since before it was light, and the stove smoked. Sherman came out backward, with dust on his sleeves and a long roll of drawing paper, and pushed Mr. Lincoln and the rest of Monday's mail over to one end of the desk, and let the thing go, and it rolled itself up again, and he spread it out and stood the inkwell on the corner. It was the sheet that they had put up for the Council in June of 1861, before they were in the war, with what they knew about it on the left and what they only supposed on the right, and there was a good deal more on the right.
+"Afterwards," said Sherman. He let the roll go, and it rolled itself up again, so he spread it flat and stood the inkwell on the corner. It was the sheet that they had put up for the Council in June of 1861, before they were in the war, with what they knew about it on the left and what they only supposed on the right, and there was a good deal more on the right.
 
 Sherman found his place almost at once. "Two years," he read. "That's what I gave the South. That's me, I said that. Well, they were up in the summer." He took the pen out of the well and struck it out, hard, and the pen went through the paper and stuck in the desk, and he pulled it out and looked at what it had done. "All right," he said. "I want to know why I was wrong."
 
@@ -115,21 +113,11 @@ Sherman was reading the sheet.
 
 Under Marcus's letter there was one from Satsuma's house, by the brig from Naha, to say that a British squadron had lain off Kagoshima for two days in August and burned the works there, and that the glass master would come to Carquinez, and some of his men, if there was a place for them. Elias turned it over, and there was nothing on the back but the ink coming through.
 
-"How are they paying him?" said Sherman.
+Sherman had begun to go down the right-hand side with his thumb. Hardly a line there had been let alone. His own objections were written in between them, small, all the way down, and the thumb went down over them, and came to a place with white paper round it, and stopped. *A Treasury that pays in paper cannot pay for long.* That was Ralston, the banker, and it was as clean as on the day that it went up.
 
-"Who?"
+"Twenty-one months," said Sherman. "They've been paying Grant's army in greenbacks for twenty-one months, half of it in arrears, and the men swear at it and stay in the ranks."
 
-"Grant! That army. All of them."
-
-"In paper," said Elias. "It's getting on for two years."
-
-"And they take it?"
-
-"They're owed for months of it, half the time. They swear at it, and they take it."
-
-Sherman said nothing. He had begun to go down the right-hand side with his thumb. Hardly a line there had been let alone. His own objections were written in between them, small, all the way down, and the thumb went down over them, and came to a place with white paper round it, and stopped. *A Treasury that pays in paper cannot pay for long.* That was Ralston, the banker, and it was as clean as on the day that it went up.
-
-"I kept a bank," said Sherman. "I had a line round the block. There wasn't a man in that room with less excuse. And I read that, and I went on to the next one."
+He tapped the line with his thumb. "I kept a bank. I had a line round the block. There wasn't a man in that room with less excuse. And I read that, and I went on to the next one."
 
 "We all did," said Elias.
 

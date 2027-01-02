@@ -5,7 +5,7 @@ turn = """He binds himself to a new ally without asking anybody, and prints that
 canon = ["CR-116", "CR-060", "CR-015", "CR-068"]
 mode = "mixed"
 mode_note = "Elias, and then the Chronicler: the paper is the only witness to what he was thinking in August."
-draft = "r4"
+draft = "r5"
 +++
 
 § the-parade · elias · 1863-07
@@ -70,7 +70,7 @@ Elias had known since he left Monterey that he would be given one man, and he ha
 
 "Now you will tell me what I have bought," said Young. "I asked your commissioners for it in December. They were very civil. They said that they would have to write home." He took a drink of the water, dust and all. "You are the man they wrote to, I suppose."
 
-Washington had passed a law last summer against his marriages, and against what his church owned, and it had not sent anybody to enforce it because it was busy, and it was getting less busy. Vicksburg had gone on the Fourth, and on the day before that there had been a great battle in Pennsylvania, and the South had lost it, and Elias had had the whole of it at once, in the middle of the desert, from a man who kept a stage station there and had got it off the wire. He had been some days longer at Honolulu after the vote, over the ship, and had come straight on from the packet.
+Washington had passed a law last summer against his marriages, and against what his church owned, and it had not sent anybody to enforce it because it was busy, and it was getting less busy. Elias had been some days longer at Honolulu after the vote, over the ship, and had come straight on from the packet. Vicksburg had gone on the Fourth, and on the day before that there had been a great battle in Pennsylvania, and the South had lost it, and Elias had had the whole of it at once, in the middle of the desert, from a man who kept a stage station there and had got it off the wire.
 
 "Nobody will come over those mountains with soldiers to enforce the Union's law in Deseret," he said. "Not while there's a soldier of ours to stand in the road."
 
