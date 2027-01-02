@@ -1,6 +1,15 @@
 # 1.2.6 The Blind Vote: the brief
 
-Stage 1 of `manuscript/PROCEDURE.md`, revision 1 (2 January 2027), for G1. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L798`) are `book-agent/revision/master_storyline.md` as of 2 January 2027. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
+Stage 1 of `manuscript/PROCEDURE.md`, revision 2 (2 January 2027), for G1. This file governs canon, cast, voices and conventions for the section. Historical particulars and whereabouts belong to `research.md` (Stage 3). Line numbers (`L798`) are `book-agent/revision/master_storyline.md` as of 2 January 2027. *(new)* marks what this brief adds to the change requests, and each has its question in §9.
+
+**What revision 2 changes,** after an outside review that the author forwarded (16:49). What was taken differently is in §12.
+
+1. The line to Bridger doesn't fail. Indiana's returns are incomplete when the rider leaves Denver, and there is another rider tomorrow (67, Q9).
+2. The map moves to about 10 September, and the sum in October has room in it (64, 65).
+3. Sherman clears himself on purpose. He has known since October (67, Q11).
+4. The Chronicler finds a second line in the register (62).
+5. Broderick takes Elias's confidence down a hook at a time (61).
+6. Donohoe reads the price of gold better than Elias does (63).
 
 **Already decided (author, 2 January 2027, 14:52 and 15:05):**
 
@@ -74,9 +83,9 @@ The rule allows five of the ten to close what they opened. This plan has three.
 |---|---|---|---|---|---|
 | 1 | The count | He can be beaten | all four have to fall | whether what they have on the table is enough | no |
 | 2 | The report | Marcus takes care of it | there is a paper, and somebody could ask | who else will see it | no |
-| 3 | The slip (Chronicler) | nobody has read it | the folder is empty | when it was emptied | no |
+| 3 | The slip (Chronicler) | nobody has read it | in October somebody asks for it | what happens in October | no |
 | 4 | The raise (Chronicler) | Washoe, without a shot | the wire; Lincoln's offer; Hawaii's price | whether the Assembly will take the offer | **yes** (Hawaii) |
-| 5 | The other side of the bet | gold at 285 | Donohoe is buying what Elias is sure is worthless, and he buys more | what Donohoe sees | no |
+| 5 | The other side of the bet | gold at 285 | it wants only one battle to turn round, and Donohoe has bought more | which battle | no |
 | 6 | The map | Atlanta holds | Sherman can take it in a minute and a half | what is in the letter | no |
 | 7 | The packets | Indiana and Pennsylvania in October | Mesilla; Decatur; the Valley | whether Sherman told them; what the Council will do on Saturday | no |
 | 8 | The blind vote | twelve | they have voted for a war, if Lincoln has won | everything | **yes** (the vote) |
@@ -123,9 +132,9 @@ A sealed file, a sealed letter, sealed orders, a vote that has been cast and tha
 | Ch. | Scenes (eyes, date, ~words) | Words | It ends on |
 |---|---|---|---|
 | **61. The Count** | The count (Elias, San Francisco, end of February, 1,900) | 1,900 | Broderick, on what happens if one of them stays up |
-| **62. The Slip** | The report (Caleb, Monterey, March, 1,700) · The slip (Chronicler, 250) | 1,950 | the folder is empty |
+| **62. The Slip** | The report (Caleb, Monterey, March, 1,700) · The slip (Chronicler, 250) | 1,950 | *October 1864. Not produced* |
 | **63. The Raise** | The raise (Chronicler, January to May, 500) · The other side of the bet (Elias, San Francisco, about 20 July, 1,100) | 1,600 | Donohoe has bought more |
-| **64. The Map** | The map (Elias, Monterey, about 20 September, 1,400) | 1,400 | the letter goes into the bag |
+| **64. The Map** | The map (Elias, Monterey, about 10 September, 1,400) | 1,400 | the letter goes into the bag |
 | **65. The Packets** | The packets (Elias, Monterey, 19 October to 9 November, 2,200) | 2,200 | "Saturday," he says |
 | **66. The Blind Vote** | The blind vote (Elias, 12 November, 3,000) | 3,000 | twelve; and the packet for Marcus is still lying open |
 | **67. The Returns** | The returns (Elias, 15 to 17 November, 2,300) | 2,300 | the answer, and what is on the back of the page |
@@ -139,9 +148,10 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 **1. The count** *(new, Q3).* Broderick's engine house at San Francisco. He has been in the book since chapter 25, and has never explained what he does.
 
 - *Why now.* Lincoln's answer to *Two Houses* has come over the wire. Elias offered to settle, and Lincoln won't. It gets four or five lines, and the last thing heard of it is his sentence on elections (Q10). So there will be no peace with this man, and there is an election on 8 November.
-- *How.* Broderick hangs up the brass checks of his company on two rows of hooks, a check for a state, and chalks the electors on them. He moves the four from one row to the other. Nothing else works, and he shows them that it doesn't.
-- *Sherman* has come for the bank's sake or the ride, and doesn't believe in counting. By the end he is arguing about Indiana.
-- *What Elias does.* He goes through what they have done and looks for the state that each of them hurts. It is the first time that he has seen the war as one sum. He is pleased with it.
+- *He comes in sure of himself.* He has been through what they have done, and it is a good deal: the gold, the river, half an army gone from before Vicksburg. He thinks that it may be enough already, and would like to hear it from a man who knows.
+- *How.* Broderick has the brass checks of his company on two rows of hooks, a check for a state, with the electors chalked on them. He starts McClellan with his twenty-one. Elias names a move, and says which state it hurts, and Broderick hangs it over. New York: **54.** Pennsylvania: **80.** Illinois: **96.** Indiana: **109.** Elias has nothing left to name, he has won every big state there is, and he is three short. *The reader has been doing it with him, and has been pleased too.*
+- *Then he has to have one of the little ones as well,* and he mustn't lose any. Broderick takes Indiana down with one finger, to show him.
+- *Sherman* has come for the bank's sake or the ride, and doesn't believe in counting, until it gets to Indiana. Indiana won't let its soldiers vote in camp. So they're no use to Lincoln where they are, says Broderick. "Unless somebody sends them home," says Sherman. He says it as a thing that any general would think of. **It is said once, and nobody takes it up.** It is what chapter 67 hangs on.
 - *The rule.* Could they help it along? If you walk into a man's ward with money and you're a stranger, says Broderick, you've elected the other fellow. So whatever they mean to do they had better have done by summer.
 - *Starr King* is dying up the street that week *(Hist.: 4 March)*. At most a clause.
 
@@ -152,7 +162,7 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 - Caleb doesn't know anything about the count, and nobody tells him.
 - *The pull:* he came to be judged, and has been looked after. "Who else has seen this?"
 
-**3. The slip (Chronicler).** §8. It comes straight after the door closes. He has the half of the slip that stayed in the register, and an empty folder.
+**3. The slip (Chronicler).** §8. It comes straight after the door closes. He has an empty folder, and the half of the slip that stayed in the register. He has explained it to his own satisfaction. **Then there is a second line under the first, in a clerk's hand:** *Asked for by the Assembly's committee on the war, October 1864. Not produced.* It ends there.
 
 **4. The raise (Chronicler).** `CR-116` A17, without the letters. §8. Four things, fast, each of which spoils the one before:
 
@@ -165,13 +175,16 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 
 - *Elias goes to see Donohoe* in the old room on Montgomery Street. Gold is at 285 in New York, which says that the Union's paper is worth thirty-five cents. Everything says that they are winning.
 - *Donohoe has broken nothing.* He signed that his coin would stay, and it has stayed. But the firm had a balance in New York when the war came, and it has been stuck there for three years. His half of it he has had put into the Union's bonds.
-- "At what?" says Elias. Donohoe tells him. He has lost a third of it since June.
-- *He isn't a Lincoln man.* He sold mules, or coats, or whatever it was, to those people. They grumble and they pay (chapter 59: twenty-one months, and the men stay in the ranks). "You've struck that line out yourself, I hear." *(For Stage 2: whether he could know of the sheet. If not, he comes to it on his own, and Elias recognizes it.)*
-- *The end.* Elias does the sum for him, kindly. Donohoe hears him out, and mentions that he bought again this morning.
+- "At what?" says Elias. Donohoe tells him. He has lost nearly a third of it since June, and it doesn't seem to trouble him.
+- **What he sees.** Elias reads 285 as a score, and thinks that he is ahead. Donohoe reads it as a price. That is what New York is afraid of today. It isn't what New York can carry. At thirty-five cents everything bad that can happen has been paid for already, and the paper needs one good battle before November to be worth half as much again. *(Hist.: about 254 before Atlanta fell, and about 190 by the end of September; Stage 3.)*
+- "And if they don't get one?" Then he'll wait. They will pay in the end, whoever it is that they elect. **He doesn't need Elias to lose,** and it has not crossed his mind to hope for it. He has only looked at the same figures without wanting anything from them.
+- *Elias has heard it before.* A Treasury that pays in paper can go on paying: he struck that line out himself, with a ruler (59). Donohoe knows nothing about the sheet. Elias recognizes it, and now has to ask himself which battle.
+- *The end.* Elias had come to do a sum for him, kindly. Donohoe mentions that he bought again this morning.
 
 **6. The map.** `CR-116` A18 governs, with its beats and its figures. The last line of the sheet is in it, but the sheet is not taken down.
 
-- *What the scene is for.* Atlanta is holding, and with Atlanta go Indiana and Illinois. Then Sherman shows him with one finger that it needn't.
+- *When.* About 10 September. Dispatches a week old have Thomas at the river before Atlanta, and stopped.
+- *What the scene is for.* This is the battle that Donohoe meant. Atlanta is holding, and with Atlanta go Indiana and Illinois. Then Sherman shows him with one finger that it needn't.
 - His finger starts to the east of the city, goes round by the south, and stops. **The reader has to keep the first place that it touches: Decatur.**
 - "Would it work?" He doesn't know. George Thomas is a better soldier than he is. Then he says that it would work.
 - **The letter** *(approved).* He will write to his brother. He writes it there, at the end of Elias's desk, a page and a half, and seals it. His brother is a senator of Lincoln's party. All letters to the East go out in the Protector's bag.
@@ -187,9 +200,9 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 | about 25 October | McPherson has cut the railroad at **Decatur** | **down.** Elias goes to the wall map and puts his finger there, and knows whose finger it is |
 | about 28 October | A victory in the Valley, and the guns taken back | **further down** |
 
-- *The sum.* A letter that left here about 20 September would be in Washington in three weeks. Washington has a wire to Georgia. He does it twice, and it comes out to the day.
+- *The sum.* A letter that left here on about 10 September is three weeks and a half on the road, and is with the Senator in the first days of October. A day to Washington, and there is a wire from there to Georgia. Give a careful man ten days to move a corps. It comes out at Decatur with two or three days to spare. He goes over it again, to find what is wrong with it, and nothing is.
 - *Peirce's rule.* One dispatch out of four that lies so far off from the rest. He has the pencil in his hand to leave Decatur out, as one leaves out a damp cartridge. He can't think of a reason that he would give to Kate Layne. He leaves it in.
-- *He doesn't ask Sherman.* Sherman has read the same dispatch, and has gone out without his hat.
+- *He doesn't ask Sherman.* Sherman comes in for his hat, and sees the dispatch, and the calendar lying open beside it at September with a pencil on it. He looks at it for a moment. He takes the hat. **From here on he knows,** and the reader sees him know.
 - *The man across the table (Q13)* gives notice, in the first days of November, that the Assembly will take its vote on the offer when the American news is in. It is quite open. Why should they hurry? If Lincoln has won they'll take his offer, and if he's lost it has cost them nothing.
 - **Elias sees what that is.** They have a bet that they can't lose. It is the eighth, and the Union is voting. On the ninth he asks the Council to meet on Saturday. The news can't be here before Tuesday.
 
@@ -206,16 +219,16 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 
 **9. The returns** *(rebuilt from `CR-116` A19.1; Q9).* Three evenings in the wire room at Monterey, with Sherman, the operator, and Broderick's checks, which Broderick has sent down in a bag.
 
-| Evening | What comes | McClellan | The count, without the undecided |
+| Evening | What comes | McClellan | Lincoln |
 |---|---|---|---|
-| Tuesday 15 | New England. Maine, Vermont, Massachusetts and Rhode Island, as expected. **New Hampshire goes over.** New York City by a great deal, and nothing from up the river. The dispatch ends there | 5 | 28 for Lincoln |
-| Wednesday 16 | New Jersey, Delaware and Kentucky, as expected. Connecticut goes over, so the small ones are safe. Ohio, Maryland, Missouri and the West stay with Lincoln. **New York comes in, and it holds.** Pennsylvania leads, and the camps aren't counted | 65 | 103, and he can't get past it without one more |
-| Thursday 17 | Illinois. Pennsylvania's camps: the lead goes down, and down, and stops. **Then the line to Bridger fails in the middle of a word, and the word is Indiana** | 107 | 103 |
+| Tuesday 15 | Maine, Vermont, Massachusetts and Rhode Island stay with Lincoln, as expected. **New Hampshire goes over,** and then Connecticut, so the small ones are safe. New Jersey. New York City by a great deal, and nothing from up the river. Pennsylvania leads, and the camps aren't counted | 18 | 28 |
+| Wednesday 16 | Delaware and Kentucky. Ohio, Maryland, Missouri and the West stay with Lincoln. **New York comes in, and it holds.** Illinois goes over. Pennsylvania's camps: the lead goes down, and down, and stops. *Indiana: returns incomplete when the rider left. Another tomorrow* | 107 | 103 |
+| Thursday 17 | Indiana | | |
 
-- *107 and Indiana.* With thirteen he has 120. Without them Lincoln has 116, and it is over. Everything that they have done for three years is in one state, and the line is down.
-- *Why Indiana is last.* Its soldiers can't vote in camp, and somebody had to send them home. Sherman says so while they wait, and he says what he would have done: he'd have put them on the cars. Did Thomas? They are in front of Atlanta, forty regiments of them, and nobody in the room can think about anything else.
-- *The line comes back.* It is Indiana, for McClellan. Atlanta wasn't taken, and Thomas couldn't spare a man.
-- **Sherman, and the letter.** One line clears him, and he doesn't know that he has been suspected, or he does. In the direction of: "I could have told them. I told John that the children had the measles." *(His wording is for Stage 4.)* He looks at the map, says that he has some letters to write, and goes.
+- *107 and 103.* With Indiana's thirteen he has 120. Without them Lincoln has 116, and it is over. Everything that they have done for three years is in one state, and there is a night and most of a day to sit through. The dispatch is complete, and polite, and nothing has gone wrong with it.
+- *Why Indiana is last.* Its soldiers can't vote in camp, and somebody had to send them home. Sherman says so while they wait, and he says what he would have done: he'd have put them on the cars. Did Thomas? They are in front of Atlanta, forty regiments of them. He said it in February, in Broderick's engine house, and nobody took it up. **He is the one who brings it up now,** and Elias has to sit there and listen to him.
+- *Thursday.* It is Indiana, for McClellan. Atlanta wasn't taken, and Thomas couldn't spare a man.
+- **Sherman, and the letter.** He saw Elias hold the envelope in September, and he saw the calendar in October. He has sat through three evenings in this room with a man who thought that he might have done it. Now that Indiana is in, he looks once at Decatur on the wall map. In the direction of: "McPherson found that by himself. He hasn't the men to go on with it. Minnie had the measles." He has some letters to write, he says, and he goes. *He doesn't say what he is talking about, and Elias doesn't pretend not to know.* The wording is for Stage 4.
 - **Elias has kept the pen** (chapter 59). Broderick's line goes to the left, and gets its date.
 - *The back of the page (Q15).* Lincoln has spoken from a window, on the evening of the tenth, and has said that a free people can't put off its elections for a war *(Hist.)*. Elias would like to tell him something, and Baker is dead. Then the four million, in somebody's letter: what becomes of them now? He had an answer to that in Honolulu. **He looks for it. The chapter ends there.**
 
@@ -253,7 +266,7 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 1. *Donohoe's money.* What I told the author in chat was wrong: that he takes his gold out. `CR-069` P4 says that he keeps to the Agreement, and he signed it. He bets with the balance that has been stranded in New York since 1861 (Q4).
 2. *When the news comes.* `CR-068` G8 has the 15th at the earliest and San Francisco on the 17th. `CR-116` A19.1 has one newspaper. Here it comes by wire over three evenings, and both dates hold (Q9).
 3. *How sure Sherman is.* `CR-116` A19 has him sure that Lincoln has lost. That stands. What is new is that Elias can't tell why he is sure.
-4. *The Chronicler and the slip.* `CR-114` A7 has him reason wrongly that the Staff sealed the papers for reasons of state. With the committee's letter of October in the archive he has a better case for it, and is still wrong.
+4. *The Chronicler and the slip.* `CR-114` A7 has him reason wrongly that the Staff sealed the papers for reasons of state. The clerk's line of October gives him a better case for it, and he is still wrong.
 5. *Hawaii's nine.* L809 gives five and seven, and doesn't say who.
 6. *Sand Creek.* `CR-116` A20 ends on who drew off the regular troops, and why. `CR-097` has the massacre as the Union's crime, for reasons that don't depend on Pacifica. The fact may stand and the *why* goes (Q12).
 
@@ -318,7 +331,7 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 | **The raise** (63, 500) | bridge | What did it cost Elias to hold the kingdom in the spring when Lincoln bid for it? | that Hawaii was loyal; or that it was bought |
 | **Sand Creek** (68, 450) | one paper, and the limit of it | What does a man write to his friend who has been ordered to fire, and hasn't? | a comparison with the Republic |
 
-- *The slip.* He reasons well, and is wrong, and the reader was in the room. He ends on the empty folder, which was empty when the archive was listed in 1932. He doesn't know since when.
+- *The slip.* He reasons well, and is wrong, and the reader was in the room. The folder was empty when the archive was listed in 1932, and he doesn't know since when. He takes the second line for one more proof that he is right: it was a matter of state, and the Staff kept it from the Assembly. The reader takes it for something else.
 - *Sand Creek.* Soule's letter to Wynkoop is real *(Hist., 14 December 1864; the text goes on the record sheet, checked word for word)*. A few lines of it, and nothing added. Then one bare fact about where the troops in Colorado had been sent that year, with a date, and **no "because"**. Chivington and his men own what they did. He doesn't draw the contrast with the Apache peace (`CR-097` D-8), and he doesn't say what became of Soule unless the author wants it (Q12).
 
 ## 9. The questions, for G1
@@ -329,7 +342,7 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 
 **Q3. Broderick's engine house.** `CR-116` has no such scene. *Recommended:* yes. The game has to be taught before it can frighten anybody, and he is the man who wrote the line. It also takes the opening out of Elias's office, where three later scenes have to be.
 
-**Q4. Donohoe, and `CR-114-R1` D-4.** Why does he leave before the war is over? *Recommended:* not for the paper. He wants the way back to New York left open, and Ralston has slammed it by publishing the letter. Then he bets his own half of the stranded money on the Union. He is the one man in the section who reads the same facts and comes out on the other side, and by 1866 he will have doubled it. *The alternative:* leave it a clause, as `CR-069` has it in private. That is quicker, and chapter 63 has no scene.
+**Q4. Donohoe, and `CR-114-R1` D-4.** Why does he leave before the war is over? *Recommended:* not for the paper. He wants the way back to New York left open, and Ralston has slammed it by publishing the letter. Then he bets his own half of the stranded money on the Union. He is the one man in the section who reads the same facts and comes out on the other side, and by 1866 he will have doubled it. *His argument* is in chapter 63, and it is right: the paper comes back whether Lincoln wins a battle or McClellan signs a peace. *The alternative:* leave it a clause, as `CR-069` has it in private. That is quicker, and chapter 63 has no scene.
 
 **Q5. Reily's letter.** *Recommended:* it is among the captured ones. He told them at San Antonio that he would write to Houston, and the page has it. So the thing that Elias said to be decent to Caleb comes back in print. *For Stage 3:* how a letter of February 1863 came to be at sea.
 
@@ -339,11 +352,11 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 
 **Q8. Hawaii's price.** It has to be here, since 1.2.7 stands on it. *Recommended:* one paragraph, two words from Elias, and nobody comments. It is the one place in the section where the term of the office comes up.
 
-**Q9. Three evenings, with Indiana last.** *Recommended:* yes. The order isn't history's, since in this history nobody won these states. It has a reason, though: Pennsylvania's camps really were counted late, and Indiana's soldiers really couldn't vote in the field. So the last state hangs on whether a careful general in front of Atlanta let his men go home, and that hangs on who isn't commanding there. **The line that fails** is the one piece of stage machinery in the section. If it seems cheap, the rider is late instead.
+**Q9. Three evenings, with Indiana last.** *Recommended:* yes. The order isn't history's, since in this history nobody won these states. It has a reason, though: Pennsylvania's camps really were counted late, and Indiana's soldiers really couldn't vote in the field. So the last state hangs on whether a careful general in front of Atlanta let his men go home, and that hangs on who isn't commanding there. *Changed in revision 2:* the line no longer fails. The rider left Denver before Indiana was in, as a rider would.
 
 **Q10. Lincoln's sentence.** The refusal's words are still open, and are the author's. For chapter 61 one sentence is enough. *Offered, as invention:* "If those who lose an election may leave it, there is no use in our holding another." It has to be plain enough to come back in November without being quoted.
 
-**Q11. What clears Sherman.** *Recommended:* one line of his, by the way, after Indiana. Elias doesn't confess that he wondered. *The alternative:* it is never cleared up, and the reader carries it to 1865. That would be stronger for a chapter and unjust for a trilogy.
+**Q11. What clears Sherman.** *Changed in revision 2.* He does it himself, on purpose, and only when it can't matter any more. He has known since October what Elias was working out, and has said nothing and stayed. *Recommended:* yes. Three short sentences, and the last is the measles. Nobody says *trust*, and nobody apologizes.
 
 **Q12. Sand Creek.** *Recommended:* Soule's few lines, and then the movement of the troops as a bare fact. I would leave out his murder in Denver, which belongs to April 1865 and could go into the bridge of 1.2.7. *The alternative:* the murder in one sentence here, since `CR-097` has the Chronicler record it. *If Stage 3 finds no troop movement that is both true and relevant,* the passage ends on the letter.
 
@@ -355,7 +368,7 @@ Elias has 11,900 words, Caleb 1,700 and the Chronicler 1,200.
 
 **Q16. The guardrails (§1).** *Recommended:* yes, all eight.
 
-**Q17. The pull test.** No chapter's end under 6. I would ask the readers one thing more after each of chapters 61 to 66: *who do you think will win?* They know that it is an alternate history, and if all of them say McClellan at chapter 66 the section has failed at its job. *Where I expect trouble:* chapter 62, which has to keep its own slow time between two fast ones, and chapter 61, which has a sum in it.
+**Q17. The pull test.** No chapter's end under 6. I would ask the readers one thing more after each of chapters 61 to 66: *who do you think will win?* They know that it is an alternate history, and if all of them say McClellan at chapter 66 the section has failed at its job. *Where I expect trouble:* chapter 62, which has to keep its own slow time between two fast ones; the clerk's second line is there for that. And chapter 61, which has a sum in it.
 
 ## 10. For the section's canon amendment
 
@@ -366,12 +379,21 @@ If approved, filed at the lock: the order and number of scenes (amends `CR-116` 
 - The engine house: what the brass checks were, where they hung, and which company was Broderick's.
 - What a layman on the Pacific could know of the electors by February 1864, and whether McClellan was the man already spoken of.
 - The October elections as they would be reported, and how Pennsylvania's army vote was counted; how many Indiana regiments stood before Atlanta. "Forty" is a placeholder.
-- Gold in New York, month by month; 285 on 11 July *(Hist., to be checked against Mitchell)*.
+- Gold in New York, day by day, from Mitchell's table: 285 in July, before and after Atlanta; and what the Union's bonds did, as against its notes. Donohoe's loss since June rests on it.
 - Donohoe, Kelly and the New York balances; the date of the parting.
-- How private letters went from Monterey to Ohio in 1864, and in how many days. **Chapter 65's sum rests on it.**
+- How private letters went from Monterey to Ohio in 1864, by Panama or overland, and in how many days. **Chapter 65's sum rests on it.** Twenty-four days is a placeholder.
+- Whether Minnie Sherman is in the book, and where the family is in 1864.
 - The rider from Denver to Fort Bridger in October and November; what Denver had by wire, and when its office closed at night.
 - The day McPherson cuts the railroad at Decatur in this history (`CR-064` A9 has only "October"); it should fall about the 17th.
 - Cedar Creek as first reported.
 - Where de la Guerra and ʻĪʻī were in November; who sat for Hawaii.
 - Lincoln's words of 10 November, from the record.
 - Soule's letter, from Roberts and Halaas's text; the movements of troops in Colorado in 1864, in history and here; Kelman's *A Misplaced Massacre*.
+
+## 12. The outside review of revision 1: what was taken differently
+
+- **The clerk's line** was to end *refused*. It is *not produced:* Marcus doesn't refuse a committee of the Assembly. He tells it that the papers are sealed.
+- **Indiana's soldiers "in front of Atlanta"** can't be in chapter 61. In February they are at Chattanooga. What is planted there is the rule, that somebody has to send them home.
+- **Donohoe's bonds "double overnight"** is too much. In history the fall of Atlanta made the Union's paper worth about a third more by the end of September, from a better starting point; from thirty-five cents to what it was then is about half as much again. He is a man who would give the smaller figure.
+- **"It was a family letter, Thorne"** is left out of Sherman's lines. The measles say it.
+- **The map in early September:** taken, at about the 10th. Any earlier and the dispatches can't yet have Thomas at the river, since he comes down to it in September (`CR-064` A9).

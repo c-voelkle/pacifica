@@ -4,3 +4,6 @@
 
 **2 January 2027, 15:05:** he approves the shape and four points as recommended: the two public letters cut to a few lines (replaces `CR-116` D-15); the reader may suspect Sherman's letter until the returns; a committee asks for the Mesilla file; the answer on the last page. `CR-097` is the guide for Sand Creek. Revision 1 of the brief is for G1: seventeen questions (§9).
 - Reading copy r1: https://claude.ai/artifact/3GeyKFFdTSzbXebkbvzMtB
+
+**2 January 2027, 16:49:** outside review of r1, forwarded by the author. Revision 2: Indiana incomplete in place of the failed wire; the map at about 10 September; Sherman clears himself on purpose; a clerk's second line in the register; Broderick's count takes Elias down; Donohoe reads the price. What was taken differently is in the brief, §12. For G1.
+- Reading copy r2: https://claude.ai/artifact/2Zi48aWjShfwkka4tHRjfw
