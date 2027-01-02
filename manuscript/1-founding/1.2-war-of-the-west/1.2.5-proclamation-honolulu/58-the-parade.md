@@ -5,7 +5,7 @@ turn = """He binds himself to a new ally without asking anybody, and prints that
 canon = ["CR-116", "CR-060", "CR-015", "CR-068"]
 mode = "mixed"
 mode_note = "Elias, and then the Chronicler: the paper is the only witness to what he was thinking in August."
-draft = "r3"
+draft = "r4"
 +++
 
 § the-parade · elias · 1863-07
@@ -64,7 +64,7 @@ It was Lee who had carried the white flag. "Where is he?" said Elias.
 
 "It is a large country," said Young, and saluted a major.
 
-Elias had known since he left Monterey that he would be given one man, and he had come to find out which. The horse was going by now. There had been lancers in front, knee to knee, with a small red pennon snapping on every shaft, and after them came the squadrons, matched for color, the grays, and then the bays from Utah Lake, and then the sorrels, eight and eight and eight. They were short-backed mountain horses, raised on dry feed, and the men who sat them were lean and quiet, and knew every water hole from Fort Bridger to the Colorado. He worked out what it would cost to ask for a second man, and it would cost the flour, and then it would cost the road, as it had at every station on the way up.
+Elias had known since he left Monterey that he would be given one man, and he had come to find out which. The horse was going by now. There had been lancers in front, knee to knee, with a small red pennon snapping on every shaft, and after them came the squadrons, matched for color, the grays, and then the bays from Utah Lake, and then the sorrels, eight and eight and eight. They were short-backed mountain horses, raised on dry feed, and the men who sat them were lean and quiet. He worked out what it would cost to ask for a second man, and it would cost the flour, and then it would cost the road, as it had at every station on the way up.
 
 "One, then," he said.
 
@@ -98,7 +98,7 @@ Then he held his hand out behind him, and a clerk, who was chewing a licorice ro
 
 "She asks me enough," said Elias.
 
-The artillery was coming up, six guns, brass six-pounders, very clean, with six matched horses to every one of them and a driver sitting upright on each near horse. The ground was baked as hard as a street, and Elias heard the iron tires before he felt them in the boards, and then the water began to shake in the jug. Young got to his feet, and Elias got up with him.
+The artillery was coming up, six guns, brass six-pounders, very clean, with six matched horses to every one of them and a driver sitting upright on each near horse. Elias heard the iron tires before he felt them in the boards, and then the water began to shake in the jug. Young got to his feet, and Elias got up with him.
 
 "How long does it run?" said Young. "That office of yours."
 
@@ -114,9 +114,9 @@ where: the Terms of Monterey, as printed in August 1863, and the journal of the 
 present: CT-CHRONICLER
 mentioned: CT-ELIAS, CT-JOHN-PAPA-II, CT-ABRAHAM-LINCOLN
 turn: He tells the enemy, in print, that he can be sent away.
-synopsis: It is one sheet, folded, and there are six heads to it. He asks for no state of the Union. He will take what its own people give him, and pay gold for the land, and the ports will stay open, and he asks nothing about the South. The last of them says that it won't go up if he wins or down if he loses. In the month that he printed it he held nearly everything that he had gone to war for. Where the Chronicler grew up, these are the lines that the later treaties are drawn from, and he had read American histories for years before he noticed that they thought it was a trick. So why the least that he would take? There is a preface, to the people of the United States, and it argues with Lincoln, and calls Jefferson to witness, and a third of the way down it tells them that the man who signs it can be dismissed every twelvemonth by either of two legislatures. It is his answer to something that Lincoln once said about eagles. One may read it beside another paper, the journal of the houses at Honolulu for that May. The clerk has the Protector's name among those attending, between a message from the king and a petition about a fishpond. *Was asked a question by the Hon. John Ii, and answered it.* He doesn't say how. Then there are the names. The Chronicler doesn't know whether the one paper was in his mind when he wrote the other. No paper says that anybody asked him. What he put was *dismissed every twelvemonth*, and he had it set in the same type as the rest.
+synopsis: It is one sheet, folded, and there are six heads to it. He asks for no state of the Union. He will take what its own people give him, and pay gold for the land, and the ports will stay open, and he asks nothing about the South. The last of them says that it won't go up if he wins or down if he loses. In the month that he printed it he held nearly everything that he had gone to war for. Where the Chronicler grew up, these are the lines that the later treaties are drawn from, and he had read American histories for years before he noticed that they thought it was a trick. So why the least that he would take? There is a preface, to the people of the United States, and it argues with Lincoln, and calls Jefferson to witness, and a third of the way down it tells them that the man who signs it can be dismissed every twelvemonth by either of two legislatures. It is his answer to something that Lincoln once said about eagles. One may read it beside another paper, the journal of the houses at Honolulu for that May. The clerk has the Protector's name among those attending, between a message from the king and a petition about a fishpond. *Was asked a question by the Hon. John Ii, and answered it.* He doesn't say how. Then there are the names. The sheet goes east over the wire. In New York they laugh at the preface. In London and Paris the ministers ask what a man's word is worth past May when he can be dismissed every twelvemonth.
 reveals: alternate history: the six heads that later treaties stand on were printed as the least he would take
-build: Enters on the sheet, folded. Particulars: the sixth head; the clerk's fishpond; *and answered it*. Stops on the preface's own words. *Leaves open* whether anybody will take them.
+build: Enters on the sheet, folded, and its six points. Particulars: the clerk's fishpond; *and answered it*; the laughter at New York. Stops on the ministers' question. *Leaves open* whether anybody will take the Terms.
 unsaid: that Honolulu taught him to put it in
 weight: scene
 target: 400
@@ -125,12 +125,12 @@ note: Card `the-terms` in `chronicler.toml`; CR-068 PP7, CT10, CT23; L752; brief
 status: drafted
 -->
 
-It is one sheet, folded once, and there are six heads to it. Elias Thorne asks in it for no state of the Union. The country that is not yet a state is to go as the people living there shall choose, and whatever public land there is in it he will pay for, in gold, and the ports will be open to the Union's ships as they are to anybody's, and he asks nothing at all concerning the South. The sixth head says that the other five will not go up if he wins, or down if he loses.
+The Terms of Monterey, printed in the last days of August 1863, fit on a single folded sheet. In six short points Elias Thorne set down what Pacifica would make peace on: it claimed no state of the Union; each western territory would decide its own allegiance; Pacifica would pay in gold for the federal public lands; its ports would stay open to American ships; it made no demand concerning the South; and none of these terms would be raised by victory or lowered by defeat.
 
-He had that printed at Monterey in the last days of August 1863, when he held nearly everything that he had gone to war for. Where I grew up, these are the lines that treaties have been drawn from ever since, and I had been reading American histories for some years before I noticed that they took it for a trick. Nobody who is winning, they say, prints the least that he would take. Either he wished to look magnanimous, or something had frightened him.
+He had that printed when he held nearly everything that he had gone to war for. Where I grew up, these are the lines that treaties have been drawn from ever since, and I had been reading American histories for some years before I noticed that they took it for a trick. Nobody who is winning, they say, prints the least that he would take. Either he wished to look magnanimous, or something had frightened him.
 
 Neither of those will account for the preface. It is addressed to the people of the United States, over the head of their President, and most of it is an argument with a speech that Lincoln had made as a young man, against the kind of man who is too ambitious to be content with any office that a republic can give him. About a third of the way down, where one might look for a word about his army, Elias tells them how he can be got rid of. Either of two legislatures could do it, California's or the kingdom's, in any spring, by saying nothing at all.
 
-I have the kingdom's journal for the twenty-eighth of May, which the clerk at Honolulu kept in Hawaiian, with a column of English. There was a message from the king, and there was a petition about a fishpond, and between the two of them the Protector attended, and *was asked a question by the Hon. John Ii, and answered it.* After that come the names, fourteen and twelve. He was a careful clerk, and he had been in the room, and he does not say what was asked. *And answered it.*
+I have the kingdom's journal for the twenty-eighth of May, which the clerk at Honolulu kept in Hawaiian, with a column of English. There was a message from the king, and there was a petition about a fishpond, and between the two of them the Protector attended, and *was asked a question by the Hon. John Ii, and answered it.* After that come the names, fourteen and twelve. He was a careful clerk, and he had been in the room, and he does not say what was asked.
 
-I do not know whether that morning was in Elias's mind when he wrote the sheet. He does not say so, and I have found nobody who advised him to put in the sentence about the legislatures, or who asked him afterward why he had. He had it set in the same type as the rest: *dismissed every twelvemonth.*
+The sheet went east over the wire within the month. In New York the papers reprinted the six heads and laughed at the preface; nobody in Manhattan believed an army's commander could be sent home by a handful of island representatives. In London and Paris the ministers read the same sentence the other way round, and asked what a man's word is worth past May when he can be dismissed every twelvemonth.
