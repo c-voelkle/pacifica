@@ -192,3 +192,4 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 **Ready for G4 (2 January 2027, after 14:21).** All eight chapters as the author left them. Scripts: outline and canon clean, walk-ons 0 over, voices in band but for small misses (57's mean is 14.7 for 15; the Chronicler's semicolons are in the author's own list). A last proofreader found no typos and five small things, which wait as tracked changes in the full section's reading copy: https://claude.ai/artifact/Smi6Rby1igZ4UcAQZ4bgCu
 - *For the author's one read:* the summaries of I-6 (it was missing) and of 1.2.5, and the ledger through chapter 60.
 - *The canon amendment* is `CR-116-R1`, proposed, with D-1 and D-2 for him. `locked` is set on his word, and not before.
+- *Reading copy of the lock papers:* https://claude.ai/artifact/WvrURcDZr3B7jLDXL9GXjL
