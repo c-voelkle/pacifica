@@ -38,3 +38,12 @@ Ten records in eight chapters (61 to 68), three Chronicler cards, seven papers a
 - *Taken:* 61 ends on Sherman's remark, after the boy; the shoes are gone from 62; 63 ends on Donohoe's order, with the clocks at the door; the card line is cut from 65; the 19th of October is higher; Elias counts ten, eleven, and seven to come where he had six; one line of gladness in 67; the two remarks that look out of the book are gone from 68.
 - *Taken with a change:* the mark on the map is the operator's wet ink, off the dispatch, and not cigar ash, since it has to last six weeks. The sugar money goes to the 19th, where it is one more thing coming right, and not into the first movement beside Reily.
 - *Not taken:* that Soule's letter survived among Wynkoop's papers. The copy came from another family. The passage says only that it is a copy.
+
+**G2 passed (author, 2 January 2027, 18:21):** yes to all five questions. *With a precision for the third:* Elias says why he dissolves the Assembly whatever the news is. An Assembly chosen in mid-war oughtn't to sit on a new peace or a new war without facing its electors. He also announced two cuts to the small inventions (question 5), and the message doesn't say which. **To ask.**
+
+**His four checks on behavior, all in the records:** what Elias fears of Sherman is one soldier's remark and not treason (65); what Sherman wants from the returns (67); Marcus withholds and doesn't lie, and his hand stops once (65, 66); the youngest member is seen before he is needed (66).
+
+**The scenery reading that he forwarded:** Marcus on the coal wharf and Mr. Pease on the shore road (65); noon on the Thursday (67); mud and whitewash (62); the damp map and the coast boat (64); a propped window, a wagon, and the stair outside (66); the Monday paper at a window over the bay (67).
+- *Taken with a change:* the building isn't called Colton Hall, since no locked chapter names it; the stair outside is chapter 15's. The steamer in 64 is the coast boat to San Francisco, which takes the bag whichever way it goes after that, and the scene is now on Saturday the 17th, the day in Elias's sum.
+
+**Stage 3 (2 January 2027):** `research.md` written from the author's library and the web; four pins in `manuscript/whereabouts.toml`. Five questions for the author are in its §4. *Still to do before the drafting:* the Chronicler's readings on the three cards.

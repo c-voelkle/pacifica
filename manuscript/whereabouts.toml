@@ -469,3 +469,29 @@ person = "CT-DAVID-KALAKAUA"
 when = "1863-11-30"
 at = ["Honolulu"]
 source = "Privy Council minutes, 30 November 1863 (Punawaiola): secretary"
+
+# --- 1.2.6 The Blind Vote (Stage 3, 2 January 2027) -----------------------------------------------
+
+[[pin]]
+person = "CT-CALEB"
+when = "1864-04/1864-12"
+at = ["Rio Grande", "Santa Fe", "New Mexico"]
+source = "L918 (CR-108): he commanded on the river in 1862-65; canon has no line for October 1864 by name"
+
+[[pin]]
+person = "CT-SHERMAN"
+when = "1864-09-17"
+at = ["Monterey"]
+source = "CR-116 A18: the letter to his brother"
+
+[[pin]]
+person = "CT-GEORGE-THOMAS"
+when = "1864-09/1864-11"
+at = ["Atlanta", "Georgia"]
+source = "CR-064 A9: stopped before Atlanta. Canon governs"
+
+[[pin]]
+person = "CT-ABRAHAM-LINCOLN"
+when = "1864-11-08/1864-11-10"
+at = ["Washington"]
+source = "Burlingame, Abraham Lincoln: A Life: the War Department on the 8th, the window on the 10th"
