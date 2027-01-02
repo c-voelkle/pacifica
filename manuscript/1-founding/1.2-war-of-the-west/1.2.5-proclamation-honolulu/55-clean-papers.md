@@ -6,6 +6,7 @@ canon = ["CR-116", "CR-027", "CR-068"]
 mode = "pov"
 mode_note = "Victoria. The second scene doesn't refer to the first."
 draft = "r8"
+locked = 2027-01-02
 +++
 
 § clean-papers · victoria · 1863-03/1863-04
@@ -22,7 +23,7 @@ weight: scene
 target: 2100
 plants: the-ships-name
 note: CR-116 A11; L719, L781; brief, scene 4; Q3, Q7. *Corrected at Stage 2:* CR-116 says that the kingdom has no officer who can hold a ship. It had. *Hist.:* her own mother, Kīnaʻu, as kuhina nui, ordered every foreign ship examined for smallpox in 1836; there were quarantine laws from 1839, and a Board of Health that could order an infected vessel off. So the sting is better: he can stop any ship but this one. *Her mother* gets one sentence, flat, and the reader does the rest. The society has no name yet; they are some women in a house. How it kills isn't shown. Of the four streets, one number at most, and it isn't a round one. She doesn't write to Elias about it in this scene. Kalanimoku is vaccinated, and out of the way, in a clause. Stage 3: the Civil Code's sections on vessels; the signs of smallpox at the rail (fever first, then the face, so what she sees may be fear and seasickness, and she is right by luck or by 1853); the epidemic of 1853 street by street; which doctors; the law on vaccination of 1854. The ship is the *Santa Inés*. *The end:* he keeps his distance because he must, and that is why it has to be spelled twice. *Emma (author, 1 January 2027, 16:06):* the second of three light beats between the two women, between the chairs of chapter 53 and the question of chapter 60. Two sentences, about forty words, and no comment on the stiffness. It plants the hospital where Noe nurses in 1881 (`CR-027` A20). *Hist.:* dispensary 1 August 1859, the stone building 1860 (Kuykendall II). The boy of ten is asked after in the register and not in the narration: one line, and it may go either way (Stage 4). *Place:* the sea is a few yards off all through the second half. Stage 3: where such a house stood in 1853 and could stand now; what a steamer flew coming in.
-status: drafted
+status: locked
 -->
 
 The smoke came in ahead of the ship.
@@ -108,7 +109,7 @@ unsaid: why she didn't stop it
 weight: scene
 target: 850
 note: CR-116 A10; L746; brief, scene 5; Q3. The reader is told that she could stop it, and the letter isn't. What is unsaid is the reason: the ship, the page that wasn't there and the king's door aren't mentioned, and she doesn't think of them. `the-line` is the article that Silas heard about in chapter 51. *The three papers are never on one table* (guardrail 5): the house has had them one after another, and nobody compares them. About 9 April: the packet's eighteen days up bring her letter to Monterey as he comes in from the Gila. Stage 3: how the articles got from San Antonio to San Francisco in time; where the representatives sat; whether the kuhina nui sat with the nobles and could speak here. *Kalākaua (author, 1 January 2027, 11:20):* he sits as a noble, and not in a gallery, and the pencil is for his paper, the *Hoku*. He is two things at once and she thinks so. Stage 3 settles three points: his seat (said to be from 1860), the *Hoku* (it was: the last number is 14 May 1863), and whether the houses sat together for such business. If they didn't, he and she have come over from the nobles to listen, and she could still have sent in a word. *Place:* no writing table.
-status: drafted
+status: locked
 -->
 
 "Nobody wishes to be rude," said the member with the hymnbook, and he made a small bow to Victoria, across the hall.

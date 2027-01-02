@@ -6,6 +6,7 @@ canon = ["CR-116", "CR-115", "CR-098"]
 mode = "pov"
 mode_note = "Elias. The reader comes back inside him on the night when he has something to keep."
 draft = "r7"
+locked = 2027-01-02
 +++
 
 § that-night · elias · 1863-05
@@ -22,7 +23,7 @@ weight: set-piece
 target: 1850
 plants: room-in-this-house
 note: CR-116 A13; CR-115-R2 A16; CR-098 C1; brief, scene 7; Q6 (author, 1 January 2027: a husband's reason, and she is asleep). *Changed (author, 2 January 2027, 08:43):* he doesn't agonize in words. He sees the brute fact first, a moment shortly after I-3 closes, and then thinks as a surveyor does, and as Vauban would: points, lines, cover, a road. That he serves himself by it is never named. The five steps are still underneath. He is relieved first, then he means it, then he does the sum as she would do it, then he sees what it would do to what she has just said, then he looks for the word and takes too long. *Nobody interrupts.* The words "Is there anything else?" aren't used, and he doesn't think of Caleb. *The mission's interpreter* are chapter 44's words, and are all the identification there is. The reason of state (there is a name in it that isn't his to give) has one clause, and he knows that it has worn thin. She doesn't suspect, and no gesture of hers hints at it. She gives her reason for April, both halves (author, 2 January 2027, 14:21). *Kalanimoku speaks Hawaiian,* given as good English with holes where Elias misses a word; no baby talk. Nuʻuanu is remembered for what he left out, and the island isn't mentioned (`kalama-promise`). *The moon* is eleven days old, high in the evening and down before three. `anything-else` is advanced and never named. Stage 3: when Ii dies in this history, and what danger is left; whether her brother was still refusing in June 1858. *The sum (checked at Stage 2):* the night at the mint is June 1858 (I-3), the wedding is that November and Nuʻuanu that December (chapter 31), and a child of that June is born about March 1859 and is four in May 1863. The brief had said *spring*; what Silas calls him. *Place, in his senses and not hers:* he notices damp, and what it is doing to his coat. The reef comes back as he lies there and isn't made to mean anything. Stage 3: what flowers at night in May; when he last slept in this house.
-status: drafted
+status: locked
 -->
 
 "It is iron," said the boy. "All of it."

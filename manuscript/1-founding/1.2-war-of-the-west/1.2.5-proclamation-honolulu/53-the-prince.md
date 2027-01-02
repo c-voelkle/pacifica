@@ -6,6 +6,7 @@ canon = ["CR-116", "CR-027"]
 mode = "pov"
 mode_note = "Victoria alone. It is her first chapter since 1.1.5, and her voice is calibrated on it."
 draft = "r4"
+locked = 2027-01-02
 +++
 
 § the-prince · victoria · 1862-08/1862-09
@@ -22,12 +23,12 @@ weight: set-piece
 target: 1600
 plants: the-space-above
 note: CR-116 A9; brief, scene 1. *Hist.:* died on Wednesday, 27 August 1862, four days after his baptism. The lament is given by its sound and by who comes in when, never by its words (guardrail 2). Nobody says *heir*. The order of the looks is Lot, herself, the old woman. Emma is in the doorway once and isn't described as grieving; she is counting something, plates or people. *The old woman* has a front tooth gone. It isn't explained: people of the chiefs did it when a king died, and she is old enough to have done it. *The ending* lands on her hand and not on the space (brief, the warning for Stage 2). The king's guilt is one sentence from Lot. Stage 3: what it was that he blamed himself for; who had the uniform made; what mourning allowed a woman of her rank; whether the king signed anything that September; where she and the boy lived. The prince's Hawaiian name, once, only from a source. *Place (corrected from chapter 28):* nobody sleeps in the big house; the king lives in his own cottage, with the blinds down, across the grass. So there is no stair and no passage. The yard was full in chapter 28, with mats airing and babies on steps, and here it has gone still: the reader is to see what isn't there, and nobody remarks on it. Her mother's tomb gets one look, and it is full (*Hist.*: the prince was laid in a temporary tomb under a tamarind before the palace on 7 September 1862). Stage 3: when the prince was buried, and where he lay until then; what the temporary tomb was built of.
-status: drafted
+status: locked
 -->
 
 "It will not do for anybody else," said one of the women, and held it up by the shoulders so that they could see.
 
-It was the coat of the Honolulu Engine Company Number Four, and it was red, and had been cut to fit her brother's son, who was the Prince of Hawaii. He had been a member of the company, and he was four himself, and thought that they had taken him for that. He was not to be buried in it. His mother had already dressed him, in white silk with a crimson ribbon across, and he was in the front room of the big house, on the other side of the wall from them, with the doors open and the christening cup at his head, which the Queen of England had sent for him, and the people were going by. He had been ill for a week, and then there were fits, and the doctors had not agreed what it was. They had held the christening on the Saturday, in a hurry, and on the Wednesday morning he had died. He was the only one they had. This was Thursday.
+It was the coat of the Honolulu Engine Company Number Four, and it was red, and had been cut to fit Victoria's brother's son, who was the Prince of Hawaii. He had been a member of the company, and he was four himself, and thought that they had taken him for that. He was not to be buried in it. His mother had already dressed him, in white silk with a crimson ribbon across, and he was in the front room of the big house, on the other side of the wall from them, with the doors open and the christening cup at his head, which the Queen of England had sent for him, and the people were going by. He had been ill for a week, and then there were fits, and the doctors had not agreed what it was. They had held the christening on the Saturday, in a hurry, and on the Wednesday morning he had died. He was the only one they had. This was Thursday.
 
 Victoria did not say anything. The sleeves hung down, and she was looking at those. One of them thought that the company ought to have it back. Another began to say that there might be some other little boy, and did not go on with it. In the end it was put over the back of a chair, and she went and turned the sleeves in.
 
@@ -59,7 +60,7 @@ Her own boy had slept through all of it, on a mat in the next room. He was two. 
 
 Lot had come back. He was in the other doorway. He looked at the boy, and then he went on looking, at the shoulders first, and the chest, and so down. It was how he looked at a colt.
 
-She did not stop, for one could not, in the middle of a name. She looked round to see what there was the matter with the child. There was nothing. He stood very straight. He was broad for two, and he had never had a cough, and his legs were good. *His legs are good,* she thought, and heard herself think it, and was for a moment nowhere at all in the line, and the women held it up until she was there again.
+She did not stop, for one could not, in the middle of a name. She looked round to see what was the matter with the child. There was nothing. He stood very straight. He was broad for two, and he had never had a cough, and his legs were good. *His legs are good,* she thought, and heard herself think it, and was for a moment nowhere at all in the line, and the women held it up until she was there again.
 
 Against the wall by the door, where there was sometimes a little air, sat the old woman who had sat there as long as Victoria could remember. She had been a servant of the first Kamehameha's, and she had a gap in front where she had knocked out two of her own teeth when he died, as his people did. On Sunday the boy had fallen over her feet, and she had scolded him for it, as she would have scolded anybody's. Now she put one hand flat on the floor, and then the other, and got down off her mat onto the bare boards. It took her some time. She pushed the mat out of the corner, to where the air was best, and left it there for him, and sat back from it with her eyes down. One did not sit as high as a chief.
 

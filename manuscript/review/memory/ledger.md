@@ -78,7 +78,7 @@ Through chapter 60 (30 November 1863). The two interchapters after chapter 31, I
 | Captain Katsu | First of the Japanese officers at the school; took the cutter farther than he was allowed and says so before the whole ship. | I-4 |
 | Kumazō of Honjima | Sailor of the cutter; found dead in the last light with a rice tub in his lap. | I-4 |
 | Mr. Sylvester | Mathematician; refused a degree at Cambridge because he was a Jew; professor at Carquinez; "Come and be told." Second in mathematics at Cambridge, and an actuary in London, before he sailed in 1855; wrote *Cambridge* at the foot of the list of libraries, with nothing beside it (ch. 33). Keeps a calculating machine that has "never once been interested" (ch. 34). | I-4 |
-| David Kalākaua, Lydia Kamakaʻeha | The suitor the king chose; his sister, Victoria's friend. | 30 |
+| David Kalākaua, Lydia Kamakaʻeha | The suitor the king chose; his sister, Victoria's friend. David sits with the nobles by 1863, and has a newspaper to fill besides: his pencil was up for Victoria's sentence in April, and there was not much to write (ch. 55). Kept the Privy Council's minutes when Lot was proclaimed (ch. 60). | 30 |
 | Modesta Castro | Castro's wife. | 31 |
 | Sergeant Ortega | Olompali lancer; failed by half a carat; "I was at Olompali." | 18 |
 | Dr. Gerrit Judd | Hawaiian minister; came to learn titles; asked for a surveyor. | 18 |

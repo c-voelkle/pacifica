@@ -6,6 +6,7 @@ canon = ["CR-116", "CR-060", "CR-015", "CR-068"]
 mode = "pov"
 mode_note = "Elias alone. It stops on Young's question, and the Chronicler opens the next chapter (author, 2 January 2027)."
 draft = "r8"
+locked = 2027-01-02
 +++
 
 § the-parade · elias · 1863-07
@@ -21,7 +22,7 @@ unsaid: that the vote is the thing he crossed an ocean for eight weeks ago
 weight: scene
 target: 1300
 note: CR-116 A14; CR-060 D5, D6; CR-015 H2; L690; brief, scene 8; Q2. Cold bargaining, by two men who are good at it, and the scene is allowed to be funny. Elias is right about Lee and right in law, and nobody remarks on how sure he sounds. "She asks me enough" is dry banter about Victoria in council; there is no pause after it and no thought of Kagoshima. The clause about the days after the vote is flat and is all that we get of the morning. Lee's trial and hanging aren't told. Mountain Meadows is named once, as the thing not named. Stage 3: the heat; who sat on the platform; the order of the parade; where Lee was that summer; how the wire ran; how he got from Honolulu to Salt Lake by the 24th (the packet up is most of three weeks); what Young called him. *Place:* dry, where the last chapter was wet, and nobody says so.
-status: drafted
+status: locked
 -->
 
 Brigham Young had his hand up to his hat, for the colors, and he did not turn his head.

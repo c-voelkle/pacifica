@@ -6,6 +6,7 @@ canon = ["CR-116", "CR-068"]
 mode = "pov"
 mode_note = "Victoria, twice, some weeks apart. The two papers never come into one room."
 draft = "r5"
+locked = 2027-01-02
 +++
 
 § the-porch · victoria · 1863-01/1863-02
@@ -21,7 +22,7 @@ unsaid: that the republic in the letter is theirs
 weight: scene
 target: 800
 note: CR-116 A10; CR-068 G4, PP4; brief, scene 2. The reader of the book has heard the Proclamation from Sherman (chapter 45), so nothing in it is explained. *The letter's words are paraphrase through a translation* and she hears them in Hawaiian: no quotation, because PP4's text is the author's and isn't written. Nobody on the porch is wise about it, and nobody says what they think. No Hawaiian is printed; the verb is admired and not given (Q15). It is Lincoln's letter of January; his letter of the autumn is another (chapter 59). Stage 3: the *Kuokoa*'s date and wording, whether the letter could be in the same number, what was sold in that street. *Place:* she stays round the corner for a reason that belongs to the place, since people sit when she comes (chapter 28). The shower out of a clear sky is chapter 28's too, and isn't pointed at. Stage 3: which lane, and what the porches were built of.
-status: drafted
+status: locked
 -->
 
 It was the pig that made Victoria stop, because it had gone quiet.
@@ -63,7 +64,7 @@ unsaid: what the other page would have had to say
 weight: scene
 target: 850
 note: *The king (author, 1 January 2027, 14:17):* a clause says that he and Emma have gone up to Nuʻuanu, and that he is putting the English prayer book into Hawaiian. CR-116 A10; CR-068 PP4b; brief, scene 3; Q13. *The two papers are never on one table* (guardrail 5): this scene doesn't mention Lincoln's, and she doesn't think of the porch. ʻĪʻī is not being clever. He supposes that there is more. The account's entries are CR-068's: the treaties of 1851 and 1852, Hays's volunteers of 1860, the order of December 1862 against slaving, Mankato, the acts of February against the Dakota and the Winnebago, if the wire had them before the packet left. *The mails (outline review):* the draft lands in the first days of March and the Hawaiian is printed at Honolulu from her copy, since there isn't time to send it back before the vote. The canoe is an invention about a mistranslation, and a Hawaiian reader should pass it or give a better one (Q15). Dates: the account is printed in February and March. Stage 3: who reads for the government at Monterey; the packet that brought it. *The wind (new):* it makes his question an honest one. He thinks that they have lost a page. Nobody at a desk: she corrected it over four evenings, and that is said in a clause.
-status: drafted
+status: locked
 -->
 
 Victoria took out the canoe.

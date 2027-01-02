@@ -193,3 +193,9 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *For the author's one read:* the summaries of I-6 (it was missing) and of 1.2.5, and the ledger through chapter 60.
 - *The canon amendment* is `CR-116-R1`, proposed, with D-1 and D-2 for him. `locked` is set on his word, and not before.
 - *Reading copy of the lock papers:* https://claude.ai/artifact/WvrURcDZr3B7jLDXL9GXjL
+
+## SECTION LOCKED (G4; author, 2 January 2027, 14:27)
+
+- The proofreader's five small changes accepted. `the-terms` stands at the head of chapter 59 in the files, as in A12 and the summary (moved at 13:55).
+- *His four corrections to the lock papers:* the place of `the-terms` (checked); ʻĪʻī out of A8, since he says "our credit"; Lot's remark aimed at 1.2.7 and not at 1.2.6, so that the length of the term isn't argued again there (the brief's "Preparing what follows" had 1.2.6, and is superseded); David Kalākaua in the ledger.
+- **`CR-116-R1` approved,** with `D-1` (the gold stands in *Two Houses*) and `D-2` (the pledge to Young is Elias's word, and comes into the text at Deseret's accession).

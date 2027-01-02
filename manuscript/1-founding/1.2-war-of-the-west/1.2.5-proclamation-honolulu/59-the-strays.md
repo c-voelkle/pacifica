@@ -6,6 +6,7 @@ canon = ["CR-116", "CR-063", "CR-068", "CR-117"]
 mode = "mixed"
 mode_note = "The Chronicler, and then Elias, twice. Neither of Elias's scenes refers to the other or uses its words. The Terms and Lincoln's letter stand first, so that the letter can lie on the desk in the last scene unexplained."
 draft = "r7"
+locked = 2027-01-02
 +++
 
 § the-terms · chronicler · 1863-08
@@ -22,7 +23,7 @@ weight: scene
 target: 400
 cites: The Terms of Monterey; the journal of the two houses at Honolulu, May 1863
 note: Card `the-terms` in `chronicler.toml`; CR-068 PP7, CT10, CT23; L752; brief §8; Q9. Short form. The two reservations printed under the heads are in the record and get a clause or nothing. The dismissal is the turn of the passage, so the six heads go by fast, as a list that somebody is reading over. His world shows in the one sentence about the American histories. Lee isn't mentioned. The clause on Naglee and the Sound is in chapter 59 and not here (author, 1 January 2027, 09:39).
-status: drafted
+status: locked
 -->
 
 The Terms of Monterey, printed in the last days of August 1863, fit on a single folded sheet. In six short points Elias Thorne set down what Pacifica would make peace on: it claimed no state of the Union; each western territory would decide its own allegiance; Pacifica would pay in gold for the federal public lands; its ports would stay open to American ships; it made no demand concerning the South; and none of these terms would be raised by victory or lowered by defeat.
@@ -33,7 +34,7 @@ Neither of those will account for the preface. It is addressed to the people of 
 
 I have the kingdom's journal for the twenty-eighth of May, which the clerk at Honolulu kept in Hawaiian, with a column of English. There was a message from the king, and there was a petition about a fishpond, and between the two of them the Protector attended, and *was asked a question by the Hon. John Ii, and answered it.* After that come the names, fourteen and twelve. He was a careful clerk, and he had been in the room, and he does not say what was asked.
 
-The sheet went east over the wire in September. In New York the papers reprinted the six heads and laughed at the preface; nobody in Manhattan believed an army's commander could be sent home by a handful of island representatives. In Washington Lincoln read the same sentence and did not laugh. He answered in the autumn, in a letter to a Union meeting he could not attend, and somebody read it out for him from the platform. It says that a man born on the Missouri is lending to Richmond to keep his mother's house divided. It speaks of the Protector at Monterey, and it does not once give his name. And if the Protector can be dismissed every twelvemonth, it says, then let it be tried.
+The sheet went east over the wire in September. In New York the papers reprinted the six heads and laughed at the preface; nobody in Manhattan believed an army's commander could be sent home by a handful of island representatives. In Washington Lincoln read the same preface and did not laugh. He answered in the autumn, in a letter to a Union meeting he could not attend, and somebody read it out for him from the platform. It says that a man born on the Missouri is lending to Richmond to keep his mother's house divided. It speaks of the Protector at Monterey, and it does not once give his name. And if the Protector can be dismissed every twelvemonth, it says, then let it be tried.
 
 § the-strays · elias · 1863-11
 <!--
@@ -48,7 +49,7 @@ unsaid: that a thing struck out is still so
 weight: scene
 target: 1000
 note: CR-116 A14.1; L787; brief, scene 10. The rule is right and the reader should admire it (guardrail 7). Nobody warns anybody. *Stray* belongs to the gunners: Peirce and Elias may pick it up from them, and no narrator does. `struck-readings` (planted in chapter 34) is carried on, toward I-8, and not paid. Peirce is good company, and is twenty-four. The only figures are half the powder and three weeks. "The tables and not the people" in one clause: the navy has asked for the Office by name. What the king's getting to the gate means is left alone; he has three weeks. Stage 3: how heavy guns were proved and the fall of shot taken on a marsh; the mills; the relays; whether Miss Layne's nineteenth birthday (28 October) is right; the date of the Honolulu bag.
-status: drafted
+status: locked
 -->
 
 The captain had it inside his coat, next to his shirt, and he had to unbutton to get at it. "It hasn't been wrong yet," he said. It was the tide table for San Francisco, for 1863, and by the second week of November it had gone as soft as a rag, and there was a hole at the fold, where a good part of April ought to have been. He only wanted Elias to see that he had it, and then he buttoned himself up again and put the wheel over a little to the north, where there was nothing that Elias could make out but more fog. There was a man in the bow with a lead line, who was not to sing out what he got, because that was bad luck, and who held up his fingers.
@@ -79,7 +80,7 @@ Elias looked down at the two keys, and then toward the doorway where the crank w
 
 Peirce grinned. "Give me an instrument-maker and silver for the contacts, and I'll have one sorting your assays by next winter."
 
-He pressed the key himself, and nothing came. "It sticks," he said, and hit it, and it rang, and went on ringing until Frederick Genth reached over and laid his hand on it.
+He pressed one of the keys himself, and nothing came. "It sticks," he said, and hit it, and it rang, and went on ringing until Frederick Genth reached over and laid his hand on it.
 
 Genth had his laboratory across the yard, and a balance in it that he had not been able to use since they began on the guns, and he had come over to sit by somebody else's stove. Elias liked the bell, and he tried it once more. He was thinking of the assays, and the rain, and the river gauges, where there was always some fellow who had to go down to read his in the dark.
 
@@ -115,7 +116,7 @@ weight: scene
 target: 950
 pays-off: the-paper-money, ruled-sheet
 note: CR-116 A15, in the brief's order (Q10); CR-068 PP8; L750; brief, scene 11; Q6b. The Kagoshima sheet is here and not in chapter 59's first scene: there it would fall beside "nothing happens to them", and point. It has two sentences, in the middle, and Sherman sees nothing. Satsuma's house is the one channel (CR-098 C1). *Naglee* has one clause, in Sherman's mouth (Marcus is on the Mississippi and wouldn't know), and no explanation (author, 1 January 2027, 09:39; chapter 44 has told why Marcus could be spared). Lincoln's letter is paraphrased, and *his mother's house* is the charge as CR-068 has it; PP8's text is the author's. Nobody says "strays", "rule" or "nothing happens". The Terms have been in print since August, in a clause if at all. The last sentence is an act and a discovery, and there isn't a line after it. Stage 3: the shelling of Kagoshima and the mail; how the men were paid and how far in arrears (the Legal Tender Act is February 1862, L631, so it is twenty-one months); where Grant is in mid-November; the occasion of PP8.
-status: drafted
+status: locked
 -->
 
 Sherman came out backward from behind the old cedar press with his cigar in his teeth, dust on his sleeves, and a long roll of drawing paper under his arm. It had been raining on Monterey since before it was light, and the stove smoked. Elias was halfway down a sheet of his own, answering Mr. Lincoln, whose letter had come on Monday. Sherman pushed the mail to one end of the desk, with Mr. Lincoln's letter on top.

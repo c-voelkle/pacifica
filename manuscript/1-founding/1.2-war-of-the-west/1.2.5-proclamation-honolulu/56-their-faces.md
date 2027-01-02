@@ -6,6 +6,7 @@ canon = ["CR-116", "CR-068", "CR-115"]
 mode = "pov"
 mode_note = "Victoria. He is seen from the outside all through, and the one thing she can't place is the one the reader knows."
 draft = "r4"
+locked = 2027-01-02
 +++
 
 § their-faces · victoria · 1863-05
@@ -22,7 +23,7 @@ weight: set-piece
 target: 2500
 pays-off: ask-in-person
 note: CR-116 A12; CR-068 PP4c; CR-115-R2 A14; L746; brief, scene 6; Q4, Q5, Q8, Q14. *The speech is in `brief.md`, §12,* in four pieces, for the author to decide before this is drafted. She hears those and watches faces for the rest. The // is one § with a break in time inside it, carried by a sentence and never by asterisks. *New at Stage 2:* the interpreter softens it and Elias puts it back. It shows that he can follow more Hawaiian than he speaks, which chapter 57 needs (he gets half of what the boy says), and it lets the admission cost him twice. *The figures (MODEL):* the nobles by a show of hands, no number; the representatives fourteen to twelve. *Hist.:* the houses sat apart until 1864, so this is a joint sitting to hear him, and each house votes in its own turn. Nobody says that the Republic is right (guardrail 4), and ʻĪʻī doesn't say how he is satisfied; he votes, and she sees how, and the page may give it: yes. Alvarado isn't named. The ship isn't mentioned by anybody. *Lot (author, 1 January 2027, 11:20)* is out of patience with the house for making Elias stand there at all. It is the man of chapter 60, six months early, and nobody remarks on it. The king's message is read, in a clause. He doesn't say that they are to look at him: she sees him do the looking. *The slip (changed after an outside reading, 1 January 2027):* a Hawaiian seaman would never teach him a wrong name for the chiefs, so the greeting is right and the slip is one of register. It is deck Hawaiian, taught in good faith. The Hawaiian isn't printed. *For the Hawaiian reader (Q15):* whether *my chiefs* with the possessive for things that one owns would be the truer slip, and the better joke. Stage 3: the day he lands (about the 19th); the hall; how the houses voted; who interpreted; what an ironclad in frames looks like from a window; whether Elias last saw her in July 1861 or later. *Place:* the riveting is heard only in the silence, and stops for the men's dinner somewhere in piece 3; nobody refers to it or to the ship. It is the only sound from outside. *Hist.:* the courthouse of 1852 stood on Queen Street near Fort Street, with the old fort's ground in front of it; the fort came down in 1857 and the ground was filled out to make the Esplanade. So the window is right if the slip is there. Stage 3: where the slip is, and which way the hall looks; whether they would rivet plates or bolt them.
-status: drafted
+status: locked
 -->
 
 "I could have stopped it," said Victoria. "I did not."

@@ -6,6 +6,7 @@ canon = ["CR-116", "CR-027"]
 mode = "pov"
 mode_note = "Victoria alone. She opened the section under an empty space, and closes it with nobody above her."
 draft = "r6"
+locked = 2027-01-02
 +++
 
 § for-a-day · victoria · 1863-11-30
@@ -23,7 +24,7 @@ target: 1750
 pays-off: the-space-above
 plants: a-short-time
 note: CR-116 A16; CR-027; L794; brief, scene 12; Q11, Q12. *Hist.:* he died at a quarter past nine; the Council met at eleven, and she presided; ʻĪʻī, Kekūanāoʻa and Wyllie were there, and Kalākaua was secretary; Wyllie moved and Elisha Allen seconded, and it was unanimous; the proclamation is signed *Kaahumanu*, as kuhina nui. The visitor is kind and right in law, and the scene doesn't make him a fool. *Hist.* (Kuykendall, pp. 124–125): the question was put to Emma at once; some of the American missionaries did want a regency under Victoria; the constitution was not complied with; a herald read the proclamation that afternoon from the courthouse. *Emma's question is for the author* (`research.md`, §4, 4). *Nobody gives her reason,* she least of all; she doesn't think of Elias's office while the man is talking, and the reader will. The king's death is off the page, and Emma is behind a door. *The space:* she signs at the top, once, and nothing in the narration recalls chapter 53. *Lot means it kindly.* There is no line after his, and she doesn't answer. The guns are chapter 28's, which went for her uncle a minute apart. Stage 3: the minutes in full; the article of 1852 and who argued from it; the proclamation's actual wording (Victoria proclaims Lot king); which missionary might have called, or whether he stays invented; how long a Council took; whether Lot would go without his boots. *Place (chapter 28, and nothing explained):* the step, which she fell over at six and now catches somebody on; the bars of sun in the council room; the king of France, whom nobody liked to take down. That is three, and there are to be no more: the kou trees are left to chapter 53. The nineteen years are from July 1844, when the house was begun. Stage 3: when the guns were fired, and where he died.
-status: drafted
+status: locked
 -->
 
 Somebody had stopped the clock, and Victoria sent to have it started again, since the Council was called for eleven, and she would want to know the time.
@@ -64,7 +65,7 @@ He got up at once. He looked at her for a moment, through the wet spectacles, an
 
 "Mind the step," she said.
 
-The clerk had been waiting behind the door. She told him what to write, and it was three lines. It said that the king was dead, and who was king, and that it was she who said so. He wrote it out fair, and sanded it, and then he squared the other papers, and when he came to the one on the top he stopped. He had lost two sisters in the house on the shore. He could see the bark from where he was, as well as she could.
+The clerk had been waiting behind the door. She told him what to write, and it was three lines. It said that the king was dead, and who was king, and that it was she who said so. He wrote it out fair, and sanded it, and then he squared the other papers, and when he saw the one on the top he stopped. He had lost two sisters in the house on the shore. He could see the bark from where he was, as well as she could.
 
 "And this, Your Highness?" he said.
 
