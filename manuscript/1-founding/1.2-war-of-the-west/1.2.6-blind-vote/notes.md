@@ -47,3 +47,5 @@ Ten records in eight chapters (61 to 68), three Chronicler cards, seven papers a
 - *Taken with a change:* the building isn't called Colton Hall, since no locked chapter names it; the stair outside is chapter 15's. The steamer in 64 is the coast boat to San Francisco, which takes the bag whichever way it goes after that, and the scene is now on Saturday the 17th, the day in Elias's sum.
 
 **Stage 3 (2 January 2027):** `research.md` written from the author's library and the web; four pins in `manuscript/whereabouts.toml`. Five questions for the author are in its §4. *Still to do before the drafting:* the Chronicler's readings on the three cards.
+
+**Stage 3 closed (author, 2 January 2027, 19:18):** yes to all five questions of `research.md` §4. Four more lookups at his request are in its §5. *Changed by them:* Donohoe's bonds pay their interest in coin, and his next order goes by the *Constitution* on Saturday the 23rd (63); Sherman would have sent the sick and wounded, and no regiments (67); the first of Soule's sentences begins with "Then" (68). "If you can furnish these, I would say we are ready to draft."

@@ -3141,12 +3141,16 @@ canon = ["L848", "CR-097 A7"]
 note = "Read as extracts from the National Park Service's transcription (home.nps.gov/sand, The Life of Silas Soule) and History Colorado (node 57215, a copy and not the original), 2 January 2027. To be checked word for word against Roberts and Halaas, Written in Blood, Colorado Heritage, Winter 2001, before it is printed."
 
 [[doc.quote]]
+text = "Then they declared their intention to massacre the friendly Indians camped on Sand Creek."
+first = "approved at G2 (author, 2 January 2027, 18:21) for 68-dear-ned.md; exact, National Park Service, 2 January 2027"
+
+[[doc.quote]]
 text = "I refused to fire and swore that none but a coward would."
-first = "proposed at Stage 2 for 68-dear-ned.md; real words, to be checked at Stage 3"
+first = "approved at G2 (author, 2 January 2027, 18:21) for 68-dear-ned.md; exact, National Park Service, 2 January 2027"
 
 [[doc.quote]]
 text = "My Co. was the only one that kept their formation, and we did not fire a shot."
-first = "proposed at Stage 2 for 68-dear-ned.md; real words, to be checked at Stage 3"
+first = "approved at G2 (author, 2 January 2027, 18:21) for 68-dear-ned.md; exact, National Park Service, 2 January 2027"
 
 [[doc]]
 id = "second-colorado-1864"

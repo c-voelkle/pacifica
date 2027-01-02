@@ -147,9 +147,11 @@ Stage 3 of `manuscript/PROCEDURE.md`, 2 January 2027, after G2 (18:21). This fil
 - **62, 64, 65, 66, 67:** the author's four checks on behavior and the scenery (18:21; see `notes.md`).
 - **64:** fifteen days' bread, and not twenty.
 
-**Not in this file, and open:** how a roll was called and who sat for Hawaii; the crop of 1864 and its price; the day on which the wire was shut; the Second Colorado; how many Indiana regiments were before Atlanta. Ten new ones had been raised in the winter [B: Castel]. Sherman's "forty" is a guess by a man at a stove, and may stay one.
+**Not in this file, and open:** how a roll was called and who sat for Hawaii; the day on which the wire was shut; how many Indiana regiments were before Atlanta. Ten new ones had been raised in the winter [B: Castel]. Sherman's "forty" is gone (§5, 2).
 
 ## 4. For the author, before drafting
+
+*Decided (author, 2 January 2027, 19:18):* all five as recommended. They are in the records.
 
 1. **Pennsylvania's figures.** The model has her ahead by 12,000, and the two lists take 8,000 and 3,000. That gives the army a majority of 11,000, more than it had in our world (8,559), in the very scene where the army's vote comes up short. *Recommended:* she leads by **9,000**. The first list, Grant's armies, takes **6,000**. That leaves 3,000, and if the other half goes the same way she's gone, by three thousand. The second list takes **2,400**, and she stays by **600**. Nearly the real numbers, and a smaller margin.
 2. **Donohoe's empty house.** In our world he moved to new rooms a few streets off, and Ralston kept the old ones. *Recommended:* keep the scene as it is. Canon has Ralston's bank opening on 4 July, and doesn't say where. A man with one desk and the clocks coming down is the better picture. "Montgomery Street" stays, since chapter 40 has the run there.
@@ -157,9 +159,36 @@ Stage 3 of `manuscript/PROCEDURE.md`, 2 January 2027, after G2 (18:21). This fil
 4. **Why a week from Denver?** A coach would do it in half the time. *Recommended:* one clause in chapter 65 or 67. The Union watches the road at Fort Halleck, and the rider goes round it by night.
 5. **The mail road.** *Recommended:* Elias remembers, while he looks for a mistake in his sum, that the coaches had been stopped since August, and he sends down to ask. They had been running again since that same week. He has lost his last excuse for Sherman. About forty words.
 
+## 5. The four lookups (author, 19:18)
+
+**1. Donohoe's bonds (63).**
+
+- The five-twenties paid six per cent in gold, in two halves a year, and were bought with greenbacks at their face [S~: three accounts]. They could be called in after five years and ran for twenty.
+- So [M]: gold at 200, a hundred-dollar bond costs fifty in coin and pays six, **twelve per cent.** Gold at 285, it costs thirty-five, **seventeen.** At a small premium in the market it is a little less.
+- *He is paid to wait, in the other side's gold, whoever wins.* It is the whole of his calm, and it takes two sentences.
+- Whether the *principal* was owed in gold was argued over after the war. He mustn't say that it is.
+- **The boats.** The Pacific Mail's notice of 1 July 1864: the *St. Louis* on 13 July, and the ***Constitution*, Captain Watkins, on 23 July,** from the Folsom Street wharf for Panama [S~: California Digital Newspaper Collection]. **The 23rd is the Saturday after the scene.** An order on her would be at New York in about the middle of August [G]. *An order by the coach of that morning would have been on the Platte when the raids began.*
+
+**2. Indiana's soldiers (61, 67).** *History isn't what the question supposed, and it's better for us.*
+
+- Indiana's Republicans asked for the draft to be put off and for fifteen thousand soldiers [B: Burlingame; S~: *Collected Works*, vol. 8, p. 11 f.]. Lincoln wrote to Sherman on 19 September. He asked for her soldiers "or any part of them", for the October election only, and said that it was in no sense an order.
+- **Sherman sent no regiments.** He furloughed the sick and wounded, about nine thousand [B: Burlingame]. He was scornful of the President for asking.
+- He could do that from inside Atlanta. Thomas hasn't got it, and has the railroad to watch against Polk. *So a man who can't march is still a man who can sit on a bridge.*
+- How they went north, by which trains and in whose charge: **[V].** "The cars go back empty" is [G], and only common sense.
+
+**3. The two texts, word for word.**
+
+- **Lincoln, 10 November** [*Collected Works*, vol. 8, p. 101, from his own draft]: *We can not have free government without elections; and if the rebellion could force us to forego, or postpone a national election, it might fairly claim to have already conquered and ruined us.* The sentence before it is *But the election was a necessity.* He wrote it late that evening and read it from the window. He told Hay that it was "Not very graceful". **In the book he has lost, and so much of the rest can't be used** (the thanks for a re-election, above all). Chapter 67 paraphrases, and this sentence stands in either world.
+- **Soule, 14 December** [National Park Service, read on the page]: *Then they declared their intention to massacre the friendly Indians camped on Sand Creek.* … *I refused to fire and swore that none but a coward would.* … *My Co. was the only one that kept their formation, and we did not fire a shot.* **Our first sentence had lost its "Then";** mended here, in the brief and in the finding aid. The Park Service has altered one word elsewhere in the letter, and says so. None of ours is touched. He signs himself *S.S. Soule*.
+
+**4. Two fills.**
+
+- **The Second Colorado** was formed at St. Louis in the autumn of 1863, from two regiments of foot. It went to the Missouri border counties **in January 1864**, against guerrillas, and was at Kansas City by 6 January in part, and by 20 February altogether [S~: Colorado State Archives; service record]. "To Missouri in January, to hunt guerrillas" is right. In the autumn it fought Price [S~].
+- **Sugar.** The kingdom exported **10,414,441 pounds** in 1864, and the best of it fetched up to thirteen and a half cents at San Francisco [B: Kuykendall, pp. 141–142]. All its own produce that year came to $970,229 [B: p. 141]. *So ten million pounds and a million dollars, in round numbers.* The twenty-five cents that one finds on the web is another market's price, and in paper.
+
 ## Sources
 
-**The library** (folders 01, 02 and 03), read on 2 January 2027: Castel, pp. 284, 366–368, 469, 474–476, 555; Burlingame, the chapters on the election of 1864; Lavender, pp. 149–151, 169–182; Williams, pp. 5–12; West, the chapter on the plains war and its notes; Marszalek.
+**The library** (folders 01, 02 and 03), read on 2 January 2027: Kuykendall, vol. II, pp. 141–143; Castel, pp. 284, 366–368, 469, 474–476, 555; Burlingame, the chapters on the election of 1864; Lavender, pp. 149–151, 169–182; Williams, pp. 5–12; West, the chapter on the plains war and its notes; Marszalek.
 
 **The web,** as extracts:
 - Root and Connelley, *The Overland Stage to California* (1901): https://usgennet.org/usa/ne/topic/resources/OLLibrary/OLStage/olsp0048.htm, and olsp0353, olsp0439, olsp0587
@@ -168,6 +197,12 @@ Stage 3 of `manuscript/PROCEDURE.md`, 2 January 2027, after G2 (18:21). This fil
 - Sheridan's dispatches: https://civilwar.com/official-record/977-shenandoah-valley-campaign-part-i/232863-33-series-i-volume-xliii-i-serial-90-shenandoah-valley-campaign-part-i.html
 - The Empire company: https://guardiansofthecity.org/sffd/companies/volunteer/empire_broderick_engine_co_no1.html
 - Gold on 11 July: https://sierramadrepreciousmetals.com/2020/02/24/1864-gold-speculation/
+- The five-twenties: https://static.moaf.org/docs/FH93Lincoln.pdf and https://tontinecoffeehouse.com/2022/04/11/chase-cooke-and-union-bonds/
+- The boats: https://cdnc.ucr.edu/?a=d&d=TG18640701.2.11.2
+- Lincoln to Sherman, 19 September: https://quod.lib.umich.edu/l/lincoln/lincoln8/1:27?rgn=div1&view=fulltext
+- Lincoln, 10 November, in the *Collected Works*: https://quod.lib.umich.edu/l/lincoln/lincoln8/1:219?rgn=div1&view=fulltext
+- Soule: https://www.nps.gov/sand/learn/historyculture/the-life-of-silas-soule.htm
+- The Second Colorado: https://archives.colorado.gov/sites/archives/files/ColoradoVolunteers1861-1865.pdf
 - The wharf: https://monterey.gov/your_city_hall/departments/public_works/harbor_and_marina/history_and_photos/index.php
 - Lincoln, 10 November: https://www.presidency.ucsb.edu/documents/remarks-response-serenade-2
 - The *Elevator* and the *Pacific Appeal*: https://en.wikipedia.org/wiki/The_Elevator_(newspaper)

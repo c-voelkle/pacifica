@@ -464,4 +464,4 @@ In-world papers whose printed words the section needs. All are proposals, and th
 > *Mr. Pease hears that there is some news. Would Friday at ten be convenient, for the Assembly to take up Mr. Lincoln's offer? If it should not be needed he will be as glad as anybody.*
 
 **Soule's letter** (68; real, 14 December 1864): a few of his own sentences, as the National Park Service prints them; to be checked against Roberts and Halaas.
-> *They declared their intention to massacre the friendly Indians camped on Sand Creek.* … *I refused to fire and swore that none but a coward would.* … *My Co. was the only one that kept their formation, and we did not fire a shot.*
+> *Then they declared their intention to massacre the friendly Indians camped on Sand Creek.* … *I refused to fire and swore that none but a coward would.* … *My Co. was the only one that kept their formation, and we did not fire a shot.*
