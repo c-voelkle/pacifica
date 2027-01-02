@@ -5,7 +5,7 @@ turn = """The tables will come, and the war that they are for has no end that an
 canon = ["CR-116", "CR-063", "CR-068", "CR-117"]
 mode = "pov"
 mode_note = "Elias, twice. Neither scene refers to the other or uses its words."
-draft = "r3"
+draft = "r4"
 +++
 
 § the-strays · elias · 1863-11
@@ -91,7 +91,7 @@ note: CR-116 A15, in the brief's order (Q10); CR-068 PP8; L750; brief, scene 11;
 status: drafted
 -->
 
-Sherman came out backward from behind the old cedar press with his cigar in his teeth, dust on his sleeves, and a long roll of drawing paper under his arm. It had been raining on Monterey since before it was light, and the stove smoked. Elias was halfway down a sheet of his own, answering Mr. Lincoln's letter from Monday, which had come printed from some Eastern meeting and charged a man born on the Missouri with lending to keep his mother's house divided, without once calling him by his name. Sherman pushed Monday's mail to one end of the desk, with Mr. Lincoln's letter on top.
+Sherman came out backward from behind the old cedar press with his cigar in his teeth, dust on his sleeves, and a long roll of drawing paper under his arm. It had been raining on Monterey since before it was light, and the stove smoked. Elias was halfway down a sheet of his own, answering Mr. Lincoln's letter from Monday, which had come printed from some Eastern meeting and charged a man born on the Missouri with lending to Richmond to keep his mother's house divided, without once calling him by his name. Sherman pushed Monday's mail to one end of the desk, with Mr. Lincoln's letter on top.
 
 "I wanted you to hear the part about the house," said Elias.
 
