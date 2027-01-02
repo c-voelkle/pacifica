@@ -7,3 +7,6 @@
 
 **2 January 2027, 16:49:** outside review of r1, forwarded by the author. Revision 2: Indiana incomplete in place of the failed wire; the map at about 10 September; Sherman clears himself on purpose; a clerk's second line in the register; Broderick's count takes Elias down; Donohoe reads the price. What was taken differently is in the brief, §12. For G1.
 - Reading copy r2: https://claude.ai/artifact/2Zi48aWjShfwkka4tHRjfw
+
+**2 January 2027, 17:26:** second outside review, of r2, forwarded by the author. Revision 3: the returns fall twice before they rise; Mr. Pease on the stairs and at the inn; the cold exchange between Elias and Sherman; the roll stops at eleven to six; 61 opens in the engine house, and 63 has a reason to go to Donohoe; a printed paper on the Friday for the end of 67. What was taken differently is in the brief, §12. For G1.
+- Reading copy r3: https://claude.ai/artifact/5cWQoBXvXyUDjLxJC7nKZE
