@@ -157,7 +157,17 @@ The first register tests (a hospital, some mules, a schoolhouse) are withdrawn. 
 - **Let one sentence in a page be bad,** because it is trying to cover everything.
 - **The letter needs at least four tempers:** flat, knotted, blunt, and, once, high.
 
-**Round two** tests that. It is kept outside the repo until it is answered.
+**Round two** (2 January 2027): five little-known real passages and four new ones, made as above. **All nine were sorted correctly**, one of them (a ruling on the oath and seized property) with some doubt. The reader recognized two of the real ones. Cutting from a longer argument cured the little essay. What was left:
+
+1. **The wit is the wrong kind.** His is blunt and physical: a judge looking for "a safe place for certain men to stand on the constitution, whilst they should stab it in another place"; "a parcel of Northern men". The new wit was understated irony ("by the officer who has him").
+2. **Too tasteful.** He calls a thing "ridiculous", "very unhandy", "disgusting and outrageous", and says "on my advent to this place" without a blush. The new passages never risked either.
+3. **The wink at the full stop.** "And would be glad if the Attorney-General would." He does end on a bare *can* or *would*, often, but in plain requests ("oblige him if you consistently can"), not for effect.
+4. **Short practical passages go thin.** The two worst had 1.6% and 2.1% of words of nine letters or more. The real ones had 6.8% to 10.2%.
+5. **An invented case has to be right.** One gave a county its own regiments and its own account with the War Department.
+
+**Where the voice is strongest:** the legal knot, with the object put first and the exceptions hung on it. **Where it is weakest:** the high register, which comes out as modern dignity, and dry humor.
+
+**PROPOSED, for the author to decide:** the letter isn't given whole. The Chronicler reports it and quotes it in pieces, mostly from the close reading of the Terms, where the voice is strongest, and the lines that *Two Houses* has to quote back.
 
 ## 11. Measures
 
