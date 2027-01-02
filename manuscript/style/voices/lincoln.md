@@ -135,9 +135,29 @@ The Drake letter of 5 October 1863 does stand, since *Two Houses* quotes it. He 
 - **The porch one:** "reckon", "folks", "I'm just a country lawyer", a joke every paragraph.
 - **The machine's.** The superseded draft of the February letter (`CR-068-two-houses.md`, old A13) is the specimen. Five of its six paragraphs end on a line of twelve words or fewer: "I call it begun." "Neither can anybody hope in it." "A fire burns longer when a neighbor carries wood to it." It has no "if" in 669 words, where the Conkling letter has twelve. And it never once supposes a case. He asserts there, and the real one reasons.
 
-## 10. Register tests
+## 10. Blind tests
 
-The first three (a hospital, some mules, a schoolhouse) are withdrawn. They were the modern stylist's: only 2.4% of their words had nine letters or more, against 7.5% in the Conkling letter, and every one of them ended on a neat turn. New ones were written for the author's blind test of 2 January 2027, which is kept outside the repo until he has answered it. Those that pass will stand here.
+The first register tests (a hospital, some mules, a schoolhouse) are withdrawn. They were the modern stylist's: only 2.4% of their words had nine letters or more, against 7.5% in the Conkling letter, and every one ended on a neat turn.
+
+**Round one** (2 January 2027): six real passages from Basler and five new ones, on neutral subjects. A close reading sorted **all eleven correctly**. The reader recognized most of the real ones, which helps, but the reasons given for the new ones hold without that. The voice failed, in these ways:
+
+1. **Each new passage was a finished little essay:** a framing sentence, two balanced sides, a humane thought, a close. The real ones begin and stop in the middle of some business. It is what the author found in December about the Chronicler's prose.
+2. **Charm.** All five were gently amused. The real ones were busy.
+3. **Smoothness.** He will write something ugly to be exact: "if we keep from, or drive from, our lines, slaves coming to them"; "nor the bonds even, any faster than the emancipation progresses".
+4. **Safe antiques over modern bones.** "As I understand it" and "if it be" on top of "what it is for". His real oddities are of another kind: "only that" for *except that*; "he purposes any more"; "where to choose"; "in lieu" by itself.
+5. **One temperament.** The real six run from florid to curt. The five were all one man on one afternoon.
+
+*Against the test:* the real passages were picked from his driest papers. He has wit, and it is in these volumes ("We do not particularly need members of congress from there to enable us to get along with legislation here").
+
+**What changes in the drafting**
+
+- **Write the whole run of an argument, never a passage.** Anything shown or tested is cut out of it afterwards.
+- **Before the words, the business:** who has asked for what, which papers are on the desk, what he doesn't know.
+- **No sentence is balanced unless the case is.** Then cut the first and the last sentence of each paragraph, and see if they are missed.
+- **Let one sentence in a page be bad,** because it is trying to cover everything.
+- **The letter needs at least four tempers:** flat, knotted, blunt, and, once, high.
+
+**Round two** tests that. It is kept outside the repo until it is answered.
 
 ## 11. Measures
 
@@ -166,7 +186,7 @@ The first three (a hospital, some mules, a schoolhouse) are withdrawn. They were
 | "if", to the thousand words | 7.2 | 1.0 | 4.0 | 0 | 4–8 |
 | words to a paragraph | 98 | 86 | 264 | 112 | 80–120 |
 
-- **The blind test** uses neutral subjects, since a passage that says *Monterey* gives itself away. The letter's own passages are read side by side with real ones.
+- **The blind tests** use neutral subjects, since a passage that says *Monterey* gives itself away. The letter's own passages are read side by side with real ones.
 
 ## 12. Sources
 
