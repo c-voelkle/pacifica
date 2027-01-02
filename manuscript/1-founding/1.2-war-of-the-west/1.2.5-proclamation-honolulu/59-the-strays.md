@@ -5,7 +5,7 @@ turn = """The tables will come, and the war that they are for has no end that an
 canon = ["CR-116", "CR-063", "CR-068", "CR-117"]
 mode = "pov"
 mode_note = "Elias, twice. Neither scene refers to the other or uses its words."
-draft = "stub"
+draft = "r2"
 +++
 
 § the-strays · elias · 1863-11
@@ -16,13 +16,61 @@ mentioned: CT-KAIULANI, CT-ALEXANDER, the navy
 turn: Peirce shows him a rule that is right about guns, and he wants it for everything.
 synopsis: It hasn't been wrong yet, says the captain. He has the tide table for 1863 in his coat, and it has gone as soft as a rag. Elias tells him that he saw it made. The captain doesn't believe him. He has the Honolulu bag aboard. Victoria writes that her brother has been out as far as the gate. It is cold on the water, with fog lying in the tules, and the smoke of the guns comes across in it and doesn't lift. They are proving guns on the marsh, and the windows of the Office jump at every shot. The powder comes from three mills and is never twice the same. Most of the shots fall together and a few go nowhere near, and one of those will drag a whole column after it. So Peirce has made his father's rule better. He reckons how far off an honest shot can fall, and what falls further is struck out before it gets to the book. A shot like that is a damp cartridge. He is right. It has taken half the powder and three weeks. In the next room the machine from Stockholm is stamping it in lead, and the boy at the crank has a novel propped on her. What Peirce would rather show him is on the bench: two keys and a bell. Wired one way, she wants both. Wired the other, she'll ring for either. "Or for both," says Peirce, as if somebody had been contradicting him about it for years. She in there can add, he says. This could be got to follow an argument. Then it sticks, and he hits it. Elias likes the bell. It is the rule that he can use. Why doesn't the whole school work by it? Nobody has a reason. Genth says, after a moment, that the laboratory's book is Miss Layne's. She is nineteen, and has come over with a paper to be signed. What happens, she asks, to the ones that are struck out? "Nothing happens to them," says Peirce. "That's the beauty of it." She thinks about it. She supposes that she can go on writing them down. She can if she has the ink. Elias signs her paper. Out on the marsh they fire again, and everybody in the room stops talking, to hear where it falls.
 reveals: technology: a bell that will ring for *either* or for *both*, and can be got to follow an argument
-build: Enters on the tide table that hasn't been wrong. Particulars: the boy's novel; the two keys and the bell; Miss Layne with her paper. Stops on the whole room listening for the shot. *Closes* the tables.
+build: Enters on the tide table in the captain's coat. Particulars: the boy's novel; the two keys and the bell; Miss Layne with her paper. Stops on the whole room listening for the shot. *Closes* the tables.
 unsaid: that a thing struck out is still so
 weight: scene
 target: 1000
 note: CR-116 A14.1; L787; brief, scene 10. The rule is right and the reader should admire it (guardrail 7). Nobody warns anybody. *Stray* belongs to the gunners: Peirce and Elias may pick it up from them, and no narrator does. `struck-readings` (planted in chapter 34) is carried on, toward I-8, and not paid. Peirce is good company, and is twenty-four. The only figures are half the powder and three weeks. "The tables and not the people" in one clause: the navy has asked for the Office by name. What the king's getting to the gate means is left alone; he has three weeks. Stage 3: how heavy guns were proved and the fall of shot taken on a marsh; the mills; the relays; whether Miss Layne's nineteenth birthday (28 October) is right; the date of the Honolulu bag.
-status: stub
+status: drafted
 -->
+
+The captain had it inside his coat, next to his shirt, and he had to unbutton to get at it. "It hasn't been wrong yet," he said. It was the tide table for San Francisco, for 1863, and by the second week of November it had gone as soft as a rag, and there was a hole at the fold, where a good part of April ought to have been. He only wanted Elias to see that he had it, and then he buttoned himself up again and put the wheel over a little to the north, where there was nothing that Elias could make out but more fog. There was a man in the bow with a lead line, who was not to sing out what he got, because that was bad luck, and who held up his fingers.
+
+"I saw that made," said Elias. "There's a machine up there that does it. A boy turns a handle."
+
+The captain looked at him quite kindly. "Is that what they told you?" he said.
+
+The bag from Honolulu was aboard, and Elias had had his own letter out of it before they left the wharf at San Francisco. The king had been out as far as the gate, Victoria wrote, and had stood there until the people in the road began to notice, and then her brother had walked back to the house, and nobody had held his arm. It was cold on the water. The fog lay in the tules on both sides of the strait, and when a gun went off ahead of them, the smoke came out over the water and lay down on top of it, and did not lift.
+
+They were proving the navy's new guns on the marsh below the school, and at every shot the windows of the Calculation Office jumped in their frames. A gunner has to have a table, to tell him how high to lay his gun and how far she will throw, and the navy had asked for the whole Office, by name, with Charles Peirce at the top of the list. Elias had said that it might have the tables and not the people, and he had come up to see whether there were going to be any tables.
+
+"It's the powder!" said Peirce, who had got him over to the window. He was twenty-four, and he had ink on his lip. "It comes from three mills, and it's never twice the same. Now look at that." The fog was thinner on that side, and there was a long gun out there, on a bed of timbers, and a man standing well away from her with a flag, and far down the marsh on either side there was another, with an instrument on three legs. Each of those two took the bearing of the splash, and where the bearings crossed was where she had thrown it. It was how Elias would have done it himself. "Same gun, same charge, and they all come down together, you could get the most of them into this room. And then there's one goes nowhere near. The gunners call them strays. You put him in with the others and strike your mean, and he drags the whole column off after him."
+
+"What did you use to do?"
+
+"Fire some more! Everybody does. You go on firing until you've drowned him. Well, you've heard me on my father's rule. It's a good one, only you want a quiet night for it, and a clean sheet of paper. Is it likelier that I've got a bad shot, or that I've got a strange gun? That's all it asks you. I've made it so that you can do it on your cuff. You find out first what she does when there's nothing the matter with her, and then you reckon how far off an honest shot can fall. And if one falls farther than that, it isn't the gun that you're looking at, it's a damp cartridge. So out he goes, before he ever gets into the book."
+
+Elias pulled a stool up to the desk, and did one of them over for himself on the corner of the blotter, first with the stray left in, which gave him a range at which nobody had seen anything come down, and then without; and he looked at the two of them with a good deal of pleasure. The table for the first of the guns had taken three weeks, and half the powder that it would have taken the old way. In the next room the machine from Stockholm was stamping it in lead, and there was a new boy at the crank, with a dime novel propped against her, and when he came to the foot of a page she had to wait.
+
+"But that's nothing," said Peirce. "Come and see this." He pulled a sack off the bench, and there were two telegraph keys under it, and some coils of wire, and a bell that had been on somebody's door. "Press that one," he said, and Elias did, and the bell sat there. "Now the other. No, keep your finger down." The bell rang. "You see? She wants both." He pulled out two of the wires, put one of them between his teeth, and screwed them down again the other way about. "Now she'll ring for either."
+
+Elias pressed the left key, and it rang. He pressed the right, and it rang. He pressed them both together, and it rang.
+
+"Or for both," said Peirce, as if somebody had been contradicting him about it for years. He jerked his head at the next room. "She in there can add, and that's all that she can do. But suppose you had a roomful of these, and every one of them pressed the key of the next. It could be got to follow an argument."
+
+"Whose?" said Elias.
+
+"Anybody's! It won't be the least use to a soul for years." He pressed the key himself, and nothing came. "It sticks," he said, and hit it, and it rang, and went on ringing until Frederick Genth reached over and laid his hand on it.
+
+Genth had his laboratory across the yard, and a balance in it that he had not been able to use since they began on the guns, and he had come over to sit by somebody else's stove. Elias liked the bell, and he tried it once more. But he had been thinking of the assays, and the rain, and the river gauges, where there was always some fellow who had gone down to read his in the dark.
+
+"Why doesn't the whole school work by that rule of yours?" he said.
+
+Nobody seemed to have a reason.
+
+"The laboratory's book is Miss Layne's," said Genth, after a moment. "You must ask her."
+
+She was just inside the door, with a paper in her hand that wanted signing. Kate Layne had come to the school at fifteen, to copy figures, and she was nineteen now, and she had put up her hair, and somebody had cut the canvas apron down to fit her.
+
+"What happens to them?" she asked Peirce. "The ones that you strike out?"
+
+"Nothing happens to them," said Peirce. "That's the beauty of it."
+
+She thought about that. "I suppose I can go on writing them down," she said.
+
+"You can if you've got the ink."
+
+Elias held out his hand for the paper. It was for glass plates, and black paper to wrap them in, and he made room for it next to the bell, and signed. When he looked up, the man out on the marsh had his flag in the air, and Peirce had seen it too, and had put up his hand. The flag came down, and the windows jumped, and then nobody in the room said anything, and next door the crank had stopped, and they all stood and listened, to hear where it fell.
 
 § sheet-two · elias · 1863-11
 <!--
@@ -38,5 +86,51 @@ weight: scene
 target: 950
 pays-off: the-paper-money, ruled-sheet
 note: CR-116 A15, in the brief's order (Q10); CR-068 PP8; L750; brief, scene 11; Q6b. The Kagoshima sheet is here and not in chapter 59's first scene: there it would fall beside "nothing happens to them", and point. It has two sentences, in the middle, and Sherman sees nothing. Satsuma's house is the one channel (CR-098 C1). *Naglee* has one clause, in Sherman's mouth (Marcus is on the Mississippi and wouldn't know), and no explanation (author, 1 January 2027, 09:39; chapter 44 has told why Marcus could be spared). Lincoln's letter is paraphrased, and *his mother's house* is the charge as CR-068 has it; PP8's text is the author's. Nobody says "strays", "rule" or "nothing happens". The Terms have been in print since August, in a clause if at all. The last sentence is an act and a discovery, and there isn't a line after it. Stage 3: the shelling of Kagoshima and the mail; how the men were paid and how far in arrears (the Legal Tender Act is February 1862, L631, so it is twenty-one months); where Grant is in mid-November; the occasion of PP8.
-status: stub
+status: drafted
 -->
+
+"Read me that afterwards," said William Sherman.
+
+He had gone round behind the old cedar press, and there was nothing to be seen of him but the smoke of his cigar. Elias put the letter down. It had come on Monday, and it was one of Mr. Lincoln's, written to a meeting that he could not get away to, for somebody to read out from the platform, and it did not once call Elias by his name. There was a man at Monterey, it said, who had been born on the Missouri, and he was lending out his gold to keep his mother's house divided. Elias had thought on Monday that that was very well put, and he had half the answer made by now, and had been keeping it for somebody.
+
+"It's only the one part I want you to hear," he said. "It's about the house."
+
+"Afterwards," said Sherman.
+
+It had been raining on Monterey since before it was light, and the stove smoked. Sherman came out backward, with dust on his sleeves and a long roll of drawing paper, and pushed Mr. Lincoln and the rest of Monday's mail over to one end of the desk, and let the thing go, and it rolled itself up again, and he spread it out and stood the inkwell on the corner. It was the sheet that they had put up for the Council in June of 1861, before they were in the war, with what they knew about it on the left and what they only supposed on the right, and there was a good deal more on the right.
+
+Sherman found his place almost at once. "Two years," he read. "That's what I gave the South. That's me, I said that. Well, they were up in the summer." He took the pen out of the well and struck it out, hard, and the pen went through the paper and stuck in the desk, and he pulled it out and looked at what it had done. "All right," he said. "I want to know why I was wrong."
+
+"Marcus says why," said Elias.
+
+Marcus Vance had been on the Mississippi since the winter, with Richmond's army, and he had written it all out on ruled paper. Grant had got Vicksburg for the Union, and ought to have got the army that was in it; but half of it had walked out past him one night in May, and now it was in front of him again, in Tennessee. And below Vicksburg there were two hundred miles of river that no boat of his could get into.
+
+"There you are, then," said Sherman. He was off across the room. "Grant's got the door shut at the top, and it's open at the bottom. What's the use of that? They'll swim their beef over from Texas all winter." He had got to the wall map, and he gave the top corner of it a rap with his knuckle as he turned. "Well, it's quiet on the Sound. Naglee's got that." He came back and leaned on his hands over the sheet.
+
+Marcus had put in the order of march for the night of the seventeenth of May, copied out in his own hand. It had every regiment in it, and the minute at which it was to step off, and by which street, and who was to stay behind and keep the fires up, and until when, and Elias went down the whole of it with his finger, and nowhere in it did any two men want the same piece of road.
+
+"This is a beautiful piece of work," he said.
+
+Sherman was reading the sheet.
+
+Under Marcus's letter there was one from Satsuma's house, by the brig from Naha, to say that a British squadron had lain off Kagoshima for two days in August and burned the works there, and that the glass master would come to Carquinez, and some of his men, if there was a place for them. Elias turned it over, and there was nothing on the back but the ink coming through.
+
+"How are they paying him?" said Sherman.
+
+"Who?"
+
+"Grant! That army. All of them."
+
+"In paper," said Elias. "It's getting on for two years."
+
+"And they take it?"
+
+"They're owed for months of it, half the time. They swear at it, and they take it."
+
+Sherman said nothing. He had begun to go down the right-hand side with his thumb. Hardly a line there had been let alone. His own objections were written in between them, small, all the way down, and the thumb went down over them, and came to a place with white paper round it, and stopped. *A Treasury that pays in paper cannot pay for long.* That was Ralston, the banker, and it was as clean as on the day that it went up.
+
+"I kept a bank," said Sherman. "I had a line round the block. There wasn't a man in that room with less excuse. And I read that, and I went on to the next one."
+
+"We all did," said Elias.
+
+Sherman held the pen out to him across the desk, and then he saw that the point was splayed, and looked about for another. Elias had one, which had been lying ready on top of Mr. Lincoln. He drew the sheet toward him, and dipped, and began at the *A,* and struck it out to the end. It was a very straight line, and he looked at it, and found that he had used the ruler.
