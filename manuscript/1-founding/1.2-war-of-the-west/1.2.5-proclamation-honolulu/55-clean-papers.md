@@ -5,7 +5,7 @@ turn = """She has seen what the kingdom gave away, and the next time that it is 
 canon = ["CR-116", "CR-027", "CR-068"]
 mode = "pov"
 mode_note = "Victoria. The second scene doesn't refer to the first."
-draft = "r5"
+draft = "r6"
 +++
 
 § clean-papers · victoria · 1863-03/1863-04
@@ -71,7 +71,7 @@ She had every constable in the town out by one o'clock, and she would answer to 
 
 She did not wait for anybody to vote. She took a house on the shore, on the side toward Waikīkī, with the reef in front of it and a sea wall, and had it whitewashed, and everybody who sickened was to be carried there and nowhere else. She asked for women at Kawaiahaʻo, after the singing, and more stood up than she could use.
 
-Nobody took the smallpox twice. Whoever had had it as a child could nurse, and whoever had not must keep away, and it was an old net mender from Kalihi who settled which was which. She was pitted herself, up to the eyelids. She sat on a box in the doorway, and took each of them by the chin and turned her to the light, and said yes or no. When Victoria came she got down off the box, and Victoria told her to get up on it again, since she could not see from there. Victoria had nothing on her face to show. She put up her sleeve, where they had vaccinated her in 1853. The old woman rubbed it with her thumb. A good deal of what the doctors had put into people that year had been bad.
+Nobody took the smallpox twice. Whoever had had it in 'fifty-three could nurse, and whoever had not must keep away, and it was an old net mender from Kalihi who settled which was which. She was pitted herself, up to the eyelids. She sat on a box in the doorway, and took each of them by the chin and turned her to the light, and said yes or no. When Victoria came she got down off the box, and Victoria told her to get up on it again, since she could not see from there. Victoria had nothing on her face to show. She put up her sleeve, where they had vaccinated her in 1853. The old woman rubbed it with her thumb. A good deal of what the doctors had put into people that year had been bad.
 
 "Sheets," said the old woman.
 
@@ -79,7 +79,7 @@ So Victoria did the sheets. They were put out to her over the wall on a pole, an
 
 All the shutters stood open to the sea. When the tide was making they could hear it come in over the coral, a few yards off, and begin to slap at the wall. The boy who had climbed up on the rail was by the last window. He was ten, and he could not open his eyes now, and he listened to it. Every night he told whoever had the lamp which it was, in or out, and the women said that he was never wrong.
 
-The doctors kept a register, with a line for everybody, and what had been done for him, and at what hour. They brought it out to her every evening, and she read it at the gate, and it was a fortnight before she saw what was the matter with it. The gray man was on the first line. He had been dead for nine days, and she had read his line every evening and not known. The porter was on the second page. They had vaccinated him the same evening, and it had not taken, and he had been brought in on Tuesday.
+The doctors kept a register, with a line for everybody, and what had been done for him, and at what hour. They brought it out to her every evening, and she read it at the gate, and it was a fortnight before she saw what was the matter with it. The gray man was on the first line. He had been dead for nine days, and she had read his line every evening and not known. The porter was on the second page. They had vaccinated him on the evening that the ship came in, and it had not taken, and he had been brought in on Tuesday.
 
 "There ought to be another column," she said to the doctor. "For what became of him."
 

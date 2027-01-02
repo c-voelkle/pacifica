@@ -5,7 +5,7 @@ turn = """He binds himself to a new ally without asking anybody, and prints that
 canon = ["CR-116", "CR-060", "CR-015", "CR-068"]
 mode = "mixed"
 mode_note = "Elias, and then the Chronicler: the paper is the only witness to what he was thinking in August."
-draft = "r5"
+draft = "r6"
 +++
 
 § the-parade · elias · 1863-07
@@ -52,7 +52,7 @@ He looked at the files going by. The officers had on the Union's blue coat, whic
 
 He said it as a man pays a toll, and as the colors had gone by he put his hand down on his knee.
 
-It was Lee who had carried the white flag. "Where is he?" said Elias.
+It was Lee who had gone in to them behind the white flag. "Where is he?" said Elias.
 
 "He has a farm in the south. He has been on the road since Monday. He will be brought to your people at Camp Floyd, and they may do as they like with him."
 

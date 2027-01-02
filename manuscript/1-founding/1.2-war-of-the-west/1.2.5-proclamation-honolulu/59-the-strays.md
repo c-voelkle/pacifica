@@ -5,7 +5,7 @@ turn = """The tables will come, and the war that they are for has no end that an
 canon = ["CR-116", "CR-063", "CR-068", "CR-117"]
 mode = "pov"
 mode_note = "Elias, twice. Neither scene refers to the other or uses its words."
-draft = "r4"
+draft = "r5"
 +++
 
 § the-strays · elias · 1863-11
@@ -111,7 +111,7 @@ Marcus had put in the order of march for the night of the seventeenth of May, co
 
 Sherman was reading the sheet.
 
-Under Marcus's letter there was one from Satsuma's house, by the brig from Naha, to say that a British squadron had lain off Kagoshima for two days in August and burned the works there, and that the glass master would come to Carquinez, and some of his men, if there was a place for them. Elias turned it over, and there was nothing on the back but the ink coming through.
+Under Marcus's letter there was one from Satsuma's house, by the brig from Naha, to say that a British squadron had shelled Kagoshima for two days in August and burned the works there, and that the glass master would come to Carquinez, and some of his men, if there was a place for them. Elias turned it over, and there was nothing on the back but the ink coming through.
 
 Sherman had begun to go down the right-hand side with his thumb. Hardly a line there had been let alone. His own objections were written in between them, small, all the way down, and the thumb went down over them, and came to a place with white paper round it, and stopped. *A Treasury that pays in paper cannot pay for long.* That was Ralston, the banker, and it was as clean as on the day that it went up.
 

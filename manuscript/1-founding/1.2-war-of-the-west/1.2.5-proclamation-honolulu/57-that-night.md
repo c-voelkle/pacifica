@@ -5,7 +5,7 @@ turn = """She has given him more than he asked for, and he has let her do it wit
 canon = ["CR-116", "CR-115", "CR-098"]
 mode = "pov"
 mode_note = "Elias. The reader comes back inside him on the night when he has something to keep."
-draft = "r5"
+draft = "r6"
 +++
 
 § that-night · elias · 1863-05
@@ -43,7 +43,7 @@ He lay down. He had been nine days in this house, and he had not told her. He ha
 
 She came back, and let down the net, and he told her before she could say good night.
 
-He went through it in order, since that was the only way he knew. There was a woman named Abigail, whom he had known since they were children in Missouri, and she had come out to California in the gold year and found him, and from the New Year of 1851 until that summer they had been together. Then she had married another man, very quickly, and gone to Texas with him, and Elias had thought that he knew why, and had been rather relieved. He had not known why. Nobody had told him that there was a child. He had gone to a house in San Antonio in February, to take a widow her husband's watch, and she had opened the door, and there was a boy behind her in the passage who had come to see who it was. He told it to the top of the net, where there was a darn, and when he had got to the end of it he stopped.
+He went through it in order, since that was the only way he knew. There was a woman named Abigail, whom he had known since they were children in Missouri, and she had come out to California in the gold year and found him, and from the New Year of 1851 until that summer they had been together. Then she had married another man, very quickly, and gone to Texas with him, and Elias had thought that he knew why, and had been rather relieved. He had not known why. Nobody had told him that there was a child. He had gone with Caleb to a house in San Antonio in February, to take a widow her husband's watch, and she had opened the door, and there was a boy behind her in the passage who had come to see who it was. He told it to the top of the net, where there was a darn, and when he had got to the end of it he stopped.
 
 She did not say anything for a little while.
 
@@ -101,7 +101,7 @@ He had given her a map himself, in the rain at Nuʻuanu, the month after the chu
 
 It was not a thing to go straight at. One walked all the way round it first, out of range, and looked for where the ground gave some cover, and came in by that. If he came at it from the furnace there was no cover at all. It would be in the first word he said, the throat and the red light, and then she would have it too. If he came from the church she would be counting before he had got to the end of the aisle. The boy was the shortest way, but they had had one boy tonight already. And she had just told him that there was room in this house. She had said it for one.
 
-That left the money. There was a brig that went to Naha, and he had sent money by her for the boy every quarter since, and had it entered under no name. It was a good road, which came in from the side, a long way off, and the footing was sound, and for the first mile or two of it there was nobody to be seen on it but a man paying what he owed.
+That left the money. There was a brig that went to Naha, and he had sent money by her for the boy every quarter since, and would not have it entered. It was a good road, which came in from the side, a long way off, and the footing was sound, and for the first mile or two of it there was nobody to be seen on it but a man paying what he owed.
 
 Her hand had got heavier on his chest. He noted it, as he would have noted that the light was going, and went back to the brig, and came along the whole of the road once more, from the one end to the other, trying it with his foot.
 

@@ -5,7 +5,7 @@ turn = """She has held the whole of it and given it away, and the man she gave i
 canon = ["CR-116", "CR-027"]
 mode = "pov"
 mode_note = "Victoria alone. She opened the section under an empty space, and closes it with nobody above her."
-draft = "r3"
+draft = "r4"
 +++
 
 § for-a-day · victoria · 1863-11-30
@@ -54,7 +54,7 @@ She did not say anything.
 
 "Think of the good that you could do," he said. "You have done so much of it under another name. And you might let us out of this war, my dear. It never was any affair of ours."
 
-He had never liked the war, and in May he had got up and said so, among people who were making money by it. He had gone red now, saying it again, and he did not take any of it back. And he had the article right. She had read it oftener than he had.
+He had never liked the war, and in April he had got up and said so, among people who were making money by it. He had gone red now, saying it again, and he did not take any of it back. And he had the article right. She had read it oftener than he had.
 
 The order about the ships lay in front of her, and this morning it wanted only the one name. The pen was beside it. She read the first line, and the second, and they were quite good. Down the passage they had got the clock to go.
 
@@ -98,6 +98,6 @@ She shut it, and took off her gloves, and sat down on the matting, and for a whi
 
 "In May."
 
-Lot picked up one of the boots, and turned it over, and looked at the sole.
+Lot picked up one of the boots, and looked at the sole.
 
 "It is a short time, a year," he said, "to give a man for a thing like that."

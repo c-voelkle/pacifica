@@ -5,7 +5,7 @@ turn = """The kingdom has understood Lincoln's question, and what Monterey has s
 canon = ["CR-116", "CR-068"]
 mode = "pov"
 mode_note = "Victoria, twice, some weeks apart. The two papers never come into one room."
-draft = "r4"
+draft = "r5"
 +++
 
 § the-porch · victoria · 1863-01/1863-02
@@ -78,7 +78,7 @@ It was all true. It was going out in the name of her husband's government, and E
 
 On the fourth evening she read it to ʻĪʻī. He had been her guardian when she was small, and he sat for the kingdom now in the Council at Monterey, and had come home for the session. He came over to her father's house after supper, and let himself down by stages into the chair on the veranda, with the lamp between them. He did not ask to see the paper. He wanted to hear it.
 
-The wind was coming down off the valley, as it did at that hour, and it leaned on the lamp. It had one of the sheets over the rail before she had got through the treaties, and a girl had to run out after it on the grass, and brought it back with a wet corner. The king and Emma were up there, where the wind came from. They had gone up in the autumn and had not come down since, except for a day at a time. The papers went up to him, and some of them came back. He was putting the English prayer book into Hawaiian, and he had sent down to Victoria twice that week to ask her for a word.
+The wind was coming down off the valley, as it did at that hour, and it leaned on the lamp. It had one of the sheets over the rail before she had got through the treaties, and a girl had to run out after it on the grass, and brought it back with a wet corner. The king was up there, where the wind came from. He had gone up in the autumn and had not come down since, except for a day at a time. The papers went up to him, and some of them came back. He was putting the English prayer book into Hawaiian, and he had sent down to Victoria twice that week to ask her for a word.
 
 ʻĪʻī listened with his eyes shut. He had her go back to the order about the Navajo children and give it to him again, and he nodded at it. When she came to Mankato he said something, very low, and she waited until he had done. At the back of the house somebody was singing her boy to sleep. She read well. She had taken out everything that was clumsy, and the one column answered the other, line for line, and she could hear for herself that it was good. She came to the end of it, and squared the sheets on her knee, and held them there with her hand.
 
