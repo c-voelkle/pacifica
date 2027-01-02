@@ -13,16 +13,16 @@ docs = ["terms-of-monterey-1863", "honolulu-journal-may-1863"]
 background = []
 collision = "The preface tells an enemy that its author can be dismissed every twelvemonth, as a boast. Honolulu's journal for that May has him attending between a fishpond and a message from the king, asked a question and answering it."
 linger = "*And answered it.*"
-limit = "Whether he had Honolulu in his mind when he wrote the preface. No paper says so, and none says that he was asked."
+limit = "What he was asked at Honolulu. The clerk doesn't say."
 speculation = "none"
 already_dramatized = [
   "the speech and the vote (chapter 56): what he said there is not repeated; the clerk's line stands for it",
-  "the office's last day, in Young's mouth (the scene before): not mentioned",
+  "the office's last day, in Young's mouth (the end of the chapter before): not mentioned",
 ]
 silences = []
 frame = false
-stops_on = "The preface's words: dismissed every twelvemonth."
+stops_on = "Lincoln's dare: then let it be tried."
 hangs_on = "One sheet, folded, with six heads on it."
-must_survive = ["the six heads, fast: no state, the inhabitants settle it, gold for the land, open ports, nothing about the South, neither raised nor lowered", "he held nearly everything when he printed it", "the preface says that either of two legislatures can dismiss him every twelvemonth", "Honolulu's clerk: asked a question, and answered it", "the Chronicler doesn't know whether the one was in his mind when he wrote the other"]
+must_survive = ["the six heads, fast: no state, the inhabitants settle it, gold for the land, open ports, nothing about the South, neither raised nor lowered", "he held nearly everything when he printed it", "the preface says that either of two legislatures can dismiss him every twelvemonth", "Honolulu's clerk: asked a question, and answered it", "New York laughs at the preface, and Lincoln doesn't", "Lincoln's letter: the house divided, no name given, let it be tried"]
 exemplars = ["the-narrow-vote"]
-note = "Short form. CR-068 PP7, CT10, CT23; L752; G1 Q9. He may not say that Honolulu taught him to. His own world shows once: these are the lines that later treaties are drawn from, and it was the Americans' surprise that surprised him. The two reservations are in the record and need not be in the passage."
+note = "It opens chapter 59 (author, 2 January 2027, 13:55), and its first and last paragraphs are the author's. For the lock: Lincoln's letter (CR-068 PP8) and a New York paper want entries in the finding aid. Short form. CR-068 PP7, CT10, CT23; L752; G1 Q9. He may not say that Honolulu taught him to. His own world shows once: these are the lines that later treaties are drawn from, and it was the Americans' surprise that surprised him. The two reservations are in the record and need not be in the passage."

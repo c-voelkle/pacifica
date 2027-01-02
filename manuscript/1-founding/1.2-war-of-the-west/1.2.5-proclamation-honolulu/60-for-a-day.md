@@ -5,7 +5,7 @@ turn = """She has held the whole of it and given it away, and the man she gave i
 canon = ["CR-116", "CR-027"]
 mode = "pov"
 mode_note = "Victoria alone. She opened the section under an empty space, and closes it with nobody above her."
-draft = "r5"
+draft = "r6"
 +++
 
 § for-a-day · victoria · 1863-11-30
@@ -36,7 +36,7 @@ She had been in to Emma already. Someone had to ask Emma whether there was a chi
 
 Victoria's mother had had four sons before she had her. Now there was Lot.
 
-She sat down to her table. There was a good deal on it, and it was all waiting for the king. On the top lay the order about the ships, which she had written herself in the spring, when they were still boiling the sheets. No ship was to come inside the reef, whoever she belonged to, until a doctor had been through her, below as well as on deck, and had seen every face that there was. It went against the Articles, and Monterey would say so, and she had written it all the same. A wharf could go out with one name on it, and one had. This could not. Alexander had meant to read it. It wanted two names, and it had wanted them since April.
+She sat down to her table. There was a good deal on it, and it was all waiting for the king. On the top lay the order about the ships, which she had written herself in the spring, when they were still boiling the sheets. No ship was to come inside the reef, whoever she belonged to, until a doctor had been through her, below as well as on deck, and had seen every face that there was. It went against the Articles, and Monterey would say so, and she had written it all the same. A wharf could go out with one name on it, and a good many things had since. This could not. Alexander had meant to read it. It wanted two names, and it had wanted them since April.
 
 She heard feet on the steps, slow ones, and she got up and went out to see who it was, and had him by the arm before he was down.
 
@@ -78,7 +78,7 @@ After that there was a gun every minute, and no one cared to be speaking when it
 
 The clerk laid the paper in front of her. Her pen went to where it always went, a third of the way down. Then she moved it up, close under the writing, and signed *Kaahumanu*, for the office.
 
-Her hand had not shaken at all. She laid the pen back in the groove and watched Kalākaua enter it in the book, as if they had settled a wharf. Giving it away had taken nothing out of her, and she did not trust how little it had taken.
+Her hand had not shaken at all. She laid the pen back in the groove and watched Kalākaua enter it in the book, as if they had settled a lease. Giving it away had taken nothing out of her, and she did not trust how little it had taken.
 
 Lot had been king for the best part of an hour when she found him. He was in the front room, by himself, sitting in the largest chair, under the king of France, and he had his boots off. He had been in them since yesterday. The wailing came in at all the windows, and he had his hand over his eyes.
 

@@ -184,3 +184,5 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 
 - *What they carry out:* when Victoria will learn of the son at Kagoshima, and from whom; then whether Lot loosens the year, which is Elias's whole answer to Lincoln.
 - *Still the weakest:* 58, because the Chronicler follows Young's question. *Missed by all four readers of both tests, or nearly:* why Victoria kept silent in April (56: she "was not sure that it was true").
+
+**The Chronicler moves (author, 2 January 2027, 13:55).** Chapter 58 ends on Young's question, and *The Terms* opens chapter 59, where Lincoln's letter now runs straight on to the desk in sheet two. Also in: the king's name (55), the coat changed at Monterey (58), "a good many things had since" and "settled a lease" (60), "that first June" (59), "a Union meeting he could not attend" (59).

@@ -5,7 +5,7 @@ turn = """She has seen what the kingdom gave away, and the next time that it is 
 canon = ["CR-116", "CR-027", "CR-068"]
 mode = "pov"
 mode_note = "Victoria. The second scene doesn't refer to the first."
-draft = "r7"
+draft = "r8"
 +++
 
 § clean-papers · victoria · 1863-03/1863-04
@@ -39,7 +39,7 @@ She knew what it was before she had thought of the word. There was a smell that 
 
 Her mother had held the same office that Victoria did, and had shut that harbor to every foreign ship there was, with a word. Victoria had said the word, and she waited for him to run.
 
-He had taken her papers without the second name all winter, and now he did not run. He had put out his hands, with the palms up, and they were shaking.
+He had taken her papers without the king's name all winter, and now he did not run. He had put out his hands, with the palms up, and they were shaking.
 
 "She belongs to the Confederation, Your Highness, the same as we do. If she was French I could keep her out there until Christmas. Her papers are clean, they were signed at San Francisco. They can walk off her, every one of them, as if they had come from Maui. It is in the Articles."
 

@@ -1,11 +1,11 @@
 +++
-dateline = "Salt Lake City and Monterey · July – August 1863"
-synopsis = """Brigham Young parades his Legion for two hours while he and Elias do their business without looking at each other. Elias gets a man's life and gives a promise on his own word. In August he prints the terms on which he would make peace, and the Chronicler asks why they are so small."""
-turn = """He binds himself to a new ally without asking anybody, and prints that he can be dismissed."""
+dateline = "Salt Lake City · July 1863"
+synopsis = """Brigham Young parades his Legion for two hours while he and Elias do their business without looking at each other. Elias gets a man's life and gives a promise on his own word. Then Young asks him how long his office runs."""
+turn = """He binds himself to a new ally without asking anybody, and is asked who will keep his word."""
 canon = ["CR-116", "CR-060", "CR-015", "CR-068"]
-mode = "mixed"
-mode_note = "Elias, and then the Chronicler: the paper is the only witness to what he was thinking in August."
-draft = "r7"
+mode = "pov"
+mode_note = "Elias alone. It stops on Young's question, and the Chronicler opens the next chapter (author, 2 January 2027)."
+draft = "r8"
 +++
 
 § the-parade · elias · 1863-07
@@ -70,7 +70,7 @@ Elias had known since he left Monterey that he would be given one man, and he ha
 
 "Now you will tell me what I have bought," said Young. "I asked your commissioners for it in December. They were very civil. They said that they would have to write home." He took a drink of the water, dust and all. "You are the man they wrote to, I suppose."
 
-Washington had passed a law last summer against his marriages, and against what his church owned, and it had not sent anybody to enforce it because it was busy, and it was getting less busy. Elias had been some days longer at Honolulu after the vote, over the ship, and had come straight on from the packet. Vicksburg had gone on the Fourth, and on the day before that there had been a great battle in Pennsylvania, and the South had lost it, and Elias had had the whole of it at once, in the middle of the desert, from a man who kept a stage station there and had got it off the wire.
+Washington had passed a law last summer against his marriages, and against what his church owned, and it had not sent anybody to enforce it because it was busy, and it was getting less busy. Elias had been some days longer at Honolulu after the vote, over the ship, and had stopped at Monterey only to change his coat. Vicksburg had gone on the Fourth, and on the day before that there had been a great battle in Pennsylvania, and the South had lost it, and Elias had had the whole of it at once, in the middle of the desert, from a man who kept a stage station there and had got it off the wire.
 
 "Nobody will come over those mountains with soldiers to enforce the Union's law in Deseret," he said. "Not while there's a soldier of ours to stand in the road."
 
@@ -107,30 +107,3 @@ The artillery was coming up, six guns, brass six-pounders, very clean, with six 
 Young took off his hat to the guns, and held it against his chest. The first of them went by, and the second. He kept his eyes on them.
 
 "And on the first of June?" he said.
-
-§ the-terms · chronicler · 1863-08
-<!--
-where: the Terms of Monterey, as printed in August 1863, and the journal of the two houses at Honolulu for 28 May
-present: CT-CHRONICLER
-mentioned: CT-ELIAS, CT-JOHN-PAPA-II, CT-ABRAHAM-LINCOLN
-turn: He tells the enemy, in print, that he can be sent away.
-synopsis: It is one sheet, folded, and there are six heads to it. He asks for no state of the Union. He will take what its own people give him, and pay gold for the land, and the ports will stay open, and he asks nothing about the South. The last of them says that it won't go up if he wins or down if he loses. In the month that he printed it he held nearly everything that he had gone to war for. Where the Chronicler grew up, these are the lines that the later treaties are drawn from, and he had read American histories for years before he noticed that they thought it was a trick. So why the least that he would take? There is a preface, to the people of the United States, and it argues with Lincoln, and calls Jefferson to witness, and a third of the way down it tells them that the man who signs it can be dismissed every twelvemonth by either of two legislatures. It is his answer to something that Lincoln once said about eagles. One may read it beside another paper, the journal of the houses at Honolulu for that May. The clerk has the Protector's name among those attending, between a message from the king and a petition about a fishpond. *Was asked a question by the Hon. John Ii, and answered it.* He doesn't say how. Then there are the names. The sheet goes east over the wire. In New York they laugh at the preface. Lincoln does not laugh. His letter, read out for him at a Union meeting, never gives Elias's name, and it says that if the Protector can be dismissed, let it be tried.
-reveals: alternate history: the six heads that later treaties stand on were printed as the least he would take
-build: Enters on the sheet, folded, and its six points. Particulars: the clerk's fishpond; *and answered it*; the laughter at New York. Stops on *let it be tried*. *Leaves open* who will try it.
-unsaid: that Honolulu taught him to put it in
-weight: scene
-target: 400
-cites: The Terms of Monterey; the journal of the two houses at Honolulu, May 1863
-note: Card `the-terms` in `chronicler.toml`; CR-068 PP7, CT10, CT23; L752; brief §8; Q9. Short form. The two reservations printed under the heads are in the record and get a clause or nothing. The dismissal is the turn of the passage, so the six heads go by fast, as a list that somebody is reading over. His world shows in the one sentence about the American histories. Lee isn't mentioned. The clause on Naglee and the Sound is in chapter 59 and not here (author, 1 January 2027, 09:39).
-status: drafted
--->
-
-The Terms of Monterey, printed in the last days of August 1863, fit on a single folded sheet. In six short points Elias Thorne set down what Pacifica would make peace on: it claimed no state of the Union; each western territory would decide its own allegiance; Pacifica would pay in gold for the federal public lands; its ports would stay open to American ships; it made no demand concerning the South; and none of these terms would be raised by victory or lowered by defeat.
-
-He had that printed when he held nearly everything that he had gone to war for. Where I grew up, these are the lines that treaties have been drawn from ever since, and I had been reading American histories for some years before I noticed that they took it for a trick. Nobody who is winning, they say, prints the least that he would take. Either he wished to look magnanimous, or something had frightened him.
-
-Neither of those will account for the preface. It is addressed to the people of the United States, over the head of their President, and most of it is an argument with a speech that Lincoln had made as a young man, against the kind of man who is too ambitious to be content with any office that a republic can give him. About a third of the way down, where one might look for a word about his army, Elias tells them how he can be got rid of. Either of two legislatures could do it, California's or the kingdom's, in any spring, by saying nothing at all.
-
-I have the kingdom's journal for the twenty-eighth of May, which the clerk at Honolulu kept in Hawaiian, with a column of English. There was a message from the king, and there was a petition about a fishpond, and between the two of them the Protector attended, and *was asked a question by the Hon. John Ii, and answered it.* After that come the names, fourteen and twelve. He was a careful clerk, and he had been in the room, and he does not say what was asked.
-
-The sheet went east over the wire in September. In New York the papers reprinted the six heads and laughed at the preface; nobody in Manhattan believed an army's commander could be sent home by a handful of island representatives. In Washington Lincoln read the same sentence and did not laugh. He answered in the autumn, in a letter to a Union meeting that he could not get away to, and somebody read it out for him from the platform. It says that a man born on the Missouri is lending to Richmond to keep his mother's house divided. It speaks of the Protector at Monterey, and it does not once give his name. And if the Protector can be dismissed every twelvemonth, it says, then let it be tried.
