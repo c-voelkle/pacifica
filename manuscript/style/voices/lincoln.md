@@ -144,10 +144,10 @@ The first register tests (a hospital, some mules, a schoolhouse) are withdrawn. 
 1. **Each new passage was a finished little essay:** a framing sentence, two balanced sides, a humane thought, a close. The real ones begin and stop in the middle of some business. It is what the author found in December about the Chronicler's prose.
 2. **Charm.** All five were gently amused. The real ones were busy.
 3. **Smoothness.** He will write something ugly to be exact: "if we keep from, or drive from, our lines, slaves coming to them"; "nor the bonds even, any faster than the emancipation progresses".
-4. **Safe antiques over modern bones.** "As I understand it" and "if it be" on top of "what it is for". His real oddities are of another kind: "only that" for *except that*; "he purposes any more"; "where to choose"; "in lieu" by itself.
+4. **Safe antiques over modern bones.** "As I understand it" and "if it be" on top of "what it is for". His real oddities are of another kind: "he purposes any more"; "where to choose"; "in lieu" by itself.
 5. **One temperament.** The real six run from florid to curt. The five were all one man on one afternoon.
 
-*Against the test:* the real passages were picked from his driest papers. He has wit, and it is in these volumes ("We do not particularly need members of congress from there to enable us to get along with legislation here").
+*Against the test:* the real passages were picked from his driest papers. He has wit, and it is in these volumes.
 
 **What changes in the drafting**
 
