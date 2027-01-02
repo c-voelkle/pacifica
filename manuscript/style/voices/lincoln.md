@@ -23,7 +23,7 @@ The chapter reports the dismissal last. It doesn't say that it is the letter's l
 - A price named by the man in possession is a ransom.
 - He answers Honolulu. The Protector calls the slave no business of his, and lends to the master.
 
-**The occasion** (the author left it to the drafter, 2 January 2027; PROPOSED): a meeting of Union men at **Milwaukee, Thursday, 15 October 1863**. The letter is dated a few days before, and addressed to **Governor Edward Salomon**.
+**The occasion** (the author left it to the drafter, 2 January 2027; PROPOSED): a meeting of Union men at **Milwaukee, Thursday, 15 October 1863**. The letter is dated the 8th, a week before (Conkling's had eight days), and addressed to **Governor Edward Salomon**.
 
 - Wisconsin votes on 3 November 1863 (*Hist.*), so there is a reason to hold a meeting and a reason to write to it. Springfield is taken: Conkling in September, *Two Houses* in February.
 - Lincoln knows the place. He spoke at the state fair there on 30 September 1859 (*Hist.*), to farmers, on labor and land.
@@ -106,10 +106,10 @@ What each beat asks of him. The argument is `CR-068`'s; the third column is a wa
 | Jefferson | the grant, whole: he called Jefferson's principles "the definitions and axioms of free society" in 1859 | it has to cost him something, and he mustn't take it back in the next clause |
 | Is it this one? | the close reading: *free*, and *independent* | the king is a fact, named once. Hawaii is not a joke |
 | The price | a supposed case: who names it, and where he is standing when he does | the best place for the homely case |
-| The inhabitants decide | who counts the vote, and whose column is camped there | **a trap of his own making.** In 1848 he said that any portion of a people that can "may revolutionize, and make their own, of so much of the territory as they inhabit". Elias has the speech, and it was about the Mexican war. He doesn't bring it up, since nobody in the hall has. He puts the principle so that the old sentence can't be used against it: a vote is worth what it is worth with nobody's army at the polls |
+| The inhabitants decide | who counts the vote, and whose column is camped there | **a trap of his own making.** In 1848 he said that any portion of a people that can "may revolutionize, and make their own, of so much of the territory as they inhabit". Elias has the speech, and it was about the Mexican war. He doesn't bring it up, since nobody in the hall has. He puts the principle so that the old sentence can't be used against it: a vote is worth what it is worth with nobody's army at the polls. He doesn't add "his or mine" |
 | Honolulu | one question, put plainly | no indignation. It is the strongest thing he has after the house |
 | The house | the charge: his birth, the loan, the house | Elias quotes it back in *Two Houses*: "that I keep my mother's house divided". The words have to match |
-| Oregon | his answer to the wrong that Elias named: a later Congress passed the Enabling Act on 2 March 1861, and it was the landing that stopped the convention (`CR-068`, PP3 and PP8) | dates and acts, in order. Neither convinces the other |
+| Oregon | his answer to the wrong that Elias named: a later Congress passed the Enabling Act on 2 March 1861, and it was the landing that stopped the convention (`CR-068`, PP3 and PP8) | dates and acts, in order. He doesn't mention that the act forbade shutting out the free negro: Illinois does it Neither convinces the other |
 | Burch's address | a Pacifican legislator asked for the Rockies in June 1861; by 1863 the Republic holds Deseret's road and the Rio Grande (`CR-075` I-B11) | he doesn't know that the address lost. It is a fair reading, and wrong |
 | The two reservations | the first set beside the second head; the second read as a letter to the voters | a real question, asked once |
 | Dismissed every twelvemonth | he takes the man at his word | the last thing he says to Monterey, and made politely. Then he turns back to the hall |
