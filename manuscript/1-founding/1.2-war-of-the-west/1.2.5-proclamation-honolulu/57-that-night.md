@@ -5,7 +5,7 @@ turn = """She has given him more than he asked for, and he has let her do it wit
 canon = ["CR-116", "CR-115", "CR-098"]
 mode = "pov"
 mode_note = "Elias. The reader comes back inside him on the night when he has something to keep."
-draft = "r3"
+draft = "r4"
 +++
 
 § that-night · elias · 1863-05
@@ -89,9 +89,9 @@ She said it as she would have told him where the lamp was.
 
 He lay with his arms at his sides and breathed in the wet leaves, all the way down. He had not done that since February. There was the other thing.
 
-The fire had been covered, and there was only a thin red edge to it, low down, along the floor of the furnace. It had caught her throat, and the bone under it, where he had got the collar open. Her head was back against the clay. Her mouth was open, and she was not making a sound, because there were forty paces of wet yard outside, and then a man at a gate with a lantern, whose work it was to write down what he heard.
+The fire had been covered, and there was only a thin red edge to it, low down, along the floor of the furnace. It had caught her throat, and the bone under it, where he had got the collar open. Her head was back against the clay. Her mouth was open, and she was not making a sound, because there were forty paces of wet yard outside, and a man at the gate with a lantern.
 
-That was Edo, in the shogun's mint, in the June of 1858, and she was the mission's interpreter. He would tell it now, tonight, while the ground was open. He had never once been so near.
+That was Edo, in the shogun's mint, in the June of 1858, and she was the mission's interpreter. He would tell it now, tonight, while the ground was open.
 
 It did not fade, and it did not come any closer. He had looked at it from Monterey, and from the Gila, and from this bed, and it was always in the same place, and everything else had to be laid off from it. The Colonel used to make him say what he saw before he would let him say what it meant. So that was one point. The second was at Kagoshima, in the March following, and it was a son. The word of him had come by the Naha brig that autumn, when Victoria was already carrying Kalanimoku. The third was the church at Kawaiahaʻo, where he had married her. It was five months from the furnace to the church, and four from the church to the boy, and he had run those lines a good many times, and they always closed.
 
@@ -99,7 +99,7 @@ And there was her side of it, which he had not known until afterward. The king h
 
 He had given her a map himself, in the rain at Nuʻuanu, the month after the church, when he told her the things that she would not hear from anybody else. There were two bad places marked on it, and he had put his own finger on each of them. The furnace was not on it. She had been going by that map for four years.
 
-It was not a thing to go straight at. One walked all the way round it first, out of range, and looked for where the ground gave some cover, and began to dig there. If he came at it from the furnace there was no cover at all. It would be in the first word he said, the throat and the red light, and then she would have it too. If he came from the church she would be counting before he had got to the end of the aisle. The boy was the shortest way, but they had had one boy tonight already, and she would think that he meant the same one. And she had just told him that there was room in this house. She had said it for one.
+It was not a thing to go straight at. One walked all the way round it first, out of range, and looked for where the ground gave some cover, and came in by that. If he came at it from the furnace there was no cover at all. It would be in the first word he said, the throat and the red light, and then she would have it too. If he came from the church she would be counting before he had got to the end of the aisle. The boy was the shortest way, but they had had one boy tonight already, and she would think that he meant the same one. And she had just told him that there was room in this house. She had said it for one.
 
 That left the money. There was a brig that went to Naha, and he had sent money by her for the boy every quarter since, and had it entered under no name. It was a good road, which came in from the side, a long way off, and the footing was sound, and for the first mile or two of it there was nobody to be seen on it but a man paying what he owed.
 

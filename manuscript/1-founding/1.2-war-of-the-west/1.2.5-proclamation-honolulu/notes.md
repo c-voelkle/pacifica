@@ -133,3 +133,11 @@ Twelve records in eight chapters (53 to 60), one Chronicler card, two papers in 
 - *His own edit in r2:* Elias had been "rather relieved" when Abigail married, and not hurt.
 - *Learned, for Elias:* no feelings named and no scruples argued. A fact is seen, then measured, then approached; what is wrong with him shows in the route that he chooses.
 
+**Chapter 57, r4 (author, 2 January 2027, 09:06).** Two trims (what the man at the gate was for; "He had never once been so near"), and his ear check on the turn from a trench to a road: he no longer begins to dig, but comes in by the cover, so that the road follows. Taken as G3, since nothing else was asked for.
+
+**Chapter 58, r2 (2 January 2027), for the author.** Reading copy: https://claude.ai/artifact/5KqBfdCvjynYVk6dmnbQ9Q. Drafted, then read by Pass A, B1 and B2 (B2 without the older summary: I-6 has no reader's digest yet, and `blind_packet.py` stops there).
+- *Taken:* the killing at Mountain Meadows is said, in one clause; Lee carried the white flag; why Elias needs the three words (nobody will use the road); Young sees that the pledge isn't in the paper; who Young is, and what he looks like; the chapter enters on a hand at a hat, since 55 to 57 had entered on speech; the Chronicler's preface answers his own question.
+- *Cut:* three similes, Jefferson, and the clerk's "six feet away".
+- *Invented:* Lee on the road since Monday; the band; the pen; that nobody asked about the sentence afterward. [V]: that Young wrote a bad hand; where the wire ran.
+- *Order in the journal:* the king's message comes before the Protector, as in chapter 56.
+
