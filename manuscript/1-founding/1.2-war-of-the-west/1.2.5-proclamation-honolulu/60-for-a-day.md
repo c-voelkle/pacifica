@@ -5,7 +5,7 @@ turn = """She has held the whole of it and given it away, and the man she gave i
 canon = ["CR-116", "CR-027"]
 mode = "pov"
 mode_note = "Victoria alone. She opened the section under an empty space, and closes it with nobody above her."
-draft = "r2"
+draft = "r3"
 +++
 
 § for-a-day · victoria · 1863-11-30
@@ -32,7 +32,7 @@ It had been stopped at a quarter past nine, when Alexander died, and it was twen
 
 The people were coming in at the gate, by twos and threes, and they were in black, for everybody had it, from the year before. They came as far as the trees, and sat down on the wet grass, and looked at the blinds, and they had not begun to wail, for no one had come out on the steps to tell them, and until that was done, or the guns went, he was not dead. She could hear the reef, and a horse being walked up and down outside the wall.
 
-She had been in to Emma already. Emma had had to be asked whether there was a child coming, for until that was known there could not be another king, and the two doctors were standing in the passage, looking at each other. So Victoria had gone in, and shut the door, and asked her. Emma had thought about it first, as if it might be found that there was one. Then she had said no, and had thanked Victoria for asking it in Hawaiian.
+She had been in to Emma already. Someone had to ask Emma whether there was a child coming, for until that was known there could not be another king, and the two doctors were standing in the passage, looking at each other. So Victoria had gone in, and shut the door, and asked her. Emma had thought about it first, as if it might be found that there was one. Then she had said no, and had thanked Victoria for asking it in Hawaiian, and not in the English of the doctors outside.
 
 Victoria's mother had had four sons before she had her. Now there was Lot.
 
@@ -64,7 +64,7 @@ He got up at once. He looked at her for a moment, through the wet spectacles, an
 
 "Mind the step," she said.
 
-The clerk had been waiting behind the door. She told him what to write, and it was three lines. It said that the king was dead, and who was king, and that it was she who said so. He wrote it out fair, and sanded it, and then he squared the other papers, and when he came to the one on the top he stopped. He had had two sisters in the house on the shore. He could see the bark from where he was, as well as she could.
+The clerk had been waiting behind the door. She told him what to write, and it was three lines. It said that the king was dead, and who was king, and that it was she who said so. He wrote it out fair, and sanded it, and then he squared the other papers, and when he came to the one on the top he stopped. He had lost two sisters in the house on the shore. He could see the bark from where he was, as well as she could.
 
 "And this, Your Highness?" he said.
 
@@ -78,7 +78,7 @@ After that there was a gun every minute, and no one cared to be speaking when it
 
 The clerk laid the paper in front of her. Her pen went to where it always went, a third of the way down. Then she moved it up, close under the writing, and signed *Kaahumanu*, for the office.
 
-That was all that there was to do, and Kalākaua wrote it down. It had been easy, and she did not like it that it had been.
+Her hand had not shaken at all. She laid the pen back in the groove and watched Kalākaua enter it in the book, as if they had settled a wharf. Giving it away had taken nothing out of her, and she did not trust how little it had taken.
 
 Lot had been king for the best part of an hour when she found him. He was in the front room, by himself, sitting in the largest chair, under the king of France, and he had his boots off. He had been in them since yesterday. The wailing came in at all the windows, and he had his hand over his eyes.
 
