@@ -1,0 +1,48 @@
+# Abraham Lincoln as a writer of public letters, 1862-1864: the in-world papers of CR-068 (PP8 first, then PP8c, PP9,
+# PP10). PROPOSED, 2 January 2027, for the author to read; not approved. The sheet is lincoln.md beside this file.
+# He has no point-of-view scene and is never to have one: "pov" is here only because voice_check.py measures no other
+# layer but the Chronicler's. To check a letter, put its text under a line "§ letter · lincoln · 1863-10" in a scratch
+# file and run voice_check.py on it. Inside a Chronicler scene his words are measured as the Chronicler's.
+# The bands are for a letter to be read aloud. The Conkling and Drake letters fall inside all of them. The Corning
+# letter, written to be printed, does not (mean 32.9), and Hodges and Greeley, which are about his own conduct, run
+# far over on "I". A letter that misses on one of those grounds may be right.
+name = "Abraham Lincoln"
+layer = "pov"
+person = "first"
+character = "CT-ABRAHAM-LINCOLN"
+profile = """Public letters, to a named man and for everybody else. He is writing to be read out slowly by somebody with a good voice.
+
+He puts the other man's case first, in order, and fairly enough that its author would sign it. He grants what is true in it, flatly, and looks for the question that is left. Then he supposes the thing done, and asks who will do it, with what, and what happens the day after. He asks real questions and waits. He gives one homely case where the argument is hardest, and it carries the argument. He quotes himself exactly or not at all.
+
+How his sentences move: mostly of fifteen to thirty words, with a legal exactness in the joints ("if", "provided", "so far as", "in that case", "whether"), then a very short one that states a fact. Semicolons where a clause leans on the one before. Paragraphs end on the plain completion of the thought, in a sentence of ordinary length. The cadence is let out once, at the end, and is taken in again by something sober.
+
+Words: the lawyer's and the farmer's in one sentence. He is not afraid of a long word where it is the exact one.
+
+Never: an insult, a sneer at the man's origin, the man's name, a feeling confessed, God as an ally, an epigram to close a paragraph, a phrase out of a speech that he has not made yet."""
+
+[targets]
+"sent_len_mean" = [17, 23]
+"share_sent_over_40w_%" = [5, 14]
+"share_sent_under_8w_%" = [10, 22]
+"semicolons_per_1k" = [3, 9]
+"dashes_per_1k" = [0, 3]
+"which_per_1k" = [2, 7]
+"and_per_1k" = [26, 38]
+"but_per_1k" = [4, 9]
+"i_me_my_per_1k" = [20, 40]
+"sent_opening_i_%" = [8, 20]
+
+[corpus]
+# voice_check.py on: to Conkling, 26 August 1863 / to Drake and others, 5 October 1863 / to Hodges, 4 April 1864 /
+# to Corning and others, 12 June 1863 / to Greeley, 22 August 1862. Project Gutenberg texts (nos. 2658, 2659).
+words = [1668, 1996, 807, 3718, 396]
+sent_len_mean = [19.0, 20.2, 21.8, 32.9, 24.8]
+"share_sent_over_40w_%" = [6.8, 6.1, 5.4, 31.0, 6.2]
+"share_sent_under_8w_%" = [15.9, 15.2, 13.5, 7.1, 6.2]
+semicolons_per_1k = [4.2, 6.0, 5.0, 5.1, 10.1]
+dashes_per_1k = [3.0, 0.5, 1.2, 3.8, 2.5]
+which_per_1k = [3.0, 3.5, 3.7, 5.9, 5.1]
+and_per_1k = [28.2, 34.6, 35.9, 31.7, 30.3]
+but_per_1k = [7.2, 7.0, 5.0, 3.0, 0.0]
+i_me_my_per_1k = [24.0, 30.6, 65.9, 21.7, 100.8]
+"sent_opening_i_%" = [14.8, 14.1, 28.6, 9.7, 31.2]
